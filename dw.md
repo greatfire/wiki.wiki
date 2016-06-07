@@ -314,7 +314,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1vn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美年度战略对话结束 成果有限</a>
 </h2>
@@ -769,7 +769,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1eZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社：希拉里凑足党代表票，提名已是囊中物</a>
 </h2>
@@ -805,7 +805,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1aw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最具权力女性：默克尔仍第一  中国人创纪录</a>
 </h2>
