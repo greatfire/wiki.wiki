@@ -51,7 +51,7 @@
 </h2>
 <p>面对中国市场，调整动作的何止是兰蔻。 英国女王私下抱怨中国客人“粗鲁”，国宴上与习近平碰杯笑眯眯的。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_turkey_bomb_police_bus" target="bbc-mirror">伊斯坦布尔警车爆炸已致11人死亡</a>
 </h2>
