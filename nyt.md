@@ -44,7 +44,7 @@
 </h2>
 <p>何晓清在哈佛开始的“天安门运动历史与记忆”课是海外六四研究的一个中心，这门课让许多来自中国大陆的学生第一次了解六四，同时也引起一些民族主义者的质疑与攻击。                Agence France-Presse                1989年4月在天安门广场，学生抗议者面对军警，哀悼前共产党领导人中的自由派胡耀邦的去世。                                    Courtesy of Rowena Xiaoqing He                    2014年秋季，1989年时被坦克碾断双腿的方政与韦尔斯利学院的学生在一起，左三...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hong-kongs-murder-mystery-who-is-poisoning-the-dogs/" target="nyt-mirror">谁在毒杀香港的宠物狗？</a>
 </h2>

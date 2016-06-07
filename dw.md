@@ -17,6 +17,99 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J1Ry?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟在华企业希望机会均等</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国欧盟商会同罗兰贝格企业咨询公司公布的刚刚出炉的"2016商业信心调查"，包含了对506家在华作业的欧盟国家公司的问卷，大约占全部欧洲在华公司的40%。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E9%A9%BB%E5%8D%8E%E5%95%86%E4%BC%9A%E4%BB%8D%E5%AF%B9%E5%8F%8D%E6%81%90%E6%B3%95%E6%84%9F%E5%88%B0%E5%BF%A7%E8%99%91/a-18946586" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟驻华商会仍对反恐法感到忧虑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟驻华商会周一发布一份声明称对中国新出台的反恐法仍感忧虑，虽然该法已删除了一些有关网络安全的内容。 (29.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%9C%A8%E5%8D%8E%E4%BC%81%E4%B8%9A%E7%9A%84%E9%BB%84%E9%87%91%E6%97%B6%E4%BB%A3%E7%BB%93%E6%9D%9F%E4%BA%86/a-18932325" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲在华企业的黄金时代结束了？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德新社发表文章指出，中国经济增长放缓，改革意志不坚，风险系数加大。外国在华企业对前景深感忧虑。 (21.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%A8%E5%8D%8E%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E8%AF%9F%E7%97%85%E4%B8%AD%E5%9B%BD%E5%95%86%E5%8A%A1%E7%8E%AF%E5%A2%83/a-18700518" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在华欧盟商会诟病中国商务环境</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>增速放缓、改革延宕、贸易壁垒重重：对在华欧洲企业来说，麻烦日积。在华欧盟商会本年度报告显示，欧洲企业相信，往后局面会更严峻。 (08.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E6%B5%AA%E6%BD%AE%E5%B8%AD%E5%8D%B7%E6%AC%A7%E6%B4%B2/a-18542152" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资浪潮席卷欧洲</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一份有关中国对欧投资的详细研究报告指出，过去10多年间，中国对欧投资从零到有飙升至140亿欧元。中国的首波投资浪潮正抵达欧洲。 (26.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+这份调查对北京直白地提出批评。虽然报告指出，经济增长的疲软不仅对外国企业产生负面影响，中国企业同样遭殃。不过，对外国企业更难的是，"商业环境日益敌对化，而框架条件有利于当地企业的现象依旧没有变化"。</p>
+<p>
+中国欧盟商会主席武特克（Jörg Wuttke）对德国之声表示，北京听见了欧盟企业的不满声音，"我们去协商，尤其同中共内部的改革派。"至于结果，还要再等等，"改革"二字已说得熟烂，但常是雷声大，雨点小。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19310146/18809977" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18809977_404,00.jpg" alt="Joerg Wuttke Peking China " title="中国欧盟商会主席武特克"></a>
+<p>中国欧盟商会主席武特克</p>
+</div> 
+<p>
+至少对未来3年，受访公司表示前景黯淡，即便如此，它们中的大多数不会撤销中国业务。55%的公司甚至表示，如果空间增大，可以进行更多的投资。</p>
+<p>
+去年欧盟在华投资额下降了9%，降至100亿欧元以下，而同期中国在欧洲的投资却增长了两倍、甚至3倍。</p>
+<p>
+武特克举例说，中国的建筑业限制特别严格，因此欧洲公司很难跨入这里的门槛。"汽车领域，外国公司股份不得超过50%，银行业活动的空间很狭小，保险业亦如此。在整个服务领域，限制外资的措施一个接一个。"</p>
+<p>
+<b>外国康采恩有了强劲的竞争者</b></p>
+<p>
+武特克说，悲观情绪在大企业那里扩散得更广，中小企业相对好些。在中国经营已久的公司同刚刚在那里起步不到5年的公司相比，前者更显出悲观。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,19306980_4,00.png" alt="Infografik Wachstumsaussichten Business in China Englisch">
+</div> 
+<p>
+其中的原因是，第一代进入中国的公司现在感受到"下行"，此外大型康采恩现在有了强劲的中国对手，而后来者以及中小企业都没有经历过这些。在再生能源、核能以及轨道车辆领域，中国已成为"世界冠军"。</p>
+<p>
+武特克还举了"长城"汽车的例子，"他们可以说天下无敌。中国人生产了更好的SUV，之后，欧洲人才从沉睡中醒来发现，SUV是汽车制造的一个重要领域。"</p>
+<p>
+<b>裁判穿着对方的球衣</b></p>
+<p>
+欧盟商会不是欧盟的官方机构，而是受到欧盟以及中国政府承认的代表欧洲企业利益的协会。对它而言，最重要的莫过于欧洲公司在中国获得平等的市场准入权。</p>
+<p>
+武特克认为，游戏完全不平等，"中国工商银行可以在几天内在欧洲任何一个地方新开多家分行，但反过来却不行。我们在中国面对的是一座长城。中国发改委发给我们一份投资目录，规定我们可以在哪里投资，哪里不行，哪里可以部分投资。"这在欧洲无法想象，在欧洲，人们可以在葡萄酒业、港口、机场以及任何一个地方投资。武特克说，"我们在中国踢足球，而裁判却穿着对方的球衣。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1Kn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里·克林顿的问题在哪儿？</a>
 </h2>
 <p>
@@ -1019,90 +1112,6 @@ rechts
 而瑞士《新苏黎世报》则在公投前就预测"注定通不过"。该报认为，瑞士人对资金来源不明确的福利方案向来抱以怀疑的态度。文章指出，近年来，提高最低工资标准、延长法定带薪休假的公投已经先后被否决。</p>
 <p>
 <em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0oN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡总裁："库卡现在是、将来也是一家德国企业"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）记者问库卡总裁劳伊特（Till Reuter），是否只要经济合理，对收购者来自哪个国家就可以不做考虑？ </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BA%93%E5%8D%A1%E7%9A%84%E4%BA%8B%E4%B8%8D%E5%8A%B3%E4%BD%A0%E4%BB%AC%E6%8F%92%E5%98%B4/a-19304966" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：库卡的事，不劳你们插嘴！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>警笛长鸣！中国人想买库卡！德国经济部长加布里尔为此夜不成寐。德国之声记者Henrik Böhme认为，他还是少插手为妙。 (05.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%80%E7%82%B9%E7%82%B9%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E/a-19307023" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：一点点市场经济</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六的德语媒体关注中国渴望得到国际社会对其市场经济地位的认可，以及该国对国外高科技领域和旅游业的浓厚兴趣。 (04.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%8D%E6%87%82%E7%8E%B0%E4%BB%A3%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF/a-19305448" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：不懂现代经济的德国经济部长</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德语报刊关注了德国政界对库卡收购案的担忧，以及南海岛礁之争背后的中美较量。 (03.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两周前中国家电制造商美的宣布，有意增持德国机器人制造企业库卡股份。如今，欧盟和德国政府内部均传出反对声音。而中国外交部随后表示，正常商业活动不应该被政治化。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-库卡总裁劳伊特说，库卡是一个全球性企业，但不是一个无根企业，"库卡的DNA是德国的，并继续以强势立足德国。作为库卡总裁，我必须将更大的公司利益作为考虑的中心，代表客户、员工和股东利益并使企业继续发展。在此，产生重要影响的一方面是中国市场，另一方面是互联网以及工业4.0。我们是一家使用德国管理理念的德国公司，且业绩相当不错。这也是未来成功的钥匙。库卡现在是、将来也是一家德国企业。"</p>
-<p>
-<b>政界忧虑了</b></p>
-<p>
-上周，德国联邦经济部长加布里尔在库卡相关事宜上，表示希望看到有德国或者欧洲投资者给出投资要约，作为对美的报价的另一选项。虽然他同时说，中国对科技公司产生兴趣还不致让人产生忧虑。"库卡"也是刚刚举行的德国联邦政府闭门会议的议题，德国总理默克尔对此知情并应该是支持加布里尔的。联邦政府的一名新闻官表示，"最好是还有其他德国和欧洲的要约，但说到底，这是一桩企业决定。"</p>
-<p>
-到目前为止，据德国媒体报道，德国政府心目中的能够给出要约的理想企业西门子公司和ABB，都回绝了政府的好意。很可能是美的出价太高的缘故，美的愿意以每股115欧元的价格将持股比例从13.5%提升至30%以上。如此一来，库卡公司的市值将增加46亿欧元，而美的也将成为该公司最大股东。</p>
-<p>
-欧盟层面，德国籍的数字经济委员厄廷格（Günther Oettinger）也在媒体呼吁库卡大股东给出同美的形成竞争的要约，以及邀请欧洲投资商参与进来。他的理由是，库卡对欧洲工业具有重要战略意义。</p>
-<p>
-<b>即便有欧洲企业报价，也不见得优先考虑</b></p>
-<p>
-记者问，如果真有来自欧洲方面的要约，它们是否会优先考虑？劳伊斯简洁地回答，"不能一概而论"。记者又问，为什么政界在本次库克事宜上表示出对中国的不信任，而经济界却开放的多？劳伊斯说，这应该问政界。"德国经济是出口经济。同其他企业一样，过去数年里我们都从中国市场获得了巨大好处。怎样让中国公司参股，而同时保持住强大的德国工业4.0地位，使二者取得对我们有利的平衡，对此有很多方案。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19307691/19212520" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212520_401,00.jpg" alt="Deutschland Eröffnungsrundgang Hannover-Messe Merkel Obama" title="2016年的汉诺威工业博览会上的默克尔总理和奥巴马总统观看库卡机器表演"></a>
-<p>2016年的汉诺威工业博览会上的默克尔总理和奥巴马总统观看库卡机器表演</p>
-</div> <p>
-劳伊斯告诉记者，中国今天已是机器人的最大市场，库卡在中国的年经营额目前已达4.5亿欧元，并有望在未来数年突破10亿欧元大关。"我们的目标是，在中国市场上排行老大。"</p>
-<p>
-<strong>机器人永远不会取代人</strong></p>
-<p>
-劳伊斯于2009年成为库卡总裁，上台时库卡市值为2.5亿欧元，今天它的身价已达45亿欧元；经营额也从不到10亿欧元上升到30亿欧元。2009年时，库卡业务的60%面向欧洲市场，今年一般的的生意同欧洲以外的地区成交。劳伊斯谈到成功的诀窍："市场在哪里增长，我们就到哪里去，比如去亚洲和美洲。"</p>
-<p>
-他还说，目前欧洲机器人每小时成本为平均5欧元，一个工人每小时的平均工资成本至少45欧元，而一个中国专业工人的小时工资成本也10欧元。他总结说，只有合理配置人工与机器人的工作量，才能在世界上继续保持行业的竞争能力。</p>
-<p>
-劳伊斯告诉人们担心机器人取代人是杞人忧天。"这是机器人永远做不到的。""机器人只能重复标准性动作，只能在标准状态下做出自主决定。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
