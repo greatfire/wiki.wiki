@@ -17,11 +17,17 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_2016_gaokao_zuowen" target="bbc-mirror">2016中国高考各省作文题引网友热议</a>
+</h2>
+<p>中国各省2016高考作文题目公布，引发众网友吐槽。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hurun_charity_list" target="bbc-mirror">2016胡润慈善榜出炉 “园林皇后”进前十</a>
 </h2>
 <p>腾讯的两名创始人马化腾和陈一丹在慈善榜上列前两位，前十名中首次有女慈善家。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160607_press_review_foreign_business" target="bbc-mirror">英媒：中国敌视外国企业遭遇警告</a>
 </h2>
@@ -33,7 +39,7 @@
 </h2>
 <p>田野冈贵之在周一（6月6日）接受东京放送系统电视台（TBS）访问时转述与儿子的对话。他对儿子说：“爸爸让你吃苦了，对不起。” 田野冈大和回应：“你是个好爸爸，我原谅你。”</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160607_fooc_french_love_demonstrate" target="bbc-mirror">记者来鸿：“我们法国人就是爱示威”</a>
 </h2>
@@ -57,7 +63,7 @@
 </h2>
 <p>940万名考生在周二（6月7日）参加为期两天的高考（即大学入学考试）。BBC中文网带您看中国考生、家长、各行各业人士如何应对这场堪称“决定人生”的考试。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_israel_jesus_tomb_restoration" target="bbc-mirror">耶路撒冷耶稣坟墓修复工程开始</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_pig_organ_transplant" target="bbc-mirror">在猪身上培植用于人体移植的器官</a>
 </h2>
 <p>美国科学家正试图在猪身上培养出可以用于人体移植的器官。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_zuckerberg_hack" target="bbc-mirror">脸书创始人扎克伯格社交帐号遭黑客攻击</a>
-</h2>
-<p>尽管脸书（Facebook）创始人马克·扎克伯格可能是世界上最大社交网站的负责人，但他并未对黑客免疫。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
