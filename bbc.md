@@ -45,7 +45,7 @@
 </h2>
 <p>朝鲜官方媒体说，由于现有核武器有助于提高处理对外关系的战略杠杆，朝鲜承诺发展更多核武器。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_euro2016_security" target="bbc-mirror">欧洲杯在即 英国外交部呼吁球迷警惕</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>希拉里·克林顿成为美国民主党总统候选人，许多女选民似乎没有欣喜若狂，包括她的铁杆粉丝。这是为什么？</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_2016_gaokao_zuowen" target="bbc-mirror">2016中国高考各省作文题引网友热议</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>腾讯的两名创始人马化腾和陈一丹在慈善榜上列前两位，前十名中首次有女慈善家。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160607_press_review_foreign_business" target="bbc-mirror">英媒：中国敌视外国企业遭遇警告</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>田野冈贵之在周一（6月6日）接受东京放送系统电视台（TBS）访问时转述与儿子的对话。他对儿子说：“爸爸让你吃苦了，对不起。” 田野冈大和回应：“你是个好爸爸，我原谅你。”</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160607_fooc_french_love_demonstrate" target="bbc-mirror">记者来鸿：“我们法国人就是爱示威”</a>
 </h2>
