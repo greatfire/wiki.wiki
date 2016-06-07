@@ -21,7 +21,7 @@
 </h2>
 <p>940万名考生在周二（6月7日）参加为期两天的高考（即大学入学考试）。BBC中文网带您看中国考生、家长、各行各业人士如何应对这场堪称“决定人生”的考试。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_israel_jesus_tomb_restoration" target="bbc-mirror">耶路撒冷耶稣坟墓修复工程开始</a>
 </h2>
