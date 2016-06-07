@@ -18,7 +18,7 @@
 </h2>
 <p>SPAM #曾舜晞择天记#曾舜晞就是这么给力的啊！！！ 穿钉鞋踩屋瓦</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3983724858599186" target="freeweibo-mirror">SPAM #是尚先生#那首爱人同志，我觉得给你应该才是更加的…</a>
 </h2>
