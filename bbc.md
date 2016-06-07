@@ -99,7 +99,7 @@
 </h2>
 <p>中国各省2016高考作文题目公布，引发众网友吐槽。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hurun_charity_list" target="bbc-mirror">2016胡润慈善榜出炉 “园林皇后”进前十</a>
 </h2>
