@@ -45,7 +45,7 @@
 </h2>
 <p>世界知名大提琴家马友友希望通过音乐能够给人们带来和平，并视此为自己的使命。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_gaokao_1977_memory" target="bbc-mirror">回顾：1977年恢复全国高考 入学资格变迁</a>
 </h2>
@@ -117,7 +117,7 @@
 </h2>
 <p>《金融时报》周二（6月7日）继续关注在北京举行的中美高层对话，其间美国财政部长称，外国跨国公司在中国感觉日益不受欢迎。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_japan_boy_forgiveness" target="bbc-mirror">日本北海道失踪获救男童出院 并“原谅”父亲</a>
 </h2>
