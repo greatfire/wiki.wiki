@@ -39,7 +39,7 @@
 </h2>
 <p>英国欧盟公投最后一天接受选民登记，一位华人侨领呼吁合资格英籍香港人踊跃登记，左右大局。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统提名”</a>
 </h2>
