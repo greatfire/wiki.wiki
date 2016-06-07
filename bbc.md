@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hongkong_joshua_wong" target="bbc-mirror">黄之锋等四人焚烧白皮书 阻差办公罪不成立</a>
+</h2>
+<p>前“学民思潮”召集人黄之锋、学联前秘书长罗冠聪、立法会议员陈伟业及社民连副主席黄浩铭2014年6月11日前往中联办门前示威期间焚烧《一国两制白皮书》，被控妨碍公职人员执行职务罪，周二宣判四人控罪全部不成立。</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
 </h2>
 <p>940万名考生在周二（6月7日）参加为期两天的高考（即大学入学考试）。BBC中文网带您看中国考生、家长、各行各业人士如何应对这场堪称“决定人生”的考试。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_gaokao_hawking_wishes" target="bbc-mirror">高考在即 霍金祝福中国考生感动网友</a>
 </h2>
 <p>2016高考将于周二（6月7日）开始展开，霍金微博祝愿中国考生“金榜题名”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
-</h2>
-<p>世界各地的穆斯林周一开始了斋月，新疆维吾尔自治区的一些政府网站发出指示要求党员、干部、公务员等不要参加封斋活动。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
