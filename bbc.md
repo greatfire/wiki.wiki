@@ -21,7 +21,7 @@
 </h2>
 <p>一群专家在耶路撒冷开始修复耶稣坟墓，这是两世纪内首次进行的修复工程。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_eu_china_business_survey" target="bbc-mirror">中国欧盟商会：近半受访成员无扩展在华业务打算</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>来自中英两国逾500位政要和商界领袖周一(6月6日)在伦敦市中心举行“中英企业家峰会”，围绕投资和创新主线，探讨全球产业整合和新的经济形势下的挑战与机遇 。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
 </h2>

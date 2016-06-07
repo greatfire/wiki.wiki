@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/heng-on-trumps-relationship-with-north-korea/" target="nyt-mirror">金正恩向特朗普示好？（漫画）</a>
+</h2>
+<p>一家朝鲜宣传网站夸赞唐纳德·特朗普，称他是美国总统的合适人选。此前特朗普曾表示，自己愿与金正恩直接会谈，解决朝核问题。                                                一家朝鲜宣传网站夸赞唐纳德·特朗普，称他是美国总统的合适人选。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/beijing-wedding-attire/" target="nyt-mirror">在北京登记结婚，最好别穿背心拖鞋</a>
 </h2>
 <p>即将执行的新规定要求北京的婚姻登记处增强仪式感，其中包括要求工作人员提醒新婚夫妇注意着装。中国人登记结婚时穿着十分随意，有人认为不够严肃。                Rolex Dela Pena/European Pressphoto Agency                情人节当天，一对新人在北京的一个婚姻登记处亲吻。                北京这地方，可以相当地不正式。有人穿着睡衣在街上走，到天气热了，还有男士会把上衣掀起，露出肚子。就连习近平主席也打扮得相当随意，常常穿着标志性的防风夹克。不过当局认为，在中国首都的一个地方，人们的穿着实在是太随意了。这个地方就是婚姻登...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政策挑战美国工作狂文化</a>
 </h2>
 <p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/in-istanbuls-taxis-buckling-up-is-an-insult/" target="nyt-mirror">在土耳其系安全带，你可能激怒的士司机</a>
-</h2>
-<p>土耳其的出租车司机爱超速，爱闯红灯，而且不系安全带，看到乘客系安全带还会生气。他们认为系安全带是不信任他们的表现，要不你就是外国人。                    Leif Parsons                                        在伊斯坦布尔的出租车上，要找到一条没坏掉的安全带比较困难。当我找到时，在系上它之前也会考虑再三。为什么呢？因为此举似乎会激怒司机——有时导致我不得不捍卫自己的土耳其人身份。近日，我乘坐的一辆出租车超过道路限速两倍有余，开始以上百公里的时速狂奔。到了这时候，与司机之间是否气氛尴尬几乎不在我担心的事情之列。当司机听到安全带扣上...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
