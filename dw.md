@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J1j5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔警车遭袭</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊斯坦布尔市区中心一公交车站附近发生严重爆炸。土耳其国家电视台TRT报道，爆炸是由遥控炸弹所引发的，事发时，一辆搭载着警察的班车正驶过。</p>
+<p>
+路透社报道，伊斯坦布尔省长瓦西皮·沙欣（Vasip Sahin）称，爆炸至少造成11人死亡，其中包括7名警员，另有逾30人受伤。土耳其阿纳多卢通讯社（Anadolu）报道，7辆救护车赶赴现场。电视画面可以看到，多家店面玻璃因爆炸的巨大冲击力击碎。</p>
+<p>
+事情发生地点靠近Vezeciler地铁站，人们可以从这里步行到一些主要古迹景点，比如苏莱曼尼耶清真寺（Suleymaniye Mosque，也称苏莱曼清真寺）。伊斯坦布尔大学也在附近。</p>
+<p>
+有通讯社报道，遭禁的库尔德工人党（PKK）声称对事件负责。PKK此前时有攻击土耳其警方的行为。</p>
+<p>
+Zu dem Attentat bekannte sich die verbotene Arbeiterpartei Kurdistans (PKK).</p>
+<p>
+土耳其在该国东南部的几个城镇、库尔德人居多的地区加大了对PKK的打击力度，后者因此还击，也扩大了在城市地区对安全力量的攻击。</p>
+<p>
+自去年土耳其政府和PKK谈判失败，已有数百人在双方的冲突中丧生。</p>
+<p>
+今年三月，伊斯坦布尔市一条繁华商业街发生爆炸，造成至少5人死亡，36人受伤。今年1月12日，伊斯坦布尔的著名旅游景点苏丹艾哈迈德广场发生自杀式炸弹袭击，造成10人死亡，其中9人为德国游客。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1x8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“709”妻子与官员太太</a>
 </h2>
 <p>
@@ -904,74 +930,6 @@ rechts
 最新民意测验结果显示，70%的德国公民认为，高克应连任一届。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J15U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师法院遭“撕裤”　千名同行联名抗议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）吴良述律师6月3日到广西南宁青秀区法院立案未获成功，在信访室法警怀疑吴用手机录音而与之发生冲突，吴遭殴打。后来检查证明吴并没有录音。当时其他在场的目击者拍摄的照片显示，吴良述的裤子被扯坏，胸口上留下被打的红色痕记。手机也被摔坏。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%8E%8B%E5%AE%87%E8%8E%B7%E9%A2%81%E5%9B%BD%E9%99%85%E4%BA%BA%E6%9D%83%E5%A5%96/a-19307251" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师王宇获颁国际人权奖　</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国知名维权女律师王宇获颁特拉里奥国际人权奖，而去年"709"大抓捕事件中被拘留的王宇仍在拘禁中。 (04.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%91%9B%E6%B0%B8%E5%96%9C%E5%9B%A0%E8%AF%84%E8%AE%BA%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A2%AB%E7%9F%AD%E6%8B%98/a-19191812" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师葛永喜因评论“巴拿马文件”被短拘</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据推特等网络社交媒体的消息，中国维权律师葛永喜本周五曾一度被中国警方带走，据称原因是他在社交媒体上对涉及“巴拿马文件”的中国领导人发表的讽刺性评论。最新消息显示，葛永喜目前已获释放。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%A6%E5%BF%97%E5%BC%BA%E5%BE%8B%E5%B8%88%E6%89%A7%E7%85%A7%E5%90%8A%E9%94%80-%E7%BE%8E%E5%86%8D%E6%89%B9%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9D%83%E7%8A%B6%E5%86%B5/a-19185997" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">浦志强律师执照吊销 美再批中国人权状况</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国务院发表中国人权状况报告翌日，中国当局正式吊销著名维权律师浦志强律师执照，在人权问题上再显北京"我行我素"姿态。
-(14.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-据《财新网》引述的吴良述的回忆，"殴打过程持续两分钟。其间，他抓住手机不放，并大喊救命，'法警马上关上了信访接待室的门，还勒住我的脖子、抓我的头发，用双手捂住我嘴巴，随后，法警将手机抢过去了，并不慎把手机屏幕摔碎了'。"</p>
-<p>
-事情发生后，吴良述打电话给广西律师协会维权委员会，律协的代表在两小时后赶到了现场。</p>
-<p>
-吴良述告诉财新记者，"在等待过程中，法警就从楼上给我拿了一条裤子，让我换上，说我们扯烂了你的裤子，表示歉意。"</p>
-<p>
-当天下午，青秀法院院长林中材接受财新记者采访时表示"具体的事情已向吴良述说明，目前事情还在调查处理中，有结果后会向社会公布"。</p>
-<p>
-<strong>依法治国，岂非笑谈</strong></p>
-<p>
-不过，法院公布调查结果前，数十名律协已于第一时间行动起来，以个人名义发表了联署声明，"表达我们对吴律师之关切，表达我们对广西南宁青秀区法院相关法官、法警之谴责"。</p>
-<p>
-声明要求法院公布事发时的当时、当场录相，"我们不希望法院的监控设备如往常某些事件中一样，也刚好出现故障。"</p>
-<p>
-声明敦促有关法警自行投案并接受处罚，指出"法警没有任何对吴律师进行人身搜查的法律依据及司法手续"。</p>
-<p>
-声明最后指出，没有任何法律禁止在法院立案及信访接待场所录音录像。"法律只规定在庭审中不得私自录音录像。…… 况且，各方现已查清，吴律师根本没有录音录像。事实证明，法警强行暴力搜查吴律师身体，纯因法院工作人员自己疑神疑鬼而引起。"</p>
-<p>
-声明在结语提出这样的疑问，"职业律师在法院办案尚且被如此野蛮、残暴之对待，普通民众该当如何？该院如此做派，所谓司法为民，依法治国，岂非笑谈？"</p>
-<p>
-截至发稿，联署这封声明的律师已达1100名，他们来自全中国各地。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
