@@ -21,13 +21,19 @@
 </h2>
 <p>一群专家在耶路撒冷开始修复耶稣坟墓，这是两世纪内首次进行的修复工程。</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_eu_china_business_survey" target="bbc-mirror">中国欧盟商会：近半受访成员无扩展在华业务打算</a>
 </h2>
 <p>中国欧盟商会警告说，外国公司在中国正面临“越来越敌视的”营商环境。近一半受访商会成员表示，目前没有计划在中国扩展业务。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160607_eu_referendum_hongkong" target="bbc-mirror">欧盟公投：选民登记大限　华人侨领呼吁英籍港人投票</a>
+</h2>
+<p>英国欧盟公投最后一天接受选民登记，一位华人侨领呼吁合资格英籍香港人踊跃登记，左右大局。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统提名”</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>来自中英两国逾500位政要和商界领袖周一(6月6日)在伦敦市中心举行“中英企业家峰会”，围绕投资和创新主线，探讨全球产业整合和新的经济形势下的挑战与机遇 。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_australia_foam_man" target="bbc-mirror">视频：澳大利亚昆士兰的“泡沫人”</a>
 </h2>
 <p>澳大利亚飓风风暴导致东部昆士兰黄金海岸产生大量的泡沫。通常当这种像棉花糖一样的泡沫形成时，当地居民因为担心海蛇不会涉足其中。但一名男子却置身于海洋泡沫中，成为“泡沫人”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_taiwan_china_southsea" target="bbc-mirror">台湾国防部长：南海紧张是中国主动挑衅</a>
-</h2>
-<p>冯世宽表示，中国在南海已经可以起降轰炸机，已经不是“基础防务”，他形容中国的说法是“掩耳盗铃”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
