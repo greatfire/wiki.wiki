@@ -81,13 +81,13 @@
 </h2>
 <p>中国海军上将重申不会承认对中国对南海主权要求的联合国仲裁，与此同时美国美国太平洋司令部司令表示美军已作好了海空对抗中国的准备。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ana_taiwan_china_university" target="bbc-mirror">分析：台湾的大学需要靠陆生才能存活？</a>
 </h2>
 <p>最近在台湾陆续有消息说，中国前往台湾就读、交流的大学生人数将大幅减少，在台湾引起了相当大的议论。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160606_frechman_euro_2016_attack" target="bbc-mirror">乌克兰安全局：一名法国人计划攻击欧洲杯</a>
 </h2>
