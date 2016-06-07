@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_turkey_bomb_police_bus" target="bbc-mirror">伊斯坦布尔警车爆炸已致11人死亡</a>
+</h2>
+<p>截至发稿，尚无组织宣称对此次爆炸事件负责，但从近期的几次袭警事件来看，库尔德武装组织扮演了重要角色。</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_taiwan_story_university_exam" target="bbc-mirror">台湾的“终身大考”：那些年我们的大学联考</a>
 </h2>
 <p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_hilary_clinton_fivethings" target="bbc-mirror">希拉里·克林顿：鲜为人知的五件事</a>
+</h2>
+<p>希拉里曾经有过多种身份，既当选过参议员也出任过国务卿，但是你知道她还曾获得格莱美奖吗？</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -39,7 +51,7 @@
 </h2>
 <p>中国各省2016高考作文题目公布，引发众网友吐槽。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hurun_charity_list" target="bbc-mirror">2016胡润慈善榜出炉 “园林皇后”进前十</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
 </h2>
 <p>针对中国国营锦江国际（集团）有限公司有意并购法国雅高酒店集团AccorHotels，法国总统奥朗德发出警告。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_world_chess_legend_dies" target="bbc-mirror">国际象棋大师科尔奇诺伊瑞士逝世</a>
-</h2>
-<p>1976年从当时前苏联叛逃到西方的著名国际象棋大师科尔奇诺伊在瑞士逝世，享年85岁。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_power_women" target="bbc-mirror">“世界最具影响力女性”中国人数创新高</a>
-</h2>
-<p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
