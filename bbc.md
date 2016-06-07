@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_us_fbi_banks" target="bbc-mirror">联邦调查局警告美银行防范黑客网银偷窃</a>
+</h2>
+<p>在孟加拉国央行的网络被黑客攻击偷钱后，美国联邦调查局警告美国的银行防范这类网络威胁。</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_us_rqfii" target="bbc-mirror">中国向美国进一步开放投资股票债券市场</a>
 </h2>
 <p>中国首次向美国提供2500亿元人民币（约385亿美元）合格境外机构投资者（RQFII）额度，用于购买中国股票和债券等金融资产。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>希拉里曾经有过多种身份，既当选过参议员也出任过国务卿，但是你知道她还曾获得格莱美奖吗？</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_dalian_toxic_playground" target="bbc-mirror">大连一学校学生流鼻血被疑塑胶跑道有毒</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_china_xinjiang_passport" target="bbc-mirror">新疆伊犁对中国护照申请者采集DNA血样</a>
 </h2>
 <p>新疆伊犁警方出入境部门要求申请中国护照与港澳通行证等的居民须采集DNA血液样本，否则不予受理。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
-</h2>
-<p>940万名考生在周二（6月7日）参加为期两天的高考（即大学入学考试）。BBC中文网带您看中国考生、家长、各行各业人士如何应对这场堪称“决定人生”的考试。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
