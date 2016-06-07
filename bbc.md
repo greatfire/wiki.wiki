@@ -21,7 +21,7 @@
 </h2>
 <p>面对中国市场，调整动作的何止是兰蔻。 英国女王私下抱怨中国客人“粗鲁”，国宴上与习近平碰杯笑眯眯的。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_turkey_bomb_police_bus" target="bbc-mirror">伊斯坦布尔警车爆炸已致11人死亡</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>中国欧盟商会警告说，外国公司在中国正面临“越来越敌视的”营商环境。近一半受访商会成员表示，目前没有计划在中国扩展业务。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160607_eu_referendum_hongkong" target="bbc-mirror">欧盟公投：选民登记大限　华人侨领呼吁英籍港人投票</a>
 </h2>
