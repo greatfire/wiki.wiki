@@ -187,7 +187,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1QP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国人策划欧洲杯期间袭击清真寺等被捕</a>
 </h2>
@@ -824,7 +824,7 @@ rechts
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J0oI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问蒙古 喊话中国</a>
 </h2>
