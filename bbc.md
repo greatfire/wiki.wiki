@@ -21,7 +21,7 @@
 </h2>
 <p>据美联社对美国民主党总统候选人提名的代表人票的统计显示，希拉里·克林顿“夺得民主党总统提名”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_uk_forum" target="bbc-mirror">中英企业家峰会探索全球产业整合</a>
 </h2>
