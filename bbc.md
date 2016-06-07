@@ -21,7 +21,7 @@
 </h2>
 <p>截至发稿，尚无组织宣称对此次爆炸事件负责，但从近期的几次袭警事件来看，库尔德武装组织扮演了重要角色。</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_taiwan_story_university_exam" target="bbc-mirror">台湾的“终身大考”：那些年我们的大学联考</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>《金融时报》周二（6月7日）继续关注在北京举行的中美高层对话，其间美国财政部长称，外国跨国公司在中国感觉日益不受欢迎。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_japan_boy_forgiveness" target="bbc-mirror">日本北海道失踪获救男童出院 并“原谅”父亲</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>新疆伊犁警方出入境部门要求申请中国护照与港澳通行证等的居民须采集DNA血液样本，否则不予受理。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
 </h2>
@@ -111,7 +111,7 @@
 </h2>
 <p>英国欧盟公投最后一天接受选民登记，一位华人侨领呼吁合资格英籍香港人踊跃登记，左右大局。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统提名”</a>
 </h2>
