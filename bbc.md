@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_taiwan_story_university_exam" target="bbc-mirror">台湾的“终身大考”：那些年我们的大学联考</a>
+</h2>
+<p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_dalian_toxic_playground" target="bbc-mirror">大连一学校学生流鼻血被疑塑胶跑道有毒</a>
 </h2>
 <p>继中国常州学校污染事件以及北京毒操场事件之后，大连的一所小学也曝出多名学生流鼻血的情况，该学校的新跑道被疑有毒，不过官方称检测合格。</p>
@@ -57,7 +63,7 @@
 </h2>
 <p>劳动法改革在巴黎街头掀起一波接一波的抗议潮。一些评论人士称，法国是欧洲20世纪风格社会主义的最后一座堡垒。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hongkong_joshua_wong" target="bbc-mirror">黄之锋等四人焚烧白皮书 阻差办公罪不成立</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_power_women" target="bbc-mirror">“世界最具影响力女性”中国人数创新高</a>
 </h2>
 <p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_uk_pound_falls" target="bbc-mirror">脱欧呼声渐长 英镑应声下跌</a>
-</h2>
-<p>在两个独立民调结果均显示英国民众更加支持脱离欧盟后，英镑随即下跌。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
