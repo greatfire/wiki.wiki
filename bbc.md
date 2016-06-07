@@ -45,7 +45,7 @@
 </h2>
 <p>包括中国第一夫人彭丽媛在内的多名中国女性跻身《福布斯》杂志“世界最具影响力女性”名单，成为史上出现人数最多的一回。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_uk_pound_falls" target="bbc-mirror">脱欧呼声渐长 英镑应声下跌</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>美国驻日本大使卡罗琳·肯尼迪为美军士兵酒醉驾车导致造成两名日本居民受伤表示“由衷地道歉”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_pig_organ_transplant" target="bbc-mirror">在猪身上培植用于人体移植的器官</a>
 </h2>
