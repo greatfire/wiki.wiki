@@ -44,7 +44,13 @@
 </h2>
 <p>何晓清在哈佛开始的“天安门运动历史与记忆”课是海外六四研究的一个中心，这门课让许多来自中国大陆的学生第一次了解六四，同时也引起一些民族主义者的质疑与攻击。                Agence France-Presse                1989年4月在天安门广场，学生抗议者面对军警，哀悼前共产党领导人中的自由派胡耀邦的去世。                                    Courtesy of Rowena Xiaoqing He                    2014年秋季，1989年时被坦克碾断双腿的方政与韦尔斯利学院的学生在一起，左三...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160607/if-mark-zuckerberg-can-be-a-hacking-victim-so-can-you/" target="nyt-mirror">扎克伯格的账户都会被黑，你要怎么办</a>
+</h2>
+<p>一个黑客团伙自称攻破了扎克伯格的领英、Twitter、Pinterest账号，并在他的Twitter上发表了推文。据称扎克伯格把多个密码设置为“dadada”。                Robert Galbraith/Reuters                扎克伯格的Pinterest、领英、Twitter和Instagram账号被短暂入侵。                你可以从马克·扎克伯格(Mark Zuckerberg)社交媒体密码被盗、数据泄露的事件中汲取好几条教训，但最重要的一条是：不要在多个网站上使用相同的密码。使用不同密码可能既烦人，又费时间，但是只要遵循这个简单...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，奥巴马计划为希拉里助选</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160605/dengxiaoping-fandeng-huaguofeng-jihui/" target="nyt-mirror">中国举行反邓集会，各派势力此消彼长</a>
 </h2>
 <p>中国各地出现反邓集会，支持政治局撤销邓小平党政军一切职务、提拔华国锋为总理及中共第一副主席的决定。温和派李先念和吴德意外露面。另有几座城市对外国人临时关闭。                    CFP                    邓小平                                                            1976年4月10发布在《纽约时报》上的本文原文。其中照片是由新华社发布的，据称是为了展示人们在集会上对华国锋的任命和邓小平的倒台表示支持。                     编者按：文革爆发50周年这个特殊的时点，让许多的注...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160605/muhammad-ali-dies/" target="nyt-mirror">传奇阿里：狂暴雷霆与雷霆之后的那道彩虹</a>
-</h2>
-<p>一代拳王穆罕默德·阿里是集毁誉于一身的传奇巨星。他的才华、激情与多面人格，让他成为一个时代的代表人物。阿里于当地时间的周五辞世，享年74岁。                John Rooney/Associated Press                                                    Kevin Lamarque/Reuters                    2005年，乔治·W·布什总统在白宫仪式上向阿里授予自由勋章，称他是史上最伟大的拳击手。                                        Associat...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
