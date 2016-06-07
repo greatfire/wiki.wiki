@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
+</h2>
+<p>940万名考生在周二（6月7日）参加为期两天的高考（即大学入学考试）。BBC中文网带您看中国考生、家长、各行各业人士如何应对这场堪称“决定人生”的考试。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_israel_jesus_tomb_restoration" target="bbc-mirror">耶路撒冷耶稣坟墓修复工程开始</a>
 </h2>
 <p>一群专家在耶路撒冷开始修复耶稣坟墓，这是两世纪内首次进行的修复工程。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ramadan_china_muslim" target="bbc-mirror">世界穆斯林进入斋月 中国提高了警惕</a>
 </h2>
 <p>世界各地的穆斯林周一开始了斋月，新疆维吾尔自治区的一些政府网站发出指示要求党员、干部、公务员等不要参加封斋活动。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160606_vid_australia_foam_man" target="bbc-mirror">视频：澳大利亚昆士兰的“泡沫人”</a>
-</h2>
-<p>澳大利亚飓风风暴导致东部昆士兰黄金海岸产生大量的泡沫。通常当这种像棉花糖一样的泡沫形成时，当地居民因为担心海蛇不会涉足其中。但一名男子却置身于海洋泡沫中，成为“泡沫人”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
