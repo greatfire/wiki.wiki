@@ -81,6 +81,127 @@ Zu dem Attentat bekannte sich die verbotene Arbeiterpartei Kurdistans (PKK).</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1J1zu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足球队的秘密武器</a>
+</h2>
+<p>
+
+
+<div class="col3">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserL video" data-media-id="19312220">
+<div class="mediaItem" data-media-id="19312220">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2016/bchi160607_001_fussball_01v_sd.mp4"><input type="hidden" name="file_duration" value="308"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="德国足球队的秘密武器"><input type="hidden" name="media_id" value="19312220"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160607_001_fussball_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">05:08</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>德国足球队的秘密武器</h2>
+<p>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1J1zQ%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8+http%3A%2F%2Fdw.com%2Fp%2F1J1zQ%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Weibo-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Renren-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Digg-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1J1zQ</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>德国足球队的秘密武器</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1x8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“709”妻子与官员太太</a>
 </h2>
 <p>
@@ -260,7 +381,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1rd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：美国不接受新型大国关系，对立将持续</a>
 </h2>
@@ -881,58 +1002,6 @@ rechts
 此人家住法国默兹省（Meuse)一个名叫Nant-le-Petit的村庄。法国警察圈传来的消息称，在对其住所的搜查中，警方只收缴了一件印有某右翼团伙徽章的T恤衫。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1HU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">苏宁收购"国米" 为习近平圆梦？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）6月6日，苏宁在南京召开的"苏宁并购国际米兰"新闻通报会上，同该俱乐部主席托希尔（ Erick Thohir）共同确认了此次收购行动。</p>
-<p>
-苏宁收购的对象是2010年赢得包括欧冠在内的"三冠王"意大利国际米兰足球俱乐部。苏宁以70%的股份获得了对该俱乐部的控制权。从收购俱乐部延伸至线上直播--是中国扩展其体育版图的计划之一，收购国外足球俱乐部是其雄伟计划的最新一步。而中国国家主席习近平是足球运动热切的爱好者和支持者。</p>
-<p>
-一位知情人士向路透社透露，较早前，苏宁已同意收购意大利国际米兰足球俱乐部68.55%的股份。</p>
-<p>
-知情人士还表示，前国际米兰主席莫拉蒂（Massimo Moratti）将出售其全部持股，即接近30%股份，而当前持有多数股权的大股东托希尔（Erick Thohir），将把持股比例降到31%。</p>
-<p>
-国际米兰在一份声明中称，俱乐部主席将由现任主席托希尔继续担任，而莫拉蒂将退出俱乐部。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19309496/19132082" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19132082_401,00.jpg" alt="China Wanda Group - Vorstandsvorsitzender Wang Jianlin" title="王健林收购马德里竞技。王健林：我们是在他们最困难的时候伸出了援手"></a>
-<p>王健林收购马德里竞技。王健林："我们是在他们最困难的时候伸出了援手"</p>
-</div> <p>
-<b>足球俱乐部收购热</b></p>
-<p>
-亿万富翁、苏宁集团董事长张近东对国米的收购并非中国企业收购欧洲足球俱乐部的首例。以下五支球队，都有挥不去的中国企业身影：</p>
-<p>
-1.马德里竞技（西班牙）</p>
-<p>
-去年，亚洲首富王健林的万达集团以4500万欧元的价格收购了马德里竞技俱乐部20％的股份。</p>
-<p>
-2.曼城（英国）</p>
-<p>
-去年12月，中国国家主席习近平参观完英超曼城足球俱乐部后，中国华人文化产业基金联手中信资本以4亿美元收购了曼城俱乐部母公司城市足球集团13%的股份。华人文化董事长黎瑞刚表示，此举的主要目的之一是收集经验和专业知识，使国内体育产业受益其中。</p>
-<p>
-3.阿斯顿维拉（英国）</p>
-<p>
-上月，阿斯顿维拉同意出售俱乐部给中国睿康集团。该集团董事长夏建统以8700万美元的价格100%收购该俱乐部。这笔交易已获得英超和联赛委员会的批准。</p>
-<p>
-4.西班牙人（西班牙）</p>
-<p>
-今年1月初，中国企业星辉互动娱乐（Rastar Group）斥资5000万欧元收购西甲球队"西班牙人"54%的股份。"西班牙人"拥有115年悠久历史，是西班牙第二大城市巴塞罗那的两支西班牙甲级足球联赛俱乐部之一。</p>
-<p>
-5.布拉格斯拉维亚(捷克)</p>
-<p>
-去年9月，中国上海企业中国华信能源有限公司（CEFC），已成功收购捷克老牌足球俱乐部布拉格斯拉维亚60%的股份。有报告称，布拉格斯拉维亚深陷财政困境，收购将令俱乐部获得"经济稳定快速增长和可持续发展。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
