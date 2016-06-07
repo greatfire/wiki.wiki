@@ -122,7 +122,7 @@
 </h2>
 <p>上海国际电影节将于6月11日开幕。《寒战2》为开幕影片。角逐最高奖的有三部中国导演的作品：《德兰》、《皮绳上的魂》、《追凶者也》。前两部的故事与西藏有关。北京——今年的上海国际电影节，共有14部影片入围主竞赛单元，角逐金爵奖。这些片子题材多种多样，有的描述了西藏的生活，有的讲的是与毒品有关的爱情故事。入围名单于上周四宣布，其中包括由沃纳·赫尔佐格(Werner Herzog)执导，维罗尼卡·费瑞尔(Veronica Ferres)、迈克尔·珊农(Michael Shannon)和盖尔·加西亚·贝纳尔(Gael García Bernal)主演的《盐与火》(Salt and Fire)，讲的是南...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160606/huawei-draws-attention-of-us-regulators/" target="nyt-mirror">和美国的敌人做生意，华为惹上麻烦</a>
 </h2>
