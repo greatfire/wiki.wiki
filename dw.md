@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1j5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔警车遭袭</a>
 </h2>
@@ -79,7 +79,7 @@ Zu dem Attentat bekannte sich die verbotene Arbeiterpartei Kurdistans (PKK).</p>
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1x8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“709”妻子与官员太太</a>
 </h2>
@@ -332,7 +332,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1p0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兰寇叫停何韵诗　《环时》评论称道</a>
 </h2>
