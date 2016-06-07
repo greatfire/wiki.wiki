@@ -41,7 +41,7 @@ Zu dem Attentat bekannte sich die verbotene Arbeiterpartei Kurdistans (PKK).</p>
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1x8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：“709”妻子与官员太太</a>
 </h2>
@@ -646,7 +646,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1aw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最具权力女性：默克尔仍第一  中国人创纪录</a>
 </h2>
