@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还���谢我们呢</a>
+</h2>
+<p>中国财政部长楼继伟回应美财长卢的抱怨，称2008年金融危机期间，全球为中国的投资热潮叫好，这正是中国产能过剩的源头之一。他还表示，中国政府也在正视这个问题。                Andy Wong/Associated Press                左起：美国财长雅各布·卢、美国国务卿约翰·克里、中国国家主席习近平周一在北京。中国财长表示，其他国家也对产能过剩问题负有责任。                北京——美国财长在周一抱怨中国工厂过剩，生产的大量钢铁、铝和其他产品淹没了外国市场和生产商。对此，中国财政部长进行了反击。 中国财长楼继伟表示，外国官员应该克制自己对工业...</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还感谢我们呢</a>
 </h2>
 <p>中国财政部长楼继伟回应美财长卢的抱怨，称2008年金融危机期间，全球为中国的投资热潮叫好，这正是中国产能过剩的源头之一。他还表示，中国政府也在正视这个问题。                Andy Wong/Associated Press                左起：美国财长雅各布·卢、美国国务卿约翰·克里、中国国家主席习近平周一在北京。中国财长表示，其他国家也对产能过剩问题负有责任。                北京——美国财长在周一抱怨中国工厂过剩，生产的大量钢铁、铝和其他产品淹没了外国市场和生产商。对此，中国财政部长进行了反击。 中国财长楼继伟表示，外国官员应该克制自己对工业...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160606/japan-boy-yamato-tanooka-found/" target="nyt-mirror">日本“熊孩子”喝溪水熬过六天获救</a>
 </h2>
 <p>一名七岁日本男童因向汽车扔掷石子被父母留在北海道的山林中。约200名人参与了搜救。近一周后，男童在木屋中被发现，精疲力竭。父母的教育方法在日本国内招致广泛批评。                    Jiji Press, via Agence France-Presse — Getty Images                    田野冈大和，拍摄时间不明。                    东京——日本当局宣布，失踪了近一周的一名7岁男童于周五被人发现，身体没有受伤。他的失踪是因为父母将他留在山路旁，以示惩戒。男童名为田野冈大和(Yamato Tanooka)，上上周六被留在日本...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160606/werner-herzog-premiere-shanghai-film-festival/" target="nyt-mirror">两部与西藏有关的影片角逐上海国际电影节</a>
-</h2>
-<p>上海国际电影节将于6月11日开幕。《寒战2》为开幕影片。角逐最高奖的有三部中国导演的作品：《德兰》、《皮绳上的魂》、《追凶者也》。前两部的故事与西藏有关。北京——今年的上海国际电影节，共有14部影片入围主竞赛单元，角逐金爵奖。这些片子题材多种多样，有的描述了西藏的生活，有的讲的是与毒品有关的爱情故事。入围名单于上周四宣布，其中包括由沃纳·赫尔佐格(Werner Herzog)执导，维罗尼卡·费瑞尔(Veronica Ferres)、迈克尔·珊农(Michael Shannon)和盖尔·加西亚·贝纳尔(Gael García Bernal)主演的《盐与火》(Salt and Fire)，讲的是南...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
