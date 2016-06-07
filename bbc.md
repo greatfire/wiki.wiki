@@ -17,11 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160607_fooc_french_love_demonstrate" target="bbc-mirror">记者来鸿：“我们法国人就是爱示威”</a>
+</h2>
+<p>劳动法改革在巴黎街头掀起一波接一波的抗议潮。一些评论人士称，法国是欧洲20世纪风格社会主义的最后一座堡垒。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hongkong_joshua_wong" target="bbc-mirror">黄之锋等四人焚烧白皮书 阻差办公罪不成立</a>
 </h2>
 <p>前“学民思潮”召集人黄之锋、学联前秘书长罗冠聪、立法会议员陈伟业及社民连副主席黄浩铭2014年6月11日前往中联办门前示威期间焚烧《一国两制白皮书》，被控妨碍公职人员执行职务罪，周二宣判四人控罪全部不成立。</p>
 <p>
 	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_china_xinjiang_passport" target="bbc-mirror">新疆伊犁对中国护照申请者采集DNA血样</a>
+</h2>
+<p>新疆伊犁警方出入境部门要求申请中国护照与港澳通行证等的居民须采集DNA血液样本，否则不予受理。</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
 </h2>
@@ -63,7 +75,7 @@
 </h2>
 <p>来自中英两国逾500位政要和商界领袖周一(6月6日)在伦敦市中心举行“中英企业家峰会”，围绕投资和创新主线，探讨全球产业整合和新的经济形势下的挑战与机遇 。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ana_taiwan_china_university" target="bbc-mirror">分析：台湾的大学需要靠陆生才能存活？</a>
 </h2>
 <p>最近在台湾陆续有消息说，中国前往台湾就读、交流的大学生人数将大幅减少，在台湾引起了相当大的议论。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/sports/2016/06/160606_frechman_euro_2016_attack" target="bbc-mirror">乌克兰安全局：一名法国人计划攻击欧洲杯</a>
-</h2>
-<p>乌克兰安全局表示，该机构上个月逮捕的一名法国人计划在2016欧洲杯足球赛期间发动攻击。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_gaokao_hawking_wishes" target="bbc-mirror">高考在即 霍金祝福中国考生感动网友</a>
-</h2>
-<p>2016高考将于周二（6月7日）开始展开，霍金微博祝愿中国考生“金榜题名”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
