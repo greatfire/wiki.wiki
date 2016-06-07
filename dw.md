@@ -347,7 +347,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1wR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国花剑奥运冠军在上海遇袭受伤</a>
 </h2>
