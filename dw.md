@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J1jM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际原子能机构：宁边核设施可能重新启动</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）朝鲜可能又启动了原子能反应堆并开始浓缩可制成武器的钚，国际原子能机构对此非常忧虑。该机构称，他们获得了宁边5兆瓦核反应堆出现活动动向的线索。该机构主席天野之弥在维也纳举行的一次会议上说，迹象显示，宁边旨在制造核武器的浓缩钚设施已被扩建。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E5%A4%A7%E4%BC%9A%E6%89%B9%E5%87%86%E6%89%A9%E5%BB%BA%E6%A0%B8%E6%AD%A6%E5%BA%93/a-19243574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党大会批准扩建核武库</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>金正恩宣称朝鲜将不首先使用核武器翌日，朝鲜劳动党大会通过决议，继续将扩建核武器作为大政方针。
+(09.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E8%87%AA%E7%A7%B0%E6%9C%9D%E9%B2%9C%E6%98%AF%E8%B4%9F%E8%B4%A3%E4%BB%BB%E7%9A%84%E6%A0%B8%E5%9B%BD%E5%AE%B6/a-19242669" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩自称朝鲜是负责任的核国家</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜最高领导人金正恩周日在朝鲜劳动党第七次全国代表大会上表示，朝鲜只有在其它拥有核武器国家威胁其主权存在时，才会使用核武器作为回应。金正恩还自称朝鲜是“负责任的拥有核武器的国家”。 (08.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E6%8B%9F%E5%B0%B1%E6%9C%9D%E9%B2%9C%E8%AF%95%E5%B0%84%E5%AF%BC%E5%BC%B9%E5%81%9A%E5%87%BA%E5%9B%9E%E5%BA%94/a-19226290" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会拟就朝鲜试射导弹做出回应</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜最近接连进行导弹试射，尽管失败仍引引起国际社会的巨大担忧。联合国安理会周五（4月29日）召开紧急会议，准备就朝鲜的行径发布谴责声明。
+(30.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+天野之弥警告性讲话的内容建立在获取的卫星图像基础上，"我们无法派遣观察员前往实地进行调查，因此只能依赖对卫星图像的分析结论。"他对记者说，虽还不能完全肯定，"但我们得到了那里出现活动的线索"，其中包括车辆运行、蒸汽扩散、排放热水以及材料的运输。</p>
+<p>
+这些信息并非新事。今年2月，美国国家情报总监克拉珀（James Clapper）已对宁边核设施的重新启动提出批评。他说，朝鲜试图在那里提取浓缩钚以制造核弹并可威胁美国。</p>
+<p>
+通过对钚的分裂，可以得到制造核武器的材料。朝鲜正在开发能携带核弹头的中、远程导弹，其射程可达4000公里。不过，朝鲜的这类试射迄今都未获成功，最新的一次失败就发生在数周之前。</p>
+<p>
+虽然朝鲜的弹道导弹试射屡屡失败，但平壤从未放弃的核武计划多年来已是国际社会的一块心病。该国在今年1月进行了第4次核试验后，联合国安理会扩大了对朝鲜的经济制裁，这也是迄今针对朝鲜的最严厉制裁。然而，经济和政治上的施压，均未能让金正恩软化其立场。</p>
+<p>
+9年前，朝鲜政府下令停止运营宁边核设施，作为条件，该国得到国际社会的人道援助。但3年前，该设施开始维修。这一名义上的科研机构同时也是朝鲜最重要的核设施。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1j5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔发生爆炸  警车或为袭击目标</a>
 </h2>
 <p>
@@ -46,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1Ry?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟在华企业希望机会均等</a>
 </h2>
@@ -139,7 +198,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1Kn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里·克林顿的问题在哪儿？</a>
 </h2>
@@ -1028,38 +1087,6 @@ rechts
 方志恒呼吁世代对话。"上一辈总不能将自己的中国民族意识，强行硬塞给年轻一代，甚至动轧口诛笔伐恶言相向。青年人也要认识昔日塑造上一辈身份认同的时代背景，并在'爱国民主观'和'中国无关论'之间，认真思考中国因素与香港前途的关係，有理有节地深化本土论述"。</p>
 <p>
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0oI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克里访问蒙古 喊话中国</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本周日，美国国务卿克里的行程安排是：弓箭试射、品尝奶酪、观看摔跤等活动。他在前往中国之前，先借道访问蒙古。克里称赞蒙古为"民主绿洲"--蒙古只有两个邻国：中国与俄罗斯。而哈萨克斯坦、朝鲜等其他周边国家的政治现状也与西方标准的民主相去甚远。美联社在其报道中认为，在民主问题上，美国与蒙古都渴望深化关系。</p>
-<p>
-1990年，蒙古摆脱了其苏联卫星国的地位；迄今，该国已经举行6次议会大选，下个月还将进行第7次。不过，这个年轻的民主政体依然有许多不尽人意的地方。克里在访问时强调，蒙古政治需要进一步透明化。</p>
-<p>
-近年来，各国资本都对蒙古丰富的自然资源虎视眈眈，而经济发展的利益如何惠及依然贫困的大量底层民众，也同样是蒙古政治所面临的挑战。就在今年3月，数百名示威者在首都乌兰巴托就外资采矿权问题举行游行，要求解散议会、组建新内阁。尽管如此，跨国矿业巨头力拓依然在今年4月宣布将继续推进价值数十亿美元的金矿以及铜矿项目。</p>
-<p>
-克里在蒙古表示，乌兰巴托政府将在近期与美国就透明化问题达成最终的一致。克里指出，这一举措有助于蒙古吸引外资、提振经济。目前，由于全球矿产价格下跌、中国需求疲软，蒙古经济本年度预计将出现轻微的衰退。</p>
-<p>
-克里还表示，作为年轻的民主政体，蒙古已经取得了令人瞩目的进步。他称赞蒙古派兵支持在阿富汗以及伊拉克的军事行动，还提到蒙古为正处在过渡期的新生民主国家吉尔吉斯斯坦以及缅甸提供帮助。克里说，蒙古正在成为"负责任的全球公民"。</p>
-<p>
-和东南亚国家相似，蒙古也对邻居中国日益增长的军事以及经济实力充满警惕。因此，只有中俄两个邻国的蒙古近年来开始推行"第三邻国"外交政策，其中的一大重点就是拓展与美国的外交关系。克里表示，遥远的地理距离并不会阻隔美国与蒙古的关系。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19307686/19069817" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19069817_404,00.jpg" alt="China Soldaten auf Woody Insel im Paracel Archipel" title="中国海军士兵在永兴岛巡逻"></a>
-<p>中国海军士兵在永兴岛巡逻</p>
-</div> <p>
-本周日的晚些时候，克里将飞往北京，参加一年一度的美中战略经济对话。克里在启程赶赴中国前对媒体表示，中国如果真如媒体所猜测的那样，在南海设立防空识别区，就将是一个"挑衅且威胁地区稳定的举动"。他指出，这将会进一步加剧中国和邻国的紧张关系，并破坏此前中国试图通过外交途径解决岛礁争端的努力。外界预计，南海问题将是美中战略经济对话的一大核心话题。</p>
-<p>
-就南海问题，中国方面也提高了对美国的喊话调门。在香格里拉论坛的最后一天，中方首席代表孙建国上将发表演讲，称"某些国家"正在"公然炫耀武力"、"拉拢盟国对抗中国"。孙建国说，中国"不会坐视少数国家在南海捣乱"，中国"不惹事、也不怕事"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

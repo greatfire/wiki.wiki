@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/gyeongju-south-korea-japanese-women/" target="nyt-mirror">永远的异乡人：在韩国孤独终老的日本妇女</a>
+</h2>
+<p>日本殖民时期，成千上万的日本女性远嫁韩国，战后她们失去丈夫、家庭，甚至自己的名字，却也无法再回到日本。这些“异乡人”被社会忽视，甚至因为仇日情绪被敌视。                Jean Chung for The New York Times                90岁的八木千代（音）在她位于拿撒勒院的房间里。该疗养院位于韩国庆州市，是上了年纪的日本女性居住的地方。“对我来说，韩国是更好的生活地，因为我在这至少还有个女儿，”八木说。“我女儿每年来看我一次。”                                    Jean Chung for The New Y...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hong-kongs-murder-mystery-who-is-poisoning-the-dogs/" target="nyt-mirror">谁在毒杀香港的宠物狗？</a>
 </h2>
 <p>以宝云道为中心，狗中毒事件30年多年来不断发生，动物保护组织称可能有200只狗被毒死，投毒者身份至今成迷。末代港督彭定康的宠物犬也曾误食毒诱饵，险些丧命。                Lam Yik Fei for The New York Times                在经常有人遛狗的宝云道上，一张旧标语提醒狗主多加小心。                                    Lam Yik Fei for The New York Times                    五月在香港宝云道遛狗的人，这里发生了数十宗毒杀狗只事件。            ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160604/cc04ali-obit/" target="nyt-mirror">拳王阿里逝世，享年74岁</a>
 </h2>
 <p>阿里是他所处的那个动荡年代的代表性人物，也是20世纪最有魅力、最具争议性的明星。无论毁誉，阿里在他人生的50年间，都一直是这个世界上最家喻户晓的人物之一。                John Rooney/Associated Press                                三度世界重量级拳王穆罕默德·阿里当地时间周五在菲尼克斯地区的一家医院病逝，享年74岁。阿里是他所处的那个动荡年代的代表性人物，也是20世纪最有魅力、最具争议性的体育明星。阿里在拳台的表现令人心潮澎湃。他那反传统的风格是速度、柔韧与力量的完美结合。但阿里的魅力绝不仅限于体育才华。他思维敏捷、充满...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160603/huawei-technologies-subpoena-iran-north-korea/" target="nyt-mirror">美国政府传唤华为，中美技术安全猜疑日深</a>
-</h2>
-<p>美国怀疑华为向伊朗、朝鲜、古巴等国家出口美国技术，向华为发出了行政传票。中美两国在信息技术与网络完全方面的矛盾日益加深，两国科技企业都卷入了地缘政治。                Aly Song/Reuters                通讯设备领域的大型供应商华为在2014年的营收约为600亿美元。                香港——华为之所以逐渐成为中国最成功的国际技术公司，部分原因在于它开拓了包括英国、印度和肯尼亚在内的多种多样的市场。不过，它也进入了叙利亚和伊朗这样的市场。美国官方对叙利亚限制销售可能被用来侵犯人权的技术产品，而对伊朗实施的制裁直到最近才缓和。于是，华为在这...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
