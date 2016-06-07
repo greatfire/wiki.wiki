@@ -44,7 +44,7 @@
 </h2>
 <p>美联社的调查显示，希拉里已经获得所需的2382名代表支持，锁定党内总统候选人提名。周二民主党将在加州等六个州进行初选，桑德斯原计划背水一战。                Monica Almeida/The New York Times                希拉里·克林顿本周一在加州的一场竞选活动中。                美联社本周一晚上报道，希拉里·克林顿(Hillary Clinton)获得的代表数已经达到民主党总统候选人提名门槛。此前预计克林顿要到本周二新泽西州的投票结束后，才会稳拿提名。但据美联社的一篇新闻稿，他们周一晚上对超级代表进行了调查，结果显示克林顿已得到...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160607/outrage-in-stanford-rape-case-over-dueling-statements-of-victim-and-attackers-father/" target="nyt-mirror">斯坦福大学性侵案轻判引众怒</a>
 </h2>
