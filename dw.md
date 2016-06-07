@@ -252,7 +252,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1wl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学运领袖黄之锋阻差办公罪不成立</a>
 </h2>
@@ -723,7 +723,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1Kn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里·克林顿的问题在哪儿？</a>
 </h2>
