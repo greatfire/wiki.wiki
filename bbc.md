@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160607_press_review_foreign_business" target="bbc-mirror">英媒：中国敌视外国企业遭遇警告</a>
+</h2>
+<p>《金融时报》周二（6月7日）继续关注在北京举行的中美高层对话，其间美国财政部长称，外国跨国公司在中国感觉日益不受欢迎。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_japan_boy_forgiveness" target="bbc-mirror">日本北海道失踪获救男童出院 并“原谅”父亲</a>
+</h2>
+<p>田野冈贵之在周一（6月6日）接受东京放送系统电视台（TBS）访问时转述与儿子的对话。他对儿子说：“爸爸让你吃苦了，对不起。” 田野冈大和回应：“你是个好爸爸，我原谅你。”</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160607_fooc_french_love_demonstrate" target="bbc-mirror">记者来鸿：“我们法国人就是爱示威”</a>
 </h2>
 <p>劳动法改革在巴黎街头掀起一波接一波的抗议潮。一些评论人士称，法国是欧洲20世纪风格社会主义的最后一座堡垒。</p>
@@ -45,7 +57,7 @@
 </h2>
 <p>一群专家在耶路撒冷开始修复耶稣坟墓，这是两世纪内首次进行的修复工程。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_eu_china_business_survey" target="bbc-mirror">中国欧盟商会：近半受访成员无扩展在华业务打算</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_brexit_affect_premier_league" target="bbc-mirror">英国与欧盟：脱欧对英超足总影响几何？</a>
 </h2>
 <p>英国6月23日举行公投，决定是否脱离欧盟。对外籍球星效力英超习以为常的英国球迷发问，脱欧对英超甚至英国足总旗下各球队有啥影响？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_shangrila_china_usa_south_china_sea" target="bbc-mirror">中国海军上将重申不承认国际仲裁并批评美国</a>
-</h2>
-<p>中国海军上将重申不会承认对中国对南海主权要求的联合国仲裁，与此同时美国美国太平洋司令部司令表示美军已作好了海空对抗中国的准备。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_ana_taiwan_china_university" target="bbc-mirror">分析：台湾的大学需要靠陆生才能存活？</a>
-</h2>
-<p>最近在台湾陆续有消息说，中国前往台湾就读、交流的大学生人数将大幅减少，在台湾引起了相当大的议论。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
