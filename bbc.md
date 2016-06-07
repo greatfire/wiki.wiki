@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_ana_heyunshi_hongkong_china_market_lancome" target="bbc-mirror">观察：何韵诗事件与“吃中国饭砸中国锅”</a>
+</h2>
+<p>面对中国市场，调整动作的何止是兰蔻。 英国女王私下抱怨中国客人“粗鲁”，国宴上与习近平碰杯笑眯眯的。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_turkey_bomb_police_bus" target="bbc-mirror">伊斯坦布尔警车爆炸已致11人死亡</a>
 </h2>
 <p>截至发稿，尚无组织宣称对此次爆炸事件负责，但从近期的几次袭警事件来看，库尔德武装组织扮演了重要角色。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_uk_forum" target="bbc-mirror">中英企业家峰会探索全球产业整合</a>
 </h2>
 <p>来自中英两国逾500位政要和商界领袖周一(6月6日)在伦敦市中心举行“中英企业家峰会”，围绕投资和创新主线，探讨全球产业整合和新的经济形势下的挑战与机遇 。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
-</h2>
-<p>针对中国国营锦江国际（集团）有限公司有意并购法国雅高酒店集团AccorHotels，法国总统奥朗德发出警告。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
