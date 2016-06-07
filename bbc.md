@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_us_rqfii" target="bbc-mirror">中国向美国进一步开放投资股票债券市场</a>
+</h2>
+<p>中国首次向美国提供2500亿元人民币（约385亿美元）合格境外机构投资者（RQFII）额度，用于购买中国股票和债券等金融资产。</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_thai_japan_defence_southsea" target="bbc-mirror">日本防卫大臣访问泰国谈及南海问题</a>
 </h2>
 <p>日本防卫大臣中谷元与泰国国防部长巴威·翁素万在曼谷就南海争议为主的议题举行了会谈。</p>
@@ -87,7 +93,7 @@
 </h2>
 <p>中国各省2016高考作文题目公布，引发众网友吐槽。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hurun_charity_list" target="bbc-mirror">2016胡润慈善榜出炉 “园林皇后”进前十</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
 </h2>
 <p>940万名考生在周二（6月7日）参加为期两天的高考（即大学入学考试）。BBC中文网带您看中国考生、家长、各行各业人士如何应对这场堪称“决定人生”的考试。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_israel_jesus_tomb_restoration" target="bbc-mirror">耶路撒冷耶稣坟墓修复工程开始</a>
-</h2>
-<p>一群专家在耶路撒冷开始修复耶稣坟墓，这是两世纪内首次进行的修复工程。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
