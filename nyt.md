@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc08oralhistory-dongjiqin/" target="nyt-mirror">文革口述史：王光美凭什么站着挨批斗?</a>
+</h2>
+<p>从王光美的批斗会上质疑她为什么不需要跪着接受批斗，到作为知青下放黑龙江，最后“困退”回到北京，本文的主角逐渐对毛以及毛时代对人民思想的控制有了清醒的认识。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                受访人简介：董继勤，男，北京市西城区人，1952年出身于工人家庭。文革期间就读于北京市某小学。1969年8月，初中毕业后，下放到黑龙江生产建设兵团三十三团农场（文革前叫854农场）劳动，1975年...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/us-south-china-sea-talks/" target="nyt-mirror">中美战略对话针锋相对，南海问题仍是争论焦点</a>
+</h2>
+<p>美国国务卿约翰·克里与中国国务委员杨洁篪于周二表示，中美对话并未有效解决在南海争议领域的分歧。杨洁篪称中国将坚决反对国际法庭对南海进行的裁决。                Damir Sagolj/Reuters                周三，美国国务卿约翰·克里与中国国务委员杨洁篪在中美战略与经济对话闭幕式上。                北京——美国国务卿约翰·克里与他的中国同行周二对南中国海问题表达了截然不同的立场，表明中美两国之间的年度会谈未能在导致两国关系最不稳定的一个问题上弥合差异。一位美国高级官员还在北京透露，奥巴马总统在三月份的一次会议上曾就海上摩擦问题、以及华盛顿对...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还���谢我们呢</a>
 </h2>
 <p>中国财政部长楼继伟回应美财长卢的抱怨，称2008年金融危机期间，全球为中国的投资热潮叫好，这正是中国产能过剩的源头之一。他还表示，中国政府也在正视这个问题。                Andy Wong/Associated Press                左起：美国财长雅各布·卢、美国国务卿约翰·克里、中国国家主席习近平周一在北京。中国财长表示，其他国家也对产能过剩问题负有责任。                北京——美国财长在周一抱怨中国工厂过剩，生产的大量钢铁、铝和其他产品淹没了外国市场和生产商。对此，中国财政部长进行了反击。 中国财长楼继伟表示，外国官员应该克制自己对工业...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/beijing-wedding-attire/" target="nyt-mirror">在北京登记结婚，最好别穿背心拖鞋</a>
 </h2>
 <p>即将执行的新规定要求北京的婚姻登记处增强仪式感，其中包括要求工作人员提醒新婚夫妇注意着装。中国人登记结婚时穿着十分随意，有人认为不够严肃。                Rolex Dela Pena/European Pressphoto Agency                情人节当天，一对新人在北京的一个婚姻登记处亲吻。                北京这地方，可以相当地不正式。有人穿着睡衣在街上走，到天气热了，还有男士会把上衣掀起，露出肚子。就连习近平主席也打扮得相当随意，常常穿着标志性的防风夹克。不过当局认为，在中国首都的一个地方，人们的穿着实在是太随意了。这个地方就是婚姻登...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160606/lens-when-violence-hits-home-in-chicago/" target="nyt-mirror">第一现场：芝加哥枪支暴力，3天64人中枪</a>
-</h2>
-<p>芝加哥，一个多元，却又相互隔离的城市，在刚刚过去的美国阵亡将士纪念日前后，多起枪击案在这里发生。时报记者分散到各地用镜头记录事件，并写下文字的报道手记。                Todd Heisler/The New York Times                                                    Joshua Lott for The New York Times                    49岁的伊芳·纳尔逊(Yvonne Nelson)和另一人在一家星巴克外遭枪击，纳尔逊伤重不治。事情发生在芝加哥南区35街和州街交汇的路口。照...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160606/t03newyork/" target="nyt-mirror">会当凌绝顶：800英尺上空的纽约</a>
-</h2>
-<p>纽约的建筑高度节节攀升，已有21栋高度超过800英尺（约244米），七座在最近15年内落成。时报特别报道探索了这些建筑，感受人类似乎本无缘领略的那一份高绝。                Jimmy Chin for The New York Times                Jamison Walsh登顶世贸一号。                一座岛屿上的城市，充满金钱与暴涨的自我，它别无他处可去，唯有向上节节攀升。愈来愈高，愈来愈高。1890年，纽约世界大楼(New York World Building)刚刚竣工，高过了三一教堂(Trinity Church)284英尺（约为8...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
