@@ -17,6 +17,99 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J1wR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国花剑奥运冠军在上海遇袭受伤</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国击剑协会表示，30岁的本亚明·克莱布林克在离开一家饭店时"毫无原因"地受到一名游客攻击，头部受伤，经诊断为颅脑外伤。本亚明·克莱布林克2008年获得奥运个人花剑冠军，目前因上海花剑大奖赛在该市逗留。</p>
+<p>
+四次荣获个人世界冠军的彼得·约皮什（Peter Joppich）说，"我感到非常震惊。我当时不在场，第二天早上去机场时才知道。"</p>
+<p>
+克莱布林克现在正在上海一家医院接受治疗。德国击剑协会表示，他状态稳定，能够交谈。中国警方在现场逮捕了犯罪嫌疑人。该协会负责人斯文·雷瑟尔（ Sven Ressel）表示，他对所发生的事感到难以置信，现在他一直和德国驻上海领事馆保持联系，协调对克莱布林克的护理问题。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,3560858_4,00.jpg" alt="Olympia 2008 Peking Benjamin Philip Kleibrink" title="本亚明·克莱布林克2008年在北京荣获花剑奥运冠军"><p>本亚明·克莱布林克2008年在北京荣获花剑奥运冠军</p>
+</div> 
+<p>
+在退出比赛三年后，克莱布林克今年１月宣布重返赛场，并将６月２０日至２５日在波兰托伦（Torun）的欧洲锦标赛作为复出后第一场赛事。由于德国花剑队没有能够获得参赛资格，克莱布林克无缘８月里约奥运会。而作为个人参加里约奥运会也为时已晚。２０１２年，由克莱布林克等组成的德国花剑队在伦敦奥运会上荣获团体铜牌。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J1vn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美年度战略对话结束 成果有限</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）举行两天后，中美第八轮战略与经济对话及第七轮人文交流磋商在北京结束。中方承诺参与解决全球市场上廉价钢产品泛滥问题，同意与美合作，推进对朝鲜的核制裁；华盛顿承诺推进储蓄率，并尤其增加基础设施投资；美方还承诺在财政领域取得实质性进展，减少赤字。但双方在南中国海问题上，仍坚持原有立场。双方代表也未能在中国铝业问题上取得一致，美国和其它贸易伙伴抱怨中国在国际市场上廉价倾销铝产品，损害外国竞争对手、导致其减少就业岗位。</p>
+<p>
+为期两天的战略与经济对话是内阁级年度会议，两国主管外交、贸易事务官员出席了本年度对话。中美双方均视这一包括人权问题的对话机制是重要事件。两国官员均一再强调，愿意致力于在这两个全球最大经济体之间建立起友好的建设性关系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311995/19311008" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19311008_404,00.gif" alt="China Strategiedialog-Gipfel im Diaoyutai-Gasthaus Peking" title="战略对话在条鱼台举行（2016.6.7）"></a>
+<p>战略对话在条鱼台举行（2016.6.7）</p>
+</div> 
+<p>
+冲突管理、南中国海争议、叙利亚、伊拉克、阿富汗危机、增加双边关系、加强包括环境保护、应对气候转变等在内的经济合作是本年度对话的中心议题。</p>
+<p>
+中国主席习近平昨天在开幕讲话中也再度强调对话是建构两国间新型大国关系努力的重要组成部分。此次对话是奥巴马总统在任期间的最后一轮。习近平今天会晤了出席会议的美国国务卿克里。</p>
+<p>
+<b>美财长抱怨中方对外企设限</b></p>
+<p>
+和国务卿克里共同出席在北京举行的中美第8轮战略与经济对话的美国财长杰克·卢</p>
+<p>
+指出，双方所关系的问题虽无法通过数天的努力得到解决，但这一努力本身就体现了实际进程。</p>
+<p>
+杰克·卢在会议结束后对记者表示，根据双方达成的协议，中国将继续改革，使本国经济有更加平衡的发展，其中包括向美方开放金融业。他透露，中方首次同意允许美国银行将人民币作为清算货币。杰克·卢称，北京也表示，没有理由使人民币保持弱势地位。他透露，中方同意不采取竞争性贬值措施、不干预汇率，以达成竞争目的。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311995/19308291" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19308291_404,00.jpg" alt="China USA strategischer und wirtschaftlicher Dialog " title="中国主席习近平会晤美方代表"></a>
+<p>中国主席习近平会晤美方代表</p>
+</div> 
+<p>
+在对话会上，杰克·卢要求中方改善营商环境，保障外企利益。他抱怨中国当局对外企设限，使外企在华商业机会不断减少。他指出，数年来，外企对中国经商环境的忧虑加大，"外企不得不应对一个更趋复杂的管理环境，怀疑自己在中国是不是受欢迎"。杰克·卢对中方代表-汪洋副总理说，美中两国政府的责任是，促进健康竞争、保障政治和管理进程的可预见性和透明性、保护产权、消除歧视性障碍。他强调，如果中国要继续扩大迄今的经济进展，这一点具有决定性意义。</p>
+<p>
+中国财长楼继伟昨晚表示，中国乐见市场发挥更大作用，愿意与国际社会合作，加强政治合作，发挥经济增长潜力。根据新华社的报道，涉及外企对中方设限的抱怨，楼继伟财长强调，中国不搞计划经济，因此，政府不能指令企业的经营行为。</p>
+<p>
+据德新社报道，欧盟驻华商会周二也要求中国改善外企在华经商环境。商会今天公布一份调查报告指出，中国经济增长放缓、改革滞后、本国企业受优惠，使欧洲在华企业面对越来越大的困难、经商前景日趋黯淡。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311995/19308285" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19308285_404,00.jpg" alt="China USA strategischer und wirtschaftlicher Dialog Xi Jingping" title="习近平在对话会议首天作开幕讲话（2016.6.6）"></a>
+<p>习近平在对话会议首天作开幕讲话（2016.6.6）</p>
+</div> 
+<p>
+<b>南海争议</b></p>
+<p>
+涉及战略问题，美国国务卿克里在对话中强调，必须保障在包括与朝鲜有关的海上安全等的一系列敏感问题上取得进展。他指出，美中双方并不在所有问题上都意见一致，但强调通过对话解决分歧的重要性。这位美国首席外交官称，美中关系绝对富于生命力，有望成为全球各国间最稳定的双边关系。</p>
+<p>
+在谈到南海问题时，克里国务卿强调了华盛顿的原则性立场，即：支持协商，支持在法律基础上的和平解决办法，反对任何一方采取单边步骤。</p>
+<p>
+克里在对话会议结束后举行的记者会上表示，美中双方均肯定了自由通航权和飞行权。克里称，围绕南海主权争议，华盛顿不偏袒任何一方。他称，美方认为，所有争议各方都应采取克制立场。</p>
+<p>
+主管外交事务的中国国务委员杨洁篪表示，北京希望通过协商解决争议，但他强调，相关协商应在当事国之间进行，而美国不属于当事国。这位前中国外长称，中国有权捍卫其领土主权。上周末，北京称，将不理会国际海事法庭可能在近期就菲律宾与中国南海争议作出的仲裁决定。除菲律宾外，中国还同越南、马来西亚、文莱以及台湾等国家和地区在南海问题上有争议。中国有可能在南海划设防空识别区，被认为会导致局势进一步复杂化。美国迄今反对北京的这一计划。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1rd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：美国不接受新型大国关系，对立将持续</a>
 </h2>
 <p>
@@ -87,7 +180,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J1p0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">兰寇叫停何韵诗　《环时》评论称道</a>
 </h2>
@@ -883,162 +976,6 @@ rechts
 因支持香港"占中"运动，何韵诗同歌手黄耀明、演员黄秋生等香港艺人被内地媒体列为"封杀"对象。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J15U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">律师法院遭殴打　千名同行联名抗议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）吴良述律师6月3日到广西南宁青秀区法院立案未获成功，在信访室法警怀疑吴用手机录音而与之发生冲突，吴遭殴打。后来检查证明吴并没有录音。当时其他在场的目击者拍摄的照片显示，吴良述的裤子被扯坏，胸口上留下被打的红色痕记。手机也被摔坏。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E7%8E%8B%E5%AE%87%E8%8E%B7%E9%A2%81%E5%9B%BD%E9%99%85%E4%BA%BA%E6%9D%83%E5%A5%96/a-19307251" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师王宇获颁国际人权奖　</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国知名维权女律师王宇获颁特拉里奥国际人权奖，而去年"709"大抓捕事件中被拘留的王宇仍在拘禁中。 (04.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E6%9D%83%E5%BE%8B%E5%B8%88%E8%91%9B%E6%B0%B8%E5%96%9C%E5%9B%A0%E8%AF%84%E8%AE%BA%E5%B7%B4%E6%8B%BF%E9%A9%AC%E6%96%87%E4%BB%B6%E8%A2%AB%E7%9F%AD%E6%8B%98/a-19191812" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维权律师葛永喜因评论“巴拿马文件”被短拘</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>根据推特等网络社交媒体的消息，中国维权律师葛永喜本周五曾一度被中国警方带走，据称原因是他在社交媒体上对涉及“巴拿马文件”的中国领导人发表的讽刺性评论。最新消息显示，葛永喜目前已获释放。 (15.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%A6%E5%BF%97%E5%BC%BA%E5%BE%8B%E5%B8%88%E6%89%A7%E7%85%A7%E5%90%8A%E9%94%80-%E7%BE%8E%E5%86%8D%E6%89%B9%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%9D%83%E7%8A%B6%E5%86%B5/a-19185997" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">浦志强律师执照吊销 美再批中国人权状况</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国国务院发表中国人权状况报告翌日，中国当局正式吊销著名维权律师浦志强律师执照，在人权问题上再显北京"我行我素"姿态。
-(14.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-据《财新网》引述的吴良述的回忆，"殴打过程持续两分钟。其间，他抓住手机不放，并大喊救命，'法警马上关上了信访接待室的门，还勒住我的脖子、抓我的头发，用双手捂住我嘴巴，随后，法警将手机抢过去了，并不慎把手机屏幕摔碎了'。"</p>
-<p>
-事情发生后，吴良述打电话给广西律师协会维权委员会，律协的代表在两小时后赶到了现场。</p>
-<p>
-吴良述告诉财新记者，"在等待过程中，法警就从楼上给我拿了一条裤子，让我换上，说我们扯烂了你的裤子，表示歉意。"</p>
-<p>
-当天下午，青秀法院院长林中材接受财新记者采访时表示"具体的事情已向吴良述说明，目前事情还在调查处理中，有结果后会向社会公布"。</p>
-<p>
-<strong>依法治国，岂非笑谈</strong></p>
-<p>
-不过，法院公布调查结果前，数十名律协已于第一时间行动起来，以个人名义发表了联署声明，"表达我们对吴律师之关切，表达我们对广西南宁青秀区法院相关法官、法警之谴责"。</p>
-<p>
-声明要求法院公布事发时的当时、当场录相，"我们不希望法院的监控设备如往常某些事件中一样，也刚好出现故障。"</p>
-<p>
-声明敦促有关法警自行投案并接受处罚，指出"法警没有任何对吴律师进行人身搜查的法律依据及司法手续"。</p>
-<p>
-声明最后指出，没有任何法律禁止在法院立案及信访接待场所录音录像。"法律只规定在庭审中不得私自录音录像。…… 况且，各方现已查清，吴律师根本没有录音录像。事实证明，法警强行暴力搜查吴律师身体，纯因法院工作人员自己疑神疑鬼而引起。"</p>
-<p>
-声明在结语提出这样的疑问，"职业律师在法院办案尚且被如此野蛮、残暴之对待，普通民众该当如何？该院如此做派，所谓司法为民，依法治国，岂非笑谈？"</p>
-<p>
-截至发稿，联署这封声明的律师已达1100名，他们来自全中国各地。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J14s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾防长：不会承认“南海防识区”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）海牙国际法庭未来几周内可能就菲律宾针对中国所提出的南海仲裁案作出裁决，美国官员日前警告，仲裁结果可能促使中国在南海设立防空识别区，如同2013年在东海一样。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%94%BF%E5%BA%9C%E5%A6%82%E4%BD%95%E7%8E%A9%E8%BD%AC%E5%8D%97%E6%B5%B7%E6%94%BF%E7%AD%96/a-19292556" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文政府如何“玩转”南海政策？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾在南海仲裁案中将台湾实际管辖的太平岛列为仲裁标的，使台湾在菲中的南海纠纷里意外“躺枪”。台湾前任总统马英九过去大动作维护太平岛主权。随着台湾总统换届，蔡英文政府的南海政策是否会有所转变？ (30.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%AA%E5%B9%B3%E5%B2%9B%E6%98%AF-%E5%B2%9B%E5%B1%BF%E8%BF%98%E6%98%AF-%E5%B2%A9%E7%A4%81/a-18823579" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">太平岛是 “岛屿”？还是 “岩礁”？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有关太平岛是“岛屿”还是“岩礁”的问题，台湾外交部重申，太平岛是“岛屿”，毋庸置疑，而且主权属于中华民国。 (03.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%88%98%E7%95%A5%E7%BB%8F%E6%B5%8E%E5%AF%B9%E8%AF%9D%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E8%BA%B2%E4%B8%8D%E5%BC%80%E7%BB%95%E4%B8%8D%E8%BF%87/a-19308370" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美战略经济对话：南海问题躲不开绕不过</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第八轮中美战略与经济对话开幕，中国国家主席习近平感叹两大国之间缺乏信任。周一（6月6日），习近平在致词时表示，"中国和美国必须加强互信。" (06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%AD%E5%9B%BD%E6%9C%9B%E7%BE%8E%E5%8B%BF%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19299730" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南中国海：中国望美勿“选边站队”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>值中美举行第八轮战略与经济对话前夕，中国副外长郑泽光呼吁美方在南海问题上“恪守承诺，不要选边站队” 。本周五，亚洲最大的安全峰会香格里拉对话将在新加坡登场，南中国海局势也将是主要议题。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国几乎对整个南海提出主权要求。与华盛顿拥有密切军事关系的菲律宾、越南、马来西亚、台湾和文莱对该海域所提出的主权声索则有部分重叠。通过该海域的海上商道每年平均货运量价值5万亿美元。</p>
-<p>
-台湾国防部长冯世宽周一列席立法院外交国防委员进行"近期东亚区域情势对我国家安全之冲击与因应"报告并备询。他在回应立法委员质询时表示，"我们绝对不接受中国在南海所划设的南海防空识别区"。</p>
-<p>
-2013年中国单方面在东海划设"东海防空识别区"，要求在区域内飞行的航空器必需向中国通报，遭到日本及美国的强烈谴责。</p>
-<p>
-中国迄今未曾证实或否认划设"南海防空识别区"的可能性，但表示相关决定取决于中国的空中安全是否受到威胁及其他各方面因素，并称设立防空识别区是中国的权利。</p>
-<p>
-根据台湾国家安全局向立法院提交的一份报告，台湾不排除中国未来划设"南海防空识别区"的可能性，称若中国作出相关决定，可能造成新一轮的区域紧张局势。</p>
-<p>
-<b>加强太平岛战略部署</b></p>
-<p>
-美国国务卿克里周日表示，若中国在南海划设防空识别区，美方将视其为"挑衅及破坏稳定的行为"。</p>
-<p>
-本周一，克里在美中战略与经济对话开幕时称，美国期待和平解决南海纠纷。"我们唯一的立场是，不要以单方面行动解决此问题，而是通过法律、外交、谈判，我们呼吁各方遵循国际标准和法规，寻求外交解决途径。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19308714/19308286" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19308286_404,00.jpg" alt="China USA strategischer und wirtschaftlicher Dialog John Kerry" title="美国国务卿克里称，美国期待和平解决南海纠纷"></a>
-<p>美国国务卿克里称，美国期待和平解决南海纠纷</p>
-</div> 
-<p>
-中国外长杨洁篪则表示，中方坚定支持和平、稳定和发展。</p>
-<p>
-中国对于美国军舰数次在南海巡航表示强烈不满。美国则表示此举是为捍卫自由航行权利。</p>
-<p>
-台湾国防部在其报告中指出，未来将强化对东沙群岛及太平岛的防卫。冯世宽在接受立法委员质询时称，若10年前他担任国防部长，会把太平岛建设得比如今更大，成为据点。</p>
-<p>
-他还表示，中国的势力确实是向南伸展，太平岛的防卫兵力及建设相对比较落后，未来将进行战略检讨，持续加强建设太平岛。冯世宽透露，台湾预计在6月底、7月初派海军军舰协助海巡署将所需的4万枚炮弹运至太平岛，作为应急备战之用。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 
 </p>
 <p>
