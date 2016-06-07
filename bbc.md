@@ -21,7 +21,7 @@
 </h2>
 <p>据美联社对美国民主党总统候选人提名的代表人票的统计显示，希拉里·克林顿“夺得民主党总统提名”。</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_uk_forum" target="bbc-mirror">中英企业家峰会探索全球产业整合</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>在两个独立民调结果均显示英国民众更加支持脱离欧盟后，英镑随即下跌。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_japan_okinawa_us_kennedy" target="bbc-mirror">美驻日大使为美军士兵酒醉驾车肇祸道歉</a>
 </h2>
