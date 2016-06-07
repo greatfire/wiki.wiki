@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，奥巴马将助阵希拉里</a>
+</h2>
+<p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160607/if-mark-zuckerberg-can-be-a-hacking-victim-so-can-you/" target="nyt-mirror">扎克伯格的账户都会被黑，你要怎么办</a>
 </h2>
 <p>一个黑客团伙自称攻破了扎克伯格的领英、Twitter、Pinterest账号，并在他的Twitter上发表了推文。据称扎克伯格把多个密码设置为“dadada”。                Robert Galbraith/Reuters                扎克伯格的Pinterest、领英、Twitter和Instagram账号被短暂入侵。                你可以从马克·扎克伯格(Mark Zuckerberg)社交媒体密码被盗、数据泄露的事件中汲取好几条教训，但最重要的一条是：不要在多个网站上使用相同的密码。使用不同密码可能既烦人，又费时间，但是只要遵循这个简单...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160606/huawei-draws-attention-of-us-regulators/" target="nyt-mirror">和美国的敌人做生意，华为惹上麻烦</a>
 </h2>
 <p>华为在美国的处境正急剧恶化。美国怀疑华为向伊朗、朝鲜、古巴等国违规出口美国技术，向华为发出了行政传票。和美国的敌人做生意，可能会让华为在美国的发展变得艰难。                                                            对美国科技领导者地位威胁最大的一家中国公司，发现自己的处境正急剧恶化。 据保罗·莫祖尔(Paul Mozur)报道称，美国商务部向华为发出了传票，要求其交出与面向古巴、伊朗、朝鲜、苏丹和叙利亚的销售业务有关的信息。这家公司在过去10年里已经发展成全球领先的互联网和通讯设备供应商。在美国人看来，这些国家是法外之地。美国禁止向...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160605/dengxiaoping-fandeng-huaguofeng-jihui/" target="nyt-mirror">中国举行反邓集会，各派势力此消彼长</a>
-</h2>
-<p>中国各地出现反邓集会，支持政治局撤销邓小平党政军一切职务、提拔华国锋为总理及中共第一副主席的决定。温和派李先念和吴德意外露面。另有几座城市对外国人临时关闭。                    CFP                    邓小平                                                            1976年4月10发布在《纽约时报》上的本文原文。其中照片是由新华社发布的，据称是为了展示人们在集会上对华国锋的任命和邓小平的倒台表示支持。                     编者按：文革爆发50周年这个特殊的时点，让许多的注...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
