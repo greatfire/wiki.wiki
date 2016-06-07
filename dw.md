@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J1kN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山西一把手：曾经腐败一坨坨，如今官员不敢腐</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）山西在2014年经历了官场大地震，省内高官接连落马。在反腐风暴中，原吉林省委书记王儒林于2014年9月被空降到山西主持工作。</p>
+<p>
+本周二（6月7日），中纪委网站在醒目的位置刊登着：山西省委书记王儒林做客"在线访谈"。报道称，王儒林就"担负全面从严治党政治责任把握运用监督执纪'四种形态'"这一主题与网友进行交流。不过从视频来看，更像是这位山西省委书记的工作报告。</p>
+<p>
+访谈中，王儒林称，目前山西"不敢腐的氛围日益浓厚，不能腐、不想腐的效应初步显现，反腐败斗争压倒性态势正在形成"，反腐工作取得"比较明显成效"。</p>
+<p>
+山西是中国的主要产煤区之一。在过去十年里，伴随着中国能源需求的增加，该省的GDP也持续上扬。一些媒体报道认为，该省腐败问题与领导干部为添政绩、单纯追求经济数字密不可分。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311287/18147047" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18147047_404,00.jpg" alt="Ling Jihua" title="令计划被看作是山西帮的代表人物"></a>
+<p>令计划被看作是山西帮的代表人物</p>
+</div> 
+<p>
+与此同时，令计划等落马高官与山西有着无数瓜葛，因此也有"山西帮"的说法。</p>
+<p>
+国务院副总理马凯去年批评，"严重的腐败现象是山西身上的毒瘤"。省委书记王儒林也毫不掩饰地用"一坨一坨"、"塌方式"，来形容山西的腐败问题。</p>
+<p>
+在周二的访谈中，王儒林表示，一年多来查办了5名市委书记，"扭转了在这之前14年没有查处过市委书记腐败案件的被动局面"。</p>
+<p>
+他同时强调，山西省在反腐败时注重思想工作，"对主动交代和被查出问题的区别对待"。据王儒林称，仅仅在4月，山西就有5646人主动向纪检监察机关交代其违纪问题，还有2万多人次主动退还所收的赃款，总额超过了1.7亿元。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1jM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际原子能机构：宁边核设施可能重新启动</a>
 </h2>
 <p>
@@ -1012,81 +1046,6 @@ rechts
 不少中国地方官员对此感到忧心忡忡。昆明市投资促进局副局长孙晓强对路透社表示："我们是中国面向东南亚的脸面。我们当然希望他们能够快点建设。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J0ow?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：“六四”、爱国与自由</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港《苹果日报》刊发时评家李怡文章《六四与香港前途》，认为香港人支持中国八九民运，盼其成功，以改变中国专权政治现状，是当时多数香港人的努力与寄望。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E5%85%AD%E5%9B%9B%E6%99%9A%E4%BC%9A%E4%BA%BA%E5%8F%98%E5%B0%91-%E5%A4%A7%E9%99%86%E4%BE%9D%E6%97%A7%E9%9D%99%E6%82%84%E6%82%84/a-19306395" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港六四晚会人变少 大陆依旧静悄悄</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“六四”27周年当天，香港维园烛光晚会的人数达2009年以来最少。年轻的“本土派”表示不再关心中国的民主化进程。与此同时，对待“六四”，北京仍如临大敌。 (04.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%85%AD%E5%9B%9B%E9%97%AE%E9%A2%98%E5%A5%B9%E8%BF%99%E4%B9%88%E8%AF%B4/a-19307030" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：“六四”问题，她这么说……</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>"六四"27周年，旅德华人华侨、流亡作家、多个民运组织周六在中国驻法兰克福总领事馆前举行抗议活动。抗议中国当局至今对"六四"持否定和禁止谈论该事件的态度。独立中文笔会会长廖天琪形容"六四"就像一个大脓包，如果不尽快"解决"，它终会爆掉。 (04.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%84%9F%E8%A8%80-%E4%B8%8D%E8%A6%81%E8%AE%A9%E5%85%AD%E5%9B%9B%E6%88%90%E4%B8%BA%E4%B8%A4%E5%B2%B8%E9%9A%BE%E8%A8%80%E4%B9%8B%E9%9A%90/a-19306103" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文感言 不要让"六四"成为两岸难言之隐</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国大陆"六四事件"27周年，新上任的台湾总统蔡英文发表感言，不要让六四成为两岸之间永久的难言之隐。希望有一天，对于民主和人权的看法，两岸之间会趋向一致。 (04.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%AD%E5%9B%9B27%E5%91%A8%E5%B9%B4-%E5%90%84%E5%9C%B0%E4%B8%BE%E8%A1%8C%E6%82%BC%E5%BF%B5%E6%B4%BB%E5%8A%A8/a-19304482" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“六四”27周年 各地举行悼念活动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“六四事件”27周年纪念日来临之际，北京政府与往年一样，加强监控异议人士、严禁相关活动。台湾、香港和日本等地则相继举行集会，悼念六四亡灵。 与此同时，美国敦促中国当局停止侵犯人权。
-(03.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-李怡说，九七后十九年的变化，特别是中共国的经济发展带来的是政治与社会的退步，"建设民主中国"日见渺茫。年轻人把纪念六四与探讨香港前途联结，实际上是继承香港人参与八九六四的初衷，重点是：我们要以中国人或香港人的身份去争取更好将来。</p>
-<p>
-<strong>让"六四"成为"自由和平纪念日"</strong></p>
-<p>
-香港《明报》发表学者徐承恩文章《让六四记忆与大中华观念脱钩》，认为1989年鼓舞了心灰意冷的香港人，燃起他们对自由的期盼。香港人基于朴素正义感的抗争，因一直以来"文化中国"的迷思，就以"血浓于水"这类中国种族国族主义的语言，称之为"爱国民主运动"。</p>
-<p>
-徐承恩认为，六四的主调，是公义、自由与民主，"爱国"只是主体意识未成熟时的扶手杖。没有"文化中国"包袱的年轻人，承传了自由民主的价值，就自然想要把香港从一个自在的（类）国族（nation in itself），提升为自为的国族（nation for itself）。其实只需重拾起初那朴素的正义感，对焦普世本土皆通行的民主与自由，让"爱国民主运动"成为过去，将之升华为"自由和平纪念日"</p>
-<p>
-<strong>坚持把"六四"故事说下去</strong></p>
-<p>
-香港《独立媒体》发表中学教师言轻观点《纪念六四是为了把故事说下去》，认为"真正悼念的原因只有一个：纪念六四就是为了彰显人性的光辉"。"这些'六四'故事，每一个都说出来都刻骨铭心，每一个都是倖存者的见证，都是对抗专制政权的最有力武器，也是我们了解'六四'真正意义的证据"。</p>
-<p>
-言轻说，历史的沉淀带来了各种不同的论述，而各人的论述定必然引起争论。可是，仍要回归最基本那一点：尽管人们对发生多年的"六四事件"取态不同，但彼此的立场一定不能改变。"我们既然对'毒奶粉事件'、'豆腐渣工程'和'列车追撞事件'等中国社会近年发生的事，都显得忿忿不平的话，那么，每年听着说着这些的'六四'故事，也应该会是义愤填膺"，而且坚持把故事说下去。</p>
-<p>
-<strong>"六四"与"纯粹香港人"</strong></p>
-<p>
-台湾《风传媒》刊载学者方志恒观点《六四争议--折射两种身份认同的碰撞》，认为六四争论核心是两种身份认同的碰撞--"香港中国人"与"纯粹香港人"两种身份认同的冲突。</p>
-<p>
-方志恒认为，八九民运时，香港人全情投入参与，百万人上街声援，整个过程，实际上是一场中国民族主义洗礼，原来出生和成长于英治殖民地的香港人，透过支持和参与八九民运，在情感上与中国大陆重新连接起来。但近年北京改变对港政策，不断加强干预香港事务，却令香港人的身份认同出现重大变化。由捍卫香港而引发出来的政治能量，塑造和强化了一种"纯粹香港人"的身份认同 ── 香港人身份，不再被寄託于中国人身份之下，而是代表着一个独特的政治社群(甚至部分人进一步称之为"香港民族")。</p>
-<p>
-方志恒呼吁世代对话。"上一辈总不能将自己的中国民族意识，强行硬塞给年轻一代，甚至动轧口诛笔伐恶言相向。青年人也要认识昔日塑造上一辈身份认同的时代背景，并在'爱国民主观'和'中国无关论'之间，认真思考中国因素与香港前途的关係，有理有节地深化本土论述"。</p>
-<p>
-<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
