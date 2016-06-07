@@ -17,6 +17,24 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_gaokao_1977_memory" target="bbc-mirror">回顾：1977年恢复全国高考 入学资格变迁</a>
+</h2>
+<p>1977年中国恢复了全国高考，那一年全国570万青年报名进入考场期待改变自己的命运。我那年还是个小学生，但清楚地记得自己哥哥参加高考的情形。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_north_korea_nuclear" target="bbc-mirror">朝鲜承诺发展更多核武器以提高“战略杠杆”</a>
+</h2>
+<p>朝鲜官方媒体说，由于现有核武器有助于提高处理对外关系的战略杠杆，朝鲜承诺发展更多核武器。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_euro2016_security" target="bbc-mirror">欧洲杯在即 英国外交部呼吁球迷警惕</a>
+</h2>
+<p>2016欧洲杯比赛本周五（6月10日）拉开序幕，英国外交部表示，前往巴黎观看欧洲杯足球赛的球迷应该对恐怖袭击保持警惕。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_ana_heyunshi_hongkong_china_market_lancome" target="bbc-mirror">观察：何韵诗事件与“吃中国饭砸中国锅”</a>
 </h2>
 <p>面对中国市场，调整动作的何止是兰蔻。 英国女王私下抱怨中国客人“粗鲁”，国宴上与习近平碰杯笑眯眯的。</p>
@@ -116,24 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/uk/2016/06/160607_eu_referendum_hongkong" target="bbc-mirror">欧盟公投：选民登记大限　华人侨领呼吁英籍港人投票</a>
 </h2>
 <p>英国欧盟公投最后一天接受选民登记，一位华人侨领呼吁合资格英籍香港人踊跃登记，左右大局。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统提名”</a>
-</h2>
-<p>据美联社对美国民主党总统候选人提名的代表人票的统计显示，希拉里·克林顿“夺得民主党总统提名”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统候选人提名”</a>
-</h2>
-<p>据美联社对美国民主党总统候选人提名的代表人票的统计显示，希拉里·克林顿“夺得民主党总统候选人提名”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_china_uk_forum" target="bbc-mirror">中英企业家峰会探索全球产业整合</a>
-</h2>
-<p>来自中英两国逾500位政要和商界领袖周一(6月6日)在伦敦市中心举行“中英企业家峰会”，围绕投资和创新主线，探讨全球产业整合和新的经济形势下的挑战与机遇 。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
