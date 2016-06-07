@@ -105,7 +105,7 @@
 </h2>
 <p>希拉里·克林顿成为美国民主党总统候选人，许多女选民似乎没有欣喜若狂，包括她的铁杆粉丝。这是为什么？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_2016_gaokao_zuowen" target="bbc-mirror">2016中国高考各省作文题引网友热议</a>
 </h2>
