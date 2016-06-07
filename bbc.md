@@ -21,7 +21,7 @@
 </h2>
 <p>中国首次向美国提供2500亿元人民币（约385亿美元）合格境外机构投资者（RQFII）额度，用于购买中国股票和债券等金融资产。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_thai_japan_defence_southsea" target="bbc-mirror">日本防卫大臣访问泰国谈及南海问题</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>2016欧洲杯比赛本周五（6月10日）拉开序幕，英国外交部表示，前往巴黎观看欧洲杯足球赛的球迷应该对恐怖袭击保持警惕。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_ana_heyunshi_hongkong_china_market_lancome" target="bbc-mirror">观察：何韵诗事件与“吃中国饭砸中国锅”</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>继中国常州学校污染事件以及北京毒操场事件之后，大连的一所小学也曝出多名学生流鼻血的情况，该学校的新跑道被疑有毒，不过官方称检测合格。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_analysis_hilary_no_excitement" target="bbc-mirror">希拉里开先河 女选民为何不欣喜若狂？</a>
 </h2>
@@ -123,7 +123,7 @@
 </h2>
 <p>前“学民思潮”召集人黄之锋、学联前秘书长罗冠聪、立法会议员陈伟业及社民连副主席黄浩铭2014年6月11日前往中联办门前示威期间焚烧《一国两制白皮书》，被控妨碍公职人员执行职务罪，周二宣判四人控罪全部不成立。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_china_xinjiang_passport" target="bbc-mirror">新疆伊犁对中国护照申请者采集DNA血样</a>
 </h2>
