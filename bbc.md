@@ -33,7 +33,7 @@
 </h2>
 <p>新疆伊犁警方出入境部门要求申请中国护照与港澳通行证等的居民须采集DNA血液样本，否则不予受理。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_gal_china_gaokao_2016" target="bbc-mirror">中国940万考生参加“史上最严”高考</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>英国欧盟公投最后一天接受选民登记，一位华人侨领呼吁合资格英籍香港人踊跃登记，左右大局。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_clinton_democratic_nomination" target="bbc-mirror">希拉里·克林顿“获得民主党总统提名”</a>
 </h2>
