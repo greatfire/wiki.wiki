@@ -117,7 +117,7 @@
 </h2>
 <p>腾讯的两名创始人马化腾和陈一丹在慈善榜上列前两位，前十名中首次有女慈善家。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160607_press_review_foreign_business" target="bbc-mirror">英媒：中国敌视外国企业遭遇警告</a>
 </h2>
