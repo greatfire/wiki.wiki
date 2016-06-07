@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_world_bank_global_growth" target="bbc-mirror">世界银行调低全球经济增长预测</a>
+</h2>
+<p>世界银行调低了对全球经济增长的预测，表示今年经济增长只有2.4%，远低于在一月份做出的2.9%的预测。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_us_fbi_banks" target="bbc-mirror">联邦调查局警告美银行防范黑客网银偷窃</a>
 </h2>
 <p>在孟加拉国央行的网络被黑客攻击偷钱后，美国联邦调查局警告美国的银行防范这类网络威胁。</p>
@@ -45,7 +51,7 @@
 </h2>
 <p>1977年中国恢复了全国高考，那一年全国570万青年报名进入考场期待改变自己的命运。我那年还是个小学生，但清楚地记得自己哥哥参加高考的情形。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_north_korea_nuclear" target="bbc-mirror">朝鲜承诺发展更多核武器以提高“战略杠杆”</a>
 </h2>
@@ -75,7 +81,7 @@
 </h2>
 <p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_hilary_clinton_fivethings" target="bbc-mirror">希拉里·克林顿：鲜为人知的五件事</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hongkong_joshua_wong" target="bbc-mirror">黄之锋等四人焚烧白皮书 阻差办公罪不成立</a>
 </h2>
 <p>前“学民思潮”召集人黄之锋、学联前秘书长罗冠聪、立法会议员陈伟业及社民连副主席黄浩铭2014年6月11日前往中联办门前示威期间焚烧《一国两制白皮书》，被控妨碍公职人员执行职务罪，周二宣判四人控罪全部不成立。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_china_xinjiang_passport" target="bbc-mirror">新疆伊犁对中国护照申请者采集DNA血样</a>
-</h2>
-<p>新疆伊犁警方出入境部门要求申请中国护照与港澳通行证等的居民须采集DNA血液样本，否则不予受理。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
