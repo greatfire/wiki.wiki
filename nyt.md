@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160607/india-narendra-modi-obama/" target="nyt-mirror">大国领导人中，奥巴马最青睐印度总理？</a>
+</h2>
+<p>印度总理莫迪两年之内第二次造访白宫。在政治信仰上，两国在制衡中国上存在共同利益。此外，双方都出生于草根，被认为是变革性人物，这为私交打下基础。                Jim Bourg/Reuters                2015年，美国总统奥巴马与印度总理莫迪在新德里海得拉巴宫的花园里。                华盛顿——在美国总统贝拉克·奥巴马(Barack Obama)与另一个世界大国领导人的关系当中，没有几个比他与印度总理纳伦德拉·莫迪(Narendra Modi)之间的纽带更加令人不可思议。当莫迪本周二两年之内第二次造访白宫之时，两人之间那种表面上的友善姿态—...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/china-wu-tong-sheng-silk-road/" target="nyt-mirror">“轮回”前主唱与马友友组跨界乐团</a>
 </h2>
 <p>曾经组建了轮回乐队的吴彤，如今作为大师级的笙演奏家，加入了马友友的丝路合奏团，成为中国最成功的跨界音乐人之一。在采访中，他谈及了和笙的情缘以及过去的摇滚岁月。                Shen Yan                跨年夜，吴彤在北京天桥剧场演奏笙。笙是中国传统的吹奏乐器。                作为一位大师级的笙演奏家和歌手，吴彤是中国最成功的跨界音乐人之一。1991年，他和音乐学院的四名同学组建了轮回乐队。2000年，“轮回”成为登上中央电视台舞台的第一支摇滚乐队。最近一些年，吴彤脱下了摇滚外衣，改走不那么喧嚣、但依然充满能量的世界音乐路线。他是马友友的全球性...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160606/cc06rowenahe1/" target="nyt-mirror">在美国上六四课，中国学生心态各异（上）</a>
 </h2>
 <p>何晓清在哈佛开设的“天安门运动历史与记忆”课是海外六四研究的一个中心，让许多来自中国大陆的学生第一次了解六四，也引来一些民族主义者的质疑与攻击。                Catherine Henriette/Agence France-Presse — Getty Images                1989年6月2日的天安门广场。第二天镇压行动开始，1500多人先后被捕入狱。                                    Becky Kwan                    2011年，何晓清在六四新生课程首批学生组织的天安门运动研讨会上。   ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160606/japan-boy-yamato-tanooka-found/" target="nyt-mirror">日本“熊孩子”喝溪水熬过六天获救</a>
-</h2>
-<p>一名七岁日本男童因向汽车扔掷石子被父母留在北海道的山林中。约200名人参与了搜救。近一周后，男童在木屋中被发现，精疲力竭。父母的教育方法在日本国内招致广泛批评。                    Jiji Press, via Agence France-Presse — Getty Images                    田野冈大和，拍摄时间不明。                    东京——日本当局宣布，失踪了近一周的一名7岁男童于周五被人发现，身体没有受伤。他的失踪是因为父母将他留在山路旁，以示惩戒。男童名为田野冈大和(Yamato Tanooka)，上上周六被留在日本...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
