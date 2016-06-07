@@ -27,7 +27,7 @@
 </h2>
 <p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_hilary_clinton_fivethings" target="bbc-mirror">希拉里·克林顿：鲜为人知的五件事</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>劳动法改革在巴黎街头掀起一波接一波的抗议潮。一些评论人士称，法国是欧洲20世纪风格社会主义的最后一座堡垒。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hongkong_joshua_wong" target="bbc-mirror">黄之锋等四人焚烧白皮书 阻差办公罪不成立</a>
 </h2>

@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160607/hermes-birkin-most-expensive-bag-ever-sold/" target="nyt-mirror">为了升值，买黄金不如买包</a>
+</h2>
+<p>随着一款爱马仕柏金包在香港佳士得的拍卖会上成为史上最贵的手袋，名牌包二级市场逐渐浮出水面。对于藏家来说，这些包不仅仅是时尚配饰，更是一种投资，升值表现好过黄金。                Lam Yik Fei for The New York Times                香港佳士得拍卖会上，一只爱马仕喜马拉雅柏金包激起了买家的狂热。它是“世界上最珍贵的手袋”。                                    Lam Yik Fei for The New York Times                    这款12英寸的手袋拥有白金配件，镶嵌着...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hillary-clinton-presidential-race/" target="nyt-mirror">美联社称希拉里已锁定党内总统候选人提名</a>
 </h2>
 <p>美联社的调查显示，希拉里已经获得所需的2382名代表支持，锁定党内总统候选人提名。周二民主党将在加州等六个州进行初选，桑德斯原计划背水一战。                Monica Almeida/The New York Times                希拉里·克林顿本周一在加州的一场竞选活动中。                美联社本周一晚上报道，希拉里·克林顿(Hillary Clinton)获得的代表数已经达到民主党总统候选人提名门槛。此前预计克林顿要到本周二新泽西州的投票结束后，才会稳拿提名。但据美联社的一篇新闻稿，他们周一晚上对超级代表进行了调查，结果显示克林顿已得到...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160606/us-to-press-china-to-curb-industrial-output/" target="nyt-mirror">美国将敦促中国应对产能过剩</a>
 </h2>
 <p>美国财政部长雅各布·卢周日在清华大学说，美国将利用今年的中美战略与经济对话机会，敦促中国削减工业产品的大规模出口，称中国产能过剩影响世界市场。                Andy Wong/Associated Press                美国财政部长雅各布·J·卢周日在北京清华大学讲话。                 北京——上周日，在中美高层会谈的前夕，美国财政部长雅各布·J·卢(Jacob J. Lew)表示，奥巴马政府打算利用此次会谈推动中国削减过剩的工业产量，因为政府补贴的钢材、铝材等产品已经对国外市场形成了严重冲击。 这个会谈被称为中美战略与经济对话，美国和中国...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160606/how-china-fell-off-the-miracle-path/" target="nyt-mirror">中国如何跌下创造经济奇迹的神坛</a>
-</h2>
-<p>经过七年的大力刺激，世界第二大经济体已经变成了一个臃肿的巨人。它的债务缠身，资金却大幅度外流。效仿韩日经济奇迹的梦想难以为继。                China Stringer Network/Reuters                今年5月，河南郑州一个正在拆迁的城中村市场，小贩在等待买主。                多年来，唐纳德·J·特朗普(Donald J. Trump)一直警告大家要留神中国，他说中国在经济上欺人太甚，“正在吃我们的午餐”。特朗普的攻击要点是：北京操纵人民币汇率，让它保持在低位，给中国出口商品提供了不公平的优势。但这说法太有上个十年的风味了。现在中...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
