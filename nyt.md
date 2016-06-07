@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hong-kongs-murder-mystery-who-is-poisoning-the-dogs/" target="nyt-mirror">谁在毒杀香港的宠物狗？</a>
+</h2>
+<p>以宝云道为中心，狗中毒事件30年多年来不断发生，动物保护组织称可能有200只狗被毒死，投毒者身份至今成迷。末代港督彭定康的宠物犬也曾误食毒诱饵，险些丧命。                Lam Yik Fei for The New York Times                在经常有人遛狗的宝云道上，一张旧标语提醒狗主多加小心。                                    Lam Yik Fei for The New York Times                    五月在香港宝云道遛狗的人，这里发生了数十宗毒杀狗只事件。            ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/heng-on-trumps-relationship-with-north-korea/" target="nyt-mirror">金正恩向特朗普示好？（漫画）</a>
 </h2>
 <p>一家朝鲜宣传网站夸赞唐纳德·特朗普，称他是美国总统的合适人选。此前特朗普曾表示，自己愿与金正恩直接会谈，解决朝核问题。                                                一家朝鲜宣传网站夸赞唐纳德·特朗普，称他是美国总统的合适人选。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160603/huawei-technologies-subpoena-iran-north-korea/" target="nyt-mirror">美国政府传唤华为，中美技术安全猜疑日深</a>
 </h2>
 <p>美国怀疑华为向伊朗、朝鲜、古巴等国家出口美国技术，向华为发出了行政传票。中美两国在信息技术与网络完全方面的矛盾日益加深，两国科技企业都卷入了地缘政治。                Aly Song/Reuters                通讯设备领域的大型供应商华为在2014年的营收约为600亿美元。                香港——华为之所以逐渐成为中国最成功的国际技术公司，部分原因在于它开拓了包括英国、印度和肯尼亚在内的多种多样的市场。不过，它也进入了叙利亚和伊朗这样的市场。美国官方对叙利亚限制销售可能被用来侵犯人权的技术产品，而对伊朗实施的制裁直到最近才缓和。于是，华为在这...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政策挑战美国工作狂文化</a>
-</h2>
-<p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
