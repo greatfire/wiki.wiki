@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hillary-clinton-presidential-race/" target="nyt-mirror">美联社称希拉里已锁定党内总统候选人提名</a>
+</h2>
+<p>美联社的调查显示，希拉里已经获得所需的2382名代表支持，锁定党内总统候选人提名。周二民主党将在加州等六个州进行初选，桑德斯原计划背水一战。                Monica Almeida/The New York Times                希拉里·克林顿本周一在加州的一场竞选活动中。                美联社本周一晚上报道，希拉里·克林顿(Hillary Clinton)获得的代表数已经达到民主党总统候选人提名门槛。此前预计克林顿要到本周二新泽西州的投票结束后，才会稳拿提名。但据美联社的一篇新闻稿，他们周一晚上对超级代表进行了调查，结果显示克林顿已得到...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc07rowenahe2/" target="nyt-mirror">在美国上六四课，中国学生心态各异（下）</a>
 </h2>
 <p>何晓清在哈佛开始的“天安门运动历史与记忆”课是海外六四研究的一个中心，这门课让许多来自中国大陆的学生第一次了解六四，同时也引起一些民族主义者的质疑与攻击。                Agence France-Presse                1989年4月在天安门广场，学生抗议者面对军警，哀悼前共产党领导人中的自由派胡耀邦的去世。                                    Courtesy of Rowena Xiaoqing He                    2014年秋季，1989年时被坦克碾断双腿的方政与韦尔斯利学院的学生在一起，左三...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160603/saturn-opposition-rings-titan/" target="nyt-mirror">土星冲日，美丽光环肉眼可见</a>
 </h2>
 <p>这个夏天是观赏土星的好时机。土星将在美东时间周五凌晨3点与太阳和地球排成一线，各地子夜时分，人们可以凭借肉眼观测到土星和它的美丽光环。                NASA                NASA飞船“卡西尼”号拍摄的土星图片。                                    NASA                    土卫六的合成图，由NASA飞船“卡西尼”号拍摄。它是土星最大的卫星。                    从天文学的角度来说，火星和水星是5月的主导者。但现在已经到了6月，土星有了展现自己的机会。我们太阳系的“指环王”会在周五清晨冲...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160603/for-harried-assistants-overtime-rule-may-have-its-downside/" target="nyt-mirror">加班费新政挑战美国工作狂文化</a>
-</h2>
-<p>奥巴马的一项新政策要求雇主给低薪员工支付加班费。但是在美国，年轻人不计报酬地拼命加班已成常态。加班费的规定不仅意味着经济挑战，也是一场文化变迁。                Barry Wetcher/20th Century Fox                在2006年影片《穿普拉达的女王》中，安德烈娅·萨克斯（安妮·海瑟薇饰）不得不忍受要求苛刻的杂志主编米兰达·普里斯特利（梅丽尔·斯特里普饰）。                                    Elizabeth Daniels for The New York Times                   ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>

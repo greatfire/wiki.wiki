@@ -27,7 +27,7 @@
 </h2>
 <p>来自中英两国逾500位政要和商界领袖周一(6月6日)在伦敦市中心举行“中英企业家峰会”，围绕投资和创新主线，探讨全球产业整合和新的经济形势下的挑战与机遇 。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160606_jinjiang_accorhotels" target="bbc-mirror">奥朗德反对中资并购雅高酒店集团</a>
 </h2>
@@ -63,19 +63,19 @@
 </h2>
 <p>美国科学家正试图在猪身上培养出可以用于人体移植的器官。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_zuckerberg_hack" target="bbc-mirror">脸书创始人扎克伯格社交帐号遭黑客攻击</a>
 </h2>
 <p>尽管脸书（Facebook）创始人马克·扎克伯格可能是世界上最大社交网站的负责人，但他并未对黑客免疫。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160606_brexit_affect_premier_league" target="bbc-mirror">英国与欧盟：脱欧对英超足总影响几何？</a>
 </h2>
 <p>英国6月23日举行公投，决定是否脱离欧盟。对外籍球星效力英超习以为常的英国球迷发问，脱欧对英超甚至英国足总旗下各球队有啥影响？</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160606_shangrila_china_usa_south_china_sea" target="bbc-mirror">中国海军上将重申不承认国际仲裁并批评美国</a>
 </h2>
