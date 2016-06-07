@@ -57,7 +57,7 @@
 </h2>
 <p>截至发稿，尚无组织宣称对此次爆炸事件负责，但从近期的几次袭警事件来看，库尔德武装组织扮演了重要角色。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_taiwan_story_university_exam" target="bbc-mirror">台湾的“终身大考”：那些年我们的大学联考</a>
 </h2>
