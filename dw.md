@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J3Kp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：亦敌亦友</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)《南德意志报》周三以"支票4.0战略"为题，刊文分析了中国资本收购德国高科技企业的战略。</p>
+<p>
+"中共政权近一年来一直在宣传其'中国制造2025'战略。和德国的'工业4.0'战略相似，中国的这一经济战略注重的也是工业生产的数字化。机器之间能够相互通信，海量的数据则将催生全新的业务模式。对于许多中国企业来说，这一战略就是国家开出的一张采购清单。在工业数字化浪潮中占据先机的企业，有望获得大笔的政府订单以及财政补贴。而在海外大举收购的中国企业，也不必为资金问题发愁：国有银行会提供相应的贷款。也就是说，如果库卡真的被美的收购，它注定将和中国当局进行紧密合作。"</p>
+<p>
+"这桩收购案在德国政府内引发了忧虑。毕竟，对于德国经济而言，'工业4.0'战略实在太重要了。德国绝不想再错过第二次数字化浪潮。"</p>
+<p>
+文章随后回顾了上周德国经济部长加布里尔试图组织德国企业就库卡收购提出竞争性报价一事。"但是，西门子拒绝了这个提议，该集团能够自己建造完整的工厂，因此告诉柏林，称对机器人制造商暂时不感兴趣。而作为库卡机器人最主要客户的汽车产业，也宣称没有兴趣。很明显，没有人考虑提出竞价。看来，大家都非常担心会惹恼北京的领导人--德国汽车产业极度依赖中国市场。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19317391/18813805" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18813805_401,00.jpg" alt="China Bundekanzlerin Merkel in Peking" title="2015年10月默克尔第8次访华"></a>
+<p>2015年10月默克尔第8次访华</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF%E4%B8%8D%E4%BC%9A%E5%87%BA%E5%8F%B0%E5%BA%93%E5%8D%A1%E6%9D%A1%E6%AC%BE/a-19314426" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德经济部长：不会出台“库卡条款”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦经济部长加布里尔表示，不会因为中国企业有意增持德国库卡公司股份便修法阻挡外国投资。但他呼吁在全球市场上实施公平竞争规则，并警告国家不应插手干预商业竞争。 (08.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%BA%93%E5%8D%A1%E7%8E%B0%E5%9C%A8%E6%98%AF%E5%B0%86%E6%9D%A5%E4%B9%9F%E6%98%AF%E4%B8%80%E5%AE%B6%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-19307691" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁："库卡现在是、将来也是一家德国企业"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国机器人制造商库卡的总裁周日在接受德国《法兰克福汇报》周日版采访时，试图打消政界的忧虑："库卡的基因是德国的，并继续以强势立足德国"。 (05.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BA%93%E5%8D%A1%E7%9A%84%E4%BA%8B%E4%B8%8D%E5%8A%B3%E4%BD%A0%E4%BB%AC%E6%8F%92%E5%98%B4/a-19304966" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：库卡的事，不劳你们插嘴！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>警笛长鸣！中国人想买库卡！德国经济部长加布里尔为此夜不成寐。德国之声记者Henrik Böhme认为，他还是少插手为妙。 (05.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两周前中国家电制造商美的宣布，有意增持德国机器人制造企业库卡股份。如今，欧盟和德国政府内部均传出反对声音。而中国外交部随后表示，正常商业活动不应该被政治化。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：中国商人购买法兰克福-哈恩机场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>位于德国莱法州的法兰克福-哈恩机场是否将改变其不景气的命运？ 一位中国投资商显然对此充满信心。据德新社报道，上海一家贸易公司购买了法兰克福-哈恩机场。
+(06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+《每日镜报》则将目光投向了即将开始的默克尔第9次访华之旅。该报以"竞争之中谋共识"为题，问道：为什么中国资本越来越多地收购欧洲企业？</p>
+<p>
+"中国不再想当西方国家的生产基地，而想转型成高科技制造大国。对这一经济转型的需求非常迫切，印度、越南等国早已能以更低的成本生产商品。通过收购欧洲企业，中国获得的不仅仅是品牌，还有知识。在很多起案例中，中资收购都被视为一种双赢的模式：欧洲企业由此能够迈入中国市场。但在库卡一案中，这一理由似乎不再成立。该公司生产的机器人，早已成功地打入中国市场。"</p>
+<p>
+"对于德国而言，中国既是经济合作伙伴，同时又是竞争对手。德国从对华贸易中获利丰厚，中国早已是德国汽车行业最重要的销售市场，两国之间的年度商品贸易额已经高达1630亿欧元。中国已经是德国的第四大贸易伙伴，仅次于 美国、法国以及荷兰。因此，继续保持良好的对华关系符合德国的利益。"</p>
+<p>
+"但另一方面，德国也愈发感受到来自中国国有企业的压力。许多中国国企的产能远远大于需求，却又能获得极为优惠的电力、贷款、物流服务。这对全球市场都产生了重大影响。中国钢铁行业的产能过剩尤其明显。仅在今年，中国的钢铁过剩产能就达4.3亿吨。"</p>
+<p>
+文章接着指出，中国的产能过剩压低了全球市场的价格，因此，德国政府有意保护本国相关企业免受其害。"与此同时，德国方面还有人担心，中国人会从德国的机械制造行业中偷学相关的技术，中国企业很快就能以更低廉的价格生产机器。德国工业界因此呼吁加强对专利及知识产权的保护。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J3KN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：黄金时代结束？</a>
 </h2>
 <p>
@@ -49,7 +134,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Z0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长：不会出台“库卡条款”</a>
 </h2>
@@ -851,42 +936,6 @@ $('.share_whatsapp').show();
 遗憾的是，作为腐败体制的既得利益者，官员太太们无法摆脱玩偶的命运，煞有介事地承诺向丈夫多吹"枕边风"。而这些丈夫们多有可能"与多名女性发生或保持不正当性关系"，可谓"羌笛何须怨杨柳，春风不度玉门关"！</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1wl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">学运领袖黄之锋阻差办公罪不成立</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港东区法院周二开庭审理前学民思潮召集人黄之锋及其他三名被告前年焚烧《一国两制白皮书》牌匾，并被控阻碍警方灭火一案。法官最终裁定四人无罪。</p>
-<p>
-此次的四名被告分别为香港众志主席罗冠聪、秘书长黄之锋、人民力量立法会议员陈伟业及社民联副主席黄浩铭。2014年6月，黄之锋等四人在中联办门外焚烧《一国两制白皮书》道具，一年后他们被指在示威当天阻挠警察灭火，遭控妨碍公职人员执行职务罪名。黄之锋等人均否认控罪。</p>
-<p>
-香港媒体报道称，法官调阅现场录影，认为集会地点狭窄而且人潮众多，示威者焚烧的物品体积大确实有灭火必要，但被告是否故意阻挠警察职务却存在争议。法官认为，黄之锋虽然阻挡一名警长去路，但并无引起其严重不便，不足以构成法例上的故意阻挠。</p>
-<p>
-《南华早报》引述裁判官李绍豪指出，法庭尊重市民的言论及示威自由，但必须顾及公众安全。对于黄之锋抢员警水樽并蓄意丢掷地上的行为，法官认为黄之锋需要深刻反省。</p>
-<p>
-法院开审此案时，数十名支持者手持象征2014年占中民主运动的黄色雨伞到场声援。19岁的黄之锋在获判无罪后表示，判决结果证明该案是一场"政治打压"。同样被无罪开释的学生运动领导人罗冠聪在开庭前就表示："我们不会向中国当局低头。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19312055/18195486" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18195486_401,00.jpg" alt="Hongkong Proteste 16.01.2015" title="黄雨伞成为香港公民运动的标志"></a>
-<p>黄雨伞成为香港公民运动的标志</p>
-</div> 
-<p>
-2014年末，成千上万示威者占领香港金融中心，诉求更多的自治权利。长达数周的占中运动使香港多条重要道路陷入瘫痪，部分商家或机构近两个月无法营运。用来阻挡警方胡椒喷雾及催泪瓦斯的黄雨伞成为占中运动的象征。当时黄之锋作为学民思潮召集人是占中运动的重要领袖人物之一。</p>
-<p>
-香港政府最终强制解散了抗议活动。香港学联、学民思潮、和平占中以及泛民等团体要求实现"真普选"。根据一项香港政改方案，香港民众在2017年将能首次投票选举行政长官。但北京却保留事先筛选参选人的权力。</p>
-<p>
-学民思潮前召集人黄之锋在今年四月成立了新政党"香港众志"。黄之锋当时表示，香港众志计划用10年推动公投，让香港人自行决定2047年后的命运。1997年香港回归时，邓小平曾经承诺"50年不变"，2047年即该承诺到期之时。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 
 </p>
 <p>
