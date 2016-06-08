@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J2Z0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长：不会出台“库卡条款”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国家电制造商美的有意增持德国机器人制造企业库卡（Kuka），但德国政府内部出现反对声音及担忧。据德国《时代周报》报道，德国政府在夏季前将检视是否有必要收紧《对外经济法》。目前德国的相关法案只允许在内政或国家安全受威胁时，阻止外国企业投资。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>两周前中国家电制造商美的宣布，有意增持德国机器人制造企业库卡股份。如今，欧盟和德国政府内部均传出反对声音。而中国外交部随后表示，正常商业活动不应该被政治化。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E5%8A%A0%E5%A4%A7%E6%8A%95%E8%B5%84%E5%BE%B7%E5%9B%BD%E5%8A%9B%E5%BA%A6-%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%AF%86%E5%88%87%E5%85%B3%E6%B3%A8/a-19289864" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企加大投资德国力度 德国政府密切关注</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>无论是美的大举入股Kuka，福建企业有意收购爱思强（Aixtron），还是中国化工瞄准SGL Carbon。突然之间，中国企业大幅度的加快了投资德国的力度。这已经引起了德国政界的高度关注。 (27.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%AF%B9%E7%BE%8E%E7%9A%84%E5%A2%9E%E6%8C%81%E8%A1%A8%E7%A4%BA%E4%B9%90%E8%A7%82/a-19286527" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁对美的增持表示乐观</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国机器人制造业领头羊库卡总裁对中国美的集团拟增持其股份表示乐观。他认为，中国伙伴将能帮助库卡达成其战略目标，并助其进军中国市场。 (27.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>联邦经济部长加布里尔周三表示，目前没有修法阻挡中国投资者收购行动的计划。加布里尔称："绝对不会出现库卡条款，这是一派胡言。"但他认为，在欧洲层面上应该妥善考虑如何维护公平竞争条件，并制定相关法规。</p>
+<p>
+库卡集团是世界顶级的工业机器人制造商，其机器人在汽车产业中被广泛使用。中国家电制造商美的已持有库卡13.5%的股份，有意增加持股至30%以上。库卡如今的最大股东福伊特集团（Voith）尚未作出进一步表态。福伊特集团总裁、德国经济界亚太委员会（APA）主席林哈德(Hubert Lienhard)表示，该集团将等待美的提出投资要约，届时再就可行选择及该采取的措施作出考量。</p>
+<p>
+加布里尔表示，德国及其他欧洲开放经济体必须就不公平贸易竞争的后果进行磋商；德国及欧洲企业面对的竞争对手来自非开放经济体，这些对手可能获得国家补贴。"我认为我们必须出台相关规定。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19314426/16726559" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16726559_401,00.jpg" alt="Hannover Messe 2013" title="库卡集团是知名工业机器人制造商"></a>
+<p>库卡集团是知名工业机器人制造商</p>
+</div> 
+<p>
+加布里尔称，当各市场的游戏规则不同时，不能让德国企业和德国的工作岗位成为牺牲品。他虽未点名中国，但表示，仅是在名义上加入世界贸易组织（WTO）却不遵守规则，或许在短时间内能获得认同却不能长久。</p>
+<p>
+他认为，欧洲和德国必须就此进行讨论。"开放市场必须建立在公平原则上。"加布里尔强调，此事攸关的不是该不该收紧德国《对外经济法》或保护主义，是为了提倡在相同条件下公平竞争。他指出，眼下的情况并非保护主义冲击市场， 而是开放市场面临国家资金的干预。"在此事上，我认为必须打开天窗说亮话，不能总是退缩。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J2XI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在乌被捕法国人真的计划袭击欧洲杯？</a>
 </h2>
 <p>
@@ -254,7 +319,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Lo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国发声明拒绝接受南海仲裁</a>
 </h2>
@@ -347,7 +412,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2JG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜塞难民营起大火 或为难民所为？</a>
 </h2>
@@ -379,7 +444,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2J0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航飞北京客机因炸弹威胁紧急降落</a>
 </h2>
@@ -856,78 +921,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1rd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：美国不接受新型大国关系，对立将持续</a>
-</h2>
-<p>
-<p>
-<b>德国之声：中美关系因南海冲突和贸易摩擦非常不平静，在此次中美战略与经济对话中，双方有没有释放出一些新的信号？</b></p>
-<p>
-时殷弘：没有什么新的信号。如果说双方发出了一些信号，那就是中美双方还是可以合作的，可以在全球问题领域发掘进一步合作的潜能。在经济、贸易、金融领域，一些小的合作还是可以进行。但是，目前特别重大的战略军事问题的对立--在南海问题上及经贸方面有重大分歧的领域，除了中美把去年9月的网络安全协议再具体化之外，我看不到在重大分歧领域会有突破性、积极进展的任何重大迹象。从这个意义上讲，我没有看到中美双方有任何共同的新的信号。</p>
-<p>
-<b>德国之声：美国国务卿克里尤其强调，在南海问题上，美方唯一的立场就是不要通过单方面行动，而是要通过法律、磋商和外交来解决问题。</b></p>
-<p>
-时殷弘：这是美国几年来一贯的立场。他的这些话是跟中国政府的基本立场对立的。</p>
-<p>
-<b>德国之声：那么美国持续不断的施压可不可能促使中国放弃可能设立的南海防识区的计划？</b></p>
-<p>
-时殷弘：在南海问题上，目前看来没有可能。</p>
-<p>
-<b>德国之声：您认为这个问题将如何发展，双方会不会建立一些机制来防止军事摩擦？</b></p>
-<p>
-时殷弘：在可预见的时间内，中美在南海立场的对立、军事战略的竞争和美国所谓的军事航行自由行动和中国强有力的军事反应大致不会改变。正因如此，中美双方一定会斟酌，防止对立升级，防止危机，会有处理危机、防止军事冲突的商谈和合作。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311737/19308767" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19308767_404,00.jpg" alt="China USA Strategischer und Wirtschaftlicher Dialog in Peking"></a>
-
-</div> 
-<p>
-<b>德国之声：对南海设立防识区的计划您怎么估计？</b></p>
-<p>
-时殷弘：中国政府没有宣布，也没有示意在可预见时间里会宣布南海防空识别区。建立南海防空识别区是中国作为主权国家当然的权利，但中国是否在可预见时间里宣布建立南海防空识别区，我个人认为可能性并不很大。</p>
-<p>
-<b>德国之声：奥巴马在书面致辞中已透露9月份要访华，这也将是他在任期里最后一次访华。您认为在任期结束前最后几个月里，奥巴马的对话政策将是以批评还是和解为基调？</b></p>
-<p>
-时殷弘：我不知道他9月会不会访华，如果访华，可能会在有些问题上争取突破一下。但是我们现在很难看到他争取突破的问题是什么。总的来说，中美关系目前比较困难。</p>
-<p>
-<b>德国之声：您刚谈到中美可能在经济问题上会有小的合作，比如在削减产能的问题上，您认为中方是否会有比较大的动作？</b></p>
-<p>
-时殷弘：中国的过剩产能引起了美国对中国所谓倾销的压力。我想中美在经贸领域、金融领域大的协议不可能有，小的协议当然是比较容易。我怀疑中美是否能在奥巴马任内真正达成双边投资协定。我也很怀疑美国中国就过剩产能问题会达成真正的基本的一致。</p>
-<p>
-<b>德国之声：中方是否会计划等奥巴马的下一任接任后来适时调整呢？</b></p>
-<p>
-时殷弘：这要问习近平主席。我不知道。</p>
-<p>
-<b>德国之声：目前我们也没有看到在朝鲜问题上透露出什么信息。</b></p>
-<p>
-时殷弘：最近美国对朝鲜进行了新的、更严厉的金融制裁。这些已直接或间接伤害到和朝鲜有正常金融关系的一些中国公司。朝鲜高层李洙墉访华，习近平主席接见。在中国为一方，美韩为另一方的朝鲜问题上，似乎正在产生一些重要的新的猜疑和分歧。尽管中国继续严格履行安理会空前广泛、空前严厉的对朝制裁决议，但美韩仍然计划在朝鲜半岛部署萨德反导体系，这是中国坚决反对的。因此在朝鲜问题上，中美在合作的同时，正在出现一些重要的分歧。</p>
-<p>
-<b>德国之声：习近平3年前提出建立新型的大国关系，现在又说要坚持不懈推动这一关系。美国怎么看？</b></p>
-<p>
-时殷弘：美国政府、奥巴马政府从来就没有真正接受过这一概念。</p>
-<p>
-<b>德国之声：那么美方认为中美应该是什么样的关系呢？</b></p>
-<p>
-时殷弘：美方没有提出应是什么关系。</p>
-<p>
-<b>德国之声：所谓新型大国关系，我们可以理解为不冲突、不对抗、相互尊重、合作共赢吗？</b></p>
-<p>
-时殷弘：这不是中国政府的解释。中国政府对此的解释第一是大国关系，所以美国政府不接受，认为中国要追求Power Parity(权力平等）。所谓新型是指你所讲的，但是这里面的一个环节美国政府不接受，也就是互相尊重核心利益。相互的核心利益，比如在南海问题上，美国是不能接受的。这就是美国最近三年来坚持不接受新型大国关系这个根本概念的基本原因。</p>
-<p>
-<b>德国之声：国际上的舆论现在是认为中国是以咄咄逼人的态势想在国际上展示自己的分量，您认为对立的局势会持续下去吗？</b></p>
-<p>
-时殷弘：对立局势会有所波折地持续下去，甚至会有所波折地进一步更严重化。</p>
-<p>
-<b>德国之声：双方可能发生激烈冲突的领域会有哪些，可能性有多大？</b></p>
-<p>
-时殷弘：目前还微乎其微，但和3、5年前相比多少增加了一点儿。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
