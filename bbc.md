@@ -33,7 +33,7 @@
 </h2>
 <p>五角大楼目前将事件归因于飞行技术使用不当，并表示会循恰当的外交和军事途径与中国沟通。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_panama_president_chinese" target="bbc-mirror">巴拿马总统为非法滞留中国公民开绿灯</a>
 </h2>

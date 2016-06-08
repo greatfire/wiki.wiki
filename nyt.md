@@ -32,7 +32,7 @@
 </h2>
 <p>希拉里周二在新泽西州初选中获胜，随后发表讲话，宣布自己获得民主党总统候选人提名。她对桑德斯表示了赞扬，呼吁他的支持者加入到对抗特朗普的阵营中。                    Doug Mills/The New York Times                                        周二，希拉里·克林顿(Hillary Clinton)在新泽西州初选中压倒性地获胜，宣布赢得民主党总统候选人提名。她随即呼吁佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)的支持者和自己团结起来，共同对付唐纳德·特朗普(Donald Trump)。然而，与克林顿机器——...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">除非你够有名，不然还是别“做你自己”</a>
 </h2>
@@ -50,13 +50,13 @@
 </h2>
 <p>从王光美的批斗会上质疑她为什么不需要跪着接受批斗，到作为知青下放黑龙江，最后“困退”回到北京，本文的主角逐渐对毛以及毛时代对人民思想的控制有了清醒的认识。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                受访人简介：董继勤，男，北京市西城区人，1952年出身于工人家庭。文革期间就读于北京市某小学。1969年8月，初中毕业后，下放到黑龙江生产建设兵团三十三团农场（文革前叫854农场）劳动，1975年...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/us-south-china-sea-talks/" target="nyt-mirror">中美战略对话针锋相对，南海问题仍是争论焦点</a>
 </h2>
 <p>美国国务卿约翰·克里与中国国务委员杨洁篪于周二表示，中美对话并未有效解决在南海争议领域的分歧。杨洁篪称中国将坚决反对国际法庭对南海进行的裁决。                Damir Sagolj/Reuters                周三，美国国务卿约翰·克里与中国国务委员杨洁篪在中美战略与经济对话闭幕式上。                北京——美国国务卿约翰·克里与他的中国同行周二对南中国海问题表达了截然不同的立场，表明中美两国之间的年度会谈未能在导致两国关系最不稳定的一个问题上弥合差异。一位美国高级官员还在北京透露，奥巴马总统在三月份的一次会议上曾就海上摩擦问题、以及华盛顿对...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还���谢我们呢</a>
 </h2>
