@@ -38,13 +38,19 @@
 </h2>
 <p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160607/hermes-birkin-most-expensive-bag-ever-sold/" target="nyt-mirror">为了升值，买���金不如买包</a>
 </h2>
 <p>随着一款爱马仕柏金包在香港佳士得的拍卖会上成为史上最贵的手袋，名牌包二级市场逐渐浮出水面。对于藏家来说，这些包不仅仅是时尚配饰，更是一种投资，升值表现好过黄金。                Lam Yik Fei for The New York Times                香港佳士得拍卖会上，一只爱马仕喜马拉雅柏金包激起了买家的狂热。它是“世界上最珍贵的手袋”。                                    Lam Yik Fei for The New York Times                    这款12英寸的手袋拥有白金配件，镶嵌着...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-taiwan-kinmen-lieyu/" target="nyt-mirror">烈屿乡，处在海峡两岸复杂互动的十字路口</a>
+</h2>
+<p>冷战时期，金门曾是美国家喻户晓的名字。虽然许多台湾民众对于台湾是中国组成部分的说法越来越不自在，这些位于两岸间的小岛，似乎有着更为现实的政治考量。                Billy H.C. Kwok for The New York Times                一尊蒋介石的雕像依然巡视着这座岛。在国共内战中输给毛泽东领导的共产党之后，蒋介石于1949年带着国军残部逃到了台湾。                                    Billy H.C. Kwok for The New York Times                    在台湾烈屿...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">除非你够有名，不然还是别“做你自己”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160607/hermes-birkin-most-expensive-bag-ever-sold/" target="nyt-mirror">为了升值，买黄金不如买包</a>
 </h2>
 <p>随着一款爱马仕柏金包在香港佳士得的拍卖会上成为史上最贵的手袋，名牌包二级市场逐渐浮出水面。对于藏家来说，这些包不仅仅是时尚配饰，更是一种投资，升值表现好过黄金。                Lam Yik Fei for The New York Times                香港佳士得拍卖会上，一只爱马仕喜马拉雅柏金包激起了买家的狂热。它是“世界上最珍贵的手袋”。                                    Lam Yik Fei for The New York Times                    这款12英寸的手袋拥有白金配件，镶嵌着...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hillary-clinton-presidential-race/" target="nyt-mirror">美联社称希拉里已锁定党内总统候选人提名</a>
-</h2>
-<p>美联社的调查显示，希拉里已经获得所需的2382名代表支持，锁定党内总统候选人提名。周二民主党将在加州等六个州进行初选，桑德斯原计划背水一战。                Monica Almeida/The New York Times                希拉里·克林顿本周一在加州的一场竞选活动中。                美联社本周一晚上报道，希拉里·克林顿(Hillary Clinton)获得的代表数已经达到民主党总统候选人提名门槛。此前预计克林顿要到本周二新泽西州的投票结束后，才会稳拿提名。但据美联社的一篇新闻稿，他们周一晚上对超级代表进行了调查，结果显示克林顿已得到...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
