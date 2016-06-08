@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/lancome-hong-kong-denise-ho/" target="nyt-mirror">兰蔻取消何韵诗演出，被指“屈服于金钱”</a>
+</h2>
+<p>何韵诗曾积极参与“占中”，并与达赖合影，被大陆官媒称为“港毒藏毒”艺人。中国是兰蔻母公司的第二大市场，这一举动被指自我审查；香港民主政党称其“屈服于金钱”。                TPG/Getty Images                法国化妆品公司兰蔻取消了歌手何韵诗的演唱会，被指屈服于中国。何韵诗曾支持亲民主的占领运动。                                    Lucas Schifres/Getty Images                    2014年香港占领运动期间，何韵诗被带走。                    香港——在...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">中国严厉打击高考作弊，最高可判刑七年</a>
 </h2>
 <p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160607/if-mark-zuckerberg-can-be-a-hacking-victim-so-can-you/" target="nyt-mirror">扎克伯格的账户都会被黑，你要怎么办</a>
 </h2>
 <p>一个黑客团伙自称攻破了扎克伯格的领英、Twitter、Pinterest账号，并在他的Twitter上发表了推文。据称扎克伯格把多个密码设置为“dadada”。                Robert Galbraith/Reuters                扎克伯格的Pinterest、领英、Twitter和Instagram账号被短暂入侵。                你可以从马克·扎克伯格(Mark Zuckerberg)社交媒体密码被盗、数据泄露的事件中汲取好几条教训，但最重要的一条是：不要在多个网站上使用相同的密码。使用不同密码可能既烦人，又费时间，但是只要遵循这个简单...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，奥巴马计划为希拉里助选</a>
-</h2>
-<p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

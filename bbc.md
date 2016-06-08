@@ -21,7 +21,13 @@
 </h2>
 <p>据乌兹别克斯坦航空公司声明说，一架由开罗飞往北京的埃及航空客机因受到炸弹威胁，在乌兹别克斯坦的乌尔根奇迫降。</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_egypt_china_flight_uzbekistan" target="bbc-mirror">埃及飞北京一架客机因“炸弹威胁”迫降</a>
+</h2>
+<p>据乌兹别克斯坦航空公司声明说，一架由开罗飞往北京的埃及航空客机因受到炸弹威胁，在乌兹别克斯坦的乌尔根奇迫降。</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_china_nie_shubin_case_re-trial" target="bbc-mirror">中国最高法院决定重审聂树斌奸杀案</a>
 </h2>
@@ -45,7 +51,7 @@
 </h2>
 <p>希拉里在新泽西州初选胜出，向取得民主党总统选举提名又进一步。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_south_china_sea_china_maritime_philippines" target="bbc-mirror">中国发表南海仲裁案声明：中菲应展开双边谈判</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_ana_heyunshi_hongkong_china_market_lancome" target="bbc-mirror">观察：何韵诗事件与“吃中国饭砸中国锅”</a>
 </h2>
 <p>面对中国市场，调整动作的何止是兰蔻。 英国女王私下抱怨中国客人“粗鲁”，国宴上与习近平碰杯笑眯眯的。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_turkey_bomb_police_bus" target="bbc-mirror">伊斯坦布尔警车爆炸已致11人死亡</a>
-</h2>
-<p>截至发稿，尚无组织宣称对此次爆炸事件负责，但从近期的几次袭警事件来看，库尔德武装组织扮演了重要角色。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
