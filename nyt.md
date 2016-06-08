@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-bernie-sanders-primary/" target="nyt-mirror">希拉里宣布获得民主党总统候选人提名</a>
+</h2>
+<p>希拉里周二在新泽西州初选中获胜，随后发表讲话，宣布自己获得民主党总统候选人提名。她对桑德斯表示了赞扬，呼吁他的支持者加入到对抗特朗普的阵营中。                    Doug Mills/The New York Times                                        周二，希拉里·克林顿(Hillary Clinton)在新泽西州初选中压倒性地获胜，宣布赢得民主党总统候选人提名。她随即呼吁佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)的支持者和自己团结起来，共同对付唐纳德·特朗普(Donald Trump)。然而，与克林顿机器——...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">除非你够有名，不然还是别“做你自己”</a>
 </h2>
 <p>“做自己”是我们在生活、爱情和职场中收到的最典型的建议。而事实上，太真实往往会令你付出代价。其实诚恳地做出改变比追求真实更重要。                Alexis Beauclair                                这将是我人生里最大的一场表演——第一次在TED会议的主舞台上亮相——我已经扔掉了七个版本的草稿。为了寻找一个新的方向，我向同事和朋友征询了意见。“最重要的事，”我问到的第一个人说，“是做你自己。”接下来六个人也给出了同样的建议。我们处在一个讲求真实的年代，“做自己”是我们在生活、爱情和职业中收到的最典型的建议。真实意味着消除你内心坚信的东西和...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/gyeongju-south-korea-japanese-women/" target="nyt-mirror">永远的异乡人：在韩国孤独终老的日本妇女</a>
 </h2>
 <p>日本殖民时期，成千上万的日本女性远嫁韩国，战后她们失去丈夫、家庭，甚至自己的名字，却也无法再回到日本。这些“异乡人”被社会忽视，甚至因为仇日情绪被敌视。                Jean Chung for The New York Times                90岁的八木千代（音）在她位于拿撒勒院的房间里。该疗养院位于韩国庆州市，是上了年纪的日本女性居住的地方。“对我来说，韩国是更好的生活地，因为我在这至少还有个女儿，”八木说。“我女儿每年来看我一次。”                                    Jean Chung for The New Y...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hong-kongs-murder-mystery-who-is-poisoning-the-dogs/" target="nyt-mirror">谁在毒杀香港的宠物狗？</a>
-</h2>
-<p>以宝云道为中心，狗中毒事件30年多年来不断发生，动物保护组织称可能有200只狗被毒死，投毒者身份至今成迷。末代港督彭定康的宠物犬也曾误食毒诱饵，险些丧命。                Lam Yik Fei for The New York Times                在经常有人遛狗的宝云道上，一张旧标语提醒狗主多加小心。                                    Lam Yik Fei for The New York Times                    五月在香港宝云道遛狗的人，这里发生了数十宗毒杀狗只事件。            ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
