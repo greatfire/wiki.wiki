@@ -39,7 +39,7 @@
 </h2>
 <p>希拉里向支持者道谢，指他们让她取得民主党的总统提名，成就女性的历史性一刻。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_euroscepticism_poll" target="bbc-mirror">英国欧盟公投前夕民调：“疑欧派”在欧洲数量增多</a>
 </h2>
@@ -51,7 +51,7 @@
 </h2>
 <p>希拉里在新泽西州初选胜出，向取得民主党总统选举提名又进一步。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_south_china_sea_china_maritime_philippines" target="bbc-mirror">中国发表南海仲裁案声明：中菲应展开双边谈判</a>
 </h2>
