@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_panama_president_chinese" target="bbc-mirror">巴拿马总统为非法滞留中国公民开绿灯</a>
+</h2>
+<p>巴拿马总统胡安卡洛斯‧巴雷拉总统颁布特别行政命令，针对2016年1月1日前合法入境后非法滞留的中国公民提供解套。</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_clearingmarket_visamatercard" target="bbc-mirror">中国向外国银行卡公司开放市场</a>
 </h2>
 <p>中国将允许包括Visa，万事达（Mastercard）等外国银行支付卡公司根据新的规则在中国展开营业。</p>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_japan_boy_forgiveness" target="bbc-mirror">日本北海道失踪获救男童出院 并“原谅”父亲</a>
 </h2>
 <p>田野冈贵之在周一（6月6日）接受东京放送系统电视台（TBS）访问时转述与儿子的对话。他对儿子说：“爸爸让你吃苦了，对不起。” 田野冈大和回应：“你是个好爸爸，我原谅你。”</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/fooc/2016/06/160607_fooc_french_love_demonstrate" target="bbc-mirror">记者来鸿：“我们法国人就是爱示威”</a>
-</h2>
-<p>劳动法改革在巴黎街头掀起一波接一波的抗议潮。一些评论人士称，法国是欧洲20世纪风格社会主义的最后一座堡垒。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
