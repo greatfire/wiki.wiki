@@ -21,13 +21,13 @@
 </h2>
 <p>巴拿马总统胡安卡洛斯‧巴雷拉总统颁布特别行政命令，针对2016年1月1日前合法入境后非法滞留的中国公民提供解套。</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_clearingmarket_visamatercard" target="bbc-mirror">中国向外国银行卡公司开放市场</a>
 </h2>
 <p>中国将允许包括Visa，万事达（Mastercard）等外国银行支付卡公司根据新的规则在中国展开营业。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_world_bank_global_growth" target="bbc-mirror">世界银行调低全球经济增长预测</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>中国首次向美国提供2500亿元人民币（约385亿美元）合格境外机构投资者（RQFII）额度，用于购买中国股票和债券等金融资产。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_thai_japan_defence_southsea" target="bbc-mirror">日本防卫大臣访问泰国谈及南海问题</a>
 </h2>
@@ -63,7 +63,7 @@
 </h2>
 <p>1977年中国恢复了全国高考，那一年全国570万青年报名进入考场期待改变自己的命运。我那年还是个小学生，但清楚地记得自己哥哥参加高考的情形。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_north_korea_nuclear" target="bbc-mirror">朝鲜承诺发展更多核武器以提高“战略杠杆”</a>
 </h2>
