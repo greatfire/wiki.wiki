@@ -17,6 +17,165 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J2Lz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国五月外贸增长乏力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国海关总署周三于北京发布的消息：中国五月份外贸增长仍然乏力，受益于疲软的汇率，中国对外出口以人民币换算同比增长1.2%，进口额增长5.1%。</p>
+<p>
+但是，如果以美元计算，情况显然要糟糕得多。据彭博社的消息，中国五月份的出口以较前一个月两倍的速度下滑了4.1%，远远高于预期值。进口则下降了0.4%，明显低于四月份的10.9%，好于预期值。中国5月份的原油进口增长达六年来之最，矿石进口也大幅增加，自12月份铜矿石的进口量增长幅度超过19%。</p>
+<p>
+中国的外贸数字显示了全球以及国内市场需求疲软，同时也反映了世界第二大经济体促进经济增长的难度。中国对外出口形势严峻，长期来看全球贸易衰退几乎没有缓和的迹象。在过去的12个月中，有10月出口增长出现下滑。作为对外贸易的第一大市场，5月份中国对美国出口下降了12%，对第二大贸易伙伴欧盟的出口也下跌了2.1%。北京试图通过扩大内需以及大型基础项目建设来支持经济增长。</p>
+<p>
+另据路透社消息，周三中国央行下调了经济增长预期，但同时表示，今年中国经济仍将达到6.8%的增长率。与去年同期相比中国外贸萎缩了8%，为全球金融危机爆发以来最差表现。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J2LQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案：男嫌犯父母开"友谊"酒吧后被停职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）萨克森-安哈尔特州内政部长施塔尔克内希特（Holger Stahlknecht）本周初宣布，立即停止男嫌犯的继父Jörg S.德绍警察分局局长的职务，禁止其继续领导该局的工作。</p>
+<p>
+《法兰克福评论报》（Frankfurter Rundschau）引述内政部长施塔尔内希特的表述称，"Jörg S.的做法不符合道德标准，及作为警界领导层应起到的模范作用。"</p>
+<p>
+报道称，男嫌犯的继父Jörg S.和母亲 Ramona S.于上周五为两人的副业--一处花园酒吧的重新开张举行庆祝仪式。而此前一天，被杀害的中国女学生李洋洁的追悼会刚刚举行。两人的儿子Sebastian F.与其女友涉嫌合谋杀害李洋洁。</p>
+<p>
+德绍警察工会主席乌韦·彼得曼（Uwe Petermann）没有对停职提出批评，他说，两名警局工作人员的举动是“不能接受的"。</p>
+<p>
+<b>继父："我们的生活早就受到干扰"</b></p>
+<p>
+德国《图片报》记者参加了花园酒吧的庆祝活动。从曝光的照片上看，男嫌犯Sebastian F.45岁的母亲微笑示人，手持鲜花和香槟。她和丈夫重新开业的酒吧名叫"友谊（Freundschaft）"。</p>
+<p>
+男嫌犯继父、德绍警察分局局长Jörg S.试图向记者澄清为何选择这样一个时间开酒吧。Jörg S.称，"一件事归一件事。""去年8月我们就开始筹备重开酒吧。"</p>
+<p>
+紧接着该报记者问到，国家公务员能干副业开酒吧吗？</p>
+<p>
+男嫌犯母亲Ramona S.表示，她是在承诺遵守非常严格的条件的情况下，才从自己的上级那里得到了开副业的许可。"但如果我告诉您有哪些条件，那我在上级那儿又要惹麻烦了。"</p>
+<p>
+继父Jörg S.说，"不管怎么样，我们的正常生活早就没法好好过了。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313584/19305099" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305099_401,00.jpg" alt="Deutschland Kondolenzbuch für die getötete chinesische Studentin in Dessau" title="5月27日德绍举行悼念李洋洁活动"></a>
+<p>5月27日德绍举行悼念李洋洁活动</p>
+</div> 
+<p>
+<b>对嫌犯父母启动正式立案调查</b></p>
+<p>
+萨克森-安哈尔特州检察院于周一（6月6日）对是否有事实证据显示男嫌犯父母阻挠办案正式立安调查。中德意志广播电台报道，当天，瑙姆堡(Naumburg)检察院发言人特维斯(Klaus Tewes)透露，"已对两人启动了初步调查程序。"</p>
+<p>
+上周日，李洋洁父母启程返回中国。男嫌犯Sebastian F.和其女友因涉嫌杀害李洋洁目前在拘押中。男嫌疑犯曾经因为纵火、侮辱他人, 毁坏财物和人身伤害被立案40多次。5月中旬，李洋洁的尸体在距离其住所不远处的一个灌木丛中被找到。调查人员称，受害者曾受到性侵。</p>
+<p>
+6月11日，旅德留学生、华人华侨计划在杜塞尔多夫、法兰克福等地举行李洋洁悼念活动。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J2Lo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国发声明拒绝接受南海仲裁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）菲律宾向国际仲裁法庭针对中菲南海主权所提出的诉讼案，预计近日将出现结果。中国外交部周三（6月8日）发表声明，坚持通过双边谈判解决中菲的南海争议。</p>
+<p>
+中国对南海多数海域提出主权要求，菲律宾、越南、马来西亚、台湾和文莱对南海的主权声索则有部分重叠。2013年，菲律宾就南海管辖权向国际仲裁法庭提出"南海仲裁案"，但中国多次表明不会接受和参与仲裁，希望通过双边协商解决争议。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%88%98%E7%95%A5%E7%BB%8F%E6%B5%8E%E5%AF%B9%E8%AF%9D%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E8%BA%B2%E4%B8%8D%E5%BC%80%E7%BB%95%E4%B8%8D%E8%BF%87/a-19308370" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美战略经济对话：南海问题躲不开绕不过</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第八轮中美战略与经济对话开幕，中国国家主席习近平感叹两大国之间缺乏信任。周一（6月6日），习近平在致词时表示，"中国和美国必须加强互信。" (06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%AD%E5%9B%BD%E6%9C%9B%E7%BE%8E%E5%8B%BF%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19299730" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南中国海：中国望美勿“选边站队”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>值中美举行第八轮战略与经济对话前夕，中国副外长郑泽光呼吁美方在南海问题上“恪守承诺，不要选边站队” 。本周五，亚洲最大的安全峰会香格里拉对话将在新加坡登场，南中国海局势也将是主要议题。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%94%BF%E5%BA%9C%E5%A6%82%E4%BD%95%E7%8E%A9%E8%BD%AC%E5%8D%97%E6%B5%B7%E6%94%BF%E7%AD%96/a-19292556" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文政府如何“玩转”南海政策？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾在南海仲裁案中将台湾实际管辖的太平岛列为仲裁标的，使台湾在菲中的南海纠纷里意外“躺枪”。台湾前任总统马英九过去大动作维护太平岛主权。随着台湾总统换届，蔡英文政府的南海政策是否会有所转变？ (30.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A1%E7%89%B9%E4%B8%AD%E5%9B%BD%E6%AD%A3%E7%AD%91%E8%B5%B7%E8%87%AA%E6%88%91%E5%AD%A4%E7%AB%8B%E7%9A%84%E9%95%BF%E5%9F%8E/a-19290482" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡特：中国正筑起“自我孤立的长城”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南中国海的主权争议日益加剧。中国近年来积极在该海域填海造岛并布置军事基础设施，引起地区国家的关切。美国防长警告，中国对邻国的挑衅行为是在筑起“自我孤立的长城”。 (28.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%82%B9%E9%83%BD%E4%B8%8D%E6%84%9F%E5%88%B0%E5%AD%A4%E7%AB%8B/a-19252243" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国一点都不感到孤立”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南海仲裁案裁决将至，中国外交部加强舆论攻势。中国外交部一名高级官员本周四表示，中国有关对南海仲裁案不接受、不参与、不承认、不执行的立场得到国际社会的广泛支持，有关仲裁法院对该案没有管辖权。 (12.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国外交部周三发表了中、英文声明稿指出，两国在1995年曾共同发表《中华人民共和国和菲律宾共和国关于南海问题和其他领域合作的磋商联合声明》，同意"有关争议应通过平等和相互尊重基础上的磋商和平友好地加以解决"。</p>
+<p>
+声明写道，中国和菲律宾曾就妥善处理海上争议进行多次磋商，但尚未举行旨在解决有关争议的任何谈判；菲律宾称"有正当理由认为继续谈判已无意义，因而有权提起仲裁"，而"事实与菲方所述完全相反"。</p>
+<p>
+声明指出："中国多次向菲律宾提出建立'中菲海上问题定期磋商机制'的建议，但一直未获菲律宾答复。"</p>
+<p>
+菲律宾外交部拒绝就此作出回应。</p>
+<p>
+<strong>专家：“不该无条件双边会谈”</strong></p>
+<p>
+一名熟悉仲裁案的菲律宾官员透露，马尼拉预计仲裁法庭将于本月发表结果，菲律宾有意保持沉默至仲裁结果出炉。</p>
+<p>
+菲律宾前外交部长德尔·罗萨里奥（Albert del Rosario）与一名美国安全专家周二在菲律宾国防大学的一场座谈会上表示，菲律宾候任总统杜特尔特（Rodrigo Duterte）不应该为了解决南海争端便同中国举行无条件双边会谈。杜特尔特此前曾表示，他不想与中国开战，或将与中方举行双边对话。</p>
+<p>
+中国外交部重申坚持通过谈判协商解决争议，"不接受任何诉诸第三方的争端解决方式，不接受任何强加于中国的争端解决方案"。与此同时，中国也强调"中菲双边谈判的大门始终是敞开的"。</p>
+<p>
+"中国敦促菲律宾立刻停止推进仲裁程序的错误举动，回到通过双边谈判解决中菲在南海的有关争议的正确道路上来。"</p>
+<p>
+菲律宾向海牙的常设仲裁法院提出，中国所主张的"九段线"违反《联合国海洋法公约》，因此中国的"历史权利依据"无效。</p>
+<p>
+本周二，美国国务卿克里在美中战略与经济对话上呼吁通过磋商，和平解决南海纠纷。中国则向美方表示，将会扮演建设性角色守护南海和平稳定。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J2JG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜塞难民营起大火 或为难民所为？</a>
 </h2>
 <p>
@@ -63,7 +222,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2G9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选：希拉里自称打赢最后一役</a>
 </h2>
@@ -772,181 +931,6 @@ rechts
 土耳其左派极端地下组织革命人民解放党阵线（DHKP-C）也曾经在土耳其发动过攻击。另外，土耳其也遭到了来自叙利亚的报复性攻击。恐怖组织"伊斯兰国"去年已发动了一系列的袭击，造成多人死亡。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1Ry?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟在华企业希望机会均等</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国欧盟商会同罗兰贝格企业咨询公司公布的刚刚出炉的"2016商业信心调查"，包含了对506家在华作业的欧盟国家公司的问卷，大约占全部欧洲在华公司的40%。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E9%A9%BB%E5%8D%8E%E5%95%86%E4%BC%9A%E4%BB%8D%E5%AF%B9%E5%8F%8D%E6%81%90%E6%B3%95%E6%84%9F%E5%88%B0%E5%BF%A7%E8%99%91/a-18946586" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟驻华商会仍对反恐法感到忧虑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟驻华商会周一发布一份声明称对中国新出台的反恐法仍感忧虑，虽然该法已删除了一些有关网络安全的内容。 (29.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%9C%A8%E5%8D%8E%E4%BC%81%E4%B8%9A%E7%9A%84%E9%BB%84%E9%87%91%E6%97%B6%E4%BB%A3%E7%BB%93%E6%9D%9F%E4%BA%86/a-18932325" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧洲在华企业的黄金时代结束了？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德新社发表文章指出，中国经济增长放缓，改革意志不坚，风险系数加大。外国在华企业对前景深感忧虑。 (21.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A8%E5%8D%8E%E6%AC%A7%E7%9B%9F%E5%95%86%E4%BC%9A%E8%AF%9F%E7%97%85%E4%B8%AD%E5%9B%BD%E5%95%86%E5%8A%A1%E7%8E%AF%E5%A2%83/a-18700518" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">在华欧盟商会诟病中国商务环境</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>增速放缓、改革延宕、贸易壁垒重重：对在华欧洲企业来说，麻烦日积。在华欧盟商会本年度报告显示，欧洲企业相信，往后局面会更严峻。 (08.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E6%B5%AA%E6%BD%AE%E5%B8%AD%E5%8D%B7%E6%AC%A7%E6%B4%B2/a-18542152" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资浪潮席卷欧洲</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一份有关中国对欧投资的详细研究报告指出，过去10多年间，中国对欧投资从零到有飙升至140亿欧元。中国的首波投资浪潮正抵达欧洲。 (26.06.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-这份调查对北京直白地提出批评。虽然报告指出，经济增长的疲软不仅对外国企业产生负面影响，中国企业同样遭殃。不过，对外国企业更难的是，"商业环境日益敌对化，而框架条件有利于当地企业的现象依旧没有变化"。</p>
-<p>
-中国欧盟商会主席武特克（Jörg Wuttke）对德国之声表示，北京听见了欧盟企业的不满声音，"我们去协商，尤其同中共内部的改革派。"至于结果，还要再等等，"改革"二字已说得熟烂，但常是雷声大，雨点小。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19310146/18809977" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18809977_404,00.jpg" alt="Joerg Wuttke Peking China " title="中国欧盟商会主席武特克"></a>
-<p>中国欧盟商会主席武特克</p>
-</div> 
-<p>
-至少对未来3年，受访公司表示前景黯淡，即便如此，它们中的大多数不会撤销中国业务。55%的公司甚至表示，如果空间增大，可以进行更多的投资。</p>
-<p>
-去年欧盟在华投资额下降了9%，降至100亿欧元以下，而同期中国在欧洲的投资却增长了两倍、甚至3倍。</p>
-<p>
-武特克举例说，中国的建筑业限制特别严格，因此欧洲公司很难跨入这里的门槛。"汽车领域，外国公司股份不得超过50%，银行业活动的空间很狭小，保险业亦如此。在整个服务领域，限制外资的措施一个接一个。"</p>
-<p>
-<b>外国康采恩有了强劲的竞争者</b></p>
-<p>
-武特克说，悲观情绪在大企业那里扩散得更广，中小企业相对好些。在中国经营已久的公司同刚刚在那里起步不到5年的公司相比，前者更显出悲观。</p>
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,19306980_4,00.png" alt="Infografik Wachstumsaussichten Business in China Englisch">
-</div> 
-<p>
-其中的原因是，第一代进入中国的公司现在感受到"下行"，此外大型康采恩现在有了强劲的中国对手，而后来者以及中小企业都没有经历过这些。在再生能源、核能以及轨道车辆领域，中国已成为"世界冠军"。</p>
-<p>
-武特克还举了"长城"汽车的例子，"他们可以说天下无敌。中国人生产了更好的SUV，之后，欧洲人才从沉睡中醒来发现，SUV是汽车制造的一个重要领域。"</p>
-<p>
-<b>裁判穿着对方的球衣</b></p>
-<p>
-欧盟商会不是欧盟的官方机构，而是受到欧盟以及中国政府承认的代表欧洲企业利益的协会。对它而言，最重要的莫过于欧洲公司在中国获得平等的市场准入权。</p>
-<p>
-武特克认为，游戏完全不平等，"中国工商银行可以在几天内在欧洲任何一个地方新开多家分行，但反过来却不行。我们在中国面对的是一座长城。中国发改委发给我们一份投资目录，规定我们可以在哪里投资，哪里不行，哪里可以部分投资。"这在欧洲无法想象，在欧洲，人们可以在葡萄酒业、港口、机场以及任何一个地方投资。武特克说，"我们在中国踢足球，而裁判却穿着对方的球衣。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1Kn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">希拉里·克林顿的问题在哪儿？</a>
-</h2>
-<p>
-<p>
-（德国中文网）"她在选战中最大的问题之一是公众印象"，纽约大学的美国政策专家亚当·拉米（Adam Ramey)在阿布扎比这样说道："不管是特朗普，还是克林顿，声誉都不太好。他们是两大党有史以来的选战中声誉最糟的候选人。"</p>
-<p>
-据Real Clear Politics网站的调查，目前有55.8%的美国人对克林顿的评价是负面的，只有37.6%的受调查者对她评价积极。共和党未来候选人特朗普的支持率比克林顿差不了多少。对特朗普作出负面评价的美国人占58%，对其作出正面评价的为35.4%。民调还显示，许多选民，包括民主党党员，都不喜欢或者不信任克林顿。她的党内竞争对手桑德斯不久前因肯塔基州的选举结果接近而要求重新计票。亚当·拉米认为，这也是许多民主党人对希拉里·克林顿缺乏信任的一个信号。</p>
-<p>
-他说："诚实可信是她的核心问题，其它都由此衍生，包括所谓的"电邮门"、有关民主党超级代表的讨论以及迟迟无法明显击败桑德斯的问题。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19309701/19285328" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19285328_404,00.jpg" alt="USA Republikaner Donald Trump in Anaheim" title="特朗普迄今以反精英、反体制候选人的形象获得成功"></a>
-<p>特朗普迄今以反精英、反体制候选人的形象获得成功</p>
-</div> 
-<p>
-<b>体制的一部分</b></p>
-<p>
-在一个公众对现有体制表现出极大愤怒的选举年，曾是国务卿、参议员和第一夫人的克林顿很容易成为政治靶子。除了桑德斯外，特朗普也瞄准了她。</p>
-<p>
-在通往共和党候选人的道路上，特朗普成功地搭上了反体制的顺风车。这对克林顿并非好消息，因为在最后的选战中，特朗普会毫无留情地用"反体制"这张牌对付克林顿。英国伯明翰大学美国研究教授斯科特·卢卡斯（Scott Lucas)说，特朗普迄今以反精英、反体制候选人的形象获得成功，这从克林顿的角度看着特别令人生气，因为特朗普实际上是精英和现有体制的典范。</p>
-<p>
-他说："这是一场骗局。两位候选人很明显都属于现有体制。特朗普是现有经济体制的一部分，克林顿是现有政治体制的一部分。"卢卡斯接着说道，但和克林顿不同，房地产大亨、电视明星和自称纽约亿万富翁的特朗普却让选民以为他不属于受憎恨的现有体制。他今后是否能够作为反体制的候选人继续赢得选民的支持，将在选举中起关键作用。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19309701/19308262" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19308262_404,00.jpg" alt="USA Hillary Clinton" title="希拉里·克林顿在选战集会上"></a>
-<p>希拉里·克林顿在选战集会上</p>
-</div> 
-<p>
-<b>真实</b></p>
-<p>
-卢卡斯说："重要的是，希拉里·克林顿不像比尔·克林顿那么受欢迎，比尔过去受欢迎，现在也受欢迎。而希拉里在公众亮相中显得非常不知所措，不管是在选举集会上还是和民众的会面中。"许多美国人认为克林顿非常呆板、不真实，以至于在她公开出场和表态后经常会让人思忖，她在这个议题上的想法真实想法到底是什么？纽约大学美国政策专家拉米说："她的丈夫克林顿是适应时代精神的高手，他平易近人、受人欢迎，这是希拉里迄今没有做到的。"</p>
-<p>
-特朗普虽然时常语出惊人、气焰嚣张、还曾更换党派，但也许正因如此，他显得更真实。卢卡斯说："特朗普就像一个糟糕的政治爵士乐手，心里想什么就说什么。这一点什么时候会成为他的致命伤有待密切观察。"但是，对希拉里·克林顿来说，寄希望于特朗普搬起石头砸自己的脚是不够的。拉米说，"如果希拉里真想有机会取胜，那么她的言谈举止必须表现出一定的人性光辉，必须能够和普通的选民进行真实的交流。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1eZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美联社：希拉里凑足党代表票，提名已是囊中物</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美联社报道称，根据其对初选、预选的党代表票数统计以及一项对"超级代表"的调查显示，希拉里已达到拿下民主党总统候选人提名所需的2383张代表人票。</p>
-<p>
-报道称，目前希拉里在初选中获得了1812张党代表票，同时稳获571名"超级代表"的支持，已经达到了获得提名的门槛。所谓的"超级代表"是无需经过初选的党内知名人士，其中包括现任或者前任政府官员、党内重要人士，他们可以按照自己的喜好投票，无需遵从各自所在州的初选投票结果。</p>
-<p>
-周一（6月6日）在加州长滩的一场集会上，希拉里对这一好消息表示欢迎，但敦促支持者们继续集中精力，迎接下面6州的初选。</p>
-<p>
-"根据这一消息，我们正面临一个前所未有的历史性时刻。然而我们仍有很多工作要做，不是吗？我们明天有6场初选，我们会努力争取每一张选票，特别是在加州这里"，希拉里说。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19310927/19297372" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19297372_404,00.jpg" alt="USA Cathedral City Bernie Sanders in Kalifornien " title="在加州进行选战宣传的桑德斯"></a>
-<p>在加州进行选战宣传的桑德斯</p>
-</div> <p>
-<b>桑德斯团队批评媒体</b></p>
-<p>
-作为希拉里在民主党党内的对手，桑德斯的选战团队对媒体提出批评。</p>
-<p>
-"很不幸，媒体急于作出判断，不顾民主党全国委员会之前的明确表态--在超级代表今年夏天在大会上实际投票前，对其投票倾向进行统计是错误的"，桑德斯的发言人布里格斯（Michael Briggs）说。他还称，桑德斯会说服这些超级代表，他是迎战共和党候选人特朗普的最强人选。</p>
-<p>
-目前，希拉里在总体票数和党代表支持方面，都明显领先桑德斯。</p>
-<p>
-在今年7月费城的民主党全国代表大会上，希拉里将正式获得她在民主党内的候选人提名。这将让她成为首位获得该提名女性。这位前第一夫人在周一信誓旦旦地称，她将在大选中迎战特朗普，并战胜他。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
