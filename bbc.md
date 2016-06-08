@@ -27,7 +27,7 @@
 </h2>
 <p>世界银行调低了对全球经济增长的预测，表示今年经济增长只有2.4%，远低于在一月份做出的2.9%的预测。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_us_fbi_banks" target="bbc-mirror">联邦调查局警告美银行防范黑客网银偷窃</a>
 </h2>
@@ -45,7 +45,7 @@
 </h2>
 <p>日本防卫大臣中谷元与泰国国防部长巴威·翁素万在曼谷就南海争议为主的议题举行了会谈。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_vid_new_ma_yoyo_music_mission" target="bbc-mirror">视频：大提琴家马友友的音乐和平使命</a>
 </h2>
