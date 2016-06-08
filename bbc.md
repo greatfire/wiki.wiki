@@ -45,7 +45,7 @@
 </h2>
 <p>中国外交部星期三（6月8日）就南海仲裁案发布声明，强调中国在领土和海洋划界问题上不接受任何强加于中国的争端解决方案，呼吁中国和菲律宾“通过双边谈判”解决在南海的有关争议。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_east_china_sea_usa_jet_safety" target="bbc-mirror">美国指中国战机东海上空“不安全”拦截美军侦察机</a>
 </h2>
@@ -81,7 +81,7 @@
 </h2>
 <p>在孟加拉国央行的网络被黑客攻击偷钱后，美国联邦调查局警告美国的银行防范这类网络威胁。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_us_rqfii" target="bbc-mirror">中国向美国进一步开放投资股票债券市场</a>
 </h2>
