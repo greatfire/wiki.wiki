@@ -63,7 +63,7 @@
 </h2>
 <p>五角大楼目前将事件归因于飞行技术使用不当，并表示会循恰当的外交和军事途径与中国沟通。</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_ali_obama" target="bbc-mirror">拳王阿里逝世：总统奥巴马将缺席追思会</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>世界银行调低了对全球经济增长的预测，表示今年经济增长只有2.4%，远低于在一月份做出的2.9%的预测。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_us_fbi_banks" target="bbc-mirror">联邦调查局警告美银行防范黑客网银偷窃</a>
 </h2>

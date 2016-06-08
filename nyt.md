@@ -62,13 +62,19 @@
 </h2>
 <p>从王光美的批斗会上质疑她为什么不需要跪着接受批斗，到作为知青下放黑龙江，最后“困退”回到北京，本文的主角逐渐对毛以及毛时代对人民思想的控制有了清醒的认识。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                受访人简介：董继勤，男，北京市西城区人，1952年出身于工人家庭。文革期间就读于北京市某小学。1969年8月，初中毕业后，下放到黑龙江生产建设兵团三十三团农场（文革前叫854农场）劳动，1975年...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/us-south-china-sea-talks/" target="nyt-mirror">中美战略对话针锋相对，南海问题仍是争论焦点</a>
 </h2>
 <p>美国国务卿约翰·克里与中国国务委员杨洁篪于周二表示，中美对话并未有效解决在南海争议领域的分歧。杨洁篪称中国将坚决反对国际法庭对南海进行的裁决。                Damir Sagolj/Reuters                周三，美国国务卿约翰·克里与中国国务委员杨洁篪在中美战略与经济对话闭幕式上。                北京——美国国务卿约翰·克里与他的中国同行周二对南中国海问题表达了截然不同的立场，表明中美两国之间的年度会谈未能在导致两国关系最不稳定的一个问题上弥合差异。一位美国高级官员还在北京透露，奥巴马总统在三月份的一次会议上曾就海上摩擦问题、以及华盛顿对...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160608/cc08defectorqa/" target="nyt-mirror">自由的新生，听脱北女孩讲述她的故事</a>
+</h2>
+<p>李炫秀曾是30万滞留中国的朝鲜脱北者之一。与他们相比，如今定居韩国的她是幸运的。李炫秀在首尔家中接受纽约时报中文网的专访，谈及自由的滋味和关于宗教的复杂情感。                Fred Dufour/Agence France-Presse — Getty Images                李炫秀                “每当有人问我多大了，我就会说，我才7岁。那是我获得自由之后的年龄。”脱北女孩李炫秀选择用这样的方式来表达她对“自由”的看法。17岁的时候，她趁鸭绿江结冰时跨过边境来到中国；28岁的时候，她冒险前往韩国，并从此在这个曾经的“敌对”国家定居；新生活...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/lancome-hong-kong-denise-ho/" target="nyt-mirror">兰蔻取消何韵诗演出，被指“屈服于金钱”</a>
 </h2>
@@ -77,6 +83,12 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">中国严厉打击高考作弊，最高可判刑七年</a>
+</h2>
+<p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">���国严厉打击高考作弊，最高可判刑七年</a>
 </h2>
 <p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
 <p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc07rowenahe2/" target="nyt-mirror">在美国上六四课，中国学生心态各异（下）</a>
 </h2>
 <p>何晓清在哈佛开始的“天安门运动历史与记忆”课是海外六四研究的一个中心，这门课让许多来自中国大陆的学生第一次了解六四，同时也引起一些民族主义者的质疑与攻击。                Agence France-Presse                1989年4月在天安门广场，学生抗议者面对军警，哀悼前共产党领导人中的自由派胡耀邦的去世。                                    Courtesy of Rowena Xiaoqing He                    2014年秋季，1989年时被坦克碾断双腿的方政与韦尔斯利学院的学生在一起，左三...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，奥巴马将助阵希拉里</a>
-</h2>
-<p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160607/if-mark-zuckerberg-can-be-a-hacking-victim-so-can-you/" target="nyt-mirror">扎克伯格的账户都会被黑，你要怎么办</a>
-</h2>
-<p>一个黑客团伙自称攻破了扎克伯格的领英、Twitter、Pinterest账号，并在他的Twitter上发表了推文。据称扎克伯格把多个密码设置为“dadada”。                Robert Galbraith/Reuters                扎克伯格的Pinterest、领英、Twitter和Instagram账号被短暂入侵。                你可以从马克·扎克伯格(Mark Zuckerberg)社交媒体密码被盗、数据泄露的事件中汲取好几条教训，但最重要的一条是：不要在多个网站上使用相同的密码。使用不同密码可能既烦人，又费时间，但是只要遵循这个简单...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
