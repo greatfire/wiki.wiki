@@ -17,9 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_clinton_new_jersey" target="bbc-mirror">美国大选2016：希拉里胜出新泽西州初选</a>
+</h2>
+<p>希拉里在新泽西州初选胜出，向取得民主党总统选举提名又进一步。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_south_china_sea_china_maritime_philippines" target="bbc-mirror">中国发表南海仲裁案声明：中菲应展开双边谈判</a>
 </h2>
 <p>中国外交部星期三（6月8日）就南海仲裁案发布声明，强调中国在领土和海洋划界问题上不接受任何强加于中国的争端解决方案，呼吁中国和菲律宾“通过双边谈判”解决在南海的有关争议。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_east_china_sea_usa_jet_safety" target="bbc-mirror">美国指中国战机东海上空“不安全”拦截美军侦察机</a>
+</h2>
+<p>五角大楼目前将事件归因于飞行技术使用不当，并表示会循恰当的外交和军事途径与中国沟通。</p>
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_2016_gaokao_zuowen" target="bbc-mirror">2016中国高考各省作文题引网友热议</a>
 </h2>
 <p>中国各省2016高考作文题目公布，引发众网友吐槽。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_hurun_charity_list" target="bbc-mirror">2016胡润慈善榜出炉 “园林皇后”进前十</a>
-</h2>
-<p>腾讯的两名创始人马化腾和陈一丹在慈善榜上列前两位，前十名中首次有女慈善家。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/press_review/2016/06/160607_press_review_foreign_business" target="bbc-mirror">英媒：中国敌视外国企业遭遇警告</a>
-</h2>
-<p>《金融时报》周二（6月7日）继续关注在北京举行的中美高层对话，其间美国财政部长称，外国跨国公司在中国感觉日益不受欢迎。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
