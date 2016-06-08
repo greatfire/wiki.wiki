@@ -45,13 +45,13 @@
 </h2>
 <p>巴拿马总统胡安卡洛斯‧巴雷拉总统颁布特别行政命令，针对2016年1月1日前合法入境后非法滞留的中国公民提供解套。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_clearingmarket_visamatercard" target="bbc-mirror">中国向外国银行卡公司开放市场</a>
 </h2>
 <p>中国将允许包括Visa，万事达（Mastercard）等外国银行支付卡公司根据新的规则在中国展开营业。</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_world_bank_global_growth" target="bbc-mirror">世界银行调低全球经济增长预测</a>
 </h2>
