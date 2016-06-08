@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_china_nie_shubin_case_re-trial" target="bbc-mirror">中国最高法院决定重审聂树斌奸杀案</a>
+</h2>
+<p>中国官方媒体报道，最高人民法院已决定重审1995年判决并执行死刑的聂树斌故意杀人、强奸妇女案，这是一起争议多时并牵涉两名死刑犯的旧案。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_hillary_clinton_nomination_speech" target="bbc-mirror">美国大选：希拉里感谢支持者助其嬴得民主党总统提名</a>
 </h2>
 <p>希拉里向支持者道谢，指他们让她取得民主党的总统提名，成就女性的历史性一刻。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>在孟加拉国央行的网络被黑客攻击偷钱后，美国联邦调查局警告美国的银行防范这类网络威胁。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_us_rqfii" target="bbc-mirror">中国向美国进一步开放投资股票债券市场</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_taiwan_story_university_exam" target="bbc-mirror">台湾的“终身大考”：那些年我们的大学联考</a>
 </h2>
 <p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_hilary_clinton_fivethings" target="bbc-mirror">希拉里·克林顿：鲜为人知的五件事</a>
-</h2>
-<p>希拉里曾经有过多种身份，既当选过参议员也出任过国务卿，但是你知道她还曾获得格莱美奖吗？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
