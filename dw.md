@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J2Qj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">影后化身大亨：谁是“斯特朗普”？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在纽约中央公园的舞台上，化着橙色妆容、蓄着大背头、带着假肚腩、系着红领带的"斯特朗普"与观众见面！</p>
+<p>
+这是三度荣获奥斯卡影后的梅丽尔·斯特里普（Meryl Streep）的最新角色--在舞台剧中扮演共和党总统参选人特朗普（Donald J. Trump）。据《纽约时报》报道，除了在外形方面大下功夫外，斯特里普也使用假声--模仿特朗普浮夸的声线。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Meryl Streep dressed up like Donald Trump tonight and Christine Baranski loved it. Sometimes the world is perfect. <a href="https://t.co/NLg9FSUYiK">pic.twitter.com/NLg9FSUYiK</a></p>— Jack Moore (@JackPMoore) <a href="https://twitter.com/JackPMoore/status/740074838161686529">2016年6月7日</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+纽约中央公园德拉科特剧院周一（6月6日）晚的这场演出，其实是其今夏莎士比亚戏剧节的一部分。斯特里普在当晚压轴出场，与她配对手戏的是扮演希拉里·克林顿的女演员克里斯汀·芭伦斯基（Christine Baranski）。两人上演了二重唱，唱的是音乐剧《吻我凯特》（Kiss Me, Kate）中的片断"Brush Up Your Shakespeare"。</p>
+<p>
+德拉科特剧院的艺术总监尤斯蒂（Oskar Eustis）对《纽约时报》说，这个表演完全是斯特里普自己的点子，"她非常肯定她可以胜任"。</p>
+<p>
+事实上，尤斯蒂称，他在这位奥斯卡影后当晚上台前，根本没有看过她定妆的样子。因此，即便是对于组织方而言，她的表演也很新奇。</p>
+<p>
+此外，斯特里普是希拉里的支持者，这恐怕也是她愿意将这个滑稽、可笑的"斯特朗普"搬上舞台的原因。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J2MZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">音乐会取消引抗议 兰寇香港关门一天</a>
 </h2>
 <p>
@@ -193,7 +224,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Lo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国发声明拒绝接受南海仲裁</a>
 </h2>
@@ -286,7 +317,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2JG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜塞难民营起大火 或为难民所为？</a>
 </h2>
@@ -318,7 +349,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2J0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航飞北京客机因炸弹威胁紧急降落</a>
 </h2>
@@ -920,40 +951,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1kN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山西一把手：曾经腐败一坨坨，如今官员不敢腐</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）山西在2014年经历了官场大地震，省内高官接连落马。在反腐风暴中，原吉林省委书记王儒林于2014年9月被空降到山西主持工作。</p>
-<p>
-本周二（6月7日），中纪委网站在醒目的位置刊登着：山西省委书记王儒林做客"在线访谈"。报道称，王儒林就"担负全面从严治党政治责任把握运用监督执纪'四种形态'"这一主题与网友进行交流。不过从视频来看，更像是这位山西省委书记的工作报告。</p>
-<p>
-访谈中，王儒林称，目前山西"不敢腐的氛围日益浓厚，不能腐、不想腐的效应初步显现，反腐败斗争压倒性态势正在形成"，反腐工作取得"比较明显成效"。</p>
-<p>
-山西是中国的主要产煤区之一。在过去十年里，伴随着中国能源需求的增加，该省的GDP也持续上扬。一些媒体报道认为，该省腐败问题与领导干部为添政绩、单纯追求经济数字密不可分。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311287/18147047" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18147047_404,00.jpg" alt="Ling Jihua" title="令计划被看作是山西帮的代表人物"></a>
-<p>令计划被看作是山西帮的代表人物</p>
-</div> 
-<p>
-与此同时，令计划等落马高官与山西有着无数瓜葛，因此也有"山西帮"的说法。</p>
-<p>
-国务院副总理马凯去年批评，"严重的腐败现象是山西身上的毒瘤"。省委书记王儒林也毫不掩饰地用"一坨一坨"、"塌方式"，来形容山西的腐败问题。</p>
-<p>
-在周二的访谈中，王儒林表示，一年多来查办了5名市委书记，"扭转了在这之前14年没有查处过市委书记腐败案件的被动局面"。</p>
-<p>
-他同时强调，山西省在反腐败时注重思想工作，"对主动交代和被查出问题的区别对待"。据王儒林称，仅仅在4月，山西就有5646人主动向纪检监察机关交代其违纪问题，还有2万多人次主动退还所收的赃款，总额超过了1.7亿元。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
