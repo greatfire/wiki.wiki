@@ -44,13 +44,13 @@
 </h2>
 <p>从王光美的批斗会上质疑她为什么不需要跪着接受批斗，到作为知青下放黑龙江，最后“困退”回到北京，本文的主角逐渐对毛以及毛时代对人民思想的控制有了清醒的认识。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                受访人简介：董继勤，男，北京市西城区人，1952年出身于工人家庭。文革期间就读于北京市某小学。1969年8月，初中毕业后，下放到黑龙江生产建设兵团三十三团农场（文革前叫854农场）劳动，1975年...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/us-south-china-sea-talks/" target="nyt-mirror">中美战略对话针锋相对，南海问题仍是争论焦点</a>
 </h2>
 <p>美国国务卿约翰·克里与中国国务委员杨洁篪于周二表示，中美对话并未有效解决在南海争议领域的分歧。杨洁篪称中国将坚决反对国际法庭对南海进行的裁决。                Damir Sagolj/Reuters                周三，美国国务卿约翰·克里与中国国务委员杨洁篪在中美战略与经济对话闭幕式上。                北京——美国国务卿约翰·克里与他的中国同行周二对南中国海问题表达了截然不同的立场，表明中美两国之间的年度会谈未能在导致两国关系最不稳定的一个问题上弥合差异。一位美国高级官员还在北京透露，奥巴马总统在三月份的一次会议上曾就海上摩擦问题、以及华盛顿对...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还���谢我们呢</a>
 </h2>
@@ -130,6 +130,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/gyeongju-south-korea-japanese-women/" target="nyt-mirror">永远的异乡人：在韩国孤独终老的日本���女</a>
+</h2>
+<p>日本殖民时期，成千上万的日本女性远嫁韩国，战后她们失去丈夫、家庭，甚至自己的名字，却也无法再回到日本。这些“异乡人”被社会忽视，甚至因为仇日情绪被敌视。                Jean Chung for The New York Times                90岁的八木千代（音）在她位于拿撒勒院的房间里。该疗养院位于韩国庆州市，是上了年纪的日本女性居住的地方。“对我来说，韩国是更好的生活地，因为我在这至少还有个女儿，”八木说。“我女儿每年来看我一次。”                                    Jean Chung for The New Y...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/gyeongju-south-korea-japanese-women/" target="nyt-mirror">永远的异乡人：在韩国孤独终老的日本妇女</a>
 </h2>
 <p>日本殖民时期，成千上万的日本女性远嫁韩国，战后她们失去丈夫、家庭，甚至自己的名字，却也无法再回到日本。这些“异乡人”被社会忽视，甚至因为仇日情绪被敌视。                Jean Chung for The New York Times                90岁的八木千代（音）在她位于拿撒勒院的房间里。该疗养院位于韩国庆州市，是上了年纪的日本女性居住的地方。“对我来说，韩国是更好的生活地，因为我在这至少还有个女儿，”八木说。“我女儿每年来看我一次。”                                    Jean Chung for The New Y...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hong-kongs-murder-mystery-who-is-poisoning-the-dogs/" target="nyt-mirror">谁在毒杀香港的宠物狗？</a>
 </h2>
 <p>以宝云道为中心，狗中毒事件30年多年来不断发生，动物保护组织称可能有200只狗被毒死，投毒者身份至今成迷。末代港督彭定康的宠物犬也曾误食毒诱饵，险些丧命。                Lam Yik Fei for The New York Times                在经常有人遛狗的宝云道上，一张旧标语提醒狗主多加小心。                                    Lam Yik Fei for The New York Times                    五月在香港宝云道遛狗的人，这里发生了数十宗毒杀狗只事件。            ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160603/north-korea-musudan-missile/" target="nyt-mirror">朝鲜频繁���射导弹，或为在中国面前“挺直腰杆”</a>
-</h2>
-<p>有分析表示，朝鲜最近几次失败的导弹测试，反映了金正恩希望在与中国对话之前，证明朝鲜武器项目的水平，提高自身政治地位，并试图让西方“认清事实”。韩国首尔——分析人士周四表示，朝鲜近期几次不成功的导弹试射，以及发布另外一种武器的测试视频，反映了其领导人金正恩(Kim Jong-un)热切希望在与中国进行的一次高调对话之前能够提升自己的政治地位。本周二，就在朝鲜特使李洙墉(Ri Su-yong)——他是政治局委员，金正恩的心腹——抵达北京的几个小时之前，该国进行了又一次试射。韩国军方官员称，这次是一枚中程“舞水端”(Musudan)弹道导弹，但发射后马上就爆炸了。分析人士称，“舞水端”导弹的设计目标...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
