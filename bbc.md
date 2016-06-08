@@ -39,7 +39,7 @@
 </h2>
 <p>希拉里向支持者道谢，指他们让她取得民主党的总统提名，成就女性的历史性一刻。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_euroscepticism_poll" target="bbc-mirror">英国欧盟公投前夕民调：“疑欧派”在欧洲数量增多</a>
 </h2>
@@ -75,7 +75,7 @@
 </h2>
 <p>巴拿马总统胡安卡洛斯‧巴雷拉总统颁布特别行政命令，针对2016年1月1日前合法入境后非法滞留的中国公民提供解套。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_clearingmarket_visamatercard" target="bbc-mirror">中国向外国银行卡公司开放市场</a>
 </h2>
