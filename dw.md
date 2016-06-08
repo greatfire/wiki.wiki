@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Z0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长：不会出台“库卡条款”</a>
 </h2>
@@ -144,7 +144,7 @@
 <em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2J0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">有惊无险！受炸弹威胁飞机抵京</a>
 </h2>
@@ -520,7 +520,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2G9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选：希拉里自称打赢最后一役</a>
 </h2>
