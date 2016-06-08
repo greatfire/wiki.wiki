@@ -17,6 +17,18 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_hillary_clinton_nomination_speech" target="bbc-mirror">美国大选：希拉里感谢支持者助其嬴得民主党总统提名</a>
+</h2>
+<p>希拉里向支持者道谢，指他们让她取得民主党的总统提名，成就女性的历史性一刻。</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_euroscepticism_poll" target="bbc-mirror">英国欧盟公投前夕民调：“疑欧派”在欧洲数量增多</a>
+</h2>
+<p>在英国即将举行公投决定是否脱离欧盟前夕，一份新发布的调查报告指出，欧洲的欧盟怀疑论者数量上升。</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_clinton_new_jersey" target="bbc-mirror">美国大选2016：希拉里胜出新泽西州初选</a>
 </h2>
 <p>希拉里在新泽西州初选胜出，向取得民主党总统选举提名又进一步。</p>
@@ -63,7 +75,7 @@
 </h2>
 <p>在孟加拉国央行的网络被黑客攻击偷钱后，美国联邦调查局警告美国的银行防范这类网络威胁。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_us_rqfii" target="bbc-mirror">中国向美国进一步开放投资股票债券市场</a>
 </h2>
@@ -122,18 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_hilary_clinton_fivethings" target="bbc-mirror">希拉里·克林顿：鲜为人知的五件事</a>
 </h2>
 <p>希拉里曾经有过多种身份，既当选过参议员也出任过国务卿，但是你知道她还曾获得格莱美奖吗？</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_dalian_toxic_playground" target="bbc-mirror">大连一学校学生流鼻血被疑塑胶跑道有毒</a>
-</h2>
-<p>继中国常州学校污染事件以及北京毒操场事件之后，大连的一所小学也曝出多名学生流鼻血的情况，该学校的新跑道被疑有毒，不过官方称检测合格。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_analysis_hilary_no_excitement" target="bbc-mirror">希拉里开先河 女选民为何不欣喜若狂？</a>
-</h2>
-<p>希拉里·克林顿成为美国民主党总统候选人，许多女选民似乎没有欣喜若狂，包括她的铁杆粉丝。这是为什么？</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
