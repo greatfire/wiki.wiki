@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，���巴马将助阵希拉里</a>
+</h2>
+<p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">除非你够有名，不然还是别“做你自己”</a>
 </h2>
 <p>“做自己”是我们在生活、爱情和职场中收到的最典型的建议。而事实上，太真实往往会令你付出代价。其实诚恳地做出改变比追求真实更重要。                Alexis Beauclair                                这将是我人生里最大的一场表演——第一次在TED会议的主舞台上亮相——我已经扔掉了七个版本的草稿。为了寻找一个新的方向，我向同事和朋友征询了意见。“最重要的事，”我问到的第一个人说，“是做你自己。”接下来六个人也给出了同样的建议。我们处在一个讲求真实的年代，“做自己”是我们在生活、爱情和职业中收到的最典型的建议。真实意味着消除你内心坚信的东西和...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160607/t25turbulence/" target="nyt-mirror">乱流，空中旅行的头号安全杀手</a>
 </h2>
 <p>根据美国联邦航空管理局的数据，乱流是导致乘客和空服人员受伤的主要原因。乱流不仅出现在恶劣天气中，晴空乱流实际上最难预测。为规避风险，乘客最好还是系紧安全带。                Randall Enos                                担任加拿大全加足联渥太华莽骑兵队四分卫的时候，他也受过几次重击。不过，1月25日那天，当乔登‧凯斯(Jordan Case)搭着美国航空公司(American Airlines)自迈阿密飞往米兰的班机遭遇强气流的时候，他觉得大限到了。那是一架波音767客机，机上有乘客192人。“我搭飞机时向来紧张，也常遇见乱流颠簸，”凯斯...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/gyeongju-south-korea-japanese-women/" target="nyt-mirror">永远的异乡人：在韩国孤独终老的日本���女</a>
-</h2>
-<p>日本殖民时期，成千上万的日本女性远嫁韩国，战后她们失去丈夫、家庭，甚至自己的名字，却也无法再回到日本。这些“异乡人”被社会忽视，甚至因为仇日情绪被敌视。                Jean Chung for The New York Times                90岁的八木千代（音）在她位于拿撒勒院的房间里。该疗养院位于韩国庆州市，是上了年纪的日本女性居住的地方。“对我来说，韩国是更好的生活地，因为我在这至少还有个女儿，”八木说。“我女儿每年来看我一次。”                                    Jean Chung for The New Y...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
