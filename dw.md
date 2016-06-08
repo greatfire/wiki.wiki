@@ -46,7 +46,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2MZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">音乐会取消引抗议 兰寇香港关门一天</a>
 </h2>
@@ -177,7 +177,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2LQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案：男嫌犯父母开"友谊"酒吧后被停职</a>
 </h2>
