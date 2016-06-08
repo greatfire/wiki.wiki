@@ -17,6 +17,118 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J2MZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">音乐会取消引抗议 兰寇香港关门一天</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）因抗议兰寇没有顶住来自大陆的压力而取消了一个促销音乐会，香港的活动人士酝酿了抗议活动。虽然兰寇自称取消音乐会的决定出于"安全因素"，但香港当地居民一般都认为，此次风波都是何韵诗惹的祸。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B0%E5%AF%87%E5%8F%AB%E5%81%9C%E4%BD%95%E9%9F%B5%E8%AF%97%E7%8E%AF%E6%97%B6%E8%AF%84%E8%AE%BA%E7%A7%B0%E9%81%93/a-19311574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰寇叫停何韵诗　《环时》评论称道</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>兰寇的一场规模不大的促销音乐会，又不在内地举行，却不得不取消，引来《环球时报》的评论。 (07.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B0%E8%94%BB%E5%8F%96%E6%B6%88%E6%B4%BB%E5%8A%A8-%E4%BD%95%E9%9F%B5%E8%AF%97%E6%80%92%E6%8C%87%E5%8A%A9%E9%95%BF%E9%9B%86%E6%9D%83%E8%9B%AE%E6%A8%AA/a-19308801" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰蔻取消活动 何韵诗怒指“助长集权蛮横”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>支持香港"占中"运动、与达赖喇嘛会面的香港艺人何韵诗近日受邀参加国际知名化妆品牌"兰蔻"举办的音乐会，但演出前几天主办方却以"安全为由"突然取消。"兰蔻"有意疏远的举动，引发网民骂战。 (06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+周三（2016.6.8），兰寇决定暂时停止在香港的营业，因为反对方计划当日下午在兰寇分店附近举行示威。位于铜锣湾时代广场的兰寇专卖店以及母公司欧莱雅专卖店都已停业。当地媒体报道，周二兰寇内部曾下达了关店一天的指示。</p>
+<p>
+何韵诗积极参与了2014年的占中运动，曾被看作"良心艺人"，在大陆她则被视为"支持港独"人士。今年4月她在脸书上公开同达赖喇嘛的合影，被大陆媒体解读为支持藏独。当何韵诗数天前在其脸书上晒与兰寇的演唱音乐会后，《环球时报》周日通过微博向网民提问"你怎么看"从而为双方叫骂拉开了帷幕。周二，《环球时报》再发评论，指何韵诗在占中当中得了分，但有得就有失，她"原本在内地就算不上很旺的人气断崖式崩溃，她成了内地网民定义为'港独艺人'或'台独艺人'并加以打击的最突出靶子之一。"</p>
+<p>
+在香港当地，一封要求民众抵制兰寇的公开信在 change.org网站发表，截至目前，已有4000多人签名。</p>
+<p>
+政界也参与进来。香港社会民主连线主席吴文远是本次抗议活动的组织者之一。他说，抗议活动是要向世界显示"我们应该团结起来，抵制他们的产品。告诉兰寇和洛莱亚，你们不能只顾大陆市场"。</p>
+<p>
+香港西贡区议会环保北选区民选区议员方国珊则在脸书上发了一个视频，显示她将自己的兰寇化妆品倒进垃圾，并表示"再也不用它们"，"让兰寇见鬼去吧"。截至到周三早晨，该视频被观看了12万8千次。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313655/19313373" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19313373_401,00.jpg" alt="Sängerin Aktivistin Denise Ho Wan-see wird festgenommen 2014" title="香港占中后期何韵诗被警方带走（2014年12月）"></a>
+<p>香港占中后期何韵诗被警方带走（2014年12月）</p>
+</div> 
+<p>
+在大陆的社交网站上，支持封杀何韵诗的大有人在。</p>
+<p>
+新浪微博注册的"声誉视角"： 通过与何韵诗解除合作，兰寇与政治脱敏的作法是明智的。</p>
+<p>
+但"胡一钗"则提问：欣赏何韵诗的音乐剧是否可以直接等同于支持兰寇？ </p>
+<p>
+《环球时报》评论后有113条跟贴，江苏省泰州市网友写道：何韵诗想借港独冲人气，与十四亿国人为敌，确实名气飚升，否则兰蔻也瞧不上他，至于内地人民自发抵制，是民心所向！何女种瓜得瓜，自己走错了路当然要承担代价，怨也只能怨自己，跳不跳太平洋，自己选择去！</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J2Ma?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"间接"激辩      卡梅伦拒绝"小英国方案"</a>
+</h2>
+<p>
+
+
+
+<p>
+（德国之声中文网）距"Brexit（英国退出欧盟）"全民公投不到两周，英国首相卡梅伦和右翼民粹主义政党"UKIP（英国独立党）"主席法拉奇（Nigel Farage）6月7日在英国"<b>ITV</b><b>（</b>独立电视台<b>）</b>"主办的辩论会上见了面，但未"直面"辩论，而是以先后出场、回答观众提问的方式，阐述自己的观点，"间接"激辩。</p>
+<p>
+卡梅伦在辩论中强调，他要为一个留在欧盟内的大不列颠而战，而不要法拉奇提出的小英国方案。卡梅伦称，留在欧盟符合英国的利益，可以致力于建设一个更好的欧盟。他表示，退盟意味着"我们逃避责任，但我们不是躲避责任的人"。卡梅伦还警告说，一旦离开欧盟，英国将承受巨大经济损失。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313656/19303542" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19303542_404,00.jpg" alt="Cameron in TV Sendung: sieht keinen EU-Beitritt der Türkei" title="卡梅伦力主“留盟”"></a>
+<p>卡梅伦力主“留盟”</p>
+</div> 
+<p>
+<b>忧虑苏格兰举行独立公投</b></p>
+<p>
+这位英国首相担心，伦敦若退出欧盟，将强化苏格兰独立决心。他说，他的忧虑是，一旦英国退盟，苏格兰就会举行第二次独立公投。2014年，苏格兰选民举行首次独立公投，仅以微弱多数否决了从英国独立的议案。爱丁堡已表示，一旦英国退盟，将再度举行脱离英国的全民公投。</p>
+<p>
+力主退盟的英国独立党主席法拉奇在电视辩论中极力诉诸于民众的民族自豪感。他指责欧盟始终制约英国。 他称："我们是英国人，理应有更好的待遇，我们不允许任何人制约我们，尤其不愿受到非民选的（欧委会主席）容克的制约"。法拉奇要求限制前往英国的移民数量，要求实施更严格的边境控制。电视辩论中，他将一本英国护照伸到摄像机镜头前，以强调自己的立场。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313656/19313073" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19313073_404,00.jpg" alt="England TV Debatte Cameron und Farage" title="法拉奇力主“退盟”"></a>
+<p>法拉奇力主“退盟”</p>
+</div>
+<p>法拉奇反驳了国际货币基金等国际组织关于英国退盟隐含巨大经济风险的警告。他称，赞同欧盟的人过去犯了错误，这一次又会犯错误。</p>
+<p>
+<b>结果难料</b></p>
+<p>
+根据规则，此次电视辩论，由卡梅伦和法拉奇分别回答观众提问，但不面对面辩论。演播厅内，观众向卡梅伦提出多个有关来自欧盟成员国的移民英国的尖锐问题。对移民潮的忧虑给反欧盟阵营起了推波助澜的作用。</p>
+<p>
+英国公民将于本月23日举行公投，决定英国是否留在欧盟内。目前，赞同和反对"退盟"的人数不相上下，给卡梅伦首相带来巨大压力。据本周一公布的最新民意调查结果，"退盟"的赞同者数量再度小幅超前，达到51%，持反对态度的占49%；到了周二，相关比例又正好倒了个个儿。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J2Lz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国五月外贸增长乏力</a>
 </h2>
 <p>
@@ -34,7 +146,7 @@
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2LQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案：男嫌犯父母开"友谊"酒吧后被停职</a>
 </h2>
@@ -81,7 +193,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Lo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国发声明拒绝接受南海仲裁</a>
 </h2>
@@ -174,7 +286,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2JG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜塞难民营起大火 或为难民所为？</a>
 </h2>
@@ -842,96 +954,6 @@ rechts
 他同时强调，山西省在反腐败时注重思想工作，"对主动交代和被查出问题的区别对待"。据王儒林称，仅仅在4月，山西就有5646人主动向纪检监察机关交代其违纪问题，还有2万多人次主动退还所收的赃款，总额超过了1.7亿元。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1jM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际原子能机构：宁边核设施可能重新启动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）朝鲜可能又启动了原子能反应堆并开始浓缩可制成武器的钚，国际原子能机构对此非常忧虑。该机构称，他们获得了宁边5兆瓦核反应堆出现活动动向的线索。该机构主席天野之弥在维也纳举行的一次会议上说，迹象显示，宁边旨在制造核武器的浓缩钚设施已被扩建。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E5%A4%A7%E4%BC%9A%E6%89%B9%E5%87%86%E6%89%A9%E5%BB%BA%E6%A0%B8%E6%AD%A6%E5%BA%93/a-19243574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党大会批准扩建核武库</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>金正恩宣称朝鲜将不首先使用核武器翌日，朝鲜劳动党大会通过决议，继续将扩建核武器作为大政方针。
-(09.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%91%E6%AD%A3%E6%81%A9%E8%87%AA%E7%A7%B0%E6%9C%9D%E9%B2%9C%E6%98%AF%E8%B4%9F%E8%B4%A3%E4%BB%BB%E7%9A%84%E6%A0%B8%E5%9B%BD%E5%AE%B6/a-19242669" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">金正恩自称朝鲜是负责任的核国家</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜最高领导人金正恩周日在朝鲜劳动党第七次全国代表大会上表示，朝鲜只有在其它拥有核武器国家威胁其主权存在时，才会使用核武器作为回应。金正恩还自称朝鲜是“负责任的拥有核武器的国家”。 (08.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E6%8B%9F%E5%B0%B1%E6%9C%9D%E9%B2%9C%E8%AF%95%E5%B0%84%E5%AF%BC%E5%BC%B9%E5%81%9A%E5%87%BA%E5%9B%9E%E5%BA%94/a-19226290" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国安理会拟就朝鲜试射导弹做出回应</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜最近接连进行导弹试射，尽管失败仍引引起国际社会的巨大担忧。联合国安理会周五（4月29日）召开紧急会议，准备就朝鲜的行径发布谴责声明。
-(30.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-天野之弥警告性讲话的内容建立在获取的卫星图像基础上，"我们无法派遣观察员前往实地进行调查，因此只能依赖对卫星图像的分析结论。"他对记者说，虽还不能完全肯定，"但我们得到了那里出现活动的线索"，其中包括车辆运行、蒸汽扩散、排放热水以及材料的运输。</p>
-<p>
-这些信息并非新事。今年2月，美国国家情报总监克拉珀（James Clapper）已对宁边核设施的重新启动提出批评。他说，朝鲜试图在那里提取浓缩钚以制造核弹并可威胁美国。</p>
-<p>
-通过对钚的分裂，可以得到制造核武器的材料。朝鲜正在开发能携带核弹头的中、远程导弹，其射程可达4000公里。不过，朝鲜的这类试射迄今都未获成功，最新的一次失败就发生在数周之前。</p>
-<p>
-虽然朝鲜的弹道导弹试射屡屡失败，但平壤从未放弃的核武计划多年来已是国际社会的一块心病。该国在今年1月进行了第4次核试验后，联合国安理会扩大了对朝鲜的经济制裁，这也是迄今针对朝鲜的最严厉制裁。然而，经济和政治上的施压，均未能让金正恩软化其立场。</p>
-<p>
-9年前，朝鲜政府下令停止运营宁边核设施，作为条件，该国得到国际社会的人道援助。但3年前，该设施开始维修。这一名义上的科研机构同时也是朝鲜最重要的核设施。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1j5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔发生爆炸  警车或为袭击目标</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊斯坦布尔市区中心一公交车站附近发生严重爆炸。土耳其国家电视台TRT报道，爆炸是由遥控炸弹所引发的，事发时，一辆搭载着警察的班车正驶过。</p>
-<p>
-路透社报道，伊斯坦布尔省长瓦西皮·沙欣（Vasip Sahin）称，爆炸至少造成11人死亡，其中包括7名警员，另有36人受伤。土耳其阿纳多卢通讯社（Anadolu）报道，7辆救护车赶赴现场。电视画面可以看到，多家店面玻璃因爆炸的巨大冲击力击碎。</p>
-<p>
-事情发生地点靠近Vezeciler地铁站，人们可以从这里步行到一些主要古迹景点，比如苏莱曼尼耶清真寺（Suleymaniye Mosque，也称苏莱曼清真寺）。伊斯坦布尔大学也在附近。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19311207/19310973" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19310973_401,00.jpg" alt="Türkei Bombenanschlag auf Polizeibus in Istanbul"></a>
-
-</div>
-<p>有通讯社报道，目前还没有组织声称为事件负责，但有迹象显示或为库尔德武装所为。遭禁的库尔德工人党（PKK）时有攻击土耳其警方的行为。</p>
-<p>
-土耳其在该国东南部的几个城镇、库尔德人居多的地区加大了对PKK的打击力度，后者因此还击，也扩大了在城市地区对安全力量的攻击。</p>
-<p>
-自去年土耳其政府和PKK谈判失败，已有数百人在双方的冲突中丧生。</p>
-<p>
-土耳其左派极端地下组织革命人民解放党阵线（DHKP-C）也曾经在土耳其发动过攻击。另外，土耳其也遭到了来自叙利亚的报复性攻击。恐怖组织"伊斯兰国"去年已发动了一系列的袭击，造成多人死亡。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
