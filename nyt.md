@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/zhaoziyang-chinese-purged-tiananmen-protesters-dies-85/" target="nyt-mirror">时报档案：2005年赵紫阳讣告</a>
+</h2>
+<p>去世前的15年间，赵紫阳一直被软禁在家，离他曾经的办公室并不遥远。对那些认为政府应该重新评估天安门血腥镇压的人来说，受到长期监禁的赵紫阳一直是一个有力的符号。                Xinhua, via Agence France-Presse — Getty Images                1989年5月19日，时任中共总书记赵紫阳在天安门广场向抗议学生讲话。赵紫阳的助手温家宝（右二）后来成为中国的总理。                北京，周一，1月17日――前中国共产党总书记赵紫阳因在1989年要求民主的天安门抗议事件中支持学生而被剥夺权力。家人说他于周一在北京某医...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc08oralhistory-dongjiqin/" target="nyt-mirror">文革口述史：王光美凭什么站着挨批斗?</a>
 </h2>
 <p>从王光美的批斗会上质疑她为什么不需要跪着接受批斗，到作为知青下放黑龙江，最后“困退”回到北京，本文的主角逐渐对毛以及毛时代对人民思想的控制有了清醒的认识。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                受访人简介：董继勤，男，北京市西城区人，1952年出身于工人家庭。文革期间就读于北京市某小学。1969年8月，初中毕业后，下放到黑龙江生产建设兵团三十三团农场（文革前叫854农场）劳动，1975年...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hillary-clinton-presidential-race/" target="nyt-mirror">美联社称希拉里已锁定党内总统候选人提名</a>
 </h2>
 <p>美联社的调查显示，希拉里已经获得所需的2382名代表支持，锁定党内总统候选人提名。周二民主党将在加州等六个州进行初选，桑德斯原计划背水一战。                Monica Almeida/The New York Times                希拉里·克林顿本周一在加州的一场竞选活动中。                美联社本周一晚上报道，希拉里·克林顿(Hillary Clinton)获得的代表数已经达到民主党总统候选人提名门槛。此前预计克林顿要到本周二新泽西州的投票结束后，才会稳拿提名。但据美联社的一篇新闻稿，他们周一晚上对超级代表进行了调查，结果显示克林顿已得到...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160607/outrage-in-stanford-rape-case-over-dueling-statements-of-victim-and-attackers-father/" target="nyt-mirror">斯坦福大学性侵案轻判引众怒</a>
-</h2>
-<p>斯坦福大学的一名游泳特长生因性侵被判入狱半年，侵犯者的父亲却抱怨判决太重，称“20分钟的行为”已摧毁他儿子的人生。法官判决过轻与父亲的声明引起了各界的不满。                    Santa Clara County Office of the Sheriff                    布罗克·艾伦·特纳。                    斯坦福大学(Stanford University)的一桩性侵案引发众怒，也激起了要求将一位加利福尼亚法官罢免的呼声。本案中，被告被判入狱半年，其父抱怨说儿子的人生因为“20分钟的行为”而被摧毁，还说那都是酒精和乱交引起的。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
