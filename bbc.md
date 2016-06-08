@@ -21,7 +21,7 @@
 </h2>
 <p>据乌兹别克斯坦航空公司声明说，一架由开罗飞往北京的埃及航空客机因受到炸弹威胁，在乌兹别克斯坦的乌尔根奇迫降。</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_china_nie_shubin_case_re-trial" target="bbc-mirror">中国最高法院决定重审聂树斌奸杀案</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>在英国即将举行公投决定是否脱离欧盟前夕，一份新发布的调查报告指出，欧洲的欧盟怀疑论者数量上升。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_clinton_new_jersey" target="bbc-mirror">美国大选2016：希拉里胜出新泽西州初选</a>
 </h2>
