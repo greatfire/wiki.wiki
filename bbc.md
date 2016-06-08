@@ -17,6 +17,12 @@
             </tr>
 </table>
 <h2>
+	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_egypt_china_flight_uzbekistan" target="bbc-mirror">埃及飞北京一架客机“因炸弹威胁迫降”</a>
+</h2>
+<p>据乌兹别克斯坦航空公司声明说，一架由开罗飞往北京的埃及航空客机因受到炸弹威胁，在乌兹别克斯坦的乌尔根奇迫降。</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_china_nie_shubin_case_re-trial" target="bbc-mirror">中国最高法院决定重审聂树斌奸杀案</a>
 </h2>
 <p>中国官方媒体报道，最高人民法院已决定重审1995年判决并执行死刑的聂树斌故意杀人、强奸妇女案，这是一起争议多时并牵涉两名死刑犯的旧案。</p>
@@ -75,7 +81,7 @@
 </h2>
 <p>世界银行调低了对全球经济增长的预测，表示今年经济增长只有2.4%，远低于在一月份做出的2.9%的预测。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_us_fbi_banks" target="bbc-mirror">联邦调查局警告美银行防范黑客网银偷窃</a>
 </h2>
@@ -128,12 +134,6 @@
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_turkey_bomb_police_bus" target="bbc-mirror">伊斯坦布尔警车爆炸已致11人死亡</a>
 </h2>
 <p>截至发稿，尚无组织宣称对此次爆炸事件负责，但从近期的几次袭警事件来看，库尔德武装组织扮演了重要角色。</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_taiwan_story_university_exam" target="bbc-mirror">台湾的“终身大考”：那些年我们的大学联考</a>
-</h2>
-<p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

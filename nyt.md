@@ -38,7 +38,13 @@
 </h2>
 <p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160607/hermes-birkin-most-expensive-bag-ever-sold/" target="nyt-mirror">为了升值，买���金不如买包</a>
+</h2>
+<p>随着一款爱马仕柏金包在香港佳士得的拍卖会上成为史上最贵的手袋，名牌包二级市场逐渐浮出水面。对于藏家来说，这些包不仅仅是时尚配饰，更是一种投资，升值表现好过黄金。                Lam Yik Fei for The New York Times                香港佳士得拍卖会上，一只爱马仕喜马拉雅柏金包激起了买家的狂热。它是“世界上最珍贵的手袋”。                                    Lam Yik Fei for The New York Times                    这款12英寸的手袋拥有白金配件，镶嵌着...</p>
+<p>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">除非你够有名，不然还是别“做你自己”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，奥巴马计划为希拉里助选</a>
 </h2>
 <p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160607/t25turbulence/" target="nyt-mirror">乱流，空中旅行的头号安全杀手</a>
-</h2>
-<p>根据美国联邦航空管理局的数据，乱流是导致乘客和空服人员受伤的主要原因。乱流不仅出现在恶劣天气中，晴空乱流实际上最难预测。为规避风险，乘客最好还是系紧安全带。                Randall Enos                                担任加拿大全加足联渥太华莽骑兵队四分卫的时候，他也受过几次重击。不过，1月25日那天，当乔登‧凯斯(Jordan Case)搭着美国航空公司(American Airlines)自迈阿密飞往米兰的班机遭遇强气流的时候，他觉得大限到了。那是一架波音767客机，机上有乘客192人。“我搭飞机时向来紧张，也常遇见乱流颠簸，”凯斯...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
