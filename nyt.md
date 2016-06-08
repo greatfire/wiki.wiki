@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">中国严厉打击高考作弊，最高可判刑七年</a>
+</h2>
+<p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还���谢我们呢</a>
 </h2>
 <p>中国财政部长楼继伟回应美财长卢的抱怨，称2008年金融危机期间，全球为中国的投资热潮叫好，这正是中国产能过剩的源头之一。他还表示，中国政府也在正视这个问题。                Andy Wong/Associated Press                左起：美国财长雅各布·卢、美国国务卿约翰·克里、中国国家主席习近平周一在北京。中国财长表示，其他国家也对产能过剩问题负有责任。                北京——美国财长在周一抱怨中国工厂过剩，生产的大量钢铁、铝和其他产品淹没了外国市场和生产商。对此，中国财政部长进行了反击。 中国财长楼继伟表示，外国官员应该克制自己对工业...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/gyeongju-south-korea-japanese-women/" target="nyt-mirror">永远的异乡人：在韩国孤独终老的日本���女</a>
-</h2>
-<p>日本殖民时期，成千上万的日本女性远嫁韩国，战后她们失去丈夫、家庭，甚至自己的名字，却也无法再回到日本。这些“异乡人”被社会忽视，甚至因为仇日情绪被敌视。                Jean Chung for The New York Times                90岁的八木千代（音）在她位于拿撒勒院的房间里。该疗养院位于韩国庆州市，是上了年纪的日本女性居住的地方。“对我来说，韩国是更好的生活地，因为我在这至少还有个女儿，”八木说。“我女儿每年来看我一次。”                                    Jean Chung for The New Y...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/gyeongju-south-korea-japanese-women/" target="nyt-mirror">永远的异乡人：在韩国孤独终老的日本妇女</a>
 </h2>
 <p>日本殖民时期，成千上万的日本女性远嫁韩国，战后她们失去丈夫、家庭，甚至自己的名字，却也无法再回到日本。这些“异乡人”被社会忽视，甚至因为仇日情绪被敌视。                Jean Chung for The New York Times                90岁的八木千代（音）在她位于拿撒勒院的房间里。该疗养院位于韩国庆州市，是上了年纪的日本女性居住的地方。“对我来说，韩国是更好的生活地，因为我在这至少还有个女儿，”八木说。“我女儿每年来看我一次。”                                    Jean Chung for The New Y...</p>
 <p>
