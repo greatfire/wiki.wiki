@@ -33,7 +33,7 @@
 </h2>
 <p>世界银行调低了对全球经济增长的预测，表示今年经济增长只有2.4%，远低于在一月份做出的2.9%的预测。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_us_fbi_banks" target="bbc-mirror">联邦调查局警告美银行防范黑客网银偷窃</a>
 </h2>
@@ -57,7 +57,7 @@
 </h2>
 <p>世界知名大提琴家马友友希望通过音乐能够给人们带来和平，并视此为自己的使命。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_gaokao_1977_memory" target="bbc-mirror">回顾：1977年恢复全国高考 入学资格变迁</a>
 </h2>
