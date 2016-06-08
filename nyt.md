@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-philosophy-harvard-puett/" target="nyt-mirror">哈佛最受欢迎的中国哲学课</a>
+</h2>
+<p>普鸣一直在哈佛大学教授中国哲学概论，探讨中国经典著作如何与当下产生关联。采访中，他指出儒学又一次被当作让人们各守本分的学说来解读——只不过现在这被看成一件好事。                Jason Lee/Reuters                在位于北京的孔庙里，游客和学生站在古代哲学家孔子的雕塑前。他的学说还在持续影响着中国社会。                                    Margaret Lampert                    普鸣                                                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-democratic-nomination/" target="nyt-mirror">在丑闻与挫折中，希拉里重新定义美国政治</a>
 </h2>
 <p>相比于特朗普不加控制的冲动和桑德斯毫不掩饰的理想主义，希拉里谨慎坚毅。她曾说，不像丈夫或奥巴马那样，不是“天生的从政者”。她周二的提名胜利重塑了美国政坛。                Monica Almeida/The New York Times                周一，希拉里·克林顿在洛杉矶的“她和我们在一起”音乐会上现身。在这之前，据称希拉里获得的代表数已经超出了成为民主党提名人所需的数量。                如果说有一个时刻，希拉里·克林顿(Hillary Clinton)身上呈现出了让她即将获得2016年民主党总统候选人提名的特质，那它并不是去年6月她在纽...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160607/outrage-in-stanford-rape-case-over-dueling-statements-of-victim-and-attackers-father/" target="nyt-mirror">斯坦福大学性侵案轻判引众怒</a>
 </h2>
 <p>斯坦福大学的一名游泳特长生因性侵被判入狱半年，侵犯者的父亲却抱怨判决太重，称“20分钟的行为”已摧毁他儿子的人生。法官判决过轻与父亲的声明引起了各界的不满。                    Santa Clara County Office of the Sheriff                    布罗克·艾伦·特纳。                    斯坦福大学(Stanford University)的一桩性侵案引发众怒，也激起了要求将一位加利福尼亚法官罢免的呼声。本案中，被告被判入狱半年，其父抱怨说儿子的人生因为“20分钟的行为”而被摧毁，还说那都是酒精和乱交引起的。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">“做真实的自我”其实是个糟糕的建议</a>
-</h2>
-<p>“做自己”是我们在生活、爱情和职场中收到的最典型的建议。而事实上，太真实往往会令你付出代价。其实诚恳地做出改变比追求真实更重要。                Alexis Beauclair                                这将是我人生里最大的一场表演——第一次在TED会议的主舞台上亮相——我已经扔掉了七个版本的草稿。为了寻找一个新的方向，我向同事和朋友征询了意见。“最重要的事，”我问到的第一个人说，“是做你自己。”接下来六个人也给出了同样的建议。我们处在一个讲求真实的年代，“做自己”是我们在生活、爱情和职业中收到的最典型的建议。真实意味着消除你内心坚信的东西和...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
