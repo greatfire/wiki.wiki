@@ -21,7 +21,7 @@
 </h2>
 <p>中国将允许包括Visa，万事达（Mastercard）等外国银行支付卡公司根据新的规则在中国展开营业。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_world_bank_global_growth" target="bbc-mirror">世界银行调低全球经济增长预测</a>
 </h2>
@@ -39,7 +39,7 @@
 </h2>
 <p>中国首次向美国提供2500亿元人民币（约385亿美元）合格境外机构投资者（RQFII）额度，用于购买中国股票和债券等金融资产。</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_thai_japan_defence_southsea" target="bbc-mirror">日本防卫大臣访问泰国谈及南海问题</a>
 </h2>
@@ -69,7 +69,7 @@
 </h2>
 <p>2016欧洲杯比赛本周五（6月10日）拉开序幕，英国外交部表示，前往巴黎观看欧洲杯足球赛的球迷应该对恐怖袭击保持警惕。</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_ana_heyunshi_hongkong_china_market_lancome" target="bbc-mirror">观察：何韵诗事件与“吃中国饭砸中国锅”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_hilary_clinton_fivethings" target="bbc-mirror">希拉里·克林顿：鲜为人知的五件事</a>
 </h2>
