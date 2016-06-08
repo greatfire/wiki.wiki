@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J2JG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜塞难民营起大火 或为难民所为？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北威州首府杜塞尔多夫响起刺耳的警报声：一处难民住所燃起大火；30人受轻伤；6名难民营的寄宿者被带往警局接受纵火调查。调查人员在周二（6月7日）宣布，目前没有发现有外部人员纵火或者因仇外而纵火的迹象。</p>
+<p>
+这个位于原杜塞展览馆、占地约6000平方米的难民住所完全烧毁了，28名难民由于吸入浓烟而出现中毒现象，另外一名消防员和一名难民营的工作人员也受了轻伤。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19313450/19312360" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19312360_404,00.jpg" alt="Deutschland Brand in Flüchtlingsunterkunft in Düsseldorf" title="六名难民被带往警局接受纵火调查"></a>
+<p>六名难民被带往警局接受纵火调查</p>
+</div> 
+<p>
+<b>近300名男子住在这里</b></p>
+<p>
+据德国红十字会的工作人员称，午间起火时，住所里的一些人正在睡觉，工作人员及时地叫醒了他们。很多难民在展览馆附近的广场观看了消防人员救火。</p>
+<p>
+杜塞城市管理部门在周二晚些时候宣布 ，已经对全体人员进行了安全转移。在这个难民营生活着282人，全部为男子，大部分来自叙利亚、伊拉克和阿富汗。</p>
+<p>
+目前，起火原因尚且不详。</p>
+<p>
+杜塞尔多夫机场位于该难民营不远处，不过一名机场发言人称，机场交通没有受到大火的影响。鉴于大火导致的浓烟，消防人员要求居民关好门窗。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J2J0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航飞北京客机因炸弹威胁紧急降落</a>
 </h2>
 <p>
@@ -31,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2G9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国初选：希拉里自称打赢最后一役</a>
 </h2>
@@ -919,33 +951,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1aw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最具权力女性：默克尔仍第一  中国人创纪录</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《福布斯》周一（6月6日）公布本年度100位最具权力女性排行榜。德国总理默克尔再次名列榜首。紧随其后的是美国民主党总统候选人希拉里·克林顿（Hillary Clinton）。美联储主席杰妮特·耶伦（Janet Yellen）位居第三。</p>
-<p>
-《福布斯》杂志指出，上榜的女性共掌控一万亿美元的公司收入，影响着全球36亿人。2016年的排行榜对于中国而言是破纪录的一年：共有9人榜上有名。中国网络巨头阿里巴巴的高管彭蕾和世界卫生组织总干事陈冯富珍分别排名第35位和 第38位。中国国家主席习近平的夫人彭丽媛排名第58位。</p>
-<p>
-韩国总统朴槿惠（第12位）、台湾总统蔡英文（第17位）、缅甸诺贝尔和平奖获得者昂山素季（第26位）等都登上了榜单。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19310702/19310023" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19310023_401,00.jpg" alt="China, Lucy Peng Lei" title="阿里巴巴的彭蕾排名第35位"></a>
-<p>阿里巴巴的彭蕾排名第35位</p>
-</div> <p>
-美国是上榜人数最多的国家，共有51人。一年一度的“最具影响力女性排行榜” 从29个国家中评选出100位女性。她们来自不同的领域，包括政治、经济、科技和慈善事业。上榜的女性中有12位国家领导人，32位CEO和11位亿万富翁，这些亿万富翁里有9名都创立了自己的亿万资产公司。</p>
-<p>
-美国商业杂志《福布斯》2004年首次发布这份排行榜，依据“可控制或赚取的金钱、媒体曝光率和影响力等标准来进行排名。在总共13次的排行榜上，默克尔已经是第十次被评选为全球"最具权力的女性"。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
