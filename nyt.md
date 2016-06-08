@@ -140,7 +140,7 @@
 </h2>
 <p>随着一款爱马仕柏金包在香港佳士得的拍卖会上成为史上最贵的手袋，名牌包二级市场逐渐浮出水面。对于藏家来说，这些包不仅仅是时尚配饰，更是一种投资，升值表现好过黄金。                Lam Yik Fei for The New York Times                香港佳士得拍卖会上，一只爱马仕喜马拉雅柏金包激起了买家的狂热。它是“世界上最珍贵的手袋”。                                    Lam Yik Fei for The New York Times                    这款12英寸的手袋拥有白金配件，镶嵌着...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/hillary-clinton-presidential-race/" target="nyt-mirror">美联社称希拉里已锁定党内总统候选人提名</a>
 </h2>
