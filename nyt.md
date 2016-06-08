@@ -38,7 +38,7 @@
 </h2>
 <p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160607/hermes-birkin-most-expensive-bag-ever-sold/" target="nyt-mirror">为了升值，买���金不如买包</a>
 </h2>
