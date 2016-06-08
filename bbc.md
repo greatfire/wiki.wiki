@@ -21,13 +21,13 @@
 </h2>
 <p>据乌兹别克斯坦航空公司声明说，一架由开罗飞往北京的埃及航空客机因受到炸弹威胁，在乌兹别克斯坦的乌尔根奇迫降。</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_china_nie_shubin_case_re-trial" target="bbc-mirror">中国最高法院决定重审聂树斌奸杀案</a>
 </h2>
 <p>中国官方媒体报道，最高人民法院已决定重审1995年判决并执行死刑的聂树斌故意杀人、强奸妇女案，这是一起争议多时并牵涉两名死刑犯的旧案。</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_hillary_clinton_nomination_speech" target="bbc-mirror">美国大选：希拉里感谢支持者助其嬴得民主党总统提名</a>
 </h2>
