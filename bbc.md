@@ -57,7 +57,7 @@
 </h2>
 <p>1977年中国恢复了全国高考，那一年全国570万青年报名进入考场期待改变自己的命运。我那年还是个小学生，但清楚地记得自己哥哥参加高考的情形。</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_north_korea_nuclear" target="bbc-mirror">朝鲜承诺发展更多核武器以提高“战略杠杆”</a>
 </h2>
@@ -87,7 +87,7 @@
 </h2>
 <p>中国各地这几天最热闹的话题就是“高考”，这就让人想起了台湾在1991年之前施行的“大学联考”。</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_hilary_clinton_fivethings" target="bbc-mirror">希拉里·克林顿：鲜为人知的五件事</a>
 </h2>
@@ -99,7 +99,7 @@
 </h2>
 <p>继中国常州学校污染事件以及北京毒操场事件之后，大连的一所小学也曝出多名学生流鼻血的情况，该学校的新跑道被疑有毒，不过官方称检测合格。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_analysis_hilary_no_excitement" target="bbc-mirror">希拉里开先河 女选民为何不欣喜若狂？</a>
 </h2>
