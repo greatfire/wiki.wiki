@@ -344,6 +344,82 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="http://dw.com/p/1J2MZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">音乐会取消引抗议 兰蔻香港关门一天</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）因抗议兰蔻没有顶住来自大陆的压力而取消了一个促销音乐会，香港的活动人士周三举行了抗议活动。虽然兰蔻自称取消音乐会的决定出于"安全因素"，但香港当地居民一般都认为，此次风波都是何韵诗惹的祸。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B0%E5%AF%87%E5%8F%AB%E5%81%9C%E4%BD%95%E9%9F%B5%E8%AF%97%E7%8E%AF%E6%97%B6%E8%AF%84%E8%AE%BA%E7%A7%B0%E9%81%93/a-19311574" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰寇叫停何韵诗　《环时》评论称道</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>兰寇的一场规模不大的促销音乐会，又不在内地举行，却不得不取消，引来《环球时报》的评论。 (07.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B0%E8%94%BB%E5%8F%96%E6%B6%88%E6%B4%BB%E5%8A%A8-%E4%BD%95%E9%9F%B5%E8%AF%97%E6%80%92%E6%8C%87%E5%8A%A9%E9%95%BF%E9%9B%86%E6%9D%83%E8%9B%AE%E6%A8%AA/a-19308801" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰蔻取消活动 何韵诗怒指“助长集权蛮横”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>支持香港"占中"运动、与达赖喇嘛会面的香港艺人何韵诗近日受邀参加国际知名化妆品牌"兰蔻"举办的音乐会，但演出前几天主办方却以"安全为由"突然取消。"兰蔻"有意疏远的举动，引发网民骂战。 (06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+周三（2016.6.8），兰蔻决定暂时停止在香港的营业，因为反对方计划当日下午在兰寇分店附近举行示威。位于铜锣湾时代广场的兰蔻专卖店以及母公司欧莱雅专卖店都已停业。当地媒体报道，周二兰蔻内部曾下达了关店一天的指示。</p>
+<p>
+何韵诗积极参与了2014年的占中运动，曾被看作"良心艺人"，在大陆她则被视为"支持港独"人士。今年4月她在脸书上公开同达赖喇嘛的合影，被大陆媒体解读为支持藏独。当何韵诗数天前在其脸书上晒与兰蔻的演唱音乐会后，《环球时报》周日通过微博向网民提问"你怎么看"从而为双方叫骂拉开了帷幕。周二，《环球时报》再发评论，指何韵诗在占中当中得了分，但有得就有失，她"原本在内地就算不上很旺的人气断崖式崩溃，她成了内地网民定义为'港独艺人'或'台独艺人'并加以打击的最突出靶子之一。"</p>
+<p>
+在香港当地，一封要求民众抵制兰蔻的公开信在 change.org网站发表，截至目前，已有4000多人签名。</p>
+<p>
+政界也参与进来。香港社会民主连线主席吴文远是本次抗议活动的组织者之一。他说，抗议活动是要向世界显示"我们应该团结起来，抵制他们的产品。告诉兰蔻和欧莱雅，你们不能只顾大陆市场"。</p>
+<p>
+香港西贡区议会环保北选区民选区议员方国珊则在脸书上发了一个视频，显示她将自己的兰蔻化妆品倒进垃圾，并表示"再也不用它们"，"让兰蔻见鬼去吧"。截至到周三早晨，该视频被观看了12万8千次。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313655/19313373" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19313373_401,00.jpg" alt="Sängerin Aktivistin Denise Ho Wan-see wird festgenommen 2014" title="香港占中后期何韵诗被警方带走（2014年12月）"></a>
+<p>香港占中后期何韵诗被警方带走（2014年12月）</p>
+</div> 
+<p>
+何韵诗本人没有参加示威活动，但她向媒体表示，“这已不仅事关我以及兰寇，现在已是白色恐怖。” 除兰蔻和欧莱雅外，位于时代广场的其它名牌专卖店如<span class="st">圣罗兰、<span class="st">赫莲娜</span></span>以及<span class="st">植村秀等奢侈品牌店都在周三暂时关门。</span></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313655/19314137" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19314137_401,00.jpg" alt="Hongkong Lancome Protest Zensur Politik " title="有人打出黄伞"></a>
+<p>有人打出黄伞</p>
+</div>
+<p></p>
+<p>
+在大陆的社交网站上，支持封杀何韵诗的大有人在。</p>
+<p>
+新浪微博注册的"声誉视角"： 通过与何韵诗解除合作，兰蔻与政治脱敏的作法是明智的。</p>
+<p>
+但"胡一钗"则提问：欣赏何韵诗的音乐剧是否可以直接等同于支持兰蔻？ </p>
+<p>
+《环球时报》评论后有113条跟贴，江苏省泰州市网友写道：何韵诗想借港独冲人气，与十四亿国人为敌，确实名气飚升，否则兰蔻也瞧不上他，至于内地人民自发抵制，是民心所向！何女种瓜得瓜，自己走错了路当然要承担代价，怨也只能怨自己，跳不跳太平洋，自己选择去！</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J2MZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">音乐会取消引抗议 兰寇香港关门一天</a>
 </h2>
 <p>
@@ -723,44 +799,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J22c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国高考公平吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南德意志报》周二（6月7日）关注中国的高考，在其政治版发表文章"发愤图强（Bildungswut）"。文章开头自问自答道："什么时候人会只为获得一小片蓝天而过炼狱般的生活？答案是当他（她）是13亿中的一员，同时又想加入特权阶层享受舒适生活时。周一以来中国进入非正常状态：中国迎来普通高等学校招生全国统一考试，简称高考。这是中国近一千万年轻人一生中最重要的日子。"<br></p>
-<p>
-文章继续指出："十年寒窗，只为这一刻，他们牺牲了童年、周末假期和无数个夜晚。中国学生饱受长期缺觉之苦，高考前一年，当许多学生从早上六点啃书到深夜时，这个问题则更加严重。整个家庭都受到影响；父母给孩子喂鸡汤、健脑丸和保健品。高考的日子里，为创造安静环境，警察对考点周围的道路实行交通管制，全国人民跟着激动。"</p>
-<p>
-<b>"</b><b>充满歧视性"</b></p>
-<p>
-《南德意志报》随后也关注到再次出现的有关高考体制公平与否的讨论。"高考其实是社会移动性的标志。实际上，这个体制对农村的孩子并不利：他们的学校本来就差，而且只能在自己户口所在的村、市参加高考，但是如果他们想去首都上大学，他们所需的分数要比北京当地学生高。"</p>
-<p>
-文章作者最后写道："这一体制充满歧视性。美国斯坦福大学的一项研究表明，中国一个城市孩子上大学的几率比农村孩子高 7倍。政府意识到这个问题：湖北、江苏两省今年将分别调出4万个大学名额给中西部地区。结果，愤怒的南京父母上个月聚集在教育厅门口，抗议这一有利于农村孩子的改革，出于对他们自己孩子的生活和未来的担忧。"</p>
-<p>
-<b>"</b><b>得到习主席的祝福</b><b>"</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19312418/19309572" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19309572_404,00.jpg" alt=" Erick Thohir China " title="国际米兰俱乐部主席托希尔（Erick Thohir）就并购一事发表讲话"></a>
-<p>国际米兰俱乐部主席托希尔（Erick Thohir）就并购一事发表讲话</p>
-</div>
-<p>瑞士《新苏黎世报》当天则关注了苏宁集团收购国际米兰俱乐部约70%股份一事，在其经济版发表署名文章"得到习近平主席的祝福（Mit dem Segen von Staatschef Xi Jinping）"。</p>
-<p>
-文章指出，习近平被称作超级球迷。"他梦想有一天能在中国举行世界杯。而这是很有可能的。鉴于大量参与人数和举行这种大型比赛所需的昂贵基础设施，能成为东道主的国家并不多。中国有显著有优势。"</p>
-<p>
-"习近平雄心勃勃。他希望，中国在2050年前在世界杯上夺冠。而届时所需的球员现在还尚未出生。""因为中国国家领导人认为，一切都是可计划的，所以现在要投资培养下一代。"<br></p>
-<p>
-文章随后指出："迄今为止，中国还缺一位真正的顶尖足球运动员，一位可以在欧洲联赛中出闯一片天地、并且由此成为宣传大使的球员。中国篮球就从这样的榜样人物中获益匪浅。曾效力于NBA休斯敦火箭队的姚明就是许多中国年轻人的偶像。从最高级别的赛事中不难看出，中国足球距离（篮球取得的成就）依旧相差甚远。"<br><br><br></p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J22c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国高考体制公平吗？</a>
 </h2>
 <p>
 <p>
