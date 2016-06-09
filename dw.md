@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J3Wf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国消费价格指数增长低于预期</a>
+</h2>
+<p>
+<p>
+<span lang="DE"><font face="Arial">（德国之声中文网）据中国国家统计局周四公布的数据，中国五月份物价略有升高，上涨幅度低于预期水平，通货膨胀率为2.0%。经济学家原本预测通货膨胀率与四月份基本持平，为2.3%左右。五月份的生产价格指数再次下跌至2.8%，低于预期中的3.3%，四月份的生产价格指数3.4%。</font></span></p>
+<p>
+<span lang="DE"><font face="Arial">中国的通胀压力进一步得到缓解，但同时消费价格指数也低于预期水平，由此可以推测，中国央行在未来几个月将会延续政策上的支持，但不会急于采取进一步降息的措施。虽然受产能过剩影响导致市场过剩，但在刺激政策的支持下中国经济最近表现良好。</font></span></p>
+<p>
+<span lang="DE"><font face="Arial">国家统计局周四表示，消费者物价指数低于预期，高食品价格压力有所缓解，生产价格指数则高于预期水平。</font></span></p>
+<p>
+<span lang="DE"><font face="Arial">五月份居民消费价格指数与去年同期相比上涨2.0%，四月份的涨幅为2.3%。五月份食品价格同比上涨5.9%，低于四月份7.4%的上涨幅度。</font></span></p>
+<p>
+<span lang="DE"><font face="Arial">上个月中国的猪肉价格上涨了33.6%，并在上周创下历史最高纪录。五月份的非食品价格同比上涨1.1%，与四月份相当。</font></span></p>
+<p>
+<span lang="DE"><font face="Arial">由于中国外贸增长乏力，加剧人们对世界第二大经济体的忧虑，担心中国能否继续作为经济复苏的发动机推动世界经济走出衰退的困境。</font></span></p>
+<p>
+<span lang="DE"><font face="Arial">德国商业银行新加坡分行的亚洲新兴市场高级经济分析师周浩表示，中国的CPI环比已经连续三个月下降，生产价格的提高不会改变中国软通胀的整体前景。</font></span></p>
+<p>
+<span lang="DE"><font face="Arial"><em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a>发送一封空白电子邮件就能得到软件和相关信息！</font></span></p>
+<p>
+<span lang="DE"><font face="Arial"> </font></span></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J3aR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">管得太不够——中央巡视组狠批广电总局</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中共中央纪委监察部网站本周三发布"中央第一巡视组向国家新闻出版广电总局党组反馈专项巡视情况"，各大官媒均有转载。消息称，中央第一巡视组组长王怀臣指出，巡视中发现的问题主要是"坚持党对新闻出版广电事业的领导不够有力"、"推进新闻出版广电改革发展力度不够"、"把控正确舆论导向不牢"、"新媒体领域党的领导弱化"、"引导扶持精品力作不够、'三俗'现象突出"、"党的建设缺失"、"违反中央八项规定精神问题禁而不绝"、"影视剧购销、广告经营、新闻采编、工程项目等重点领域腐败问题突出"等。</p>
+<p>
+报道称，中央第一巡视组在2月底至4月底期间对广电局党组进行了巡视。巡视组提出了四点意见，首先就是要加强党对新闻出版广电事业的领导，"在思想上政治上行动上同以习近平同志为总书记的党中央保持高度一致"，"大力宣传党的声音"，"切实用好管好新媒体，牢牢把握新闻舆论的正确导向"。"意见"还包括严格执行"六项纪律"，遏制影视节目和图书"三俗"风等等。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19318359/15650296" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15650296_404,00.jpg" alt="China Peking Internationale Radio TV und Film Ausstellung 2006 Ein Mann steht vor Flachbildschirmen mit chinesischem Programm" title="境外影视剧在中国的播出早就受到重重限制"></a>
+<p>境外影视剧在中国的播出早就受到重重限制</p>
+</div> <p>
+报道还写道，广电总局党组书记、局长蔡赴朝表示，对巡视组指出的问题，"总局党组诚恳接受、坚决整改"，"全面加强党对新闻出版广播影视工作的领导，严守正确的政治方向、宣传导向、创作党项，确保导向要求全覆盖"。</p>
+<p>
+<b>"猪八戒照镜子，里外不是人"</b></p>
+<p>
+从影视剧应符合"中国梦"的要求到播放境外影视剧需要许可证，从真人秀节目必须摒弃"拼明星"到封杀电视盒子的所谓违规应用，广电总局管得不可谓不宽。对此次广电总局挨批，网友评论纷纷。"你们再狠点我就可以彻底不看国剧了，加油折腾"，"药丸啦！没有最严只有更严"，"什么叫正确舆论导向？ "，"还不够？你们的手要伸多长？ "。也有网友替广电局鸣不平： "不弱了，全国人民的春节联欢晚会都改党课了"，"猪八戒照镜子 里外不是人，你们骂广电真的没用，这下知道谁说了算吗"，"新媒体也要党的领导，广电也是心累"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19318359/17451396" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17451396_404,00.jpg" alt="China Reality TV Show Dad, Where Are We Going?" title="限娱令、限真令，限童令——广电局的限令层出不穷"></a>
+<p>限娱令、限真令，限童令——广电局的限令层出不穷</p>
+</div> <p>
+还有网友写道，"这是变相给广电撑腰"，"广电有难，八方点赞"。"热评幸灾乐祸的是智商下线了还是根本没看全文，广电都已经查封禁播那么多影视剧了巡视组还说党的领导力不足，请问巡视组还想怎么严？照着朝鲜来？"，"新闻的意思就是说广电总局查的还是太松了。吹捧党还不够！以后得像北韩那样吹捧党和国家领导人 "，"建议多播放新闻联播，多关注政治军事，民生娱乐等乱七八糟节目全部叫停"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J3W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民刑事犯罪知多少？</a>
 </h2>
 <p>
@@ -802,131 +863,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2Lo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国发声明拒绝接受南海仲裁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾向国际仲裁法庭针对中菲南海主权所提出的诉讼案，预计近日将出现结果。中国外交部周三（6月8日）发表声明，坚持通过双边谈判解决中菲的南海争议。</p>
-<p>
-中国对南海多数海域提出主权要求，菲律宾、越南、马来西亚、台湾和文莱对南海的主权声索则有部分重叠。2013年，菲律宾就南海管辖权向国际仲裁法庭提出"南海仲裁案"，但中国多次表明不会接受和参与仲裁，希望通过双边协商解决争议。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%88%98%E7%95%A5%E7%BB%8F%E6%B5%8E%E5%AF%B9%E8%AF%9D%E5%8D%97%E6%B5%B7%E9%97%AE%E9%A2%98%E8%BA%B2%E4%B8%8D%E5%BC%80%E7%BB%95%E4%B8%8D%E8%BF%87/a-19308370" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美战略经济对话：南海问题躲不开绕不过</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第八轮中美战略与经济对话开幕，中国国家主席习近平感叹两大国之间缺乏信任。周一（6月6日），习近平在致词时表示，"中国和美国必须加强互信。" (06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%B8%AD%E5%9B%BD%E6%9C%9B%E7%BE%8E%E5%8B%BF%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19299730" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南中国海：中国望美勿“选边站队”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>值中美举行第八轮战略与经济对话前夕，中国副外长郑泽光呼吁美方在南海问题上“恪守承诺，不要选边站队” 。本周五，亚洲最大的安全峰会香格里拉对话将在新加坡登场，南中国海局势也将是主要议题。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%94%BF%E5%BA%9C%E5%A6%82%E4%BD%95%E7%8E%A9%E8%BD%AC%E5%8D%97%E6%B5%B7%E6%94%BF%E7%AD%96/a-19292556" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文政府如何“玩转”南海政策？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾在南海仲裁案中将台湾实际管辖的太平岛列为仲裁标的，使台湾在菲中的南海纠纷里意外“躺枪”。台湾前任总统马英九过去大动作维护太平岛主权。随着台湾总统换届，蔡英文政府的南海政策是否会有所转变？ (30.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A1%E7%89%B9%E4%B8%AD%E5%9B%BD%E6%AD%A3%E7%AD%91%E8%B5%B7%E8%87%AA%E6%88%91%E5%AD%A4%E7%AB%8B%E7%9A%84%E9%95%BF%E5%9F%8E/a-19290482" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡特：中国正筑起“自我孤立的长城”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南中国海的主权争议日益加剧。中国近年来积极在该海域填海造岛并布置军事基础设施，引起地区国家的关切。美国防长警告，中国对邻国的挑衅行为是在筑起“自我孤立的长城”。 (28.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%B8%80%E7%82%B9%E9%83%BD%E4%B8%8D%E6%84%9F%E5%88%B0%E5%AD%A4%E7%AB%8B/a-19252243" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国一点都不感到孤立”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南海仲裁案裁决将至，中国外交部加强舆论攻势。中国外交部一名高级官员本周四表示，中国有关对南海仲裁案不接受、不参与、不承认、不执行的立场得到国际社会的广泛支持，有关仲裁法院对该案没有管辖权。 (12.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E4%B8%AD%E5%9B%BD%E5%AF%BB%E6%B1%82%E5%9B%BD%E9%99%85%E6%94%AF%E6%8C%81/a-19240437" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争端：中国寻求国际支持</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际仲裁法庭可能不久后就会对菲律宾提出的南海主权仲裁案做出判决。作为世界第二大经济体，虽然中国的经济实力日益强大，但在与南中国海争端有关的外交事务上，中国的影响力仍十分有限。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>中国外交部周三发表了中、英文声明稿指出，两国在1995年曾共同发表《中华人民共和国和菲律宾共和国关于南海问题和其他领域合作的磋商联合声明》，同意"有关争议应通过平等和相互尊重基础上的磋商和平友好地加以解决"。</p>
-<p>
-声明写道，中国和菲律宾曾就妥善处理海上争议进行多次磋商，但尚未举行旨在解决有关争议的任何谈判；菲律宾称"有正当理由认为继续谈判已无意义，因而有权提起仲裁"，而"事实与菲方所述完全相反"。</p>
-<p>
-声明指出："中国多次向菲律宾提出建立'中菲海上问题定期磋商机制'的建议，但一直未获菲律宾答复。"</p>
-<p>
-菲律宾外交部拒绝就此作出回应。</p>
-<p>
-<strong>专家：“不该无条件双边会谈”</strong></p>
-<p>
-一名熟悉仲裁案的菲律宾官员透露，马尼拉预计仲裁法庭将于本月发表结果，菲律宾有意保持沉默至仲裁结果出炉。</p>
-<p>
-菲律宾前外交部长德尔·罗萨里奥（Albert del Rosario）与一名美国安全专家周二在菲律宾国防大学的一场座谈会上表示，菲律宾候任总统杜特尔特（Rodrigo Duterte）不应该为了解决南海争端便同中国举行无条件双边会谈。杜特尔特此前曾表示，他不想与中国开战，或将与中方举行双边对话。</p>
-<p>
-中国外交部重申坚持通过谈判协商解决争议，"不接受任何诉诸第三方的争端解决方式，不接受任何强加于中国的争端解决方案"。与此同时，中国也强调"中菲双边谈判的大门始终是敞开的"。</p>
-<p>
-"中国敦促菲律宾立刻停止推进仲裁程序的错误举动，回到通过双边谈判解决中菲在南海的有关争议的正确道路上来。"</p>
-<p>
-菲律宾向海牙的常设仲裁法院提出，中国所主张的"九段线"违反《联合国海洋法公约》，因此中国的"历史权利依据"无效。</p>
-<p>
-本周二，美国国务卿克里在美中战略与经济对话上呼吁通过磋商，和平解决南海纠纷。中国则向美方表示，将会扮演建设性角色守护南海和平稳定。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2JG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜塞难民营起大火 或为难民所为？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北威州首府杜塞尔多夫响起刺耳的警报声：一处难民住所燃起大火；30人受轻伤；6名难民营的寄宿者被带往警局接受纵火调查。调查人员在周二（6月7日）宣布，目前没有发现有外部人员纵火或者因仇外而纵火的迹象。</p>
-<p>
-这个位于原杜塞展览馆、占地约6000平方米的难民住所完全烧毁了，28名难民由于吸入浓烟而出现中毒现象，另外一名消防员和一名难民营的工作人员也受了轻伤。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19313450/19312360" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19312360_404,00.jpg" alt="Deutschland Brand in Flüchtlingsunterkunft in Düsseldorf" title="六名难民被带往警局接受纵火调查"></a>
-<p>六名难民被带往警局接受纵火调查</p>
-</div> 
-<p>
-<b>近300名男子住在这里</b></p>
-<p>
-据德国红十字会的工作人员称，午间起火时，住所里的一些人正在睡觉，工作人员及时地叫醒了他们。很多难民在展览馆附近的广场观看了消防人员救火。</p>
-<p>
-杜塞城市管理部门在周二晚些时候宣布 ，已经对全体人员进行了安全转移。在这个难民营生活着282人，全部为男子，大部分来自叙利亚、伊拉克和阿富汗。</p>
-<p>
-目前，起火原因尚且不详。</p>
-<p>
-杜塞尔多夫机场位于该难民营不远处，不过一名机场发言人称，机场交通没有受到大火的影响。鉴于大火导致的浓烟，消防人员要求居民关好门窗。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
