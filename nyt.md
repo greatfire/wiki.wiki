@@ -128,7 +128,7 @@
 </h2>
 <p>何韵诗曾积极参与“占中”，并与达赖合影，被大陆官媒称为“港毒藏毒”艺人。中国是兰蔻母公司的第二大市场，这一举动被指自我审查；香港民主政党称其“屈服于金钱”。                TPG/Getty Images                法国化妆品公司兰蔻取消了歌手何韵诗的演唱会，被指屈服于中国。何韵诗曾支持亲民主的占领运动。                                    Lucas Schifres/Getty Images                    2014年香港占领运动期间，何韵诗被带走。                    香港——在...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">中国严厉打击高考作弊，最高可判刑七年</a>
 </h2>
