@@ -134,13 +134,13 @@
 </h2>
 <p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">���国严厉打击高考作弊，最高可判刑七年</a>
 </h2>
 <p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还���谢我们呢</a>
 </h2>
