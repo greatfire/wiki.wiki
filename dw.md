@@ -44,7 +44,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3kU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访:中国军舰现身争议海域为何让日本跳脚？</a>
 </h2>
@@ -196,7 +196,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3TR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港首富李嘉诚家族卷入何韵诗"口水战"</a>
 </h2>
