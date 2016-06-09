@@ -166,7 +166,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3UP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美国同印度 - 一种积极意义的联盟</a>
 </h2>
@@ -256,7 +256,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3Of?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日召见中国大使 抗议中国军舰出没争议海域</a>
 </h2>
