@@ -17,6 +17,142 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J3TR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港首富李嘉诚家族卷入何韵诗"口水战"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）围绕化妆品牌兰蔻以"安全为由"取消何韵诗演唱会的争论进一步升级。周三（6月8日）内地互联网用户威胁，抵制兰蔻、李施德林、屈臣氏、欧莱雅以及MOOV等香港首富李嘉诚控股的所有相关品牌。</p>
+<p>
+周一（6月6日）香港首富李嘉诚儿子李泽楷旗下的在线音乐串流供应商MOOV，在其脸书官方页面力挺何韵诗，声称"何韵诗，永久录用！是有种人，纯粹热爱耕耘，撑坚持信念每一位，MOOV爱音乐勇。"</p>
+<p>
+声音一出，再次引发内地网民炮轰。两天后，MOOV所属的电讯盈科发声明，强调主席李泽楷及公司立场。多家港媒引述该声明称，"早前在脸书上出现支持何韵诗"永久录用"的留言，坚决反对"港独"；又表示过去、现在及将来，都不会支持推动"港独"的任何人和事。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19317925/19317927" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19317927_401,00.jpg" alt="China L'Oreal Proteste in Hongkong" title="6月8日抗议活动现场"></a>
+<p>6月8日抗议活动现场</p>
+</div> 
+<p>
+<b>"自我审查可耻，杯葛兰蔻"</b></p>
+<p>
+尽管铜锣湾时代广场的兰蔻专卖店以及母公司欧莱雅专卖店都暂时停业，但周三下午数十名示威者仍聚集时代广场外，抗议化妆品巨头取消何韵诗演唱会的决定。</p>
+<p>
+联合早报消息称，当天超过16个香港政党及团体到时代广场欧莱雅办公地外抗议。包括香港社民连立法会议员梁国雄、民主党黄碧云和公民党毛孟静等50多名代表在时代广场外高喊"自我审查可耻，杯葛兰蔻"的口号，并举起"我们都是何韵诗"的标语。</p>
+<p>
+前学民思潮召集人黄之锋也参加了抗议活动。一些抗议者还打开象征"占中"运动的黄色雨伞，当时何韵诗也是运动的参与者。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19317925/19317928" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19317928_401,00.jpg" alt="China L'Oreal Proteste in Hongkong" title="香港时代广场兰蔻暂停营业"></a>
+<p>香港时代广场兰蔻暂停营业</p>
+</div> 
+<p>
+被推到舆论风口浪尖上的何韵诗曾多次透过facebook发声明，周初她再度发声明称，"企业除了有营利追求，也有道德责任。"</p>
+<p>
+因支持香港"占中"运动，何韵诗同歌手黄耀明、演员黄秋生等香港艺人被内地媒体列为"封杀"对象。此外，何韵诗曾与西藏流亡精神领袖达赖喇嘛会面。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J3UP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美国同印度 - 一种积极意义的联盟</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%8D%B0%E4%B8%A4%E5%9B%BD%E7%B2%BE%E7%A5%9E%E7%97%85%E9%97%AE%E9%A2%98%E4%B8%A5%E9%87%8D/a-19265655" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中印两国精神病问题严重</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据国际著名医学期刊《柳叶刀精神病学》报道，全球人口最多的两个国家-中国和印度的精神病人数占全球精神病人的三分之一以上，但得到医疗帮助的只是极少数。
+(18.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B0%E9%98%B2%E9%95%BF%E8%AE%BF%E5%8D%8E-%E6%95%8F%E6%84%9F%E8%AF%9D%E9%A2%98%E4%B8%8D%E5%B0%91/a-19196081" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印防长访华 敏感话题不少</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国有意拉拢印度；中国支持巴基斯坦：印度国防部长启程访华，困难的盟友关系和久而不决的边界争议均为棘手议题。 (18.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B0%E5%BA%A6%E7%A7%B0%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E8%B6%85%E4%B8%AD%E5%9B%BD-%E4%B8%93%E5%AE%B6%E8%A1%A8%E6%80%80%E7%96%91/a-19035687" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印度称经济增长超中国 专家表怀疑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>印度官方称，去年第四季度GDP已超越中国。经济学家对比其他消息来源表示：“不能完全相信”。 (13.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B0%E5%BA%A6%E6%80%BB%E7%90%86%E8%8E%AB%E8%BF%AA%E7%9A%84%E7%BC%93%E5%92%8C%E7%B4%A7%E5%BC%A0%E4%B9%8B%E8%A1%8C/a-18942660" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印度总理莫迪的缓和紧张之行</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>印度总理莫迪突然对其邻国巴基斯坦进行了短暂访问。这让两个核大国在结束外交冰冻期上又迈出了一步。
+(25.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%B5%B4%E6%96%B0%E5%BE%B7%E9%87%8C%E4%BC%9A%E7%9F%A5%E5%B7%B1%E8%8E%AB%E8%BF%AA/a-18911476" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍赴新德里会“知己”莫迪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三周五赴印度访问，与同属保守派的政界“知己”莫迪举行会谈，同时计划推动两国在多个领域的合作，这其中就包括在印度修建“新干线”高铁。 (11.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E5%8D%B0%E5%B9%B4%E5%BA%95%E6%83%AF%E4%BE%8B%E4%BC%9A%E6%99%A4-%E5%8A%A0%E5%BC%BA%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB/a-18941387" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄印年底惯例会晤 加强战略伙伴关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>圣诞节之际，印度总理莫迪访问莫斯科，以进一步加强两国战略伙伴关系。普京表示，未来20年帮助印度建造至少6个核电站。两国在共同研发导弹以及新型战斗机和运输机方面进行了成功的合作。
+(24.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）莫迪有着德国式美德：他勤奋且忘我地工作，据说每天只睡3小时，并很守时。但他在美国国会为议员、参议员做演讲时，却让人们等待了15分钟。巧合？也许是。但也可能是体现自信的方式。美国曾多年拒绝莫迪入境，原因是2002年身为印度一个联邦州州长时，莫迪对一起充满血腥的宗教冲突事件负有一定责任。莫迪高调宣称自己是虔诚的印度教徒，而在那场屠杀中，超过1000名穆斯林死于非命。</p>
+<p>
+莫迪在讲演中指出，时代发生了变化。的确，现在美国对这名来自远方的客人恭敬有加，其中的原委首先是中国因素，中国在军事和经济上的崛起让美国和印度越发靠近。北京在人口最多的大洲不断扩大影响力，让印美两国充满疑虑。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19317985/18386281" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18386281_404,00.jpg" alt="Soric Miodrag Kommentarbild App" title="德国之声驻华盛顿记者Miodrag Soric"></a>
+<p>德国之声驻华盛顿记者Miodrag Soric</p>
+</div> 
+<p>
+在欧洲，美国拥有北约作为军事防务联盟，但在亚洲却没有，只好依赖双边盟友关系。在同印度的关系上，美国至少试图这样去做。印度不会全盘跟着美国的指挥棒转，因为莫迪希望同中国和俄罗斯都进行合作。但被追捧，被华盛顿追捧，总是好事。</p>
+<p>
+<b>印美靠拢，符合欧洲利益</b></p>
+<p>
+莫迪在美国富有尊严地代表了他的国家。在美国国会，他的演讲非常"美式"，感谢美国对打击国际恐怖主义作出贡献；他谈到自己的经历，作为25岁的年轻人，他曾游历25个美国联邦州，亲身经历了美国人对自由的热爱；他诙谐地说，美国国会两党相互拆台导致政府失掉行动能力，很容易让他跟新德里的议会联系起来。议员们爱听这样的话。50分钟的演讲，60次被掌声打断，其中一些是持久的掌声。</p>
+<p>
+印度同美国靠近，从欧盟的视角看是好事。无论在气候保护、核不扩散以及打击极端伊斯兰暴力问题上，没有印度这个世界上最大的民主国家的合作，很难有所进展。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J3Of?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日批中国军舰进钓鱼岛海域 中方要日“闭嘴”</a>
 </h2>
 <p>
@@ -776,65 +912,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2Ap?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲杯开幕在即  多国发恐袭警告</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）一名男子因策划欧洲杯期间发动恐怖袭击
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E4%BA%BA%E7%AD%96%E5%88%92%E6%AC%A7%E6%B4%B2%E6%9D%AF%E6%9C%9F%E9%97%B4%E5%8F%91%E5%8A%A8%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E8%A2%AB%E6%8D%95/a-19310049">被捕</a>，引起不安，德国、法国和英国政府试图安抚赛前的人心。然而，这三个国家的官员承认，即使戒备森严，恐怖袭击仍然有可能发生。</p>
-<p>
-德国联邦刑事犯罪调查局表示，德国和法国境内都没有"具体的迹象"显示有威胁，但同时强调："恐怖活动的威胁确实存在" 。该调查局发言人白斯曼说："安全部门仔细调查一切指向潜在威胁的线索。"</p>
-<p>
-欧洲杯东道主法国去年11月遭受大型恐怖袭击，现在对任何危险都格外警惕。法国政府加强了全法的警力。超过9万警察、士兵和私人保安将会确保公众的安全。</p>
-<p>
-法国总统奥朗德周日在一次电台采访中表示，威胁依旧存在，"不幸的是，这一威胁将持续很长时间，所以我们必须保证2016年欧洲杯可以成功举行。"</p>
-<p>
-英国外交部周二也警告称，球场可能是袭击目标，并建议所有观看比赛的球迷提高警惕，"在2016年欧洲杯期间，比赛场馆、球迷区域，放映比赛直播的场所、交通中枢和沿线都可能成为恐怖分子的潜在袭击目标。"但是英国政府也强调，他们的建议并不是针对某个具体的威胁。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J22c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国高考公平吗？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《南德意志报》周二（6月7日）关注中国的高考，在其政治版发表文章"发愤图强（Bildungswut）"。文章开头自问自答道："什么时候人会只为获得一小片蓝天而过炼狱般的生活？答案是当他（她）是13亿中的一员，同时又想加入特权阶层享受舒适生活时。周一以来中国进入非正常状态：中国迎来普通高等学校招生全国统一考试，简称高考。这是中国近一千万年轻人一生中最重要的日子。"<br></p>
-<p>
-文章继续指出："十年寒窗，只为这一刻，他们牺牲了童年、周末假期和无数个夜晚。中国学生饱受长期缺觉之苦，高考前一年，当许多学生从早上六点啃书到深夜时，这个问题则更加严重。整个家庭都受到影响；父母给孩子喂鸡汤、健脑丸和保健品。高考的日子里，为创造安静环境，警察对考点周围的道路实行交通管制，全国人民跟着激动。"</p>
-<p>
-<b>"</b><b>充满歧视性"</b></p>
-<p>
-《南德意志报》随后也关注到再次出现的有关高考体制公平与否的讨论。"高考其实是社会移动性的标志。实际上，这个体制对农村的孩子并不利：他们的学校本来就差，而且只能在自己户口所在的村、市参加高考，但是如果他们想去首都上大学，他们所需的分数要比北京当地学生高。"</p>
-<p>
-文章作者最后写道："这一体制充满歧视性。美国斯坦福大学的一项研究表明，中国一个城市孩子上大学的几率比农村孩子高 7倍。政府意识到这个问题：湖北、江苏两省今年将分别调出4万个大学名额给中西部地区。结果，愤怒的南京父母上个月聚集在教育厅门口，抗议这一有利于农村孩子的改革，出于对他们自己孩子的生活和未来的担忧。"</p>
-<p>
-<b>"</b><b>得到习主席的祝福</b><b>"</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19312418/19309572" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19309572_404,00.jpg" alt=" Erick Thohir China " title="国际米兰俱乐部主席托希尔（Erick Thohir）就并购一事发表讲话"></a>
-<p>国际米兰俱乐部主席托希尔（Erick Thohir）就并购一事发表讲话</p>
-</div>
-<p>瑞士《新苏黎世报》当天则关注了苏宁集团收购国际米兰俱乐部约70%股份一事，在其经济版发表署名文章"得到习近平主席的祝福（Mit dem Segen von Staatschef Xi Jinping）"。</p>
-<p>
-文章指出，习近平被称作超级球迷。"他梦想有一天能在中国举行世界杯。而这是很有可能的。鉴于大量参与人数和举行这种大型比赛所需的昂贵基础设施，能成为东道主的国家并不多。中国有显著有优势。"</p>
-<p>
-"习近平雄心勃勃。他希望，中国在2050年前在世界杯上夺冠。而届时所需的球员现在还尚未出生。""因为中国国家领导人认为，一切都是可计划的，所以现在要投资培养下一代。"<br></p>
-<p>
-文章随后指出："迄今为止，中国还缺一位真正的顶尖足球运动员，一位可以在欧洲联赛中出闯一片天地、并且由此成为宣传大使的球员。中国篮球就从这样的榜样人物中获益匪浅。曾效力于NBA休斯敦火箭队的姚明就是许多中国年轻人的偶像。从最高级别的赛事中不难看出，中国足球距离（篮球取得的成就）依旧相差甚远。"<br><br><br></p>
-<p>
-<i>[</i><i>摘编自其它媒体，不代表德国之声观点</i><i>]</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
