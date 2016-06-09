@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J40j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企在德买不停：三峡集团欲购北海风电场</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）消息人士周四（6月9日）向路透社透露，中国长江三峡集团已与目前持有Meerwind风电场的黑石集团（Blackstone）进行了排他性磋商。据称，这个项目的估值可能为16亿欧元左右。<br><br>
+近日连续传出中国企业计划收购或已收购德国公司的消息：福建投资公司FGC提出收购德国半导体沉积设备供应商
+<a href="http://dw.com/zh/%E9%A1%B6%E5%B0%96%E5%BE%B7%E4%BA%A7%E6%8A%80%E6%9C%AF%E6%88%96%E5%B0%86%E8%A2%AB%E4%B8%AD%E6%96%B9%E6%94%B6%E8%B4%AD/a-19277045">爱思强</a>（Aixtron）、美的集团宣布欲增持德国机器人制造商
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%92%B1%E5%A4%9A%E4%B8%8D%E5%9C%A8%E4%B9%8E%E5%92%8C%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BE%88%E7%94%9F%E6%B0%94/a-19310187">库卡</a>、上海一家贸易公司收购了法兰克福-哈恩
+<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129">机场</a>。中国在德的收购潮引起德国媒体和政界的广泛关注。<br><br><strong>拓展海外业务</strong><br><br>
+中国长江三峡集团全面负责三峡工程的运营，知情人士介绍，该公司现在计划拓展在海外风力和太阳能领域的业务。与黑石合作完成Meerwind风电场开发和建设的Windland、黑石集团和三峡集团则拒绝了路透社的置评请求，或者暂时没有应答。<br><br>
+Meerwind是德国北海沿岸的最大的风电场之一，属于WindMW公司，黑石持有WindMW80%的股权。剩下的股权属于德国风力项目开发商Windland。2014年建成的Meerwind风电场位于距离黑尔戈兰岛(Helgoland)北部23公里的地方，装机容量达288兆瓦，最多能向36万户家庭供电。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19319989/18636053" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18636053_401,00.jpg" alt="Nordsee Insel Helgoland" title="Meerwind风电场距离黑尔戈兰岛(Helgoland)不远"></a>
+<p>Meerwind风电场距离黑尔戈兰岛(Helgoland)不远</p>
+</div>
+<p><br><br>
+消息人士还透露，这起交易将由投资银行杰富瑞(Jefferies)、美银美林（Bank of America Merrill Lynch）和金融咨询公司PJT组织。<br><br>
+据称，Meerwind风电场还吸引了其他一些潜在收购方的兴趣，如安联保险公司和慕尼黑再保险公司（Münchener Rück）旗下资产管理部门MEAG、以及澳大利亚基础设施专业投资者麦格理(Macquarie)等。<br><br>
+其实早在今年3月初，彭博社援已援引不愿具名的知情人士报道过类似消息。彭博社的消息当时指出，除了三峡集团以外，中国国电集团公司也对Meerwind风电场发起了第二轮投标。而第三轮投标已于4月份展开。</p>
+<p>
+<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J3vz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警察姑息右翼极端行为？</a>
 </h2>
 <p>
@@ -131,7 +161,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3Wf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国消费价格指数增长低于预期</a>
 </h2>
@@ -795,71 +825,6 @@ rechts
 新浪微博注册的"声誉视角"： 通过与何韵诗解除合作，兰蔻与政治脱敏的作法是明智的。</p>
 <p>
 但"胡一钗"则提问：欣赏何韵诗的音乐剧是否可以直接等同于支持兰蔻？ </p>
-<p>
-《环球时报》评论后有113条跟贴，江苏省泰州市网友写道：何韵诗想借港独冲人气，与十四亿国人为敌，确实名气飚升，否则兰蔻也瞧不上他，至于内地人民自发抵制，是民心所向！何女种瓜得瓜，自己走错了路当然要承担代价，怨也只能怨自己，跳不跳太平洋，自己选择去！</p>
-
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2MZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">音乐会取消引抗议 兰寇香港关门一天</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）因抗议兰寇没有顶住来自大陆的压力而取消了一个促销音乐会，香港的活动人士酝酿了抗议活动。虽然兰寇自称取消音乐会的决定出于"安全因素"，但香港当地居民一般都认为，此次风波都是何韵诗惹的祸。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B0%E5%AF%87%E5%8F%AB%E5%81%9C%E4%BD%95%E9%9F%B5%E8%AF%97%E7%8E%AF%E6%97%B6%E8%AF%84%E8%AE%BA%E7%A7%B0%E9%81%93/a-19311574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰寇叫停何韵诗　《环时》评论称道</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>兰寇的一场规模不大的促销音乐会，又不在内地举行，却不得不取消，引来《环球时报》的评论。 (07.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B0%E8%94%BB%E5%8F%96%E6%B6%88%E6%B4%BB%E5%8A%A8-%E4%BD%95%E9%9F%B5%E8%AF%97%E6%80%92%E6%8C%87%E5%8A%A9%E9%95%BF%E9%9B%86%E6%9D%83%E8%9B%AE%E6%A8%AA/a-19308801" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰蔻取消活动 何韵诗怒指“助长集权蛮横”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>支持香港"占中"运动、与达赖喇嘛会面的香港艺人何韵诗近日受邀参加国际知名化妆品牌"兰蔻"举办的音乐会，但演出前几天主办方却以"安全为由"突然取消。"兰蔻"有意疏远的举动，引发网民骂战。 (06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-周三（2016.6.8），兰寇决定暂时停止在香港的营业，因为反对方计划当日下午在兰寇分店附近举行示威。位于铜锣湾时代广场的兰寇专卖店以及母公司欧莱雅专卖店都已停业。当地媒体报道，周二兰寇内部曾下达了关店一天的指示。</p>
-<p>
-何韵诗积极参与了2014年的占中运动，曾被看作"良心艺人"，在大陆她则被视为"支持港独"人士。今年4月她在脸书上公开同达赖喇嘛的合影，被大陆媒体解读为支持藏独。当何韵诗数天前在其脸书上晒与兰寇的演唱音乐会后，《环球时报》周日通过微博向网民提问"你怎么看"从而为双方叫骂拉开了帷幕。周二，《环球时报》再发评论，指何韵诗在占中当中得了分，但有得就有失，她"原本在内地就算不上很旺的人气断崖式崩溃，她成了内地网民定义为'港独艺人'或'台独艺人'并加以打击的最突出靶子之一。"</p>
-<p>
-在香港当地，一封要求民众抵制兰寇的公开信在 change.org网站发表，截至目前，已有4000多人签名。</p>
-<p>
-政界也参与进来。香港社会民主连线主席吴文远是本次抗议活动的组织者之一。他说，抗议活动是要向世界显示"我们应该团结起来，抵制他们的产品。告诉兰寇和洛莱亚，你们不能只顾大陆市场"。</p>
-<p>
-香港西贡区议会环保北选区民选区议员方国珊则在脸书上发了一个视频，显示她将自己的兰寇化妆品倒进垃圾，并表示"再也不用它们"，"让兰寇见鬼去吧"。截至到周三早晨，该视频被观看了12万8千次。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313655/19313373" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19313373_401,00.jpg" alt="Sängerin Aktivistin Denise Ho Wan-see wird festgenommen 2014" title="香港占中后期何韵诗被警方带走（2014年12月）"></a>
-<p>香港占中后期何韵诗被警方带走（2014年12月）</p>
-</div> 
-<p>
-在大陆的社交网站上，支持封杀何韵诗的大有人在。</p>
-<p>
-新浪微博注册的"声誉视角"： 通过与何韵诗解除合作，兰寇与政治脱敏的作法是明智的。</p>
-<p>
-但"胡一钗"则提问：欣赏何韵诗的音乐剧是否可以直接等同于支持兰寇？ </p>
 <p>
 《环球时报》评论后有113条跟贴，江苏省泰州市网友写道：何韵诗想借港独冲人气，与十四亿国人为敌，确实名气飚升，否则兰蔻也瞧不上他，至于内地人民自发抵制，是民心所向！何女种瓜得瓜，自己走错了路当然要承担代价，怨也只能怨自己，跳不跳太平洋，自己选择去！</p>
 
