@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J3W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民刑事犯罪知多少？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德国联邦刑警局公布的消息，今年第一季度发生的69000起难民刑事犯罪案例中，盗窃案占将近三分之一，其次是侵犯他人财产和证件造假案。"暴力和侵犯人身自由的犯罪行为"排名第三位。强奸罪占1%。此外，1月至3月共发生9起命案。8名难民死亡，1名德国人遇害。</p>
+<p>
+去年11月，联邦刑警局在联邦内政部长德迈齐埃（ Thomas de Maizière ）的敦促下，首次公布了大批难民涌入后的德国的刑事犯罪状况，以驳斥随着大量难民的到来德国刑事犯罪增加的谣传。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19318084/18885457" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18885457_404,00.jpg" alt="Greichenland Flüchtlinge auf Lesbos" title="自2015年来德国涌入120多万难民"></a>
+<p>自2015年来德国涌入120多万难民</p>
+</div> 
+<p>
+<b>刑事犯罪案件数量下降</b></p>
+<p>
+自2015年1月以来，德国共接收了120多万难民。从阿尔及利亚、摩洛哥、突尼斯、塞尔维亚和格鲁吉亚人在难民总数中所占的比例而言，今年第一季度，他们中的刑事犯罪率"明显高于平均水平。"而叙利亚、阿富汗和伊拉克难民的刑事犯罪率按其比例"明显低于平均水平。"</p>
+<p>
+据称，警方获得的有关境外伊斯兰恐怖团伙的成员和支持者在德国停留的举报线索的数量增加。但是联邦刑警局的报告没有谈及这些所谓的"危险分子"的具体人数。</p>
+<p>
+2016年前3个月，外来移民的刑事犯罪案件数量下降超过18%。联邦刑警局的报告说，"绝大多数移民没有刑事犯罪行为。"</p>
+<p>
+<b>针对难民的暴力增加</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19318084/19063812" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19063812_404,00.jpg" alt="Deutschland Geplantes Flüchtlingsheim in Flammen in Bautzen" title="难民营纵火案频繁发生"></a>
+<p>难民营纵火案频繁发生</p>
+</div>
+<p>报告也介绍了针对难民的刑事犯罪案件。报告称，今年第一季度，针对难民住所实施的具有政治动机的刑事犯罪行为达到"高水平"，总计发生345起。2015年全年共发生1027起。联邦刑警局估计，未来"申请庇护者可能更多地成为暴力袭击的目标。"此外也必须继续防止因仇视避难者而对政治家实施的刑事犯罪行为。</p>
+
+
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J3TR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港首富李嘉诚家族卷入何韵诗"口水战"</a>
 </h2>
 <p>
@@ -883,22 +927,6 @@ rechts
 杜塞尔多夫机场位于该难民营不远处，不过一名机场发言人称，机场交通没有受到大火的影响。鉴于大火导致的浓烟，消防人员要求居民关好门窗。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2J0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航飞北京客机因炸弹威胁紧急降落</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）两名埃及航空部门官员表示，一架原定由开罗飞往北京的埃及航空（EgyptAir）客机因接到炸弹威胁，紧急降落于乌兹别克斯坦的乌尔根奇。机上的118名乘客及17名机组人员被疏散。</p>
-<p>
-埃及官员表示，安全人员已经对飞机进行搜索，但并未发现任何爆炸物。"飞机目前正准备继续飞行。幸好只是虚惊一场。"</p>
-<p>
-埃及航空的一架客机5月19日坠毁于地中海后，该公司多次接到炸弹威胁，但事后查明仅为恶作剧。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
