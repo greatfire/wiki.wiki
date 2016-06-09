@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-mine-death-scam/" target="nyt-mirror">现实版《盲井》���煤矿杀人骗赔案17人被害</a>
+</h2>
+<p>检察机关对74人发起指控，他们涉嫌杀害17人，用尸体伪造假矿难，骗取赔偿金。有报道称受害者主要是贫困农民，被骗到矿上打工后遇害，遇难者人数可能更多。                Mark Schiefelbein/Associated Press                中国内蒙古鄂尔多斯附近的一个煤矿。检查机关起诉74人，称他们伪造矿难，骗取赔偿款，涉嫌故意杀人罪、诈骗罪、敲诈勒索罪。                北京——中国检察机关对74人发起指控，他们涉嫌杀害17人，用尸体伪造假矿难，获取本属于遇难者家属的赔偿金。中国矿井条件极为恶劣，每年有数以百计的工人死亡，这些起诉是最新的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/zhaoziyang-chinese-purged-tiananmen-protesters-dies-85/" target="nyt-mirror">时报档案：2005年赵紫阳讣告</a>
 </h2>
 <p>去世前的15年间，赵紫阳一直被软禁在家，离他曾经的办公室并不遥远。对那些认为政府应该重新评估天安门血腥镇压的人来说，受到长期监禁的赵紫阳一直是一个有力的符号。                Xinhua, via Agence France-Presse — Getty Images                1989年5月19日，时任中共总书记赵紫阳在天安门广场向抗议学生讲话。赵紫阳的助手温家宝（右二）后来成为中国的总理。                北京，周一，1月17日――前中国共产党总书记赵紫阳因在1989年要求民主的天安门抗议事件中支持学生而被剥夺权力。家人说他于周一在北京某医...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">���国严厉打击高考作弊，最高可判刑七年</a>
 </h2>
 <p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/china-us-economy-overcapacity-complaints/" target="nyt-mirror">抱怨中国产能过剩？中国官员：当年还���谢我们呢</a>
-</h2>
-<p>中国财政部长楼继伟回应美财长卢的抱怨，称2008年金融危机期间，全球为中国的投资热潮叫好，这正是中国产能过剩的源头之一。他还表示，中国政府也在正视这个问题。                Andy Wong/Associated Press                左起：美国财长雅各布·卢、美国国务卿约翰·克里、中国国家主席习近平周一在北京。中国财长表示，其他国家也对产能过剩问题负有责任。                北京——美国财长在周一抱怨中国工厂过剩，生产的大量钢铁、铝和其他产品淹没了外国市场和生产商。对此，中国财政部长进行了反击。 中国财长楼继伟表示，外国官员应该克制自己对工业...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
