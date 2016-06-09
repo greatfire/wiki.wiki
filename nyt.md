@@ -92,7 +92,7 @@
 </h2>
 <p>普鸣一直在哈佛大学教授中国哲学概论，探讨中国经典著作如何与当下产生关联。采访中，他指出儒学又一次被当作让人们各守本分的学说来解读——只不过现在这被看成一件好事。                Jason Lee/Reuters                在位于北京的孔庙里，游客和学生站在古代哲学家孔子的雕塑前。他的学说还在持续影响着中国社会。                                    Margaret Lampert                    普鸣                                                    ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-democratic-nomination/" target="nyt-mirror">在丑闻与挫折中，希拉里重新定义美国政治</a>
 </h2>
