@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J3Of?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日批中国军舰进钓鱼岛海域 中方要日“闭嘴”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）共同社报道，一艘中国海军护卫舰东京时间周四（6月9日）凌晨一度驶入尖阁诸岛久场岛，即中国称钓鱼岛黄尾屿东北面海域。</p>
+<p>
+<br>
+日本防卫省称，日本海上自卫队护卫舰“濑户雾”号发现了中国护卫舰的这一动向。随后，在护卫舰的监视下，中方军舰后又离开。<br><br>
+防卫省还称，同一时段3艘俄罗斯军舰也一度在东海钓鱼岛争议海域航行。<br><br>
+周四，外务省事务次官斋木昭隆提出抗议，传召中国驻日大使程永华，表示严重关切，要求中国不要令紧张局势进一步升级。<br><br>
+报道称，中国驻日大使程永华回应说，中国不接受抗议，再次强调中国对钓鱼岛主权。双方的会面大约持续了20分钟。<br><br>
+日本防卫大臣中谷元表示，防卫省自卫队希望，中方不要故意让事态进一步升级，会继续冷静应对，同时会坚决保护日本的领土、领海、领空，采取毅然措施。<br><br>
+日本政府还指，这是中国海军军舰首次出现在钓鱼岛附近“毗连区”海域，日本政府连夜在首先官邸的危机管理中心设置了情报联络室，关注中国军舰动向。<br><br><strong>中方：“钓鱼岛是中国领土”</strong><br><br>
+中国国防部的声明强调，“钓鱼岛及其附属岛屿是中国固有领土。中国军舰在本国管辖海域航行合理合法，他国无权说三道四。媒体提到的有关情况我们将进一步了解。”<br><br>
+俄罗斯方面暂未就3艘军舰的行踪表态，中国国防部的声明也没有进一步说明与俄军舰艇有否互动。日本防卫大臣中谷元怀疑，中国军舰此举可能应对俄罗斯的行动。日方正在调查两国海军行动的关联性。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J3Lb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特拉维夫市中心枪战多人死伤</a>
 </h2>
 <p>
@@ -115,7 +136,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3KN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：黄金时代结束？</a>
 </h2>
@@ -779,127 +800,6 @@ Zu dem Attentat bekannte sich die verbotene Arbeiterpartei Kurdistans (PKK).</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1zu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国足球队的秘密武器</a>
-</h2>
-<p>
-
-
-<div class="col3">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserL video" data-media-id="19312220">
-<div class="mediaItem" data-media-id="19312220">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="0"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="http://tv-download.dw.com/Events/mp4/vdt_zh/2016/bchi160607_001_fussball_01v_sd.mp4"><input type="hidden" name="file_duration" value="308"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="德国足球队的秘密武器"><input type="hidden" name="media_id" value="19312220"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160607_001_fussball_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">05:08</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>德国足球队的秘密武器</h2>
-<p>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1J1zQ%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8+http%3A%2F%2Fdw.com%2Fp%2F1J1zQ%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Tumblr-sharing&name=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Weibo-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Renren-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Kaixin-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Digg-sharing&title=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8%2Fav-19312220%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E5%BE%B7%E5%9B%BD%E8%B6%B3%E7%90%83%E9%98%9F%E7%9A%84%E7%A7%98%E5%AF%86%E6%AD%A6%E5%99%A8', '19312220', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1J1zQ</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>德国足球队的秘密武器</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> 
 </p>
 <p>
 	<small> ============== 2天前</small>
