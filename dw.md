@@ -17,6 +17,324 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯开幕 奥朗德面临空前大考</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在欧洲杯开幕的前一天，巴黎举行大型露天音乐会庆祝。超过8万球迷与法国著名DJ、音乐制作人大卫·库塔（ David Guetta）共同庆祝了这一令人兴奋的时刻。库塔在巴黎埃菲尔铁塔下的舞台上表示，"这简直令人难以置信，能来到这里，站在这里，与这么多人在一起。"库塔希望法国最终能捧得欧洲杯冠军奖杯。</p>
+<p>
+<b>唱响"</b><b>This One's For You</b><b>"</b><b>...</b></p>
+<p>
+周五晚上在法兰西体育场举行的开幕式上，大卫·库塔携自编自作的2016欧洲杯主题曲《This One's For You》亮相。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320202/19322488" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19322488_401,00.jpg" alt="UEFA EURO 2016" title="罗马尼亚和法国在上半场的15分钟内都争取到了非常好的射门机会。"></a>
+<p>罗马尼亚和法国在上半场的15分钟内都争取到了非常好的射门机会。</p>
+</div> <p>
+鉴于去年法国发生恐袭事件，因此欧洲杯赛事制定了高度严格的安保措施，巴黎各个安检站前已排起了长龙。揭幕战法国将迎战罗马尼亚队，街道上挥动着法国国旗的球迷随处可见，尤其是年轻人。</p>
+<p>
+<b>紧急状态</b></p>
+<p>
+去年巴黎遭受恐袭之后，本次举办欧洲杯仍有受到恐袭可能的话题不绝于耳。法国政界和情报机构发出警告称，全国进入最高警戒状态。约10万名安保人员负责赛事和法国全境的安全，其中包括军人、警察和其他应急人员。</p>
+<p>
+进入体育场前，观众必须通过两个安全区的安检。这是二战以来，法国动用的最大安全措施。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320202/19320082" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19320082_401,00.jpg" alt="Frankreich Euro 2016 Sicherheit" title="摇滚起来"></a>
+<p>摇滚起来</p>
+</div> <p>
+<b>总统的"呼吁"</b></p>
+<p>
+周四（6月9日），法国总统奥朗德呼吁，立即停止该国的罢工和抗议。奥朗德说，"法国将尽一切努力，确保欧洲杯的顺利进行。"他还呼吁，"所有国民担负起公民责任。"</p>
+<p>
+奥朗德宣布，国家将担负起赛事的接待和运输任务。因此，"法国将采取一切必要的措施"。但奥朗德没有透露解决罢工、停运问题的具体步骤。法国国营铁路公司曾宣布，决定欧洲杯开幕当天继续罢工。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="2016年欧洲杯：从这些地方开球！" data-id="19311362" data-date="20160608" data-datetime="201606080931">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304902_303,00.jpg" alt="Frankreich EM Basilica von Saint Denis UEFA EURO 2016 " title="圣但尼">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>圣但尼</h2>
+<p>欧洲杯揭幕赛在巴黎北部的圣但尼球场举行。图中冠军奖杯背后是圣丹尼大教堂，这座1144年完工的教堂属于最早一批哥特式建筑。包括末代王后玛丽·安托瓦内特等法国王室成员都被从这里被抬往墓地。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304913_303,00.jpg" alt="Frankreich EM Loos en Gohelle UEFA EURO 2016 " title="朗斯">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>朗斯</h2>
+<p>法国北部城市朗斯在过去几年中改头换面。2012年，卢浮宫朗斯分馆对外开放，该艺术馆位于昔日的煤矿之上，让这个曾经的工业都市别具风情。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304956_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Bordeaux Unesco Kulturerbe " title="波尔多">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>波尔多</h2>
+<p>法国南部的波尔多因为美景和红酒而闻名遐迩。三分之二的法国葡萄酒都来自这个地区。市中心证券交易宫前的水镜（Miroir d´eau）美轮美奂。鉴于其古典主义建筑风格，波尔多市被评为联合国教科文组织的世界文化遗产。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305373_303,00.jpg" alt="Marseille Küste Südfrankreich " title="马赛">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>马赛</h2>
+<p>马赛充满活力。这个法国第二大城市位于地中海沿岸，是该国最重要的港口城市。作为一个风起云涌的大都市，马赛也拥有马赛主教座堂这样的壮丽景观。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304942_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Blick auf einen Brunnen am Place Stravinsky Paris " title="巴黎">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>巴黎</h2>
+<p>巴黎有很多让人绕不过的旅游名胜，埃菲尔铁塔、凯旋门、巴黎圣母院……此外，巴黎也是浪漫之都、美食之都、情歌之都和艺术之都。蓬皮杜艺术中心前的这个现代雕塑（图）就让不少访客大吃一惊。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305454_303,00.jpg" alt="Nizza Strand Promenade" title="尼斯">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>尼斯</h2>
+<p>这里碧海蓝天。数百年来，尼斯的海滩一直吸引着旅游者们。很多画家从这个位于法国蓝色海岸的美丽城市汲取了灵感，例如马蒂斯、夏加尔。难怪，尼斯的别名会叫作“美人”（la belle）。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304948_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Großer Platz " title="里尔">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>里尔</h2>
+<p>位于法国东北部的里尔曾经是采矿业中心，如今这个大学城因为其美食与活力而闻名。无论是逛街还是约会，里尔富有情趣的老城都是不错的选择。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304957_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Toulouse " title="图卢兹">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>图卢兹</h2>
+<p>法国南部的图卢兹因为其红砖建筑也被称为“粉红之城”，欧洲最大的宇航中心也位于这里。图上的是图卢兹的老城中心，这座位于加龙河畔的城市其历史可以追溯至公元前800年。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304935_303,00.jpg" alt="Frankreich EM Köche Lyon UEFA EURO 2016 " title="里昂">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>里昂</h2>
+<p>位于罗纳河和索恩河交汇处的里昂，因其葡萄酒与“厨神” 保罗·博古斯而闻名。博古斯在里昂拥有米其林三星的餐厅L`Auberge du Pont de Collonges。此外，里昂老城布满小店的街道、悠闲放松的气氛也让它成为了最具法国气质的一座城市。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305206_303,00.jpg" alt="Frankreich St. Étienne Cité du Design" title="圣艾蒂安">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>2016年欧洲杯：从这些地方开球！</h4>
+<h2>圣艾蒂安</h2>
+<p>法国中部卢瓦尔河流域的工业城市圣艾蒂安是该国著名的足球之城，法甲豪门圣埃蒂安俱乐部就位于该市。此外，这座城市的巧克力也很有名，而联合国教科文组织将该市称为“设计之都”。图上就是这样一座别具一格的展览楼。</p>
+<p class="author">
+作者: Isabelle Ross
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+奥朗德强调，现在整个欧洲都在关注法国。不过，奥朗德也表示，将向世界展现一个与全球第一大旅游国相符的形象。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J4eU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其公民获欧盟免签待遇？暂缓！</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周五，欧盟各国内政部长在卢森堡召开会议。本次会议虽然没有达成任何决定，但是从会上的讨论来看，土耳其、格鲁吉亚、乌克兰、科索沃公民短期内将不会获得免签进入欧盟的待遇。</p>
+<p>
+针对土耳其公民的签证政策尤为敏感。此前，欧盟作出免签承诺，换取了土耳其在难民问题上的合作。但是现在，各国内政部长认为，土耳其迄今没能满足获得免签待遇的前提条件。一名欧盟外交官透露，"签证政策放宽从来就不是单独的措施，而总是会考虑各种政治关系。"目前，由于土耳其国内的政治趋势、对库尔德背景国会议员的打压、对土耳其裔德国联邦议员的辱骂，向土耳其提供免签待遇的时机还并不成熟。</p>
+<p>
+撇开政治因素不谈，土耳其在相关的法律条文上也没有满足获得免签待遇的条件。欧盟委员会一再呼吁土耳其应当放松反恐法案。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322454/17549586" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17549586_404,00.jpg" alt="Symbolbild Visum und Visa Warndatei" title="按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入申根区的待遇。"></a>
+<p>按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入申根区的待遇。</p>
+</div> <p>
+<b>重重顾虑</b></p>
+<p>
+参加此次欧盟会议的德国官员是内政部国务秘书哈贝尔(Emily Haber)。她认为，在免签待遇问题上的争议不会危及欧盟与土耳其的难民问题合作协议。哈贝尔说："我们没有理由认为会有人不遵守协议。"</p>
+<p>
+奥地利内政部长索珀特卡(Wolfgang Sobotka)也对德国之声确认，土耳其将不会如原先计划的那样获得欧盟免签待遇。他说："如果在这种情况下开放免签，就会有许多库尔德裔的土耳其公民涌入欧盟寻求避难。他们的安全在土耳其已经无法获得保障。这将会进一步加剧眼下的局势。所以必须要在台面上先解决这些问题。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322454/19303617" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19303617_401,00.jpg" alt="Rückführung der Flüchtlinge in die Türkei" title="土耳其已经开始按照难民合作协议接收自欧盟遣返的非法入境难民"></a>
+<p>土耳其已经开始按照难民合作协议接收自欧盟遣返的非法入境难民</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%8F%91%E5%87%BA%E5%A8%81%E8%83%81%E5%90%8E-%E6%AC%A7%E7%9B%9F%E5%8F%8D%E5%BA%94%E5%86%B7%E6%B7%A1/a-19285370" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安发出威胁后 欧盟反应冷淡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其总统发出相关威胁后，欧盟反应冷淡。双边关系会因此进一步激化吗？ (26.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E6%B2%A1%E6%9C%89%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87-%E5%85%8D%E8%B0%88%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98/a-19280855" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安：没有免签待遇 免谈难民问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> 默克尔总理此前会晤土耳其总统埃尔多安时曾表示，七月一日起给予土耳其公民欧盟免签待遇恐难兑现。埃尔多安现在对此作出了回应。 (24.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E7%A7%B0%E5%9C%9F%E8%80%B3%E5%85%B6%E6%9A%82%E6%97%A0%E6%9C%9B%E8%8E%B7%E5%BE%97%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87/a-19278750" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔称土耳其暂无望获得免签待遇</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在反恐法改革方面，土耳其总统埃尔多安拒绝妥协。德国总理默克尔在伊斯坦布尔明确表示，在此背景之下7月1日对土耳其公民提供免签证待遇的计划不能如期兑现。不过双方仍有意愿继续在难民问题上合作以及继续保持对话。 (23.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%9C%9F%E8%80%B3%E5%85%B6%E9%98%BB%E6%AD%A2%E9%AB%98%E5%AD%A6%E5%8E%86%E9%9A%BE%E6%B0%91%E8%BF%9B%E5%85%A5%E6%AC%A7%E7%9B%9F/a-19275004" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：土耳其阻止高学历难民进入欧盟</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《明镜》报道指出，土耳且不允许具备高学历的叙利亚难民进入欧盟。显然，这是欧盟与土耳其就解决难民危机达成协议之后的结果之一。 (21.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E8%B7%A8%E5%87%BA%E5%89%A5%E5%A4%BA%E8%AE%AE%E5%91%98%E8%B1%81%E5%85%8D%E6%9D%83%E7%AC%AC%E4%B8%80%E6%AD%A5/a-19271215" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其跨出剥夺议员豁免权“第一步”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其大国民议会本周五以三分之二多数通过一项可能剥夺议员豁免权的议案第一条。剥夺议员豁免权被视为矛头指向埃尔多安的主要竞争对手、亲库尔德的人民民主党。 (20.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8D%E5%A6%A5%E5%8D%8F-%E6%AC%A7%E6%B4%B2%E8%AE%AE%E4%BC%9A%E4%B8%8D%E8%AE%A9%E6%AD%A5/a-19251661" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其不妥协 欧洲议会不让步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟对土耳其提出的免签条件只要有一条没满足，欧洲议会议长就不准备讨论对土耳其免签。来自安卡拉政府的新“敲诈”引发了愤怒的批评。 (12.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%96%8A%E8%AF%9D%E6%AC%A7%E7%9B%9F-%E5%90%84%E8%B5%B0%E5%90%84%E7%9A%84%E8%B7%AF/a-19240845" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其喊话欧盟 “各走各的路”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五，土耳其总统对欧盟作出强硬表态，明确反对将反恐法修订作为免签证待遇的前提。欧盟方面担心，双方就难民危机达成的协议会受到威胁。与此同时，土耳其两名记者被法庭判定犯有泄密罪。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>最终有权决定是否授予土耳其免签待遇的，是欧洲议会。不过，由于土耳其总统埃尔多安的强权政治，欧洲议会目前对此普遍持负面看法。此外，欧盟此前提出的免签待遇中还存在一个"紧急中止机制"：如果来自免签国家的避难申请者数量突然大幅增长，欧盟将可以重新要求该国公民先申请签证再入境。德国内政部国务秘书哈贝尔解释说："如果出现了大规模的滥用免签的情形，我们必须有能力进行纠偏。因此我们需要一个紧急中止机制。这并非针对某一个国家或某一个人，而只是确保我们拥有纠偏的能力。"</p>
+<p>
+<b>土耳其手握重量级筹码</b></p>
+<p>
+在7月初欧洲议会进入夏休期之前，已经不大可能表决通过这一紧急中止机制了。在此之后，最早也要等到夏休期结束之后的9月才能进行表决。欧盟外交官现在普遍认为，土耳其公民最早也要到今年10月才有望获得欧盟免签待遇。</p>
+<p>
+土耳其方面又会对此作出怎样的反应呢？安卡拉已经多次警告欧盟应恪守承诺。土耳其外长恰武什奥卢(Mevlüt Cavusoglu)本周二(6月7日)威胁称，如果免签承诺不兑现，就中止难民合作协议。</p>
+<p>
+面对这一威胁，欧盟各国内政部长现在又回到了此前的官方立场，强调只有在满足了相关前提条件的情况下才能授予土耳其免签待遇。内政部长同时指出，这些条件现在还没有满足。德国国务秘书哈贝尔说："下一步应该怎么走，我们还要看看。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4cN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中汽车市场仍然给力 德国车商销售再创新高</a>
 </h2>
 <p>
@@ -462,7 +780,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4BG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意在中国？-美印日启动东海联合军演</a>
 </h2>
@@ -831,96 +1149,6 @@ rechts
 还有网友写道，"这是变相给广电撑腰"，"广电有难，八方点赞"。"热评幸灾乐祸的是智商下线了还是根本没看全文，广电都已经查封禁播那么多影视剧了巡视组还说党的领导力不足，请问巡视组还想怎么严？照着朝鲜来？"，"新闻的意思就是说广电总局查的还是太松了。吹捧党还不够！以后得像北韩那样吹捧党和国家领导人 "，"建议多播放新闻联播，多关注政治军事，民生娱乐等乱七八糟节目全部叫停"。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3W0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国难民刑事犯罪知多少？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德国联邦刑警局公布的消息，今年第一季度发生的69000起难民刑事犯罪案例中，盗窃案占将近三分之一，其次是侵犯他人财产和证件造假案。"暴力和侵犯人身自由的犯罪行为"排名第三位。强奸罪占1%。此外，1月至3月共发生9起命案。8名难民死亡，1名德国人遇害。</p>
-<p>
-去年11月，联邦刑警局在联邦内政部长德迈齐埃（ Thomas de Maizière ）的敦促下，首次公布了大批难民涌入后的德国的刑事犯罪状况，以驳斥随着大量难民的到来德国刑事犯罪增加的谣传。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19318084/18885457" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18885457_404,00.jpg" alt="Greichenland Flüchtlinge auf Lesbos" title="自2015年来德国涌入120多万难民"></a>
-<p>自2015年来德国涌入120多万难民</p>
-</div> 
-<p>
-<b>刑事犯罪案件数量下降</b></p>
-<p>
-自2015年1月以来，德国共接收了120多万难民。从阿尔及利亚、摩洛哥、突尼斯、塞尔维亚和格鲁吉亚人在难民总数中所占的比例而言，今年第一季度，他们中的刑事犯罪率"明显高于平均水平。"而叙利亚、阿富汗和伊拉克难民的刑事犯罪率按其比例"明显低于平均水平。"</p>
-<p>
-据称，警方获得的有关境外伊斯兰恐怖团伙的成员和支持者在德国停留的举报线索的数量增加。但是联邦刑警局的报告没有谈及这些所谓的"危险分子"的具体人数。</p>
-<p>
-2016年前3个月，外来移民的刑事犯罪案件数量下降超过18%。联邦刑警局的报告说，"绝大多数移民没有刑事犯罪行为。"</p>
-<p>
-<b>针对难民的暴力增加</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19318084/19063812" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19063812_404,00.jpg" alt="Deutschland Geplantes Flüchtlingsheim in Flammen in Bautzen" title="难民营纵火案频繁发生"></a>
-<p>难民营纵火案频繁发生</p>
-</div>
-<p>报告也介绍了针对难民的刑事犯罪案件。报告称，今年第一季度，针对难民住所实施的具有政治动机的刑事犯罪行为达到"高水平"，总计发生345起。2015年全年共发生1027起。联邦刑警局估计，未来"申请庇护者可能更多地成为暴力袭击的目标。"此外也必须继续防止因仇视避难者而对政治家实施的刑事犯罪行为。</p>
-
-
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3TR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港首富李嘉诚家族卷入何韵诗"口水战"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）围绕化妆品牌兰蔻以"安全为由"取消何韵诗演唱会的争论进一步升级。周三（6月8日）内地互联网用户威胁，抵制兰蔻、李施德林、屈臣氏、欧莱雅以及MOOV等香港首富李嘉诚控股的所有相关品牌。</p>
-<p>
-周一（6月6日）香港首富李嘉诚儿子李泽楷旗下的在线音乐串流供应商MOOV，在其脸书官方页面力挺何韵诗，声称"何韵诗，永久录用！是有种人，纯粹热爱耕耘，撑坚持信念每一位，MOOV爱音乐勇。"</p>
-<p>
-声音一出，再次引发内地网民炮轰。两天后，MOOV所属的电讯盈科发声明，强调主席李泽楷及公司立场。多家港媒引述该声明称，"早前在脸书上出现支持何韵诗"永久录用"的留言，坚决反对"港独"；又表示过去、现在及将来，都不会支持推动"港独"的任何人和事。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19317925/19317927" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19317927_401,00.jpg" alt="China L'Oreal Proteste in Hongkong" title="6月8日抗议活动现场"></a>
-<p>6月8日抗议活动现场</p>
-</div> 
-<p>
-<b>"自我审查可耻，杯葛兰蔻"</b></p>
-<p>
-尽管铜锣湾时代广场的兰蔻专卖店以及母公司欧莱雅专卖店都暂时停业，但周三下午数十名示威者仍聚集时代广场外，抗议化妆品巨头取消何韵诗演唱会的决定。</p>
-<p>
-联合早报消息称，当天超过16个香港政党及团体到时代广场欧莱雅办公地外抗议。包括香港社民连立法会议员梁国雄、民主党黄碧云和公民党毛孟静等50多名代表在时代广场外高喊"自我审查可耻，杯葛兰蔻"的口号，并举起"我们都是何韵诗"的标语。</p>
-<p>
-前学民思潮召集人黄之锋也参加了抗议活动。一些抗议者还打开象征"占中"运动的黄色雨伞，当时何韵诗也是运动的参与者。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19317925/19317928" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19317928_401,00.jpg" alt="China L'Oreal Proteste in Hongkong" title="香港时代广场兰蔻暂停营业"></a>
-<p>香港时代广场兰蔻暂停营业</p>
-</div> 
-<p>
-被推到舆论风口浪尖上的何韵诗曾多次透过facebook发声明，周初她再度发声明称，"企业除了有营利追求，也有道德责任。"</p>
-<p>
-因支持香港"占中"运动，何韵诗同歌手黄耀明、演员黄秋生等香港艺人被内地媒体列为"封杀"对象。此外，何韵诗曾与西藏流亡精神领袖达赖喇嘛会面。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
