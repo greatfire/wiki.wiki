@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J44D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马正式表态支持希拉里</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国总统奥巴马在希拉里·克林顿（ Hillary Clinton）竞选网站公布的一个视频中表示，"我决定和她站在一起。" "我已迫不及待的想和希拉里同台，为其助选。"奥巴马以此表明了他对这位前国务卿的支持。他说："我不相信还有什么人能够如此有资格担任这个职务。"</p>
+<p>
+在这段视频公布之前，奥巴马总统在白宫与克林顿的党内最大竞争对手桑德斯进行了会晤。虽然克林顿近日彻底赢得民主党总统候选人提名，但是桑德斯在同奥巴马会晤时也宣布，他将继续竞选并参加下周二在华盛顿举行的最后一场初选。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320205/19319662" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19319662_404,00.jpg" alt="USA, Barack Obama trifft Bernie Sanders" title="奥巴马与参议员桑德斯"></a>
+<p>奥巴马与参议员桑德斯</p>
+</div> 
+<p>
+<b>正式表态支持希拉里</b></p>
+<p>
+在白宫同桑德斯会谈了一小时之后，奥巴马总统正式表态支持希拉里·克林顿竞选总统。桑德斯也表示他将在"不久的将来"也与克林顿会晤，共同讨论如何进行合作，以打败共和党总统候选人特朗普（Donald Trump）。</p>
+<p>
+希拉里·克林顿赢得党内总统候选人提名之后，人们纷纷猜测，奥巴马何时将正式表态支持克林顿。在美国的一个脱口秀节目上，奥巴马对参议员桑德斯表示了尊重。他说："他精力充沛，不断提出新的想法。他带动了党的前进步伐并提出挑战。我相信，希拉里也因此成为更优秀的候选人。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320205/19317603" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317603_404,00.jpg" alt="USA Barack Obama und Jimmy Fallon" title="奥巴马参加脱口秀节目"></a>
+<p>奥巴马参加脱口秀节目</p>
+</div>
+<p>希拉里·克林顿的竞选团队公布消息说，按照计划，奥巴马和克林顿下周将在威斯康星州首次共同参加选战。</p>
+
+
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯今晚开幕 奥朗德面临空前大考</a>
 </h2>
 <p>
@@ -63,7 +104,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J40j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企在德买不停：三峡集团欲购北海风电场</a>
 </h2>
@@ -771,37 +812,6 @@ rechts
 上述两起事件造成开罗机场管理方的不安，本周数次的错误警报或炸弹威胁已经导致多架班机严重延迟，至少一个航班被取消。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2Qj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">影后化身大亨：谁是“斯特朗普”？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在纽约中央公园的舞台上，化着橙色妆容、蓄着大背头、带着假肚腩、系着红领带的"斯特朗普"与观众见面！</p>
-<p>
-这是三度荣获奥斯卡影后的梅丽尔·斯特里普（Meryl Streep）的最新角色--在舞台剧中扮演共和党总统参选人特朗普（Donald J. Trump）。据《纽约时报》报道，除了在外形方面大下功夫外，斯特里普也使用假声--模仿特朗普浮夸的声线。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Meryl Streep dressed up like Donald Trump tonight and Christine Baranski loved it. Sometimes the world is perfect. <a href="https://t.co/NLg9FSUYiK">pic.twitter.com/NLg9FSUYiK</a></p>— Jack Moore (@JackPMoore) <a href="https://twitter.com/JackPMoore/status/740074838161686529">2016年6月7日</a>
-</blockquote>
-
-</div>
-</div>
-
-<p>
-纽约中央公园德拉科特剧院周一（6月6日）晚的这场演出，其实是其今夏莎士比亚戏剧节的一部分。斯特里普在当晚压轴出场，与她配对手戏的是扮演希拉里·克林顿的女演员克里斯汀·芭伦斯基（Christine Baranski）。两人上演了二重唱，唱的是音乐剧《吻我凯特》（Kiss Me, Kate）中的片断"Brush Up Your Shakespeare"。</p>
-<p>
-德拉科特剧院的艺术总监尤斯蒂（Oskar Eustis）对《纽约时报》说，这个表演完全是斯特里普自己的点子，"她非常肯定她可以胜任"。</p>
-<p>
-事实上，尤斯蒂称，他在这位奥斯卡影后当晚上台前，根本没有看过她定妆的样子。因此，即便是对于组织方而言，她的表演也很新奇。</p>
-<p>
-此外，斯特里普是希拉里的支持者，这恐怕也是她愿意将这个滑稽、可笑的"斯特朗普"搬上舞台的原因。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
