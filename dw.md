@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4Wo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">生日快乐 普洛斯诺</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）他在沃尔夫冈·彼得森（Wolfgang Petersen）导演的电影《从海底出击》中饰演的"老家伙"一角为大众所熟悉，影片中U96潜艇的艇员们称他们的艇长"老家伙"。故事讲述的是1941年一艘德军潜艇，从大洋的法国海岸出发去执行危险的战斗任务。一部电影、一个男人、一个角色，普洛斯诺在影片中饰演的刚毅却又不失温情的硬汉型象，给观众留下了深刻的印象。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19321978/19306015" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19306015_404,00.jpg" alt="Jürgen Prochnow Evelyn Hamanns Geschichten aus dem Leben"></a>
+
+</div> <p>
+<b>转战好莱坞</b></p>
+<p>
+这部电影当然也使得观众意识到，在1935年到1945年的二战期间也有"正面的德国人"。沃尔夫冈·彼得森以这部电影敲开了好莱坞的大门，同时也成就了普洛斯诺本人，去了美国发展。拍了几部不错的电影，更多的则是一些平淡无奇的作品，在美国普洛斯诺没有取得更大的事业上的成功。</p>
+<p>
+不过，这位柏林人在美国的收入相当丰厚，在大卫·林奇（David Lynch），安东尼·明格拉（Anthony Minghella），约翰·弗兰肯海默（John Frankenheime）和迈克尔·曼（Michael Mann）执导的影片中饰演角色。同时，他还经常回德国参加影视剧的拍摄。很早就成名的普洛斯诺在电影《从海底出击》中取得的巨大成功，并没有给他在好莱坞的发展带来事业上的突破。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19321978/19305908" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19305908_404,00.jpg" alt="Jürgen Prochnow im Film The Man Inside"></a>
+
+</div> <p>
+<b>电影《后果》丑闻</b></p>
+<p>
+普洛斯诺以其带着疤痕的独特面庞出现在很多"新德国电影"中，一度备受追捧。在维尔纳·法斯宾德（Reiner Werner Fassbinde）和沃克·施隆多夫（Volker Schlöndorff ）、莱因哈德·豪夫（Reinhard Hauff）等导演的影片中饰演角色。彼得森的早期电影作品《后果》曾引发了公众对同性恋问题的广泛争论，作为主要演员的普洛斯诺也首当其冲。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19321978/19305907" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19305907_404,00.jpg" alt="Jürgen Prochnow im Film Der Skipper"></a>
+
+</div> <p>
+<b>好莱坞最成功的德国演员之一</b></p>
+<p>
+现在，这位从剧院舞台走出来的年轻演员已经走到了人生的第75个年头。回顾过去，他在演艺事业的道路上攀上过很多高峰，也曾有过低谷。而他也是二战之后，为数不多的能够在好莱坞留下浓重一笔的说德语的演员。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4TJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国成为中国企业并购首选目标</a>
 </h2>
 <p>
@@ -885,27 +932,6 @@ rechts
 “毗邻区”指的是领海外的12海里海域。根据国际法，毗邻区并不属于国家领水的一部分，但沿海国在此区域内对海关、财政、移民等特定范围享有管治权。</p>
 <p>
 <strong>中方：“钓鱼岛是中国领土”</strong><br><br>
-中国国防部的声明强调，“钓鱼岛及其附属岛屿是中国固有领土。中国军舰在本国管辖海域航行合理合法，他国无权说三道四。媒体提到的有关情况我们将进一步了解。”<br><br>
-俄罗斯方面暂未就3艘军舰的行踪表态，中国国防部的声明也没有进一步说明与俄军舰艇有否互动。日本防卫大臣中谷元怀疑，中国军舰此举可能应对俄罗斯的行动。日方正在调查两国海军行动的关联性。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3Of?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日批中国军舰进钓鱼岛海域 中方要日“闭嘴”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）共同社报道，一艘中国海军护卫舰东京时间周四（6月9日）凌晨一度驶入尖阁诸岛久场岛，即中国称钓鱼岛黄尾屿东北面海域。</p>
-<p>
-<br>
-日本防卫省称，日本海上自卫队护卫舰“濑户雾”号发现了中国护卫舰的这一动向。随后，在护卫舰的监视下，中方军舰后又离开。<br><br>
-防卫省还称，同一时段3艘俄罗斯军舰也一度在东海钓鱼岛争议海域航行。<br><br>
-周四，外务省事务次官斋木昭隆提出抗议，传召中国驻日大使程永华，表示严重关切，要求中国不要令紧张局势进一步升级。<br><br>
-报道称，中国驻日大使程永华回应说，中国不接受抗议，再次强调中国对钓鱼岛主权。双方的会面大约持续了20分钟。<br><br>
-日本防卫大臣中谷元表示，防卫省自卫队希望，中方不要故意让事态进一步升级，会继续冷静应对，同时会坚决保护日本的领土、领海、领空，采取毅然措施。<br><br>
-日本政府还指，这是中国海军军舰首次出现在钓鱼岛附近“毗连区”海域，日本政府连夜在首先官邸的危机管理中心设置了情报联络室，关注中国军舰动向。<br><br><strong>中方：“钓鱼岛是中国领土”</strong><br><br>
 中国国防部的声明强调，“钓鱼岛及其附属岛屿是中国固有领土。中国军舰在本国管辖海域航行合理合法，他国无权说三道四。媒体提到的有关情况我们将进一步了解。”<br><br>
 俄罗斯方面暂未就3艘军舰的行踪表态，中国国防部的声明也没有进一步说明与俄军舰艇有否互动。日本防卫大臣中谷元怀疑，中国军舰此举可能应对俄罗斯的行动。日方正在调查两国海军行动的关联性。</p>
 <p>
