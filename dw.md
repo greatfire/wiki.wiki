@@ -56,7 +56,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯今晚开幕 奥朗德面临空前大考</a>
 </h2>
