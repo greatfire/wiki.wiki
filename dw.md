@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4cN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中汽车市场仍然给力 德国车商销售再创新高</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）本周五（6月10日），宝马汽车集团也公布了5月份销售业绩创纪录的消息。和此前奔驰和奥迪公布的消息相似，今年5月，宝马和其都市高端紧凑型品牌迷你（MINI）总共售出超过19.8万辆汽车，与去年同期相比上涨了5.3%。</p>
+<p>
+而之前，曾经在中国市场销售业绩不佳、近两年来迎头赶上的奔驰汽车公司刚刚宣布，今年5月份的销量大幅上涨12.9%，超过了17万辆的水平。今年4月，奔驰公司向全球市场推出新型E系轿车。</p>
+<p>
+这也直接给宝马带来了威胁。据《中国经营报》报道，中国华晨宝马的核心利润来自5系。但由于现在的5系处于产品的生命周期末端，全新改款的新5系要到2017年才能面市。在此之前，奔驰的新型E系轿车将给宝马5系带来巨大的竞争压力。</p>
+<p>
+中国是世界上最大的豪华轿车市场。如今，中国市场对奔驰豪华轿车的需求量巨幅增长38.9%，使得奔驰汽车的销售额再创历史新高。</p>
+<p>
+<b>中欧两地 遍地开花</b></p>
+<p>
+作为大众汽车公司的豪华车型生产商，奥迪的销量也有所增加。本周四，该公司宣称，今年5月全球市场的销售量为16.4万辆，与去年同期相比增加了6.7%，</p>
+<p>
+同时，奥迪在欧洲市场的销售业绩也非常可观，增速为9.7%。其中德国市场的增速为13%，这也是欧洲最大的汽车市场。</p>
+<p>
+而在5月的美国市场，所有这三家德国高端汽车厂商的销售业绩都有所下滑。与去年同期相比，宝马5月份在美国的销售业绩下滑了7.3%。</p>
+<p>
+<b>寒冬已过 挑战仍在</b></p>
+<p>
+各大车商的销售数据显示，欧洲经济近期内有所回暖，正逐步摆脱长期债务危机的影响。同时这些数据也让人有理由希望，中国汽车市场在经历了经济下行的过程后正在复苏。</p>
+<p>
+奥迪表示，中国市场的供货量增加了5.5%。宝马在中国市场的销售量则增长了7.1%。但与此相对照的是，宝马汽车的中国生产合作方华晨宝马的收益大幅下降，与2014年相比，该公司去年的收益下降了31%。《中国经营报》援引招商证券香港分部的一份报告分析称，造成华晨宝马利润急速下滑的原因除了新发动机工厂持续大额投入、铁西工厂产能利用率较低等因素外，还有一个重要因素是市场竞争激烈致销售成本上升、利润大幅下滑。而这一因素是目前所有德国豪华车商在中国市场上都需要面临的挑战。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4Yj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：风险相伴</a>
 </h2>
 <p>
@@ -889,96 +920,6 @@ rechts
 因支持香港"占中"运动，何韵诗同歌手黄耀明、演员黄秋生等香港艺人被内地媒体列为"封杀"对象。此外，何韵诗曾与西藏流亡精神领袖达赖喇嘛会面。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3UP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：美国同印度 - 一种积极意义的联盟</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%8D%B0%E4%B8%A4%E5%9B%BD%E7%B2%BE%E7%A5%9E%E7%97%85%E9%97%AE%E9%A2%98%E4%B8%A5%E9%87%8D/a-19265655" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中印两国精神病问题严重</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据国际著名医学期刊《柳叶刀精神病学》报道，全球人口最多的两个国家-中国和印度的精神病人数占全球精神病人的三分之一以上，但得到医疗帮助的只是极少数。
-(18.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E9%98%B2%E9%95%BF%E8%AE%BF%E5%8D%8E-%E6%95%8F%E6%84%9F%E8%AF%9D%E9%A2%98%E4%B8%8D%E5%B0%91/a-19196081" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印防长访华 敏感话题不少</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国有意拉拢印度；中国支持巴基斯坦：印度国防部长启程访华，困难的盟友关系和久而不决的边界争议均为棘手议题。 (18.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E5%BA%A6%E7%A7%B0%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E8%B6%85%E4%B8%AD%E5%9B%BD-%E4%B8%93%E5%AE%B6%E8%A1%A8%E6%80%80%E7%96%91/a-19035687" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印度称经济增长超中国 专家表怀疑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>印度官方称，去年第四季度GDP已超越中国。经济学家对比其他消息来源表示：“不能完全相信”。 (13.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E5%BA%A6%E6%80%BB%E7%90%86%E8%8E%AB%E8%BF%AA%E7%9A%84%E7%BC%93%E5%92%8C%E7%B4%A7%E5%BC%A0%E4%B9%8B%E8%A1%8C/a-18942660" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印度总理莫迪的缓和紧张之行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>印度总理莫迪突然对其邻国巴基斯坦进行了短暂访问。这让两个核大国在结束外交冰冻期上又迈出了一步。
-(25.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%80%8D%E8%B5%B4%E6%96%B0%E5%BE%B7%E9%87%8C%E4%BC%9A%E7%9F%A5%E5%B7%B1%E8%8E%AB%E8%BF%AA/a-18911476" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安倍赴新德里会“知己”莫迪</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三周五赴印度访问，与同属保守派的政界“知己”莫迪举行会谈，同时计划推动两国在多个领域的合作，这其中就包括在印度修建“新干线”高铁。 (11.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E5%8D%B0%E5%B9%B4%E5%BA%95%E6%83%AF%E4%BE%8B%E4%BC%9A%E6%99%A4-%E5%8A%A0%E5%BC%BA%E6%88%98%E7%95%A5%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB/a-18941387" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄印年底惯例会晤 加强战略伙伴关系</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>圣诞节之际，印度总理莫迪访问莫斯科，以进一步加强两国战略伙伴关系。普京表示，未来20年帮助印度建造至少6个核电站。两国在共同研发导弹以及新型战斗机和运输机方面进行了成功的合作。
-(24.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）莫迪有着德国式美德：他勤奋且忘我地工作，据说每天只睡3小时，并很守时。但他在美国国会为议员、参议员做演讲时，却让人们等待了15分钟。巧合？也许是。但也可能是体现自信的方式。美国曾多年拒绝莫迪入境，原因是2002年身为印度一个联邦州州长时，莫迪对一起充满血腥的宗教冲突事件负有一定责任。莫迪高调宣称自己是虔诚的印度教徒，而在那场屠杀中，超过1000名穆斯林死于非命。</p>
-<p>
-莫迪在讲演中指出，时代发生了变化。的确，现在美国对这名来自远方的客人恭敬有加，其中的原委首先是中国因素，中国在军事和经济上的崛起让美国和印度越发靠近。北京在人口最多的大洲不断扩大影响力，让印美两国充满疑虑。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19317985/18386281" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18386281_404,00.jpg" alt="Soric Miodrag Kommentarbild App" title="德国之声驻华盛顿记者Miodrag Soric"></a>
-<p>德国之声驻华盛顿记者Miodrag Soric</p>
-</div> 
-<p>
-在欧洲，美国拥有北约作为军事防务联盟，但在亚洲却没有，只好依赖双边盟友关系。在同印度的关系上，美国至少试图这样去做。印度不会全盘跟着美国的指挥棒转，因为莫迪希望同中国和俄罗斯都进行合作。但被追捧，被华盛顿追捧，总是好事。</p>
-<p>
-<b>印美靠拢，符合欧洲利益</b></p>
-<p>
-莫迪在美国富有尊严地代表了他的国家。在美国国会，他的演讲非常"美式"，感谢美国对打击国际恐怖主义作出贡献；他谈到自己的经历，作为25岁的年轻人，他曾游历25个美国联邦州，亲身经历了美国人对自由的热爱；他诙谐地说，美国国会两党相互拆台导致政府失掉行动能力，很容易让他跟新德里的议会联系起来。议员们爱听这样的话。50分钟的演讲，60次被掌声打断，其中一些是持久的掌声。</p>
-<p>
-印度同美国靠近，从欧盟的视角看是好事。无论在气候保护、核不扩散以及打击极端伊斯兰暴力问题上，没有印度这个世界上最大的民主国家的合作，很难有所进展。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
 </p>
 <p>
