@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4BG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意在中国？-美印日启动东海联合军演</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）为期8天的取名为马拉巴尔（Malabar）的三国海军联合演习周五（6月10日）启动，反潜、海上封锁和防空是本年度演习重点，意在增进三国海军之间的合作能力。</p>
+<p>
+马拉巴尔演习1992年以美印双边军事合作项目问世，日本曾于2007年首次参加，后因北京反对一度中断参与，去年起成为常规参与方。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320642/19317869" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317869_404,00.jpg" alt="Indien Fregatte INS Sahyadri" title="参与军演的一艘印度护卫舰"></a>
+<p>参与军演的一艘印度护卫舰</p>
+</div> 
+<p>
+观察家注意到，此次军演启动前一天，一艘中国军舰驶近东京政府所称日本在东中国海的主权海域。该舰是排水量近4000吨的"江凯级"导弹护卫舰。</p>
+<p>
+<b>三边伙伴</b></p>
+<p>
+在中国强化领土主权声索、增加在南中国海和东中国海的强硬行动的背景下，马尔巴拉联合军演成为美印日增进三边战略伙伴关系努力的象征。</p>
+<p>
+中国声称对几乎整个南中国海均享有主权，引发同越南、菲律宾等东南亚国家的领土纠纷；在东中国海，北京与东京对一组无人居住的岛屿（中方称"钓鱼岛"，日方称"尖阁诸岛"）的主权归属问题存有激烈争议。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320642/19317862" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317862_404,00.jpg" alt="Japan SAR-Flugzeug ShinMaywa US-2" title="日本海上自卫队一架水上飞机"></a>
+<p>日本海上自卫队一架水上飞机</p>
+</div> 
+<p>
+作为对中国主权声索的反应，美国海军增加了在南中国海的行动，以显示捍卫国际通航自由的态度。</p>
+<p>
+本年度马拉巴尔联合军演选址日本沿海海域，毗邻东海钓鱼岛/尖阁诸岛。伦敦国王学院军事专家巴杰帕伊（Chietigj Bajpaee）在接受德国之声采访时就此指出，中国海上能力不断增强，此次军演显示出美印日应对中国挑战的决心增大，显示出三国保卫地区通航自由的坚定意愿。</p>
+<p>
+设址华盛顿的卡内基国际和平基金会政治事务分析家瓦希纳夫（Milan Vaishnav）在接受德国之声采访时也表达了相同看法。他指出，军演向北京发出了一个信息，即：这三个民主制政体及亚太强国有意愿也有能力，携手确保亚太地区的力量平衡。瓦希纳夫表示，本年度联合军演出于多个理由值得关注：其一，它凸显出这三个亚太地区大国加强了彼此之间的合作，而在过去，双边合作多于三边合作；其二，联合演习有助于增进三国之间的军事协同、协调和磋商。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320642/19317855" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317855_404,00.jpg" alt="Japan Hubschrauberträger DDH Hyuga" title="日本直升机航母“日向号”（DDH Hyuga）"></a>
+<p>日本直升机航母“日向号”（DDH Hyuga）</p>
+</div> 
+<p>
+<b>增进互动能力</b></p>
+<p>
+分析家们强调，鉴于侧重防空和反潜，此次军演在训练层面的核心意义是提高三国海军之间"互操作性"，即互动能力。</p>
+<p>
+伦敦国王学院专家巴杰帕伊指出，对日本而言，此次联合军演也是一次机会，显示自己的军事能力，该国正寻求增加国防技术出口；对印度而言，军演显示了该国海军致力于成为印度洋一强的决心；对美国而言，军演再度强调了华盛顿向亚太地区"倾斜"的战略，并显示，美国不仅关注地区的资源，而且也是对各盟友的呼吁，要各方在保障地区安全问题上有更多的担当。</p>
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J49q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国华裔女性向中国出口飞机引擎被定罪</a>
 </h2>
 <p>
@@ -773,36 +832,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2XI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在乌被捕法国人真的计划袭击欧洲杯？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法国当局对乌克兰情报部门逮捕的嫌疑人计划对欧洲杯发动袭击表示怀疑。负责调查的法国检察官托马斯·皮森（Thomas Pison)说，法国方面目前更倾向于将该案件归为武器走私案。</p>
-<p>
-<b>缴获大量武器</b></p>
-
-<p>
-乌克兰情报部门称，这名极端民粹分子自12月以来受到注意，5月份在乌克兰和波兰边界被捕。他交待计划在欧洲杯前及期间在法国制造15起袭击，包括袭击一座清真寺、一座犹太教堂以及税务所、交通检察站等。乌克兰秘密情报机构公布了脸部经过模糊处理的嫌疑人搬运武器的录像，并称从嫌疑人那里缴获每支配有1080发子弹的5支卡拉什尼科夫冲锋枪，5个火箭筒以及125公斤炸药和导火索等等。</p>
-<p>
-乌克兰方面称，此人去年在乌克兰东部逗留期间就引起情报机构人员的注意。他试图以志愿者的身份和乌克兰恐怖组织接触。情报人员知道他购买了5支冲锋枪、2个火箭筒以及其它武器，但故意没有干涉。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19314320/19309034" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19309034_404,00.jpg" alt="Ukraine Vasily Gritsak"></a>
-
-</div> 
-<p>
-此人家住法国默兹省（Meuse)一个名叫Nant-le-Petit的村庄。法国警察对其住所进行了搜查中，收缴了一件印有某右翼团伙徽章的T恤衫。法国方面目前还没有决定是否请求乌克兰引渡该嫌疑人。</p>
-<p>
-据法新社消息，这位法国公民在一家农业公司就职，经常以探望女友为名前往乌克兰。</p>
-<p>
-<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
