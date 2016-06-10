@@ -780,7 +780,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4BG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意在中国？-美印日启动东海联合军演</a>
 </h2>
@@ -839,7 +839,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J49q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国华裔女性向中国出口飞机引擎被定罪</a>
 </h2>
