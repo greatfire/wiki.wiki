@@ -56,7 +56,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯今晚开幕 奥朗德面临空前大考</a>
 </h2>
@@ -104,7 +104,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J40j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企在德买不停：三峡集团欲购北海风电场</a>
 </h2>
