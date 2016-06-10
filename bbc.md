@@ -39,7 +39,7 @@
 </h2>
 <p>希拉里向支持者道谢，指他们让她取得民主党的总统提名，成就女性的历史性一刻。</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_euroscepticism_poll" target="bbc-mirror">英国欧盟公投前夕民调：“疑欧派”在欧洲数量增多</a>
 </h2>
