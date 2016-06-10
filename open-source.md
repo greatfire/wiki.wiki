@@ -13,15 +13,3 @@ Currently we have open-sourced the following projects. Please feel free to impro
 * [redirect-when-blocked](https://github.com/greatfire/redirect-when-blocked): When a website is blocked by GFW, users will only see an error notice in the browser. By implementing redirect-when-blocked, we can redirect users to new URL that are not blocked thanks to browser cache. This way, all existing users can continue to use the old URL as if it were not blocked. All changes are made on the server side and visitors do not need to install any special software. 
 
 * [website-mirror-by-proxy](https://github.com/greatfire/website-mirror-by-proxy): Website-mirror-by-proxy is a server-side web proxy designed to host one or multiple dynamic mirror versions of any website. It is based on https://github.com/greatfire/redirect-when-blocked (the full edition). The mirror site will load content from multiple not blocked URLs at the backend. Users will be redirected to URL that is not blocked when opening new links.
-
-## 招聘：
-
-我们正在招聘GreatFire.org后台程序员。
-
-主要职责是开发和改进 GreatFire.org 的自动测试程序，开发API帮助其他研究人员获取GreatFire.org的测试数据等。要求精通 Java,Mysql, Curl和基本的Linux。
-
-请在email写出你觉得应该如何改进现有的 GreatFire.org 的测试程序，和你引以为豪project或者工作经验等。
-
-匿名远程工作。待遇丰厚，使用美元结算，具体金额根据个人经验而定。收入税自理。
-
-请联系percyalpha[at]gmail[dot]com,PGP key 见 https://zh.greatfire.org/contact#alt 你可以专门创建一个新Gmail邮箱来联系我们。
