@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4Cr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联邦议员：有迹象显示“政府组织器官偷摘”</a>
+</h2>
+<p>
+<p>
+<b>德国之声：多年以来，法轮功指控中国政府犯下严重罪行，其中最为突出的一点是：遭到关押的法轮功修炼者被偷摘器官，并因此丧生。您邀请两位法轮功代表前往基民盟</b><b>/</b><b>基社盟党团人权工作组举行会晤。在这一议题上是否有新的信息？</b></p>
+<p>
+帕策尔特（Martin Patzelt）：针对政府组织的器官买卖以及摘取死刑犯器官的抗议已经引发了公众讨论。有关摘取法轮功修炼者器官的说法也流传开来。此事从来无法得到明确证实，但是一些相关迹象却始终存在。比如在中国有些地方，人们可以打电话询问器官移植的事情，付出相应款项后就能得到一个确切的日期和相关许诺。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320741/17978906" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17978906_404,00.jpg" alt="Martin Patzelt " title="德国联邦议院马丁·帕策尔特（基民盟）"></a>
+<p>德国联邦议院马丁·帕策尔特（基民盟）</p>
+</div>
+<p>人们甚至还可以提出要求，比如希望器官是来自哪个年龄的人。这些都是迹象，显示进入交易的并不仅仅是死者的器官，而是必须将活人也纳入规划之中。否则根本不可能拿出这样的一份计划表。就我看来，这是非常具有说服力的迹象，证明类似情况在中国依然存在。我们必须面对公众舆论并与中国政府继续就这一议题展开讨论。</p>
+<p>
+<b>德国之声：您刚才对法轮功所提出的主要指控进行了一番总结。在过去十几年里，</b> <b>对此已经展开诸多讨论。而在法轮功所提出的一些说法和数字也有人提出一些质疑，比如人权组织大赦国际和一些对中国政府持批评意见者。您对此如何看待？</b></p>
+<p>
+帕策尔特：确实如此。正因如此，更应该做出努力，以确认这些证人的证词，为相关迹象提出无可辩驳的证据。这确实是一个相当严重的指控。但是不能因为还无法拿出有力论据，就让这一话题就此消失。我并不认为这是正确的做法，但是情况却经常如此。我认为，我们必须在这一点上继续努力。</p>
+<p>
+<b>德国之声：除了法轮功之外，您是否还有其他的信息来源？</b></p>
+<p>
+帕策尔特：得到其他信息来源是很困难的事情。我曾与这里的中国学生进行对话，他们对这一话题毫无所知。我只是稍微问了一些情况，他们如何看待这些事情。每每引起极大的不安。人们不愿意触碰这些事情。就我所得到的有限印象而言，这在中国是一个巨大的灰色地带。</p>
+<p>
+我的印象是，一切皆有可能，但没有什么事情是必然的。不过，为了对您的问题做出具体回答：是的，我并没有确切的（信息）来源能够确认或者减少（对这些事情）的怀疑。这当然是很糟糕的情况。但是我对于谈论这样的话题已经习惯。我们并不是为了提出控告或者妖魔化别人。我们旨在找出真相：这些事情到底发生了没有。</p>
+<p>
+<b>德国之声：按照法轮功的说法，中国器官交易的主要问题并不是滥用权力或者腐败，而是由前国家主席加泽民启动的、共产党一项具有针对性的行动。是为了贩卖器官谋取金钱而由国家实施的、针对数千人的谋杀行动。正因如此，法轮功将其称为"政府组织的器官偷摘"。您如何看待这一说法？</b></p>
+<p>
+帕策尔特：在遇到这些事情时，人们当然倾向于从制度中以及这一制度中的负责人身上寻找问题。我个人在这方面更为谨慎。如果在我目前已经得知情况的基础上，没有出现新的证据迹象，那我就不会如此表态。作为经历过前东德体制的人，我知道，许多事情会独立地发生演进，而在领导层中也会有各自不同的做法和动机。</p>
+<p>
+我知道，当有些负责人在其职责范围内-比如东德的国安机构-做一些事情时，有人会采取视而不见的态度。其他领导人根本也不想知道别人作了些什么，就像人们所说的："不知者无罪"。我认为，这一切情况都很复杂。我无法想象，这些做法是中国领导层规定的。我更能够想象的是，有人对此默许或视而不见。也许有人间接要求说，要解决这个问题，而对于所采取的手段不闻不问。我对此很不确定。我只是向您提出了一些我认为尚有疑问的论点。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320741/19320574" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19320574_401,00.jpg" alt="Screenshot Martin Patzelt CDU CSU" title="帕策尔特展示写有“Bring Jiang Zemin to Justice”字样的横幅（取自群发邮件）"></a>
+<p>帕策尔特展示写有“Bring Jiang Zemin to Justice”字样的横幅（取自群发邮件）</p>
+</div> 
+<p>
+<b>德国之声：但是，您曾经公开过一张照片，上面显示您手持一条横幅，写着"法办江泽民"（</b><b>Bring Jiang Zemin to Justice</b><b>），要求海牙国际法庭对他展开审查。这似乎显示出，您同意法轮功所说的"国家组织实施器官偷摘"的说法。</b></p>
+<p>
+帕策尔特：您向我提出这个问题，这非常好，这样我也就有机会做出解释。我确实认为，江泽民应该受到质问，因为有迹象显示，他与此事有关。而按照我们的理解，在事情无法得到证实的时候，法庭始终是采取无罪推定的。有些人甚至希望得到法庭的判决，这样就能清楚显示，他们与指控内容毫无瓜葛。</p>
+<p>
+也许我也应该对自己把关更严一些，在涉及事件背景以及联系到江泽民这个名字的时候，应该以更加质疑的态度地追问一下。如果有人声称"他是有罪的"，"他是这样做的"，那我就必须更为谨慎。我尝试表明，就我的观点而言，至少有一部分共产党官员可能参与器官交易。至于是否有人从上面下达明确的指令，我所得到的证据还不足以对此加以证实。</p>
+<p>
+<b>德国之声：而这恰恰是法轮功的中心论点。</b></p>
+<p>
+帕策尔特：因此我明确表示，我无法赞同这样的说法。我认为，发生了一些很复杂的事情，有人对此采取了默许的态度。我认为，整件事情的触发点依然是，有人认为法轮功危害国家政权。</p>
+<p>
+我也必须原则性地指出，如果我在一些组织协会那里发现积极正面的价值，或者一些我认为应该予以推广的价值，那么我就会予以支持，但这并不代表我必须在所有问题上与他们的立场完全一致。这是我的基本观点。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320741/19320619" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19320619_404,00.jpg" alt="Martin Patzelt CDU CSU Dr. Huige Li" title="法轮功代表李会革（左）、丁乐斌（右）与帕策尔特"></a>
+<p>法轮功代表李会革（左）、丁乐斌（右）与帕策尔特</p>
+</div> 
+<p>
+<b>德国之声：亲法轮功媒体经常将针对法轮功的迫害行为与纳粹屠杀犹太人相提并论。您如何看待这一说法？</b></p>
+<p>
+帕策尔特：我无法支持这一立场。我认为，两者有实质性的差别。这并不是一场针对特定民族和少数族群的种族迫害，并不是对某一团体进行系统性地消灭。而是打击那些可能信仰其他价值、不被政权所容的人，迫使他们接受政府的教条。但就我所得到的信息而言，我无法认同"对法轮功修炼者进行系统性灭绝"的说法。因此我不赞成进行这样的比较。我甚至要驳斥这样的说法。</p>
+<p>
+<b>德国之声：下一步您有何计划？</b></p>
+<p>
+帕策尔特：我希望向中国国家主席习近平递交一封信件。我将亲自把信送到（中国）大使馆。我还没决定，究竟是不是采取公开信的方式。我认为相关问题非常重要，是相当严重的指控。我将介绍那些证据线索，然后提出这样的问题："您对此有何看法？"就是如此。我就是希望他能够面对这一问题。</p>
+<p>
+<b>德国之声：下周一，德中政府磋商将在北京展开。您是否尝试将这一话题提到议程上？</b></p>
+<p>
+帕策尔特：没有。这是一个最为人所知的问题。只是因为缺乏相关证据，所以往往很快就被人忽略了。政府间磋商的议题已经足够多。而我所提出的这些论点，也无法在那里寻找到一席之地。</p>
+
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4F1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“这将是一次艰难的旅程”</a>
 </h2>
 <p>
@@ -750,91 +830,6 @@ rechts
 自2015年秋天以来，以色列已经遭遇了多轮暴力袭击。而在最近几星期，该国治安局势本已出现了缓和迹象。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3Kp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：亦敌亦友</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)《南德意志报》周三以"支票4.0战略"为题，刊文分析了中国资本收购德国高科技企业的战略。</p>
-<p>
-"中共政权近一年来一直在宣传其'中国制造2025'战略。和德国的'工业4.0'战略相似，中国的这一经济战略注重的也是工业生产的数字化。机器之间能够相互通信，海量的数据则将催生全新的业务模式。对于许多中国企业来说，这一战略就是国家开出的一张采购清单。在工业数字化浪潮中占据先机的企业，有望获得大笔的政府订单以及财政补贴。而在海外大举收购的中国企业，也不必为资金问题发愁：国有银行会提供相应的贷款。也就是说，如果库卡真的被美的收购，它注定将和中国当局进行紧密合作。"</p>
-<p>
-"这桩收购案在德国政府内引发了忧虑。毕竟，对于德国经济而言，'工业4.0'战略实在太重要了。德国绝不想再错过第二次数字化浪潮。"</p>
-<p>
-文章随后回顾了上周德国经济部长加布里尔试图组织德国企业就库卡收购提出竞争性报价一事。"但是，西门子拒绝了这个提议，该集团能够自己建造完整的工厂，因此告诉柏林，称对机器人制造商暂时不感兴趣。而作为库卡机器人最主要客户的汽车产业，也宣称没有兴趣。很明显，没有人考虑提出竞价。看来，大家都非常担心会惹恼北京的领导人--德国汽车产业极度依赖中国市场。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19317391/18813805" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18813805_401,00.jpg" alt="China Bundekanzlerin Merkel in Peking" title="2015年10月默克尔第8次访华"></a>
-<p>2015年10月默克尔第8次访华</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF%E4%B8%8D%E4%BC%9A%E5%87%BA%E5%8F%B0%E5%BA%93%E5%8D%A1%E6%9D%A1%E6%AC%BE/a-19314426" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德经济部长：不会出台“库卡条款”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦经济部长加布里尔表示，不会因为中国企业有意增持德国库卡公司股份便修法阻挡外国投资。但他呼吁在全球市场上实施公平竞争规则，并警告国家不应插手干预商业竞争。 (08.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%BA%93%E5%8D%A1%E7%8E%B0%E5%9C%A8%E6%98%AF%E5%B0%86%E6%9D%A5%E4%B9%9F%E6%98%AF%E4%B8%80%E5%AE%B6%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-19307691" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁："库卡现在是、将来也是一家德国企业"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国机器人制造商库卡的总裁周日在接受德国《法兰克福汇报》周日版采访时，试图打消政界的忧虑："库卡的基因是德国的，并继续以强势立足德国"。 (05.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BA%93%E5%8D%A1%E7%9A%84%E4%BA%8B%E4%B8%8D%E5%8A%B3%E4%BD%A0%E4%BB%AC%E6%8F%92%E5%98%B4/a-19304966" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：库卡的事，不劳你们插嘴！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>警笛长鸣！中国人想买库卡！德国经济部长加布里尔为此夜不成寐。德国之声记者Henrik Böhme认为，他还是少插手为妙。 (05.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两周前中国家电制造商美的宣布，有意增持德国机器人制造企业库卡股份。如今，欧盟和德国政府内部均传出反对声音。而中国外交部随后表示，正常商业活动不应该被政治化。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：中国商人购买法兰克福-哈恩机场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>位于德国莱法州的法兰克福-哈恩机场是否将改变其不景气的命运？ 一位中国投资商显然对此充满信心。据德新社报道，上海一家贸易公司购买了法兰克福-哈恩机场。
-(06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-《每日镜报》则将目光投向了即将开始的默克尔第9次访华之旅。该报以"竞争之中谋共识"为题，问道：为什么中国资本越来越多地收购欧洲企业？</p>
-<p>
-"中国不再想当西方国家的生产基地，而想转型成高科技制造大国。对这一经济转型的需求非常迫切，印度、越南等国早已能以更低的成本生产商品。通过收购欧洲企业，中国获得的不仅仅是品牌，还有知识。在很多起案例中，中资收购都被视为一种双赢的模式：欧洲企业由此能够迈入中国市场。但在库卡一案中，这一理由似乎不再成立。该公司生产的机器人，早已成功地打入中国市场。"</p>
-<p>
-"对于德国而言，中国既是经济合作伙伴，同时又是竞争对手。德国从对华贸易中获利丰厚，中国早已是德国汽车行业最重要的销售市场，两国之间的年度商品贸易额已经高达1630亿欧元。中国已经是德国的第四大贸易伙伴，仅次于 美国、法国以及荷兰。因此，继续保持良好的对华关系符合德国的利益。"</p>
-<p>
-"但另一方面，德国也愈发感受到来自中国国有企业的压力。许多中国国企的产能远远大于需求，却又能获得极为优惠的电力、贷款、物流服务。这对全球市场都产生了重大影响。中国钢铁行业的产能过剩尤其明显。仅在今年，中国的钢铁过剩产能就达4.3亿吨。"</p>
-<p>
-文章接着指出，中国的产能过剩压低了全球市场的价格，因此，德国政府有意保护本国相关企业免受其害。"与此同时，德国方面还有人担心，中国人会从德国的机械制造行业中偷学相关的技术，中国企业很快就能以更低廉的价格生产机器。德国工业界因此呼吁加强对专利及知识产权的保护。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
