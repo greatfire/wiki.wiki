@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4Do?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲议会：欧洲铁路工业受到来自亚洲的威胁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲议会本周四（6月9日）通过一项决议，呼吁欧盟委员会制定欧盟贸易战略，尤其是在与日本、中国和美国打交道中，保证互利原则的遵守。决议称，欧盟向竞争者敞开大门，但欧洲的供货商在第三国却遇到各种障碍，受到歧视。</p>
+<p>
+欧洲议员还呼吁欧委会，今后在签订贸易协议或修改已有贸易协议时必须注意，协议应包含明显改善欧洲铁路工业市场准入的条款，尤其是在公共项目招标方面。</p>
+<p>
+据欧盟议会公布的数据，包括火车头、列车、铁轨、信号系统生产在内的欧洲铁路工业直接为40万人提供就业岗位，另外有100万个工作岗位间接和铁路工业有关。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320800/19104513" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19104513_404,00.jpg" alt="Europa Parlament Straßburg " title="欧洲议会呼吁欧委会制定新的贸易战略"></a>
+<p>欧洲议会呼吁欧委会制定新的贸易战略</p>
+</div> 
+<p>
+<b>"铁路工业成不能成为第二个钢铁工业"</b></p>
+<p>
+据法新社报道，欧洲议会报告人，社民党议员马蒂娜·维尔内（Martina Werner)强调说："不能让铁路工业成为第二个钢铁工业。"她说，欧洲钢铁工业因来自亚洲的不公平竞争--钢铁倾销--而陷入生存危机，必须阻止铁路工业出现类似情况，迅速全面地推行9200万欧元的欧盟铁路工业研究计划"Shift2Rail"。她指出，去年中国两大铁路巨头合并，成立了世界最大的铁路技术生产商中国中车股份有限公司（CRRC）。该公司以及其他亚洲公司正大张旗鼓进军欧洲和全球市场，欧盟最迟现在必须敲响警钟。</p>
+
+<p>
+另据报道，美国私营公司XpressWest表示，将取消和中国铁路国际（美国）公司合作修建连接洛杉矶和拉斯维加斯高速铁路的计划，原因是后者行动缓慢、难获项目审批。该公司首席执行官马内尔（Tony Marnell)表示，该项目最大的挑战在于美国联邦政府要求高速列车必须在美国国内生产，但每个人都知道，美国国内现在不生产高铁。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4BG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意在中国？-美印日启动东海联合军演</a>
 </h2>
 <p>
@@ -766,71 +796,6 @@ rechts
 可以证明的是：比起欧洲企业在华投资，中国企业在欧洲投资时有更多的自由空间。武特克就此举了一个生动的例子：中国刚刚购买了法兰克福-哈恩机场，而欧洲企业却绝不会被允许收购一座中国机场。降低外企在华投资的门槛是欧洲企业的一个重要且合理的要求。要想理由充分的证明这一点，绝对不需要什么问卷调查。</p>
 <p>
 <i>德国之声专栏作者泽林（</i><i>Frank Sieren</i><i>）已经在中国生活了</i><i>20</i><i>多年。</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2Z0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德经济部长：不会出台“库卡条款”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国家电制造商美的有意增持德国机器人制造企业库卡（Kuka），但德国政府内部出现反对声音及担忧。据德国《时代周报》报道，德国政府在夏季前将检视是否有必要收紧《对外经济法》。目前德国的相关法案只允许在内政或国家安全受威胁时，阻止外国企业投资。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>两周前中国家电制造商美的宣布，有意增持德国机器人制造企业库卡股份。如今，欧盟和德国政府内部均传出反对声音。而中国外交部随后表示，正常商业活动不应该被政治化。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E5%8A%A0%E5%A4%A7%E6%8A%95%E8%B5%84%E5%BE%B7%E5%9B%BD%E5%8A%9B%E5%BA%A6-%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%AF%86%E5%88%87%E5%85%B3%E6%B3%A8/a-19289864" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企加大投资德国力度 德国政府密切关注</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>无论是美的大举入股Kuka，福建企业有意收购爱思强（Aixtron），还是中国化工瞄准SGL Carbon。突然之间，中国企业大幅度的加快了投资德国的力度。这已经引起了德国政界的高度关注。 (27.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%AF%B9%E7%BE%8E%E7%9A%84%E5%A2%9E%E6%8C%81%E8%A1%A8%E7%A4%BA%E4%B9%90%E8%A7%82/a-19286527" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁对美的增持表示乐观</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国机器人制造业领头羊库卡总裁对中国美的集团拟增持其股份表示乐观。他认为，中国伙伴将能帮助库卡达成其战略目标，并助其进军中国市场。 (27.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>联邦经济部长加布里尔周三表示，目前没有修法阻挡中国投资者收购行动的计划。加布里尔称："绝对不会出现库卡条款，这是一派胡言。"但他认为，在欧洲层面上应该妥善考虑如何维护公平竞争条件，并制定相关法规。</p>
-<p>
-库卡集团是世界顶级的工业机器人制造商，其机器人在汽车产业中被广泛使用。中国家电制造商美的已持有库卡13.5%的股份，有意增加持股至30%以上。库卡如今的最大股东福伊特集团（Voith）尚未作出进一步表态。福伊特集团总裁、德国经济界亚太委员会（APA）主席林哈德(Hubert Lienhard)表示，该集团将等待美的提出投资要约，届时再就可行选择及该采取的措施作出考量。</p>
-<p>
-加布里尔表示，德国及其他欧洲开放经济体必须就不公平贸易竞争的后果进行磋商；德国及欧洲企业面对的竞争对手来自非开放经济体，这些对手可能获得国家补贴。"我认为我们必须出台相关规定。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19314426/16726559" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16726559_401,00.jpg" alt="Hannover Messe 2013" title="库卡集团是知名工业机器人制造商"></a>
-<p>库卡集团是知名工业机器人制造商</p>
-</div> 
-<p>
-加布里尔称，当各市场的游戏规则不同时，不能让德国企业和德国的工作岗位成为牺牲品。他虽未点名中国，但表示，仅是在名义上加入世界贸易组织（WTO）却不遵守规则，或许在短时间内能获得认同却不能长久。</p>
-<p>
-他认为，欧洲和德国必须就此进行讨论。"开放市场必须建立在公平原则上。"加布里尔强调，此事攸关的不是该不该收紧德国《对外经济法》或保护主义，是为了提倡在相同条件下公平竞争。他指出，眼下的情况并非保护主义冲击市场， 而是开放市场面临国家资金的干预。"在此事上，我认为必须打开天窗说亮话，不能总是退缩。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i>发送一封空白电子邮件就能得到软件和相关信息！</p>
-
 
 </p>
 <p>
