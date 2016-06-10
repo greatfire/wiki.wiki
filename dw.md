@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4Yj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：风险相伴</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) <strong>瑞士《新苏黎世报》</strong>周五以"对中国人的好奇目光缺乏防范"为题，指出尽管德国在催促中国尽快签订一份网络互不侵犯协议，但是相关谈判却鲜有进展。</p>
+<p>
+"西方企业对中国缺乏信任，因此十分看重对经济间谍的防范工作。北京一直在宣传其加大创新力度、缩小科技差距的策略，因此，中资企业越来越对西方企业感兴趣，尤其是对后者所掌握的专有技术。中国化工集团有意收购瑞士农业化工企业先正达(Syngenta)就是一个典型案例。"</p>
+<p>
+"不过，直接盗取知识产权、从而赶超科技差距的行为，依然屡见不鲜。每一起黑客攻击事件被曝光后，中国政府总是予以否认。但就算中国政府没有操纵这些攻击，也难逃干系：它没能对这些黑客进行坚决打击；而当中共的审查人员要限制言论自由、捍卫党在网络空间的话语权时，他们又能够果断地行动。网络攻击行为会造成巨大的经济损失，因此也可称之为'经济战'。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%B0%B1%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%9B%BD%E9%99%85%E8%A7%84%E5%88%99%E5%8F%AC%E5%BC%80%E4%B8%93%E5%AE%B6%E4%BC%9A%E8%AE%AE/a-19251279" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中就网络空间国际规则召开专家会议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>自去年9月美中签署一项反黑客协议以来，周三双方召开网络空间国际规则高级别专家组首次会议。在中国退出过去的美中网络工作小组后，双方再次在网络安全议题上携手合作。 (12.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%89%93%E5%87%BB%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA-%E5%91%A8%E4%BA%8C%E4%B8%BE%E8%A1%8C%E9%AB%98%E5%B1%82%E4%BC%9A%E8%B0%88/a-18886319" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美打击网络犯罪 周二举行高层会谈</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国公安部部长本周赴美，参加网络安全领域的高层会谈。路透社认为，这是两国修复关系的标志。然而中国是否如同其许诺的一样，开始限制、减少其在经济领域的间谍活动？ (01.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%9D%A6%E8%AF%9A%E5%85%AC%E5%BC%80%E8%AE%A8%E8%AE%BA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-18711695" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“坦诚公开”讨论网络安全</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美中高级别官员结束为期四天的网络安全会议。中国国家主席习近平本月晚些时候将访美。 (13.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"在美国，有人估算认为，有针对性的间谍以及盗取知识行为，每年约给美国企业造成3000亿美元的损失。这一发现对于德国、瑞士的广大中型企业可不是什么好消息。掌握领先科技的德瑞企业在中国有着广阔的销售市场。"</p>
+<p>
+文章接着指出，亟待产业升级的中国经济，迫切需要西方企业在"工业4.0"等领域的帮助。"但是与'工业4.0'相伴的则是风险。数字化的工厂将更容易遭到网络攻击。而德国、瑞士的中小企业却缺乏相应的技术以及资金来进行防范。"</p>
+<p>
+作者认为，北京应当在网络互不侵犯协议谈判问题上向德国释放善意，这也将是向整个西方经济界发出的信号。"奥巴马与习近平去年达成的协议已经在随后的G20峰会上再次得到了确认，这是迈向正确方向的步伐。互联网不应成为法律灰色空间，这是各方的共识。但是，这类网络互不侵犯协议究竟会有什么作用，目前还不得而知。"</p>
+<p>
+"人们常常会把这类协议与国家间互相承诺不在和平时期使用核武器的条约进行比较。但是，有一个问题却往往被忽略：军火库为国家所掌握，至少在和平时期国家之间能够为条约所约束。而网络间谍行为却往往是由个人或者犯罪团伙进行的，他们可不会主动遵守国家间的协议。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19322097/17530478" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17530478_401,00.jpg" alt="Chinas Präsident Xi in NRW Sigmar Gabriel Hannelore Kraft " title="颇受欢迎的德中铁路货运。2014年，习近平前往德国西北部的杜伊斯堡，迎接首列来自重庆的货运列车。"></a>
+<p>颇受欢迎的德中铁路货运。2014年，习近平前往德国西北部的杜伊斯堡，迎接首列来自重庆的货运列车。</p>
+</div> <p>
+<strong>德国《中巴伐利亚报》</strong>关注了纽伦堡与成都之间的货运班列。文章以"开往成都的火车"为题，指出水路需要40天的路程，如今通过铁路只需要15天。</p>
+<p>
+"前往中国成都的列车，其客户都来自汽车行业，而从中国的回程，客户则是一家纺织业公司。目前，这条货运路线颇受欢迎，负责运营的经理塞尔贝特(Vedat Serbet)甚至已经在考虑增开列车，将频次提高到每周2趟。这条常被称作'新丝绸之路'的线路取得的初步成功，要归功于德国南部的众多大型以及中型企业，它们在中国都有着重要的业务。目前，中国已经成为了巴伐利亚企业的第三大出口国。"</p>
+<p>
+文章接着指出，目前中国正通过"一带一路"规划大举投资，希望拓展陆路以及水路的对外贸易。中国政府以及国有企业出资修建'新丝绸之路'沿线的一系列大型基础设施。除了经过东欧国家的线路，另一条途径土耳其、伊朗、中亚前往中国的路线也在商议扩建中。</p>
+<p>
+"纽伦堡的消费者是不是很快就可以在本地直接向中国发送快递、或者直接接收来自中国的快递，目前还不明朗。运营经理塞尔贝特则说：'这里的仓库已经货满为患了。'他希望，能够尽快扩大仓储区域。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4Wo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">生日快乐 普洛斯诺</a>
 </h2>
 <p>
@@ -908,34 +980,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3Of?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日召见中国大使 抗议中国军舰出没争议海域</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）日本共同社报道，一艘中国海军护卫舰东京时间周四（6月9日）凌晨零点50分左右一度出现在尖阁诸岛久场岛海域，即中国称钓鱼岛黄尾屿东北面海域。报道引述日本防卫省称，日本海上自卫队护卫舰“濑户雾”号发现了中国护卫舰的这一动向。随后，在护卫舰的监视下，中方军舰于凌晨3点10分许驶出尖阁诸岛大正岛西北偏北的毗连区。</p>
-<p>
-法新社引述日本防卫省称，出现在该海域的是一艘排水量3963吨的江凯II级护卫舰。</p>
-<p>
-日本外务省事务次官斋木昭隆周四凌晨2点左右传召中国驻日大使程永华，对此事表示严重关切并提出抗议，要求中国不要令紧张局势进一步升级。中国驻日大使程永华则回应称，“钓鱼岛是中国领土，不接受日方抗议”。双方的会面大约持续了20分钟。</p>
-<p>
-日本防卫大臣中谷元表示，防卫省自卫队希望，中方不要故意让事态进一步升级，会继续冷静应对，同时会坚决保护日本的领土、领海、领空，采取毅然措施。<br><br>
-日本政府还指，这是中国海军军舰首次出现在尖阁诸岛附近“毗连区”海域，日本政府连夜在首相官邸的危机管理中心设置了情报联络室，关注中国军舰动向。共同社引述防卫省称，日本“旗风号”护卫舰8日晚间9点50分左右发觉3艘俄罗斯军舰也驶入久场岛和大正岛之间的毗连区北上，9日凌晨3点5分驶出该水域。</p>
-<p>
-日本官房长官菅义伟在例行记者会上表示：“中国海军军舰首次进入我国尖阁诸岛毗连区水域，单方面令局势进一步紧张，我国极度担忧。”</p>
-<p>
-菅义伟还表示，日方正在调查中俄海军动向的关联性。但他接着指出，日俄在该水域并不存在主权纠纷，所以俄方的行动较不引人忧虑。</p>
-<p>
-“毗邻区”指的是领海外的12海里海域。根据国际法，毗邻区并不属于国家领水的一部分，但沿海国在此区域内对海关、财政、移民等特定范围享有管治权。</p>
-<p>
-<strong>中方：“钓鱼岛是中国领土”</strong><br><br>
-中国国防部的声明强调，“钓鱼岛及其附属岛屿是中国固有领土。中国军舰在本国管辖海域航行合理合法，他国无权说三道四。媒体提到的有关情况我们将进一步了解。”<br><br>
-俄罗斯方面暂未就3艘军舰的行踪表态，中国国防部的声明也没有进一步说明与俄军舰艇有否互动。日本防卫大臣中谷元怀疑，中国军舰此举可能应对俄罗斯的行动。日方正在调查两国海军行动的关联性。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
