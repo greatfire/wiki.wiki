@@ -134,7 +134,7 @@ Meerwind是德国北海沿岸的最大的风电场之一，属于WindMW公司，
 <br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3vz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警察姑息右翼极端行为？</a>
 </h2>
@@ -660,7 +660,7 @@ rechts
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J3KN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：黄金时代结束？</a>
 </h2>
