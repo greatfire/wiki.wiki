@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯今晚开幕 奥朗德面临空前大考</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在欧洲杯开幕的前一天，巴黎举行大型露天音乐会庆祝。超过8万球迷与法国著名DJ、音乐制作人大卫·库塔（ David Guetta）共同庆祝了这一令人兴奋的时刻。库塔在巴黎埃菲尔铁塔下的舞台上表示，"这简直令人难以置信，能来到这里，站在这里，与这么多人在一起。"库塔希望法国最终能捧得欧洲杯冠军奖杯。</p>
+<p>
+<b>唱响"</b><b>This One's For You</b><b>"</b><b>...</b></p>
+<p>
+周五晚上在法兰西体育场举行的开幕式上，大卫·库塔编曲制作的2016欧洲杯主题曲《This One's For You》也将亮相。此外，美国饶舌乐团黑眼豆豆（Black Eyed Peas）的will.i.am也将现身巴黎开幕式的表演。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320202/19320061" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19320061_401,00.jpg" alt="Frankreich Euro 2016 David Guetta Konzert in Paris" title="严阵以待"></a>
+<p>严阵以待</p>
+</div> <p>
+鉴于去年法国发生恐袭事件，因此欧洲杯赛事制定了高度严格的安保措施，巴黎各个安检站前已排起了长龙。揭幕战法国将迎战罗马尼亚队，街道上挥动着法国国旗的球迷随处可见，尤其是年轻人。</p>
+<p>
+<b>紧急状态</b></p>
+<p>
+去年巴黎遭受恐袭之后，本次举办欧洲杯仍有受到恐袭可能的话题不绝于耳。法国政界和情报机构发出警告称，全国进入最高警戒状态。约9万名安保人员负责赛事和法国全境的安全，其中包括军事人员、警察和其他应急人员。</p>
+<p>
+进入体育场前，观众必须通过两个安全区的安检。这是二战以来，法国动用的最大安全措施。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320202/19320082" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19320082_401,00.jpg" alt="Frankreich Euro 2016 Sicherheit" title="摇滚起来"></a>
+<p>摇滚起来</p>
+</div> <p>
+<b>总统的"呼吁"</b></p>
+<p>
+周四（6月9日），法国总统奥朗德呼吁，立即停止该国的罢工和抗议。奥朗德说，"法国将近一切努力，确保欧洲杯的顺利进行。"他还呼吁，"所有国民担负起公民责任。"</p>
+<p>
+奥朗德宣布，国家将担负起赛事的接待和运输任务。因此，"法国将采取一切必要的措施"。但奥朗德没有透露解决罢工、停运问题的具体步骤。法国国营铁路公司曾宣布，决定欧洲杯开幕当天继续罢工。</p>
+<p>
+奥朗德强调，现在整个欧洲都在关注法国。不过，奥朗德也表示，将向世界展现一个与全球第一大旅游国相符的形象。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J40j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企在德买不停：三峡集团欲购北海风电场</a>
 </h2>
 <p>
@@ -754,82 +802,6 @@ rechts
 此外，斯特里普是希拉里的支持者，这恐怕也是她愿意将这个滑稽、可笑的"斯特朗普"搬上舞台的原因。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2MZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">音乐会取消引抗议 兰蔻香港关门一天</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）因抗议兰蔻没有顶住来自大陆的压力而取消了一个促销音乐会，香港的活动人士周三举行了抗议活动。虽然兰蔻自称取消音乐会的决定出于"安全因素"，但香港当地居民一般都认为，此次风波都是何韵诗惹的祸。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B0%E5%AF%87%E5%8F%AB%E5%81%9C%E4%BD%95%E9%9F%B5%E8%AF%97%E7%8E%AF%E6%97%B6%E8%AF%84%E8%AE%BA%E7%A7%B0%E9%81%93/a-19311574" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰寇叫停何韵诗　《环时》评论称道</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>兰寇的一场规模不大的促销音乐会，又不在内地举行，却不得不取消，引来《环球时报》的评论。 (07.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B0%E8%94%BB%E5%8F%96%E6%B6%88%E6%B4%BB%E5%8A%A8-%E4%BD%95%E9%9F%B5%E8%AF%97%E6%80%92%E6%8C%87%E5%8A%A9%E9%95%BF%E9%9B%86%E6%9D%83%E8%9B%AE%E6%A8%AA/a-19308801" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">兰蔻取消活动 何韵诗怒指“助长集权蛮横”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>支持香港"占中"运动、与达赖喇嘛会面的香港艺人何韵诗近日受邀参加国际知名化妆品牌"兰蔻"举办的音乐会，但演出前几天主办方却以"安全为由"突然取消。"兰蔻"有意疏远的举动，引发网民骂战。 (06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-周三（2016.6.8），兰蔻决定暂时停止在香港的营业，因为反对方计划当日下午在兰寇分店附近举行示威。位于铜锣湾时代广场的兰蔻专卖店以及母公司欧莱雅专卖店都已停业。当地媒体报道，周二兰蔻内部曾下达了关店一天的指示。</p>
-<p>
-何韵诗积极参与了2014年的占中运动，曾被看作"良心艺人"，在大陆她则被视为"支持港独"人士。今年4月她在脸书上公开同达赖喇嘛的合影，被大陆媒体解读为支持藏独。当何韵诗数天前在其脸书上晒与兰蔻的演唱音乐会后，《环球时报》周日通过微博向网民提问"你怎么看"从而为双方叫骂拉开了帷幕。周二，《环球时报》再发评论，指何韵诗在占中当中得了分，但有得就有失，她"原本在内地就算不上很旺的人气断崖式崩溃，她成了内地网民定义为'港独艺人'或'台独艺人'并加以打击的最突出靶子之一。"</p>
-<p>
-在香港当地，一封要求民众抵制兰蔻的公开信在 change.org网站发表，截至目前，已有4000多人签名。</p>
-<p>
-政界也参与进来。香港社会民主连线主席吴文远是本次抗议活动的组织者之一。他说，抗议活动是要向世界显示"我们应该团结起来，抵制他们的产品。告诉兰蔻和欧莱雅，你们不能只顾大陆市场"。</p>
-<p>
-香港西贡区议会环保北选区民选区议员方国珊则在脸书上发了一个视频，显示她将自己的兰蔻化妆品倒进垃圾，并表示"再也不用它们"，"让兰蔻见鬼去吧"。截至到周三早晨，该视频被观看了12万8千次。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313655/19313373" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19313373_401,00.jpg" alt="Sängerin Aktivistin Denise Ho Wan-see wird festgenommen 2014" title="香港占中后期何韵诗被警方带走（2014年12月）"></a>
-<p>香港占中后期何韵诗被警方带走（2014年12月）</p>
-</div> 
-<p>
-何韵诗本人没有参加示威活动，但她向媒体表示，“这已不仅事关我以及兰寇，现在已是白色恐怖。” 除兰蔻和欧莱雅外，位于时代广场的其它名牌专卖店如<span class="st">圣罗兰、<span class="st">赫莲娜</span></span>以及<span class="st">植村秀等奢侈品牌店都在周三暂时关门。</span></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19313655/19314137" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19314137_401,00.jpg" alt="Hongkong Lancome Protest Zensur Politik " title="有人打出黄伞"></a>
-<p>有人打出黄伞</p>
-</div>
-<p></p>
-<p>
-在大陆的社交网站上，支持封杀何韵诗的大有人在。</p>
-<p>
-新浪微博注册的"声誉视角"： 通过与何韵诗解除合作，兰蔻与政治脱敏的作法是明智的。</p>
-<p>
-但"胡一钗"则提问：欣赏何韵诗的音乐剧是否可以直接等同于支持兰蔻？ </p>
-<p>
-《环球时报》评论后有113条跟贴，江苏省泰州市网友写道：何韵诗想借港独冲人气，与十四亿国人为敌，确实名气飚升，否则兰蔻也瞧不上他，至于内地人民自发抵制，是民心所向！何女种瓜得瓜，自己走错了路当然要承担代价，怨也只能怨自己，跳不跳太平洋，自己选择去！</p>
-
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
