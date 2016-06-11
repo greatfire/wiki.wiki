@@ -120,13 +120,13 @@
 </h2>
 <p>2002，没有微博的时代。有微博，有真相？//@桐城崔胜: //@笨笨an:转发微博<br><br>RE: 查身份证后……<br><img src="http://ww1.sinaimg.cn/large/4978f0bbjw1f4r0ki9srvj20jz0zkq5i.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3985138621086060" target="freeweibo-mirror">SPAM #爱人同志在上海#看到了不，这爱情故事就是这么牛逼…</a>
 </h2>
 <p>SPAM #爱人同志在上海#看到了不，这爱情故事就是这么牛逼来的 泥佛爷的眼珠儿</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3985137354075690" target="freeweibo-mirror">SPAM #爱人同志在上海#看到了吗，这个大理石背景之下的也…</a>
 </h2>
