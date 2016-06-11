@@ -60,7 +60,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调：英国脱欧派领先</a>
 </h2>
@@ -93,7 +93,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4kL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">仇视荣民言论 激起台湾全民公愤</a>
 </h2>
