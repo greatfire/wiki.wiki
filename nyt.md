@@ -32,7 +32,7 @@
 </h2>
 <p>在过去的46年里，凯特家在威斯康星的一座小城经营着一个焊接厂。他们没想到办公室那台旧电脑，居然被中国黑客所控制。硅谷的一家初创企业，也找上门来。                Lauren Justice for The New York Times                凯特机械和焊接允许网络安全公司“一区”监测这台老旧蒙尘的服务器，以警告那些潜在的攻击受害者。这台服务器已被中国黑客侵入。                                    Lauren Justice for The New York Times                    威斯康辛州小...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-bernie-sanders-primary/" target="nyt-mirror">希拉里宣布获得民主党总统候选人提名</a>
 </h2>
