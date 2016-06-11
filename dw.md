@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J2W5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智库报告：世界越来越不安宁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）恐怖主义和政局不稳导致全球范围内和平地区越来越少。这是国际智库-经济与和平研究所（Institute for Economics and Peace）公布的一份最新全球和平指数显示的结果。该研究所根据总共23项指标对163个国家的局势作了评估。指标中包括战争、恐怖主义、警察暴力和社会安全。</p>
+<p>
+<b>暴力明显增加</b></p>
+<p>
+根据这一研究报告，去年，尤其在中东、北非地区国家，情况进一步恶化。作者们指出，特别是在也门、利比亚和巴林，暴力冲突愈演愈烈。其中，叙利亚继续是全球最不和平的国家，苏丹紧跟其后，伊拉克名列第三。报告指出，在世界其余部分，例如，土耳其、巴西和乌克兰，局面也在恶化。根据该研究报告所提供的全球和平指数，2014年，全球死于暴力冲突的人数超过10万，而2008年是2万人。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19314245/19313523" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19313523_404,00.png" alt="Infografik Global Peace Index 2016 Deutsch1161" title="2016全球和平指数示意图"></a>
+<p>2016全球和平指数示意图</p>
+</div> <p>
+<b>欧洲仍是最和平地区</b></p>
+<p>
+巴拿马、泰国和斯里兰卡等国情况好转。不过，全球范围，只有不足四分之一的受调查国家去年没有发生恐袭事件。欧洲继续是世界上最和平地区，但也糟于前一年。</p>
+<p>
+经济与和平研究所每年公布全球和平指数年度报告。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯开幕 奥朗德面临空前大考</a>
 </h2>
 <p>
@@ -223,7 +251,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4eU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其公民获欧盟免签待遇？暂缓！</a>
 </h2>
@@ -1114,41 +1142,6 @@ Meerwind是德国北海沿岸的最大的风电场之一，属于WindMW公司，
 <p>
 <span lang="DE"><font face="Arial"> </font></span></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3aR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">管得太不够——中央巡视组狠批广电总局</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中共中央纪委监察部网站本周三发布"中央第一巡视组向国家新闻出版广电总局党组反馈专项巡视情况"，各大官媒均有转载。消息称，中央第一巡视组组长王怀臣指出，巡视中发现的问题主要是"坚持党对新闻出版广电事业的领导不够有力"、"推进新闻出版广电改革发展力度不够"、"把控正确舆论导向不牢"、"新媒体领域党的领导弱化"、"引导扶持精品力作不够、'三俗'现象突出"、"党的建设缺失"、"违反中央八项规定精神问题禁而不绝"、"影视剧购销、广告经营、新闻采编、工程项目等重点领域腐败问题突出"等。</p>
-<p>
-报道称，中央第一巡视组在2月底至4月底期间对广电局党组进行了巡视。巡视组提出了四点意见，首先就是要加强党对新闻出版广电事业的领导，"在思想上政治上行动上同以习近平同志为总书记的党中央保持高度一致"，"大力宣传党的声音"，"切实用好管好新媒体，牢牢把握新闻舆论的正确导向"。"意见"还包括严格执行"六项纪律"，遏制影视节目和图书"三俗"风等等。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19318359/15650296" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15650296_404,00.jpg" alt="China Peking Internationale Radio TV und Film Ausstellung 2006 Ein Mann steht vor Flachbildschirmen mit chinesischem Programm" title="境外影视剧在中国的播出早就受到重重限制"></a>
-<p>境外影视剧在中国的播出早就受到重重限制</p>
-</div> <p>
-报道还写道，广电总局党组书记、局长蔡赴朝表示，对巡视组指出的问题，"总局党组诚恳接受、坚决整改"，"全面加强党对新闻出版广播影视工作的领导，严守正确的政治方向、宣传导向、创作党项，确保导向要求全覆盖"。</p>
-<p>
-<b>"猪八戒照镜子，里外不是人"</b></p>
-<p>
-从影视剧应符合"中国梦"的要求到播放境外影视剧需要许可证，从真人秀节目必须摒弃"拼明星"到封杀电视盒子的所谓违规应用，广电总局管得不可谓不宽。对此次广电总局挨批，网友评论纷纷。"你们再狠点我就可以彻底不看国剧了，加油折腾"，"药丸啦！没有最严只有更严"，"什么叫正确舆论导向？ "，"还不够？你们的手要伸多长？ "。也有网友替广电局鸣不平： "不弱了，全国人民的春节联欢晚会都改党课了"，"猪八戒照镜子 里外不是人，你们骂广电真的没用，这下知道谁说了算吗"，"新媒体也要党的领导，广电也是心累"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19318359/17451396" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17451396_404,00.jpg" alt="China Reality TV Show Dad, Where Are We Going?" title="限娱令、限真令，限童令——广电局的限令层出不穷"></a>
-<p>限娱令、限真令，限童令——广电局的限令层出不穷</p>
-</div> <p>
-还有网友写道，"这是变相给广电撑腰"，"广电有难，八方点赞"。"热评幸灾乐祸的是智商下线了还是根本没看全文，广电都已经查封禁播那么多影视剧了巡视组还说党的领导力不足，请问巡视组还想怎么严？照着朝鲜来？"，"新闻的意思就是说广电总局查的还是太松了。吹捧党还不够！以后得像北韩那样吹捧党和国家领导人 "，"建议多播放新闻联播，多关注政治军事，民生娱乐等乱七八糟节目全部叫停"。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件就能得到软件和相关信息！</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
