@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4kS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议员：必须对北京亮出警示牌</a>
 </h2>
@@ -104,7 +104,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2X1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首部德中合拍动作片背后的故事</a>
 </h2>
@@ -206,7 +206,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2W5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智库报告：世界越来越不安宁</a>
 </h2>
@@ -234,7 +234,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯开幕 奥朗德面临空前大考</a>
 </h2>
@@ -552,7 +552,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4cN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中汽车市场仍然给力 德国车商销售再创新高</a>
 </h2>
