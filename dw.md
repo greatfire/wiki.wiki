@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4nA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：克林顿继续明显领先于特朗普</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）最新民调结果显示，在本次美国总统大选过程中，民主党派候选人希拉里的支持率继续领先于共和党候选人特朗普。在一份由调查机构Ipsos和路透社组织的民调中，46%的受访者表示将在今年11月的总统大选中把选票投给前国务卿克林顿。特朗普的支持率则只有34.8%。另有19.2%的受访者不支持这两者中的任何一位。</p>
+<p>
+作为曾经的"第一夫人"，克林顿虽然在本周二（6月7日）的初选中巩固了自己作为民主党唯一候选人的地位，但除此以外却无法再从中有新的收获。她相对于特朗普的领先优势与一周前的民调结果没有什么不同。而特朗普在5月份稳拿党派内候选人的位置后，已经改变了自己支持率落后两位数的面貌，曾经一度几乎和克林顿平分秋色，如今又有所退步。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322992/19320066" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19320066_401,00.jpg" alt="USA Präsidentschaftswahlkampf Barack Obama unterstützt Clinton" title="美国总统奥巴马已经宣布支持克林顿"></a>
+<p>美国总统奥巴马已经宣布支持克林顿</p>
+</div> <p>
+本周三，现任美国总统奥巴马正式宣布支持克林顿成为他的继任者。在一个视频中，奥巴马表示："过去数月里，数百万美国人已经表达了自己的意见，今天我也想这样做。"克林顿在自己的网页上公开了这个视频。之前，奥巴马和克林顿党内的挑战者桑德斯在白宫进行了会晤。后者表示，还不愿意放弃此轮总统竞选。但从统计结果来看，桑德斯没有任何获胜的机会。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322992/19295031" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19295031_401,00.jpg" alt="USA Donald Trump Memorial Day" title="特朗普和摩托党在一起"></a>
+<p>特朗普和摩托党在一起</p>
+</div> <p>
+特朗普对奥巴马上述视频的回应包括在推特上公开了奥巴马2008年的一个竞选视频。在此视频中，奥巴马当时称对手克林顿是机会主义者，并不可信。</p>
+<div>
+<blockquote class="twitter-tweet" data-lang="de"><p lang="en" dir="ltr">I rarely agree with President Obama- however he is 100% correct about Crooked Hillary Clinton. Great ad!<a href="https://t.co/aOvVsZfAW3">https://t.co/aOvVsZfAW3</a></p>&mdash; Donald J. Trump (@realDonaldTrump) <a href="https://twitter.com/realDonaldTrump/status/741311272818475008">10. Juni 2016</a></blockquote></div>
+<div>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script></div>
+<p>
+对此，克林顿本周四同样通过推特予以反击，赢得了支持者们的热烈反响。克林顿在一个推文中呼吁特朗普"删除您的帐号"。几小时内，克林顿的支持者们将这条信息传播了数十万次。克林顿的一位发言人表示，这是到目前为止克林顿在此次总统大选中所获得的最大的"重推"（Retweeting）成果。</p>
+<div>
+<blockquote class="twitter-tweet" data-lang="de"><p lang="en" dir="ltr">Delete your account. <a href="https://t.co/Oa92sncRQY">https://t.co/Oa92sncRQY</a></p>&mdash; Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/740973710593654784">9. Juni 2016</a></blockquote></div>
+<div>
+<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script></div>
+<p>
+与克林顿不同，共和党人特朗普几个月来频繁通过在推特上发表激烈言论来保持自己的关注度。这个短消息平台经常是特朗普向对手及少数派民众发起攻击的媒介。针对克林顿的攻击，特朗普讽刺的反击道："您手下的823名工作人员得花了多久，才想出来这么一句话?"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调：英国脱欧派领先</a>
 </h2>
 <p>
@@ -1197,36 +1242,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J40j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企在德买不停：三峡集团欲购北海风电场</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）消息人士周四（6月9日）向路透社透露，中国长江三峡集团已与目前持有Meerwind风电场的黑石集团（Blackstone）进行了排他性磋商。据称，这个项目的估值可能为16亿欧元左右。<br><br>
-近日连续传出中国企业计划收购或已收购德国公司的消息：福建投资公司FGC提出收购德国半导体沉积设备供应商
-<a href="http://dw.com/zh/%E9%A1%B6%E5%B0%96%E5%BE%B7%E4%BA%A7%E6%8A%80%E6%9C%AF%E6%88%96%E5%B0%86%E8%A2%AB%E4%B8%AD%E6%96%B9%E6%94%B6%E8%B4%AD/a-19277045">爱思强</a>（Aixtron）、美的集团宣布欲增持德国机器人制造商
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%92%B1%E5%A4%9A%E4%B8%8D%E5%9C%A8%E4%B9%8E%E5%92%8C%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BE%88%E7%94%9F%E6%B0%94/a-19310187">库卡</a>、上海一家贸易公司收购了法兰克福-哈恩
-<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129">机场</a>。中国在德的收购潮引起德国媒体和政界的广泛关注。<br><br><strong>拓展海外业务</strong><br><br>
-中国长江三峡集团全面负责三峡工程的运营，知情人士介绍，该公司现在计划拓展在海外风力和太阳能领域的业务。与黑石合作完成Meerwind风电场开发和建设的Windland、黑石集团和三峡集团则拒绝了路透社的置评请求，或者暂时没有应答。<br><br>
-Meerwind是德国北海沿岸的最大的风电场之一，属于WindMW公司，黑石持有WindMW80%的股权。剩下的股权属于德国风力项目开发商Windland。2014年建成的Meerwind风电场位于距离黑尔戈兰岛(Helgoland)北部23公里的地方，装机容量达288兆瓦，最多能向36万户家庭供电。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19319989/18636053" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18636053_401,00.jpg" alt="Nordsee Insel Helgoland" title="Meerwind风电场距离黑尔戈兰岛(Helgoland)不远"></a>
-<p>Meerwind风电场距离黑尔戈兰岛(Helgoland)不远</p>
-</div>
-<p><br><br>
-消息人士还透露，这起交易将由投资银行杰富瑞(Jefferies)、美银美林（Bank of America Merrill Lynch）和金融咨询公司PJT组织。<br><br>
-据称，Meerwind风电场还吸引了其他一些潜在收购方的兴趣，如安联保险公司和慕尼黑再保险公司（Münchener Rück）旗下资产管理部门MEAG、以及澳大利亚基础设施专业投资者麦格理(Macquarie)等。<br><br>
-其实早在今年3月初，彭博社援已援引不愿具名的知情人士报道过类似消息。彭博社的消息当时指出，除了三峡集团以外，中国国电集团公司也对Meerwind风电场发起了第二轮投标。而第三轮投标已于4月份展开。</p>
-<p>
-<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
