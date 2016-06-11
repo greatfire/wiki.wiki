@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J52q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">简单、庄重的纪念</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周六(6月11日)中午时分，法兰克福市中心的保罗广场上的一座纪念碑前，摆出了一张中国留学生李洋洁的生前照片。整整一个月前(5月11日)，在德国东部德绍市攻读建筑学的中国学生李洋洁在傍晚出门跑步时失踪，两天后，当地警方找到了她被严重毁损的遗体。</p>
+<p>
+这起谋杀案件引起了在德华人的广泛关注。就在一周前(6月5日)，柏林、科隆等地已经有一些华人组织了公开悼念活动。而在本周六，汉堡、斯图加特、慕尼黑等地也举行了类似活动。</p>
+<p>
+法兰克福悼念活动的牵头人之一徐瑞对德国之声表示，根据他掌握的信息，法兰克福悼念活动的规模“会比其他城市都大一些，大概会有300来人。”</p>
+
+<div class="picBox	
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19323964/19324001" rel="nofollow" style="cursor: pointer;">
+<img width="220" height="293" border="0" src="http://dw.com/image/0,,19324001_404,00.jpg" alt="Deutschland Gedenkveranstaltung Li Yangjie in Frankfurt a.M."></a>
+
+</div> <p>
+离悼念活动正式开始还有将近一个小时，活动牵头人以及一些自愿前来帮忙的旅德华人正在将十几幅海报布置在广场四周。海报的设计非常简洁，每张都突出一个主题，大致涵盖了纪念死者、呼吁加强治安等内容。同时，海报的制作也非常简单：大幅打印的白纸粘合在硬纸板上；而这些硬纸板，最终也是很简单地悬挂在广场四周的树木、路灯杆上。</p>
+<p>
+活动牵头人徐瑞介绍说，这次活动纯粹是通过社交媒体自发形成的，“现场的海报、鲜花等物品都是我们大家自己凑的一点钱。而这些海报，则是一名在达姆施塔特的建筑系学生自愿帮忙设计的。”</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19323964/19257191" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19257191_404,00.jpg" alt="Deutschland Frauenleiche in Dessau gefunden Spurensuche" title="5月13日，德绍警方发现了李洋洁被严重毁损的遗体。"></a>
+<p>5月13日，德绍警方发现了李洋洁被严重毁损的遗体。</p>
+</div> <p>
+随着开始时间的临近，现场的人逐渐多了起来。有些人自己带来了鲜花，还有人则手持组织者发放的花束。许多人都在互相交流自己在Facebook、微信等社交平台上所使用的网名。一名志愿者笑着对记者说，哪怕是活动牵头人，在一个星期之前恐怕都互不相识。</p>
+<p>
+记者在人群中打探了一圈，发现前来参加活动的基本上都是年轻的旅德华人，有些还是学生，有些则参加工作不久。还有人正好从中国来到法兰克福出差，从朋友处得知了这一消息，所以“顺便来看看”。记者试图在现场寻找领事馆、中国学生会人士的身影，无果。后来据几名活动牵头人表示，他们是有意地保持此次纪念活动的“纯自发性质”，因此没有邀请任何的组织或机构参加，“就算领事馆有人要来，也只是私人性质，而我们在筹备活动时，也只是统计了大概的参与人数，而不论大家是什么背景、什么职业。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19323964/19323997" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19323997_401,00.jpg" alt="Deutschland Gedenkveranstaltung Li Yangjie in Frankfurt a.M." title="默哀两分钟。许多人都手持鲜花"></a>
+<p>默哀两分钟。许多人都手持鲜花</p>
+</div> <p>
+一名华人带来了两盏乐谱架，放置在李洋洁生前照片的旁边，并且在乐谱架上摆放签名册；还有人则带来了扩音设备和话筒。徐瑞对德国之声介绍说，活动正式流程很简单：组织者以德文、中文宣读一份纪念逝者、呼吁关注公共安全的倡议书，随后默哀两分钟，然后就是献花、签名环节。</p>
+<p>
+活动开始了，也果真如他所说，非常简单。但也不失肃穆。趁着默哀的时分，记者悄悄地数了一下，发现现场大约有四百来人。而刚才倡议者宣读的倡议书，则依然在强调“三百来人”。这与通常德国街头的公众活动形成了鲜明反差：组织者一般总是会略微夸大现场参与人数。而像今天这样的情况，记者是头一次遇见。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19323964/19324000" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19324000_404,00.jpg" alt="Deutschland Gedenkveranstaltung Li Yangjie in Frankfurt a.M." title="李洋洁的生前照片摆放在保罗广场的德意志帝国统一纪念碑处，纪念活动结束后，照片前摆满了鲜花。"></a>
+<p>李洋洁的生前照片摆放在保罗广场的德意志帝国统一纪念碑处，纪念活动结束后，照片前摆满了鲜花。</p>
+</div> <p>
+大约半个小时后，现场的人群逐渐散去。李洋洁生前照片前面摆满了鲜花，乐谱架上的留言册则签满了名字，以及中文和德文的留言。另一名活动牵头人刘宇然对德国之声表示，据他的观察，德国人、或者说德语媒体对此案的关注重点在于德绍当地警方的种种不正常现象，“但对于我们华人而言，我们更多的是一种感同身受。和李洋洁一样，我们都离家乡有八九千公里。”</p>
+<p>
+刘宇然还向记者透露，现场的这两本签名册，将想办法转交给李洋洁的父母。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J50N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年欧锦赛：比赛未开始 球迷先PK</a>
 </h2>
 <p>
@@ -216,7 +278,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调：英国脱欧派领先</a>
 </h2>
@@ -1201,36 +1263,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4Do?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲议会：欧洲铁路工业受到来自亚洲的威胁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧洲议会本周四（6月9日）通过一项决议，呼吁欧盟委员会制定欧盟贸易战略，尤其是在与日本、中国和美国打交道中，保证互利原则的遵守。决议称，欧盟向竞争者敞开大门，但欧洲的供货商在第三国却遇到各种障碍，受到歧视。</p>
-<p>
-欧洲议员还呼吁欧委会，今后在签订贸易协议或修改已有贸易协议时必须注意，协议应包含明显改善欧洲铁路工业市场准入的条款，尤其是在公共项目招标方面。</p>
-<p>
-据欧盟议会公布的数据，包括火车头、列车、铁轨、信号系统生产在内的欧洲铁路工业直接为40万人提供就业岗位，另外有100万个工作岗位间接和铁路工业有关。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320800/19104513" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19104513_404,00.jpg" alt="Europa Parlament Straßburg " title="欧洲议会呼吁欧委会制定新的贸易战略"></a>
-<p>欧洲议会呼吁欧委会制定新的贸易战略</p>
-</div> 
-<p>
-<b>"铁路工业成不能成为第二个钢铁工业"</b></p>
-<p>
-据法新社报道，欧洲议会报告人，社民党议员马蒂娜·维尔内（Martina Werner)强调说："不能让铁路工业成为第二个钢铁工业。"她说，欧洲钢铁工业因来自亚洲的不公平竞争--钢铁倾销--而陷入生存危机，必须阻止铁路工业出现类似情况，迅速全面地推行9200万欧元的欧盟铁路工业研究计划"Shift2Rail"。她指出，去年中国两大铁路巨头合并，成立了世界最大的铁路技术生产商中国中车股份有限公司（CRRC）。该公司以及其他亚洲公司正大张旗鼓进军欧洲和全球市场，欧盟最迟现在必须敲响警钟。</p>
-
-<p>
-另据报道，美国私营公司XpressWest表示，将取消和中国铁路国际（美国）公司合作修建连接洛杉矶和拉斯维加斯高速铁路的计划，原因是后者行动缓慢、难获项目审批。该公司首席执行官马内尔（Tony Marnell)表示，该项目最大的挑战在于美国联邦政府要求高速列车必须在美国国内生产，但每个人都知道，美国国内现在不生产高铁。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
