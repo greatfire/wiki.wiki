@@ -17,6 +17,85 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J50N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016年欧锦赛：比赛未开始 球迷先PK</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2016年欧锦赛刚刚拉开帷幕，球迷们已大打出手。在主办城巿之一的南部城市马赛，继跟法国人发生冲突后，英国球迷周六再上"战场"，在英国队PK俄罗斯队比赛之前，与俄罗斯球迷发生暴力冲突。</p>
+<p>
+马赛警方采取行动，施放催泪瓦斯驱散闹事的球迷。今晚将是英国队首次亮相欧锦赛。这是英国球迷连续第三天在马赛与警方发生冲突，旧港街头再变成混战区。从本周四开始，英国球迷、俄罗斯球迷和当地居民多次在马赛爆发冲突。</p>
+<p>
+昨日（6月10日），9名球迷被警方逮捕，警员动用了多枚催泪弹驱散醉酒闹事的球迷。警方表示，被拘留者中，6人将面临正式的指控。</p>
+<p>
+路透社指出，周六英国队球迷与俄罗斯球迷发生冲突，双方球迷向对方扔掷酒瓶、桌子等物品。警方动用水炮和催泪瓦斯驱散人群。</p>
+<p>
+约5万英国球迷和2万俄罗斯球迷在马赛为球队加油。当地警方透露，英国对决俄罗斯比赛之前，出动了1200名警力在市区维持秩序。考虑到去年11月巴黎系列恐袭后严峻的安全局势，在长达一个月的比赛期间，当局派出约千名警察前往马赛。</p>
+<p>
+法国政府公布，当地时间今晚9点的比赛，英国球迷和俄罗斯球迷将由不同的入口进入体育场馆。</p>
+<p>
+马赛当局希望避免旧事重演。在1998年世界杯期间，马赛曾出现严重的足球暴力事件，当时，英国足球流氓与突尼斯球迷发生冲突，导致多人受伤。英国警方已经向球迷发出警告，如果他们参与暴力事件，回国后将受到旅行禁令的惩罚。</p>
+<p>
+欧足联再次强调球迷应保持理智，表示"对当地政府能够确保球迷的安全充满信心"。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J50L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华欲谈NGO法、钢铁市场危机</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国总理默克尔周六晚间率领多名内阁成员启程前往北京，出席第四轮中德政府磋商。默克尔周六在联邦政府上传的播客视频中表示，中德政府磋商"非常重要"，自该机制成立以来，双方得以在更广泛的基础上进行合作。她表示，通过德中许多单位的各种项目，两国的合作更为广泛。默克尔还提到，在2014年中德政府磋商所制定的行动框架下，双方展开了110个合作项目。默克尔表示，每年的磋商是为了确认各项目的进展，"这有助于我们的前进"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%B6%E5%B1%9E%E7%9B%BC%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A9%E9%AB%98%E7%91%9C%E7%A6%BB%E5%A2%83%E5%B0%B1%E5%8C%BB/a-19323296" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家属盼默克尔助高瑜离境就医</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国资深记者高瑜希望能赴德国就医，但中国当局拒绝让正处于保外就医、监外执刑状态的高瑜离境。在德国总理默克尔访华前夕，高瑜家属请求默克尔为其发声。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%BF%99%E5%B0%86%E6%98%AF%E4%B8%80%E6%AC%A1%E8%89%B0%E9%9A%BE%E7%9A%84%E6%97%85%E7%A8%8B/a-19320875" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“这将是一次艰难的旅程”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>默克尔即将开始她的第9次访华之旅，就商贸、外交、安全政策等中德关系的命脉板块与中国最高层展开磋商。德国智库MERICS预测，“这将是一次非常艰难的旅程”，并呼吁柏林摆明立场，联合他国对中国采取强硬政策。 (10.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>默克尔还表示，她将在此次访华期间与北京当局谈及中国即将在2017年实施的《境外非政府组织管理法》。她希望，所有为德中带来双赢局面的政治基金会以及其它非政府组织不要因为新法案受到负面影响。</p>
+<p>
+此次随默克尔总理访华的包括六名部长以及五名中德政府磋商的常务秘书。</p>
+<p>
+默克尔提到中国的钢铁产能时表示，"我们面临钢铁市场的复杂情况"。德国的钢铁业正寻求更多的反倾销保护机制，并希望中国减少钢铁产量。中国钢铁的产能过剩已对欧盟钢铁市场构成压力，欧盟正思考应变措施。</p>
+<p>
+默克尔此行除了参加第四轮中德政府磋商外，预定将于周二前往沈阳访问。她解释造访沈阳的原因是基于当地的结构改革。默克尔表示，德国也"经历过此类的结构性改革以及结构破裂"。她认为北威州的经验能成为沈阳的借鉴，并表示中国如今进行结构改革不仅是重要的一步，也是非常勇敢的做法。她对于中方的计划充满兴趣，也将思考德国是否能提供建议和协助。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4x6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德国总理访华  小心窃听大王？</a>
 </h2>
 <p>
@@ -1152,81 +1231,6 @@ rechts
 另据报道，美国私营公司XpressWest表示，将取消和中国铁路国际（美国）公司合作修建连接洛杉矶和拉斯维加斯高速铁路的计划，原因是后者行动缓慢、难获项目审批。该公司首席执行官马内尔（Tony Marnell)表示，该项目最大的挑战在于美国联邦政府要求高速列车必须在美国国内生产，但每个人都知道，美国国内现在不生产高铁。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4BG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意在中国？-美印日启动东海联合军演</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）为期8天的取名为马拉巴尔（Malabar）的三国海军联合演习周五（6月10日）启动，反潜、海上封锁和防空是本年度演习重点，意在增进三国海军之间的合作能力。</p>
-<p>
-马拉巴尔演习1992年以美印双边军事合作项目问世，日本曾于2007年首次参加，后因北京反对一度中断参与，去年起成为常规参与方。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320642/19317869" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317869_404,00.jpg" alt="Indien Fregatte INS Sahyadri" title="参与军演的一艘印度护卫舰"></a>
-<p>参与军演的一艘印度护卫舰</p>
-</div> 
-<p>
-观察家注意到，此次军演启动前一天，一艘中国军舰驶近东京政府所称日本在东中国海的主权海域。该舰是排水量近4000吨的"江凯级"导弹护卫舰。</p>
-<p>
-<b>三边伙伴</b></p>
-<p>
-在中国强化领土主权声索、增加在南中国海和东中国海的强硬行动的背景下，马尔巴拉联合军演成为美印日增进三边战略伙伴关系努力的象征。</p>
-<p>
-中国声称对几乎整个南中国海均享有主权，引发同越南、菲律宾等东南亚国家的领土纠纷；在东中国海，北京与东京对一组无人居住的岛屿（中方称"钓鱼岛"，日方称"尖阁诸岛"）的主权归属问题存有激烈争议。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320642/19317862" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317862_404,00.jpg" alt="Japan SAR-Flugzeug ShinMaywa US-2" title="日本海上自卫队一架水上飞机"></a>
-<p>日本海上自卫队一架水上飞机</p>
-</div> 
-<p>
-作为对中国主权声索的反应，美国海军增加了在南中国海的行动，以显示捍卫国际通航自由的态度。</p>
-<p>
-本年度马拉巴尔联合军演选址日本沿海海域，毗邻东海钓鱼岛/尖阁诸岛。伦敦国王学院军事专家巴杰帕伊（Chietigj Bajpaee）在接受德国之声采访时就此指出，中国海上能力不断增强，此次军演显示出美印日应对中国挑战的决心增大，显示出三国保卫地区通航自由的坚定意愿。</p>
-<p>
-设址华盛顿的卡内基国际和平基金会政治事务分析家瓦希纳夫（Milan Vaishnav）在接受德国之声采访时也表达了相同看法。他指出，军演向北京发出了一个信息，即：这三个民主制政体及亚太强国有意愿也有能力，携手确保亚太地区的力量平衡。瓦希纳夫表示，本年度联合军演出于多个理由值得关注：其一，它凸显出这三个亚太地区大国加强了彼此之间的合作，而在过去，双边合作多于三边合作；其二，联合演习有助于增进三国之间的军事协同、协调和磋商。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320642/19317855" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317855_404,00.jpg" alt="Japan Hubschrauberträger DDH Hyuga" title="日本直升机航母“日向号”（DDH Hyuga）"></a>
-<p>日本直升机航母“日向号”（DDH Hyuga）</p>
-</div> 
-<p>
-<b>增进互动能力</b></p>
-<p>
-分析家们强调，鉴于侧重防空和反潜，此次军演在训练层面的核心意义是提高三国海军之间"互操作性"，即互动能力。</p>
-<p>
-伦敦国王学院专家巴杰帕伊指出，对日本而言，此次联合军演也是一次机会，显示自己的军事能力，该国正寻求增加国防技术出口；对印度而言，军演显示了该国海军致力于成为印度洋一强的决心；对美国而言，军演再度强调了华盛顿向亚太地区"倾斜"的战略，并显示，美国不仅关注地区的资源，而且也是对各盟友的呼吁，要各方在保障地区安全问题上有更多的担当。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J49q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国华裔女性向中国出口飞机引擎被定罪</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美国司法部的消息，现年45岁的华裔妇女满文霞来自加州圣迭戈，违反武器出口管制法案，试图通过第三国向中国出售发动机以及可以发射"地狱火"导弹的无人机。这些发动机被广泛用于美国F35、F22、F16等先进战机。8月19日将做出正式宣判，她最多可面临20的监禁。</p>
-<p>
-洛克希德·马丁研制的F35采用惠普发动机作为引擎，是美国武器系统中最先进的攻击机。而通用原子公司生产的MQ9"死神"无人机，使用的是通用电气公司的涡扇发动机，该无人机被广泛用于伊拉克、叙利亚、阿富汗、索马里以及利比亚战场。</p>
-<p>
-据联邦大陪审团2014年8月21日起诉书中的内容显示，满文霞居住在圣迭戈，有合法的永久居民身份，在当地经营一家微电子公司。据她交代，她的合作对象是一名叫张新胜的中国居民，而此人是为中国军方效力的"技术间谍"，专门从事武器、弹药以及其他军需物品的采供工作。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
