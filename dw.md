@@ -17,6 +17,108 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J2X1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首部德中合拍动作片背后的故事</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）“我们听到男女主角的名字时，只觉得不好记，上网搜索后，”制片人凯·尼森（Kay Niessen）稍作停顿，瞪大眼睛说：“哇哦！才发现他们在亚洲这么有名！”</p>
+<p>
+从凯·尼森现在的表情不难想象他当时瞠目结舌的样子。他是德中首部合拍动作片《失控·幽灵飞车》(Out of Control)的制片人之一。</p>
+<p>
+谈到德中的合作缘起，同为本片制片人的苏菁坦言“说来话长”：“近年来，大量投资者和影视公司在中国雨后春笋般涌现。而欧洲的公司很难检验这些新公司的信用。7年前，我开始联系中方的合作对象。我的任务之一就是弄清我们到底可以和谁合作。我和凯见了不少人，有点像相亲结婚，毕竟这是很大的责任，我们不能让这么大的公司铤而走险。”<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19314281" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19314281_404,00.jpg" alt="Film Out of Control" title="凯·尼森（左）和Hermann Joha都是本片的制片人"></a>
+<p>凯·尼森（左）和Hermann Joha都是本片的制片人</p>
+</div>
+<p>据苏菁介绍，和中国新原野娱乐传媒有限公司有关这部电影的交流与合作是从两年前开始的。”去年的上海电影节期间，我们才正式宣布启动合拍，并公布了海报。”她补充说：” 德国Action Concept是欧洲最大动作特效制作公司，而中国是最大的市场之一，这可谓是强强联手的双赢局面。”<br><br>
+谈及这次合作拍片的独特之处，凯·尼森说：“我们收到来自中国的邀约：合拍一部面向中国市场的动作片。由此我们决定专门为这个目的打造一部电影，而不是像美国电影那样只是加一些和中国有关的场景。这是一个发生在德国的中国故事，一部拥有国际范儿的中国电影。”</p>
+<p>
+<strong>两国差别之巨星的待遇</strong></p>
+<p>
+这部影片有来自中国，韩国，美国和德国的演员。虽说动作片是世界通用的电影语言，但是当德中团队凑到一起拍摄电影时，语言障碍、文化冲突还是在所难免的。</p>
+<p>
+亚洲明星的随行人员之多，着实让德国制片方大开眼界。凯·尼森回忆数月的拍摄经历说：“拍摄时遭遇的最大文化冲突就是如何对待一个巨星。”“虽然我们之前也有和他国公司的合作，但基本都是欧美国家。欧美明星一般会随身带两、三个人，但是亚洲的明星拥有多名随从、助理、经纪人、私人化妆师、发型师和服装师等。最后一天拍摄时，我们要给亚洲团队拍一张合影，照片上有4个演员和35个随行人员。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294606" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294606_401,00.jpg" alt="Film Out of Control" title="韩国BigBang成员T.O.P的武打场景（右）"></a>
+<p>韩国BigBang成员T.O.P的武打场景（右）</p>
+</div> <p>
+凯·尼森承认刚开始和中方工作人员交流有些困难，“因为人多，会说英文的也不多，所以问题也不少。但是随着拍摄的进行，我们也逐渐习惯了这样的阵容，有些德方的工作人员还学了一点中文。”</p>
+<p>
+虽然惊讶于两位亚洲主角——张柏芝和崔胜铉的知名度，但是凯·尼森表示：“我们还是像对待同事和朋友一样对待他们。他们也很享受整个拍摄过程。他们很喜欢德国。我想他们都还会再来德国。”</p>
+<p>
+苏菁补充道：“张柏芝和崔胜铉已多次向我们表示，我们是他们遇到过的最好团队。”苏菁介绍：“中国的公司一般都会区别对待巨星，他们会想得很多。而德国人的思维方式是简单直接的，德国团队待人也很真诚的。我想，这种单纯的友好最后真的感动了他们，虽然这样的一视同仁可能在中国国内会被视作不够礼貌。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294609" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294609_401,00.jpg" alt="Film Out of Control" title="在德国古堡取景"></a>
+<p>在德国古堡取景</p>
+</div> <p>
+<strong>工作方式亦有差异</strong></p>
+<p>
+拍摄开始的几周，德中团队面临的主要问题居然是中方认为休息时间太多，凯·尼森如是说，“他们来了两周，才拍了两天，他们都要疯了，不停地催促：为什么还不开拍？我们的回答是，我们想让她（主角）先调整时差、适应德国、感到舒适后才拍。演动作片当然不容易，特别对于第一次拍动作片的张柏芝而言，但是整个拍摄过程是很愉快的。”</p>
+<p>
+“我认识的中国制片公司习惯于每天拍摄，15个小时一天”，凯·尼森对比双方的工作方式说:“这是我们在德国不会做的事情。我们有严格的规定，一般会一周拍摄五天，有时最多六天。我们让女主角有足够的休息时间，让她能呈现最好的状态。这也是她很感激的地方。”</p>
+<p>
+目前该片的拍摄已基本结束，制片人正在紧张地进行后期制作。苏菁说：“最初，我主要起到搭桥的作用，不仅要进行语言本身的翻译，更多是文化和思维方式的解释。例如，中国人不是很重视信誉，而在德国信誉则是根本，要守时，做事要准确，我必须让他们保住这份信誉，否则我的德国公司会不再相信他们，即使我知道也许可能不是他们的错。而德国人严谨的同时却不够灵活，我则要让中国人知道，德国人也是可以随机应变的。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294612" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294612_401,00.jpg" alt="Film Out of Control" title="高速公路的爆炸场面"></a>
+<p>高速公路的爆炸场面</p>
+</div> <p>
+苏菁还指出，中国人讲关系、重人情，德国则比较“无情”。凯·尼森举例说，德国的合同强调后果，因为这是标准，而中国则不太想知道后果，不同国家有不同标准，双方都要让步。我们达成协议后，迄今为止，还没有要拿出合同对峙的局面。”</p>
+<p>
+回忆帮助双方沟通的过程，苏菁做了这样的比喻：“德国人造房子，注重地基怎么建，构造如何，但是中国人直接就想到装饰，他们不太关心房子的构造，中文语言决定让他们看到更多情感丰富的画面，他们会想在哪里摆花，在哪里放画，却不关心墙的位置。”</p>
+<p>
+两名制片人都深有体会的感叹：“做先锋工作就要有改变思维方式的准备。譬如我们写的剧本，中方有些提议，我们开始会觉得奇怪，听过解释后，我们则尽量让这些建议在欧洲的文化背景下看起来不突兀。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294610" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294610_401,00.jpg" alt="Film Out of Control" title="科隆的Action Concept是欧洲最大的动作特效制片公司"></a>
+<p>科隆的Action Concept是欧洲最大的动作特效制片公司</p>
+</div> <p>
+<strong>观众口味</strong></p>
+<p>
+《失控·幽灵飞车》讲述一位赴德参加红毯的中国超级女星，意外陷入一段惊天阴谋中，与开车的华裔小子和落魄的德国警察，开启顶级豪车大逃生模式。该片预计将于圣诞节和元旦期间在中国上映。</p>
+<p>
+说到中欧观众口味，苏菁说：“中国观众习惯于看好莱坞大片，85、90后都是看好莱坞和日韩电影长大的，他们比欧洲观众更加包容。”</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19314277" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19314277_404,00.jpg" alt="Film Out of Control" title="在片场的制片人苏菁和导演林韬"></a>
+<p>在片场的制片人苏菁和导演林韬</p>
+</div>
+<p>她强调：“欧洲人有自己的服装口味，当然，韩国的明星有不同的服装要求，因为韩国人对颜值和外表要求很高。而我们则要保证电影的个各方面都看起来非常国际化，不用太考虑特定观众的口味。”</p>
+<p>
+两名制片人对票房持乐观态度，因为观众会很好奇一家德国制片公司携手中韩明星能拍出怎样的电影。凯·尼森笑着说：“毕竟，我们在用德国的方式制作电影”。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J2W5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智库报告：世界越来越不安宁</a>
 </h2>
 <p>
@@ -43,7 +145,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯开幕 奥朗德面临空前大考</a>
 </h2>
@@ -1115,32 +1217,6 @@ Meerwind是德国北海沿岸的最大的风电场之一，属于WindMW公司，
 <i>斯特芬·塔尔蒙（</i><i>Stefan Talmon</i><i>）是德国波恩大学法律系教授，国际法专家。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J3Wf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国消费价格指数增长低于预期</a>
-</h2>
-<p>
-<p>
-<span lang="DE"><font face="Arial">（德国之声中文网）据中国国家统计局周四公布的数据，中国五月份物价略有升高，上涨幅度低于预期水平，通货膨胀率为2.0%。经济学家原本预测通货膨胀率与四月份基本持平，为2.3%左右。五月份的生产价格指数再次下跌至2.8%，低于预期中的3.3%，四月份的生产价格指数3.4%。</font></span></p>
-<p>
-<span lang="DE"><font face="Arial">中国的通胀压力进一步得到缓解，但同时消费价格指数也低于预期水平，由此可以推测，中国央行在未来几个月将会延续政策上的支持，但不会急于采取进一步降息的措施。虽然受产能过剩影响导致市场过剩，但在刺激政策的支持下中国经济最近表现良好。</font></span></p>
-<p>
-<span lang="DE"><font face="Arial">国家统计局周四表示，消费者物价指数低于预期，高食品价格压力有所缓解，生产价格指数则高于预期水平。</font></span></p>
-<p>
-<span lang="DE"><font face="Arial">五月份居民消费价格指数与去年同期相比上涨2.0%，四月份的涨幅为2.3%。五月份食品价格同比上涨5.9%，低于四月份7.4%的上涨幅度。</font></span></p>
-<p>
-<span lang="DE"><font face="Arial">上个月中国的猪肉价格上涨了33.6%，并在上周创下历史最高纪录。五月份的非食品价格同比上涨1.1%，与四月份相当。</font></span></p>
-<p>
-<span lang="DE"><font face="Arial">由于中国外贸增长乏力，加剧人们对世界第二大经济体的忧虑，担心中国能否继续作为经济复苏的发动机推动世界经济走出衰退的困境。</font></span></p>
-<p>
-<span lang="DE"><font face="Arial">德国商业银行新加坡分行的亚洲新兴市场高级经济分析师周浩表示，中国的CPI环比已经连续三个月下降，生产价格的提高不会改变中国软通胀的整体前景。</font></span></p>
-<p>
-<span lang="DE"><font face="Arial"><em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a>发送一封空白电子邮件就能得到软件和相关信息！</font></span></p>
-<p>
-<span lang="DE"><font face="Arial"> </font></span></p>
 
 </p>
 <p>
