@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J50L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华欲谈NGO法、钢铁市场危机</a>
 </h2>
@@ -94,7 +94,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4x6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德国总理访华  小心窃听大王？</a>
 </h2>
@@ -144,7 +144,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4vG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">利比亚政府军收复苏尔特 攻破IS重要据点</a>
 </h2>
@@ -301,7 +301,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4kS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议员：必须对北京亮出警示牌</a>
 </h2>
