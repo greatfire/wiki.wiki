@@ -42,7 +42,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4nA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：克林顿继续明显领先于特朗普</a>
 </h2>
@@ -172,7 +172,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4kS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议员：必须对北京亮出警示牌</a>
 </h2>
