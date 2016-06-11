@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4x6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德国总理访华  小心窃听大王？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"最迟在NSA丑闻爆发之时，人们已知道，默克尔的手机是外国情报部门的目标之一。不过在飞往中国之前，安全人员格外加强了安保措施。"德国《柏林报》（Berliner Zeitung）一篇文章开头这样写道。</p>
+<p>
+因为中国的间谍攻击愈发"凶猛"，德国联邦信息安全办公室（BSI）发出警告，一旦默克尔的手机连接上中国网络，她的电话极有可能失去安全保障，受到监听："不能排除通讯设备持续、长期受到监听的可能。"</p>
+<p>
+文章写道，中国被怀疑长期对西方政府和企业进行大规模的间谍活动："据悉，去年，北京派出的黑客盗取了超过2500万美国官员、商人以及军人的信息。在华盛顿眼中，中国早已被列入'网络空间中最有威胁的一员'"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19323608/17180338" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17180338_404,00.jpg" alt="Angela Merkel am Stand der Secusmart GmbH Cebit 2013" title="安全专家建议默克尔在访华期间少用手机"></a>
+<p>安全专家建议默克尔在访华期间少用手机</p>
+</div>
+<p>作者写道，"手机总理"默克尔的手机使用率频繁，也爱发短信："她使用一个加密移动电话进行通话。德国联邦信息安全办公室在一份文件中警告，一些国家，包括中国、俄罗斯尤其存在安全风险。手机或会在不知情的情况下被监听，短信内容也可能遭到窃取。因此，德国联邦信息安全办公室建议，给手机信息加密，关掉蓝牙，不要让电话离开自己的视线。"</p>
+<p>
+题目为"安全部门给默克尔中国行下手机禁用令"（Sicherheitsbehörden verhängen Handy-Verbot für Merkel in China）的文章写道，默克尔在访华期间将与中国国务院总理李克强共同主持第四轮中德政府磋商。随行的包括诸多政界人士和商界代表。文章援引BSI指出，默克尔代表团成员的手机、平板或是手提电脑一旦连接上中国的网络，这些电器'几乎会完全受到控制'。"</p>
+<p>
+安全专家提出建议，访问中国的全程，默克尔应该尽可能避免使用黑莓手机接拨电话，因为中国可能会令手机的加密功能瘫痪。另外，所有的代表团成员在与中方举行会议时不必带手机，而应把电话放到屏蔽箱，交给安全人员保管。</p>
+<p>
+<strong>对库卡收购案的担心</strong></p>
+<p>
+《法兰克福汇报》一篇报道指出，德国总理府与社民党主席加布里尔(Sigmar Gabriel)少见的态度统一："他们都不愿中国企业美的收购德国工业机器人制造商、行业领军者库卡。"</p>
+<p>
+有圈内人士表示，来自柏林的信息十分明确：阻止（中方拿到）50%的股份。美的虽然表示只想拿到库卡30%的股份，但是德国政界不相信美的会满足于此。据悉，西门子总裁凯瑟尔（Joe Kaeser）也被卷入了库卡收购事件，他与默克尔进行了沟通，作者写道："凯瑟尔现在是左右为难。一方面，来自总理府的暗示难以拒绝，因为人们知道，收获的这份感激总有一天会拿到回报。但是另外一方面，据信，西门子内部认为库卡不仅价格过于昂贵，而且这笔收购也与西门子的战略不符。"</p>
+<p>
+作者Carsten Knop 和 Rüdiger Köhn指出，目前美的还没有正式公布收购计划，不过有知情人士透露，这家中国企业将在这两个星期迈出这步："美的集团提出以每股115欧元的报价购买库卡股份，目前库卡每股108欧元。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19323608/19295965" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19295965_404,00.jpg" alt="Deutschland KUKA Robotics LBR iiwa schenkt Bier bei der Hannover Messe"></a>
+
+</div>
+<p>文章指出，美的表示有意收购库卡后，德国和欧洲的政坛人物表示，希望看到其他来自德国或者欧洲投资要约，他们担心，欧洲重要的未来技术会流向亚洲。反对中企收购的一方希望，ABB集团能以"白马王子"的形象出现，从中国的手中"救出"库卡。然而，如果这机器人生产商巨头加入竞购行列，最终拿到库卡，又有垄断之嫌。</p>
+<p>
+题目为"总理访问中国 库卡难题随行"（Kanzlerin reist mit Kuka-Sorgen nach China）的文章指出："周末陪同默克尔前往中国的包括大众总裁穆勒（Matthias Müller）。据悉，德国政坛现在或把希望放在他的身上，因为戴姆勒现任董事会主席蔡澈（Dieter Zetsche）在库卡事件表示了拒绝的态度。中国是大众最重要的市场，双方有着常年的伙伴关系。可能德国政坛现在希望，能从大众着手找到一个能够不伤及相关各方脸面的理想的解决方案。"</p>
+<p>
+<br></p>
+<p>
+摘编自其他媒体的内容，不代表德国之声的观点或立场</p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J4vG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">利比亚政府军收复苏尔特 攻破IS重要据点</a>
 </h2>
 <p>
@@ -1176,47 +1226,6 @@ rechts
 据联邦大陪审团2014年8月21日起诉书中的内容显示，满文霞居住在圣迭戈，有合法的永久居民身份，在当地经营一家微电子公司。据她交代，她的合作对象是一名叫张新胜的中国居民，而此人是为中国军方效力的"技术间谍"，专门从事武器、弹药以及其他军需物品的采供工作。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J44D?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马正式表态支持希拉里</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国总统奥巴马在希拉里·克林顿（ Hillary Clinton）竞选网站公布的一个视频中表示，"我决定和她站在一起。" "我已迫不及待的想和希拉里同台，为其助选。"奥巴马以此表明了他对这位前国务卿的支持。他说："我不相信还有什么人能够如此有资格担任这个职务。"</p>
-<p>
-在这段视频公布之前，奥巴马总统在白宫与克林顿的党内最大竞争对手桑德斯进行了会晤。虽然克林顿近日彻底赢得民主党总统候选人提名，但是桑德斯在同奥巴马会晤时也宣布，他将继续竞选并参加下周二在华盛顿举行的最后一场初选。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320205/19319662" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19319662_404,00.jpg" alt="USA, Barack Obama trifft Bernie Sanders" title="奥巴马与参议员桑德斯"></a>
-<p>奥巴马与参议员桑德斯</p>
-</div> 
-<p>
-<b>正式表态支持希拉里</b></p>
-<p>
-在白宫同桑德斯会谈了一小时之后，奥巴马总统正式表态支持希拉里·克林顿竞选总统。桑德斯也表示他将在"不久的将来"也与克林顿会晤，共同讨论如何进行合作，以打败共和党总统候选人特朗普（Donald Trump）。</p>
-<p>
-希拉里·克林顿赢得党内总统候选人提名之后，人们纷纷猜测，奥巴马何时将正式表态支持克林顿。在美国的一个脱口秀节目上，奥巴马对参议员桑德斯表示了尊重。他说："他精力充沛，不断提出新的想法。他带动了党的前进步伐并提出挑战。我相信，希拉里也因此成为更优秀的候选人。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320205/19317603" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19317603_404,00.jpg" alt="USA Barack Obama und Jimmy Fallon" title="奥巴马参加脱口秀节目"></a>
-<p>奥巴马参加脱口秀节目</p>
-</div>
-<p>希拉里·克林顿的竞选团队公布消息说，按照计划，奥巴马和克林顿下周将在威斯康星州首次共同参加选战。</p>
-
-
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-
 
 </p>
 <p>
