@@ -1193,7 +1193,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J4F1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“这将是一次艰难的旅程”</a>
 </h2>
