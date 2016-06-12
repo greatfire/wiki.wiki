@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5FA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾当局拒绝马英九访港申请</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）台湾总统府6月12日宣布，一个由各政府部门高级官员组成的专案小组在审核后决定不批准前总统马英九的访港申请。蔡英文总统府发言人黄重谚向记者表示，马英九的申请非常"敏感"，"无前例可循"，"对国家安全非常重要"。</p>
+<p>
+他说，前总统马英九经管或接触之国家机密甚巨，卸任不足一月，相关机密仍具高度保密，而"香港对国家安全之维护系属高度敏感地区，卸任总统于出境管制期间造访香港的风险难以管控"，国安局与香港政府相关合作并无前例可循。他还补充说，马英九必须尊重2003年引入的"国家机密保护法"。</p>
+<p>
+<b>马办抗议</b></p>
+<p>
+马英九办公室对总统府的这一决定表示强烈谴责，称此次计划出访的目的是完全透明的，有关可能泄密的暗示是对离任总统的不尊重，也损害了台湾自由和民主的国际形象。</p>
+<p>
+马英九出生于香港。他曾于1997年、1999年和2001年三次访港。一些港台媒体先前猜测，马英九此行绝不是再访出生地那么简单，而是为继续致力于两岸沟通、未来赴大陆访问"试水温"。而马英九在卸任不到一个月便获访港邀请，能够拍板同意的绝非香港，而是北京。台湾方面有消息称，蔡英文已核定马英九将有3年出境管制期，马英九当年也循例核定陈水扁有3年管制期。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5As?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘:屈原成了统战工具吗？</a>
 </h2>
 <p>
@@ -1081,116 +1100,6 @@ rechts
 奥朗德强调，现在整个欧洲都在关注法国。不过，奥朗德也表示，将向世界展现一个与全球第一大旅游国相符的形象。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4eU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其公民获欧盟免签待遇？暂缓！</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本周五，欧盟各国内政部长在卢森堡召开会议。本次会议虽然没有达成任何决定，但是从会上的讨论来看，土耳其、格鲁吉亚、乌克兰、科索沃公民短期内将不会获得免签进入欧盟的待遇。</p>
-<p>
-针对土耳其公民的签证政策尤为敏感。此前，欧盟作出免签承诺，换取了土耳其在难民问题上的合作。但是现在，各国内政部长认为，土耳其迄今没能满足获得免签待遇的前提条件。一名欧盟外交官透露，"签证政策放宽从来就不是单独的措施，而总是会考虑各种政治关系。"目前，由于土耳其国内的政治趋势、对库尔德背景国会议员的打压、对土耳其裔德国联邦议员的辱骂，向土耳其提供免签待遇的时机还并不成熟。</p>
-<p>
-撇开政治因素不谈，土耳其在相关的法律条文上也没有满足获得免签待遇的条件。欧盟委员会一再呼吁土耳其应当放松反恐法案。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322454/17549586" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17549586_404,00.jpg" alt="Symbolbild Visum und Visa Warndatei" title="按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入申根区的待遇。"></a>
-<p>按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入申根区的待遇。</p>
-</div> <p>
-<b>重重顾虑</b></p>
-<p>
-参加此次欧盟会议的德国官员是内政部国务秘书哈贝尔(Emily Haber)。她认为，在免签待遇问题上的争议不会危及欧盟与土耳其的难民问题合作协议。哈贝尔说："我们没有理由认为会有人不遵守协议。"</p>
-<p>
-奥地利内政部长索珀特卡(Wolfgang Sobotka)也对德国之声确认，土耳其将不会如原先计划的那样获得欧盟免签待遇。他说："如果在这种情况下开放免签，就会有许多库尔德裔的土耳其公民涌入欧盟寻求避难。他们的安全在土耳其已经无法获得保障。这将会进一步加剧眼下的局势。所以必须要在台面上先解决这些问题。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322454/19303617" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19303617_401,00.jpg" alt="Rückführung der Flüchtlinge in die Türkei" title="土耳其已经开始按照难民合作协议接收自欧盟遣返的非法入境难民"></a>
-<p>土耳其已经开始按照难民合作协议接收自欧盟遣返的非法入境难民</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%8F%91%E5%87%BA%E5%A8%81%E8%83%81%E5%90%8E-%E6%AC%A7%E7%9B%9F%E5%8F%8D%E5%BA%94%E5%86%B7%E6%B7%A1/a-19285370" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安发出威胁后 欧盟反应冷淡</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其总统发出相关威胁后，欧盟反应冷淡。双边关系会因此进一步激化吗？ (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E6%B2%A1%E6%9C%89%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87-%E5%85%8D%E8%B0%88%E9%9A%BE%E6%B0%91%E9%97%AE%E9%A2%98/a-19280855" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安：没有免签待遇 免谈难民问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> 默克尔总理此前会晤土耳其总统埃尔多安时曾表示，七月一日起给予土耳其公民欧盟免签待遇恐难兑现。埃尔多安现在对此作出了回应。 (24.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E7%A7%B0%E5%9C%9F%E8%80%B3%E5%85%B6%E6%9A%82%E6%97%A0%E6%9C%9B%E8%8E%B7%E5%BE%97%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87/a-19278750" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔称土耳其暂无望获得免签待遇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在反恐法改革方面，土耳其总统埃尔多安拒绝妥协。德国总理默克尔在伊斯坦布尔明确表示，在此背景之下7月1日对土耳其公民提供免签证待遇的计划不能如期兑现。不过双方仍有意愿继续在难民问题上合作以及继续保持对话。 (23.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AA%92%E4%BD%93%E5%9C%9F%E8%80%B3%E5%85%B6%E9%98%BB%E6%AD%A2%E9%AB%98%E5%AD%A6%E5%8E%86%E9%9A%BE%E6%B0%91%E8%BF%9B%E5%85%A5%E6%AC%A7%E7%9B%9F/a-19275004" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">媒体：土耳其阻止高学历难民进入欧盟</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《明镜》报道指出，土耳且不允许具备高学历的叙利亚难民进入欧盟。显然，这是欧盟与土耳其就解决难民危机达成协议之后的结果之一。 (21.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E8%B7%A8%E5%87%BA%E5%89%A5%E5%A4%BA%E8%AE%AE%E5%91%98%E8%B1%81%E5%85%8D%E6%9D%83%E7%AC%AC%E4%B8%80%E6%AD%A5/a-19271215" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其跨出剥夺议员豁免权“第一步”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其大国民议会本周五以三分之二多数通过一项可能剥夺议员豁免权的议案第一条。剥夺议员豁免权被视为矛头指向埃尔多安的主要竞争对手、亲库尔德的人民民主党。 (20.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%8D%E5%A6%A5%E5%8D%8F-%E6%AC%A7%E6%B4%B2%E8%AE%AE%E4%BC%9A%E4%B8%8D%E8%AE%A9%E6%AD%A5/a-19251661" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其不妥协 欧洲议会不让步</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟对土耳其提出的免签条件只要有一条没满足，欧洲议会议长就不准备讨论对土耳其免签。来自安卡拉政府的新“敲诈”引发了愤怒的批评。 (12.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%96%8A%E8%AF%9D%E6%AC%A7%E7%9B%9F-%E5%90%84%E8%B5%B0%E5%90%84%E7%9A%84%E8%B7%AF/a-19240845" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其喊话欧盟 “各走各的路”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五，土耳其总统对欧盟作出强硬表态，明确反对将反恐法修订作为免签证待遇的前提。欧盟方面担心，双方就难民危机达成的协议会受到威胁。与此同时，土耳其两名记者被法庭判定犯有泄密罪。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>最终有权决定是否授予土耳其免签待遇的，是欧洲议会。不过，由于土耳其总统埃尔多安的强权政治，欧洲议会目前对此普遍持负面看法。此外，欧盟此前提出的免签待遇中还存在一个"紧急中止机制"：如果来自免签国家的避难申请者数量突然大幅增长，欧盟将可以重新要求该国公民先申请签证再入境。德国内政部国务秘书哈贝尔解释说："如果出现了大规模的滥用免签的情形，我们必须有能力进行纠偏。因此我们需要一个紧急中止机制。这并非针对某一个国家或某一个人，而只是确保我们拥有纠偏的能力。"</p>
-<p>
-<b>土耳其手握重量级筹码</b></p>
-<p>
-在7月初欧洲议会进入夏休期之前，已经不大可能表决通过这一紧急中止机制了。在此之后，最早也要等到夏休期结束之后的9月才能进行表决。欧盟外交官现在普遍认为，土耳其公民最早也要到今年10月才有望获得欧盟免签待遇。</p>
-<p>
-土耳其方面又会对此作出怎样的反应呢？安卡拉已经多次警告欧盟应恪守承诺。土耳其外长恰武什奥卢(Mevlüt Cavusoglu)本周二(6月7日)威胁称，如果免签承诺不兑现，就中止难民合作协议。</p>
-<p>
-面对这一威胁，欧盟各国内政部长现在又回到了此前的官方立场，强调只有在满足了相关前提条件的情况下才能授予土耳其免签待遇。内政部长同时指出，这些条件现在还没有满足。德国国务秘书哈贝尔说："下一步应该怎么走，我们还要看看。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
