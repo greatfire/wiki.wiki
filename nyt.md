@@ -32,7 +32,13 @@
 </h2>
 <p>金门曾是国共两党最后的战场。如今，在国民党式微的台湾，它是蔡英文用于维持和大陆良好关系的重要枢纽。在整体对大陆认同大幅减弱的台湾本岛，毗邻厦门的金门未来如何？                Pichi Chuang/Reuters                台湾金门的蒋介石壁画，旁边是台湾旗帜。                在台湾，它是福建金门；在大陆，它是台湾金门。在地理位置上虽然和厦门唇齿相依，金门群岛实则和隔着一条台湾海峡的台湾本岛同属中华民国。在国共战争国民党战败后，直至70年代，金门一直是国共两党最后的战场。而在金门停火近40年后，80年代末在台湾本岛成立的民进党今年再一次取得...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160612/a-steel-mill-lives-again-in-a-setback-for-china/" target="nyt-mirror">北京调整经济的举措遭到地方抵制</a>
+</h2>
+<p>中国地方省市的官员和企业正在抵制北京关闭低效能工厂的行动。钢铁行业内面临产能过剩和债务危机，为经济增长拖后腿。但哪怕是关掉最有问题的工厂，也困难重重。                Nicola Longobardi for The New York Times                松汀钢铁厂的大烟囱在周边环境中颇为显眼。                                    Nicola Longobardi for The New York Times                    一辆货运列车从松汀钢铁厂驶离。                      ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160612/the-chinese-hackers-in-the-back-office/" target="nyt-mirror">卷入中美黑客大战的普通美国人家</a>
 </h2>
@@ -122,7 +128,7 @@
 </h2>
 <p>去世前的15年间，赵紫阳一直被软禁在家，离他曾经的办公室并不遥远。对那些认为政府应该重新评估天安门血腥镇压的人来说，受到长期监禁的赵紫阳一直是一个有力的符号。                Xinhua, via Agence France-Presse — Getty Images                1989年5月19日，时任中共总书记赵紫阳在天安门广场向抗议学生讲话。赵紫阳的助手温家宝（右二）后来成为中国的总理。                北京，周一，1月17日――前中国共产党总书记赵紫阳因在1989年要求民主的天安门抗议事件中支持学生而被剥夺权力。家人说他于周一在北京某医...</p>
 <p>
-	<small> ============== 4天前</small>
+	<small> ============== 5天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc08oralhistory-dongjiqin/" target="nyt-mirror">文革口述史：王光美凭什么站着挨批斗?</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-philosophy-harvard-puett/" target="nyt-mirror">哈佛最受欢迎的中国哲学课</a>
 </h2>
 <p>普鸣一直在哈佛大学教授中国哲学概论，探讨中国经典著作如何与当下产生关联。采访中，他指出儒学又一次被当作让人们各守本分的学说来解读——只不过现在这被看成一件好事。                Jason Lee/Reuters                在位于北京的孔庙里，游客和学生站在古代哲学家孔子的雕塑前。他的学说还在持续影响着中国社会。                                    Margaret Lampert                    普鸣                                                    ...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-democratic-nomination/" target="nyt-mirror">在丑闻与挫折中，希拉里重新定义美国政治</a>
-</h2>
-<p>相比于特朗普不加控制的冲动和桑德斯毫不掩饰的理想主义，希拉里谨慎坚毅。她曾说，不像丈夫或奥巴马那样，不是“天生的从政者”。她周二的提名胜利重塑了美国政坛。                Monica Almeida/The New York Times                周一，希拉里·克林顿在洛杉矶的“她和我们在一起”音乐会上现身。在这之前，据称希拉里获得的代表数已经超出了成为民主党提名人所需的数量。                如果说有一个时刻，希拉里·克林顿(Hillary Clinton)身上呈现出了让她即将获得2016年民主党总统候选人提名的特质，那它并不是去年6月她在纽...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
