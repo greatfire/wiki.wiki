@@ -17,6 +17,23 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5IW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浦东机场爆燃事件造成4人受伤</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）上海市公安局在微博中发表通报称，6月12日14时26分左右，一男子将用啤酒瓶自制的爆炸物丢至浦东机场T2航站楼国际出发的一个值机柜台前。啤酒瓶发生爆燃，造成4名旅游被爆燃的玻璃碎片轻微划伤，其中一名为菲律宾籍。扔爆炸物的男子之后用匕首割划颈部，伤势严重，被送往医院抢救。新华网先前报道称，共有三人受伤。</p>
+<p>
+2013年，首都机场曾发生类似事件。2013年7月20日，一名坐在轮椅上的男子在首都机场T3航站楼的港澳台到达大厅外引爆自制的炸弹。爆炸造成嫌疑人左臂断裂，但未造成其他人员伤亡。经警方调查，引爆炸弹男子名为冀中星，因上访多年未果，在机场发放传单被阻拦，遂引爆炸弹。2013年10月法院以爆炸罪判处被告人冀中星有期徒刑六年。</p>
+<p>
+去年，一名无业男子在山东菏泽单县一个公园引爆炸弹，处他本人身亡外，还造成另一人丧生以及24人受伤。</p>
+<p>
+本周日值端午节假期结束后的第一天。全球第六个迪斯尼乐园上海迪斯尼乐园将在数天后开业。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J59A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔呼吁中国加强法治</a>
 </h2>
 <p>
@@ -404,7 +421,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Mq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刚柔并进：欧盟的难民新政</a>
 </h2>
@@ -451,7 +468,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J52q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">简单、庄重的纪念</a>
 </h2>
@@ -936,34 +953,6 @@ rechts
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2W5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">智库报告：世界越来越不安宁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）恐怖主义和政局不稳导致全球范围内和平地区越来越少。这是国际智库-经济与和平研究所（Institute for Economics and Peace）公布的一份最新全球和平指数显示的结果。该研究所根据总共23项指标对163个国家的局势作了评估。指标中包括战争、恐怖主义、警察暴力和社会安全。</p>
-<p>
-<b>暴力明显增加</b></p>
-<p>
-根据这一研究报告，去年，尤其在中东、北非地区国家，情况进一步恶化。作者们指出，特别是在也门、利比亚和巴林，暴力冲突愈演愈烈。其中，叙利亚继续是全球最不和平的国家，苏丹紧跟其后，伊拉克名列第三。报告指出，在世界其余部分，例如，土耳其、巴西和乌克兰，局面也在恶化。根据该研究报告所提供的全球和平指数，2014年，全球死于暴力冲突的人数超过10万，而2008年是2万人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19314245/19313523" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19313523_404,00.png" alt="Infografik Global Peace Index 2016 Deutsch1161" title="2016全球和平指数示意图"></a>
-<p>2016全球和平指数示意图</p>
-</div> <p>
-<b>欧洲仍是最和平地区</b></p>
-<p>
-巴拿马、泰国和斯里兰卡等国情况好转。不过，全球范围，只有不足四分之一的受调查国家去年没有发生恐袭事件。欧洲继续是世界上最和平地区，但也糟于前一年。</p>
-<p>
-经济与和平研究所每年公布全球和平指数年度报告。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
