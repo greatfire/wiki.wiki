@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/jinmen-taiwan/" target="nyt-mirror">民进党执掌台湾，两岸之间的金门何去何从？</a>
+</h2>
+<p>金门曾是国共两党最后的战场。如今，在国民党式微的台湾，它是蔡英文用于维持和大陆良好关系的重要枢纽。在整体对大陆认同大幅减弱的台湾本岛，毗邻厦门的金门未来如何？                Pichi Chuang/Reuters                台湾金门的蒋介石壁画，旁边是台湾旗帜。                在台湾，它是福建金门；在大陆，它是台湾金门。在地理位置上虽然和厦门唇齿相依，金门群岛实则和隔着一条台湾海峡的台湾本岛同属中华民国。在国共战争国民党战败后，直至70年代，金门一直是国共两党最后的战场。而在金门停火近40年后，80年代末在台湾本岛成立的民进党今年再一次取得...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160612/the-chinese-hackers-in-the-back-office/" target="nyt-mirror">卷入中美黑客大战的普通美国人家</a>
 </h2>
 <p>在过去的46年里，凯特家在威斯康星的一座小城经营着一个焊接厂。他们没想到办公室那台旧电脑，居然被中国黑客所控制。硅谷的一家初创企业，也找上门来。                Lauren Justice for The New York Times                凯特机械和焊接允许网络安全公司“一区”监测这台老旧蒙尘的服务器，以警告那些潜在的攻击受害者。这台服务器已被中国黑客侵入。                                    Lauren Justice for The New York Times                    威斯康辛州小...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/lancome-hong-kong-denise-ho/" target="nyt-mirror">兰蔻取消何韵诗演出，被指“屈服于金钱”</a>
 </h2>
 <p>何韵诗曾积极参与“占中”，并与达赖合影，被大陆官媒称为“港毒藏毒”艺人。中国是兰蔻母公司的第二大市场，这一举动被指自我审查；香港民主政党称其“屈服于金钱”。                TPG/Getty Images                法国化妆品公司兰蔻取消了歌手何韵诗的演唱会，被指屈服于中国。何韵诗曾支持亲民主的占领运动。                                    Lucas Schifres/Getty Images                    2014年香港占领运动期间，何韵诗被带走。                    香港——在...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-exam-gaokao-university-cheating/" target="nyt-mirror">中国严厉打击高考作弊，最高可判刑七年</a>
-</h2>
-<p>逾900万学生周二进入中国高考考场，官方决定严厉打击作弊。官员称作弊构成犯罪，最高判处7年有期徒刑。反对者认为，量刑太过严苛可能反倒降低举报作弊行为的意愿。                Greg Baker/Agence France-Presse — Getty Images                本周二，一名学生在北京的高考考场。今年中国有900万学生参加高考。                                    Agence France-Presse — Getty Images                    今年5月的一个晚上，中国连云港的高三学生...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
