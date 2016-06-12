@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多夜总会发生枪击，约20人死亡</a>
+</h2>
+<p>警方称枪击致大约20人死亡，至少42人受伤，持枪者在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。持枪者携带突击步枪和手枪，朝奥兰多市中心一家夜总会内开火。                Phelan M. Ebenhack/Associated Press                佛罗里达州奥兰多，警方人员引导民众远离夜总会。周日凌晨，一名持枪者在这里开火。                据当地警方称，大约20人在枪击中丧生，至少42人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜总会内开枪。警方称已将袭击定为“恐怖事件”。持枪者来自奥兰多以外的地区，行动有...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160612/a-steel-mill-lives-again-in-a-setback-for-china/" target="nyt-mirror">北京调整经济的举措遭到地方抵制</a>
 </h2>
 <p>中国地方省市的官员和企业正在抵制北京关闭低效能工厂的行动。钢铁行业内面临产能过剩和债务危机，为经济增长拖后腿。但哪怕是关掉最有问题的工厂，也困难重重。                Nicola Longobardi for The New York Times                松汀钢铁厂的大烟囱在周边环境中颇为显眼。                                    Nicola Longobardi for The New York Times                    一辆货运列车从松汀钢铁厂驶离。                      ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/us-south-china-sea-talks/" target="nyt-mirror">中美战略对话针锋相对，南海问题仍是争论焦点</a>
 </h2>
 <p>美国国务卿约翰·克里与中国国务委员杨洁篪于周二表示，中美对话并未有效解决在南海争议领域的分歧。杨洁篪称中国将坚决反对国际法庭对南海进行的裁决。                Damir Sagolj/Reuters                周三，美国国务卿约翰·克里与中国国务委员杨洁篪在中美战略与经济对话闭幕式上。                北京——美国国务卿约翰·克里与他的中国同行周二对南中国海问题表达了截然不同的立场，表明中美两国之间的年度会谈未能在导致两国关系最不稳定的一个问题上弥合差异。一位美国高级官员还在北京透露，奥巴马总统在三月份的一次会议上曾就海上摩擦问题、以及华盛顿对...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-philosophy-harvard-puett/" target="nyt-mirror">哈佛最受欢迎的中国哲学课</a>
-</h2>
-<p>普鸣一直在哈佛大学教授中国哲学概论，探讨中国经典著作如何与当下产生关联。采访中，他指出儒学又一次被当作让人们各守本分的学说来解读——只不过现在这被看成一件好事。                Jason Lee/Reuters                在位于北京的孔庙里，游客和学生站在古代哲学家孔子的雕塑前。他的学说还在持续影响着中国社会。                                    Margaret Lampert                    普鸣                                                    ...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
