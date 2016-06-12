@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-taiwan-kinmen-lieyu/" target="nyt-mirror">烈屿乡，处���海峡两岸复杂互动的十字路口</a>
+</h2>
+<p>冷战时期，金门是美国家喻户晓的名字。虽然许多台湾民众对于台湾是中国组成部分的说法越来越不自在，这些位于两岸间的小岛，似乎有着更为现实的政治考量。                Billy H.C. Kwok for The New York Times                一尊蒋介石的雕像依然巡视着这座岛。在国共内战中输给毛泽东领导的共产党之后，蒋介石于1949年带着国军残部逃到了台湾。                                    Billy H.C. Kwok for The New York Times                    在台湾烈屿的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-bernie-sanders-primary/" target="nyt-mirror">希拉里宣布获得民主党总统候选人提名</a>
 </h2>
 <p>希拉里周二在新泽西州初选中获胜，随后发表讲话，宣布自己获得民主党总统候选人提名。她对桑德斯表示了赞扬，呼吁他的支持者加入到对抗特朗普的阵营中。                    Doug Mills/The New York Times                                        周二，希拉里·克林顿(Hillary Clinton)在新泽西州初选中压倒性地获胜，宣布赢得民主党总统候选人提名。她随即呼吁佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)的支持者和自己团结起来，共同对付唐纳德·特朗普(Donald Trump)。然而，与克林顿机器——...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/zhaoziyang-chinese-purged-tiananmen-protesters-dies-85/" target="nyt-mirror">时报档案：2005年赵紫阳讣告</a>
 </h2>
 <p>去世前的15年间，赵紫阳一直被软禁在家，离他曾经的办公室并不遥远。对那些认为政府应该重新评估天安门血腥镇压的人来说，受到长期监禁的赵紫阳一直是一个有力的符号。                Xinhua, via Agence France-Presse — Getty Images                1989年5月19日，时任中共总书记赵紫阳在天安门广场向抗议学生讲话。赵紫阳的助手温家宝（右二）后来成为中国的总理。                北京，周一，1月17日――前中国共产党总书记赵紫阳因在1989年要求民主的天安门抗议事件中支持学生而被剥夺权力。家人说他于周一在北京某医...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160607/cc08oralhistory-dongjiqin/" target="nyt-mirror">文革口述史：王光美凭什么站着挨批斗?</a>
-</h2>
-<p>从王光美的批斗会上质疑她为什么不需要跪着接受批斗，到作为知青下放黑龙江，最后“困退”回到北京，本文的主角逐渐对毛以及毛时代对人民思想的控制有了清醒的认识。                Jean Vincent/Agence France-Presse — Getty Images                1966年6月，北京。挥舞着《毛主席语录》的红卫兵在游行。                受访人简介：董继勤，男，北京市西城区人，1952年出身于工人家庭。文革期间就读于北京市某小学。1969年8月，初中毕业后，下放到黑龙江生产建设兵团三十三团农场（文革前叫854农场）劳动，1975年...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
