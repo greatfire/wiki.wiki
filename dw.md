@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5Ar?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄英球迷暴力冲突后 欧足联展开调查</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲杯的比赛正在如火如荼地进行，整个法国笼罩在恐怖主义威胁的阴影之下，然而对于马赛的警察来说，首先遇到的麻烦事儿却是来自英格兰和俄罗斯的球迷：在周六晚两支国家队的小组赛结束（双方1:1平局）之后，韦洛德罗姆球场（Stade Vélodrome）发生了骚乱事件。在俄罗斯队在比赛临近结束时进球扳平比分之后，俄罗斯球迷试图冲击英国球迷区域，现场闪光焰火到处飞，旗帜被围栏割裂。</p>
+<p>
+英格兰球迷纷纷向边缘地带逃离，沿台阶往上跑，或者是翻越栏杆进入球场内部区域。随后发生了打架斗殴，一些观众不得不逃到内部区域以保证人身安全。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19324461/19324043" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19324043_401,00.jpg" alt="UEFA EURO 2016 England - Russland Ausschreitungen im Stadion" title="英格兰球迷试图躲避俄罗斯球迷的追打"></a>
+<p>英格兰球迷试图躲避俄罗斯球迷的追打</p>
+</div> <p>
+在此之前就已经发生了严重的骚乱事件，其中至少有31人受伤，据法国内政部透露有一名英国球迷伤势严重，生命垂危。据警方称，这名伤者被人用金属棍棒打中头部，血流不止，后来志愿者进行了紧急救助，随后将其送往医院。</p>
+<p>
+除了英格兰和俄罗斯双方的球迷之外，还有一些法国闹事者参与了这一暴力骚乱。已经有6名肇事者被警方逮捕。据马赛警方透露，三名警员在执行任务中受了轻伤。</p>
+<p>
+警方不得不动用催泪弹，以将互相对抗的足球流氓驱散开来。"警方介入了英格兰、俄罗斯和法国球迷之间的骚乱，现场混乱程度相当严重"，马赛警方负责人表示。</p>
+<p>
+<b>"球场拒绝暴力"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19324461/19324337" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19324337_404,00.jpg" alt="Frankreich Marseille Ausschreitungen Tränengas" title="警方多次动用催泪弹"></a>
+<p>警方多次动用催泪弹</p>
+</div>
+<p>在骚乱之后，欧足联（UEFA）纪律委员会展开了相应的调查，并发表声明称："欧足联对马赛发生的事件予以坚决的谴责。足球场拒绝参与这类暴力行动的人。"法国内政部长卡泽纳夫也对骚乱事件表示谴责。</p>
+<p>
+面对周日晚即将开始的德国对乌克兰之间的比赛，为了避免骚乱事件再次发生，德国和法国警方展开合作。"我们已经与法国建立了一个信息共享机制，对于在警方存有案底的、有暴力倾向的德国足球流氓，我们已经向法国方面提交了大约2500人的姓名和个人数据 "，德国内政部长德迈齐埃在接受《周日图片报》（Bild am Sonntag）采访时说。此外还有不少熟悉掌握足球流氓情况的德国警察在边防检查中给法国同事提供帮助。</p>
+<p>
+据体育新闻网站sportschau.de周日报道，欧足联的调查针对的是俄罗斯方面，主要是因为俄罗斯球迷的一些据称是具有种族主义的激烈行动以及违禁燃放焰火的行为。目前欧足联暂时没有对英格兰方面采取调查措施。根据欧洲足联的规定，可以对违规一方采取惩罚措施，最轻的是予以警告，最严厉的惩罚甚至可以将相关球队直接"开除"，禁止其参加后续比赛。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5AI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">6·12“股灾”大事记</a>
 </h2>
 <p>
@@ -196,7 +239,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Mq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刚柔并进：欧盟的难民新政</a>
 </h2>
@@ -243,7 +286,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J52q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">简单、庄重的纪念</a>
 </h2>
@@ -1177,53 +1220,6 @@ rechts
 "纽伦堡的消费者是不是很快就可以在本地直接向中国发送快递、或者直接接收来自中国的快递，目前还不明朗。运营经理塞尔贝特则说：'这里的仓库已经货满为患了。'他希望，能够尽快扩大仓储区域。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4Wo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">生日快乐 普洛斯诺</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）他在沃尔夫冈·彼得森（Wolfgang Petersen）导演的电影《从海底出击》中饰演的"老家伙"一角为大众所熟悉，影片中U96潜艇的艇员们称他们的艇长"老家伙"。故事讲述的是1941年一艘德军潜艇，从大洋的法国海岸出发去执行危险的战斗任务。一部电影、一个男人、一个角色，普洛斯诺在影片中饰演的刚毅却又不失温情的硬汉型象，给观众留下了深刻的印象。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19321978/19306015" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19306015_404,00.jpg" alt="Jürgen Prochnow Evelyn Hamanns Geschichten aus dem Leben"></a>
-
-</div> <p>
-<b>转战好莱坞</b></p>
-<p>
-这部电影当然也使得观众意识到，在1935年到1945年的二战期间也有"正面的德国人"。沃尔夫冈·彼得森以这部电影敲开了好莱坞的大门，同时也成就了普洛斯诺本人，去了美国发展。拍了几部不错的电影，更多的则是一些平淡无奇的作品，在美国普洛斯诺没有取得更大的事业上的成功。</p>
-<p>
-不过，这位柏林人在美国的收入相当丰厚，在大卫·林奇（David Lynch），安东尼·明格拉（Anthony Minghella），约翰·弗兰肯海默（John Frankenheime）和迈克尔·曼（Michael Mann）执导的影片中饰演角色。同时，他还经常回德国参加影视剧的拍摄。很早就成名的普洛斯诺在电影《从海底出击》中取得的巨大成功，并没有给他在好莱坞的发展带来事业上的突破。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19321978/19305908" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19305908_404,00.jpg" alt="Jürgen Prochnow im Film The Man Inside"></a>
-
-</div> <p>
-<b>电影《后果》丑闻</b></p>
-<p>
-普洛斯诺以其带着疤痕的独特面庞出现在很多"新德国电影"中，一度备受追捧。在维尔纳·法斯宾德（Reiner Werner Fassbinde）和沃克·施隆多夫（Volker Schlöndorff ）、莱因哈德·豪夫（Reinhard Hauff）等导演的影片中饰演角色。彼得森的早期电影作品《后果》曾引发了公众对同性恋问题的广泛争论，作为主要演员的普洛斯诺也首当其冲。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19321978/19305907" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19305907_404,00.jpg" alt="Jürgen Prochnow im Film Der Skipper"></a>
-
-</div> <p>
-<b>好莱坞最成功的德国演员之一</b></p>
-<p>
-现在，这位从剧院舞台走出来的年轻演员已经走到了人生的第75个年头。回顾过去，他在演艺事业的道路上攀上过很多高峰，也曾有过低谷。而他也是二战之后，为数不多的能够在好莱坞留下浓重一笔的说德语的演员。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
