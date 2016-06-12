@@ -34,6 +34,18 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/donald-trump-atlantic-city/" target="nyt-mirror">特朗普是如何让赌场赔钱，自己赚钱的？</a>
+</h2>
+<p>参加竞选活动时，特朗普常常吹嘘自己在大西洋城的成功，他会把同样的商业能力带到椭圆形办公室，像经营自己的公司那样经营美国。但各种档案记录给出了相反的说法。                Mark Makela for The New York Times                在十年时间里，当大西洋城的其他赌场欣欣向荣时，特朗普的赌场却表现不佳。                                    Mark Makela/Reuters                    2014年10月，组成Trump这个单词的字母被人从特朗普广场赌场的外立面上拆下来。      ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥���多同志夜店发生枪击，约50人死亡</a>
+</h2>
+<p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Phelan M. Ebenhack/Associated Press                                                                                            据当地警方称，大约50人在枪击中丧生，至少53人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜店内开枪。警方称已将袭击定为“恐怖事件”...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多同志夜店发生枪击，约50人死亡</a>
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Phelan M. Ebenhack/Associated Press                                                                                            据当地警方称，大约50人在枪击中丧生，至少53人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜店内开枪。警方称已将袭击定为“恐怖事件”...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/t00lens-panoramic/" target="nyt-mirror">“红色新闻兵”李振盛：藏在地板下的文革底片</a>
 </h2>
 <p>文革期间，李振盛一面为报纸拍下“正面”宣传照，一面偷偷拍下“负面”的、带质疑色彩的照片。多年后这些被藏在地板下的底片公诸于世，成为关于文革最有力的影像记录。本文最初发表于2012年9月。毛泽东发起的“文化大革命”，令中国经历了十年的动荡岁月，关于这场运动，李振盛的照片或许是最完整、最微妙的一份图片记录。李振盛曾在黑龙江省省会哈尔滨的一份当地报纸工作，担任摄影记者。就是在这里，他开始从事记录“文化大革命”的毕生工作，一面为报纸拍下“正面”的宣传照片，诸如被革命狂热煽动起来的人群；同时他也拍下“负面”的，更微妙，充满质疑色彩的照片。他把这些画面定格在自己的胶片上，把它们藏匿在家中的镶木地板之下，直...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-taiwan-kinmen-lieyu/" target="nyt-mirror">烈屿乡，处在海峡两岸复杂互动的十字路口</a>
-</h2>
-<p>冷战时期，金门曾是美国家喻户晓的名字。虽然许多台湾民众对于台湾是中国组成部分的说法越来越不自在，这些位于两岸间的小岛，似乎有着更为现实的政治考量。                Billy H.C. Kwok for The New York Times                一尊蒋介石的雕像依然巡视着这座岛。在国共内战中输给毛泽东领导的共产党之后，蒋介石于1949年带着国军残部逃到了台湾。                                    Billy H.C. Kwok for The New York Times                    在台湾烈屿...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160607/unless-youre-oprah-be-yourself-is-terrible-advice/" target="nyt-mirror">除非你够有名，不然还是别“做你自己”</a>
-</h2>
-<p>“做自己”是我们在生活、爱情和职场中收到的最典型的建议。而事实上，太真实往往会令你付出代价。其实诚恳地做出改变比追求真实更重要。                Alexis Beauclair                                这将是我人生里最大的一场表演——第一次在TED会议的主舞台上亮相——我已经扔掉了七个版本的草稿。为了寻找一个新的方向，我向同事和朋友征询了意见。“最重要的事，”我问到的第一个人说，“是做你自己。”接下来六个人也给出了同样的建议。我们处在一个讲求真实的年代，“做自己”是我们在生活、爱情和职业中收到的最典型的建议。真实意味着消除你内心坚信的东西和...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
