@@ -170,7 +170,7 @@
 [摘编自其它媒体，不代表德国之声观点]</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5C4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">佛罗里达酒吧枪击事件致严重伤亡</a>
 </h2>
