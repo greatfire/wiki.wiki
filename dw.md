@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J59A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔抵达北京开始访华行程</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国总理默克尔周日抵达北京，准备参加第四轮中德政府磋商会议。据估计，她可能会在这次会谈中提到对于中国工业产能过剩和人权状况的担忧。</p>
+<p>
+默克尔此行有六名部长和五名国务秘书陪同出访，周日晚些时候他们将会分别与中方的高层代表举行会谈。</p>
+<p>
+据悉，默克尔周日下午在中国科学院发表了演讲，被授予名誉博士学位。随后她还要在颐和园和中国总理李克强会面。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19324356/19324363" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19324363_401,00.jpg" alt="China Merkel in Peking erhält Ehrendoktorwürde" title="默克尔获得名誉博士头衔"></a>
+<p>默克尔获得名誉博士头衔</p>
+</div> <p>
+默克尔还表示，她将在此次访华期间与北京当局谈及中国即将在2017年实施的《境外非政府组织管理法》。她希望，所有为德中带来双赢局面的政治基金会以及其它非政府组织不要因为新法案受到负面影响。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E6%AC%B2%E8%B0%88ngo%E6%B3%95%E9%92%A2%E9%93%81%E5%B8%82%E5%9C%BA%E5%8D%B1%E6%9C%BA/a-19323809" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华欲谈NGO法、钢铁市场危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔周六晚间启程前往北京，此行的主要目为参与中德政府磋商。她在行前表示，磋商机制对两国而言有着“重要意义”。默克尔透露，她将在访华期间谈及《境外NGO管理法》以及钢铁产品问题。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%B6%E5%B1%9E%E7%9B%BC%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A9%E9%AB%98%E7%91%9C%E7%A6%BB%E5%A2%83%E5%B0%B1%E5%8C%BB/a-19323296" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家属盼默克尔助高瑜离境就医</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国资深记者高瑜希望能赴德国就医，但中国当局拒绝让正处于保外就医、监外执刑状态的高瑜离境。在德国总理默克尔访华前夕，高瑜家属请求默克尔为其发声。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>德国工业界正在寻求更多的保护以抵御倾销，并且呼吁中国降低过剩的产能。因为严重过剩的工业产能已经给欧洲市场造成了巨大的压力，欧盟方面也就此发表声明以示担忧。</p>
+<p>
+此外，在默克尔启程访华之际，中国资深记者高瑜的胞弟及儿子将希望寄托于默克尔，希望默克尔在访华期间能为高瑜发声。高瑜的胞弟高卫对德新社表示："我们希望这些问题能尽快获得解决。"</p>
+<p>
+高瑜被诊断患有心脏病。家属表示，她在中国无法获得养老金及其它福利，无法取得长期的医疗照顾。尽管高瑜已经获得到德国就医的签证并持有护照，中国政府仍拒绝允许高瑜出境。德国政府高层多次出面协调但皆未取得成果。</p>
+<p>
+周六，人权组织大赦国际表示，默克尔应该敦促北京立即停止对人权律师和活动人士的打压，并且释放一些自从去年夏天就被监禁的维权人士。</p>
+<p>
+该组织中国问题研究院倪伟平（William Nee）表示："我们也呼吁中国当局停止对一些个人和组织的迫害罪行，包括藏族、维吾尔、蒙古族和其他少数民族群体，他们只不过是在行使自己的言论、宗教和信仰自由而已。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J1Qp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">传媒、自由、价值-德国之声2016全球媒体论坛即将开幕</a>
 </h2>
 <p>
@@ -1147,59 +1215,6 @@ rechts
 安永公司雇员们没有这样的顾虑。孙轶指出，该公司的中国客户们中约有一半来自私营经济。现年40岁的孙轶曾参与过多个大的并购项目。她表示，中国人学得很快，也越来越专业化。她透露，德国有很多"目标"。她微笑着说，今年就会有若干个有名的企业被中国人并购。她说，不能透露更多。不过她说，德国政界和经济界应尽快习惯来自远东的资金了。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4JX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一生甘做妻子“伴驾”的菲利普亲王</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）几十年来，菲利普亲王一直生活在其妻子的影子下。尽管如此，他仍然保持着自己独立的个性。菲利普亲王正是因其执拗，坦率的性格受到英国人的爱戴。6月10日，这位英国女王的丈夫庆贺其95岁生日。作为丈夫，他已经陪伴妻子走过了70年。</p>
-<p>
-<b>频频失言 </b></p>
-<p>
-多年来，这位爱丁堡公爵常常因为嘴快，口无遮拦成为媒体报道的头条。他的口误甚至被编辑成书。1986年他对中国进行历史性访问时，称英国大学生如果中国久呆，"就将都变成小眯缝眼了。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19321155/18794165" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18794165_404,00.jpg" alt="Großbritannien, Xi Jinping auf Staatsbesuch" title="女王夫妇陪同来访的中国国家主席习近平"></a>
-<p>女王夫妇陪同来访的中国国家主席习近平</p>
-</div>
-<p>菲利普亲王一次迎接前联邦总理科尔（Helmut Kohl ）时将其称呼为"帝国总理先生"，看到尼日利亚总统身穿阿拉伯长袍时，他惊讶地表示，"您看上去怎么像是马上要上床睡觉。"</p>
-<p>
-菲利普亲王的经常失言和失态成为人们津津乐道谈论的话题。如今，菲利普亲王对自己的失言也感到非常自责。他说："我更希望自己没有犯过这些错误。"</p>
-<p>
-<b>全力协助</b></p>
-<p>
-菲利普从不愿谈自己，更不愿意流露自己的情感。因此他也获得了对孩子冷漠的名声。但是另一方面，当他的4个孩子中3个孩子闹离婚时，菲利普则被视为是维护王室家族和睦的粘合剂。</p>
-<p>
-为了妻子，菲利普不得不放弃了他在皇家海军很有前途的生涯。5年前他在接受一次电视采访时对此只是简短地说了句"有些失望"。而与一位女王结婚，他认为首先要"尽我所能协助她"。</p>
-<p>
-这个角色菲利普亲王扮演得显然无懈可击。女王伊丽莎白二世一再强调，她的丈夫对她来说是多么的重要。1921年6月10日在希腊科孚岛出生的菲利普是希腊和丹麦王子安德里亚斯（Andreas）唯一的儿子。1939年，当时只有13岁的伊丽莎白在随家人访问英国达特茅斯海军学校时，邂逅了年长她5岁的菲利普。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19321155/19318594" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19318594_404,00.jpg" alt="Großbritannien Queen Elizabeth nach der Krönung 1953" title="1953年伊丽莎白二世加冕继承王位"></a>
-<p>1953年伊丽莎白二世加冕继承王位</p>
-</div> <p>
-<b>一见钟情</b></p>
-<p>
-菲利普高大挺拔的身材，金黄色的头发和蓝色的眼睛令伊丽莎白公主对其一见钟情。两人在1947年11月20日举行了婚礼。5年之后，伊丽莎白在父亲乔治六世逝世后登基继承王位，从此菲利普的角色只能是妻子的"另一半"。</p>
-<p>
-尽管如此，菲利普坦诚执拗的个性赢得国民的爱戴。此外，他和女王一样不辞辛苦的参加各种活动、仪式以及担任数以百计的公益组织的名誉主席，也是他深受民众爱戴的原因。 </p>
-<p>
-但是年龄不饶人。2011年，菲利普亲王做了心脏支架手术。尽管年迈体弱，太平洋岛国瓦努阿图的居民仍将他视为神明，相信他有一天能回到他们中间，解救他们免于病痛和死亡。</p>
-<p>
-菲利普认为对他如此的崇敬未免太过，对其生日亦如此。他在5年前生日之际接受记者采访时就曾表示："人总是要老的。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
