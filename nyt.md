@@ -38,7 +38,13 @@
 </h2>
 <p>在过去的46年里，凯特家在威斯康星的一座小城经营着一个焊接厂。他们没想到办公室那台旧电脑，居然被中国黑客所控制。硅谷的一家初创企业，也找上门来。                Lauren Justice for The New York Times                凯特机械和焊接允许网络安全公司“一区”监测这台老旧蒙尘的服务器，以警告那些潜在的攻击受害者。这台服务器已被中国黑客侵入。                                    Lauren Justice for The New York Times                    威斯康辛州小...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160612/japan-china-navy-protest/" target="nyt-mirror">中国首次派军舰进入钓鱼岛海域</a>
+</h2>
+<p>日本当局连夜召见中国驻日大使，指中国的行为单方面升级紧张局势。约在同一时间，两艘俄罗斯船只也进入该海域，日本未进行抗议。中日有关该争议水域的争端已持续多年。                Kyodo, via Reuters                图中无人居住的岛链在日本被称作尖阁诸岛，在中国叫钓鱼岛，图片摄于2012年。日本称，一艘中国护卫舰被发现出现在离该岛链不到24海里的水域内，并在大约两小时后离开。                东京——日本政府称，上周四，中国首次派一艘军舰进入东海一群由日本控制的岛屿附近的争议水域。在发现那艘护卫舰时，它距离那个无人居住的岛链不足24海里，日...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-bernie-sanders-primary/" target="nyt-mirror">希拉里宣布获得民主党总统候选人提名</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160608/cc08defectorqa/" target="nyt-mirror">自由的新生，听脱北女孩讲述她的故事</a>
 </h2>
 <p>李炫秀曾是30万滞留中国的朝鲜脱北者之一。与他们相比，如今定居韩国的她是幸运的。李炫秀在首尔家中接受纽约时报中文网的专访，谈及自由的滋味和关于宗教的复杂情感。                Fred Dufour/Agence France-Presse — Getty Images                李炫秀                “每当有人问我多大了，我就会说，我才7岁。那是我获得自由之后的年龄。”脱北女孩李炫秀选择用这样的方式来表达她对“自由”的看法。17岁的时候，她趁鸭绿江结冰时跨过边境来到中国；28岁的时候，她冒险前往韩国，并从此在这个曾经的“敌对”国家定居；新生活...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/lancome-hong-kong-denise-ho/" target="nyt-mirror">兰蔻取消何韵诗演出，被指“屈服于金钱”</a>
-</h2>
-<p>何韵诗曾积极参与“占中”，并与达赖合影，被大陆官媒称为“港毒藏毒”艺人。中国是兰蔻母公司的第二大市场，这一举动被指自我审查；香港民主政党称其“屈服于金钱”。                TPG/Getty Images                法国化妆品公司兰蔻取消了歌手何韵诗的演唱会，被指屈服于中国。何韵诗曾支持亲民主的占领运动。                                    Lucas Schifres/Getty Images                    2014年香港占领运动期间，何韵诗被带走。                    香港——在...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
