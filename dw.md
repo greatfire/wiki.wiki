@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5C4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">佛罗里达酒吧枪击事件致严重伤亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在佛罗里达同志夜总会枪击事件发生之后，美国联邦调查局FBI 对可能存在的"恐怖袭击"背景进行调查。该机构表示，袭击者有可能具有"伊斯兰主义倾向"。</p>
+<p>
+据警方表示，在奥兰多市中心同性恋夜总会发生的这一枪击事件已经造成大约20人死亡，42人受伤。警方负责人表示，一名男子在这家名为"脉冲"（Pulse）的酒吧劫持了多名人质。周日清晨，在特警执行解救人质行动的过程中，发生了严重的伤亡。</p>
+<p>
+这家俱乐部当时在脸书（Facebook）上发帖道："离开'脉冲'，快跑！"自称也在袭击现场的脸书用户在该社交网络平台上写道，一个男子突然带着机关枪冲进来，开始扫射。"舞池内和吧台附近的人瞬间倒地，我们当中有些人距离后门较近的，就赶紧逃了出来"，一位用户写道。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19324536/19324539" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19324539_401,00.jpg" alt="USA Orlando Schießerei in Nachtclub SWAT " title="警方出动了特警部队"></a>
+<p>警方出动了特警部队</p>
+</div> <p>
+据WESH 电视台新闻记者摩尔（Stewart Moore）通过推特进行的报道，袭击者在酒吧内部通过设置障碍物进行了自我防卫，同时还劫持了多名人质。此前还有消息称此人携带了一枚炸弹，但是目前没有得到证实。</p>
+<p>
+警方表示，在解救人质的行动中，袭击者已经死亡。据法新社报道，目前尚不清楚现场的死者中是否包括参与行动的警员。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5Ar?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄英球迷暴力冲突后 欧足联展开调查</a>
 </h2>
 <p>
@@ -239,7 +266,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J2Mq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刚柔并进：欧盟的难民新政</a>
 </h2>
@@ -286,7 +313,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J52q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">简单、庄重的纪念</a>
 </h2>
@@ -1148,78 +1175,6 @@ rechts
 奥迪表示，中国市场的供货量增加了5.5%。宝马在中国市场的销售量则增长了7.1%。但与此相对照的是，宝马汽车的中国生产合作方华晨宝马的收益大幅下降，与2014年相比，该公司去年的收益下降了31%。《中国经营报》援引招商证券香港分部的一份报告分析称，造成华晨宝马利润急速下滑的原因除了新发动机工厂持续大额投入、铁西工厂产能利用率较低等因素外，还有一个重要因素是市场竞争激烈致销售成本上升、利润大幅下滑。而这一因素是目前所有德国豪华车商在中国市场上都需要面临的挑战。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4Yj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：风险相伴</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) <strong>瑞士《新苏黎世报》</strong>周五以"对中国人的好奇目光缺乏防范"为题，指出尽管德国在催促中国尽快签订一份网络互不侵犯协议，但是相关谈判却鲜有进展。</p>
-<p>
-"西方企业对中国缺乏信任，因此十分看重对经济间谍的防范工作。北京一直在宣传其加大创新力度、缩小科技差距的策略，因此，中资企业越来越对西方企业感兴趣，尤其是对后者所掌握的专有技术。中国化工集团有意收购瑞士农业化工企业先正达(Syngenta)就是一个典型案例。"</p>
-<p>
-"不过，直接盗取知识产权、从而赶超科技差距的行为，依然屡见不鲜。每一起黑客攻击事件被曝光后，中国政府总是予以否认。但就算中国政府没有操纵这些攻击，也难逃干系：它没能对这些黑客进行坚决打击；而当中共的审查人员要限制言论自由、捍卫党在网络空间的话语权时，他们又能够果断地行动。网络攻击行为会造成巨大的经济损失，因此也可称之为'经济战'。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%B0%B1%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%9B%BD%E9%99%85%E8%A7%84%E5%88%99%E5%8F%AC%E5%BC%80%E4%B8%93%E5%AE%B6%E4%BC%9A%E8%AE%AE/a-19251279" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中就网络空间国际规则召开专家会议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>自去年9月美中签署一项反黑客协议以来，周三双方召开网络空间国际规则高级别专家组首次会议。在中国退出过去的美中网络工作小组后，双方再次在网络安全议题上携手合作。 (12.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E6%89%93%E5%87%BB%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA-%E5%91%A8%E4%BA%8C%E4%B8%BE%E8%A1%8C%E9%AB%98%E5%B1%82%E4%BC%9A%E8%B0%88/a-18886319" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中美打击网络犯罪 周二举行高层会谈</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国公安部部长本周赴美，参加网络安全领域的高层会谈。路透社认为，这是两国修复关系的标志。然而中国是否如同其许诺的一样，开始限制、减少其在经济领域的间谍活动？ (01.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E5%9D%A6%E8%AF%9A%E5%85%AC%E5%BC%80%E8%AE%A8%E8%AE%BA%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/a-18711695" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中“坦诚公开”讨论网络安全</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美中高级别官员结束为期四天的网络安全会议。中国国家主席习近平本月晚些时候将访美。 (13.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-"在美国，有人估算认为，有针对性的间谍以及盗取知识行为，每年约给美国企业造成3000亿美元的损失。这一发现对于德国、瑞士的广大中型企业可不是什么好消息。掌握领先科技的德瑞企业在中国有着广阔的销售市场。"</p>
-<p>
-文章接着指出，亟待产业升级的中国经济，迫切需要西方企业在"工业4.0"等领域的帮助。"但是与'工业4.0'相伴的则是风险。数字化的工厂将更容易遭到网络攻击。而德国、瑞士的中小企业却缺乏相应的技术以及资金来进行防范。"</p>
-<p>
-作者认为，北京应当在网络互不侵犯协议谈判问题上向德国释放善意，这也将是向整个西方经济界发出的信号。"奥巴马与习近平去年达成的协议已经在随后的G20峰会上再次得到了确认，这是迈向正确方向的步伐。互联网不应成为法律灰色空间，这是各方的共识。但是，这类网络互不侵犯协议究竟会有什么作用，目前还不得而知。"</p>
-<p>
-"人们常常会把这类协议与国家间互相承诺不在和平时期使用核武器的条约进行比较。但是，有一个问题却往往被忽略：军火库为国家所掌握，至少在和平时期国家之间能够为条约所约束。而网络间谍行为却往往是由个人或者犯罪团伙进行的，他们可不会主动遵守国家间的协议。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19322097/17530478" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17530478_401,00.jpg" alt="Chinas Präsident Xi in NRW Sigmar Gabriel Hannelore Kraft " title="颇受欢迎的德中铁路货运。2014年，习近平前往德国西北部的杜伊斯堡，迎接首列来自重庆的货运列车。"></a>
-<p>颇受欢迎的德中铁路货运。2014年，习近平前往德国西北部的杜伊斯堡，迎接首列来自重庆的货运列车。</p>
-</div> <p>
-<strong>德国《中巴伐利亚报》</strong>关注了纽伦堡与成都之间的货运班列。文章以"开往成都的火车"为题，指出水路需要40天的路程，如今通过铁路只需要15天。</p>
-<p>
-"前往中国成都的列车，其客户都来自汽车行业，而从中国的回程，客户则是一家纺织业公司。目前，这条货运路线颇受欢迎，负责运营的经理塞尔贝特(Vedat Serbet)甚至已经在考虑增开列车，将频次提高到每周2趟。这条常被称作'新丝绸之路'的线路取得的初步成功，要归功于德国南部的众多大型以及中型企业，它们在中国都有着重要的业务。目前，中国已经成为了巴伐利亚企业的第三大出口国。"</p>
-<p>
-文章接着指出，目前中国正通过"一带一路"规划大举投资，希望拓展陆路以及水路的对外贸易。中国政府以及国有企业出资修建'新丝绸之路'沿线的一系列大型基础设施。除了经过东欧国家的线路，另一条途径土耳其、伊朗、中亚前往中国的路线也在商议扩建中。</p>
-<p>
-"纽伦堡的消费者是不是很快就可以在本地直接向中国发送快递、或者直接接收来自中国的快递，目前还不明朗。运营经理塞尔贝特则说：'这里的仓库已经货满为患了。'他希望，能够尽快扩大仓储区域。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的观点或立场</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
