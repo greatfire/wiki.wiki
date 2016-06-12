@@ -78,7 +78,7 @@
 </h2>
 <p>#老谈说事# 本是同根生，相煎何太急！自己人都不放过何况百姓呢？ http://t.cn/R5xuuP1</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3985335136027173" target="freeweibo-mirror">SPAM 【好 文分享】1、鬼谷子七十二术，永久留下，终生研…</a>
 </h2>
