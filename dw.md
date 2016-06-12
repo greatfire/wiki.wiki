@@ -17,6 +17,78 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J59A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔呼吁中国加强法治</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国总理默克尔周日抵达北京，准备参加第四轮中德政府磋商会议。周日下午，她在中国科学院大学发表了演讲，被授予名誉博士学位。</p>
+<p>
+德新社在周日的报道中诙谐地写道：“专机才刚刚落地，默克尔就被戴上了博士帽。”在中科院大学，默克尔获得南京大学授予的名誉博士学位。南大校长陈骏在致词时表示，这一名誉头衔是为了赞誉默克尔在解决地区冲突、抵御气候变化和应对2008年金融危机中所付出的积极努力，她的“决心与智慧为世界和平做出了贡献”。陈骏还称，默克尔实行的是“务实的对华政策”。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19324356/19324363" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19324363_401,00.jpg" alt="China Merkel in Peking erhält Ehrendoktorwürde" title="默克尔获得名誉博士头衔"></a>
+<p>默克尔获得名誉博士头衔</p>
+</div> <p>
+在致感谢辞时，默克尔也没有回避棘手话题，包括之前引起一些争议的美的增持机器人制造商库卡股份的事件。对于中方提出的在工业4.0领域加强合作的愿望，默克尔表示，重要的前提是推进两国计划签署的数字安全协议，其中规定了两国必须互相放弃通过网络从事经济间谍活动。</p>
+<p>
+在中科院大学发表的演讲中，默克尔敦促中国加强实现法治化。她强调，可靠的司法框架条件既是社会稳定的基础，也是中德两国经济合作的必要前提。“法治国际原则的核心就是，不是强者至上，而是法律至上”，默克尔指出，法律不能被当作权力的工具，而应该独立于政治力量之外，对所有人一视同仁。</p>
+<p>
+在谈到欧盟有关中国能否获得市场经济地位的争议时，默克尔建议各方寻求妥协，避免贸易冲突的发生。“没有人愿意见到规模扩大化的贸易战争”，她说，“这也意味着我们必须要对存在的问题进行开诚布公的讨论。”</p>
+<p>
+默克尔还表示，她将在此次访华期间与北京当局谈及中国即将在2017年实施的《境外非政府组织管理法》。她希望，所有为德中带来双赢局面的政治基金会以及其它非政府组织不要因为新法案受到负面影响。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E6%AC%B2%E8%B0%88ngo%E6%B3%95%E9%92%A2%E9%93%81%E5%B8%82%E5%9C%BA%E5%8D%B1%E6%9C%BA/a-19323809" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华欲谈NGO法、钢铁市场危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔周六晚间启程前往北京，此行的主要目为参与中德政府磋商。她在行前表示，磋商机制对两国而言有着“重要意义”。默克尔透露，她将在访华期间谈及《境外NGO管理法》以及钢铁产品问题。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%B6%E5%B1%9E%E7%9B%BC%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A9%E9%AB%98%E7%91%9C%E7%A6%BB%E5%A2%83%E5%B0%B1%E5%8C%BB/a-19323296" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家属盼默克尔助高瑜离境就医</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国资深记者高瑜希望能赴德国就医，但中国当局拒绝让正处于保外就医、监外执刑状态的高瑜离境。在德国总理默克尔访华前夕，高瑜家属请求默克尔为其发声。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>德国工业界正在寻求更多的保护以抵御倾销，并且呼吁中国降低过剩的产能。因为严重过剩的工业产能已经给欧洲市场造成了巨大的压力，欧盟方面也就此发表声明以示担忧。</p>
+<p>
+此外，在默克尔启程访华之际，中国资深记者高瑜的胞弟及儿子将希望寄托于默克尔，希望默克尔在访华期间能为高瑜发声。高瑜的胞弟高卫对德新社表示："我们希望这些问题能尽快获得解决。"</p>
+<p>
+高瑜被诊断患有心脏病。家属表示，她在中国无法获得养老金及其它福利，无法取得长期的医疗照顾。尽管高瑜已经获得到德国就医的签证并持有护照，中国政府仍拒绝允许高瑜出境。德国政府高层多次出面协调但皆未取得成果。</p>
+<p>
+周六，人权组织大赦国际表示，默克尔应该敦促北京立即停止对人权律师和活动人士的打压，并且释放一些自从去年夏天就被监禁的维权人士。</p>
+<p>
+该组织中国问题研究院倪伟平（William Nee）表示："我们也呼吁中国当局停止对一些个人和组织的迫害罪行，包括藏族、维吾尔、蒙古族和其他少数民族群体，他们只不过是在行使自己的言论、宗教和信仰自由而已。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5FA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾当局拒绝马英九访港申请</a>
 </h2>
 <p>
@@ -222,7 +294,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J59A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔抵达北京开始访华行程</a>
 </h2>
@@ -895,214 +967,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J44A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016欧洲杯开幕 奥朗德面临空前大考</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在欧洲杯开幕的前一天，巴黎举行大型露天音乐会庆祝。超过8万球迷与法国著名DJ、音乐制作人大卫·库塔（ David Guetta）共同庆祝了这一令人兴奋的时刻。库塔在巴黎埃菲尔铁塔下的舞台上表示，"这简直令人难以置信，能来到这里，站在这里，与这么多人在一起。"库塔希望法国最终能捧得欧洲杯冠军奖杯。</p>
-<p>
-<b>唱响"</b><b>This One's For You</b><b>"</b><b>...</b></p>
-<p>
-周五晚上在法兰西体育场举行的开幕式上，大卫·库塔携自编自作的2016欧洲杯主题曲《This One's For You》亮相。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320202/19322488" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19322488_401,00.jpg" alt="UEFA EURO 2016" title="罗马尼亚和法国在上半场的15分钟内都争取到了非常好的射门机会。"></a>
-<p>罗马尼亚和法国在上半场的15分钟内都争取到了非常好的射门机会。</p>
-</div> <p>
-鉴于去年法国发生恐袭事件，因此欧洲杯赛事制定了高度严格的安保措施，巴黎各个安检站前已排起了长龙。揭幕战法国将迎战罗马尼亚队，街道上挥动着法国国旗的球迷随处可见，尤其是年轻人。</p>
-<p>
-<b>紧急状态</b></p>
-<p>
-去年巴黎遭受恐袭之后，本次举办欧洲杯仍有受到恐袭可能的话题不绝于耳。法国政界和情报机构发出警告称，全国进入最高警戒状态。约10万名安保人员负责赛事和法国全境的安全，其中包括军人、警察和其他应急人员。</p>
-<p>
-进入体育场前，观众必须通过两个安全区的安检。这是二战以来，法国动用的最大安全措施。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19320202/19320082" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19320082_401,00.jpg" alt="Frankreich Euro 2016 Sicherheit" title="摇滚起来"></a>
-<p>摇滚起来</p>
-</div> <p>
-<b>总统的"呼吁"</b></p>
-<p>
-周四（6月9日），法国总统奥朗德呼吁，立即停止该国的罢工和抗议。奥朗德说，"法国将尽一切努力，确保欧洲杯的顺利进行。"他还呼吁，"所有国民担负起公民责任。"</p>
-<p>
-奥朗德宣布，国家将担负起赛事的接待和运输任务。因此，"法国将采取一切必要的措施"。但奥朗德没有透露解决罢工、停运问题的具体步骤。法国国营铁路公司曾宣布，决定欧洲杯开幕当天继续罢工。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="2016年欧洲杯：从这些地方开球！" data-id="19311362" data-date="20160608" data-datetime="201606080931">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304902_303,00.jpg" alt="Frankreich EM Basilica von Saint Denis UEFA EURO 2016 " title="圣但尼">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>圣但尼</h2>
-<p>欧洲杯揭幕赛在巴黎北部的圣但尼球场举行。图中冠军奖杯背后是圣丹尼大教堂，这座1144年完工的教堂属于最早一批哥特式建筑。包括末代王后玛丽·安托瓦内特等法国王室成员都被从这里被抬往墓地。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304913_303,00.jpg" alt="Frankreich EM Loos en Gohelle UEFA EURO 2016 " title="朗斯">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>朗斯</h2>
-<p>法国北部城市朗斯在过去几年中改头换面。2012年，卢浮宫朗斯分馆对外开放，该艺术馆位于昔日的煤矿之上，让这个曾经的工业都市别具风情。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304956_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Bordeaux Unesco Kulturerbe " title="波尔多">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>波尔多</h2>
-<p>法国南部的波尔多因为美景和红酒而闻名遐迩。三分之二的法国葡萄酒都来自这个地区。市中心证券交易宫前的水镜（Miroir d´eau）美轮美奂。鉴于其古典主义建筑风格，波尔多市被评为联合国教科文组织的世界文化遗产。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305373_303,00.jpg" alt="Marseille Küste Südfrankreich " title="马赛">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>马赛</h2>
-<p>马赛充满活力。这个法国第二大城市位于地中海沿岸，是该国最重要的港口城市。作为一个风起云涌的大都市，马赛也拥有马赛主教座堂这样的壮丽景观。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304942_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Blick auf einen Brunnen am Place Stravinsky Paris " title="巴黎">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>巴黎</h2>
-<p>巴黎有很多让人绕不过的旅游名胜，埃菲尔铁塔、凯旋门、巴黎圣母院……此外，巴黎也是浪漫之都、美食之都、情歌之都和艺术之都。蓬皮杜艺术中心前的这个现代雕塑（图）就让不少访客大吃一惊。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305454_303,00.jpg" alt="Nizza Strand Promenade" title="尼斯">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>尼斯</h2>
-<p>这里碧海蓝天。数百年来，尼斯的海滩一直吸引着旅游者们。很多画家从这个位于法国蓝色海岸的美丽城市汲取了灵感，例如马蒂斯、夏加尔。难怪，尼斯的别名会叫作“美人”（la belle）。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304948_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Großer Platz " title="里尔">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>里尔</h2>
-<p>位于法国东北部的里尔曾经是采矿业中心，如今这个大学城因为其美食与活力而闻名。无论是逛街还是约会，里尔富有情趣的老城都是不错的选择。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304957_303,00.jpg" alt="Frankreich EM UEFA EURO 2016 Toulouse " title="图卢兹">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>图卢兹</h2>
-<p>法国南部的图卢兹因为其红砖建筑也被称为“粉红之城”，欧洲最大的宇航中心也位于这里。图上的是图卢兹的老城中心，这座位于加龙河畔的城市其历史可以追溯至公元前800年。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19304935_303,00.jpg" alt="Frankreich EM Köche Lyon UEFA EURO 2016 " title="里昂">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>里昂</h2>
-<p>位于罗纳河和索恩河交汇处的里昂，因其葡萄酒与“厨神” 保罗·博古斯而闻名。博古斯在里昂拥有米其林三星的餐厅L`Auberge du Pont de Collonges。此外，里昂老城布满小店的街道、悠闲放松的气氛也让它成为了最具法国气质的一座城市。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19305206_303,00.jpg" alt="Frankreich St. Étienne Cité du Design" title="圣艾蒂安">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>2016年欧洲杯：从这些地方开球！</h4>
-<h2>圣艾蒂安</h2>
-<p>法国中部卢瓦尔河流域的工业城市圣艾蒂安是该国著名的足球之城，法甲豪门圣埃蒂安俱乐部就位于该市。此外，这座城市的巧克力也很有名，而联合国教科文组织将该市称为“设计之都”。图上就是这样一座别具一格的展览楼。</p>
-<p class="author">
-作者: Isabelle Ross
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-奥朗德强调，现在整个欧洲都在关注法国。不过，奥朗德也表示，将向世界展现一个与全球第一大旅游国相符的形象。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
