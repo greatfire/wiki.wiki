@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/china-body-transplant/" target="nyt-mirror">为瘫痪者换身体，中国医学的突破还是疯狂？</a>
+</h2>
+<p>哈尔滨医科大学的任晓平提出对患者进行身体移植的想法，参加的志愿者包括身体瘫痪的退休工人。业界争议不断，指出技术和伦理上的限制。任表示他已经开始在人的尸体上练习。                Gilles Sabrie for The New York Times                哈尔滨骨外科医师任晓平（左）计划进行全身体移植手术，引起了全球医疗和伦理学专家的担忧。                                    Gilles Sabrie for The New York Times                    任晓平位于哈尔滨医科大学的实验室的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/the-scope-of-the-orlando-carnage/" target="nyt-mirror">自由，奥兰多枪手真正的目标</a>
 </h2>
 <p>奥兰多枪手选择在一个让LGBT人群有归属感的地方大肆屠杀。但他真正想要攻击的，是自由、包容又多元的美国，一个让人开放去爱的美国。                Joe Burbank/Orlando Sentinel, via Associated Press                当地牧师凯尔文·科巴里斯在安慰奥兰多市政专员帕蒂·辛汉（右），和佛罗里达州中部LGBT中心的执行主任特里·德卡洛（左）。                                    Earl Wilson/The New York Times                    弗兰克·布鲁尼 ...</p>
@@ -141,12 +147,6 @@
 <p>近来，中国至少20余座城市的家长在街头抗议，谴责政府为了平衡教育资源不均的矛盾，减少本地高考考生录取名额。高考所包含的地域差异和贫富矛盾也由此得以显现。                Imaginechina, via Associated Press                今年5月，绵阳的学生为高考进行复习。高考为大学录取制度带来了选贤任能的色彩，但批评人士称，它实际上在加深城市与乡村学生之间的鸿沟。                                    Chinatopix, via Associated Press                    今年5月，...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/china-yulin-dog-meat-festival/" target="nyt-mirror">动物保护者致信习近平，抵制玉林狗肉节</a>
-</h2>
-<p>在今年的玉林狗肉节前夕，一个动物权益倡导者团体向中国官方提交了写给习近平的请愿书，呼吁政府叫停狗肉节。该信还向习近平表明，禁止狗肉节有助于维护中国声誉。                Adam Dean for The New York Times                在去年的玉林狗肉节期间，在市场上被贩卖的狗。                北京——两周后，中国南方城市玉林将迎来一年一度的狗肉节。一个由动物福利倡导人士组成的国际联盟加紧向中国政府施压，要求其叫停狗肉节。这场运动的组织者之一国际人道协会(Humane Society International)称，已向伦敦的中国大使...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
