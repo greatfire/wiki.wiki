@@ -46,6 +46,18 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/c13iht-retrospective/" target="nyt-mirror">《纽约时报》历史上的今天：中共清洗地方要员</a>
+</h2>
+<p>1966年6月，西南省份成为中共内部大清洗的风暴中心。贵州省宣传部长汪小川、《云南日报》总编辑李孟北等被批有“资产阶级”和“修正主义”倾向。香港——北京对非正统共产主义观念的清洗现在扩散到了首都之外，一些重要的省级官员卷入其中。据我们获得的消息，目前的风暴中心位于西南地区，几名党内要员被攻击为具有“资产阶级”和“修正主义”倾向。在贵州省为例，省党委宣传部长、《贵州日报》总编辑汪小川成为了攻击目标，遭到“疯狂恶意攻击党和社会主义”的指控。我们近日监听到，贵州的电台广播指责他批评北京的外交政策，还敦促政府为农民提供进一步的鼓励措施，以刺激粮食生产。广播要求全省肃清汪小川的“流毒”。另一名受到攻击的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了���奥兰多枪击案</a>
+</h2>
+<p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了解奥兰多枪击案</a>
 </h2>
 <p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160612/a-chinese-delicacy-straight-from-the-swiftlets-mouth/" target="nyt-mirror">中国美食燕窝：昂贵的唾液</a>
 </h2>
 <p>燕窝售价昂贵，可达数千美元。中医认为这种燕子用唾液筑成的鸟巢能让皮肤变光滑，还能壮阳。燕窝的走俏给金丝燕带来了生存危机，它们的数量急剧减少，亟待保护。                Olivia Harris/Reuters                去年在马来西亚霹雳州金丝燕生态园，一名饲养员托着燕窝和鸟蛋。中国人认为食用燕窝有益健康，因此这种金丝燕用唾液做成的巢成了一道美味佳肴。                在中国一些高级餐厅看看菜单，很有可能会看到燕窝汤。根据中国传统中医理论，这种汤可以提升免疫力，让皮肤光滑，还能壮阳，这可能就是为什么这种美食售价可达数千美元。燕窝来自一种特殊的燕...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160612/japan-china-navy-protest/" target="nyt-mirror">中国首次派军舰进入钓鱼岛海域</a>
-</h2>
-<p>日本当局连夜召见中国驻日大使，指中国的行为单方面升级紧张局势。约在同一时间，两艘俄罗斯船只也进入该海域，日本未进行抗议。中日有关该争议水域的争端已持续多年。                Kyodo, via Reuters                图中无人居住的岛链在日本被称作尖阁诸岛，在中国叫钓鱼岛，图片摄于2012年。日本称，一艘中国护卫舰被发现出现在离该岛链不到24海里的水域内，并在大约两小时后离开。                东京——日本政府称，上周四，中国首次派一艘军舰进入东海一群由日本控制的岛屿附近的争议水域。在发现那艘护卫舰时，它距离那个无人居住的岛链不足24海里，日...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160608/china-taiwan-kinmen-lieyu/" target="nyt-mirror">烈屿乡，处���海峡两岸复杂互动的十字路口</a>
-</h2>
-<p>冷战时期，金门是美国家喻户晓的名字。虽然许多台湾民众对于台湾是中国组成部分的说法越来越不自在，这些位于两岸间的小岛，似乎有着更为现实的政治考量。                Billy H.C. Kwok for The New York Times                一尊蒋介石的雕像依然巡视着这座岛。在国共内战中输给毛泽东领导的共产党之后，蒋介石于1949年带着国军残部逃到了台湾。                                    Billy H.C. Kwok for The New York Times                    在台湾烈屿的...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
