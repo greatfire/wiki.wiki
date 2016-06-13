@@ -32,7 +32,7 @@
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/shanghai-pudong-airport-explosion-wounds-4/" target="nyt-mirror">上海浦东机场爆炸：男子引爆炸药后割颈</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>FBI曾调查过马廷两次，怀疑他与恐怖主义有联系，却未找到罪证。伊斯兰国宣布对枪击案负责，但联邦官员称目前没有证据显示凶手与ISIS有直接联系。                Steve Nesius/Reuters                                                    via MySpace                    奥马尔·马廷                    佛罗里达州奥兰多——周日凌晨，一名宣誓效忠伊斯兰国(Islamic State)的持枪歹徒在一家人头攒动的同性恋夜总会杀害50人，伤53人。凶手名为奥马尔·马廷(Oma...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/heng-on-the-uss-relationship-with-india/" target="nyt-mirror">中巴友谊如何抗衡美印联盟？（漫画）</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>在今年的玉林狗肉节前夕，一个动物权益倡导者团体向中国官方提交了写给习近平的请愿书，呼吁政府叫停狗肉节。该信还向习近平表明，禁止狗肉节有助于维护中国声誉。                Adam Dean for The New York Times                在去年的玉林狗肉节期间，在市场上被贩卖的狗。                北京——两周后，中国南方城市玉林将迎来一年一度的狗肉节。一个由动物福利倡导人士组成的国际联盟加紧向中国政府施压，要求其叫停狗肉节。这场运动的组织者之一国际人道协会(Humane Society International)称，已向伦敦的中国大使...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160612/chappatte-on-euro-2016-france-uefa/" target="nyt-mirror">欧洲杯和奥运会，哪个更混乱（漫画）</a>
 </h2>
