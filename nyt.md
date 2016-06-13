@@ -32,7 +32,7 @@
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/shanghai-pudong-airport-explosion-wounds-4/" target="nyt-mirror">上海浦东机场爆炸：男子引爆炸药后割颈</a>
 </h2>
