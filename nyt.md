@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160614/china-zhou-shifeng/" target="nyt-mirror">维权律师周世锋以颠覆罪送检</a>
+</h2>
+<p>中国公安将关押近一年的维权律师周世锋，以“颠覆国家政权罪”移送检察院起诉。周世锋所主持的北京锋锐律师事务所代理了多起引发关注的维权案件。北京——周世锋律师的一名前同事周一说，中国警方已建议以颠覆罪起诉周世锋。他的被逮捕是去年打压运动的焦点，那场运动旨在破坏维权律师的名声、解散挑战政府的维权律师网。自从当局对周世锋和其他律师、法律人士以及权利倡导者进行围剿以来，已快有一年了，当局指控这些人滥用法院诉讼，挑拨抗议活动，以图为自己赢得名利，破坏了共产党的名声。大约仍有25人被拘留、或没有音信（估计是被关押了），他们的家人和支持者都坚决否认那些指控，尽管他们一直未能见到被拘留的人。上周末，警方告诉周世...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多同志夜店发生枪击，50人死亡</a>
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多夜总会发生枪击，约20人死亡</a>
 </h2>
 <p>警方称枪击致大约20人死亡，至少42人受伤，持枪者在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。持枪者携带突击步枪和手枪，朝奥兰多市中心一家夜总会内开火。                Phelan M. Ebenhack/Associated Press                佛罗里达州奥兰多，警方人员引导民众远离夜总会。周日凌晨，一名持枪者在这里开火。                据当地警方称，大约20人在枪击中丧生，至少42人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜总会内开枪。警方称已将袭击定为“恐怖事件”。持枪者来自奥兰多以外的地区，行动有...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160612/a-steel-mill-lives-again-in-a-setback-for-china/" target="nyt-mirror">北京调整经济的举措遭到地方抵制</a>
-</h2>
-<p>中国地方省市的官员和企业正在抵制北京关闭低效能工厂的行动。钢铁行业内面临产能过剩和债务危机，为经济增长拖后腿。但哪怕是关掉最有问题的工厂，也困难重重。                Nicola Longobardi for The New York Times                松汀钢铁厂的大烟囱在周边环境中颇为显眼。                                    Nicola Longobardi for The New York Times                    一辆货运列车从松汀钢铁厂驶离。                      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
