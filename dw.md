@@ -681,7 +681,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5i5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚美尼亚决议:网民悬赏刺杀土裔德国议员</a>
 </h2>
@@ -955,7 +955,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5Se?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥兰多枪击案：枪手宣称效忠"伊斯兰国"</a>
 </h2>
