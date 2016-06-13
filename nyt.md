@@ -38,7 +38,7 @@
 </h2>
 <p>该男子在值机柜台引爆了装在啤酒瓶中的爆炸物，随后用匕首划割自己颈部后倒地；嫌疑人身份及动机不明。爆炸共造成四人受伤，其中有一名外籍公民；浦东机场未因此关闭。                Aly Song/Reuters                爆炸发生后，武警在上海浦东国际机场守卫。官方表示，这起事件由一名携带自制爆炸装置的男子引发。                上海——警方和机场官方发布的消息显示，上海浦东国际机场办理登机手续的区域周日发生爆炸，导致至少四人受伤。这场爆炸由一名携带自制炸药装置的男子引发。浦东机场是中国最繁忙的机场之一。一些乘客描述了午后不久令人恐惧的时刻。当地新闻...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/t13orlando/" target="nyt-mirror">奥兰多枪击案凶手曾报警称效忠ISIS</a>
 </h2>
@@ -112,6 +112,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/t08lens-dundon/" target="nyt-mirror">美国摄影师记录普通中���人的影像故事</a>
+</h2>
+<p>提到中国，总避不开毛主席、天安门等有着中国特色的事物。而美国摄影师莱恩·丹顿则将镜头对准中国的普通人。透过对他们日常生活的观察，来记录一个生动的中国故事。                Rian Dundon                2007年，水沟边的滑板少年。                从吉首到长沙，美国摄影师莱恩·丹顿(Rian Dundon)用镜头记录下了普通中国人的日常生活。密集的人群、天安门广场、毛主席、中国红等等具有中国特色的场景通常是西方摄影师关注的元素，但丹顿则有意避开它们。他希望，通过自己的作品，能让世人看到一个更加真实与生动的中国。火车上的情侣、建筑工地的农民工...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/china-dong-zijian-film-actor/" target="nyt-mirror">董子健谈中国的好电影在哪里</a>
 </h2>
 <p>22岁的董子健曾凭借《山河故人》提名戛纳电影节最佳男演员。在今年的上海国际电影节，他主演的以藏区为背景的《德兰》将角逐金爵奖。采访中，他谈到中国独立电影的现状。                Jing He Media                董子健，左，在刘杰的新片《德兰》中，影片在本年度的上海国际电影节中获得金爵奖最佳电影提名。                                    Jing He Media                    董子健                    快到20岁那年，董子健被导演刘杰发现，在他2013年的电影《青春派》中出演主...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160612/the-chinese-hackers-in-the-back-office/" target="nyt-mirror">卷入中美黑客大战的普通美国人家</a>
 </h2>
 <p>在过去的46年里，凯特家在威斯康星的一座小城经营着一个焊接厂。他们没想到办公室那台旧电脑，居然被中国黑客所控制。硅谷的一家初创企业，也找上门来。                Lauren Justice for The New York Times                凯特机械和焊接允许网络安全公司“一区”监测这台老旧蒙尘的服务器，以警告那些潜在的攻击受害者。这台服务器已被中国黑客侵入。                                    Lauren Justice for The New York Times                    威斯康辛州小...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/china-higher-education-for-the-poor-protests/" target="nyt-mirror">中国高校录取名额之争引发阶层对立</a>
-</h2>
-<p>近来，中国至少20余座城市的家长在街头抗议，谴责政府为了平衡教育资源不均的矛盾，减少本地高考考生录取名额。高考所包含的地域差异和贫富矛盾也由此得以显现。                Imaginechina, via Associated Press                今年5月，绵阳的学生为高考进行复习。高考为大学录取制度带来了选贤任能的色彩，但批评人士称，它实际上在加深城市与乡村学生之间的鸿沟。                                    Chinatopix, via Associated Press                    今年5月，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
