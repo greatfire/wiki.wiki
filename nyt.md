@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160613/microsoft-to-buy-linkedin-for-26-2-billion/" target="nyt-mirror">微软以262亿美元收购职业社交网站领英</a>
+</h2>
+<p>微软宣布以每股196美元的价格，以全现金的方式收购全球职业社交网站领英。收购之后将继续保留领英品牌的独立性，杰夫·韦纳也将继续担任领英的首席执行官。                Marcio Jose Sanchez/Associated Press                微软收购领英后，领英的首席执行官杰夫·韦纳将继续担任CEO。                西雅图——微软(Microsoft)周一称，将以262亿美元全现金收购领英(LinkedIn)。两家公司称，微软已同意以每股196美元的价格收购在全球拥有超过4亿成员的职业社交网站领英。“通过联系全世界的专业人士，领英团队创...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/china-body-transplant/" target="nyt-mirror">为瘫痪者换身体，中国医学的突破还是疯狂？</a>
 </h2>
 <p>哈尔滨医科大学的任晓平提出对患者进行身体移植的想法，参加的志愿者包括身体瘫痪的退休工人。业界争议不断，指出技术和伦理上的限制。任表示他已经开始在人的尸体上练习。                Gilles Sabrie for The New York Times                哈尔滨骨外科医师任晓平（左）计划进行全身体移植手术，引起了全球医疗和伦理学专家的担忧。                                    Gilles Sabrie for The New York Times                    任晓平位于哈尔滨医科大学的实验室的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160612/a-steel-mill-lives-again-in-a-setback-for-china/" target="nyt-mirror">北京调整经济的举措遭到地方抵制</a>
 </h2>
 <p>中国地方省市的官员和企业正在抵制北京关闭低效能工厂的行动。钢铁行业内面临产能过剩和债务危机，为经济增长拖后腿。但哪怕是关掉最有问题的工厂，也困难重重。                Nicola Longobardi for The New York Times                松汀钢铁厂的大烟囱在周边环境中颇为显眼。                                    Nicola Longobardi for The New York Times                    一辆货运列车从松汀钢铁厂驶离。                      ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160612/the-chinese-hackers-in-the-back-office/" target="nyt-mirror">卷入中美黑客大战的普通美国人家</a>
-</h2>
-<p>在过去的46年里，凯特家在威斯康星的一座小城经营着一个焊接厂。他们没想到办公室那台旧电脑，居然被中国黑客所控制。硅谷的一家初创企业，也找上门来。                Lauren Justice for The New York Times                凯特机械和焊接允许网络安全公司“一区”监测这台老旧蒙尘的服务器，以警告那些潜在的攻击受害者。这台服务器已被中国黑客侵入。                                    Lauren Justice for The New York Times                    威斯康辛州小...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
