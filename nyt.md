@@ -110,7 +110,7 @@
 </h2>
 <p>总体来说，这是一部颇为有趣、不时带来视觉冲击的电影。即使你从头到尾都没弄懂谁跟谁在打，但看过艺术电影的人都知道，对电影来说，还有比叙事连贯性更重要的东西。                Universal Pictures                《魔兽》中的托比·凯贝尔，这部电影的导演是邓肯·琼斯。                                    Universal Pictures                    特拉维斯·费米尔和葆拉·巴顿在《魔兽》中。这部魔幻动作影片是根据一个电子游戏改编的。                    也许体验《魔兽》(W...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/t08lens-dundon/" target="nyt-mirror">美国摄影师记录普通中���人的影像故事</a>
 </h2>

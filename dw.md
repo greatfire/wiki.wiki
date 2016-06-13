@@ -17,6 +17,180 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5lE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国海警阻拦  菲团体南海登岛行动未果</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）路透社报道，中菲两国在南中国海主权纷争再起波澜：一个名为"自由是我们的"（Kalayaan Atin Ito，英文Freedom It's Ours)组织的成员试图登上争议岛屿，插上菲律宾国旗，但遭到中国海岸警卫队拦截未果。</p>
+<p>
+事情发生在昨日（6月12日），该组织成员试图登上斯卡伯勒浅滩（Scarborough Shoal，菲律宾称帕纳塔格礁，中国称黄岩岛）。该岛距离菲律宾吕宋岛220公里，距离海南岛650公里。该组织负责人巴尼格（Joy Ban-eg）称，他们遭到中方拦截："他们不让我们接近该岛，直到我们离开之前，双方一直持续着僵局。"他还表示共有16人参与行动，其中包括包括一名美国人。</p>
+<p>
+6月12日为菲律宾独立118周年纪念日，该团体筹划了本次纪念行动，并以此查看当地渔民是否能够自由出入此海域。他们经过了约16小时的航程才抵达斯卡伯勒浅滩附近。</p>
+<p>
+香港商业电台相关报道指出，双方对峙持续了约4个小时，有几人跳下水，企图游到岛屿，但也到中国海警拦阻。</p>
+<p>
+路透社指出，2012年中菲两国海岸警卫船对峙三个月后，中国控制了斯卡伯勒浅滩。对菲律宾来说，该岛礁是主权争议的焦点。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col2">
+<div class="imgTeaserM slideshow noDim" data-title="越南反华骚乱 中国大举撤侨" data-id="17645074" data-date="20140519" data-datetime="201405191257">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17617618_302,00.jpg" alt="China Vietnam Konflikt im Südchinesischem Meer" title="海上之争">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>海上之争</h2>
+<p>5月初，中国决定在南中国海争议海域搭设石油钻井平台，同样对该海域声张主权的越南立即派出船只干涉。越方称，遭到中国船队骚扰以及高压水枪袭击。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17627722_302,00.jpg" alt="Vietnam Demonstration Anti China Protest 11.5.14" title="越南人怒火中烧">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>越南人怒火中烧</h2>
+<p>许多越南民众对中方架设石油钻井平台的举动异常愤怒，数千人走上街头表达不满。近年来，在公众集会管制严格的越南多次发生针对中国的示威事件。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645212_302,00.jpg" alt="Anti-China-Gewalt in Vietnam 16.05.2014" title="骚乱爆发">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>骚乱爆发</h2>
+<p>起初较为和平的街头抗议很快变成暴力骚乱。从5月13日开始，越南各地尤其是中南部的工业园区发生袭击事件，许多被认为是中国企业的厂房被捣毁或焚烧，一些台商企业也遭到波及。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17633944_302,00.jpg" alt="Anti-China-Protesteste in Vietnam" title="你的南海，我的东海">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>你的南海，我的东海</h2>
+<p>这名越南抗议者手举写有“东海”的标语，因为在中国被称为“南海”的这片海域，在越南的名称是“东海”。该地区渔业资源丰富，据信还有大量海底油气资源，越中两国为此冲突不断。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,15888528_302,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China" title="中国的胃口很大">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>中国的胃口很大</h2>
+<p>中国对几乎整个南中国海海域都提出主权诉求，也因此与越南、菲律宾等周边国家关系紧张。越方尤其认为，中国此番在其大陆架范围内，200公里专属经济区里试探石油是“严重挑衅”。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645197_302,00.jpg" alt="Anti-China-Protest in Vietnam 18.05.2014" title="河内试图控制局势">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>河内试图控制局势</h2>
+<p>在持续数日的骚乱导致多人死亡，数百人受伤后，越南政府动用安全力量试图压制抗议，多名活动人士遭官方逮捕。尽管如此，5月18日仍有越南民众在胡志明市举行示威游行，高呼反华口号。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645045_302,00.jpg" alt="China Evakuierungsaktion in Vietnam 19.05.2014" title="中国大规模撤侨">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>中国大规模撤侨</h2>
+<p>越南局势随后稍有缓和，但中国依然决定将国民撤出危险地带。北京派出船队前往越南执行撤侨任务，每艘船均可搭载1000人左右。图中为先期抵达并已经离开越南港口的五指山号。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645223_302,00.jpg" alt="Kambodscha Chinesen verlassen Vietnam 15.05.2014" title="徒步穿越国界">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>徒步穿越国界</h2>
+<p>在中方撤侨行动正式开始之前，一些在越南的中国人已经开始“自救行动”，据估计总数大约有3000人。他们中的一部分人徒步穿越边境前往柬埔寨避难。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645214_302,00.jpg" alt="China Evakuierungsaktion in Vietnam 18.05.2014" title="带着伤痛离开">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>越南反华骚乱 中国大举撤侨</h4>
+<h2>带着伤痛离开</h2>
+<p>也有人搭载民航班机回到中国，图中为5月18日部分中国公民乘坐班机从越南返回，抵达四川成都。机上乘客约290人，其中包括上百名受伤者</p>
+<p class="author">
+作者: 石涛
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+"自由是我们的"组织表示，当木制渔船靠近岛屿时遇到中国海岸警卫队的阻拦，后者还命令他们开回菲律宾。5名菲律宾人跳入水中游向岛屿，不过中国派出快艇追出，向几人喷水，并试图拿走他们的相机和装有菲律宾国旗的背包。</p>
+<p>
+菲律宾国防部和军方均拒绝对这一事件发表评论。北京强调中国主权。根据中国外交部网站消息，中国外交部发言人陆慷在例行记者会上表示："黄岩岛是中国固有领土。我们敦促菲方尊重中国领土主权，不要采取挑衅行为。"</p>
+<p>
+中国几乎对整个南中国海提出主权要求。菲律宾向国际仲裁法庭针对中菲南海主权所提出的
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0%E6%98%8E%E6%8B%92%E7%BB%9D%E6%8E%A5%E5%8F%97%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/a-19313608">诉讼案</a>，预计近日将出现结果。路透社报道，中国外交部上周三（6月8日）发表声明称，菲律宾自提起仲裁以来单方面关闭了通过谈判解决南海有关争议的大门，并重申，中国坚持不接受、不参与仲裁，将通过双边谈判解决争议。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威慑俄罗斯 北约决定驻军东欧四国</a>
 </h2>
 <p>
@@ -1036,53 +1210,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2Mq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">刚柔并进：欧盟的难民新政</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"我们必须开始行动"，欧盟外交与安全政策高级代表莫盖里尼（Federica Mogherini）在欧洲议会这样呼吁道："我们的建议并非能改变一切，但除了与之合作外，我们没有改变非洲社会的其它可能性。"</p>
-<p>
-<b>控制移民</b></p>
-<p>
-新倡议的背后是无法掩饰的政治困境：成千上万人在利比亚寻找机会前往欧洲，而欧盟国家几乎已经没有吸收新难民的意愿。统计显示，目前抵达欧洲的难民数量再次上涨，而来自非洲的难民几乎无一例外地经过危险的西地中海路线来到意大利海岸。</p>
-<p>
-欧盟因此希望按照欧盟-土耳其协议的模式，与约旦、黎巴嫩、突尼斯、尼日利亚、塞内加尔、马里，尼日利亚、埃塞尔比亚以及利比亚签订合作协议。对那些愿意更好地维护边界，从欧洲接回非法难民并且愿意建立难民收容所的国家，欧盟将提供更多经济援助和更好的贸易条件。为此，欧盟将把用于发展援助的资金和难民政策相结合，比如将提供发展援助与北非国家接收未在欧洲获得居留权的本国公民返乡挂钩，通过投资计划促进相关国家经济的发展。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19313672/19137501" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19137501_404,00.jpg" alt="Genf EU-Außenbeauftragte Federica Mogherini zu Syrien-Krieg" title="欧盟外交与安全政策高级代表莫盖里尼（Federica Mogherini）"></a>
-<p>欧盟外交与安全政策高级代表莫盖里尼（Federica Mogherini）</p>
-</div> 
-<p>
-欧盟委员会希望为此动员600亿欧元资金，比如结合私人资金并且让欧洲投资银行提供投资担保。莫盖里尼说："非洲国家需要基础设施，我们可以支持其经济发展"，必须为所有参与方创造双赢局面，为每个国家量身定制发展方案。</p>
-<p>
-<b>欧盟保守党派赞同新建议</b></p>
-<p>
-去年秋天在马耳他举行的欧盟-非洲峰会已朝着这一方向迈出了第一步。如今该到了兑现承诺的时候。欧洲人民党议会党团主席曼弗里德·韦伯（Manfred Weber)抱怨说，欧盟已经为非洲信任基金会筹集了18亿欧元资金，但成员国才筹集了8000万欧元。"他表示，欧洲需要一个共同的政策，需要和非洲建立紧密的贸易伙伴关系。</p>
-<p>
-<b>左翼和自由派反对</b></p>
-<p>
-欧洲自由党议会党团主席费尔霍夫斯达特（Guy Verhofstadt)却认为，复制土耳其协议无济于事，他呼吁推动非洲国家及过境国的经济发展，给人们一个好的前景并且推动当地民主的发展。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19313672/19234490" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19234490_404,00.jpg" alt="Brüssel EU Kommission Aufhebung Visumspflicht für türkische Staatsbürger Frans Timmermans" title="欧盟委员提莫曼斯（Frans Timmermans)"></a>
-<p>欧盟委员提莫曼斯（Frans Timmermans)</p>
-</div> 
-<p>
-欧盟委员会提出的计划也遭到比如绿党人士斯加·科勒（Ska Keller)的强烈反对。她批评欧洲的外交政策放弃了价值观，只关心如何将难民挡在门外，为此甚至计划与"独裁政权合作"。她说，我们必须看看是在和什么样的政府对话。</p>
-<p>
-不过，欧洲议会大多数人赞同以这种胡萝卜加大棒的方式。欧盟委员提莫曼斯（Frans Timmermans)说："我们必须送回难民，帮助他们在自己的家乡获得机会。提莫曼斯领导了与土耳其的难民问题谈判，他可能将接手与非洲国家艰难的谈判。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
