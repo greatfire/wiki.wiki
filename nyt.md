@@ -32,7 +32,7 @@
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/shanghai-pudong-airport-explosion-wounds-4/" target="nyt-mirror">上海浦东机场爆炸：男子引爆炸药后割颈</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>FBI曾调查过马廷两次，怀疑他与恐怖主义有联系，却未找到罪证。伊斯兰国宣布对枪击案负责，但联邦官员称目前没有证据显示凶手与ISIS有直接联系。                Steve Nesius/Reuters                                                    via MySpace                    奥马尔·马廷                    佛罗里达州奥兰多——周日凌晨，一名宣誓效忠伊斯兰国(Islamic State)的持枪歹徒在一家人头攒动的同性恋夜总会杀害50人，伤53人。凶手名为奥马尔·马廷(Oma...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/jinmen-taiwan/" target="nyt-mirror">民进党执掌台湾，两岸之间的金门何去何从？</a>
 </h2>
