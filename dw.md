@@ -17,6 +17,122 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5Se?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥兰多枪击案：寻找抢手的动机</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）奥兰多枪击事件发生后，周一（6月13日）不断有来自世界各地的政治、宗教领袖以及性少数派群体（LGBT）对事件发出谴责，并呼吁面对攻击应团结一致。</p>
+<p>
+美国总统奥巴马当地时间6月12日在白宫发表讲话说将奥兰多枪击事件描述为"仇恨和恐怖行为"，并称，这是美国历史上最严重的一次枪击伤亡事件。</p>
+<p>
+一直致力于推动美国控枪法案的奥巴马补充说，"数十名无辜者遭残忍杀害。"这也提醒人们，现在一些人在美国太容易获得致命武器。</p>
+<p>
+他说，"我们要做出决定，这是否是我们想要的国家。"</p>
+<p>
+<b>50人死亡、53人受伤</b></p>
+<p>
+周日凌晨，阿富汗裔美国人奥马尔·马丁(Omar Mateen)在美国佛罗里达州奥兰多市中心一家同志夜总会扫射并劫持多名人质，导致至少50人死亡，53人受伤。</p>
+<p>
+这名29岁的枪手在现场与11名警察交火，后被警方击毙。</p>
+<p>
+一名调查人员告诉美联社，枪手曾在夜总会拨打911紧急电话，声称效忠"伊斯兰国（IS）"的领袖巴格达迪（Abu Bakr al-Baghdadi）。极端组织"伊斯兰国"在其下属通讯社宣称，"伊斯兰国"战士发动了袭击。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325564/19325269" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325269_401,00.jpg" alt="USA Schießerei in Orlando Statement Präsident Obama" title="奥巴马上任以来一直致力于推动美国控枪法案"></a>
+<p>奥巴马上任以来一直致力于推动美国控枪法案</p>
+</div> <p>
+<b>"这是仇恨犯罪"</b></p>
+<p>
+美国穆斯林团体领袖周一纷纷强烈谴责枪击事件。美国-伊斯兰关系协会（Council on American-Islamic Relations）负责人阿瓦德（Nihad Awad）呼吁团结，不要"利用"发生在奥兰多的枪击事件。</p>
+<p>
+阿瓦德说，"这完全是仇恨犯罪，我们要措辞强烈的谴责。"</p>
+<p>
+他补充说，"这一举动违反了身为美国人和穆斯林的原则。我们要明确表示，我们不会容忍任何极端主义。"</p>
+<p>
+德国外长施泰因迈尔对奥兰多枪击事件的受害者表示慰问和哀悼，他说，"我对奥兰多的枪击事件感到震惊。我们为遇难者哀悼。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325564/19325109" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325109_401,00.jpg" alt="USA Schießerei in Orlando zahlreiche Tote Nightclub Pulse" title="枪击事件发生地外景"></a>
+<p>枪击事件发生地外景</p>
+</div> <p>
+<b>枪手背景</b></p>
+<p>
+枪击事件发生后，周日晚些时候，有关枪手背景的细节曝光。马丁的前妻</p>
+<p>
+西图拉·优素菲（Sitora Yusufiy）说，"马丁有暴力倾向，精神状况不稳定，经常殴打我。"</p>
+<p>
+美国联邦调查局还证实，当局在2013年就开始留意马丁，他对同事发表煽动性言论，并表现出对伊斯兰极端分子的同情。</p>
+<p>
+负责枪击事件的美国联邦调查局(FBI)罗纳德·霍普特工（Ronald Hopper ）说，"近年来曾两次对这枪手进行调查，但没有得到实质证据和结论。"</p>
+<p>
+马丁在全球最大保安公司G4S任职保安多年。该公司透露，2007年9月，马丁加入了G4S，带枪上岗是他职责的一部分。</p>
+<p>
+<b>紧急状态</b></p>
+<p>
+奥巴马下令全国下半旗致哀，并指示联邦政府全力调查。</p>
+<p>
+佛罗里达州及奥兰多市均已宣布进入紧急状态。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J5i5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚美尼亚决议:网民悬赏刺杀土裔德国议员</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）据《星期日法兰克福汇报》报道，在德国联邦议院通过有关"亚美尼亚种族灭绝罪行"决议后，11名土耳其裔联邦议员的人身安全受到威胁，目前正由警方加强保护。报道称，这是联邦议员同联邦警察、柏林警方和联邦刑警局代表在一次会议上商议的结果。</p>
+<p>
+6月初，联邦议院表决通过，将100年前奥斯曼帝国针对150万亚美尼亚人的屠杀行动定义为"种族屠杀"。投下赞成票的包括11名来自基民盟、社民党、绿党和左翼党的土耳其裔议员。土耳其总理埃尔多安称，这些土耳其裔议员是遭禁的库尔德工人党（PKK）的"传声筒 "，他们的"血液已经坏死"。他还要求应该对其进行"血液测试"，看看他们"是什么样的土耳其人"。</p>
+<p>
+据德国地方报纸《快报》（Express）报道，左翼党议员达格迪伦（Sevim Dagdelen）是受威胁者之一。有人在达格迪伦的脸书上留言称："贱货，我会找到你然后把你大卸八块。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19326521/19324349" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19324349_404,00.jpg" alt="Sevim Dagdelen MdB Die Linke" title="德国媒体报道称，有人悬赏5万欧索左翼党议员达格迪伦性命"></a>
+<p>德国媒体报道称，有人悬赏5万欧索左翼党议员达格迪伦性命</p>
+</div> <p>
+该报引述德国报刊《明镜》报道称，还有人悬赏5万欧元奖金要取达格迪伦的人头，另外又针对其家人也悬赏了5万欧元。达格迪伦表示："埃尔多安让我们成为众矢之的。他的言论根本是对恶徒们发出'动手'的信号。"</p>
+<p>
+土耳其裔的绿党主席厄兹德米尔（Cem Özdemir）对《星期日法兰克福汇报》表示："我看到有些言论说：总有一日你的德国朋友们会忘了这件事，但我们不会。或是：我们会四处搜寻你。" 绿党联邦议员穆特卢（Özcan Mutlu）称："我们完全成为攻击对象。德国联邦议会这样一个宪法机构遭到攻击，而我们被视为恐怖分子。"</p>
+<p>
+达格迪伦要求禁止包括埃尔多安在内的土耳其煽动者入境德国，她认为德国总理必须严词驳回埃尔多安的言论。</p>
+<p>
+<b>德国评估安全风险</b></p>
+<p>
+德国内政部长德迈齐埃（ Thomas de Maizière ）认为土耳其裔议员受到的威胁令人无法接受。他表示，在必要时将会调整安全措施。他补充说道："我要再次强调，德国350万土耳其裔人口绝大多数是好邻居，也是这个社会的重要组成部分。"他表示，极端分子是少数个案。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19326521/19064814" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19064814_404,00.jpg" alt="Deutschland Innenminister Thomas de Maizière" title="德国内政部长德迈齐埃强调，极端分子是少数个案"></a>
+<p>德国内政部长德迈齐埃强调，极端分子是少数个案</p>
+</div> <p>
+联邦内政部国务秘书克林斯（Günter Krings）也向德国境内的土耳其人发出警告，不要认同具有攻击性的言论。他对《莱茵邮报》（Rheinischen Post）表示："生活在德国的外国公民如果认同埃尔多安的仇视言论，就得扪心自问是否还适合生活于此。"他指出，赞同仇恨言论的人并没有真正融入到德国社会以及法制之中。</p>
+<p>
+德国外交部发言人谢弗（Martin Schäfer）称，外交部仍在评估土耳其裔议员的安全处境，以及是否需要对其发出避免入境土耳其的警告。他表示，政府会尽快书面通知11位相关议员其安全风险的评估结果。</p>
+<p>
+与此同时，土耳其副总理强尼克里（Nurettin Canikli）周一称，安卡拉正在研究回应德国"亚美尼亚决议"的可能方案。他在内阁会议的新闻发布会上表示，土耳其不可能对此事保持淡然，安卡拉正在商讨推翻此决议的可能性以及可行的应对方案。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5bl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">足球流氓闹事欧洲杯里尔赛场</a>
 </h2>
 <p>
@@ -925,109 +1041,6 @@ rechts
 欧足联再次强调球迷应保持理智，表示"对当地政府能够确保球迷的安全充满信心"。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J50L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访华欲谈NGO法、钢铁市场危机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔周六晚间率领多名内阁成员启程前往北京，出席第四轮中德政府磋商。默克尔周六在联邦政府上传的播客视频中表示，中德政府磋商"非常重要"，自该机制成立以来，双方得以在更广泛的基础上进行合作。她表示，通过德中许多单位的各种项目，两国的合作更为广泛。默克尔还提到，在2014年中德政府磋商所制定的行动框架下，双方展开了110个合作项目。默克尔表示，每年的磋商是为了确认各项目的进展，"这有助于我们的前进"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%B6%E5%B1%9E%E7%9B%BC%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A9%E9%AB%98%E7%91%9C%E7%A6%BB%E5%A2%83%E5%B0%B1%E5%8C%BB/a-19323296" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家属盼默克尔助高瑜离境就医</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜希望能赴德国就医，但中国当局拒绝让正处于保外就医、监外执刑状态的高瑜离境。在德国总理默克尔访华前夕，高瑜家属请求默克尔为其发声。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%BF%99%E5%B0%86%E6%98%AF%E4%B8%80%E6%AC%A1%E8%89%B0%E9%9A%BE%E7%9A%84%E6%97%85%E7%A8%8B/a-19320875" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“这将是一次艰难的旅程”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>默克尔即将开始她的第9次访华之旅，就商贸、外交、安全政策等中德关系的命脉板块与中国最高层展开磋商。德国智库MERICS预测，“这将是一次非常艰难的旅程”，并呼吁柏林摆明立场，联合他国对中国采取强硬政策。 (10.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>默克尔还表示，她将在此次访华期间与北京当局谈及中国即将在2017年实施的《境外非政府组织管理法》。她希望，所有为德中带来双赢局面的政治基金会以及其它非政府组织不要因为新法案受到负面影响。</p>
-<p>
-此次随默克尔总理访华的包括六名部长以及五名中德政府磋商的常务秘书。</p>
-<p>
-默克尔提到中国的钢铁产能时表示，"我们面临钢铁市场的复杂情况"。德国的钢铁业正寻求更多的反倾销保护机制，并希望中国减少钢铁产量。中国钢铁的产能过剩已对欧盟钢铁市场构成压力，欧盟正思考应变措施。</p>
-<p>
-默克尔此行除了参加第四轮中德政府磋商外，预定将于周二前往沈阳访问。她解释造访沈阳的原因是基于当地的结构改革。默克尔表示，德国也"经历过此类的结构性改革以及结构破裂"。她认为北威州的经验能成为沈阳的借鉴，并表示中国如今进行结构改革不仅是重要的一步，也是非常勇敢的做法。她对于中方的计划充满兴趣，也将思考德国是否能提供建议和协助。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4x6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德国总理访华  小心窃听大王？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"最迟在NSA丑闻爆发之时，人们已知道，默克尔的手机是外国情报部门的目标之一。不过在飞往中国之前，安全人员格外加强了安保措施。"德国《柏林报》（Berliner Zeitung）一篇文章开头这样写道。</p>
-<p>
-因为中国的间谍攻击愈发"凶猛"，德国联邦信息安全办公室（BSI）发出警告，一旦默克尔的手机连接上中国网络，她的电话极有可能失去安全保障，受到监听："不能排除通讯设备持续、长期受到监听的可能。"</p>
-<p>
-文章写道，中国被怀疑长期对西方政府和企业进行大规模的间谍活动："据悉，去年，北京派出的黑客盗取了超过2500万美国官员、商人以及军人的信息。在华盛顿眼中，中国早已被列入'网络空间中最有威胁的一员'"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19323608/17180338" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17180338_404,00.jpg" alt="Angela Merkel am Stand der Secusmart GmbH Cebit 2013" title="安全专家建议默克尔在访华期间少用手机"></a>
-<p>安全专家建议默克尔在访华期间少用手机</p>
-</div>
-<p>作者写道，"手机总理"默克尔的手机使用率频繁，也爱发短信："她使用一个加密移动电话进行通话。德国联邦信息安全办公室在一份文件中警告，一些国家，包括中国、俄罗斯尤其存在安全风险。手机或会在不知情的情况下被监听，短信内容也可能遭到窃取。因此，德国联邦信息安全办公室建议，给手机信息加密，关掉蓝牙，不要让电话离开自己的视线。"</p>
-<p>
-题目为"安全部门给默克尔中国行下手机禁用令"（Sicherheitsbehörden verhängen Handy-Verbot für Merkel in China）的文章写道，默克尔在访华期间将与中国国务院总理李克强共同主持第四轮中德政府磋商。随行的包括诸多政界人士和商界代表。文章援引BSI指出，默克尔代表团成员的手机、平板或是手提电脑一旦连接上中国的网络，这些电器'几乎会完全受到控制'。"</p>
-<p>
-安全专家提出建议，访问中国的全程，默克尔应该尽可能避免使用黑莓手机接拨电话，因为中国可能会令手机的加密功能瘫痪。另外，所有的代表团成员在与中方举行会议时不必带手机，而应把电话放到屏蔽箱，交给安全人员保管。</p>
-<p>
-<strong>对库卡收购案的担心</strong></p>
-<p>
-《法兰克福汇报》一篇报道指出，德国总理府与社民党主席加布里尔(Sigmar Gabriel)少见的态度统一："他们都不愿中国企业美的收购德国工业机器人制造商、行业领军者库卡。"</p>
-<p>
-有圈内人士表示，来自柏林的信息十分明确：阻止（中方拿到）50%的股份。美的虽然表示只想拿到库卡30%的股份，但是德国政界不相信美的会满足于此。据悉，西门子总裁凯瑟尔（Joe Kaeser）也被卷入了库卡收购事件，他与默克尔进行了沟通，作者写道："凯瑟尔现在是左右为难。一方面，来自总理府的暗示难以拒绝，因为人们知道，收获的这份感激总有一天会拿到回报。但是另外一方面，据信，西门子内部认为库卡不仅价格过于昂贵，而且这笔收购也与西门子的战略不符。"</p>
-<p>
-作者Carsten Knop 和 Rüdiger Köhn指出，目前美的还没有正式公布收购计划，不过有知情人士透露，这家中国企业将在这两个星期迈出这步："美的集团提出以每股115欧元的报价购买库卡股份，目前库卡每股108欧元。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19323608/19295965" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19295965_404,00.jpg" alt="Deutschland KUKA Robotics LBR iiwa schenkt Bier bei der Hannover Messe"></a>
-
-</div>
-<p>文章指出，美的表示有意收购库卡后，德国和欧洲的政坛人物表示，希望看到其他来自德国或者欧洲投资要约，他们担心，欧洲重要的未来技术会流向亚洲。反对中企收购的一方希望，ABB集团能以"白马王子"的形象出现，从中国的手中"救出"库卡。然而，如果这机器人生产商巨头加入竞购行列，最终拿到库卡，又有垄断之嫌。</p>
-<p>
-题目为"总理访问中国 库卡难题随行"（Kanzlerin reist mit Kuka-Sorgen nach China）的文章指出："周末陪同默克尔前往中国的包括大众总裁穆勒（Matthias Müller）。据悉，德国政坛现在或把希望放在他的身上，因为戴姆勒现任董事会主席蔡澈（Dieter Zetsche）在库卡事件表示了拒绝的态度。中国是大众最重要的市场，双方有着常年的伙伴关系。可能德国政坛现在希望，能从大众着手找到一个能够不伤及相关各方脸面的理想的解决方案。"</p>
-<p>
-<br></p>
-<p>
-摘编自其他媒体的内容，不代表德国之声的观点或立场</p>
 
 </p>
 <p>
