@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/the-scope-of-the-orlando-carnage/" target="nyt-mirror">自由，奥兰多枪手真正的目标</a>
+</h2>
+<p>奥兰多枪手选择在一个让LGBT人群有归属感的地方大肆屠杀。但他真正想要攻击的，是自由、包容又多元的美国，一个让人开放去爱的美国。                Joe Burbank/Orlando Sentinel, via Associated Press                当地牧师凯尔文·科巴里斯在安慰奥兰多市政专员帕蒂·辛汉（右），和佛罗里达州中部LGBT中心的执行主任特里·德卡洛（左）。                                    Earl Wilson/The New York Times                    弗兰克·布鲁尼 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/heng-on-the-uss-relationship-with-india/" target="nyt-mirror">中巴友谊如何抗衡美印联盟？（漫画）</a>
 </h2>
 <p>中国和巴基斯坦长期保持战略伙伴关系，印度则不断向美国靠拢，试图制衡中巴。总理莫迪访美期间，呼吁两国进一步加强经贸和国防合作。                                                印度总理向华盛顿的两党议员发表演说，谈及美印两国进一步加强经贸和国防合作的益处。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/china-yulin-dog-meat-festival/" target="nyt-mirror">动物保护者致信习近平，抵制玉林狗肉节</a>
 </h2>
 <p>在今年的玉林狗肉节前夕，一个动物权益倡导者团体向中国官方提交了写给习近平的请愿书，呼吁政府叫停狗肉节。该信还向习近平表明，禁止狗肉节有助于维护中国声誉。                Adam Dean for The New York Times                在去年的玉林狗肉节期间，在市场上被贩卖的狗。                北京——两周后，中国南方城市玉林将迎来一年一度的狗肉节。一个由动物福利倡导人士组成的国际联盟加紧向中国政府施压，要求其叫停狗肉节。这场运动的组织者之一国际人道协会(Humane Society International)称，已向伦敦的中国大使...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160612/chappatte-on-euro-2016-france-uefa/" target="nyt-mirror">欧洲杯和奥运会，哪个更混乱（漫画）</a>
-</h2>
-<p>恰逢大赛年，欧洲杯和奥运会吸引了全球体育爱好者的目光。但巴西政坛丑闻令里约奥运前景不被看好，罢工潮中的法国欧洲杯也陷入混乱。                                                “飞机停飞，地铁停运，只有足球……”“法国打败了巴西！”法国在筹办另一场时机很不凑巧的体育盛会。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
