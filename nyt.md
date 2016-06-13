@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多同志夜店发生枪击，50人死亡</a>
+</h2>
+<p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/shanghai-pudong-airport-explosion-wounds-4/" target="nyt-mirror">上海浦东机场爆炸：男子引爆炸药后割颈</a>
 </h2>
 <p>该男子在值机柜台引爆了装在啤酒瓶中的爆炸物，随后用匕首划割自己颈部后倒地；嫌疑人身份及动机不明。爆炸共造成四人受伤，其中有一名外籍公民；浦东机场未因此关闭。                Aly Song/Reuters                爆炸发生后，武警在上海浦东国际机场守卫。官方表示，这起事件由一名携带自制爆炸装置的男子引发。                上海——警方和机场官方发布的消息显示，上海浦东国际机场办理登机手续的区域周日发生爆炸，导致至少四人受伤。这场爆炸由一名携带自制炸药装置的男子引发。浦东机场是中国最繁忙的机场之一。一些乘客描述了午后不久令人恐惧的时刻。当地新闻...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-bernie-sanders-primary/" target="nyt-mirror">希拉里宣布获得民主党总统候选人提名</a>
 </h2>
 <p>希拉里周二在新泽西州初选中获胜，随后发表讲话，宣布自己获得民主党总统候选人提名。她对桑德斯表示了赞扬，呼吁他的支持者加入到对抗特朗普的阵营中。                    Doug Mills/The New York Times                                        周二，希拉里·克林顿(Hillary Clinton)在新泽西州初选中压倒性地获胜，宣布赢得民主党总统候选人提名。她随即呼吁佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)的支持者和自己团结起来，共同对付唐纳德·特朗普(Donald Trump)。然而，与克林顿机器——...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，���巴马将助阵希拉里</a>
-</h2>
-<p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
