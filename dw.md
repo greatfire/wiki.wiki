@@ -17,6 +17,150 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5Se?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥兰多枪击案：枪手宣称效忠"伊斯兰国"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）奥兰多枪击事件发生后，周一（6月13日）不断有来自世界各地的政治、宗教领袖以及性少数派群体（LGBT）对事件发出谴责，并呼吁面对攻击应团结一致。</p>
+<p>
+美国总统奥巴马当地时间6月12日在白宫发表讲话说将奥兰多枪击事件描述为"仇恨和恐怖行为"，并称，这是美国历史上最严重的一次枪击伤亡事件。</p>
+<p>
+一直致力于推动美国控枪法案的奥巴马补充说，"数十名无辜者遭残忍杀害。"这也提醒人们，现在一些人在美国太容易获得致命武器。</p>
+<p>
+他说，"我们要做出决定，这是否是我们想要的国家。"</p>
+<p>
+<b>50人死亡、53人受伤</b></p>
+<p>
+周日凌晨，阿富汗裔美国人奥马尔·马丁(Omar Mateen)在美国佛罗里达州奥兰多市中心一家同志夜总会扫射并劫持多名人质，导致至少50人死亡，53人受伤。</p>
+<p>
+这名29岁的枪手在现场与11名警察交火，后被警方击毙。</p>
+<p>
+一名调查人员告诉美联社，枪手曾在夜总会拨打911紧急电话，声称效忠"伊斯兰国（IS）"的领袖巴格达迪（Abu Bakr al-Baghdadi）。极端组织"伊斯兰国"在其下属通讯社宣称，"伊斯兰国"战士发动了袭击。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325564/19325269" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325269_401,00.jpg" alt="USA Schießerei in Orlando Statement Präsident Obama" title="奥巴马上任以来一直致力于推动美国控枪法案"></a>
+<p>奥巴马上任以来一直致力于推动美国控枪法案</p>
+</div> <p>
+<b>"这是仇恨犯罪"</b></p>
+<p>
+美国穆斯林团体领袖周一纷纷强烈谴责枪击事件。美国-伊斯兰关系协会（Council on American-Islamic Relations）负责人阿瓦德（Nihad Awad）呼吁团结，不要"利用"发生在奥兰多的枪击事件。</p>
+<p>
+阿瓦德说，"这完全是仇恨犯罪，我们要措辞强烈的谴责。"</p>
+<p>
+他补充说，"这一举动违反了身为美国人和穆斯林的原则。我们要明确表示，我们不会容忍任何极端主义。"</p>
+<p>
+德国外长施泰因迈尔对奥兰多枪击事件的受害者表示慰问和哀悼，他说，"我对奥兰多的枪击事件感到震惊。我们为遇难者哀悼。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325564/19325109" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325109_401,00.jpg" alt="USA Schießerei in Orlando zahlreiche Tote Nightclub Pulse" title="枪击事件发生地外景"></a>
+<p>枪击事件发生地外景</p>
+</div> <p>
+<b>枪手背景</b></p>
+<p>
+枪击事件发生后，周日晚些时候，有关枪手背景的细节曝光。马丁的前妻</p>
+<p>
+西图拉·优素菲（Sitora Yusufiy）说，"马丁有暴力倾向，精神状况不稳定，经常殴打我。"</p>
+<p>
+美国联邦调查局还证实，当局在2013年就开始留意马丁，他对同事发表煽动性言论，并表现出对伊斯兰极端分子的同情。</p>
+<p>
+负责枪击事件的美国联邦调查局(FBI)罗纳德·霍普特工（Ronald Hopper ）说，"近年来曾两次对这枪手进行调查，但没有得到实质证据和结论。"</p>
+<p>
+马丁在全球最大保安公司G4S任职保安多年。该公司透露，2007年9月，马丁加入了G4S，带枪上岗是他职责的一部分。</p>
+<p>
+<b>紧急状态</b></p>
+<p>
+奥巴马下令全国下半旗致哀，并指示联邦政府全力调查。</p>
+<p>
+佛罗里达州及奥兰多市均已宣布进入紧急状态。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J5Sd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德中政府磋商 默克尔再强调法治</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)面对包括李克强在内的多名中国政府高官，默克尔在会上表示，德方有意继续深化与中国的合作，从而使中国能有一个更为稳定的法律框架环境。她还强调，德国非常重视与中国的法治国家对话以及人权对话。默克尔认为，对于在华德国企业、以及德国参与的项目而言，一个稳定的法律环境非常重要。她在会后的新闻发布会上也强调，她不希望见到中国就外国非政府组织制定的新法案阻碍非政府组织在中国的运作。</p>
+<p>
+中国总理李克强则在会上赞赏了两国之间的广泛合作。他指出，中德两国之间的关系充满了信任，而政府磋商会议则进一步强化了这一双边关系。</p>
+<p>
+默克尔则表示，2014年，两国在政府磋商会议上就一份行动纲要达成了一致，德中之间的战略伙伴关系由此到达了新的高度。她认为，双方在外交、经济、发展援助政策等领域可以进一步扩大、深化合作。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325563/19325509" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325509_401,00.jpg" alt="China Besuch Merkel in Peking bei Li Keqiang" title="中国总理李克强在会前为默克尔举行了欢迎仪式"></a>
+<p>中国总理李克强在会前为默克尔举行了欢迎仪式</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%B3%95%E6%B2%BB/a-19324356" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔呼吁中国加强法治</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中科院大学发表的演讲中，默克尔呼吁中国加强实现法治化的努力，并且呼吁在贸易问题上进行坦诚的对话。在演讲现场，南京大学还授予她名誉博士学位。德国经济界和人权组织对默克尔第九次访华寄予很高期望。
+(12.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E6%AC%B2%E8%B0%88ngo%E6%B3%95%E9%92%A2%E9%93%81%E5%B8%82%E5%9C%BA%E5%8D%B1%E6%9C%BA/a-19323809" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华欲谈NGO法、钢铁市场危机</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国总理默克尔周六晚间启程前往北京，此行的主要目为参与中德政府磋商。她在行前表示，磋商机制对两国而言有着“重要意义”。默克尔透露，她将在访华期间谈及《境外NGO管理法》以及钢铁产品问题。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B9%8B%E4%BA%89%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E6%AC%A7%E4%B8%AD%E8%B4%B8%E6%98%93%E6%88%98/a-19311328" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市场经济地位之争可能导致欧中“贸易战”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国加入世贸组织15年之际，因忧虑就业岗位减少，欧盟有可能“铤而走险”，拒绝按世贸组织章程，承认北京的完全市场经济地位。德国联邦经济部长已有相应表态。 (07.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此次政府间磋商会议的重点包括德中经贸关系、欧盟是否承认中国市场经济地位、中国对非政府组织加紧控制等议题。此外，双方还将讨论其他国际热点议题。按照计划，两国将在会后签署二十多项经济以及政治合作协议。</p>
+<p>
+在会后的新闻发布会上，默克尔对媒体表示，有必要就世贸组织规范下中国市场经济地位进行更多专家层级的讨论。而李克强则回应称，与欧盟间的贸易争端只代表贸易关系的一小部分，中国不希望发生贸易战。</p>
+<p>
+与会的德国发展援助部长穆勒(Gerd Müller)表示，他与中国商务部长高虎城达成了一致，两国将设立一个可持续发展联合中心，旨在保护全球资源、抗击贫困。穆勒指出，这将揭开德中两国合作的新篇章。他还表示，中德双方将分别利用今年以及明年担任G20轮值主席国的时机，力争在经济可持续发展、提高纺织业社会保障与环境标准等领域取得进展。今年9月，二十国集团峰会将在杭州召开；而明年7月的峰会地点则是德国汉堡。</p>
+<p>
+按照行程计划，默克尔还将在本周二(6月13日)前往东北工业城市沈阳。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5IW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浦东机场爆燃事件造成4人受伤</a>
 </h2>
 <p>
@@ -813,145 +957,6 @@ rechts
 法界人士表示，影片中辱骂的声音相当清楚，在众人可共同见闻的场合情况下，以非事实的不雅言语进行精神上的损害或污辱，已涉及公然侮辱。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4kS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议员：必须对北京亮出警示牌</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦议院人权委员会主席布朗特（Michael Brand）要求总理默克尔在访问中国期间对北京干预公民自由权利的做法予以批评。"对话绝对是重要的，但也不能为了对话而对话"，他在柏林接受德新社采访时表示。</p>
-<p>
-"如果像中国、俄罗斯或者土耳其这样的伙伴国家做出了超越红线的事情，德国政府就必须亮出警示牌，并且要确保对方理解这个信号"，他说，"躲躲闪闪是不能够给自己赢得尊重的，恰恰相反。"</p>
-<p>
-今年5月，北京方面拒绝给这名基民盟政治家发放入境中国的签证，因为他没有按照中国驻德国大使的要求，将涉藏的批评性文章从其个人网页上删除。</p>
-<p>
-默克尔周六夜晚在六名内阁部长和五名国务秘书的陪同下启程飞往北京，周一将参加第四轮德中政府磋商会。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322824/18816885" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18816885_401,00.jpg" alt="China Deutschland Bundeskanzlerin Angela Merkel und Li Keqiang in Heifei " title="去年访华时，默克尔与李克强在合肥"></a>
-<p>去年访华时，默克尔与李克强在合肥</p>
-</div> <p>
-布朗特说，联邦政府已经为取消针对他的入境禁令作了一番努力，"但是中方不为之所动。……议会期望，联邦政府这次不要从北京空手而归。"</p>
-<p>
-他还警告道："我们目前所经历的，是有目的地针对个别议员采取的打破禁忌的行动。事实上，这些行动是针对整个议会的。这是一种系统性的行动。"他指出，有些国家试图通过对议员施加压力、破坏其名誉或者是加以威胁，来达到对有理有据的批评加以阻止的目的，不仅仅在自己国内，而且还在德国，包括阻止德国的议员发声。</p>
-<p>
-布朗特认为，在土耳其的问题上，联邦议院议长拉默特（Norbert Lammert）已经以必要的明确方式表达了正确的立场。"我希望联邦政府也能做到这一点--不管是对土耳其还是中国。"</p>
-<p>
-这位基民盟政治家认为，自从新的政治领导层上台之后，中国人权状况出现了进一步的恶化。"作为德国联邦议院的议员，我们可以对这种现象作斗争。我们有义务为那些在中国因为自由发表言论而受到生命威胁的人发声。"</p>
-<p>
-布朗特指出，长期以来，西藏存在严重的宗教和文化压制现象。"超过140例藏人自焚的事件就是一个警示信号，一个全世界独一无二的人类文化正遭受严重威胁。"</p>
-<p>
-对于中方对其采取的拒签行动，布朗特感到十分愤怒："我以前也和一些践踏人权和试图洗白自己的国家的使节打过交道。然而中国大使的这种试图要挟的做法，让作为德国议院人权委员会主席的我把自己的行程安排和有关人权问题的文章发表都交给北京去审批，这已经达到了一个前所未有的层面。这绝对是无法接受的，也是两国关系的最低点。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J2X1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">首部德中合拍动作片背后的故事</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）“我们听到男女主角的名字时，只觉得不好记，上网搜索后，”制片人凯·尼森（Kay Niessen）稍作停顿，瞪大眼睛说：“哇哦！才发现他们在亚洲这么有名！”</p>
-<p>
-从凯·尼森现在的表情不难想象他当时瞠目结舌的样子。他是德中首部合拍动作片《失控·幽灵飞车》(Out of Control)的制片人之一。</p>
-<p>
-谈到德中的合作缘起，同为本片制片人的苏菁坦言“说来话长”：“近年来，大量投资者和影视公司在中国雨后春笋般涌现。而欧洲的公司很难检验这些新公司的信用。7年前，我开始联系中方的合作对象。我的任务之一就是弄清我们到底可以和谁合作。我和凯见了不少人，有点像相亲结婚，毕竟这是很大的责任，我们不能让这么大的公司铤而走险。”<br><br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19314281" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19314281_404,00.jpg" alt="Film Out of Control" title="凯·尼森（左）和Hermann Joha都是本片的制片人"></a>
-<p>凯·尼森（左）和Hermann Joha都是本片的制片人</p>
-</div>
-<p>据苏菁介绍，和中国新原野娱乐传媒有限公司有关这部电影的交流与合作是从两年前开始的。”去年的上海电影节期间，我们才正式宣布启动合拍，并公布了海报。”她补充说：” 德国Action Concept是欧洲最大动作特效制作公司，而中国是最大的市场之一，这可谓是强强联手的双赢局面。”<br><br>
-谈及这次合作拍片的独特之处，凯·尼森说：“我们收到来自中国的邀约：合拍一部面向中国市场的动作片。由此我们决定专门为这个目的打造一部电影，而不是像美国电影那样只是加一些和中国有关的场景。这是一个发生在德国的中国故事，一部拥有国际范儿的中国电影。”</p>
-<p>
-<strong>两国差别之巨星的待遇</strong></p>
-<p>
-这部影片有来自中国，韩国，美国和德国的演员。虽说动作片是世界通用的电影语言，但是当德中团队凑到一起拍摄电影时，语言障碍、文化冲突还是在所难免的。</p>
-<p>
-亚洲明星的随行人员之多，着实让德国制片方大开眼界。凯·尼森回忆数月的拍摄经历说：“拍摄时遭遇的最大文化冲突就是如何对待一个巨星。”“虽然我们之前也有和他国公司的合作，但基本都是欧美国家。欧美明星一般会随身带两、三个人，但是亚洲的明星拥有多名随从、助理、经纪人、私人化妆师、发型师和服装师等。最后一天拍摄时，我们要给亚洲团队拍一张合影，照片上有4个演员和35个随行人员。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294606" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294606_401,00.jpg" alt="Film Out of Control" title="韩国BigBang成员T.O.P的武打场景（右）"></a>
-<p>韩国BigBang成员T.O.P的武打场景（右）</p>
-</div> <p>
-凯·尼森承认刚开始和中方工作人员交流有些困难，“因为人多，会说英文的也不多，所以问题也不少。但是随着拍摄的进行，我们也逐渐习惯了这样的阵容，有些德方的工作人员还学了一点中文。”</p>
-<p>
-虽然惊讶于两位亚洲主角——张柏芝和崔胜铉的知名度，但是凯·尼森表示：“我们还是像对待同事和朋友一样对待他们。他们也很享受整个拍摄过程。他们很喜欢德国。我想他们都还会再来德国。”</p>
-<p>
-苏菁补充道：“张柏芝和崔胜铉已多次向我们表示，我们是他们遇到过的最好团队。”苏菁介绍：“中国的公司一般都会区别对待巨星，他们会想得很多。而德国人的思维方式是简单直接的，德国团队待人也很真诚的。我想，这种单纯的友好最后真的感动了他们，虽然这样的一视同仁可能在中国国内会被视作不够礼貌。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294609" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294609_401,00.jpg" alt="Film Out of Control" title="在德国古堡取景"></a>
-<p>在德国古堡取景</p>
-</div> <p>
-<strong>工作方式亦有差异</strong></p>
-<p>
-拍摄开始的几周，德中团队面临的主要问题居然是中方认为休息时间太多，凯·尼森如是说，“他们来了两周，才拍了两天，他们都要疯了，不停地催促：为什么还不开拍？我们的回答是，我们想让她（主角）先调整时差、适应德国、感到舒适后才拍。演动作片当然不容易，特别对于第一次拍动作片的张柏芝而言，但是整个拍摄过程是很愉快的。”</p>
-<p>
-“我认识的中国制片公司习惯于每天拍摄，15个小时一天”，凯·尼森对比双方的工作方式说:“这是我们在德国不会做的事情。我们有严格的规定，一般会一周拍摄五天，有时最多六天。我们让女主角有足够的休息时间，让她能呈现最好的状态。这也是她很感激的地方。”</p>
-<p>
-目前该片的拍摄已基本结束，制片人正在紧张地进行后期制作。苏菁说：“最初，我主要起到搭桥的作用，不仅要进行语言本身的翻译，更多是文化和思维方式的解释。例如，中国人不是很重视信誉，而在德国信誉则是根本，要守时，做事要准确，我必须让他们保住这份信誉，否则我的德国公司会不再相信他们，即使我知道也许可能不是他们的错。而德国人严谨的同时却不够灵活，我则要让中国人知道，德国人也是可以随机应变的。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294612" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294612_401,00.jpg" alt="Film Out of Control" title="高速公路的爆炸场面"></a>
-<p>高速公路的爆炸场面</p>
-</div> <p>
-苏菁还指出，中国人讲关系、重人情，德国则比较“无情”。凯·尼森举例说，德国的合同强调后果，因为这是标准，而中国则不太想知道后果，不同国家有不同标准，双方都要让步。我们达成协议后，迄今为止，还没有要拿出合同对峙的局面。”</p>
-<p>
-回忆帮助双方沟通的过程，苏菁做了这样的比喻：“德国人造房子，注重地基怎么建，构造如何，但是中国人直接就想到装饰，他们不太关心房子的构造，中文语言决定让他们看到更多情感丰富的画面，他们会想在哪里摆花，在哪里放画，却不关心墙的位置。”</p>
-<p>
-两名制片人都深有体会的感叹：“做先锋工作就要有改变思维方式的准备。譬如我们写的剧本，中方有些提议，我们开始会觉得奇怪，听过解释后，我们则尽量让这些建议在欧洲的文化背景下看起来不突兀。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19294610" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19294610_401,00.jpg" alt="Film Out of Control" title="科隆的Action Concept是欧洲最大的动作特效制片公司"></a>
-<p>科隆的Action Concept是欧洲最大的动作特效制片公司</p>
-</div> <p>
-<strong>观众口味</strong></p>
-<p>
-《失控·幽灵飞车》讲述一位赴德参加红毯的中国超级女星，意外陷入一段惊天阴谋中，与开车的华裔小子和落魄的德国警察，开启顶级豪车大逃生模式。该片预计将于圣诞节和元旦期间在中国上映。</p>
-<p>
-说到中欧观众口味，苏菁说：“中国观众习惯于看好莱坞大片，85、90后都是看好莱坞和日韩电影长大的，他们比欧洲观众更加包容。”</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19314303/19314277" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19314277_404,00.jpg" alt="Film Out of Control" title="在片场的制片人苏菁和导演林韬"></a>
-<p>在片场的制片人苏菁和导演林韬</p>
-</div>
-<p>她强调：“欧洲人有自己的服装口味，当然，韩国的明星有不同的服装要求，因为韩国人对颜值和外表要求很高。而我们则要保证电影的个各方面都看起来非常国际化，不用太考虑特定观众的口味。”</p>
-<p>
-两名制片人对票房持乐观态度，因为观众会很好奇一家德国制片公司携手中韩明星能拍出怎样的电影。凯·尼森笑着说：“毕竟，我们在用德国的方式制作电影”。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 
 </p>
 <p>
