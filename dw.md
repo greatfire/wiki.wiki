@@ -17,6 +17,136 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J5o9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016全球媒体论坛主题：“传媒、自由、价值”</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 随着德国之声台长彼得·林堡（ Peter Limbourg）就新闻和言论自由发表的概括性讲话，2016年全球媒体论坛在波恩拉开帷幕。林堡台长在波恩会议中心举行的开幕式上指出，“只有当人们能够自由交流时，社会才会发生变化。”<br><br>
+例如“他们可以分享其他人的思想和价值观，有机会与那些始终生活在专制政府控制之下的人建立联系。”<br><br>
+新闻自由受到威胁<br><br>
+林堡台长尤其谈到新闻自由度在土耳其的“大幅度”下滑。在土耳其，很多记者被冠以支持恐怖主义的莫须有罪名遭到逮捕。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,676524_4,00.jpg" alt="Zeitungsredakteur im Gefängnis in der Türkei" title="土耳其监狱中关押的媒体人"><p>土耳其监狱中关押的媒体人</p>
+</div>
+<p><br><br>
+谈到土耳其总统埃尔多安（Recep Tayyip Erdogan）时，林堡台长说：“作为土耳其的朋友，看到这位总统的作为感到很可悲。损害土耳其民族声誉的不是他的批评人士，而是他自己。”<br><br>
+林堡台长接着指出，即便在欧洲，新闻自由也并非理所当然。“匈牙利和波兰的民族保守党政府都向那些不同意其政策的记者施加压力。”<br><br>
+德国的民粹主义者称媒体是“谎言媒体。在他们看来，只有他们自己的看法才是‘真理’。”<br><br></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19326897/19326160" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19326160_404,00.jpg" alt="Bonn Global Media Forum GMF 02 | Award Ceremony Limbourg, Ergin und Diekmann" title="德国之声台长与与会代表"></a>
+<p>德国之声台长与与会代表</p>
+</div>
+<p>林堡台长表示，“我们必须清楚地认识到，言论自由的结束就是民主结束的开始。”<br><br>
+媒体必须具有可信度<br><br>
+联邦总统高克通过视频强调了可靠新闻的重要性。他说，“这个世界从未像今天这样拥有如此多的获取信息的可能性。”“但是我们也看到，与此同时操纵和编造信息的可能性也在增加，并被许多人肆无忌惮的利用。”<br><br>
+然而重要的是，我们也可以继续信赖那些经受了考验，已经成为可靠新闻的标志的媒体。“而且这些媒体继续以事实为导向，坚定不移地进行严肃、认真的报道。”<br><br>
+讨论媒体局势<br><br>
+超过100个国家的大约2000名代表出席了此次全球媒体论坛，共同就全球媒体和政治局势与危机展开讨论。<br><br>
+出席论坛的除了记者和政治家之外，也有科学和文化界代表。论坛演讲人包括联邦劳动部部长纳勒斯（ Andrea Nahles），联邦政府人权特使科夫勒（ Bärbel Kofler），英国历史学家和作家马丁·沃克（Martin Walker）以及比利时前首相莱特姆（ Yves Leterme）等。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19326897/19325952" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19325952_404,00.jpg" alt="Bonn Global Media Forum GMF 01 | Opening Ceremony" title="来自100多个国家的约2000名代表出席论坛"></a>
+<p>来自100多个国家的约2000名代表出席论坛</p>
+</div>
+<p><br><br>
+土耳其《自由报》主编获奖<br><br>
+会议期间还颁发了第二届“言论自由奖”。土耳其《自由报》主编埃尔金（Sedat Ergin）因在其祖国勇敢捍卫言论自由成为本年度的“言论自由奖”得主。<br><br>
+此外，全球媒体论坛期间，德国之声还为赢得新媒体大赛的孟加拉、伊朗、德国和印度选手颁发“最佳在线人权活动奖”，以表彰他们为加强互联网言论自由和公民社会所作的努力。<br><br><br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em><br><br></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J5ov?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海争议 各国如何选边站队</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）华盛顿试图在西方和亚洲通过外交手段向中国施加压力，促使其遵守海牙国际仲裁庭即将就南海争议作出的裁决。中国坚持表示不会承认仲裁结果。现在中国在南海问题上得到了一些国家的支持，其中多为非洲和中东国家。</p>
+<p>
+海牙仲裁法庭是在联合国海洋法公约的框架下工作的。尽管美国不是该公约的成员国，但华盛顿希望中国遵循国际法。由于仲裁庭的决议没有强制性，其产生的作用取决于国际社会对此的反应。以下是部分重要国家和组织在此问题上的立场：</p>
+<p>
+<b>东盟</b> </p>
+<p>
+多年来东盟一直试图通过外交途径解决南海争议，但收效甚微，并在10个成员国中造成分歧。东盟各国要对海牙国际仲裁法庭的裁决达成共识将很困难。美国总统奥巴马今年2月同东盟领导人会晤时，各方同意"尊重符合联合国公约的司法和外交程序 "。但亲北京的柬埔寨和老挝拒绝在表述中使用"仲裁"的字眼。</p>
+<p>
+同中国在南海也有领土争议的越南 ，极力支持菲律宾将此案提交国际仲裁，并向法庭递交了一份声明，称越南支持全面落实联合国海洋法公约。</p>
+<p>
+其他东盟国家则因担心激怒中国而普遍不愿明确表达立场。马来西亚和文莱就南海问题鲜有表态，尽管两国在南中国海也有领土诉求。 </p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19326945/19245964" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19245964_404,00.jpg" alt="Philippinen Präsidentschaftskandidat Rodrigo Duterte " title="菲律宾当选总统杜特尔特"></a>
+<p>菲律宾当选总统杜特尔特</p>
+</div> <p>
+印尼和新加坡在南海没有领土诉求，在此争议上表达意见也更多。新加坡外长维文上周表示，国际仲裁的结果造成的影响可能会超出南中国海的范围，"我们不愿承认'强者有理'的规则"。印尼外长不愿说明仲裁结果是否应对双方有约束力，但表示国际法必须得到遵守。 </p>
+<p>
+即使是诉讼的始作俑方菲律宾的态度也难以预料，因为该国新政府将于6月30日上任。当选总统杜特尔特已传达出有意同中国进行双边谈判的信号。 </p>
+<p>
+<b>俄罗斯</b></p>
+<p>
+莫斯科是中国在南海问题上最有力的支持者。俄罗斯外长拉夫罗夫在今年4月访问中国时表示，俄罗斯反对任何不涉南海的外方干预这一争议，以及任何将这一议题国际化的企图。同中国一样，俄罗斯认为领土争议应由当事双方通过直接的双边对话来解决。 </p>
+<p>
+<b>中国在非洲和中东的支持者</b></p>
+<p>
+中国官媒新华社5月20日报道，有超过40个国家已在仲裁问题上表达了支持中国的立场。中国外交部也高调宣布从众多国家政府获得了支持，这些国家基本位于非洲、中东和中亚。只有少数几个国家就此单独发表了声明。</p>
+<p>
+4月下旬中国外长王毅曾表示，中方和文莱、柬埔寨、老挝三国就南海问题达成"四项共识"，但柬埔寨内阁国务秘书帕西潘（Phay Siphan）随后称，柬埔寨与中国并未就南海问题达成新的共识。</p>
+<p>
+华盛顿战略与国际问题研究中心的专家证实，阿富汗、冈比亚、尼日尔、苏丹和瓦努阿图的政府有过官方的表态。中国方面还公布了一份阿拉伯联盟支持中国的声明，但专家表示，尚不清楚该声明是否代表阿盟21个成员国的正式立场。</p>
+<p>
+<b>欧盟和七国集团</b></p>
+<p>
+欧盟呼吁在南中国海有领土诉求的所有国家在国际法的框架内，以和平的方式解决争端。成员包括英、美、法、德、意、日、加拿大的工业七国集团也呼吁各方遵守、执行法庭、仲裁庭在国际法框架下作出的有约束性的决议。 </p>
+<p>
+今年6月，法国国防部长勒德里昂建议欧盟国家海军到亚洲水域巡航，以加强有法可依的航海秩序。他表示，如果这一地区的海上秩序得不到遵守，那么北冰洋和地中海的秩序也将受到挑战。</p>
+<p>
+<b>澳大利亚</b></p>
+<p>
+澳大利亚外长毕晓普今年1月表示，作为代表国际准则的决议，南海仲裁将具有"极为重要"的影响，将就人造岛礁是否能成为领海主权诉求的理由作出"标杆"式的裁决。但澳大利亚并不像美国那样积极地表明立场。澳大利亚与东帝汶之间也有海上边界争议，而澳大利亚也反对通过国际仲裁来解决这一争议。</p>
+<p>
+<b>印度</b></p>
+<p>
+印度对仲裁案件并不持特定的原则性立场，但基本上支持适用国际法的原则。在担心中国在亚洲海域的力量扩张这一点上，印度和美国的态度是相似的。</p>
+<p>
+印度外长表示，所有国家都必须遵守国际法和海事规则。印度已经作出过表率，2014年印度接受了海牙国际仲裁法庭作出的一项裁决，在有关印度与孟加拉国海上边界的争议中，仲裁庭作出了有利于孟加拉国的裁决。</p>
+<p>
+<b>日本</b></p>
+<p>
+日本是最早表示支持菲律宾将南海争议诉诸仲裁的国家之一，并表示中菲两国应执行仲裁决议。日本对中国力图控制南海具有战略意义的海上通道心存忧虑，日本进口原油的80%要经过这一航道。</p>
+<p>
+日本并非在所有争议议题上均支持由第三方介入解决争端的途径。在韩日间的独岛（日本称竹岛）之争上，日本寻求将此争议诉诸海牙国际法院。但在中日钓鱼岛（日本称尖阁诸岛）之争上，日本则表示没有必要采取这一方式。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19326945/19292584" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19292584_404,00.jpg" alt="Taiwan Präsident Ma Ying-jeou" title="马英九今年1月登上太平岛"></a>
+<p>马英九今年1月登上太平岛</p>
+</div> <p>
+<b>韩国</b></p>
+<p>
+与日本相似，韩国也十分依赖途径南中国海的石油进口。但韩国与中国的关系更为密切，在南海问题的表态上也更谨慎。韩国外交通商部表示，南海争端应在国际普遍认可的规则基础上得到解决，韩国将密切关注中菲南海仲裁案的进展。</p>
+<p>
+<b>台湾</b></p>
+<p>
+在南海也有岛屿主权诉求的台湾对国际仲裁庭没有征求台北对此事件的意见表示不满。台北现在最大的担心是位于南沙群岛的太平岛。菲律宾将台湾实际控制的太平岛列入仲裁标的，意外使台湾卷入这场中菲南海主权纠纷。马尼拉希望将太平岛定性为岩礁，台湾担心因此而丧失其作为"岛屿"附带的一系列权益。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5lE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国海警阻拦  菲团体南海登岛行动未果</a>
 </h2>
 <p>
@@ -388,7 +518,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5i5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚美尼亚决议:网民悬赏刺杀土裔德国议员</a>
 </h2>
@@ -1100,116 +1230,6 @@ rechts
 中国证券金融公司发布公告称，将恢复转融资业务182天、91天、28天、14天、7天等五个期限品种，并下调各期限转融资费率。这意味着政策层面上有意要重启"杠杆机制"，鼓励股民借债投资。但众多"伤痕累累"的中国股民们已经不敢再碰"杠杆"。这条新规的推出并没有促成深沪两市交易量大幅攀升。同时，中国一线城市的房地产价格在已经非常高的水平上屡创新高。有分析人士指出，众多投资者已经对近期的中国股市失去信心，撤出的资金中有很大一部分流入房地产市场。不止一线城市，就连许多二三线城市的房价也进入了"疯牛"时代。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J59A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔抵达北京开始访华行程</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔周日抵达北京，准备参加第四轮中德政府磋商会议。据估计，她可能会在这次会谈中提到对于中国工业产能过剩和人权状况的担忧。</p>
-<p>
-默克尔此行有六名部长和五名国务秘书陪同出访，周日晚些时候他们将会分别与中方的高层代表举行会谈。</p>
-<p>
-据悉，默克尔周日下午在中国科学院发表了演讲，被授予名誉博士学位。随后她还要在颐和园和中国总理李克强会面。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19324356/19324363" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19324363_401,00.jpg" alt="China Merkel in Peking erhält Ehrendoktorwürde" title="默克尔获得名誉博士头衔"></a>
-<p>默克尔获得名誉博士头衔</p>
-</div> <p>
-默克尔还表示，她将在此次访华期间与北京当局谈及中国即将在2017年实施的《境外非政府组织管理法》。她希望，所有为德中带来双赢局面的政治基金会以及其它非政府组织不要因为新法案受到负面影响。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E6%AC%B2%E8%B0%88ngo%E6%B3%95%E9%92%A2%E9%93%81%E5%B8%82%E5%9C%BA%E5%8D%B1%E6%9C%BA/a-19323809" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华欲谈NGO法、钢铁市场危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔周六晚间启程前往北京，此行的主要目为参与中德政府磋商。她在行前表示，磋商机制对两国而言有着“重要意义”。默克尔透露，她将在访华期间谈及《境外NGO管理法》以及钢铁产品问题。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%B6%E5%B1%9E%E7%9B%BC%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A9%E9%AB%98%E7%91%9C%E7%A6%BB%E5%A2%83%E5%B0%B1%E5%8C%BB/a-19323296" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家属盼默克尔助高瑜离境就医</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜希望能赴德国就医，但中国当局拒绝让正处于保外就医、监外执刑状态的高瑜离境。在德国总理默克尔访华前夕，高瑜家属请求默克尔为其发声。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>德国工业界正在寻求更多的保护以抵御倾销，并且呼吁中国降低过剩的产能。因为严重过剩的工业产能已经给欧洲市场造成了巨大的压力，欧盟方面也就此发表声明以示担忧。</p>
-<p>
-此外，在默克尔启程访华之际，中国资深记者高瑜的胞弟及儿子将希望寄托于默克尔，希望默克尔在访华期间能为高瑜发声。高瑜的胞弟高卫对德新社表示："我们希望这些问题能尽快获得解决。"</p>
-<p>
-高瑜被诊断患有心脏病。家属表示，她在中国无法获得养老金及其它福利，无法取得长期的医疗照顾。尽管高瑜已经获得到德国就医的签证并持有护照，中国政府仍拒绝允许高瑜出境。德国政府高层多次出面协调但皆未取得成果。</p>
-<p>
-周六，人权组织大赦国际表示，默克尔应该敦促北京立即停止对人权律师和活动人士的打压，并且释放一些自从去年夏天就被监禁的维权人士。</p>
-<p>
-该组织中国问题研究院倪伟平（William Nee）表示："我们也呼吁中国当局停止对一些个人和组织的迫害罪行，包括藏族、维吾尔、蒙古族和其他少数民族群体，他们只不过是在行使自己的言论、宗教和信仰自由而已。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J1Qp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">传媒、自由、价值-德国之声2016全球媒体论坛即将开幕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）本月13日至15日，德国之声主办的第9届全球媒体论坛将迎来约2300名代表。本年度论坛主题为"传媒、自由、价值" 。来自100多个国家的代表中不乏媒体人士、科学家、政治家、艺术家和维权人士。论坛安排了不下40场各种活动，代表们可从搜寻到自己最感兴趣的东西。即将卸任的联合国气候变化护秘书处执行秘书菲格雷斯（Christiana Figueres）将作闭幕演讲。</p>
-<p>
-<b>专题讨论、互动、交谈</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19310075/18539383" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18539383_404,00.jpg" alt="GMF Workshop: Political and crisis Ute Schaeffer" title="2015全球媒体论坛工作坊之一"></a>
-<p>2015全球媒体论坛工作坊之一</p>
-</div>
-<p>在本届全球媒体论坛上，德国之声也将不只是组织者。在会议期间，将制作多个交谈节目，各位代表可以现场参与。其中包括取名为"Shababtalk（青年交谈）"的节目、古巴女记者桑切斯（Yoani Sanchez）主持的形式新颖的有关人权的采访节目。</p>
-<p>
-德国之声台长林堡（Peter Limbourg）这样概括了本届全球媒体论坛为自己提出的要求：提供以解决问题为指向的专题讨论、互动手段和给人以启迪的交谈平台；讨论数字化战略对国际传媒未来的意义；讨论人权和全球范围不断增加的对媒体自由和对文化艺术自由的限制；讨论政府运作和开发合作；对传媒的作用和新闻业未来走向的讨论贯穿其中。</p>
-<p>
-<b>"思想空间"</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19310075/18538699" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18538699_404,00.jpg" alt="GMF 2015 Closing ceremony" title="德国之声台长林堡在2015全球媒体论坛上作闭幕发言（2015.6.24）"></a>
-<p>德国之声台长林堡在2015全球媒体论坛上作闭幕发言（2015.6.24）</p>
-</div>
-<p>论坛执行干事洛伊施（Patrick Leusch） 表示，他尤其希望本届论坛能依据德国之声"为思想制作（made for minds）"的宗旨成为一个"思想空间（place for minds）"。他指出，如果的确重视这一点，那么，就应给人们提供一个平台，这些人带来与众不同的东西，愿意从其特殊的位置出发让这个世界出现某种改变。他们可以是博客，可以是在平民社会领域、在自己所在的村里、在自己的社团里促成某些改变的某个非政府组织的成员，也可以是政治决策人。</p>
-<p>
-<b>言论自由奖和最佳网上行动奖</b></p>
-<p>
-对洛伊施来说，本届全球论坛的最重要活动分别是言论自由奖和Bobs最佳网络行动派大奖的颁奖仪式。本届全球论坛言论自由奖得主是土耳其报纸《自由报》（Hürriyet）的主编埃尔金（Sedat Ergin）。除言论自由奖外，论坛第二天还将举行本届德国之声Bobs 新媒体大赛的颁奖典礼。得到国际承认的这个大奖的本年度得主分别是孟加拉国的一个公民记者项目、伊朗的一名App开发人（该App可在"风俗警察"行动前发出警报）、印度国内一个声讨对女性硫酸攻击的运动以及德国“政治之美中心”。</p>
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
