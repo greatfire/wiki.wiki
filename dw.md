@@ -17,6 +17,147 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J4S1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：整顿航空公司需要决心和策略</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）克里斯托弗·穆勒（Christoph Müller）是航空界处理"疑难杂症"的专家。 他虽然无法挽救比利时航空公司在2001年脱离破产的命运，但是却帮助了爱尔兰航空公司扭转了乾坤。2015年3月，他离开爱尔兰航空公司，前往吉隆坡，以挽救遭到重创的马来西亚航空公司。当时，马航两起空难发生后，已经陷入经济困境：先是2014年3月坠毁于太平洋、至今未寻获的MH 370；然后是2014年7月，另一架飞机被击落于乌克兰。尽管如此，克里斯托弗·穆勒还是在2015年初在吉隆坡接手了这份工作。他管理期间，马航经济状况似乎重回正轨，但是穆勒出人意外地在合同期进行到一半时，就决定于9月辞职。</p>
+<p>
+<i><strong>德国之声：穆勒先生，你为什么喜欢坐（飞行员）弹射座椅？</strong>（德语引申义为风险大、坐不稳的职位--译者注）</i><br>
+穆勒：迄今为止，我只在弹射座椅上坐过一次，那是在一个"幻影"战斗机上，那时我12岁。</p>
+<p>
+<strong><i>德国之声：但是您作为老板管理过的每一家航空公司，当时的领导职位都没有人愿意接手，因为它们都被视为</i><i>"</i><i>弹射座椅</i><i> "</i><i>。</i></strong></p>
+<p>
+穆勒：我不知道，但是我从这些工作中都得到了许多乐趣，也没有后悔。马航对我而言，不是最困难的工作，也不属于临危受命。马航实施的是一个整顿方案，而不是什么神秘行动。</p>
+<p>
+<strong><i>德国之声：也就是说，您在困境中反而得到乐趣？</i></strong></p>
+<p>
+穆勒：也有律师或是医生会接手看似没有希望的病人或案子。我认为我在这些航空公司遭遇困境时的角色类似于急救医生。我不是存着"赌一把"的心态。我之前会仔细了解，不会在任何情况下都接手。所有我曾接手的航空公司，接手前我都认为它们是能够通过整顿走出困境的。</p>
+<p>
+<strong><i>德国之声：您的整顿成果什么时候才会通过马航的资产负债表显示出来？</i></strong></p>
+<p>
+穆勒：计划在2018年正式开始盈利。2016年还会亏损，但是情况远好于预期，如果油价持续走低，可能更早就会达到盈利，但是这只是猜测。总体而言，公司的运营已经重上轨道。</p>
+<p>
+<strong><i>德国之声：马航在经历了两次空难后，处境极其艰难。是什么吸引你来到这里工作的？</i></strong></p>
+<p>
+穆勒：马来西亚航空公司有着引以为豪的历史，是除新加坡航空公司以外，亚洲服务文化的缩影。从宏观经济角度看，除非做出疯狂的举动，让这个航空公司不赚钱都不容易。马来西亚在过去55年中，几乎每年的经济增长都超过5%。马航经历了许多不幸，许多决心不足的整顿项目都半途而废。与之相比，比利时航空对我来说是一个更加棘手的案例，因为公众根本不知道，这个公司的运营状况实际上有多么糟糕。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19321681/17559849" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17559849_401,00.jpg" title="对失事的MH 370的寻找已经超过两年，仍没有结果。"></a>
+<p>对失事的MH 370的寻找已经超过两年，仍没有结果。</p>
+</div> <p>
+<strong><i>德国之声：您到来时，遇到了什么情况？</i></strong></p>
+<p>
+穆勒：尽管当时政府已经不止一次做出宣布，但实际上根本没有展开任何的整顿。换句话说，救护车还在绕着医院开呢。两万名员工中的许多人实际上无事可做。我曾经在走过机库时，发现那里的人都睡着了。因此我必须大幅裁员达6000人。这可能是航空业中规模最大的裁员。</p>
+<p>
+<strong><i>德国之声：但是马航最大的问题似乎是</i><i>"</i><i>裙带风</i><i>"</i><i>？</i></strong></p>
+<p>
+穆勒：是的，马航陷入困境，至少有一半的原因可以追溯到这个问题：一直以来，所有的采购--小到购买一支铅笔，大到购买价值两亿美元的飞机，支付的价格总比市场价贵20-25%。是否只是因为我们的谈判技巧不佳，我先不谈。腐败在马来西亚也是属于犯法行为。我们曾有两万家供应商，无法从其中任何一家那里得到批发折扣。现在我们有4000家供货商。目标是减到2000家。马航主要是从成本方面进行整顿。</p>
+<p>
+<strong><i>德国之声：在普通员工那里，您非常受欢迎，在那些因为整顿损失了数百万美金的高层那里，大概不怎么受待见。您怎么处理这个情况？</i></strong></p>
+<p>
+穆勒：对此我不予置评，但是很显然，我们必须齐心协力。普通员工和我之间的良好关系也是相互的。这些人对他们自己国家的航空公司有一种强烈的责任感。这是我在马来西亚以外的地方没有见到的。这也是公司至今没有改名的原因，尽管我认为（改名）是必须的。</p>
+<p>
+<strong><i>德国之声：但是这不会由您来实行，因为您九月就要离开了。您没有一种抛下这里的员工不顾的感觉吗？</i></strong></p>
+<p>
+穆勒：我非常反对这种说法，因为我自身（对于离开）非常非常难过。</p>
+<p>
+<strong><i>德国之声：那您为什么要离开呢？您的</i><i>"</i><i>个人原因</i><i>"</i><i>是什么？</i></strong></p>
+<p>
+穆勒：对此我不想说。</p>
+<p>
+<strong><i>德国之声：您会很快继续在别的地方作</i><i>"</i><i>航空业的急救医生</i><i>"</i><i>吗？</i></strong></p>
+<p>
+穆勒：以我现在54岁的年龄，退休还为时尚早。我肯定会开始新的工作的，但是现在还没有。</p>
+<p>
+<strong><i><i>德国之声：</i>还是您现在终于能够开始您计划已久的"休整</i><i>长假"</i><i>？</i></strong></p>
+<p>
+穆勒：那可能将是第三次无果而终的尝试。</p>
+<p>
+克里斯托弗·穆勒是航空航天业的专家，他将作为马来西亚航空公司首席执行官工作到今年九月。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J5b2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：恐怖袭击让美国面临严峻考验</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)恐怖袭击至少会有两个目标：造成死伤、破坏开放社会。因此，造成50多人身亡的奥兰多夜总会恐怖袭击不仅仅是一个可怕的悲剧，也代表了一种严重的威胁。</p>
+<p>
+这场袭击，恰恰发生在美国面临考验的关键时刻。美国现在正开始一场混战，这场混战可不只事关下届总统人选，还事关这一强大的国家今后将走向何方这一重大问题。美国到底是会继续由奥巴马开启的进步路线，还是会撤消奥巴马所取得的成就？</p>
+<p>
+<b>大法官的人选</b></p>
+<p>
+在美国，总统的权力有限。在医疗体系改革、关闭关塔那摩监狱等问题上，奥巴马常常会酸楚地体会到这一点。美国的两党政治体系越来越倾向于对立，而不是妥协，因此，总统就一直仰仗于最高法院的支持。而这次选战之所以如此关键，其一大原因就是最高法院。大法官对这个国家有着极其深远的影响。同性恋是否能结婚、跨性人究竟该使用哪个厕所，这些问题最终都是由最高法院的大法官来决定。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%85%B0%E5%A4%9A%E6%9E%AA%E5%87%BB%E6%A1%88%E6%9E%AA%E6%89%8B%E5%AE%A3%E7%A7%B0%E6%95%88%E5%BF%A0%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-19325564" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥兰多枪击案：枪手宣称效忠"伊斯兰国"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国总统奥巴马形容奥兰多夜总会枪击事件是恐怖和仇恨行为。美国联邦调查局（FBI）称，事件已致50人死亡。与此同时，有关枪手的更多细节曝光。 (13.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E9%85%92%E5%90%A7%E6%9E%AA%E5%87%BB%E4%BA%8B%E4%BB%B6%E8%87%B4%E4%B8%A5%E9%87%8D%E4%BC%A4%E4%BA%A1/a-19324536" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">佛罗里达酒吧枪击事件致严重伤亡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周日凌晨在美国佛罗里达州奥兰多市中心一家同志夜总会发生的枪击事件已经造成50人死亡，53人受伤。美联社称其为美国历史上最严重的枪击事件。 (12.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%B8%8C%E6%8B%89%E9%87%8C%E8%88%8C%E6%88%98%E8%B6%8B%E4%BA%8E%E7%99%BD%E7%83%AD%E5%8C%96/a-19303895" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">特朗普、希拉里舌战趋于白热化</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着时间推移，美国共和党与民主党总统候选人互相攻击时的措辞也越来越激烈。希拉里称，特朗普当选将会成为一个“历史错误”，将美国带入经济危机与战争。而特朗普则回击，称希拉里的演讲虚伪而无聊。 (03.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+大法官的任命都是终身制，因此他们的任期都远远长于总统任期。现在，一个大法官位置出现了空缺，还有几名大法官年岁已高，因此，下届美国总统很有可能将至少任命两名最高法院大法官。</p>
+<p>
+<b>恐怖袭击被利用</b></p>
+<p>
+恰恰在总统选战刚刚进入白热化阶段之时，发生了可怕的奥兰多恐怖袭击。袭击才刚刚发生，特朗普的支持者就有意利用此事件。考虑到袭击者可能的特定宗教背景，支持者在推特上就特朗普的反伊斯兰方针表示祝贺。他们还借此攻击民主党参选人希拉里·克林顿的团结穆斯林的立场。特朗普支持者想要利用公众的恐惧来让特朗普占据有利位置。现在，特朗普的民粹风格似乎很受不少美国人的欢迎，他们都愿意相信那种救世主般的承诺，全然没有意识到一个封闭、处处受监控的社会将会是什么样子。</p>
+<p>
+特朗普说，他要带给美国以昔日的荣光；他所指的美国，应该就是一个由没有移民背景的强势男性所领导的国度。他的基本纲领就是：禁止穆斯林入境、怀疑墨西哥裔法官、针对女性的性别歧视言论。</p>
+<p>
+<b>天生的煽动家</b></p>
+<p>
+这名天生善于煽动的人物，将最大程度地利用奥兰多的惨剧。恐怖袭击会对每一个开放的社会构成巨大的挑战，它抛出了一些非常复杂的问题：我们的自由究竟价值几何？我们愿意为开放的社会承担多大的风险？</p>
+<p>
+恐怖主义引发了一些民众的愤恨与仇恨情绪。对于政治界以及公众而言，此时保持冷静理智非常困难。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19326084/18846743" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18846743_404,00.jpg" alt="Pohl Ines Kommentarbild App "></a>
+
+</div> <p>
+去年巴黎袭击后，法国总统奥朗德实现了这一目标，他有效地引导了公众情绪。但是在当下的美国，正进行着一场前所未有的选战。美国能否避开伊斯兰极端主义恐怖分子布下的陷阱、滑向自由价值的反面？基于开放式移民社会的美国梦，能否得到捍卫？就目前来看，盲目的愤怒占上风的可能性不小。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J5WY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赴港申请遭驳回 马英九改发表视频演说</a>
 </h2>
 <p>
@@ -867,84 +1008,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4nA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">民调：克林顿继续明显领先于特朗普</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）最新民调结果显示，在本次美国总统大选过程中，民主党派候选人希拉里的支持率继续领先于共和党候选人特朗普。在一份由调查机构Ipsos和路透社组织的民调中，46%的受访者表示将在今年11月的总统大选中把选票投给前国务卿克林顿。特朗普的支持率则只有34.8%。另有19.2%的受访者不支持这两者中的任何一位。</p>
-<p>
-作为曾经的"第一夫人"，克林顿虽然在本周二（6月7日）的初选中巩固了自己作为民主党唯一候选人的地位，但除此以外却无法再从中有新的收获。她相对于特朗普的领先优势与一周前的民调结果没有什么不同。而特朗普在5月份稳拿党派内候选人的位置后，已经改变了自己支持率落后两位数的面貌，曾经一度几乎和克林顿平分秋色，如今又有所退步。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322992/19320066" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19320066_401,00.jpg" alt="USA Präsidentschaftswahlkampf Barack Obama unterstützt Clinton" title="美国总统奥巴马已经宣布支持克林顿"></a>
-<p>美国总统奥巴马已经宣布支持克林顿</p>
-</div> <p>
-本周三，现任美国总统奥巴马正式宣布支持克林顿成为他的继任者。在一个视频中，奥巴马表示："过去数月里，数百万美国人已经表达了自己的意见，今天我也想这样做。"克林顿在自己的网页上公开了这个视频。之前，奥巴马和克林顿党内的挑战者桑德斯在白宫进行了会晤。后者表示，还不愿意放弃此轮总统竞选。但从统计结果来看，桑德斯没有任何获胜的机会。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322992/19295031" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19295031_401,00.jpg" alt="USA Donald Trump Memorial Day" title="特朗普和摩托党在一起"></a>
-<p>特朗普和摩托党在一起</p>
-</div> <p>
-特朗普对奥巴马上述视频的回应包括在推特上公开了奥巴马2008年的一个竞选视频。在此视频中，奥巴马当时称对手克林顿是机会主义者，并不可信。</p>
-<div>
-<blockquote class="twitter-tweet" data-lang="de"><p lang="en" dir="ltr">I rarely agree with President Obama- however he is 100% correct about Crooked Hillary Clinton. Great ad!<a href="https://t.co/aOvVsZfAW3">https://t.co/aOvVsZfAW3</a></p>&mdash; Donald J. Trump (@realDonaldTrump) <a href="https://twitter.com/realDonaldTrump/status/741311272818475008">10. Juni 2016</a></blockquote></div>
-<div>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script></div>
-<p>
-对此，克林顿本周四同样通过推特予以反击，赢得了支持者们的热烈反响。克林顿在一个推文中呼吁特朗普"删除您的帐号"。几小时内，克林顿的支持者们将这条信息传播了数十万次。克林顿的一位发言人表示，这是到目前为止克林顿在此次总统大选中所获得的最大的"重推"（Retweeting）成果。</p>
-<div>
-<blockquote class="twitter-tweet" data-lang="de"><p lang="en" dir="ltr">Delete your account. <a href="https://t.co/Oa92sncRQY">https://t.co/Oa92sncRQY</a></p>&mdash; Hillary Clinton (@HillaryClinton) <a href="https://twitter.com/HillaryClinton/status/740973710593654784">9. Juni 2016</a></blockquote></div>
-<div>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script></div>
-<p>
-与克林顿不同，共和党人特朗普几个月来频繁通过在推特上发表激烈言论来保持自己的关注度。这个短消息平台经常是特朗普向对手及少数派民众发起攻击的媒介。针对克林顿的攻击，特朗普讽刺的反击道："您手下的823名工作人员得花了多久，才想出来这么一句话?"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J4l3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">最新民调：英国脱欧派领先</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在英国就其未来举行全民公投的2周前，一次最新民意测验结果表明，支持脱离欧盟的英国公民数量领先。据英国《独立报》委托ORB研究所进行的调查结果，支持脱离欧盟的公民占55%。</p>
-<p>
-相反，只有45%的英国人希望英国继续留在欧盟。与其它多次调查结果所不同的是，受访者只有正反两个选项，不能选择"尚未决定"。</p>
-<p>
-据《独立报》报道，与4月份举行的民意调查结果相比，脱欧派增加了4个百分点，是自一年前首次进行相关调查以来的最高比例。当时，支持英国留在欧盟的公民所占比例还高出10个百分点。</p>
-<p>
-此前也有其它一些脱欧派领先的民调结果，不过两个阵营之间的差距明显小于目前《独立报》的调查结果。值得注意的是，在大多数情况下，网上民意调查所得出的脱欧支持率通常高于电话调查的比例。、、、</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19322861/19297729" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19297729_401,00.jpg" alt=" Kultur.21 Das Kulturmagazin " title="6月23日英国人将就是否脱离欧盟做出决定"></a>
-<p>6月23日英国人将就是否脱离欧盟做出决定</p>
-</div> <p>
-英国民意调查研究所近日为《独立报》进行调查时，共询问了2000名受访者的意见。由于去年对议会选举进行的民调结果有误，令该研究所面临压力。当时的选举结果与预测结果相反，卡梅伦首相领导的保守党获得绝对多数。</p>
-<p>
-<b>英镑和欧元贬值</b></p>
-<p>
-英国脱离欧盟的可能性加剧了金融市场的紧张气氛。英镑继续贬值。公投前期的不确定性也使欧元受到影响。美国华尔街交易所和德国股票市场都蒙受损失。</p>
-<p>
-法兰克福一位股票经纪人说，"气氛很糟糕"。达克斯指数远远低于一万点的重要心理关卡。达克斯指数以9834点收盘，跌幅2.5%。金融专家们估计，如果英国人6月23日赞成脱离欧盟，将会引发全球股市动荡。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
