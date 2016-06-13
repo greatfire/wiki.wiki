@@ -32,13 +32,13 @@
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
 <p>
-	<small> ============== 4分钟前</small>
+	<small> ============== 9分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/shanghai-pudong-airport-explosion-wounds-4/" target="nyt-mirror">上海浦东机场爆炸：男子引爆炸药后割颈</a>
 </h2>
 <p>该男子在值机柜台引爆了装在啤酒瓶中的爆炸物，随后用匕首划割自己颈部后倒地；嫌疑人身份及动机不明。爆炸共造成四人受伤，其中有一名外籍公民；浦东机场未因此关闭。                Aly Song/Reuters                爆炸发生后，武警在上海浦东国际机场守卫。官方表示，这起事件由一名携带自制爆炸装置的男子引发。                上海——警方和机场官方发布的消息显示，上海浦东国际机场办理登机手续的区域周日发生爆炸，导致至少四人受伤。这场爆炸由一名携带自制炸药装置的男子引发。浦东机场是中国最繁忙的机场之一。一些乘客描述了午后不久令人恐惧的时刻。当地新闻...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/t13orlando/" target="nyt-mirror">奥兰多枪击案凶手曾报警称效忠ISIS</a>
 </h2>
