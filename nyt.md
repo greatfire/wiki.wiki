@@ -98,7 +98,7 @@
 </h2>
 <p>参加竞选活动时，特朗普常常吹嘘自己在大西洋城的成功，他会把同样的商业能力带到椭圆形办公室，像经营自己的公司那样经营美国。但各种档案记录给出了相反的说法。                Mark Makela for The New York Times                在十年时间里，当大西洋城的其他赌场欣欣向荣时，特朗普的赌场却表现不佳。                                    Mark Makela/Reuters                    2014年10月，组成Trump这个单词的字母被人从特朗普广场赌场的外立面上拆下来。      ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥���多同志夜店发生枪击，约50人死亡</a>
 </h2>
