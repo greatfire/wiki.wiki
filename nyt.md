@@ -110,7 +110,7 @@
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Phelan M. Ebenhack/Associated Press                                                                                            据当地警方称，大约50人在枪击中丧生，至少53人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜店内开枪。警方称已将袭击定为“恐怖事件”...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/warcraft-review/" target="nyt-mirror">《魔兽》的最佳观赏之道？</a>
 </h2>
