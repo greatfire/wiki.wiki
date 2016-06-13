@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/shanghai-pudong-airport-explosion-wounds-4/" target="nyt-mirror">上海浦东机场爆炸：男子引爆炸药后割颈</a>
+</h2>
+<p>该男子在值机柜台引爆了装在啤酒瓶中的爆炸物，随后用匕首划割自己颈部后倒地；嫌疑人身份及动机不明。爆炸共造成四人受伤，其中有一名外籍公民；浦东机场未因此关闭。                Aly Song/Reuters                爆炸发生后，武警在上海浦东国际机场守卫。官方表示，这起事件由一名携带自制爆炸装置的男子引发。                上海——警方和机场官方发布的消息显示，上海浦东国际机场办理登机手续的区域周日发生爆炸，导致至少四人受伤。这场爆炸由一名携带自制炸药装置的男子引发。浦东机场是中国最繁忙的机场之一。一些乘客描述了午后不久令人恐惧的时刻。当地新闻...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/t13orlando/" target="nyt-mirror">奥兰多枪击案凶手曾报警称效忠ISIS</a>
 </h2>
 <p>FBI曾调查过马廷两次，怀疑他与恐怖主义有联系，却未找到罪证。伊斯兰国宣布对枪击案负责，但联邦官员称目前没有证据显示凶手与ISIS有直接联系。                Steve Nesius/Reuters                                                    via MySpace                    奥马尔·马廷                    佛罗里达州奥兰多——周日凌晨，一名宣誓效忠伊斯兰国(Islamic State)的持枪歹徒在一家人头攒动的同性恋夜总会杀害50人，伤53人。凶手名为奥马尔·马廷(Oma...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160607/obama-is-eager-to-hit-the-stump-for-hillary-clinton-and-shred-donald-trump/" target="nyt-mirror">为保政治遗产，���巴马将助阵希拉里</a>
 </h2>
 <p>奥巴马的顾问称，总统认为继任者来自民主党这一点对自己的政治遗产至关重要，迫不及待地想要开始帮克林顿竞选。奥巴马最早将于本周正式支持克林顿的候选资格。                Zach Gibson/The New York Times                奥巴马总统上周在印第安纳州埃尔克哈特。在那里，他反对共和党的经济议程，并对稳获共和党提名的唐纳德·J·特朗普发起了声讨，但他未直接说出特朗普的名字。                                    Damon Winter/The New York Times                    200...</p>
-<p>
-	<small> ============== 5天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160607/hermes-birkin-most-expensive-bag-ever-sold/" target="nyt-mirror">为了升值，买���金不如买包</a>
-</h2>
-<p>随着一款爱马仕柏金包在香港佳士得的拍卖会上成为史上最贵的手袋，名牌包二级市场逐渐浮出水面。对于藏家来说，这些包不仅仅是时尚配饰，更是一种投资，升值表现好过黄金。                Lam Yik Fei for The New York Times                香港佳士得拍卖会上，一只爱马仕喜马拉雅柏金包激起了买家的狂热。它是“世界上最珍贵的手袋”。                                    Lam Yik Fei for The New York Times                    这款12英寸的手袋拥有白金配件，镶嵌着...</p>
 <p>
 	<small> ============== 5天前</small>
 </p>
