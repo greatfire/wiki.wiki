@@ -178,7 +178,7 @@ rechts
 <font size="3"><span style='font-family: "Arial", "sans-serif"; color: #222222'>“</span><span lang="ZH-CN" style='font-family: "SimSun", "serif"; color: #222222; mso-fareast-font-family: SimSun; mso-bidi-font-family: SimSun'>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</span><span style='font-family: "Arial", "sans-serif"; color: #222222'>”<p></p></span></font></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5o9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016全球媒体论坛主题：“传媒、自由、价值”</a>
 </h2>
@@ -308,7 +308,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5lE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国海警阻拦  菲团体南海登岛行动未果</a>
 </h2>
@@ -842,7 +842,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5b2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：恐怖袭击让美国面临严峻考验</a>
 </h2>
@@ -915,7 +915,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5WY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赴港申请遭驳回 马英九改发表视频演说</a>
 </h2>
