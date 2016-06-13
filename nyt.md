@@ -32,7 +32,7 @@
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/shanghai-pudong-airport-explosion-wounds-4/" target="nyt-mirror">上海浦东机场爆炸：男子引爆炸药后割颈</a>
 </h2>
@@ -44,7 +44,13 @@
 </h2>
 <p>FBI曾调查过马廷两次，怀疑他与恐怖主义有联系，却未找到罪证。伊斯兰国宣布对枪击案负责，但联邦官员称目前没有证据显示凶手与ISIS有直接联系。                Steve Nesius/Reuters                                                    via MySpace                    奥马尔·马廷                    佛罗里达州奥兰多——周日凌晨，一名宣誓效忠伊斯兰国(Islamic State)的持枪歹徒在一家人头攒动的同性恋夜总会杀害50人，伤53人。凶手名为奥马尔·马廷(Oma...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了解奥兰多枪击案</a>
+</h2>
+<p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/jinmen-taiwan/" target="nyt-mirror">民进党执掌台湾，两岸之间的金门何去何从？</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>冷战时期，金门是美国家喻户晓的名字。虽然许多台湾民众对于台湾是中国组成部分的说法越来越不自在，这些位于两岸间的小岛，似乎有着更为现实的政治考量。                Billy H.C. Kwok for The New York Times                一尊蒋介石的雕像依然巡视着这座岛。在国共内战中输给毛泽东领导的共产党之后，蒋介石于1949年带着国军残部逃到了台湾。                                    Billy H.C. Kwok for The New York Times                    在台湾烈屿的...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/hillary-clinton-bernie-sanders-primary/" target="nyt-mirror">希拉里宣布获得民主党总统候选人提名</a>
-</h2>
-<p>希拉里周二在新泽西州初选中获胜，随后发表讲话，宣布自己获得民主党总统候选人提名。她对桑德斯表示了赞扬，呼吁他的支持者加入到对抗特朗普的阵营中。                    Doug Mills/The New York Times                                        周二，希拉里·克林顿(Hillary Clinton)在新泽西州初选中压倒性地获胜，宣布赢得民主党总统候选人提名。她随即呼吁佛蒙特州参议员伯尼·桑德斯(Bernie Sanders)的支持者和自己团结起来，共同对付唐纳德·特朗普(Donald Trump)。然而，与克林顿机器——...</p>
-<p>
-	<small> ============== 5天前</small>
 </p>
 <table>
     <tr>
