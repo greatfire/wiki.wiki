@@ -134,7 +134,7 @@
 </h2>
 <p>中国地方省市的官员和企业正在抵制北京关闭低效能工厂的行动。钢铁行业内面临产能过剩和债务危机，为经济增长拖后腿。但哪怕是关掉最有问题的工厂，也困难重重。                Nicola Longobardi for The New York Times                松汀钢铁厂的大烟囱在周边环境中颇为显眼。                                    Nicola Longobardi for The New York Times                    一辆货运列车从松汀钢铁厂驶离。                      ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160612/the-chinese-hackers-in-the-back-office/" target="nyt-mirror">卷入中美黑客大战的普通美国人家</a>
 </h2>
