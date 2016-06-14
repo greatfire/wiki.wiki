@@ -156,7 +156,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6SR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IWF中国行   结论不乐观</a>
 </h2>
@@ -639,7 +639,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J611?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">微软宣布将收购领英</a>
 </h2>
