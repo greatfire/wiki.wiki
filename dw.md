@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6LK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普下令"封杀"华盛顿邮报采访其竞选</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）预期成为美国共和党总统侯选人的特朗普被《华盛顿邮报（Washington Post）》的批评性文章激怒，下令今后禁止该报进入其竞选活动场地采访报道。特朗普在社交媒体Twitter上称这份被视为严肃、可信的报纸报道"不诚实和具有欺骗性"。随后，该报进入特朗普竞选活动的采访证被立即撤销，原因是邮报进行了"难以置信的错误报道 "。</p>
+<p>
+《华盛顿邮报》总编辑马丁·巴隆（Martin Baron）拒绝这一指控，指责特朗普撤销采访证的举动是对新闻自由与独立的否定。《华盛顿邮报》还会继续对特朗普的竞选进行报道，"会一如既往地以诚实、真实、准确、积极及毫不畏惧的态度报道。"</p>
+<p>
+<b>"放弃记者的新闻操守"</b></p>
+<p>
+特朗普竞选总部指责在争夺读者关注的竞争中《华盛顿邮报》放弃了自己的新闻操守。特朗普竞选总部发表的一份声明中称，"我们感觉不再需要与这样一家媒体合作了。"过去几个月，特朗普已先后取消了新闻网站"Buzzfeed"、赫芬顿邮报（Huffington Post）和新闻网"政客（Politico）"对其竞选演讲和新闻发布会的采访权。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328954/19327939" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19327939_401,00.jpg" alt="USA Donald Trump gibt Autogramm auf Zeitung" title="特朗普为报纸签名（资料图片）"></a>
+<p>特朗普为报纸签名（资料图片）</p>
+</div> 
+<p>
+特朗普对《华盛顿邮报》做出的取消决定是受到该报早前对奥兰多枪击事件报道的影响。特朗普指责奥巴马对极端穆斯林态度软弱。他说，"我们被一个既不够强硬，也不够智慧，甚至理念完全不同的人所领导。"</p>
+<p>
+现在特朗普再次指责《华盛顿邮报》在报道中暗指，他指责奥巴马与奥兰多枪击案有关联。特朗普在周二（6月12日）其70岁生日庆祝活动时写道，"这是可悲的。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6MN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德司法部长：不再容忍一夫多妻</a>
 </h2>
 <p>
@@ -43,7 +75,7 @@
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6Li?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻土耳其大使哈伯离职</a>
 </h2>
@@ -1115,53 +1147,6 @@ rechts
 与此同时，土耳其副总理强尼克里（Nurettin Canikli）周一称，安卡拉正在研究回应德国"亚美尼亚决议"的可能方案。他在内阁会议的新闻发布会上表示，土耳其不可能对此事保持淡然，安卡拉正在商讨推翻此决议的可能性以及可行的应对方案。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5bl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">足球流氓闹事欧洲杯里尔赛场</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧洲杯德国与乌克兰的比赛开始前，两国球迷在法国北部欧洲杯举办地里尔发生暴力冲突。</p>
-<p>
-据"德国体育信息中心"一位发言人说，超过50名德国足球流氓在里尔火车站附近袭击了乌克兰球迷。</p>
-<p>
-<b>高喊右翼激进口号</b></p>
-<p>
-目击者称，闹事者投掷瓶子、椅子和烟雾弹，高呼右翼激进口号，并举起一面帝国战争时期的旗帜。据法国警方称，冲突导致2名乌克兰人受伤。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19326129/19325401" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19325401_404,00.jpg" alt="UEFA EURO 2016 Deutschland - Ukraine - Ausschreitungen in Lille" title="里尔街头聚集的球迷中也有闹事者"></a>
-<p>里尔街头聚集的球迷中也有闹事者</p>
-</div> <p>
-据由8名经验丰富的警察组成的德国警方代表团发自现场的消息，开赛前2小时现场局势尚稳定。局势与马赛的骚乱完全不具可比性。</p>
-<p>
-<b>马赛发生严重骚乱</b></p>
-<p>
-据德国联邦警察公布的消息，他们已经事先阻止21名德国足球流氓前往法国。周日凌晨，德国特里尔市的18名具有暴力倾向的球迷被"锁定"，当天还有另外3人被禁止出境。</p>
-<p>
-在法国南部海港城市马赛，来自俄罗斯和英国的球迷与当地球迷连续3天发生巷战。当局公布消息称，至少44人受伤，多人被拘留。</p>
-<p>
-<b>欧足联发出制裁威胁</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19326129/19325403" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19325403_404,00.jpg" alt="UEFA EURO 2016 Deutschland - Ukraine - Ausschreitungen in Lille" title="法国投入大批警力平息暴力冲突"></a>
-<p>法国投入大批警力平息暴力冲突</p>
-</div>
-<p>欧洲足球联合会威胁将在欧洲杯结束前对英国和俄罗斯球迷进行制裁。欧足联执委会召开紧急会议后宣布，如果球迷之间继续发生暴力冲突，两国球队不得不做好立即回国的准备。</p>
-<p>
-法国政府已经颁布欧洲杯赛区的禁酒令。法国内政部部长卡泽纳夫（ Bernard Cazeneuve）在巴黎表示，"我们已经看到球迷们受到酗酒者的挑衅，导致无法容忍的严重骚乱。"卡泽纳夫强调，行为举止给公共秩序造成威胁的外国球迷有可能被驱逐出境。</p>
-<p>
-<i> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
