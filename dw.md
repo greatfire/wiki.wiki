@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：加强对华合作保障德国工作岗位</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)沈阳是此次默克尔访华的最后一站。她在参观德中合资的华晨宝马工厂时说："此次访华，我们一方面强化了德中合作，另一方面，也没有回避双方的利益分歧。"默克尔还强调了德国大型及中型企业在华经营给德国方面带来的巨大利益。她说，这同样也保障了德国的工作岗位。</p>
+<p>
+与此同时，默克尔也指出，由于中国人正在取得进步，有意生产自己的产品，因此竞争正变得更为激烈。不过，默克尔并没有提到美的有意收购库卡一事。据德国《商报》获得的内部消息，德中双方将达成妥协；并称德国政府已经了解到美的持有的库卡股份不会超过49%。目前，德国机械制造商福伊特集团(Voith)持有库卡25.1%的股份，因此在重大事项表决时，不能忽视其意见。</p>
+<p>
+正随同默克尔在沈阳访问的德国政府官员则对德新社表示，德国政府不会参与为企业谈判的工作，因此无法就此事进行表态。柏林的德国经济部也对此不予置评，但是该部一名发言人同时又说，如果有德国或欧洲企业提出竞价、并且现有库卡所有者能为企业以及德国经济作出更好的决定，经济部长加布里尔将对此表示欢迎。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328882/19325506" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325506_401,00.jpg" alt="China Besuch Merkel in Peking bei Li Keqiang" title="默克尔认为，定期召开的德中政府磋商会议不仅仅有利于两国之间不断深化合作，还为一些棘手议题提供了对话平台。"></a>
+<p>默克尔认为，定期召开的德中政府磋商会议不仅仅有利于两国之间不断深化合作，还为一些棘手议题提供了对话平台。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%AD%E6%94%BF%E5%BA%9C%E7%A3%8B%E5%95%86-%E5%8F%8C%E6%96%B9%E5%BC%BA%E8%B0%83%E9%81%BF%E5%85%8D%E8%B4%B8%E6%98%93%E6%88%98/a-19325563" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德中政府磋商 双方强调避免贸易战</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>第四轮德中政府磋商会议重点之一是中德、中欧之间的经贸关系，德方还强调了法治环境的重要性。磋商会议后，默克尔还与中国国家主席习近平会面，并共进晚餐。 (13.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%B3%95%E6%B2%BB/a-19324356" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔呼吁中国加强法治</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中科院大学发表的演讲中，默克尔呼吁中国加强实现法治化的努力，并且呼吁在贸易问题上进行坦诚的对话。在演讲现场，南京大学还授予她名誉博士学位。德国经济界和人权组织对默克尔第九次访华寄予很高期望。
+(12.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B9%8B%E4%BA%89%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E6%AC%A7%E4%B8%AD%E8%B4%B8%E6%98%93%E6%88%98/a-19311328" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市场经济地位之争可能导致欧中“贸易战”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国加入世贸组织15年之际，因忧虑就业岗位减少，欧盟有可能“铤而走险”，拒绝按世贸组织章程，承认北京的完全市场经济地位。德国联邦经济部长已有相应表态。 (07.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此前一天，默克尔携德国内阁多名部长在北京参加了德中政府磋商会议。两国政府就进一步拓展双边关系达成了共识。此后，默克尔还会晤了人权律师、作家、艺术家等民间代表，不过媒体并没能得知这些会面的细节。</p>
+<p>
+两国政府的对话也触及了法治国家建设、德资企业在华待遇、欧盟是否承认中国市场经济地位等棘手议题。默克尔对媒体表示，双方在经济、外交、财政、卫生、农业、科研、社会保障等众多领域加强了合作。她强调，这样的合作对二十国集团也非常重要。按照计划，今年9月将在中国杭州召开G20峰会，而明年6月的峰会则在德国汉堡召开。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6F5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：老生常谈也需要勇气</a>
 </h2>
 <p>
@@ -1158,46 +1220,6 @@ rechts
 去年巴黎袭击后，法国总统奥朗德实现了这一目标，他有效地引导了公众情绪。但是在当下的美国，正进行着一场前所未有的选战。美国能否避开伊斯兰极端主义恐怖分子布下的陷阱、滑向自由价值的反面？基于开放式移民社会的美国梦，能否得到捍卫？就目前来看，盲目的愤怒占上风的可能性不小。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5WY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">赴港申请遭驳回 马英九改发表视频演说</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）台湾前总统马英九受"亚洲出版业协会"邀请，原计划于6月15日赴香港参加"亚洲卓越新闻奖颁奖典礼"并担任演讲嘉宾。但台湾总统府6月12日宣布，由国安局、外交部、国防部、陆委会等六部会组成的专案小组在审核后决定，对马英九访港申请不予批准。台湾总统府发言人黄重谚表示，马英九的申请非常"敏感"，"无前例可循"。</p>
-<p>
-他指出，专案小组共有四项主要考量，包括前总统马英九经管或接触之国家机密甚巨，卸任不足一月，相关机密仍具高度保密之必要；现任政府需要更多时间清查确认马英九曾接触的档案及资料，而"香港对国家安全之维护系属高度敏感地区，卸任总统于出境管制期间造访香港的风险难以管控"，国安局与香港政府相关合作并无前例可循。</p>
-<p>
-他还补充说，马英九必须尊重《国家机密保护法》。根据该法案第26条，对于移交国家机密未满三年者，需受到出入境管制，应经其原服务机关核准之后方能出境。这条2003年引入的法案是为防止"涉及国家机密之退、离职或移交人员任意出境，在外发生泄漏国家机密之情事"。</p>
-<p>
-台湾总统府特别强调，不同意此案申请并非为阻挠马英九公开演说或国际发声，建议参考往例，以国际视频会议等方式发表演说。为显示审核程序公开透明，台湾总统府在网站上公开了专案小组评估报告摘要。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325806/19325839" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325839_401,00.jpg" alt="Taiwan President Ma Ying-jeou, left, Taiwan's new president Tsai Ing-wen, center" title="马英九5月20日将政权移交给新总统蔡英文"></a>
-<p>马英九5月20日将政权移交给新总统蔡英文</p>
-</div> <p>
-<b>马英九：社会自有公评</b></p>
-<p>
-马英九办公室对总统府的这一决定表示强烈不满，称此次计划出访目的完全透明，有关可能泄密的暗示是对离任总统的不尊重，也损害了台湾自由和民主的国际形象。马英九周一上午接受媒体采访时表示："这个决定有没有必要，是不是公平，全国人民都在看，相信社会自有公评。"</p>
-<p>
-国民党立委批评，新政府的做法无助朝野和解，也让台湾失去在国际发声的机会。该党立委李彦秀指出，前总统陈水扁保外就医期间能出席餐会，令人质疑是对马英九和陈水扁的双重标准，政府是基于政治考量驳回马的申请。他还表示，台湾前总统李登辉在2000年5月卸任后，时任总统陈水扁曾批准李登辉在同年6月底访问英国，蔡英文却阻止马英九赴港，显示出政治智慧不如前人。</p>
-<p>
-对此，台湾陆委会主委张小月解释称，李登辉卸任时尚未出台《国家机密保护法》。</p>
-<p>
-民进党发言人表示，支持总统府依法所作的评估与决定，并希望马英九基于维护国家安全及利益的角度，理性看待并接受此决定。该党立委还指出，马英九未依照《国家机密保护法》规定于15日甚至20日前提出离境申请，政府只能 "依法驳回"。</p>
-<p>
-马办指出，亚洲出版业协会周日已发表声明表达失望。马英九经过考量，同意以录影方式向国际媒体为台湾发声。</p>
-<p>
-出生于香港的马英九曾于1997年、1999年和2001年三次访港。一些港台媒体先前猜测，马英九此行绝不是再访出生地那么简单，而是为继续致力于两岸沟通、未来赴大陆访问"试水温"。而马英九在卸任不到一个月便获访港邀请，能够拍板同意的绝非香港，而是北京。台湾方面有消息称，蔡英文已核定马英九将有3年出境管制期，马英九当年也循例核定陈水扁有3年管制期。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
