@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6LK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普下令"封杀"华盛顿邮报采访其竞选</a>
 </h2>
@@ -379,7 +379,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6C3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美举行第二次网络安全对话</a>
 </h2>
