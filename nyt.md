@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160614/c14chinadisney1/" target="nyt-mirror">迪士尼的魔法在中国失灵（上）：挫败与妥协</a>
+</h2>
+<p>迪士尼进入中国的道路漫长而艰辛：强硬的态度一度令中国领导人不满；一部关于达赖的电影几乎让他们前功尽弃。为尽快打入这个庞大的市场，迪士尼交出了魔法王国的钥匙。                Lam Yik Fei for The New York Times                2016年6月10日，游客在上海迪士尼游玩。                上海——因为迪士尼(Disney)面对中国时太过强硬，导致该公司在上海建造主题公园的计划一度被打入冷宫。后来，罗伯特·A·艾格(Robert A. Iger)想要加快谈判进程。2008年2月，迪士尼首席执行官艾格乘坐公司专机飞抵上海，会...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160614/globally-orlando-attack-strikes-now-familiar-fault-lines/" target="nyt-mirror">奥兰多枪击案引发全球回响：共鸣与分化</a>
 </h2>
 <p>谴责极端主义和暴力，表示同情和支持成为全球的主流声音。这一事件激发的反恐、控枪、同性恋权益等问题在全世界获得广泛共鸣，但也加深了政治上的分化。                Kacper Pempel/Reuters                周一，人们手持一面加上彩虹色的美国国旗站在美国驻华沙大使馆门前。                                    Kim Hong-Ji/Reuters                    周一，韩国首尔举行烛光守夜活动，纪念佛罗里达州奥兰多夜店大规模枪击事件中的遇害者。                            ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥���多同志夜店发生枪击，约50人死亡</a>
-</h2>
-<p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Phelan M. Ebenhack/Associated Press                                                                                            据当地警方称，大约50人在枪击中丧生，至少53人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜店内开枪。警方称已将袭击定为“恐怖事件”...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多同志夜店发生枪击，约50人死亡</a>
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Phelan M. Ebenhack/Associated Press                                                                                            据当地警方称，大约50人在枪击中丧生，至少53人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜店内开枪。警方称已将袭击定为“恐怖事件”...</p>
 <p>
