@@ -32,7 +32,7 @@
 </h2>
 <p>枪杀在美国是一个常见死因，相当于每天有27人中枪身亡。相比之下，其他发达国家枪击命案要罕见得多，枪击死亡率与高空坠物或摔下梯子的致死率差不多。                    Sources: Small Arms Survey (2007–12 average); World Bank                                                                                                    周日的奥兰多枪击事件之惨痛是骇人听闻的：一场袭击便夺走了49人的生命。但数十名美国人在一天内被枪杀则并不罕...</p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160614/for-microsoft-linkedin-deal-could-be-a-26-2-billion-time-machine/" target="nyt-mirror">微软重金收购领英：科技公司重回高估价时代?</a>
 </h2>
