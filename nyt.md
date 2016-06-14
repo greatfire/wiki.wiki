@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国的教育如何培养出了自干五</a>
+</h2>
+<p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/china-gao-zhisheng-book/" target="nyt-mirror">中国维权律师出书，大胆预言中共倒台</a>
+</h2>
+<p>曾为失地农民和法轮功练习者辩护的律师高智晟多次入狱。他的新书在台湾出版，书中大量篇幅描写了他在狱中遭受的酷刑，并预言2017年中共倒台。                Kin Cheung/Associated Press                周二，人权律师高智晟的女儿耿格在香港展示父亲的书《2017年，起来中国》。                                    Gemunu Amarasinghe/Associated Press                    2010年，人权律师高智晟在北京。                    香港——曾数次入...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/compare-these-gun-death-rates-the-us-is-in-a-different-world/" target="nyt-mirror">美国枪支暴力有多严重，数据告诉你</a>
 </h2>
 <p>枪杀在美国是一个常见死因，相当于每天有27人中枪身亡。相比之下，其他发达国家枪击命案要罕见得多，枪击死亡率与高空坠物或摔下梯子的致死率差不多。                    Sources: Small Arms Survey (2007–12 average); World Bank                                                                                                    周日的奥兰多枪击事件之惨痛是骇人听闻的：一场袭击便夺走了49人的生命。但数十名美国人在一天内被枪杀则并不罕...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/warcraft-review/" target="nyt-mirror">《���兽》的最佳观赏之道？</a>
 </h2>
 <p>总体来说，这是一部颇为有趣、不时带来视觉冲击的电影。即使你从头到尾都没弄懂谁跟谁在打，但看过艺术电影的人都知道，对电影来说，还有比叙事连贯性更重要的东西。                Universal Pictures                《魔兽》中的托比·凯贝尔，这部电影的导演是邓肯·琼斯。                                    Universal Pictures                    特拉维斯·费米尔和葆拉·巴顿在《魔兽》中。这部魔幻动作影片是根据一个电子游戏改编的。                    也许体验《魔兽》(W...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/c13iht-retrospective/" target="nyt-mirror">《纽约时报》历史上的今天：中共清洗地方要员</a>
-</h2>
-<p>1966年6月，西南省份成为中共内部大清洗的风暴中心。贵州省宣传部长汪小川、《云南日报》总编辑李孟北等被批有“资产阶级”和“修正主义”倾向。香港——北京对非正统共产主义观念的清洗现在扩散到了首都之外，一些重要的省级官员卷入其中。据我们获得的消息，目前的风暴中心位于西南地区，几名党内要员被攻击为具有“资产阶级”和“修正主义”倾向。在贵州省为例，省党委宣传部长、《贵州日报》总编辑汪小川成为了攻击目标，遭到“疯狂恶意攻击党和社会主义”的指控。我们近日监听到，贵州的电台广播指责他批评北京的外交政策，还敦促政府为农民提供进一步的鼓励措施，以刺激粮食生产。广播要求全省肃清汪小川的“流毒”。另一名受到攻击的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了���奥兰多枪击案</a>
-</h2>
-<p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
