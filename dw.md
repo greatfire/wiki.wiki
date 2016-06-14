@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6Li?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻土耳其大使哈伯离职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟驻土耳其大使、德国人哈伯（Hansjörg Haber）离职了，欧盟驻土耳其代表团周二（6月14日）证实了这一消息，他们目前还没有给出哈伯的离职原因。</p>
+<p>
+五月中旬，哈伯曾受到土耳其外交部的召见和严厉批评。据土耳其媒体报道，哈伯在评价欧盟与土耳其的难民协议时称，"有一句谚语：像土耳其人一样开始，像德国人一样结束 ，而在这里却是反过来"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E5%86%B3%E8%AE%AE%E7%BD%91%E6%B0%91%E6%82%AC%E8%B5%8F%E5%88%BA%E6%9D%80%E5%9C%9F%E8%A3%94%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98/a-19326521" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚美尼亚决议:网民悬赏刺杀土裔德国议员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国通过“亚美尼亚决议”后，土耳其总统埃尔多安高调抨击柏林。多名土耳其裔议员人身安全受到威胁。德国媒体报道称，网上有人悬赏5万欧元索一名左翼党议员性命。
+(13.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E8%8E%B7%E6%AC%A7%E7%9B%9F%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87%E6%9A%82%E7%BC%93/a-19322454" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其公民获欧盟免签待遇？暂缓！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入欧盟的待遇。欧盟以此来换取土耳其在难民问题上的合作。不过，由于重重阻碍，欧盟的这一许诺将不能如期兑现。这是否意味着欧盟与土耳其的难民合作协议也将受到动摇？
+(10.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%89%E8%AE%AE%E8%AE%AE%E6%A1%88%E6%83%B9%E9%BA%BB%E7%83%A6-%E5%9C%9F%E8%80%B3%E5%85%B6%E5%8F%AC%E5%9B%9E%E9%A9%BB%E5%BE%B7%E5%A4%A7%E4%BD%BF/a-19300444" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">争议议案惹麻烦 土耳其召回驻德大使</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国议会通过议案、认定奥斯曼土耳其当年曾对亚美尼亚人进行种族屠杀后，土耳其政府作出了强烈回应：召回土耳其驻德国大使。而亚美尼亚方面则对德国议会的议案表示欢迎。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+这句土耳其谚语指的是人们应该（像土耳其人一样）充满热情去开始一项工作，但（像德国人一样）系统、完整地完成工作。当一名德国外交官使用这个谚语时，被土耳其方面看作是对该国的批评。</p>
+<p>
+对于哈伯是否真有此言，欧盟驻安卡拉代表团没有进行证实。</p>
+<p>
+今年3月，欧盟与土耳其就解决难民危机达成了一项协议。尽管从爱琴海涌向欧洲的难民潮自那时起大幅回落，然而欧盟与土耳其之间一再外交吃紧。紧张主要集中于欧盟计划对土耳其公民免签这个议题。另外，德国联邦议会通过"亚美尼亚决议"--认定奥斯曼土耳其当年曾对亚美尼亚人进行种族屠杀，也让柏林与安卡拉之间的矛盾激化。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：加强对华合作保障德国工作岗位</a>
 </h2>
 <p>
@@ -275,7 +331,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J69w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“素珠风暴”挑起族群矛盾</a>
 </h2>
@@ -1145,79 +1201,6 @@ rechts
 穆勒：那可能将是第三次无果而终的尝试。</p>
 <p>
 克里斯托弗·穆勒是航空航天业的专家，他将作为马来西亚航空公司首席执行官工作到今年九月。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5b2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：恐怖袭击让美国面临严峻考验</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)恐怖袭击至少会有两个目标：造成死伤、破坏开放社会。因此，造成50多人身亡的奥兰多夜总会恐怖袭击不仅仅是一个可怕的悲剧，也代表了一种严重的威胁。</p>
-<p>
-这场袭击，恰恰发生在美国面临考验的关键时刻。美国现在正开始一场混战，这场混战可不只事关下届总统人选，还事关这一强大的国家今后将走向何方这一重大问题。美国到底是会继续由奥巴马开启的进步路线，还是会撤消奥巴马所取得的成就？</p>
-<p>
-<b>大法官的人选</b></p>
-<p>
-在美国，总统的权力有限。在医疗体系改革、关闭关塔那摩监狱等问题上，奥巴马常常会酸楚地体会到这一点。美国的两党政治体系越来越倾向于对立，而不是妥协，因此，总统就一直仰仗于最高法院的支持。而这次选战之所以如此关键，其一大原因就是最高法院。大法官对这个国家有着极其深远的影响。同性恋是否能结婚、跨性人究竟该使用哪个厕所，这些问题最终都是由最高法院的大法官来决定。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A5%A5%E5%85%B0%E5%A4%9A%E6%9E%AA%E5%87%BB%E6%A1%88%E6%9E%AA%E6%89%8B%E5%AE%A3%E7%A7%B0%E6%95%88%E5%BF%A0%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-19325564" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥兰多枪击案：枪手宣称效忠"伊斯兰国"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国总统奥巴马形容奥兰多夜总会枪击事件是恐怖和仇恨行为。美国联邦调查局（FBI）称，事件已致50人死亡。与此同时，有关枪手的更多细节曝光。 (13.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E9%85%92%E5%90%A7%E6%9E%AA%E5%87%BB%E4%BA%8B%E4%BB%B6%E8%87%B4%E4%B8%A5%E9%87%8D%E4%BC%A4%E4%BA%A1/a-19324536" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">佛罗里达酒吧枪击事件致严重伤亡</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周日凌晨在美国佛罗里达州奥兰多市中心一家同志夜总会发生的枪击事件已经造成50人死亡，53人受伤。美联社称其为美国历史上最严重的枪击事件。 (12.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%B8%8C%E6%8B%89%E9%87%8C%E8%88%8C%E6%88%98%E8%B6%8B%E4%BA%8E%E7%99%BD%E7%83%AD%E5%8C%96/a-19303895" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">特朗普、希拉里舌战趋于白热化</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着时间推移，美国共和党与民主党总统候选人互相攻击时的措辞也越来越激烈。希拉里称，特朗普当选将会成为一个“历史错误”，将美国带入经济危机与战争。而特朗普则回击，称希拉里的演讲虚伪而无聊。 (03.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-大法官的任命都是终身制，因此他们的任期都远远长于总统任期。现在，一个大法官位置出现了空缺，还有几名大法官年岁已高，因此，下届美国总统很有可能将至少任命两名最高法院大法官。</p>
-<p>
-<b>恐怖袭击被利用</b></p>
-<p>
-恰恰在总统选战刚刚进入白热化阶段之时，发生了可怕的奥兰多恐怖袭击。袭击才刚刚发生，特朗普的支持者就有意利用此事件。考虑到袭击者可能的特定宗教背景，支持者在推特上就特朗普的反伊斯兰方针表示祝贺。他们还借此攻击民主党参选人希拉里·克林顿的团结穆斯林的立场。特朗普支持者想要利用公众的恐惧来让特朗普占据有利位置。现在，特朗普的民粹风格似乎很受不少美国人的欢迎，他们都愿意相信那种救世主般的承诺，全然没有意识到一个封闭、处处受监控的社会将会是什么样子。</p>
-<p>
-特朗普说，他要带给美国以昔日的荣光；他所指的美国，应该就是一个由没有移民背景的强势男性所领导的国度。他的基本纲领就是：禁止穆斯林入境、怀疑墨西哥裔法官、针对女性的性别歧视言论。</p>
-<p>
-<b>天生的煽动家</b></p>
-<p>
-这名天生善于煽动的人物，将最大程度地利用奥兰多的惨剧。恐怖袭击会对每一个开放的社会构成巨大的挑战，它抛出了一些非常复杂的问题：我们的自由究竟价值几何？我们愿意为开放的社会承担多大的风险？</p>
-<p>
-恐怖主义引发了一些民众的愤恨与仇恨情绪。对于政治界以及公众而言，此时保持冷静理智非常困难。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19326084/18846743" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18846743_404,00.jpg" alt="Pohl Ines Kommentarbild App "></a>
-
-</div> <p>
-去年巴黎袭击后，法国总统奥朗德实现了这一目标，他有效地引导了公众情绪。但是在当下的美国，正进行着一场前所未有的选战。美国能否避开伊斯兰极端主义恐怖分子布下的陷阱、滑向自由价值的反面？基于开放式移民社会的美国梦，能否得到捍卫？就目前来看，盲目的愤怒占上风的可能性不小。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
