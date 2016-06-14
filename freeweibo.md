@@ -72,7 +72,7 @@
 </h2>
 <p>古巴今日宣布解禁Google、Facebook 等美国敌对势力网站，Google 同时发表声明，愿意帮助包括古巴在内的所有国家公民免费上网，共享21世纪人类文明财富。目前，全球还有两个国家不能使用Google和Facebook：朝鲜和其他国家。<br><img src="http://ww2.sinaimg.cn/large/6f0978aajw1f4ucfsa1voj20ci063wem.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3986097920962138" target="freeweibo-mirror">SPAM 十年了，人类终于可以一键删除全部通知。#WWDC1…</a>
 </h2>
@@ -96,7 +96,7 @@
 </h2>
 <p>SPAM 《为了未婚夫我不惜铤而走险，可他竟着我做出了这般无耻的事！》 http://t.cn/R56UigJ</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3986042077772571" target="freeweibo-mirror">//@首席观察:[哈哈] //@浩正刘臻:[哈哈] //@格…</a>
 </h2>
