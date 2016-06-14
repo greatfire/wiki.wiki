@@ -78,7 +78,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6ce?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴黎袭警凶手脸书上发布恐袭视频</a>
 </h2>
@@ -117,7 +117,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6a6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">足球流氓施暴 欧洲足协向俄罗斯出示黄牌</a>
 </h2>
@@ -288,7 +288,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6SR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IMF中国行   结论不乐观</a>
 </h2>
@@ -318,7 +318,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6LK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普下令"封杀"华盛顿邮报采访其竞选</a>
 </h2>
