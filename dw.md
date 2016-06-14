@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6Cw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：简直令人发指</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E5%86%B3%E8%AE%AE%E7%BD%91%E6%B0%91%E6%82%AC%E8%B5%8F%E5%88%BA%E6%9D%80%E5%9C%9F%E8%A3%94%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98/a-19326521" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚美尼亚决议:网民悬赏刺杀土裔德国议员</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在德国通过“亚美尼亚决议”后，土耳其总统埃尔多安高调抨击柏林。多名土耳其裔议员人身安全受到威胁。德国媒体报道称，网上有人悬赏5万欧元索一名左翼党议员性命。
+(13.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E8%8E%B7%E6%AC%A7%E7%9B%9F%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87%E6%9A%82%E7%BC%93/a-19322454" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其公民获欧盟免签待遇？暂缓！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入欧盟的待遇。欧盟以此来换取土耳其在难民问题上的合作。不过，由于重重阻碍，欧盟的这一许诺将不能如期兑现。这是否意味着欧盟与土耳其的难民合作协议也将受到动摇？
+(10.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%86%8D%E6%8A%AC%E9%AB%98%E6%8A%A8%E5%87%BB%E6%9F%8F%E6%9E%97%E5%A3%B0%E8%B0%83/a-19309026" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安再抬高抨击柏林声调</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其总统埃尔多安怒气不消，—随着德国联邦议院通过有关“亚美尼亚种族灭绝罪行”决议，他加紧了对德方的攻击，矛头所向，不仅是默克尔总理。土裔联邦议员人身安全受到威胁。
+(06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E5%86%B3%E8%AE%AE%E4%BD%99%E6%B3%A2%E6%9C%AA%E5%B9%B3/a-19303994" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“亚美尼亚决议”余波未平</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有将近30个国家已经将针对亚美尼亚人的大屠杀认定为“种族屠杀”，德国联邦议会昨天也通过决议加入这一阵营。安卡拉政府勃然大怒，为此召回驻德大使以示抗议。这一事件还将带来怎样的后果？ (03.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%85%E6%BB%A1%E4%BA%89%E8%AE%AE%E7%9A%84%E8%AE%AE%E6%A1%88/a-19299819" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">充满争议的议案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦议会周四就一个世纪前的历史公案进行表决，认定土耳其曾对亚美尼亚人进行了种族屠杀。目前，深陷难民危机的德国以及欧盟需要土耳其遵守协议，但土耳其方面已经多次就亚美尼亚问题议案提出威胁。德国政府正努力与这项表决保持距离。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网) 柏林的外交部"不推荐"近期土耳其裔的德国联邦议员前往土耳其，理由则是：无法确保这些议员的安全。这些议员在德国联邦议会投票时，没有符合土耳其总统埃尔多安的意愿。他们投票支持将一个世纪前奥斯曼帝国针对亚美尼亚人的暴行称为"种族屠杀"。而埃尔多安随后则质疑这些土耳其裔德国议员究竟是否具有土耳其血统，还要求对他们进行血检。在他的这番表态后，绿党主席厄兹德米尔(Cem Özdemir)等土裔德国议员们每天都会收到充满仇恨的信件，其情形也越来越严重。本周一，厄兹德米尔在前往柏林一电视演播室时，不得不依靠警方的保护。这真是令人发指。厄兹德米尔本人也再次强调，在压力面前绝不屈服。</p>
+<p>
+<b>厄兹德米尔捍卫基本权利</b></p>
+<p>
+尽管面临死亡威胁，厄兹德米尔依然尽到了作为公民以及民意代表的神圣职责。他捍卫了自由的言论，捍卫了民意代表的自由属性。同时，厄兹德米尔也依然保持了清醒的头脑，他指出，如果安卡拉尽到了相应的义务，德国当然应该给予土耳其公民免签证待遇。厄兹德米尔的意思是说，不能出尔反尔--尽管在此事件中，不少人难以理解这一点。</p>
+<p>
+上周四，联邦议会主席拉默特(Norbert Lammert)也就土耳其总统的行径进行了明确的表态。这样做非常好。然而，默克尔总理却对土耳其总统的行为赞许地点了点头。本周一，默克尔的一名发言人再次重复了总理前些天的无力措辞，称针对土裔德国议员的压力"不可理喻"。很明显，德国政府不想对土耳其统治者提更多的要求。这种做法几乎完全不能平息土耳其总统的情绪。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19328434/18376549" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376549_404,00.jpg" alt="Thurau Jens Kommentarbild App" title="本文作者Jens Thurau"></a>
+<p>本文作者Jens Thurau</p>
+</div> <p>
+<b>默克尔必须明确表态</b></p>
+<p>
+德国并非不能和政治体系不同的国家签订协议。高高在上地、以西方民主价值观去评判外交关系或者国家间的条约，这种做法行不通。如果欧盟想要在难民问题上与土耳其合作，而土耳其至少在表面上遵守一切协议，那么，欧盟以及德国就必须有所表示，给予土耳其以免签待遇。但是，同时也必须要明确：一个国家的议员不应当受到外来的威胁；而且，每一个民意代表都应当能够在这一点上获得本国政府可靠的保护。这不仅仅是指口头上的保护，也是行动上的保护。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6C3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美举行第二次网络安全对话</a>
 </h2>
 <p>
@@ -57,7 +137,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J69w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“素珠风暴”挑起族群矛盾</a>
 </h2>
@@ -1189,23 +1269,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5IW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">浦东机场爆燃事件造成4人受伤</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）上海市公安局在微博中发表通报称，6月12日14时26分左右，一男子将用啤酒瓶自制的爆炸物丢至浦东机场T2航站楼国际出发的一个值机柜台前。啤酒瓶发生爆燃，造成4名旅游被爆燃的玻璃碎片轻微划伤，其中一名为菲律宾籍。扔爆炸物的男子之后用匕首割划颈部，伤势严重，被送往医院抢救。新华网先前报道称，共有三人受伤。</p>
-<p>
-2013年，首都机场曾发生类似事件。2013年7月20日，一名坐在轮椅上的男子在首都机场T3航站楼的港澳台到达大厅外引爆自制的炸弹。爆炸造成嫌疑人左臂断裂，但未造成其他人员伤亡。经警方调查，引爆炸弹男子名为冀中星，因上访多年未果，在机场发放传单被阻拦，遂引爆炸弹。2013年10月法院以爆炸罪判处被告人冀中星有期徒刑六年。</p>
-<p>
-去年，一名无业男子在山东菏泽单县一个公园引爆炸弹，处他本人身亡外，还造成另一人丧生以及24人受伤。</p>
-<p>
-本周日值端午节假期结束后的第一天。全球第六个迪斯尼乐园上海迪斯尼乐园将在数天后开业。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
