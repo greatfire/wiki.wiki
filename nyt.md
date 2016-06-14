@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/the-scope-of-the-orlando-carnage/" target="nyt-mirror">自���，奥兰多枪手真正的目标</a>
+</h2>
+<p>奥兰多枪手选择在一个让LGBT人群有归属感的地方大肆屠杀。但他真正想要攻击的，是自由、包容又多元的美国，一个让人开放去爱的美国。                Joe Burbank/Orlando Sentinel, via Associated Press                当地牧师凯尔文·科巴里斯在安慰奥兰多市政专员帕蒂·辛汉（右），和佛罗里达州中部LGBT中心的执行主任特里·德卡洛（左）。                                    Earl Wilson/The New York Times                    弗兰克·布鲁尼 ...</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160614/chinas-patriotic-entreaty-please-donate-some-sperm/" target="nyt-mirror">中国官方鼓励男性“为国捐精”</a>
 </h2>
 <p>受中医理念和儒家价值观影响，中国很多精子库严重缺精。随着人口老龄化加剧、劳动力减少，官员号召青壮年男子“为国捐精”。有些项目还提供现金、iPhone手机等奖励。                Alvaro Dominguez                                如果你是20岁至45岁的中国男人，那么政府有一条消息要传达给你：为了国家，请捐精。由于各种政治和文化原因，中国的很多精子库严重缺精。相对而言，中国男人很少捐精。一项研究发现，近半数自愿捐精者遭到淘汰。由于中国政府允许更多夫妻生二孩，包括年纪较长的夫妻，所以官员们担心精子短缺的情况将会更严重——他们竭尽全力寻找新...</p>
@@ -98,13 +104,13 @@
 </h2>
 <p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了解奥兰多枪击案</a>
 </h2>
 <p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/jinmen-taiwan/" target="nyt-mirror">民进党执掌台湾，两岸之间的金门何去何从？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160608/t08lens-dundon/" target="nyt-mirror">美国摄影师记录普通中���人的影像故事</a>
 </h2>
 <p>提到中国，总避不开毛主席、天安门等有着中国特色的事物。而美国摄影师莱恩·丹顿则将镜头对准中国的普通人。透过对他们日常生活的观察，来记录一个生动的中国故事。                Rian Dundon                2007年，水沟边的滑板少年。                从吉首到长沙，美国摄影师莱恩·丹顿(Rian Dundon)用镜头记录下了普通中国人的日常生活。密集的人群、天安门广场、毛主席、中国红等等具有中国特色的场景通常是西方摄影师关注的元素，但丹顿则有意避开它们。他希望，通过自己的作品，能让世人看到一个更加真实与生动的中国。火车上的情侣、建筑工地的农民工...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/china-dong-zijian-film-actor/" target="nyt-mirror">董子健谈中国的好电影在哪里</a>
-</h2>
-<p>22岁的董子健曾凭借《山河故人》提名戛纳电影节最佳男演员。在今年的上海国际电影节，他主演的以藏区为背景的《德兰》将角逐金爵奖。采访中，他谈到中国独立电影的现状。                Jing He Media                董子健，左，在刘杰的新片《德兰》中，影片在本年度的上海国际电影节中获得金爵奖最佳电影提名。                                    Jing He Media                    董子健                    快到20岁那年，董子健被导演刘杰发现，在他2013年的电影《青春派》中出演主...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
