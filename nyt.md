@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160614/globally-orlando-attack-strikes-now-familiar-fault-lines/" target="nyt-mirror">奥兰多枪击案引发全球回响：共鸣与分化</a>
+</h2>
+<p>谴责极端主义和暴力，表示同情和支持成为全球的主流声音。这一事件激发的反恐、控枪、同性恋权益等问题在全世界获得广泛共鸣，但也加深了政治上的分化。                Kacper Pempel/Reuters                周一，人们手持一面加上彩虹色的美国国旗站在美国驻华沙大使馆门前。                                    Kim Hong-Ji/Reuters                    周一，韩国首尔举行烛光守夜活动，纪念佛罗里达州奥兰多夜店大规模枪击事件中的遇害者。                            ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多同志夜店发生枪击，50人死亡</a>
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多同志夜店发生枪击，约50人死亡</a>
 </h2>
 <p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Phelan M. Ebenhack/Associated Press                                                                                            据当地警方称，大约50人在枪击中丧生，至少53人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜店内开枪。警方称已将袭击定为“恐怖事件”...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/warcraft-review/" target="nyt-mirror">《魔兽》的最佳观赏之道？</a>
-</h2>
-<p>总体来说，这是一部颇为有趣、不时带来视觉冲击的电影。即使你从头到尾都没弄懂谁跟谁在打，但看过艺术电影的人都知道，对电影来说，还有比叙事连贯性更重要的东西。                Universal Pictures                《魔兽》中的托比·凯贝尔，这部电影的导演是邓肯·琼斯。                                    Universal Pictures                    特拉维斯·费米尔和葆拉·巴顿在《魔兽》中。这部魔幻动作影片是根据一个电子游戏改编的。                    也许体验《魔兽》(W...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
