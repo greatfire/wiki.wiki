@@ -92,7 +92,7 @@
 </h2>
 <p>微软宣布以每股196美元的价格，以全现金的方式收购全球职业社交网站领英。收购之后将继续保留领英品牌的独立性，杰夫·韦纳也将继续担任领英的首席执行官。                Marcio Jose Sanchez/Associated Press                微软收购领英后，领英的首席执行官杰夫·韦纳将继续担任CEO。                西雅图——微软(Microsoft)周一称，将以262亿美元全现金收购领英(LinkedIn)。两家公司称，微软已同意以每股196美元的价格收购在全球拥有超过4亿成员的职业社交网站领英。“通过联系全世界的专业人士，领英团队创...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/china-body-transplant/" target="nyt-mirror">为瘫痪者换身体，中国医学的突破还是疯狂？</a>
 </h2>
