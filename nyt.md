@@ -86,7 +86,7 @@
 </h2>
 <p>FBI曾调查过马廷两次，怀疑他与恐怖主义有联系，却未找到罪证。伊斯兰国宣布对枪击案负责，但联邦官员称目前没有证据显示凶手与ISIS有直接联系。                Steve Nesius/Reuters                                                    via MySpace                    奥马尔·马廷                    佛罗里达州奥兰多——周日凌晨，一名宣誓效忠伊斯兰国(Islamic State)的持枪歹徒在一家人头攒动的同性恋夜总会杀害50人，伤53人。凶手名为奥马尔·马廷(Oma...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160613/microsoft-to-buy-linkedin-for-26-2-billion/" target="nyt-mirror">微软以262亿美元收购职业社交网站领英</a>
 </h2>
