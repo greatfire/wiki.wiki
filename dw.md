@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6C3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美举行第二次网络安全对话</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中美代表周二（6月14日）在北京举行中美第二次打击网络犯罪及相关事项高级别联合对话。美国驻华大使鲍卡斯（Max Baucus）在为期两日的会议开始时表示，中美就网络安全再次对话，显示出奥巴马政府对此议题的高度重视。</p>
+<p>
+长期以来，网络安全是中美关系的一个热点。去年9月中国国家主席习近平访问美国期间，中美签订了一份反黑客协议，双方承诺不会为获取商业利益而故意实施黑客袭击。</p>
+<p>
+2014年，美国指控5名中国军官非法侵入6家美国公司电脑系统，并以网络间谍罪将5人起诉，中国随后退出双边网络工作小组作为回应。隔年签署的该项协议被视为中美修补关系的一次努力。</p>
+<p>
+美国国土安全部长约翰逊（Jeh Johnson）及司法部长林奇（Loretta Lynch）原定率团参与此次会议，但因奥兰多发生严重枪击事件，两人皆无法出席。据中国官方媒体《人民日报》报道，经中美双方商议，为体现中美两国对网络安全合作的高度重视，此次对话仍按计划于周二在北京举行。</p>
+<p>
+出席此次对话的美国国土安全部副部长斯波尔丁（Suzanne Spaulding）表示，对话的重点是确保双方都落实此前两国做出的承诺。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328379/19328417" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19328417_404,00.jpg" alt="China US-Chinesischer Dialog zu Cyberkriminalität - Suzanne Spaulding" title="美国国土安全部副部长斯波尔丁"></a>
+<p>美国国土安全部副部长斯波尔丁</p>
+</div>
+<p>斯波尔丁表示，美方期待就迄今达成的成果进行讨论。"该项协议的其中一个关键元素是信息共享以及建立机制。"她表示，中美双方已经开设电子邮箱地址作为交换信息之用。</p>
+<p>
+美国驻华大使鲍卡斯指出："今日我们来此是为了确定两国元首的共识能获得落实，深信双方能把存在分歧的领域转化成合作领域。"</p>
+<p>
+他进一步表示，网络议题是"双边关系中的重要成分"。"我们跨出的每一步都有助于增加互信。美国已做好与中方共同努力、减少分歧的准备。"</p>
+<p>
+中国公安部部长郭声琨表示，中国高度重视双边对话，希望将书面上达成的共识落到实处。</p>
+<p>
+环球网引述郭声琨称，加强网络安全合作符合中美两国乃至世界各国共同利益。他认为双方应切实把联合对话机制打造为中美就网络安全问题进行沟通合作的主渠道，进一步增进互信、管控分歧，"推动网络安全问题继续成为中美合作新亮点，为构建中美新型大国关系注入新动力"。</p>
+<p>
+环球网报道称，中美双方在对话中就热线联系工作方案、网络安全保护合作、网络犯罪执法信息交流和能力提升、涉网安全调查与下步行动计划等议题进行深入交流，并达成广泛共识，通过了《中美打击网络犯罪及相关事项热线机制运作方案》。双还决定今年内在华盛顿举行第三次对话。</p>
+<p>
+路透社指出，中国、俄罗斯和伊朗被美国视为网络安全上的大敌。美国官员曾经私下指责北京，2015年对美国联邦人事资料库发动大规模攻击，造成超过2200万笔现任及前任政府工作人员的个人资料外泄。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J69w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“素珠风暴”挑起族群矛盾</a>
 </h2>
 <p>
@@ -1161,78 +1203,6 @@ rechts
 本周日值端午节假期结束后的第一天。全球第六个迪斯尼乐园上海迪斯尼乐园将在数天后开业。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J59A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔呼吁中国加强法治</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔周日抵达北京，准备参加第四轮中德政府磋商会议。周日下午，她在中国科学院大学发表了演讲，被授予名誉博士学位。</p>
-<p>
-德新社在周日的报道中诙谐地写道：“专机才刚刚落地，默克尔就被戴上了博士帽。”在中科院大学，默克尔获得南京大学授予的名誉博士学位。南大校长陈骏在致词时表示，这一名誉头衔是为了赞誉默克尔在解决地区冲突、抵御气候变化和应对2008年金融危机中所付出的积极努力，她的“决心与智慧为世界和平做出了贡献”。陈骏还称，默克尔实行的是“务实的对华政策”。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19324356/19324363" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19324363_401,00.jpg" alt="China Merkel in Peking erhält Ehrendoktorwürde" title="默克尔获得名誉博士头衔"></a>
-<p>默克尔获得名誉博士头衔</p>
-</div> <p>
-在致感谢辞时，默克尔也没有回避棘手话题，包括之前引起一些争议的美的增持机器人制造商库卡股份的事件。对于中方提出的在工业4.0领域加强合作的愿望，默克尔表示，重要的前提是推进两国计划签署的数字安全协议，其中规定了两国必须互相放弃通过网络从事经济间谍活动。</p>
-<p>
-在中科院大学发表的演讲中，默克尔敦促中国加强实现法治化。她强调，可靠的司法框架条件既是社会稳定的基础，也是中德两国经济合作的必要前提。“法治国际原则的核心就是，不是强者至上，而是法律至上”，默克尔指出，法律不能被当作权力的工具，而应该独立于政治力量之外，对所有人一视同仁。</p>
-<p>
-在谈到欧盟有关中国能否获得市场经济地位的争议时，默克尔建议各方寻求妥协，避免贸易冲突的发生。“没有人愿意见到规模扩大化的贸易战争”，她说，“这也意味着我们必须要对存在的问题进行开诚布公的讨论。”</p>
-<p>
-默克尔还表示，她将在此次访华期间与北京当局谈及中国即将在2017年实施的《境外非政府组织管理法》。她希望，所有为德中带来双赢局面的政治基金会以及其它非政府组织不要因为新法案受到负面影响。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E6%AC%B2%E8%B0%88ngo%E6%B3%95%E9%92%A2%E9%93%81%E5%B8%82%E5%9C%BA%E5%8D%B1%E6%9C%BA/a-19323809" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华欲谈NGO法、钢铁市场危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔周六晚间启程前往北京，此行的主要目为参与中德政府磋商。她在行前表示，磋商机制对两国而言有着“重要意义”。默克尔透露，她将在访华期间谈及《境外NGO管理法》以及钢铁产品问题。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%B6%E5%B1%9E%E7%9B%BC%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A9%E9%AB%98%E7%91%9C%E7%A6%BB%E5%A2%83%E5%B0%B1%E5%8C%BB/a-19323296" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">家属盼默克尔助高瑜离境就医</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国资深记者高瑜希望能赴德国就医，但中国当局拒绝让正处于保外就医、监外执刑状态的高瑜离境。在德国总理默克尔访华前夕，高瑜家属请求默克尔为其发声。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>德国工业界正在寻求更多的保护以抵御倾销，并且呼吁中国降低过剩的产能。因为严重过剩的工业产能已经给欧洲市场造成了巨大的压力，欧盟方面也就此发表声明以示担忧。</p>
-<p>
-此外，在默克尔启程访华之际，中国资深记者高瑜的胞弟及儿子将希望寄托于默克尔，希望默克尔在访华期间能为高瑜发声。高瑜的胞弟高卫对德新社表示："我们希望这些问题能尽快获得解决。"</p>
-<p>
-高瑜被诊断患有心脏病。家属表示，她在中国无法获得养老金及其它福利，无法取得长期的医疗照顾。尽管高瑜已经获得到德国就医的签证并持有护照，中国政府仍拒绝允许高瑜出境。德国政府高层多次出面协调但皆未取得成果。</p>
-<p>
-周六，人权组织大赦国际表示，默克尔应该敦促北京立即停止对人权律师和活动人士的打压，并且释放一些自从去年夏天就被监禁的维权人士。</p>
-<p>
-该组织中国问题研究院倪伟平（William Nee）表示："我们也呼吁中国当局停止对一些个人和组织的迫害罪行，包括藏族、维吾尔、蒙古族和其他少数民族群体，他们只不过是在行使自己的言论、宗教和信仰自由而已。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
