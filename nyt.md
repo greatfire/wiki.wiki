@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/compare-these-gun-death-rates-the-us-is-in-a-different-world/" target="nyt-mirror">美国枪支暴力有多严重，数据告诉你</a>
+</h2>
+<p>枪杀在美国是一个常见死因，相当于每天有27人中枪身亡。相比之下，其他发达国家枪击命案要罕见得多，枪击死亡率与高空坠物或摔下梯子的致死率差不多。                    Sources: Small Arms Survey (2007–12 average); World Bank                                                                                                    周日的奥兰多枪击事件之惨痛是骇人听闻的：一场袭击便夺走了49人的生命。但数十名美国人在一天内被枪杀则并不罕...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160614/for-microsoft-linkedin-deal-could-be-a-26-2-billion-time-machine/" target="nyt-mirror">微软重金收购领英：科技公司重回高估价时代?</a>
 </h2>
 <p>微软以262亿美元的高价收购领英，后者的估值被放大数倍。这仿佛是在打赌科技行业还会回到高估值的黄金时代。一些分析人士却认为泡沫即将破裂。                Universal Pictures, via Associated Press                微软这桩估值极其慷慨的收购交易，将我们带回了科技企业估值高企的那个时代。                微软(Microsoft)斥资262亿美元大手笔收购领英(LinkedIn)，或许是穿越时空的一种努力。更具体地讲，是回到科技企业估值高企的时代。如果其他处于困境的科技公司觉得潜在收购者也会出这么高的价钱，那么可能会...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了���奥兰多枪击案</a>
-</h2>
-<p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了解奥兰多枪击案</a>
 </h2>
 <p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
 <p>
