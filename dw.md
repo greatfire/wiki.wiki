@@ -178,7 +178,7 @@ rechts
 <font size="3"><span style='font-family: "Arial", "sans-serif"; color: #222222'>“</span><span lang="ZH-CN" style='font-family: "SimSun", "serif"; color: #222222; mso-fareast-font-family: SimSun; mso-bidi-font-family: SimSun'>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</span><span style='font-family: "Arial", "sans-serif"; color: #222222'>”<p></p></span></font></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J5o9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2016全球媒体论坛主题：“传媒、自由、价值”</a>
 </h2>
