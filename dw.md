@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6SR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IWF中国行   结论不乐观</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际货币基金组织代表团在中国进行了为期两周的调查。专家们走访了北京、上海和内蒙古等地。这趟中国之旅接近尾声时，IWF发表了最新的工作结果，这个结论并不乐观：他们预测，中国明年的经济增长约为6%。</p>
+<p>
+这与中国政府的估计结果并不相同，北京预计，中国经济未来五年的增速至少达到6.5%。去年中国经济增速率为6.9%，降到25年来的最低点。</p>
+<p>
+总体来看，国际货币基金组织认为，中国的中期前景将会变得更不确定。IWF副总裁利普顿（David Lipton）本周二（6月14日）在北京表示，这个结论与中国金融业的 "不透明"性以及快速增长的信贷有关，也与中国的结构性产能过剩不无关系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19329395/18366471" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18366471_404,00.jpg" alt="David Lipton IWF " title="IWF副总裁利普顿"></a>
+<p>IWF副总裁利普顿</p>
+</div>
+<p>中国政府希望减少对出口的依赖、促进经济现代化。中国的煤炭、钢铁等产业产能过剩问题尤为严重。</p>
+<p>
+利普顿发出警告，中国企业
+<a href="http://dw.com/zh/imf%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%80%BA%E5%8A%A1%E9%97%AE%E9%A2%98%E4%BA%9F%E5%BE%85%E8%A7%A3%E5%86%B3/a-19323003">债务问题</a>已经很严重，并且负债规模增长迅速。目前企业债务仍然可控，IWF呼吁中国尤其要对国产企业采取行动，以避免出现严重的问题。</p>
+<p>
+私营企业多次发声表达不满，他们认为，在向银行贷款时国企享有优先权。IWF副总裁利普顿建议，中国须成立一个不仅可以监管大型银行，也可监督整个金融体系的监管机构。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6LK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普下令"封杀"华盛顿邮报采访其竞选</a>
 </h2>
 <p>
@@ -438,7 +468,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J611?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">微软宣布将收购领英</a>
 </h2>
@@ -1101,52 +1131,6 @@ rechts
 佛罗里达州及奥兰多市均已宣布进入紧急状态。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5i5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚美尼亚决议:网民悬赏刺杀土裔德国议员</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）据《星期日法兰克福汇报》报道，在德国联邦议院通过有关"亚美尼亚种族灭绝罪行"决议后，11名土耳其裔联邦议员的人身安全受到威胁，目前正由警方加强保护。报道称，这是联邦议员同联邦警察、柏林警方和联邦刑警局代表在一次会议上商议的结果。</p>
-<p>
-6月初，联邦议院表决通过，将100年前奥斯曼帝国针对150万亚美尼亚人的屠杀行动定义为"种族屠杀"。投下赞成票的包括11名来自基民盟、社民党、绿党和左翼党的土耳其裔议员。土耳其总理埃尔多安称，这些土耳其裔议员是遭禁的库尔德工人党（PKK）的"传声筒 "，他们的"血液已经坏死"。他还要求应该对其进行"血液测试"，看看他们"是什么样的土耳其人"。</p>
-<p>
-据德国地方报纸《快报》（Express）报道，左翼党议员达格迪伦（Sevim Dagdelen）是受威胁者之一。有人在达格迪伦的脸书上留言称："贱货，我会找到你然后把你大卸八块。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19326521/19324349" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19324349_404,00.jpg" alt="Sevim Dagdelen MdB Die Linke" title="德国媒体报道称，有人悬赏5万欧索左翼党议员达格迪伦性命"></a>
-<p>德国媒体报道称，有人悬赏5万欧索左翼党议员达格迪伦性命</p>
-</div> <p>
-该报引述德国报刊《明镜》报道称，还有人悬赏5万欧元奖金要取达格迪伦的人头，另外又针对其家人也悬赏了5万欧元。达格迪伦表示："埃尔多安让我们成为众矢之的。他的言论根本是对恶徒们发出'动手'的信号。"</p>
-<p>
-土耳其裔的绿党主席厄兹德米尔（Cem Özdemir）对《星期日法兰克福汇报》表示："我看到有些言论说：总有一日你的德国朋友们会忘了这件事，但我们不会。或是：我们会四处搜寻你。" 绿党联邦议员穆特卢（Özcan Mutlu）称："我们完全成为攻击对象。德国联邦议会这样一个宪法机构遭到攻击，而我们被视为恐怖分子。"</p>
-<p>
-达格迪伦要求禁止包括埃尔多安在内的土耳其煽动者入境德国，她认为德国总理必须严词驳回埃尔多安的言论。</p>
-<p>
-<b>德国评估安全风险</b></p>
-<p>
-德国内政部长德迈齐埃（ Thomas de Maizière ）认为土耳其裔议员受到的威胁令人无法接受。他表示，在必要时将会调整安全措施。他补充说道："我要再次强调，德国350万土耳其裔人口绝大多数是好邻居，也是这个社会的重要组成部分。"他表示，极端分子是少数个案。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19326521/19064814" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19064814_404,00.jpg" alt="Deutschland Innenminister Thomas de Maizière" title="德国内政部长德迈齐埃强调，极端分子是少数个案"></a>
-<p>德国内政部长德迈齐埃强调，极端分子是少数个案</p>
-</div> <p>
-联邦内政部国务秘书克林斯（Günter Krings）也向德国境内的土耳其人发出警告，不要认同具有攻击性的言论。他对《莱茵邮报》（Rheinischen Post）表示："生活在德国的外国公民如果认同埃尔多安的仇视言论，就得扪心自问是否还适合生活于此。"他指出，赞同仇恨言论的人并没有真正融入到德国社会以及法制之中。</p>
-<p>
-德国外交部发言人谢弗（Martin Schäfer）称，外交部仍在评估土耳其裔议员的安全处境，以及是否需要对其发出避免入境土耳其的警告。他表示，政府会尽快书面通知11位相关议员其安全风险的评估结果。</p>
-<p>
-与此同时，土耳其副总理强尼克里（Nurettin Canikli）周一称，安卡拉正在研究回应德国"亚美尼亚决议"的可能方案。他在内阁会议的新闻发布会上表示，土耳其不可能对此事保持淡然，安卡拉正在商讨推翻此决议的可能性以及可行的应对方案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
