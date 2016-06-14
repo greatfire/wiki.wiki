@@ -98,7 +98,7 @@
 </h2>
 <p>奥兰多枪手选择在一个让LGBT人群有归属感的地方大肆屠杀。但他真正想要攻击的，是自由、包容又多元的美国，一个让人开放去爱的美国。                Joe Burbank/Orlando Sentinel, via Associated Press                当地牧师凯尔文·科巴里斯在安慰奥兰多市政专员帕蒂·辛汉（右），和佛罗里达州中部LGBT中心的执行主任特里·德卡洛（左）。                                    Earl Wilson/The New York Times                    弗兰克·布鲁尼 ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/heng-on-the-uss-relationship-with-india/" target="nyt-mirror">中巴友谊如何抗衡美印联盟？（漫画）</a>
 </h2>
