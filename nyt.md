@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160614/orlando-omar-mateen-isis/" target="nyt-mirror">奥兰多枪案凶手真的在为伊斯兰国而战？</a>
+</h2>
+<p>伊斯兰国的海外战略越来越模糊了核心组织成员和自发的恐怖袭击者之间的差别。只要在行动前或行动中宣布效忠，就会得到组织的认可与嘉奖。                Carlo Allegri/Reuters                周日，调查人员在佛罗里达州奥兰多爆发大规模枪击案的夜店现场。                                                        伊斯兰国发言人阿布·穆罕默德·阿德纳尼煽动支持者们斋月期间在海外进行杀戮。                    巴黎——周日，一名29岁的男子在一家同性恋夜店开枪杀人，以伊斯兰国(Islami...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160614/chinas-patriotic-entreaty-please-donate-some-sperm/" target="nyt-mirror">中国官方鼓励男性“为国捐精”</a>
 </h2>
 <p>受中医理念和儒家价值观影响，中国很多精子库严重缺精。随着人口老龄化加剧、劳动力减少，官员号召青壮年男子“为国捐精”。有些项目还提供现金、iPhone手机等奖励。                Alvaro Dominguez                                如果你是20岁至45岁的中国男人，那么政府有一条消息要传达给你：为了国家，请捐精。由于各种政治和文化原因，中国的很多精子库严重缺精。相对而言，中国男人很少捐精。一项研究发现，近半数自愿捐精者遭到淘汰。由于中国政府允许更多夫妻生二孩，包括年纪较长的夫妻，所以官员们担心精子短缺的情况将会更严重——他们竭尽全力寻找新...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/donald-trump-atlantic-city/" target="nyt-mirror">特朗普是如何让赌场赔钱，自己赚钱的？</a>
 </h2>
 <p>参加竞选活动时，特朗普常常吹嘘自己在大西洋城的成功，他会把同样的商业能力带到椭圆形办公室，像经营自己的公司那样经营美国。但各种档案记录给出了相反的说法。                Mark Makela for The New York Times                在十年时间里，当大西洋城的其他赌场欣欣向荣时，特朗普的赌场却表现不佳。                                    Mark Makela/Reuters                    2014年10月，组成Trump这个单词的字母被人从特朗普广场赌场的外立面上拆下来。      ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥���多同志夜店发生枪击，约50人死亡</a>
-</h2>
-<p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Phelan M. Ebenhack/Associated Press                                                                                            据当地警方称，大约50人在枪击中丧生，至少53人受伤。一名持枪者携带突击步枪和手枪，在凌晨2点左右朝奥兰多中心的一家夜店内开枪。警方称已将袭击定为“恐怖事件”...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
