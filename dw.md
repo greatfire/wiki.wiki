@@ -17,6 +17,147 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6a6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">足球流氓施暴 欧洲足协向俄罗斯出示黄牌</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）因其球迷在马赛体育馆施暴，欧洲足协纪律委员会严厉处罚本届欧洲杯参赛国俄罗斯。该委员会周二（6月14日）宣布，"由于收到针对俄罗斯足球协会提出的关于其球迷闹事、使用烟花以及种族主义行为的指控"，决定对俄罗斯足协课以15万欧元罚款，"并因球迷闹事给予取消俄罗斯国家队参加欧洲足协2016 欧洲杯比赛资格、缓期执行的处罚"。</p>
+<p>
+处罚措施仅涉及在球场内发生的事件，因此，属于欧洲足协判决范围。欧洲足协执委会也威胁说，一旦在比赛场地再度发生骚乱，也将开除俄罗斯队。</p>
+<p>
+英国足协也受到欧洲足协同样的威胁。该国球迷也参加了连续数天在 马赛发生的街头大战。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19329870/19328706" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19328706_404,00.jpg" alt="Frankreich Polizei stoppt Bus mit russischen Fußballfans" title="法国警方阻止俄罗斯闹事球迷车（2016.6.14）"></a>
+<p>法国警方阻止俄罗斯闹事球迷车（2016.6.14）</p>
+</div> 
+<p>
+在欧洲杯历史上还从未有哪个国家的球队遭逐的先例。2000年，英国曾因在比利时的骚乱而受警告。</p>
+<p>
+<b>克里姆林宫呼吁球迷克制</b></p>
+<p>
+虽有权提出上诉，但俄罗斯足协主席穆特科（Witali Mutko）表示，俄方将放弃上诉。这位俄罗斯体育部长对塔斯社表示，"我们还能怎么样？我们同意欧洲足协的决定"。他说，莫斯科理解东道主法国驱逐问题球迷的做法。穆特科表示，这些问题球迷之被驱逐是因为，他们不是来看足球的。他说，是时候了，该重返平静了，这是欧洲杯赛，本来是足球的节日，但因暴力球迷闹事，大家现在只在谈论斗殴和惩罚。</p>
+<p>
+<b>首次考验在里尔</b></p>
+<p>
+从体育角度看，俄罗斯可以在周三以击败斯洛伐克的战绩朝向决赛阶段迈出一大步。然而，球队现在对自己球迷的担心要大于对场上对手的担心。俄罗斯政界人士称，"骚乱完全不可接受"。克里姆林宫发言人佩斯科夫（Dmitri Peskow）呼吁俄罗斯球迷，谨守法律。他对国际文传电讯社说，"只能向我们的球迷呼吁，不要理会别人的挑衅"。</p>
+<p>
+同斯洛伐克的比赛在里尔市（Lille）举行，是俄罗斯的第二场小组赛。比赛地点距周四英国对威尔士的比赛地朗斯（Lens）仅数公里。因此，在法国北部地区，有可能因这两场风险比赛而再度发生英国足球流氓与同俄罗斯足球流氓之间至为敏感的冲突。</p>
+<p>
+<b>"惯犯"俄罗斯</b></p>
+<p>
+上</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19329870/19328700" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19328700_404,00.jpg" alt="Frankreich Polizei stoppt Bus mit russischen Fußballfans" title="警方严阵以待"></a>
+<p>警方严阵以待</p>
+</div>
+<p>周六，在马赛维洛德罗姆（Velodrome）球场，俄罗斯和英国队战成1比1平。比赛结束哨声刚落，俄罗斯体育流氓便冲向英国球迷区，并大打出手。比赛前，在马赛市内已发生严重骚乱，导致至少35人受伤，其中一名英国人依然生命垂危。</p>
+<p>
+俄罗斯足球流氓在波兰和乌克兰共同举行的2012年欧洲杯赛期间便曾有严重骚乱行为。俄罗斯足球协会为此多次被处以罚款，并因此而有"惯犯"之名。</p>
+
+
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J6Sw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：兰蔻给自己化了什么妆？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北京的《环球时报》点名批评香港歌手何韵诗为"港独"后，何韵诗与一家化妆品公司合作的音乐会被取消了。这个音乐会并非计划在中国内地举办，而是在香港；这家化妆品公司也不是中国内地企业，而是来自法国的国际品牌兰蔻（Lancôme）。</p>
+<p>
+没有人知道兰蔻在作出这个决定之前，北京向它施加了怎样的压力。但是，人们都知道，它之所以这样做，并非出自反对"港独"的政治观念，而是不想给自己找麻烦。让人好奇的是，为什么它没有想过，这样做可能带来更大的麻烦呢？也许它仔细思量过，结论是不会。倘若如此，人们应该让它重新思考。</p>
+<p>
+全世界人民已经接受了、承认了、也习惯了中国在其境内可以践踏一些被联合国规章认为是普世价值的东西，比如言论自由等基本人权。娱乐明星说话不能违背专制者意愿，书籍出版要删删改改，学者专家表达意见要自我审查，越来越多的好莱坞电影要有特制的中国版本--不是因为中国观众需要，而是要符合北京的宣传口味。</p>
+<p>
+外国人在中国境内因为政治原因被抓捕，甚至出现在电视屏幕上痛哭流涕认罪，大家也见怪不怪了。北京将手伸出境外，操控民主国家的新闻媒体，也不再是一个秘密。然而，不管怎样，中共媒体在北京一点名，境外人士在当地应声倒下，大家至少还需要一点时间来适应。在这个适应的过程中，一定会有些许挣扎。兰蔻公司没有料到，它成了这些挣扎的实验品。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19329426/19314138" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19314138_404,00.jpg" alt="Hongkong Lancome Protest Zensur Politik " title="香港市民发起抵制兰蔻的抗议活动"></a>
+<p>香港市民发起抵制兰蔻的抗议活动</p>
+</div> 
+<p>
+假如不是演出"无间道"，兰蔻公司一定希望一边静悄悄地取消何韵诗的音乐会，一边继续做一些"健康、快乐、时尚、美丽、自信、活力无限、魅力非凡"的形象广告--它假装不知道，这些形象都来自由社会，专制政治不需要张扬个性的美丽。今天的朝鲜和"文革"中的中国，大多数人都不需要买化妆品。中国之所以成为巨大的市场，是因为中共两度穷途末路之际（"文革"后与"六四"镇压之后），被迫部分接受西方消费观念，有限开放市场。化妆品公司宣扬的，并不是沉默和退让的"消极自由"，而是积极的现代生活方式。在这样的理念中，屈从也是一种妆容，但是比较难看。</p>
+<p>
+一家投入巨额研发经费的国际化妆品公司，想必知道这些道理。可惜它不认为自己应该有历史担当，也无所谓其所作所为与宣传理念的背离。化妆品公司也会进行一些消费主义的愚民宣传，它的消费者的确和《环球时报》读者有部分重合，但很少是声嘶力竭诅咒何韵诗的网民。和这些网民以为的不一样，兰蔻并不真的在乎他们的意见，而是在乎站在他们背后的专制权力。从长远看，专制权力将置它于死地，但是它仍然希望与之合作，攫取眼前的利益。</p>
+<p>
+<b>屈从专制会获得怎样的报偿？</b></p>
+<p>
+不甘就范的人们发出了噪音，不仅香港本地爆发了大规模的抗议，而且法国和其他国家也出现了已有数万人签名的抵制联署。据报道，受此事件影响，兰蔻母公司欧莱雅集团股价连日下跌，其前市值蒸发已达二十多亿欧元。</p>
+<p>
+股价下跌与其说是抵制的成绩，不如说是震荡的结果。它并不代表未来的走势。但是，无论如何，兰蔻为协同作恶付出了代价。经此震荡之后，要重新塑造假装岁月静好、笑脸如花的广告形象，至少面临更多的虚伪和尴尬。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19329426/19152120" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19152120_404,00.jpg" alt="Chinesischer Journalist Chang Ping"></a>
+
+</div> 
+<p>
+雅虎公司曾经配合北京当局，将异议人士的个人信息提供给中国警方，受到世人谴责，也在美国被判高额赔偿。但是它并没有如愿以偿，忍辱负重地获得更大的中国市场，而是在2015年灰溜溜地全面撤离中国。</p>
+<p>
+每个公司的具体遭遇不同。也许兰蔻会为它的屈从或者北京的回报，也许屈从之后北京仍然不肯原谅它之前所犯的"错误"。不管怎样，和雅虎一样，兰蔻会以并不光彩的形象写入反抗专制的历史。这是每一个屈从北京的公司都应该掂量的代价。</p>
+<p>
+<em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J6aA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国10年期国债收益率首次跌为负值</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）虽然离英国脱欧公投尚有一周多时间，但英国退欧的危险已经在金融市场引发动荡。本周二，大投资商寻找安全投资途径的努力将德国10年期国债收益率推至负0.03%。导致这一发展的另一个背景是欧洲央行一段时间来对市场上国债的大规模收购。</p>
+<p>
+10年期国债是德国最重要的国家财政收入来源，从上个世纪60年代起开始发行，目前占德国国债总量的近一半份额。数十年来，它一直被视为欧元区长期资金市场回报率的指南。德国国债日交易额高达200亿欧元，目前市面上流通的10年期国债价值近5000亿欧元。</p>
+<p>
+<b>风险最小化</b></p>
+<p>
+专家们认为，德国10年期国债是一项几乎没有风险的投资。各信用评级机构都将德国的主权信用评级定为AAA。北德意志州银行（NordLB的）分析师米歇尔·舒尔茨（Michael Schulz)说："在不安增加的时期，投资者愿意购买下跌可能性最小的债券。那就是国债。"</p>
+<p>
+德国北方银行有限公司（HSH Nordbank)首席经济师戴拉鲁比亚（Cyrus de la Rubia）说："投资者现在试图规避各种风险。现在他们显然考虑的是损失最小化，而不再是利润最大化。"</p>
+<p>
+对于短于10年的德国国债，负收益率早已是家常便饭。从2014年年中起，投资两年期德国国债就已经是亏本的生意。德国是工业7国中第二个10年期国债收益率滑至负数的国家。日本10年期国债的收益率今年3月初滑至负数。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19329874/19176337" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19176337_404,00.jpg" alt="Deutschland Bundesministerium der Finanzen Berlin" title="对德国经济部来说，国债收益率为负数是好消息"></a>
+<p>对德国经济部来说，国债收益率为负数是好消息</p>
+</div> 
+<p>
+<b>前景如何？</b></p>
+<p>
+英国将在6月23日的公投中决定是否留在欧盟。专家们认为，如果公投决定英国退出欧盟，全球股市将出现震荡。民调显示，
+<a href="http://dw.com/zh/%E6%9C%80%E6%96%B0%E6%B0%91%E8%B0%83%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7%E6%B4%BE%E9%A2%86%E5%85%88/a-19322861">英国的欧盟反对者目前占了上风</a>。英国《太阳报》现在也在为退欧摇旗呐喊。德国商业银行首席经济师于尔格·克雷默（Jörg Krämer)认为："如果对英国退欧的担心加剧，10年期德国国债的收益率还会继续下滑。"不过，不来梅州立银行经济师赫尔迈尔（Folker Hellmeyer)认为，收益率不会很长时间处于负数区间，目前人们是因为政治风险而购买国债，背后有很强的情绪化因素。</p>
+<p>
+国债收益率为负数对德国政府有利，这就意味着国家借了债不仅不用付利息，还有收益。但对储户来说，负收益率当然是坏消息。储户在银行存钱，现在得到的利息就非常低。如今，银行可能会将负收益率再转嫁给储户。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6SR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IWF中国行   结论不乐观</a>
 </h2>
 <p>
@@ -40,6 +181,36 @@
 <a href="http://dw.com/zh/imf%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%80%BA%E5%8A%A1%E9%97%AE%E9%A2%98%E4%BA%9F%E5%BE%85%E8%A7%A3%E5%86%B3/a-19323003">债务问题</a>已经很严重，并且负债规模增长迅速。目前企业债务仍然可控，IWF呼吁中国尤其要对国产企业采取行动，以避免出现严重的问题。</p>
 <p>
 私营企业多次发声表达不满，他们认为，在向银行贷款时国企享有优先权。IWF副总裁利普顿建议，中国须成立一个不仅可以监管大型银行，也可监督整个金融体系的监管机构。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J6SR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IMF中国行   结论不乐观</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）国际货币基金组织代表团在中国进行了为期两周的调查。专家们走访了北京、上海和内蒙古等地。这趟中国之旅接近尾声时，IMF发表了最新的工作结果，这个结论并不乐观：他们预测，中国明年的经济增长约为6%。</p>
+<p>
+这与中国政府的估计结果并不相同，北京预计，中国经济未来五年的增速至少达到6.5%。去年中国经济增速率为6.9%，降到25年来的最低点。</p>
+<p>
+总体来看，国际货币基金组织认为，中国的中期前景将会变得更不确定。IWF副总裁利普顿（David Lipton）本周二（6月14日）在北京表示，这个结论与中国金融业的 "不透明"性以及快速增长的信贷有关，也与中国的结构性产能过剩不无关系。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19329395/18366471" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18366471_404,00.jpg" alt="David Lipton IWF " title="IWF副总裁利普顿"></a>
+<p>IWF副总裁利普顿</p>
+</div>
+<p>中国政府希望减少对出口的依赖、促进经济现代化。中国的煤炭、钢铁等产业产能过剩问题尤为严重。</p>
+<p>
+利普顿发出警告，中国企业
+<a href="http://dw.com/zh/imf%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%80%BA%E5%8A%A1%E9%97%AE%E9%A2%98%E4%BA%9F%E5%BE%85%E8%A7%A3%E5%86%B3/a-19323003">债务问题</a>已经很严重，并且负债规模增长迅速。目前企业债务仍然可控，IWF呼吁中国尤其要对国产企业采取行动，以避免出现严重的问题。</p>
+<p>
+私营企业多次发声表达不满，他们认为，在向银行贷款时国企享有优先权。IMF副总裁利普顿建议，中国须成立一个不仅可以监管大型银行，也可监督整个金融体系的监管机构。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 
@@ -421,7 +592,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J69w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“素珠风暴”挑起族群矛盾</a>
 </h2>
@@ -759,379 +930,6 @@ rechts
 在南海也有岛屿主权诉求的台湾对国际仲裁庭没有征求台北对此事件的意见表示不满。台北现在最大的担心是位于南沙群岛的太平岛。菲律宾将台湾实际控制的太平岛列入仲裁标的，意外使台湾卷入这场中菲南海主权纠纷。马尼拉希望将太平岛定性为岩礁，台湾担心因此而丧失其作为"岛屿"附带的一系列权益。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5lE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">遭中国海警阻拦  菲团体南海登岛行动未果</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社报道，中菲两国在南中国海主权纷争再起波澜：一个名为"自由是我们的"（Kalayaan Atin Ito，英文Freedom It's Ours)组织的成员试图登上争议岛屿，插上菲律宾国旗，但遭到中国海岸警卫队拦截未果。</p>
-<p>
-事情发生在昨日（6月12日），该组织成员试图登上斯卡伯勒浅滩（Scarborough Shoal，菲律宾称帕纳塔格礁，中国称黄岩岛）。该岛距离菲律宾吕宋岛220公里，距离海南岛650公里。该组织负责人巴尼格（Joy Ban-eg）称，他们遭到中方拦截："他们不让我们接近该岛，直到我们离开之前，双方一直持续着僵局。"他还表示共有16人参与行动，其中包括包括一名美国人。</p>
-<p>
-6月12日为菲律宾独立118周年纪念日，该团体筹划了本次纪念行动，并以此查看当地渔民是否能够自由出入此海域。他们经过了约16小时的航程才抵达斯卡伯勒浅滩附近。</p>
-<p>
-香港商业电台相关报道指出，双方对峙持续了约4个小时，有几人跳下水，企图游到岛屿，但也到中国海警拦阻。</p>
-<p>
-路透社指出，2012年中菲两国海岸警卫船对峙三个月后，中国控制了斯卡伯勒浅滩。对菲律宾来说，该岛礁是主权争议的焦点。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2">
-<div class="imgTeaserM slideshow noDim" data-title="越南反华骚乱 中国大举撤侨" data-id="17645074" data-date="20140519" data-datetime="201405191257">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17617618_302,00.jpg" alt="China Vietnam Konflikt im Südchinesischem Meer" title="海上之争">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>海上之争</h2>
-<p>5月初，中国决定在南中国海争议海域搭设石油钻井平台，同样对该海域声张主权的越南立即派出船只干涉。越方称，遭到中国船队骚扰以及高压水枪袭击。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17627722_302,00.jpg" alt="Vietnam Demonstration Anti China Protest 11.5.14" title="越南人怒火中烧">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>越南人怒火中烧</h2>
-<p>许多越南民众对中方架设石油钻井平台的举动异常愤怒，数千人走上街头表达不满。近年来，在公众集会管制严格的越南多次发生针对中国的示威事件。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645212_302,00.jpg" alt="Anti-China-Gewalt in Vietnam 16.05.2014" title="骚乱爆发">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>骚乱爆发</h2>
-<p>起初较为和平的街头抗议很快变成暴力骚乱。从5月13日开始，越南各地尤其是中南部的工业园区发生袭击事件，许多被认为是中国企业的厂房被捣毁或焚烧，一些台商企业也遭到波及。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17633944_302,00.jpg" alt="Anti-China-Protesteste in Vietnam" title="你的南海，我的东海">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>你的南海，我的东海</h2>
-<p>这名越南抗议者手举写有“东海”的标语，因为在中国被称为“南海”的这片海域，在越南的名称是“东海”。该地区渔业资源丰富，据信还有大量海底油气资源，越中两国为此冲突不断。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,15888528_302,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China" title="中国的胃口很大">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>中国的胃口很大</h2>
-<p>中国对几乎整个南中国海海域都提出主权诉求，也因此与越南、菲律宾等周边国家关系紧张。越方尤其认为，中国此番在其大陆架范围内，200公里专属经济区里试探石油是“严重挑衅”。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645197_302,00.jpg" alt="Anti-China-Protest in Vietnam 18.05.2014" title="河内试图控制局势">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>河内试图控制局势</h2>
-<p>在持续数日的骚乱导致多人死亡，数百人受伤后，越南政府动用安全力量试图压制抗议，多名活动人士遭官方逮捕。尽管如此，5月18日仍有越南民众在胡志明市举行示威游行，高呼反华口号。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645045_302,00.jpg" alt="China Evakuierungsaktion in Vietnam 19.05.2014" title="中国大规模撤侨">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>中国大规模撤侨</h2>
-<p>越南局势随后稍有缓和，但中国依然决定将国民撤出危险地带。北京派出船队前往越南执行撤侨任务，每艘船均可搭载1000人左右。图中为先期抵达并已经离开越南港口的五指山号。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645223_302,00.jpg" alt="Kambodscha Chinesen verlassen Vietnam 15.05.2014" title="徒步穿越国界">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>徒步穿越国界</h2>
-<p>在中方撤侨行动正式开始之前，一些在越南的中国人已经开始“自救行动”，据估计总数大约有3000人。他们中的一部分人徒步穿越边境前往柬埔寨避难。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17645214_302,00.jpg" alt="China Evakuierungsaktion in Vietnam 18.05.2014" title="带着伤痛离开">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>越南反华骚乱 中国大举撤侨</h4>
-<h2>带着伤痛离开</h2>
-<p>也有人搭载民航班机回到中国，图中为5月18日部分中国公民乘坐班机从越南返回，抵达四川成都。机上乘客约290人，其中包括上百名受伤者</p>
-<p class="author">
-作者: 石涛
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-"自由是我们的"组织表示，当木制渔船靠近岛屿时遇到中国海岸警卫队的阻拦，后者还命令他们开回菲律宾。5名菲律宾人跳入水中游向岛屿，不过中国派出快艇追出，向几人喷水，并试图拿走他们的相机和装有菲律宾国旗的背包。</p>
-<p>
-菲律宾国防部和军方均拒绝对这一事件发表评论。北京强调中国主权。根据中国外交部网站消息，中国外交部发言人陆慷在例行记者会上表示："黄岩岛是中国固有领土。我们敦促菲方尊重中国领土主权，不要采取挑衅行为。"</p>
-<p>
-中国几乎对整个南中国海提出主权要求。菲律宾向国际仲裁法庭针对中菲南海主权所提出的
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0%E6%98%8E%E6%8B%92%E7%BB%9D%E6%8E%A5%E5%8F%97%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/a-19313608">诉讼案</a>，预计近日将出现结果。路透社报道，中国外交部上周三（6月8日）发表声明称，菲律宾自提起仲裁以来单方面关闭了通过谈判解决南海有关争议的大门，并重申，中国坚持不接受、不参与仲裁，将通过双边谈判解决争议。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5ll?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威慑俄罗斯 北约决定驻军东欧四国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北约秘书长斯托尔滕贝格（Jens Stoltenberg）周二在布鲁塞尔召开北约防长会议之前宣布，将在波罗的海三国（爱沙尼亚、拉脱维亚和立陶宛）和波兰轮换驻扎四支北约多国部队。</p>
-<p>
-"这将释放出一个明确的信号，北约时刻准备保护其盟友的安全"，斯托尔滕贝格表示。他同时指出，在乌克兰危机爆发之后，以美国为首的该军事联盟已经采取一系列措施，以应对俄罗斯方面咄咄逼人的态势。</p>
-<p>
-北约领导人计划在7月8日至9日召开的波兰峰会期间签署一份协议，旨在对俄罗斯采取更为强硬的态度，包括在欧洲东部地区设立永久性军事基地。</p>
-<p>
-斯托尔滕贝格并没有具体透露四支多国部队的兵力配备，但此前曾有北约官员表示，兵员总数将达到2500到3000人左右，也有消息称部队人数为4000人。这些部队的主要目的是作为威慑俄罗斯的牵制性力量，并安抚曾为前苏联加盟成员国的北约国家。有报道称，美国、英国和德国将分别领导其中的三支部队，而第四支部队的领导权归属尚未决定。</p>
-<p>
-北约秘书长斯托尔滕贝格强调，这次兵力部署在轮换的基础上进行，而非永久性部署，因此并不违反北约与俄罗斯之间的现存协议。此举仅是北约针对乌克兰危机所作出大规模回应的一部分。但他同时表示，目前也没有为这次的部队部署设立终止日期。</p>
-<p>
-北约反制俄罗斯的其他措施包括将北约快速反应部队的人数增加两倍，提高到4万人。此外，北约还设立了一支兵力为5000人的先锋部队，几天时间内就能进入战备状态。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19326749/19313097" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19313097_401,00.jpg" alt="Polen Militärmanöver Anakonda mit Nato-Staaten" title="北约6月6日在波兰举行军事演习"></a>
-<p>北约6月6日在波兰举行军事演习</p>
-</div>
-<p>此外，北约还将一些装备和指挥部设施预先部署在战略地点，一旦爆发危机事件，相关部队可以立即前往事发地点。</p>
-<p>
-作为此番战略调整的重中之重，北约28个成员国已经一致同意，结束多年以来的经费削减趋势，今后十年内将国民经济总产值的2%投入防务领域。</p>
-<p>
-斯托尔滕贝格表示，北约成员国在这一关键领域已经有所动作，去年各国在军费增加0.6%，2016年的增幅有望达到1.5%。</p>
-<p>
-他重申，北约为应对乌克兰危机所采取的行动完全是防卫性质，并不寻求与俄罗斯产生任何"冲突"。</p>
-<p>
-克里姆林宫因为决定并吞乌克兰克里米亚半岛，而被指责违反国际法。而支持乌克兰东部分离主义者的做法也引起极大争议。位于东欧的北约成员国由此感觉受到俄罗斯威胁。</p>
-<p>
-今年2月10日，北约各国外长在布鲁塞尔召开会议时便决定通过定期军事演习、设立新的盟军前哨、轮换调防等方式，
-<a href="http://dw.com/zh/%E5%8C%97%E7%BA%A6%E5%B0%86%E5%9C%A8%E4%B8%9C%E6%AC%A7%E6%89%A9%E5%A4%A7%E5%86%9B%E5%8A%9B%E9%83%A8%E7%BD%B2%E6%8A%B5%E5%BE%A1%E4%BF%84%E7%BD%97%E6%96%AF/a-19041303">在东欧部署更多军力</a>。这次在波兰和波罗的海三国部署四支多国部队便是将当时的决策具体付诸实施。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5Sd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德中政府磋商 双方强调避免贸易战</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)面对包括李克强在内的多名中国政府高官，默克尔在会上表示，德方有意继续深化与中国的合作，从而使中国能有一个更为稳定的法律框架环境。她还强调，德国非常重视与中国的法治国家对话以及人权对话。默克尔认为，对于在华德国企业、以及德国参与的项目而言，一个稳定的法律环境非常重要。她在会后的新闻发布会上也强调，她不希望见到中国就外国非政府组织制定的新法案阻碍非政府组织在中国的运作。</p>
-<p>
-中国总理李克强则在会上赞赏了两国之间的广泛合作。他指出，中德两国之间的关系充满了信任，而政府磋商会议则进一步强化了这一双边关系。</p>
-<p>
-默克尔则表示，2014年，两国在政府磋商会议上就一份行动纲要达成了一致，德中之间的战略伙伴关系由此到达了新的高度。她认为，双方在外交、经济、发展援助政策等领域可以进一步扩大、深化合作。默克尔还在会谈中触及了南海争端，两国都强调了应当用和平的方式解决领土争议。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325563/19325509" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325509_401,00.jpg" alt="China Besuch Merkel in Peking bei Li Keqiang" title="中国总理李克强在会前为默克尔举行了欢迎仪式"></a>
-<p>中国总理李克强在会前为默克尔举行了欢迎仪式</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%B3%95%E6%B2%BB/a-19324356" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔呼吁中国加强法治</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中科院大学发表的演讲中，默克尔呼吁中国加强实现法治化的努力，并且呼吁在贸易问题上进行坦诚的对话。在演讲现场，南京大学还授予她名誉博士学位。德国经济界和人权组织对默克尔第九次访华寄予很高期望。
-(12.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E6%AC%B2%E8%B0%88ngo%E6%B3%95%E9%92%A2%E9%93%81%E5%B8%82%E5%9C%BA%E5%8D%B1%E6%9C%BA/a-19323809" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华欲谈NGO法、钢铁市场危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔周六晚间启程前往北京，此行的主要目为参与中德政府磋商。她在行前表示，磋商机制对两国而言有着“重要意义”。默克尔透露，她将在访华期间谈及《境外NGO管理法》以及钢铁产品问题。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B9%8B%E4%BA%89%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E6%AC%A7%E4%B8%AD%E8%B4%B8%E6%98%93%E6%88%98/a-19311328" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市场经济地位之争可能导致欧中“贸易战”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国加入世贸组织15年之际，因忧虑就业岗位减少，欧盟有可能“铤而走险”，拒绝按世贸组织章程，承认北京的完全市场经济地位。德国联邦经济部长已有相应表态。 (07.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此次政府间磋商会议的重点包括德中经贸关系、欧盟是否承认中国市场经济地位、中国对非政府组织加紧控制等议题。此外，双方还讨论了其他国际热点议题。两国在会后签署24项经济以及政治合作协议，其中，经贸合同价值高达27.3亿欧元。其他合作协议内容则包括：继续法治国家对话，扩大两国间铁路货运规模，加强学生交流合作，共同在阿富汗建立一套防灾体系等。</p>
-<p>
-就欧盟是否正式承认中国市场经济地位问题，李克强表示，中方已经履行了相应的义务，现在轮到对方了。默克尔则回应说，过度情绪化地看待问题并不能给谁带来好处。</p>
-<p>
-据德国政府圈内人士透露，双方最终妥协方案可能是中国获得市场经济地位，但是中国还必须在多个领域继续改革，其中包括钢铁行业削减过剩产能等。</p>
-<p>
-在会后的新闻发布会上，默克尔对媒体表示，有必要就世贸组织规范下中国市场经济地位进行更多专家层级的讨论。而李克强则回应称，与欧盟间的贸易争端只代表贸易关系的一小部分，中国不希望发生贸易战。</p>
-<p>
-随行的德国经济界代表则结合中资企业在欧洲大举收购事件，呼吁中方也应对等地向德国企业开放市场。德国经济界亚太委员会主席林哈德(Hubert Lienhard)说：“德国企业需要得到平等的对待。”默克尔还在会谈中将中资银行进入德国金融市场与中国市场的自由化相挂钩。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325563/16479744" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16479744_404,00.jpg" alt="Bildergalerie Hochgeschwindigkeitszüge China CRH3" title="西门子与中国中车集团达成合作协议，将共同参与亚洲其他国家的铁路项目建设。这一合作得到了德中两国领导人的支持。"></a>
-<p>西门子与中国中车集团达成合作协议，将共同参与亚洲其他国家的铁路项目建设。这一合作得到了德中两国领导人的支持。</p>
-</div> <p>
-此外，与会的德国发展援助部长穆勒(Gerd Müller)表示，他与中国商务部长高虎城达成了一致，两国将设立一个可持续发展联合中心，旨在保护全球资源、抗击贫困。穆勒指出，这将揭开德中两国合作的新篇章。他还表示，中德双方将分别利用今年以及明年担任G20轮值主席国的时机，力争在经济可持续发展、提高纺织业社会保障与环境标准等领域取得进展。今年9月，二十国集团峰会将在杭州召开；而明年7月的峰会地点则是德国汉堡。</p>
-<p>
-按照行程计划，默克尔还将在本周二(6月13日)前往东北工业城市沈阳。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5Se?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥兰多枪击案：寻找抢手的动机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）奥兰多枪击事件发生后，周一（6月13日）不断有来自世界各地的政治、宗教领袖以及性少数派群体（LGBT）对事件发出谴责，并呼吁面对攻击应团结一致。</p>
-<p>
-美国总统奥巴马当地时间6月12日在白宫发表讲话说将奥兰多枪击事件描述为"仇恨和恐怖行为"，并称，这是美国历史上最严重的一次枪击伤亡事件。</p>
-<p>
-一直致力于推动美国控枪法案的奥巴马补充说，"数十名无辜者遭残忍杀害。"这也提醒人们，现在一些人在美国太容易获得致命武器。</p>
-<p>
-他说，"我们要做出决定，这是否是我们想要的国家。"</p>
-<p>
-<b>50人死亡、53人受伤</b></p>
-<p>
-周日凌晨，阿富汗裔美国人奥马尔·马丁(Omar Mateen)在美国佛罗里达州奥兰多市中心一家同志夜总会扫射并劫持多名人质，导致至少50人死亡，53人受伤。</p>
-<p>
-这名29岁的枪手在现场与11名警察交火，后被警方击毙。</p>
-<p>
-一名调查人员告诉美联社，枪手曾在夜总会拨打911紧急电话，声称效忠"伊斯兰国（IS）"的领袖巴格达迪（Abu Bakr al-Baghdadi）。极端组织"伊斯兰国"在其下属通讯社宣称，"伊斯兰国"战士发动了袭击。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325564/19325269" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325269_401,00.jpg" alt="USA Schießerei in Orlando Statement Präsident Obama" title="奥巴马上任以来一直致力于推动美国控枪法案"></a>
-<p>奥巴马上任以来一直致力于推动美国控枪法案</p>
-</div> <p>
-<b>"这是仇恨犯罪"</b></p>
-<p>
-美国穆斯林团体领袖周一纷纷强烈谴责枪击事件。美国-伊斯兰关系协会（Council on American-Islamic Relations）负责人阿瓦德（Nihad Awad）呼吁团结，不要"利用"发生在奥兰多的枪击事件。</p>
-<p>
-阿瓦德说，"这完全是仇恨犯罪，我们要措辞强烈的谴责。"</p>
-<p>
-他补充说，"这一举动违反了身为美国人和穆斯林的原则。我们要明确表示，我们不会容忍任何极端主义。"</p>
-<p>
-德国外长施泰因迈尔对奥兰多枪击事件的受害者表示慰问和哀悼，他说，"我对奥兰多的枪击事件感到震惊。我们为遇难者哀悼。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325564/19325109" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325109_401,00.jpg" alt="USA Schießerei in Orlando zahlreiche Tote Nightclub Pulse" title="枪击事件发生地外景"></a>
-<p>枪击事件发生地外景</p>
-</div> <p>
-<b>枪手背景</b></p>
-<p>
-枪击事件发生后，周日晚些时候，有关枪手背景的细节曝光。马丁的前妻</p>
-<p>
-西图拉·优素菲（Sitora Yusufiy）说，"马丁有暴力倾向，精神状况不稳定，经常殴打我。"</p>
-<p>
-美国联邦调查局还证实，当局在2013年就开始留意马丁，他对同事发表煽动性言论，并表现出对伊斯兰极端分子的同情。</p>
-<p>
-负责枪击事件的美国联邦调查局(FBI)罗纳德·霍普特工（Ronald Hopper ）说，"近年来曾两次对这枪手进行调查，但没有得到实质证据和结论。"</p>
-<p>
-马丁在全球最大保安公司G4S任职保安多年。该公司透露，2007年9月，马丁加入了G4S，带枪上岗是他职责的一部分。</p>
-<p>
-<b>紧急状态</b></p>
-<p>
-奥巴马下令全国下半旗致哀，并指示联邦政府全力调查。</p>
-<p>
-佛罗里达州及奥兰多市均已宣布进入紧急状态。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
