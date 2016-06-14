@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6DJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《明镜》喊话英国：“请不要走”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在米字旗背景下，德文大标题写着"请不要走"，旁边还注着这句话的英文"Please don't go"，这是最新一期德国《明镜周刊》的封面，这里的信息再清楚不过--挽留英国留在欧盟。文章对几个问题进行了分析：英国厌倦欧盟对于政治、经济、文化意味着什么？如果英国公投决定退欧将带来哪些影响？德国人是怎么看英国人的？</p>
+<p>
+对于这个德国老牌杂志的做法，英国《金融时报》评论道：《明镜》的编辑们真的认为，这个来自德国人感性的恳求，能够对英国公投者产生什么影响吗？</p>
+<p>
+无论如何，在这期《明镜》中，所有与"英国退欧"（Brexit）相关的文章破例采用了英、德双语出版，以飨英、德两国的英语读者。与此同时，杂志在英国的售价也从往日的5.2英镑下调为2英镑，来鼓励英国人购买。</p>
+<p>
+<b>宝马救驾</b><b>MINI</b></p>
+<p>
+其中一篇文章讲述的是宝马如何救英国老牌汽车MINI Cooper于危难之中，称这是一个"德-英成功故事"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328457/17304851" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17304851_404,00.jpg" alt="Mini Cooper S"></a>
+
+</div> <p>
+宝马在1994年收购了路华集团（RoverGroup），MINI就是该集团旗下品牌。而明显带有英伦风格的MINI，成为了宝马进军小车市场的主力。宝马集团称，2015年是宝马车和MINI车销售业绩最好的一年，其中MINI的销量增加了12%，达到了33.8万辆。</p>
+<p>
+据"明镜在线"今年2月报道，宝马自2000年起向英国市场投资了17.5亿英镑，如今有2.4万人在英国的四家MINI工厂及MINI车行工作，80%的MINI出口海外。</p>
+<p>
+宝马集团高管、董事会成员、英国人罗贝尔森（Ian Robertson）在今年一月对到访的英国首相卡梅伦说："我们认为，留在欧盟、继续充当一个主动而有影响力的成员对英国有利。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328457/19321232" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19321232_404,00.jpg" alt="made in germany Brexit"></a>
+
+</div> <p>
+<b>针对</b><b>Brexit</b><b>的警告</b></p>
+<p>
+英国将于下周四（6月23日）举行公投。周一（6月13日）的一项民意调查显示，53%的英国人希望脱欧。</p>
+<p>
+对于英国而言，这是一个包含着很大风险的决定。卡梅伦曾多次表示，脱欧会影响英国经济。在英国第三产业向欧盟的出口中，很大一部分来自于银行、保险和公司服务。如果英国与欧盟分道扬镳，这部分出口难免受到影响。</p>
+<p>
+据路透社报道，对于脱离欧盟，一些英国企业考虑到可能的关税、利润流失、大幅裁员，已做出了"最坏的打算"。今年年初，英国工业联合会（CBI）就已经对Brexit提出警告。</p>
+<p>
+今年5月，英国文艺界近300名大腕发表公开信，表示欧盟的财政支持、跨境合作对于英国创意产业有着重要意义，脱离欧盟将会让英国成为"局外人"。"我们相信，英国作为欧盟的一部分有利于促进其在世界舞台的领导作用。"</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6Cw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：简直令人发指</a>
 </h2>
 <p>
@@ -95,7 +146,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6C3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中美举行第二次网络安全对话</a>
 </h2>
@@ -137,7 +188,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J69w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“素珠风暴”挑起族群矛盾</a>
 </h2>
@@ -1192,80 +1243,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J5Sd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德中政府磋商 默克尔再强调法治</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)面对包括李克强在内的多名中国政府高官，默克尔在会上表示，德方有意继续深化与中国的合作，从而使中国能有一个更为稳定的法律框架环境。她还强调，德国非常重视与中国的法治国家对话以及人权对话。默克尔认为，对于在华德国企业、以及德国参与的项目而言，一个稳定的法律环境非常重要。她在会后的新闻发布会上也强调，她不希望见到中国就外国非政府组织制定的新法案阻碍非政府组织在中国的运作。</p>
-<p>
-中国总理李克强则在会上赞赏了两国之间的广泛合作。他指出，中德两国之间的关系充满了信任，而政府磋商会议则进一步强化了这一双边关系。</p>
-<p>
-默克尔则表示，2014年，两国在政府磋商会议上就一份行动纲要达成了一致，德中之间的战略伙伴关系由此到达了新的高度。她认为，双方在外交、经济、发展援助政策等领域可以进一步扩大、深化合作。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19325563/19325509" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325509_401,00.jpg" alt="China Besuch Merkel in Peking bei Li Keqiang" title="中国总理李克强在会前为默克尔举行了欢迎仪式"></a>
-<p>中国总理李克强在会前为默克尔举行了欢迎仪式</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%B3%95%E6%B2%BB/a-19324356" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔呼吁中国加强法治</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中科院大学发表的演讲中，默克尔呼吁中国加强实现法治化的努力，并且呼吁在贸易问题上进行坦诚的对话。在演讲现场，南京大学还授予她名誉博士学位。德国经济界和人权组织对默克尔第九次访华寄予很高期望。
-(12.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E8%AE%BF%E5%8D%8E%E6%AC%B2%E8%B0%88ngo%E6%B3%95%E9%92%A2%E9%93%81%E5%B8%82%E5%9C%BA%E5%8D%B1%E6%9C%BA/a-19323809" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔访华欲谈NGO法、钢铁市场危机</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国总理默克尔周六晚间启程前往北京，此行的主要目为参与中德政府磋商。她在行前表示，磋商机制对两国而言有着“重要意义”。默克尔透露，她将在访华期间谈及《境外NGO管理法》以及钢铁产品问题。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98%E5%BF%85%E9%A1%BB%E5%AF%B9%E5%8C%97%E4%BA%AC%E4%BA%AE%E5%87%BA%E8%AD%A6%E7%A4%BA%E7%89%8C/a-19322824" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国议员：必须对北京亮出警示牌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在即将启程的默克尔访华代表团中，没有联邦议院人权委员会主席布朗特的身影。这位基民盟政治家因为批评北京的西藏政策而被中国拒绝入境。布朗特呼吁默克尔不要躲闪，在人权问题上明确表达立场。 (11.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B9%8B%E4%BA%89%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E6%AC%A7%E4%B8%AD%E8%B4%B8%E6%98%93%E6%88%98/a-19311328" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市场经济地位之争可能导致欧中“贸易战”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国加入世贸组织15年之际，因忧虑就业岗位减少，欧盟有可能“铤而走险”，拒绝按世贸组织章程，承认北京的完全市场经济地位。德国联邦经济部长已有相应表态。 (07.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此次政府间磋商会议的重点包括德中经贸关系、欧盟是否承认中国市场经济地位、中国对非政府组织加紧控制等议题。此外，双方还将讨论其他国际热点议题。按照计划，两国将在会后签署二十多项经济以及政治合作协议。</p>
-<p>
-在会后的新闻发布会上，默克尔对媒体表示，有必要就世贸组织规范下中国市场经济地位进行更多专家层级的讨论。而李克强则回应称，与欧盟间的贸易争端只代表贸易关系的一小部分，中国不希望发生贸易战。</p>
-<p>
-与会的德国发展援助部长穆勒(Gerd Müller)表示，他与中国商务部长高虎城达成了一致，两国将设立一个可持续发展联合中心，旨在保护全球资源、抗击贫困。穆勒指出，这将揭开德中两国合作的新篇章。他还表示，中德双方将分别利用今年以及明年担任G20轮值主席国的时机，力争在经济可持续发展、提高纺织业社会保障与环境标准等领域取得进展。今年9月，二十国集团峰会将在杭州召开；而明年7月的峰会地点则是德国汉堡。</p>
-<p>
-按照行程计划，默克尔还将在本周二(6月13日)前往东北工业城市沈阳。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
