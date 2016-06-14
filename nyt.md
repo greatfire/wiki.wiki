@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160614/for-microsoft-linkedin-deal-could-be-a-26-2-billion-time-machine/" target="nyt-mirror">微软重金收购领英：科技公司重回高估价时代?</a>
+</h2>
+<p>微软以262亿美元的高价收购领英，后者的估值被放大数倍。这仿佛是在打赌科技行业还会回到高估值的黄金时代。一些分析人士却认为泡沫即将破裂。                Universal Pictures, via Associated Press                微软这桩估值极其慷慨的收购交易，将我们带回了科技企业估值高企的那个时代。                微软(Microsoft)斥资262亿美元大手笔收购领英(LinkedIn)，或许是穿越时空的一种努力。更具体地讲，是回到科技企业估值高企的时代。如果其他处于困境的科技公司觉得潜在收购者也会出这么高的价钱，那么可能会...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160614/orlando-omar-mateen-pulse-florida-donald-trumps-america/" target="nyt-mirror">奥兰多枪案与特朗普的美国</a>
 </h2>
 <p>萨拉热窝的一颗子弹引爆了一战，奥兰多枪击事件也具有同样的潜在破坏力。民众的愤怒情绪一触即发，成了特朗普们炮轰现有秩序的火药。                Carlo Allegri/Reuters                周日，佛罗里达州奥兰多“Pulse”夜店外的调查人员                                    Damon Winter/The New York Times                    罗杰·科恩                    宣誓效忠伊斯兰国(Islamic State)的佛罗里达州枪击事件制造者奥马尔·马廷(Omar...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/orlando-shooting-what-we-know-and-dont-know/" target="nyt-mirror">5个问题，快速了解奥兰多枪击案</a>
 </h2>
 <p>袭击是怎样发生的？凶手是否来自恐怖组织？受害者是哪些人？该案件与其他大规模枪击事件相比如何？本文提供了这场美国史上最惨烈枪击案的最新信息。                Univision Florida Central European Pressphoto Agency                周日凌晨发生枪击案之后，佛罗里达州奥兰多街头的民众。                                    via MySpace                    奥马尔·马廷                    周日清晨，一名宣称效忠伊斯兰国(Islamic Stat...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160612/jinmen-taiwan/" target="nyt-mirror">民进党执掌台湾，两岸之间的金门何去何从���</a>
-</h2>
-<p>金门曾是国共两党最后的战场。如今，在国民党式微的台湾，它是蔡英文用于维持和大陆良好关系的重要枢纽。台湾本岛整体对大陆认同大幅减弱，毗邻厦门的金门未来如何？                Pichi Chuang/Reuters                台湾金门的蒋介石壁画，旁边是台湾旗帜。                在台湾，它是福建金门；在大陆，它是台湾金门。在地理位置上虽然和厦门唇齿相依，金门群岛实则和隔着一条台湾海峡的台湾本岛同属中华民国。在国共战争国民党战败后，直至70年代，金门一直是国共两党最后的战场。而在金门停火近40年后，80年代末在台湾本岛成立的民进党今年再一次取得超过...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
