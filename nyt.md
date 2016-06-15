@@ -118,6 +118,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160614/chinas-patriotic-entreaty-please-donate-some-sperm/" target="nyt-mirror">中国官方���励男性“为国捐精”</a>
+</h2>
+<p>受中医理念和儒家价值观影响，中国很多精子库严重缺精。随着人口老龄化加剧、劳动力减少，官员号召青壮年男子“为国捐精”。有些项目还提供现金、iPhone手机等奖励。                Alvaro Dominguez                                如果你是20岁至45岁的中国男人，那么政府有一条消息要传达给你：为了国家，请捐精。由于各种政治和文化原因，中国的很多精子库严重缺精。相对而言，中国男人很少捐精。一项研究发现，近半数自愿捐精者遭到淘汰。由于中国政府允许更多夫妻生二孩，包括年纪较长的夫妻，所以官员们担心精子短缺的情况将会更严重——他们竭尽全力寻找新...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160614/orlando-omar-mateen-pulse-florida-donald-trumps-america/" target="nyt-mirror">奥兰多枪案与特朗普的美国</a>
 </h2>
 <p>萨拉热窝的一颗子弹引爆了一战，奥兰多枪击事件也具有同样的潜在破坏力。民众的愤怒情绪一触即发，成了特朗普们炮轰现有秩序的火药。                Carlo Allegri/Reuters                周日，佛罗里达州奥兰多“Pulse”夜店外的调查人员                                    Damon Winter/The New York Times                    罗杰·科恩                    宣誓效忠伊斯兰国(Islamic State)的佛罗里达州枪击事件制造者奥马尔·马廷(Omar...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160614/orlando-omar-mateen-isis/" target="nyt-mirror">奥兰多枪案凶手真的在为伊斯兰国而战？</a>
 </h2>
 <p>伊斯兰国的海外战略越来越模糊了核心组织成员和自发的恐怖袭击者之间的差别。只要在行动前或行动中宣布效忠，就会得到组织的认可与嘉奖。                Carlo Allegri/Reuters                周日，调查人员在佛罗里达州奥兰多爆发大规模枪击案的夜店现场。                                                        伊斯兰国发言人阿布·穆罕默德·阿德纳尼煽动支持者们斋月期间在海外进行杀戮。                    巴黎——周日，一名29岁的男子在一家同性恋夜店开枪杀人，以伊斯兰国(Islami...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160614/chinas-patriotic-entreaty-please-donate-some-sperm/" target="nyt-mirror">中国官方鼓励男性“为国捐精”</a>
-</h2>
-<p>受中医理念和儒家价值观影响，中国很多精子库严重缺精。随着人口老龄化加剧、劳动力减少，官员号召青壮年男子“为国捐精”。有些项目还提供现金、iPhone手机等奖励。                Alvaro Dominguez                                如果你是20岁至45岁的中国男人，那么政府有一条消息要传达给你：为了国家，请捐精。由于各种政治和文化原因，中国的很多精子库严重缺精。相对而言，中国男人很少捐精。一项研究发现，近半数自愿捐精者遭到淘汰。由于中国政府允许更多夫妻生二孩，包括年纪较长的夫妻，所以官员们担心精子短缺的情况将会更严重——他们竭尽全力寻找新...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
