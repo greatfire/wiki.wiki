@@ -197,7 +197,7 @@ rechts
 大部分受访的德国公民认为，宗教自由是德国文化一个重要组成部分。他们接受一个人信仰伊斯兰教，就像接受这个人信仰基督教或者不信教一样。对于四分之三的受访者而言，德国以自由意识为主的价值观必须享有优先地位，这其中包括言论自由、法律面前人认平等以及没有性别歧视。</p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J77T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：请为法兰西作出最大的牺牲！</a>
 </h2>
@@ -308,7 +308,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6o8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运诸多不顺 又有市长下台</a>
 </h2>
