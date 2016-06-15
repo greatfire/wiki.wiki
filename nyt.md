@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160615/chinese-food-sichuan-chengdu/" target="nyt-mirror">川菜的危机：传统的滋味哪儿去了</a>
+</h2>
+<p>川菜在中国和海外的扩张使其呈现出一幅欣欣向荣的景象，但烹饪工艺的改良带来了传承的危机。一些人在不满中寄希望于官方，希望中国人找回在饮食和烹饪文化上的根。                Adam Dean for The New York Times                                中国成都——街头餐馆林立，大名鼎鼎的川菜浓香四溢。火锅里的辣椒和油如同汹涌的火山。鸡、兔、蛙肉炖锅里放着红红绿绿的花椒，分外刺激。麻婆豆腐之类受欢迎的菜肴随处可见。但在四川省会成都，空气中除了刺激味觉的香味外，还有一丝恐慌。“川菜确实面临着一个危机，”71岁的厨师王开发说。他认为这个地区...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”心态</a>
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称他兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对简单地把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/compare-these-gun-death-rates-the-us-is-in-a-different-world/" target="nyt-mirror">美国枪支暴力有多严重，数据告诉你</a>
 </h2>
 <p>枪杀在美国是一个常见死因，相当于每天有27人中枪身亡。相比之下，其他发达国家枪击命案要罕见得多，枪击死亡率与高空坠物或摔下梯子的致死率差不多。                    Sources: Small Arms Survey (2007–12 average); World Bank                                                                                                    周日的奥兰多枪击事件之惨痛是骇人听闻的：一场袭击便夺走了49人的生命。但数十名美国人在一天内被枪杀则并不罕...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160614/shanghai-airport-explosion-debt/" target="nyt-mirror">警方称上海机场爆炸案嫌犯深���赌债</a>
-</h2>
-<p>警方称，上海机场爆炸案嫌犯是29岁的贵州民工周兴柏。他因深陷网上赌博，入不敷出，曾威胁要做“疯狂至极”的事。目前没有迹象表明爆炸与政治目的有关。                Chinatopix, via Associated Press                浦东国际机场2号航站楼周日发生爆炸后，拆弹专家在检查一件行李。                办案警员本周一表示，被指在上海浦东国际机场引爆简易炸弹、炸伤四名路人的作案男子深陷赌债，在引爆烟花爆竹药制作的炸弹之前，他曾威胁要做“疯狂至极”的事情。上海警方的声明是对此案动机的首个解释。事情是周日下午在机场2号航站发生的，当时爆裂...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
