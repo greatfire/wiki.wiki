@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/cc16oralhistory-lijinlong/" target="nyt-mirror">文革口述史：在禁欲的时代，我偷听敌台</a>
+</h2>
+<p>李金龙的父亲曾是国民党将领傅作义的属下，他因此从小受到歧视。文革一来，十几岁的他在学校见证老师挨斗，在工厂经历了各种运动，后来因偷听“敌台”而了解一些真相。                Associated Press                1967年，在北京，一面墙上贴满了海报，写着关于文革的新闻以及毛主席语录。                                    Courtesy of Li Jinlong                    1976年，李金龙于甘肃兰州。                                        Cour...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/obama-dalai-lama-meeting/" target="nyt-mirror">奥巴马再会达赖喇嘛，中国抗议</a>
+</h2>
+<p>中国官员周三抗议奥巴马会见达赖喇嘛，称此举将破坏中美关系。中国反对任何国家接待达赖喇嘛，视之为干涉中国内政。奥巴马上次会见达赖喇嘛是2014年。                Manuel Balce Ceneta/Associated Press                周一，华盛顿，达赖喇嘛在美利坚大学班德体育馆(Bender Arena)发表讲话后。                香港——一位中国官员警告说，定于周三在华盛顿举行的奥巴马总统与达赖喇嘛的会面，将“损害（中美两国之间的）互信与合作”。奥巴马计划于周三上午在白宫会见西藏流亡精神领袖。北京习惯性地向外国领导人施加压力，让他...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国���教育如何培养出了自干五</a>
 </h2>
 <p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/noor-zahi-salman-omar-mateen/" target="nyt-mirror">FBI调查奥兰多枪手妻子，怀疑其知情不报</a>
 </h2>
 <p>马廷的妻子承认开车载丈夫去过Pulse夜店，并陪同他购买弹药，但表示自己曾试图劝阻马廷发起袭击。知情不报可能面临刑事指控，FBI仍在对此进行调查。                Sam Hodgson for The New York Times                民众在一处纪念地为死难者祈祷。                                                        奥兰多枪手的妻子努尔·扎西·萨尔曼                    华盛顿——一名执法部门高级官员于周二透露，联邦调查局(FBI)办案人员怀疑，奥兰多枪手奥马尔·马廷(Oma...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160614/could-long-lost-amber-room-be-stashed-under-a-nazi-bunker-in-poland/" target="nyt-mirror">二战纳粹宝藏传说：琥珀屋重现人间？</a>
-</h2>
-<p>由琥珀和黄金制成的稀世珍宝琥珀屋在二战末期神秘失踪，成为失落的传说。波兰一家博物馆宣称找到了它藏身的密室，并计划进行发掘。寻觅战争财宝在波兰成为流行的消遣。                Tomasz Waszczuk/European Pressphoto Agency                位于波兰马默奇的一座前德军掩体。研究者们发现证据，表明这里的地下有一座密室，他们认为里面肯定藏匿着“二战”时期的赃物。                在那些失落的神秘宝藏当中，或许没有比彼得大帝价值连城的琥珀屋(Amber Room)更加神秘的了，它在“二战”行将结束时的混乱中失去了踪迹。如今，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/taiwan-hong-kong-ma-ying-jeou/" target="nyt-mirror">蔡英文政府禁止马英九出访香港</a>
-</h2>
-<p>蔡英文政府称基于一条限制高官卸任后出访的法律做出决定，否认系“政治操作”。但有分析称，两岸关系尚不明确，新政府或担忧马英九自行开展跨海峡外交。                Johan Ordonez/Agence France-Presse — Getty Images                今年3月，还在担任台湾总统的马英九访问危地马拉。他的出访范围基本只限于承认台湾主权的22个国家。                香港——台湾总统不经常出访。中国称这座自治岛屿是其领土的一部分，努力阻止台湾领导人访问其他国家。所以他们的出行范围基本只有承认台湾主权的22个国家，偶尔在出访途中经停其...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
