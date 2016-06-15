@@ -43,7 +43,7 @@
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6oB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世卫组织：寨卡仍在 奥运不变</a>
 </h2>
