@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J7DO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国社会对穆斯林的排斥正在加剧？</a>
 </h2>
@@ -606,7 +606,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6hL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">克林顿赢得最后初选 奥巴马向特朗普“开炮”</a>
 </h2>
