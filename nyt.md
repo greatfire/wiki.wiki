@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”心态</a>
+</h2>
+<p>奥巴马发表了迄今对特朗普最直白的批评，称他兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对简单地把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/c15mao-1976/" target="nyt-mirror">毛泽东停止接见外宾，健康状况成谜</a>
 </h2>
 <p>1976年6月15日，中国政府宣布毛泽东不再接见外国领导人，对于毛的健康状况未做确切说明。此前毛泽东数次与外宾会面的时间变短，照片显示其身体似乎愈发虚弱。                                        《纽约时报》于1976年6月16日发布的本文原文。                     编者按：文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。 今天的人们大概了解那一年发生了些什么，然而40年前，中国民众和外国记者却无法...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/the-scope-of-the-orlando-carnage/" target="nyt-mirror">自由，奥兰多枪手真正的目标</a>
 </h2>
 <p>奥兰多枪手选择在一个让LGBT人群有归属感的地方大肆屠杀。但他真正想要攻击的，是自由、包容又多元的美国，一个让人开放去爱的美国。                Joe Burbank/Orlando Sentinel, via Associated Press                当地牧师凯尔文·科巴里斯在安慰奥兰多市政专员帕蒂·辛汉（右），和佛罗里达州中部LGBT中心的执行主任特里·德卡洛（左）。                                    Earl Wilson/The New York Times                    弗兰克·布鲁尼 ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/heng-on-the-uss-relationship-with-india/" target="nyt-mirror">中巴友谊如何抗衡美印联盟？（漫画）</a>
-</h2>
-<p>中国和巴基斯坦长期保持战略伙伴关系，印度则不断向美国靠拢，试图制衡中巴。总理莫迪访美期间，呼吁两国进一步加强经贸和国防合作。                                                印度总理向华盛顿的两党议员发表演说，谈及美印两国进一步加强经贸和国防合作的益处。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
