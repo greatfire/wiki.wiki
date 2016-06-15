@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160615/act-citing-breach-cancels-exam-in-south-korea-and-hong-kong/" target="nyt-mirror">ACT考题泄露，香港韩国考试取消</a>
+</h2>
+<p>美国大学入学考试ACT的考题被泄露，韩国和香港的考试在最后一刻宣布取消，5500名考生受到影响。据称这是首次出现整个国家ACT考试遭到撤销的情况。韩国首尔——周六，在美国大学入学考试ACT的管理方称已证实考题泄露后，韩国和香港的ACT考试取消，数千名学生受影响。ACT发言人爱德华·R·科尔比(Edward R. Colby)表示，最后一刻取消考试导致韩国和香港56个考试中心、5500名学生受到影响。他在电子邮件中表示，学生的报名费将被退还。“ACT在6月10日周五收到可靠的泄题证据，不久后便决定撤销考试中心，”他说。“这是首次出现整个国家的ACT考试被撤销。”很多学生收到考试取消的消息时，离他...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/donald-trump-hillary-clinton-speeches/" target="nyt-mirror">枪案之后，特朗普再次发飙攻击穆斯林</a>
 </h2>
 <p>特朗普发表奥兰多枪击案过后的首次讲话，称应该针对穆斯林采取一系列打压措施，禁止穆斯林移民。共和党人希望特朗普言行有所收敛，他们的希望落空了。                    Eric Thayer for The New York Times                    希拉里·克林顿周一在克利夫兰发表讲话。                                        Damon Winter/The New York Times                    唐纳德·J·特朗普本周一在新罕布什尔州曼彻斯特圣安塞姆学院发表演讲之前。          ...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160615/chappatte-on-isis-and-the-nra/" target="nyt-mirror">步枪协会成了ISIS的帮凶？（漫画）</a>
 </h2>
 <p>奥兰多枪击案凶手马廷通过合法手段购买了两支枪；在作案前他报警宣誓效忠伊斯兰国。合法购买的武器成了ISIS的帮凶，再次引发争议。                                                奥马尔·马廷在作案前几天时间，合法购得了一把手枪和一支长枪。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。点击查看更多作品。欢迎访问其个人网站或在Twitter关注他。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”心态</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160613/t13orlando/" target="nyt-mirror">奥兰多枪击案凶手曾报警称效忠ISIS</a>
 </h2>
 <p>FBI曾调查过马廷两次，怀疑他与恐怖主义有联系，却未找到罪证。伊斯兰国宣布对枪击案负责，但联邦官员称目前没有证据显示凶手与ISIS有直接联系。                Steve Nesius/Reuters                                                    via MySpace                    奥马尔·马廷                    佛罗里达州奥兰多——周日凌晨，一名宣誓效忠伊斯兰国(Islamic State)的持枪歹徒在一家人头攒动的同性恋夜总会杀害50人，伤53人。凶手名为奥马尔·马廷(Oma...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160613/microsoft-to-buy-linkedin-for-26-2-billion/" target="nyt-mirror">微软以262亿美元收购职业社交网站领英</a>
-</h2>
-<p>微软宣布以每股196美元的价格，以全现金的方式收购全球职业社交网站领英。收购之后将继续保留领英品牌的独立性，杰夫·韦纳也将继续担任领英的首席执行官。                Marcio Jose Sanchez/Associated Press                微软收购领英后，领英的首席执行官杰夫·韦纳将继续担任CEO。                西雅图——微软(Microsoft)周一称，将以262亿美元全现金收购领英(LinkedIn)。两家公司称，微软已同意以每股196美元的价格收购在全球拥有超过4亿成员的职业社交网站领英。“通过联系全世界的专业人士，领英团队创...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
