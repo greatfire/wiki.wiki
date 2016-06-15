@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160615/charlie-sheen-condoms/" target="nyt-mirror">与HIV作斗争的查理·辛有个新工作：推销安全套</a>
+</h2>
+<p>自从公开承认感染艾滋病毒之后，查理·辛开始身兼活动家和抗艾滋产品代言人的双重角色。他最近的一次宣传活动，是推介一款由一家情趣用品公司生产的安全套。                Peter Kramer/NBC                去年11月，查理·辛在《今日秀》节目上证实自己染上HIV。                周一晚上，查理·辛(Charlie Sheen)在曼哈顿的一场活动中登台。他站在一个套着避孕套的阴茎冰雕附近，帮助介绍一款由瑞典奢侈情趣用品品牌推出的名为HEX的避孕套。房间中央的一台电视播放了他的一段视频，他在视频中坦率讲述自己被诊断染上HIV。之后不久，他从房间角...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160615/china-alibaba-revenue-guidance/" target="nyt-mirror">增长压力下，阿里巴巴给投资人打气</a>
 </h2>
 <p>阿里巴巴第一次向投资人发布公司未来一年的财务指导，预言营收增幅将加速。阿里面临业绩不稳和来自监管部门的压力。关于假货，马云在承诺打假之余也说假货质量在提高。                China Network/Reuters                本周，阿里巴巴董事局主席马云发表演讲。他为阿里巴巴打击假货交易的努力进行了辩护。                                    The New York Times                    阿里巴巴在2016年6月14日之前的股价。                    香港——将近两年前，中国公司...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160614/chinas-patriotic-entreaty-please-donate-some-sperm/" target="nyt-mirror">中国官方���励男性“为国捐精”</a>
 </h2>
 <p>受中医理念和儒家价值观影响，中国很多精子库严重缺精。随着人口老龄化加剧、劳动力减少，官员号召青壮年男子“为国捐精”。有些项目还提供现金、iPhone手机等奖励。                Alvaro Dominguez                                如果你是20岁至45岁的中国男人，那么政府有一条消息要传达给你：为了国家，请捐精。由于各种政治和文化原因，中国的很多精子库严重缺精。相对而言，中国男人很少捐精。一项研究发现，近半数自愿捐精者遭到淘汰。由于中国政府允许更多夫妻生二孩，包括年纪较长的夫妻，所以官员们担心精子短缺的情况将会更严重——他们竭尽全力寻找新...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160614/orlando-omar-mateen-pulse-florida-donald-trumps-america/" target="nyt-mirror">奥兰多枪案与特朗普的美国</a>
-</h2>
-<p>萨拉热窝的一颗子弹引爆了一战，奥兰多枪击事件也具有同样的潜在破坏力。民众的愤怒情绪一触即发，成了特朗普们炮轰现有秩序的火药。                Carlo Allegri/Reuters                周日，佛罗里达州奥兰多“Pulse”夜店外的调查人员                                    Damon Winter/The New York Times                    罗杰·科恩                    宣誓效忠伊斯兰国(Islamic State)的佛罗里达州枪击事件制造者奥马尔·马廷(Omar...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
