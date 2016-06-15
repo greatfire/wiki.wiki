@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J77T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：请为法兰西作出最大的牺牲！</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)上帝到底对法兰西有着怎样的期待？他向人间降去了一场又一场的劫难。公元前1300年，古埃及人是受难者，他们被蚊虫叮咬，遭冰雹痛击，还受到天花的侵袭；后来法老拉美西斯大帝采取行动，迫使为奴的以色列人迁徙。而如今，上帝向马赛送去了俄罗斯足球流氓，让洪水淹没巴黎，还让DJ大卫·库塔(David Guetta)主持欧洲杯的开幕式（译注：媒体对大卫·库塔的主持恶评如潮）。</p>
+<p>
+凭良心说，法国这些年不容易。在左翼，共产主义般的法国总工会(CGT)就好比1968年那样，对政府推行的劳动力市场改革坚决抗争。在右翼，民粹主义的玛丽·勒庞(Marine Le Pen)正为难民危机、英国退欧公投、惨淡的经济数据而窃喜，这些消息都会把更多的选民推向她一边。这还没完：民众中对伊斯兰极端恐怖主义的恐慌情绪压过了一切，这些天发生的巴黎警察遇害事件则再次验证，这种恐慌是合理的。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19331939/17888439" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17888439_404,00.jpg" alt="Deutsche Welle Studio Brüssel Max Hofmann" title="德国之声记者Max Hofmann"></a>
+<p>德国之声记者Max Hofmann</p>
+</div> <p>
+法兰西有着太多值得我们热爱的东西。圣埃米利永的红葡萄酒，比利牛斯山脉的蜿蜒起伏，卢浮宫的广阔馆藏。法国人可爱的叛逆精神，不在罢工状态下的巴黎地铁，戛纳电影节，高速铁路，环法自行车赛，奥弗涅火山。还有自由主义的思想，图卢兹的春天，马赛港口的蔚蓝色地中海……而现在发生的一切，本不应该出现在这个伟大的国度。</p>
+<p>
+到底需要些什么，才能让法兰西好起来？上帝究竟想要得到什么，才能使他不再让劫难降临法兰西？诚然，法国的大多数问题都不是短期内能解决的。极端伊斯兰势力已经在这里深深地扎根，历经几十年已经浸透了社会的多个领域。经济上的结构性问题，也只能以极小的步伐来慢慢解决。法国面临着巨大的阻力。而对付大卫·库塔，显然也没有什么好办法。</p>
+<p>
+法国人急需一些手段来鼓舞气氛。但是，醉醺醺的足球流氓在市中心大肆破坏，这肯定不是正确的方式。法兰西需要强心针，民众则需要信心来直面艰难的未来。短期内，总统奥朗德辞职肯定能够鼓舞大多数法国人，但是从长期来看，这并没有什么作用。</p>
+<p>
+真正的办法只有一个。如果欧洲团结真的不只是嘴上说说而已，那欧洲就必须拥抱法国。大笔金钱、华丽言辞、采购摩泽尔的葡萄酒并不是好办法。真正急需的是能够直击法国人灵魂的东西，唤起人们的勇气。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19331939/19281245" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19281245_404,00.jpg" alt="Fußball-Europameisterschaft EURO 2004 Henri-Delaunay-Pokal "></a>
+
+</div> <p>
+欧洲的足球迷们，现在需要你们的坚强神经，需要你们作出最大的牺牲！让法兰西赢得欧洲杯的冠军吧！这是上帝对欧洲的期待。只有这样，他才会中止如此多的劫难。要是不让法国人拿金牌，一切都会更糟糕：蔚蓝海岸上空会出现日食，布列塔尼会蔓延猪瘟，"大鼻子"演员德帕迪约(Gérard Depardieu)则会公开其裸照！</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J73b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马拟见达赖喇嘛 中国不乐意</a>
 </h2>
 <p>
@@ -936,62 +973,6 @@ rechts
 已有多个德国联邦州提出，为了保护未成年少女，有关法律应将最低结婚年龄从16岁提高到18岁。据德国司法部称，对在外国缔结的婚姻，其中一方尚未成年的，有关部门是根据个案的具体情况来决定是否予以承认。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6Li?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟驻土耳其大使哈伯离职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟驻土耳其大使、德国人哈伯（Hansjörg Haber）离职了，欧盟驻土耳其代表团周二（6月14日）证实了这一消息，他们目前还没有给出哈伯的离职原因。</p>
-<p>
-五月中旬，哈伯曾受到土耳其外交部的召见和严厉批评。据土耳其媒体报道，哈伯在评价欧盟与土耳其的难民协议时称，"有一句谚语：像土耳其人一样开始，像德国人一样结束 ，而在这里却是反过来"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E5%86%B3%E8%AE%AE%E7%BD%91%E6%B0%91%E6%82%AC%E8%B5%8F%E5%88%BA%E6%9D%80%E5%9C%9F%E8%A3%94%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98/a-19326521" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚美尼亚决议:网民悬赏刺杀土裔德国议员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在德国通过“亚美尼亚决议”后，土耳其总统埃尔多安高调抨击柏林。多名土耳其裔议员人身安全受到威胁。德国媒体报道称，网上有人悬赏5万欧元索一名左翼党议员性命。
-(13.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E8%8E%B7%E6%AC%A7%E7%9B%9F%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87%E6%9A%82%E7%BC%93/a-19322454" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其公民获欧盟免签待遇？暂缓！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入欧盟的待遇。欧盟以此来换取土耳其在难民问题上的合作。不过，由于重重阻碍，欧盟的这一许诺将不能如期兑现。这是否意味着欧盟与土耳其的难民合作协议也将受到动摇？
-(10.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%89%E8%AE%AE%E8%AE%AE%E6%A1%88%E6%83%B9%E9%BA%BB%E7%83%A6-%E5%9C%9F%E8%80%B3%E5%85%B6%E5%8F%AC%E5%9B%9E%E9%A9%BB%E5%BE%B7%E5%A4%A7%E4%BD%BF/a-19300444" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">争议议案惹麻烦 土耳其召回驻德大使</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国议会通过议案、认定奥斯曼土耳其当年曾对亚美尼亚人进行种族屠杀后，土耳其政府作出了强烈回应：召回土耳其驻德国大使。而亚美尼亚方面则对德国议会的议案表示欢迎。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-这句土耳其谚语指的是人们应该（像土耳其人一样）充满热情去开始一项工作，但（像德国人一样）系统、完整地完成工作。当一名德国外交官使用这个谚语时，被土耳其方面看作是对该国的批评。</p>
-<p>
-对于哈伯是否真有此言，欧盟驻安卡拉代表团没有进行证实。</p>
-<p>
-今年3月，欧盟与土耳其就解决难民危机达成了一项协议。尽管从爱琴海涌向欧洲的难民潮自那时起大幅回落，然而欧盟与土耳其之间一再外交吃紧。紧张主要集中于欧盟计划对土耳其公民免签这个议题。另外，德国联邦议会通过"亚美尼亚决议"--认定奥斯曼土耳其当年曾对亚美尼亚人进行种族屠杀，也让柏林与安卡拉之间的矛盾激化。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
