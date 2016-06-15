@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J73b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">奥巴马拟见达赖喇嘛 中国不乐意</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国总统奥巴马与达赖喇嘛过去曾多次会面，前者也公开称后者为"好朋友"。</p>
+<p>
+计划于周三（6月15日）举行的私人会晤将在白宫地图室闭门举行，以避免激怒中国。中国将这名诺贝尔和平奖获得者称作"西藏分裂主义分子"。</p>
+<p>
+中国外交部发言人陆慷15日当天在例行记者会上表示："中国外交部已向美国驻华使馆提出严正交涉，对美方有关安排表示坚决反对。中方强调，西藏事务是中国内政，任何外国无权干涉。第十四世达赖喇嘛不是一个单纯的宗教人士，而是长期打着宗教幌子从事反华分裂活动的政治流亡者。美方如果安排上述会见，将会向'藏独'分裂势力发出错误信号， 损害中美互信与合作。中方敦促美方信守"承认西藏是中国一部分、不支持西藏独立"的承诺，停止对'藏独'势力的任何支持。"</p>
+<p>
+陆慷还强调，任何想拿涉藏问题做文章、破坏中国稳定的图谋都是不会得逞的。</p>
+<p>
+法新社指出，1959年西藏起义失败后流亡到印度的达赖喇嘛几十年来一直在寻求西藏自治，而非藏独。北京称达赖喇嘛为"披着羊皮的狼"，并到处游说他国政府不要接见他，而且通常都会如愿以偿。</p>
+<p>
+达赖喇嘛周一向路透社表示，奥巴马是其"老朋友"，他欣赏这位总统让美国与古巴、伊朗关系正常化，以及近日到访昔日敌国越南和曾经被美国轰炸的日本广岛。 </p>
+<p>
+奥巴马在去年华盛顿举行的祈祷者
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E8%AF%B7%E7%83%AD%E7%83%88%E6%AC%A2%E8%BF%8E%E6%88%91%E7%9A%84%E4%B8%80%E4%BD%8D%E5%A5%BD%E6%9C%8B%E5%8F%8B/a-18235415">早餐会</a>上公开与达赖喇嘛一同亮相，并称其为"实践恻隐之心的有力榜样"。</p>
+<p>
+但是此前两人举行的三次会面都是私人会晤。2010年，因为让身披袈裟、脚穿凉鞋的达赖喇嘛从后门穿过积雪和垃圾袋离开，奥巴马遭受批评。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6oB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世卫组织：寨卡仍在 奥运不变</a>
 </h2>
 <p>
@@ -61,7 +89,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6o8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运诸多不顺 又有市长下台</a>
 </h2>
@@ -104,7 +132,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6nj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">米老鼠的中国亿万淘金梦</a>
 </h2>
@@ -304,7 +332,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6n1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案：“中国做好付出代价的准备”</a>
 </h2>
@@ -964,68 +992,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6KA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔：加强对华合作保障德国工作岗位</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)沈阳是此次默克尔访华的最后一站。她在参观德中合资的华晨宝马工厂时说："此次访华，我们一方面强化了德中合作，另一方面，也没有回避双方的利益分歧。"默克尔还强调了德国大型及中型企业在华经营给德国方面带来的巨大利益。她说，这同样也保障了德国的工作岗位。</p>
-<p>
-与此同时，默克尔也指出，由于中国人正在取得进步，有意生产自己的产品，因此竞争正变得更为激烈。不过，默克尔并没有提到美的有意收购库卡一事。据德国《商报》获得的内部消息，德中双方将达成妥协；并称德国政府已经了解到美的持有的库卡股份不会超过49%。目前，德国机械制造商福伊特集团(Voith)持有库卡25.1%的股份，因此在重大事项表决时，不能忽视其意见。</p>
-<p>
-正随同默克尔在沈阳访问的德国政府官员则对德新社表示，德国政府不会参与为企业谈判的工作，因此无法就此事进行表态。柏林的德国经济部也对此不予置评，但是该部一名发言人同时又说，如果有德国或欧洲企业提出竞价、并且现有库卡所有者能为企业以及德国经济作出更好的决定，经济部长加布里尔将对此表示欢迎。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328882/19325506" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19325506_401,00.jpg" alt="China Besuch Merkel in Peking bei Li Keqiang" title="默克尔认为，定期召开的德中政府磋商会议不仅仅有利于两国之间不断深化合作，还为一些棘手议题提供了对话平台。"></a>
-<p>默克尔认为，定期召开的德中政府磋商会议不仅仅有利于两国之间不断深化合作，还为一些棘手议题提供了对话平台。</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E4%B8%AD%E6%94%BF%E5%BA%9C%E7%A3%8B%E5%95%86-%E5%8F%8C%E6%96%B9%E5%BC%BA%E8%B0%83%E9%81%BF%E5%85%8D%E8%B4%B8%E6%98%93%E6%88%98/a-19325563" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德中政府磋商 双方强调避免贸易战</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>第四轮德中政府磋商会议重点之一是中德、中欧之间的经贸关系，德方还强调了法治环境的重要性。磋商会议后，默克尔还与中国国家主席习近平会面，并共进晚餐。 (13.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%91%BC%E5%90%81%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%B3%95%E6%B2%BB/a-19324356" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔呼吁中国加强法治</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中科院大学发表的演讲中，默克尔呼吁中国加强实现法治化的努力，并且呼吁在贸易问题上进行坦诚的对话。在演讲现场，南京大学还授予她名誉博士学位。德国经济界和人权组织对默克尔第九次访华寄予很高期望。
-(12.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%B9%8B%E4%BA%89%E5%8F%AF%E8%83%BD%E5%AF%BC%E8%87%B4%E6%AC%A7%E4%B8%AD%E8%B4%B8%E6%98%93%E6%88%98/a-19311328" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">市场经济地位之争可能导致欧中“贸易战”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国加入世贸组织15年之际，因忧虑就业岗位减少，欧盟有可能“铤而走险”，拒绝按世贸组织章程，承认北京的完全市场经济地位。德国联邦经济部长已有相应表态。 (07.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此前一天，默克尔携德国内阁多名部长在北京参加了德中政府磋商会议。两国政府就进一步拓展双边关系达成了共识。此后，默克尔还会晤了人权律师、作家、艺术家等民间代表，不过媒体并没能得知这些会面的细节。</p>
-<p>
-两国政府的对话也触及了法治国家建设、德资企业在华待遇、欧盟是否承认中国市场经济地位等棘手议题。默克尔对媒体表示，双方在经济、外交、财政、卫生、农业、科研、社会保障等众多领域加强了合作。她强调，这样的合作对二十国集团也非常重要。按照计划，今年9月将在中国杭州召开G20峰会，而明年6月的峰会则在德国汉堡召开。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
