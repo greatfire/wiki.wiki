@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/c15mao-1976/" target="nyt-mirror">毛泽东停止接见外宾，健康状况成谜</a>
+</h2>
+<p>1976年6月15日，中国政府宣布毛泽东不再接见外国领导人，对于毛的健康状况未做确切说明。此前毛泽东数次与外宾会面的时间变短，照片显示其身体似乎愈发虚弱。                                        《纽约时报》于1976年6月16日发布的本文原文。                     编者按：文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。 今天的人们大概了解那一年发生了些什么，然而40年前，中国民众和外国记者却无法...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国的教育如何培养出了自干五</a>
 </h2>
 <p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/china-gao-zhisheng-book/" target="nyt-mirror">中国维权律师出书，大胆预言中共倒台</a>
 </h2>
 <p>曾为失地农民和法轮功练习者辩护的律师高智晟多次入狱。他的新书在台湾出版，书中大量篇幅描写了他在狱中遭受的酷刑，并预言2017年中共倒台。                Kin Cheung/Associated Press                周二，人权律师高智晟的女儿耿格在香港展示父亲的书《2017年，起来中国》。                                    Gemunu Amarasinghe/Associated Press                    2010年，人权律师高智晟在北京。                    香港——曾数次入...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/compare-these-gun-death-rates-the-us-is-in-a-different-world/" target="nyt-mirror">美国枪支暴力有多严重，数据告诉你</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/heng-on-the-uss-relationship-with-india/" target="nyt-mirror">中巴友谊如何抗衡美印联盟？（漫画）</a>
 </h2>
 <p>中国和巴基斯坦长期保持战略伙伴关系，印度则不断向美国靠拢，试图制衡中巴。总理莫迪访美期间，呼吁两国进一步加强经贸和国防合作。                                                印度总理向华盛顿的两党议员发表演说，谈及美印两国进一步加强经贸和国防合作的益处。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/warcraft-review/" target="nyt-mirror">《���兽》的最佳观赏之道？</a>
-</h2>
-<p>总体来说，这是一部颇为有趣、不时带来视觉冲击的电影。即使你从头到尾都没弄懂谁跟谁在打，但看过艺术电影的人都知道，对电影来说，还有比叙事连贯性更重要的东西。                Universal Pictures                《魔兽》中的托比·凯贝尔，这部电影的导演是邓肯·琼斯。                                    Universal Pictures                    特拉维斯·费米尔和葆拉·巴顿在《魔兽》中。这部魔幻动作影片是根据一个电子游戏改编的。                    也许体验《魔兽》(W...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
