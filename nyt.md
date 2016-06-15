@@ -32,13 +32,13 @@
 </h2>
 <p>李金龙的父亲曾是国民党将领傅作义的属下，他因此从小受到歧视。文革一来，十几岁的他在学校见证老师挨斗，在工厂经历了各种运动，后来因偷听“敌台”而了解一些真相。                Associated Press                1967年，在北京，一面墙上贴满了海报，写着关于文革的新闻以及毛主席语录。                                    Courtesy of Li Jinlong                    1976年，李金龙于甘肃兰州。                                        Cour...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/obama-dalai-lama-meeting/" target="nyt-mirror">奥巴马再会达赖喇嘛，中国抗议</a>
 </h2>
 <p>中国官员周三抗议奥巴马会见达赖喇嘛，称此举将破坏中美关系。中国反对任何国家接待达赖喇嘛，视之为干涉中国内政。奥巴马上次会见达赖喇嘛是2014年。                Manuel Balce Ceneta/Associated Press                周一，华盛顿，达赖喇嘛在美利坚大学班德体育馆(Bender Arena)发表讲话后。                香港——一位中国官员警告说，定于周三在华盛顿举行的奥巴马总统与达赖喇嘛的会面，将“损害（中美两国之间的）互信与合作”。奥巴马计划于周三上午在白宫会见西藏流亡精神领袖。北京习惯性地向外国领导人施加压力，让他...</p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国���教育如何培养出了自干五</a>
 </h2>
@@ -100,6 +100,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/c15mao-1976/" target="nyt-mirror">毛泽东���止接见外宾，健康状况成谜</a>
+</h2>
+<p>1976年6月15日，中国政府宣布毛泽东不再接见外国领导人，对于毛的健康状况未做确切说明。此前毛泽东数次与外宾会面的时间变短，照片显示其身体似乎愈发虚弱。                                        《纽约时报》于1976年6月16日发布的本文原文。                     编者按：文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。 今天的人们大概了解那一年发生了些什么，然而40年前，中国民众和外国记者却无法...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160615/msci-delays-adding-china-stock-to-emerging-markets-benchmark/" target="nyt-mirror">MSCI指数再次拒绝A股，担忧中国政府干预</a>
 </h2>
 <p>指数供应商MSCI明晟再次决定，将延迟接纳中国A股，表示中国还未做好准备。这反映出全球投资者对中国股市和政府干预行为的持续担忧。                Aly Song/Reuters                在上海的一间股市交易厅，股民盯着显示股价的屏幕。                                                                            上海——中国股市看上去已经准备好加入一个重要的全球指数，以便为海外资金涌入国内市场铺平道路。然而，指数供应商MSCI明晟再次决定延迟将中国A股纳入这个重要的新兴市场指数，表示中...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/france-stabbing-police-magnanville-isis/" target="nyt-mirror">法国男子涉恐获刑，出狱后仍为ISIS杀人</a>
 </h2>
 <p>该男子杀死一名警察及其伴侣，ISIS宣布对袭击负责。2013年，这名法国公民因为参与恐怖主义相关活动被定罪并判刑。法国检方称他获释后被监视了两年，但仍然犯案。                Thibault Camus/Associated Press                周二，警方在法国马尼安维尔的犯罪现场。一天前，一名袭击者在这里用刀刺死了一名警官。                巴黎——当局在周二表示，周一在巴黎郊区将一名警察及其伴侣在家中刺死的那名25岁法国男子，在2011至2013年间曾被羁押，原因是和一个寻求前往阿富汗和巴基斯坦行动的恐怖主义团伙有牵连。周一的事件发生后，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/noor-zahi-salman-omar-mateen/" target="nyt-mirror">FBI调查奥兰多枪手妻子，怀疑其知情不报</a>
-</h2>
-<p>马廷的妻子承认开车载丈夫去过Pulse夜店，并陪同他购买弹药，但表示自己曾试图劝阻马廷发起袭击。知情不报可能面临刑事指控，FBI仍在对此进行调查。                Sam Hodgson for The New York Times                民众在一处纪念地为死难者祈祷。                                                        奥兰多枪手的妻子努尔·扎西·萨尔曼                    华盛顿——一名执法部门高级官员于周二透露，联邦调查局(FBI)办案人员怀疑，奥兰多枪手奥马尔·马廷(Oma...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
