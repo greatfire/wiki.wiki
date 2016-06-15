@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/donald-trump-hillary-clinton-speeches/" target="nyt-mirror">枪案之后，特朗普再次发飙攻击穆斯林</a>
+</h2>
+<p>特朗普发表奥兰多枪击案过后的首次讲话，称应该针对穆斯林采取一系列打压措施，禁止穆斯林移民。共和党人希望特朗普言行有所收敛，他们的希望落空了。                    Eric Thayer for The New York Times                    希拉里·克林顿周一在克利夫兰发表讲话。                                        Damon Winter/The New York Times                    唐纳德·J·特朗普本周一在新罕布什尔州曼彻斯特圣安塞姆学院发表演讲之前。          ...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160615/chappatte-on-isis-and-the-nra/" target="nyt-mirror">步枪协会成了ISIS的帮凶？（漫画）</a>
+</h2>
+<p>奥兰多枪击案凶手马廷通过合法手段购买了两支枪；在作案前他报警宣誓效忠伊斯兰国。合法购买的武器成了ISIS的帮凶，再次引发争议。                                                奥马尔·马廷在作案前几天时间，合法购得了一把手枪和一支长枪。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。点击查看更多作品。欢迎访问其个人网站或在Twitter关注他。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”心态</a>
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称他兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对简单地把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160613/microsoft-to-buy-linkedin-for-26-2-billion/" target="nyt-mirror">微软以262亿美元收购职业社交网站领英</a>
 </h2>
 <p>微软宣布以每股196美元的价格，以全现金的方式收购全球职业社交网站领英。收购之后将继续保留领英品牌的独立性，杰夫·韦纳也将继续担任领英的首席执行官。                Marcio Jose Sanchez/Associated Press                微软收购领英后，领英的首席执行官杰夫·韦纳将继续担任CEO。                西雅图——微软(Microsoft)周一称，将以262亿美元全现金收购领英(LinkedIn)。两家公司称，微软已同意以每股196美元的价格收购在全球拥有超过4亿成员的职业社交网站领英。“通过联系全世界的专业人士，领英团队创...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160613/china-body-transplant/" target="nyt-mirror">为瘫痪者换身体，中国医学的突破还是疯狂？</a>
-</h2>
-<p>哈尔滨医科大学的任晓平提出对患者进行身体移植的想法，参加的志愿者包括身体瘫痪的退休工人。业界争议不断，指出技术和伦理上的限制。任表示他已经开始在人的尸体上练习。                Gilles Sabrie for The New York Times                哈尔滨骨外科医师任晓平（左）计划进行全身体移植手术，引起了全球医疗和伦理学专家的担忧。                                    Gilles Sabrie for The New York Times                    任晓平位于哈尔滨医科大学的实验室的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160613/the-scope-of-the-orlando-carnage/" target="nyt-mirror">自由，奥兰多枪手真正的目标</a>
-</h2>
-<p>奥兰多枪手选择在一个让LGBT人群有归属感的地方大肆屠杀。但他真正想要攻击的，是自由、包容又多元的美国，一个让人开放去爱的美国。                Joe Burbank/Orlando Sentinel, via Associated Press                当地牧师凯尔文·科巴里斯在安慰奥兰多市政专员帕蒂·辛汉（右），和佛罗里达州中部LGBT中心的执行主任特里·德卡洛（左）。                                    Earl Wilson/The New York Times                    弗兰克·布鲁尼 ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
