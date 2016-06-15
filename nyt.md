@@ -32,7 +32,7 @@
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称他兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对简单地把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/c15mao-1976/" target="nyt-mirror">毛泽东停止接见外宾，健康状况成谜</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>枪杀在美国是一个常见死因，相当于每天有27人中枪身亡。相比之下，其他发达国家枪击命案要罕见得多，枪击死亡率与高空坠物或摔下梯子的致死率差不多。                    Sources: Small Arms Survey (2007–12 average); World Bank                                                                                                    周日的奥兰多枪击事件之惨痛是骇人听闻的：一场袭击便夺走了49人的生命。但数十名美国人在一天内被枪杀则并不罕...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160614/for-microsoft-linkedin-deal-could-be-a-26-2-billion-time-machine/" target="nyt-mirror">微软重金收购领英：科技公司重回高估价时代?</a>
 </h2>
