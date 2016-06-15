@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160614/could-long-lost-amber-room-be-stashed-under-a-nazi-bunker-in-poland/" target="nyt-mirror">二战纳粹宝藏传说：琥珀屋重现人间？</a>
+</h2>
+<p>由琥珀和黄金制成的稀世珍宝琥珀屋在二战末期神秘失踪，成为失落的传说。波兰一家博物馆宣称找到了它藏身的密室，并计划进行发掘。寻觅战争财宝在波兰成为流行的消遣。                Tomasz Waszczuk/European Pressphoto Agency                位于波兰马默奇的一座前德军掩体。研究者们发现证据，表明这里的地下有一座密室，他们认为里面肯定藏匿着“二战”时期的赃物。                在那些失落的神秘宝藏当中，或许没有比彼得大帝价值连城的琥珀屋(Amber Room)更加神秘的了，它在“二战”行将结束时的混乱中失去了踪迹。如今，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/taiwan-hong-kong-ma-ying-jeou/" target="nyt-mirror">蔡英文政府禁止马英九出访香港</a>
 </h2>
 <p>蔡英文政府称基于一条限制高官卸任后出访的法律做出决定，否认系“政治操作”。但有分析称，两岸关系尚不明确，新政府或担忧马英九自行开展跨海峡外交。                Johan Ordonez/Agence France-Presse — Getty Images                今年3月，还在担任台湾总统的马英九访问危地马拉。他的出访范围基本只限于承认台湾主权的22个国家。                香港——台湾总统不经常出访。中国称这座自治岛屿是其领土的一部分，努力阻止台湾领导人访问其他国家。所以他们的出行范围基本只有承认台湾主权的22个国家，偶尔在出访途中经停其...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/donald-trump-atlantic-city/" target="nyt-mirror">特朗普是如何让赌场赔钱���自己赚钱的？</a>
 </h2>
 <p>参加竞选活动时，特朗普常常吹嘘自己在大西洋城的成功，他会把同样的商业能力带到椭圆形办公室，像经营自己的公司那样经营美国。但各种档案记录给出了相反的说法。                Mark Makela for The New York Times                在十年时间里，当大西洋城的其他赌场欣欣向荣时，特朗普的赌场却表现不佳。                                    Mark Makela/Reuters                    2014年10月，组成Trump这个单词的字母被人从特朗普广场赌场的外立面上拆下来。      ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/orlando-nightclub-shooting/" target="nyt-mirror">奥兰多同志夜店发生枪击，50人死亡</a>
-</h2>
-<p>警方称枪击致大约50人死亡，至少53人受伤，持枪者携带突击步枪和手枪，在与警方交火后身亡。枪击发生在当地时间凌晨2点左右。该夜店是奥兰多最大的同志夜店之一。                Steve Nesius/Reuters                                                                                            Please reajust this content below, and remove the part which doesn't belong to you.--------- P...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
