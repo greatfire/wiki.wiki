@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/noor-zahi-salman-omar-mateen/" target="nyt-mirror">FBI调查奥兰多枪手妻子，怀疑其知情不报</a>
+</h2>
+<p>马廷的妻子承认开车载丈夫去过Pulse夜店，并陪同他购买弹药，但表示自己曾试图劝阻马廷发起袭击。知情不报可能面临刑事指控，FBI仍在对此进行调查。                Sam Hodgson for The New York Times                民众在一处纪念地为死难者祈祷。                                                        奥兰多枪手的妻子努尔·扎西·萨尔曼                    华盛顿——一名执法部门高级官员于周二透露，联邦调查局(FBI)办案人员怀疑，奥兰多枪手奥马尔·马廷(Oma...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160614/could-long-lost-amber-room-be-stashed-under-a-nazi-bunker-in-poland/" target="nyt-mirror">二战纳粹宝藏传说：琥珀屋重现人间？</a>
 </h2>
 <p>由琥珀和黄金制成的稀世珍宝琥珀屋在二战末期神秘失踪，成为失落的传说。波兰一家博物馆宣称找到了它藏身的密室，并计划进行发掘。寻觅战争财宝在波兰成为流行的消遣。                Tomasz Waszczuk/European Pressphoto Agency                位于波兰马默奇的一座前德军掩体。研究者们发现证据，表明这里的地下有一座密室，他们认为里面肯定藏匿着“二战”时期的赃物。                在那些失落的神秘宝藏当中，或许没有比彼得大帝价值连城的琥珀屋(Amber Room)更加神秘的了，它在“二战”行将结束时的混乱中失去了踪迹。如今，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160614/globally-orlando-attack-strikes-now-familiar-fault-lines/" target="nyt-mirror">奥兰多枪击案引发全球回响：共鸣与分化</a>
 </h2>
 <p>谴责极端主义和暴力，表示同情和支持成为全球的主流声音。这一事件激发的反恐、控枪、同性恋权益等问题在全世界获得广泛共鸣，但也加深了政治上的分化。                Kacper Pempel/Reuters                周一，人们手持一面加上彩虹色的美国国旗站在美国驻华沙大使馆门前。                                    Kim Hong-Ji/Reuters                    周一，韩国首尔举行烛光守夜活动，纪念佛罗里达州奥兰多夜店大规模枪击事件中的遇害者。                            ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160612/donald-trump-atlantic-city/" target="nyt-mirror">特朗普是如何让赌场赔钱���自己赚钱的？</a>
-</h2>
-<p>参加竞选活动时，特朗普常常吹嘘自己在大西洋城的成功，他会把同样的商业能力带到椭圆形办公室，像经营自己的公司那样经营美国。但各种档案记录给出了相反的说法。                Mark Makela for The New York Times                在十年时间里，当大西洋城的其他赌场欣欣向荣时，特朗普的赌场却表现不佳。                                    Mark Makela/Reuters                    2014年10月，组成Trump这个单词的字母被人从特朗普广场赌场的外立面上拆下来。      ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
