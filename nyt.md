@@ -32,7 +32,7 @@
 </h2>
 <p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160615/act-citing-breach-cancels-exam-in-south-korea-and-hong-kong/" target="nyt-mirror">ACT考题泄露，香港韩国考试取消</a>
 </h2>
