@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/france-stabbing-police-magnanville-isis/" target="nyt-mirror">法国男子涉恐获刑，出狱后仍为ISIS杀人</a>
+</h2>
+<p>该男子杀死一名警察及其伴侣，ISIS宣布对袭击负责。2013年，这名法国公民因为参与恐怖主义相关活动被定罪并判刑。法国检方称他获释后被监视了两年，但仍然犯案。                Thibault Camus/Associated Press                周二，警方在法国马尼安维尔的犯罪现场。一天前，一名袭击者在这里用刀刺死了一名警官。                巴黎——当局在周二表示，周一在巴黎郊区将一名警察及其伴侣在家中刺死的那名25岁法国男子，在2011至2013年间曾被羁押，原因是和一个寻求前往阿富汗和巴基斯坦行动的恐怖主义团伙有牵连。周一的事件发生后，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/noor-zahi-salman-omar-mateen/" target="nyt-mirror">FBI调查奥兰多枪手妻子，怀疑其知情不报</a>
 </h2>
 <p>马廷的妻子承认开车载丈夫去过Pulse夜店，并陪同他购买弹药，但表示自己曾试图劝阻马廷发起袭击。知情不报可能面临刑事指控，FBI仍在对此进行调查。                Sam Hodgson for The New York Times                民众在一处纪念地为死难者祈祷。                                                        奥兰多枪手的妻子努尔·扎西·萨尔曼                    华盛顿——一名执法部门高级官员于周二透露，联邦调查局(FBI)办案人员怀疑，奥兰多枪手奥马尔·马廷(Oma...</p>
@@ -141,12 +147,6 @@
 <p>迪士尼进入中国的道路漫长而艰辛：强硬的态度一度令中国领导人不满；一部关于达赖的电影几乎让他们前功尽弃。为尽快打入这个庞大的市场，迪士尼交出了魔法王国的钥匙。                Lam Yik Fei for The New York Times                2016年6月10日，游客在上海迪士尼游玩。                上海——因为迪士尼(Disney)面对中国时太过强硬，导致该公司在上海建造主题公园的计划一度被打入冷宫。后来，罗伯特·A·艾格(Robert A. Iger)想要加快谈判进程。2008年2月，迪士尼首席执行官艾格乘坐公司专机飞抵上海，会...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160614/globally-orlando-attack-strikes-now-familiar-fault-lines/" target="nyt-mirror">奥兰多枪击案引发全球回响：共鸣与分化</a>
-</h2>
-<p>谴责极端主义和暴力，表示同情和支持成为全球的主流声音。这一事件激发的反恐、控枪、同性恋权益等问题在全世界获得广泛共鸣，但也加深了政治上的分化。                Kacper Pempel/Reuters                周一，人们手持一面加上彩虹色的美国国旗站在美国驻华沙大使馆门前。                                    Kim Hong-Ji/Reuters                    周一，韩国首尔举行烛光守夜活动，纪念佛罗里达州奥兰多夜店大规模枪击事件中的遇害者。                            ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
