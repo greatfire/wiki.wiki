@@ -60,7 +60,7 @@
 </h2>
 <p>SPAM 好顶支持//@鱼总-A4TYPHOON: IOS 终于来了！！！</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3986615170945637" target="freeweibo-mirror">SPAM #619父亲节想说情话#父亲节，我要准备希望爸爸一…</a>
 </h2>
@@ -84,7 +84,7 @@
 </h2>
 <p>一个不让孩子吃饭的信仰，呵呵 //@赛县长:@公安部刑侦局 怎么还不抓这种恐怖分子宣传队？<br><br>RE: 去年斋月里逼着学生吃西瓜，今年又升级了，竟然把封斋和毒品同步禁止啦！既然信仰不能干涉教育，为什么教育却可以丑化信仰呢？唉！真不知道，这些屁股决定脑袋的奇葩现象，到底是怎么形成的？！也是无语了……！[吃惊][晕]--李海洋<br><img src="http://ww2.sinaimg.cn/large/d012e0fajw1f4v4pkzhgbj20hs0nqad9.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3986584079165939" target="freeweibo-mirror">+1，用禁毒类比很合适//@打奥特曼de小怪兽: 让孩子吃饭…</a>
 </h2>
