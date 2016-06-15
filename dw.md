@@ -308,7 +308,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6o8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运诸多不顺 又有市长下台</a>
 </h2>
@@ -351,7 +351,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6nj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">米老鼠的中国亿万淘金梦</a>
 </h2>
@@ -551,7 +551,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6n1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案：“中国做好付出代价的准备”</a>
 </h2>
@@ -640,7 +640,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6Sq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯飞机制造业意欲重返世界市场</a>
 </h2>
