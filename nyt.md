@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/euro-soccer-just-as-good-as-the-world-cup-if-not-better/" target="nyt-mirror">世界杯和欧洲杯哪个更好看？</a>
+</h2>
+<p>欧洲杯和世界杯各有大批的拥蹙，究竟哪个比赛更加精彩？根据一家体育数据公司的数据，欧洲杯在比分差距等方面略胜一筹。但其实，国际赛事水平都不错，所以，每场都看吧。                Shawn Thew/European Pressphoto Agency                在刚过去的这个周末，在2016年欧洲杯上，德国队守门员杰罗姆·博阿滕把球挡出底线。在这场比赛中，德国队战胜了乌克兰队。德国队是2014年世界杯的冠军。                                    John Sibley/Reuters                    上周...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160615/chinese-food-sichuan-chengdu/" target="nyt-mirror">川菜的危机：传统的滋味哪儿去了</a>
 </h2>
 <p>川菜在中国和海外的扩张使其呈现出一幅欣欣向荣的景象，但烹饪工艺的改良带来了传承的危机。一些人在不满中寄希望于官方，希望中国人找回在饮食和烹饪文化上的根。                Adam Dean for The New York Times                                中国成都——街头餐馆林立，大名鼎鼎的川菜浓香四溢。火锅里的辣椒和油如同汹涌的火山。鸡、兔、蛙肉炖锅里放着红红绿绿的花椒，分外刺激。麻婆豆腐之类受欢迎的菜肴随处可见。但在四川省会成都，空气中除了刺激味觉的香味外，还有一丝恐慌。“川菜确实面临着一个危机，”71岁的厨师王开发说。他认为这个地区...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/taiwan-hong-kong-ma-ying-jeou/" target="nyt-mirror">蔡英文政府禁止马英九出访香港</a>
 </h2>
 <p>蔡英文政府称基于一条限制高官卸任后出访的法律做出决定，否认系“政治操作”。但有分析称，两岸关系尚不明确，新政府或担忧马英九自行开展跨海峡外交。                Johan Ordonez/Agence France-Presse — Getty Images                今年3月，还在担任台湾总统的马英九访问危地马拉。他的出访范围基本只限于承认台湾主权的22个国家。                香港——台湾总统不经常出访。中国称这座自治岛屿是其领土的一部分，努力阻止台湾领导人访问其他国家。所以他们的出行范围基本只有承认台湾主权的22个国家，偶尔在出访途中经停其...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/compare-these-gun-death-rates-the-us-is-in-a-different-world/" target="nyt-mirror">美国枪支暴力有多严重，数据告诉你</a>
-</h2>
-<p>枪杀在美国是一个常见死因，相当于每天有27人中枪身亡。相比之下，其他发达国家枪击命案要罕见得多，枪击死亡率与高空坠物或摔下梯子的致死率差不多。                    Sources: Small Arms Survey (2007–12 average); World Bank                                                                                                    周日的奥兰多枪击事件之惨痛是骇人听闻的：一场袭击便夺走了49人的生命。但数十名美国人在一天内被枪杀则并不罕...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
