@@ -103,7 +103,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6hK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一禁再禁 朝鲜“老大哥”说话算数</a>
 </h2>
@@ -136,7 +136,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6hK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一禁再禁  朝鲜"老大哥"说话算数</a>
 </h2>
@@ -169,7 +169,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6co?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔结束访华   德中达成网络安全协议</a>
 </h2>
