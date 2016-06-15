@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J7DO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国社会对穆斯林的排斥正在加剧？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国社会对穆斯林的排斥增加了，这是莱比锡大学与三家基金会（海因里希伯尔基金会、罗莎卢森堡基金会、奥托布伦纳基金会）合作调查得出的结论。</p>
+<p>
+调查共采访了2420人，从14岁至93岁不等。其中一半受访者表示，"因为（德国）有很多穆斯林……有时感觉在自己的国家像是外来者"；超过40%的人认为，应该禁止穆斯林移民德国。这两个数字对比两年前都有所上升。</p>
+<p>
+此外，对于同性恋者、难民等人群的排斥态度也有所上升。在2014年，只有20%的受访者认为，同性恋在公共场所亲吻是"恶心的"，该比例在今年上升至40%；60%受访者认为，"大部分寻求避难者在故土并没有真的受到迫害"，两年前，持这种观点者为55%。</p>
+<p>
+<b>"社会两极化愈加明显 "</b></p>
+<p>
+自2002年起，莱比锡大学的学者们每两年都会对德国社会中的政治观点进行调查，其中的调查核心是一份针对极端右翼观点的问卷。</p>
+<p>
+从事此次调查的教授德克尔（Oliver Decker）说，对比两年前，持极端右翼观点的人数没有增加，但是该极右翼人群更倾向于使用暴力手段来维护、实现自身利益。该群体对警察、政党等社会政治机构的信心也明显下降。"他们感到社会体系没有代表他们"。</p>
+<p>
+此外，该群体对待极端右翼政党的态度也发生了变化。在2014年，该群体中的四分之一对社民党（SPD）有好感；而在2016年，该群体中的35%表示，在大选中可能会投票给极右翼的德国选项党（AfD），选择社民党和联盟党的比例则下降了10%。</p>
+<p>
+与此同时，调查显示：德国社会的主体坚决反对极端右翼思想和使用暴力，他们对政治民主怀有信心。德克尔说："我们有一些积极为难民奔走的人，也有一些积极拒绝难民的人。"</p>
+<p>
+
+<a href="http://www.zv.uni-leipzig.de/pressedaten/dokumente/dok_20160615153919_948ead63a9.pdf" rel="nofollow" target="external" class="icon external">研究者们得出的结论是：在政治观点上，德国社会的两极化愈加明显。</a></p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19332306/19327641" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19327641_401,00.jpg" alt="Deutschland Berlin Bundespräsident Joachim Gauck nimmt am öffentlichen Fastenbrechen teil"></a>
+
+</div> <p>
+<b>社会主体重视自由意识</b></p>
+<p>
+无独有偶，德国著名民意调查机构阿伦斯巴赫（Allensbach）几乎同时间也在《法兰克福汇报》发表了一项调查，其中大多数德国人认为，伊斯兰教不属于德国的一部分，只有13%的受访者持相反观点。然而这并不意味着，德国人笼统地反对信仰该教。</p>
+<p>
+大部分受访的德国公民认为，宗教自由是德国文化一个重要组成部分。他们接受一个人信仰伊斯兰教，就像接受这个人信仰基督教或者不信教一样。对于四分之三的受访者而言，德国以自由意识为主的价值观必须享有优先地位，这其中包括言论自由、法律面前人认平等以及没有性别歧视。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J77T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：请为法兰西作出最大的牺牲！</a>
 </h2>
 <p>
@@ -546,7 +586,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6hK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一禁再禁 朝鲜“老大哥”说话算数</a>
 </h2>
@@ -579,7 +619,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6hK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一禁再禁  朝鲜"老大哥"说话算数</a>
 </h2>
@@ -612,7 +652,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6co?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔结束访华   德中达成网络安全协议</a>
 </h2>
@@ -945,34 +985,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6MN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德司法部长：不再容忍一夫多妻</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）联邦司法部长马斯在接受《图片报》采访时表示，伊斯兰教的一夫多妻制在德国不应获得合法地位。他说："来到德国生活的人，没有权利把自己的文化传统或宗教信仰置于我们的法律之上。因此，德国不应承认一夫多妻婚姻的合法地位。"</p>
-<p>
-德国法律禁止重婚或一夫多妻/一妻多夫。但在实际操作中，尤其是在来自穆斯林国家的移民中，已经缔结的此类婚姻关系也可以得到德国政府机构的承认。在一些穆斯林国家，男子可以合法娶多至四个妻子。 </p>
-<p>
-德国司法部长现在计划结束这种状况。他说："每个人都必须遵守法律，不管是生长在这里的人还是新移民。法律面前人人平等。" </p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19329019/19122927" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19122927_404,00.jpg" alt="Detuschland Ministertreffen gegen extremistische Gewalt in Berlin" title="司法部长马斯"></a>
-<p>司法部长马斯</p>
-</div> <p>
-对此，司法部一名发言人补充说明称，目前司法部认为尚无修法的必要，现有的法律规定已经十分明确。那就是在德国一名男子只允许有一个合法妻子，在难民申请家庭团聚时，也适用这条规定，即一个人只能接一个配偶到德国团聚。</p>
-<p>
-此外，德国政界还在讨论如何制止未成年人强迫婚姻的现象。马斯表示，司法部将就通过立法禁止童婚的可能性进行审核。"我们不能容忍强迫婚姻的发生，尤其是在涉及未成年女童的情况下。"</p>
-<p>
-已有多个德国联邦州提出，为了保护未成年少女，有关法律应将最低结婚年龄从16岁提高到18岁。据德国司法部称，对在外国缔结的婚姻，其中一方尚未成年的，有关部门是根据个案的具体情况来决定是否予以承认。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
