@@ -17,6 +17,249 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6o8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运诸多不顺 又有市长下台</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）舛添要一因被指公款私用而受到东京都议会的激烈质询。日本媒体报道称，舛添要一将于本月21日正式辞职。</p>
+<p>
+舛添原本计划出席8月里约热内卢奥运会的开幕式，并将在闭幕式上接过奥运会会旗。</p>
+<p>
+2020东京奥运会的筹备工作不断被
+<a href="http://dw.com/zh/%E4%B8%9C%E4%BA%AC%E5%A5%A5%E8%BF%90%E7%AD%B9%E5%8A%9E%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98%E4%B8%9B%E7%94%9F/a-18999949">丑闻</a>阴云笼罩：主体育场的计划变更、会徽涉嫌抄袭、被指为取得主办权而行贿。</p>
+<p>
+前厚生劳动大臣前舛添于2014年2月在日本执政党的支持下轻松赢得东京都知事选举，他承诺2020年的奥运会将会成功举行。</p>
+<p>
+他主张节约奥运会举办成本，成功游说政府在已有地场地内举行部分比赛，从而不用在东京兴建价格不菲的新场馆。</p>
+<p>
+舛添会说英语和法语，被许多人视作奥运准备工作的一大优势。日本共同通信社称，奥委会执委会成员荒木田裕子指出："他对奥运会有强烈的感情，热情高涨地说要成功举办奥运会。他的外语能力有利于社交。（他的辞职）令人感到非常遗憾。"</p>
+<p>
+今年早些时候，舛添被曝光在欧洲和美国出差时用公款入住高级酒店，并定期使用公家的车前往周末别墅。</p>
+<p>
+另据中国媒体报道，舛添还用政治资金购买艺术品、小说，甚至《蜡笔小新》等漫画书。"律师说，作为政治家，舛添需要提高美术素养以用于政治活动，小说则被他用于研究日本风俗。购买艺术品'虽然不能说与政治活动无关，但是数量太多、总金额过高'。至于《蜡笔小新》，舛添当时出差，与家人同行，因而'即使说是为家人购买也无法辩驳'。虽然不能说这笔支出合适，但是不违法。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19330740/18685248" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18685248_401,00.jpg" alt="Belgien Theatre de Liege Plagiatsverdacht Olympisches Logo Tokyo 2020" title="最初设计的会徽涉嫌抄袭比利时列日剧场标志（右）"></a>
+<p>最初设计的会徽涉嫌抄袭比利时列日剧场标志（右）</p>
+</div> <p>
+前任东京都知事猪濑直树在任期间，东京获得2020年夏季奥运会的主办权。猪濑直树也因卷入挪用政治资金丑闻而于2013年年底辞职。</p>
+<p>
+主体育场首份设计方案的总工程费大大超出预算，导致新建场馆延期。最初设计的会徽也因涉嫌抄袭比利时列日剧场标志而被停用。</p>
+<p>
+东京申奥委员会高层承认曾向新加坡的Ian Tan Tong Han所拥有的公司Black Tidings支付200万美元。Ian Tan Tong Han与国际田径联合会（IAAF）前主席迪亚克（Lamine Diack）的儿子帕帕‧迪亚克关系密切。迪亚克已被法国司法部门起诉，罪名是间接腐败和私下金钱交易。</p>
+<p>
+日本奥委会主席竹田恒和是2020年东京申奥委员会的负责人。他坚称，所付钱款是合法的顾问费，不知道这家公司和迪亚克的关系。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J6nj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">米老鼠的中国亿万淘金梦</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)位于上海浦东的迪斯尼乐园，其建设工程花费了49亿欧元。乐园里有着华特迪斯尼公司在全球范围内推广的各类娱乐形象。比如以电影《加勒比海盗》为主题的水上娱乐区、《冰雪奇缘》舞台剧、《星球大战》主题景点区等。当然，作为迪斯尼过去数十年的摇钱树，米老鼠和唐老鸭也不会缺席。</p>
+<p>
+上海迪斯尼乐园是在2011年破土动工的。迪斯尼总裁艾格(Bob Iger)将其称为"公司历史上的重要里程碑"。不过，几年后的今天，中国经济正面临拐点，增长率降到了25年来的最低值，北京当局正力推经济转型，从而使中国摆脱对出口的依赖，增加内需的比重。因此，迪斯尼也寄希望于政府采取措施提振国内消费，能够直接为上海迪斯尼乐园提供资金支持。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19330715/19279637" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19279637_404,00.jpg" alt="China Disneyland Shanghai" title="上海迪士尼乐园本周四就将正式开业"></a>
+<p>上海迪士尼乐园本周四就将正式开业</p>
+</div> <p>
+希望得到政府财政补贴的游乐场，可不止迪士尼一家。上海当地出版的英文报刊《每日经济新闻》(National Business Daily)指出，近几年，全国已有300多家游乐园开张营业，仅在去年就有21家；此外，还有20家正在筹备过程中，其中包括分别由迪士尼竞争对手环球影业计划在北京开设的环球影城主题公园，以及梦工厂计划开设的上海梦中心。</p>
+<p>
+上海对迪士尼乐园寄予厚望。这座城市特意为乐园调整了基础设施规划，让地铁线路接驳园区。十多年前，迪士尼乐园落户香港时，特区政府同样也信心满满；不过，这座乐园随后就陷入了多年的亏损，后来虽一度扭亏为盈，但随着去年大陆游客的减少，香港迪士尼乐园再度出现赤字。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E5%85%B3%E4%BA%8E%E5%A8%B1%E4%B9%90%E6%B6%88%E9%81%A3%E7%9A%84%E6%88%98%E6%96%97/a-19303440" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：关于娱乐消遣的战斗</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>迪士尼在中国还没开业，就收到了万达集团下的战书。谁能主宰这个行业，这个问题引人入胜。德国之声专栏作者泽林认为，迪士尼拥有品牌优势，而万达占据地利人和。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%8A%E6%B5%B7%E4%B8%BA%E4%BF%9D%E8%BF%AA%E5%A3%AB%E5%B0%BC%E8%93%9D%E6%8B%BF%E6%B1%A1%E6%9F%93%E4%BC%81%E4%B8%9A%E5%BC%80%E5%88%80/a-18703732" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">上海为保“迪士尼蓝”拿污染企业开刀</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上海为了保障实现“迪士尼蓝”，决定强制关停迪士尼园区附近的150多家企业。迪士尼公园作为后世博时代的上海发展引擎，承载着推动经济，同时改善生态环境的重任。 (09.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+目前，上海的迪士尼项目依然让投资者的满怀希望。乐园还没有正式运营，园区边上的购物区就已经迎来了一百多万顾客。根据测算，迪士尼乐园周边3小时车程范围内，居住有3.3亿人口。尽管高峰票499元、低谷票370元的价格对人均收入不到2000元的中国人来说有些高昂，但考虑到密集的人口，经营者依旧期望能够吸引大量的游客。</p>
+<p>
+上海财经大学旅游管理系主任何建民教授说，对于收入一般的民众而言，迪士尼乐园未免太贵，"但是上海园区依然具备成为全球盈利最丰厚的迪士尼乐园的潜力。" 何建民指出，迪士尼乐园应该专注于中高收入群体的腰包。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="上海迪士尼到底贵不贵？" data-id="19279479" data-date="20160524" data-datetime="201605241346">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279637_303,00.jpg" alt="China Disneyland Shanghai" title="最贵迪士尼？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>最贵迪士尼？</h2>
+<p>上海迪士尼的普通门票价格370元，高峰期价格为499元，与其它地方迪士尼相比，似乎并不算太贵。仔细观察游客们在网上的抱怨，焦点似乎也并不在门票上，而是“天价餐饮”，比如传说中6元一个的小笼包，80元一份的牛肉汉堡套餐。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18590458_303,00.jpg" alt="Bildergalerie 60 Jahre Disneyland" title="最老的迪士尼乐园">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>最老的迪士尼乐园</h2>
+<p>世界上第一个迪士尼乐园位于美国加州，1955年7月17日正式营业。图中展示的正是开幕当天的盛况。迪士尼卡通形象的高知名度，再加上精明的营销手段，使得迪士尼乐园自此成为许多孩子们心中的“圣地”，六十年后依然如此。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18590451_303,00.jpg" alt="Bildergalerie 60 Jahre Disneyland" title="生意兴隆">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>生意兴隆</h2>
+<p>每年前来加州迪士尼乐园的游客人次超过2000万，为迪士尼带来了丰厚的收入。但是，这里也曾经因为门票价格而引发不满。2012年，这里的门票价格曾大幅提升，许多游客对此颇有怨言。目前到这里游玩一天的门票费用在100美元左右。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279594_303,00.jpg" alt="USA Walt Disney World Resort in Florida" title="最大的迪士尼乐园">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>最大的迪士尼乐园</h2>
+<p>位于美国佛罗里达州奥兰多的迪士尼乐园1971年正式营运，占地高达170平方公里， 是迄今为止面积最大的一个迪士尼乐园。“一日游”的门票价格为100美元左右。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19280014_303,00.jpg" alt="Disneyland Tokio Frauen im Kimono" title="走出美利坚">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>走出美利坚</h2>
+<p>世界上第三家迪士尼乐园在1983年落户日本东京，同时也是第一家美国本土之外的迪士尼乐园。东京迪士尼的规模也相当大，其独特之处还在于拥有全球唯一一个迪士尼海洋主题公园。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279615_303,00.jpg" alt="Japan Disneyland Tokio" title="日本什么都贵？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>日本什么都贵？</h2>
+<p>或许日本确实物价高昂，但如果仅看门票价格的话，东京迪士尼却算得上非常“平易近人”。目前成人天票价格为7400日元，仅相当于65美元左右。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19178068_303,00.jpg" alt="Zehn spektakuläre Freizeitparks in Europa NEU" title="米老鼠“入侵”法国">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>米老鼠“入侵”法国</h2>
+<p>1992年开业的巴黎迪士尼乐园是欧洲第一家和唯一一家。但是，充满美式风格的迪士尼在欧洲却似乎有些“水土不服”。在筹备阶段就遭到许多法国知识分子的排斥，认为这是“文化帝国主义”的象征。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18096173_303,00.jpg" alt="Bildergalerie Eis Skulpturen Festival in Antwerpen" title="财务冰期">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>财务冰期</h2>
+<p>巴黎迪士尼近些年来经营不善，深陷债务危机，甚至不得不依靠总公司“接济度日”。但是，他们的门票价格倒也没有非常离谱，成人天票最低才60欧元左右，包含项目最多的豪华一日游价格也才100欧元。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279628_303,00.jpg" alt="China Disneyland Hongkong" title="中国市场">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>上海迪士尼到底贵不贵？</h4>
+<h2>中国市场</h2>
+<p>在上海拥有迪士尼之前，2005年开业的香港迪士尼乐园曾是中国游客最喜爱的观光地点之一。据统计，来到这里的游客中，中国大陆几乎占了一半，甚至超过香港本地。香港迪士尼的标准门票价格是539港币，约合450元人民币。上海迪士尼的开业是否会对香港迪士尼产生冲击，值得观察。 </p>
+<p class="author">
+作者: 石涛
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J6n1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案：“中国做好付出代价的准备”</a>
 </h2>
 <p>
@@ -75,7 +318,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J6lM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本防卫省：中国军舰进入日本领海</a>
 </h2>
@@ -762,137 +1005,6 @@ rechts
 英国首相卡梅伦和法国总统奥朗德不久前与中国领导人的国事访问会面引来的评价是"阿谀逢迎"。在北京看来英法领导人显得底气不足，因为他们一味显示友好的一面。人权和经济政策上的分歧只是一带而过，这种做法并不能赢得尊重。默克尔则对东道国存在的弊端直言不讳，这让她显得真实可信。" </p>
 <p>
 <em><span lang="ZH-CN" style='font-family: "SimSun", "serif"; color: #222222; mso-fareast-font-family: SimSun; mso-bidi-font-family: SimSun'>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</span></em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6DJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《明镜》喊话英国：“请不要走”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在米字旗背景下，德文大标题写着"请不要走"，旁边还注着这句话的英文"Please don't go"，这是最新一期德国《明镜周刊》的封面，这里的信息再清楚不过--挽留英国留在欧盟。文章对几个问题进行了分析：英国厌倦欧盟对于政治、经济、文化意味着什么？如果英国公投决定退欧将带来哪些影响？德国人是怎么看英国人的？</p>
-<p>
-对于这个德国老牌杂志的做法，英国《金融时报》评论道：《明镜》的编辑们真的认为，这个来自德国人感性的恳求，能够对英国公投者产生什么影响吗？</p>
-<p>
-无论如何，在这期《明镜》中，所有与"英国退欧"（Brexit）相关的文章破例采用了英、德双语出版，以飨英、德两国的英语读者。与此同时，杂志在英国的售价也从往日的5.2英镑下调为2英镑，来鼓励英国人购买。</p>
-<p>
-<b>宝马救驾</b><b>MINI</b></p>
-<p>
-其中一篇文章讲述的是宝马如何救英国老牌汽车MINI Cooper于危难之中，称这是一个"德-英成功故事"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328457/17304851" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17304851_404,00.jpg" alt="Mini Cooper S"></a>
-
-</div> <p>
-宝马在1994年收购了路华集团（RoverGroup），MINI就是该集团旗下品牌。而明显带有英伦风格的MINI，成为了宝马进军小车市场的主力。宝马集团称，2015年是宝马车和MINI车销售业绩最好的一年，其中MINI的销量增加了12%，达到了33.8万辆。</p>
-<p>
-据"明镜在线"今年2月报道，宝马自2000年起向英国市场投资了17.5亿英镑，如今有2.4万人在英国的四家MINI工厂及MINI车行工作，80%的MINI出口海外。</p>
-<p>
-宝马集团高管、董事会成员、英国人罗贝尔森（Ian Robertson）在今年一月对到访的英国首相卡梅伦说："我们认为，留在欧盟、继续充当一个主动而有影响力的成员对英国有利。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19328457/19321232" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19321232_404,00.jpg" alt="made in germany Brexit"></a>
-
-</div> <p>
-<b>针对</b><b>Brexit</b><b>的警告</b></p>
-<p>
-英国将于下周四（6月23日）举行公投。周一（6月13日）的一项民意调查显示，53%的英国人希望脱欧。</p>
-<p>
-对于英国而言，这是一个包含着很大风险的决定。卡梅伦曾多次表示，脱欧会影响英国经济。在英国第三产业向欧盟的出口中，很大一部分来自于银行、保险和公司服务。如果英国与欧盟分道扬镳，这部分出口难免受到影响。</p>
-<p>
-据路透社报道，对于脱离欧盟，一些英国企业考虑到可能的关税、利润流失、大幅裁员，已做出了"最坏的打算"。今年年初，英国工业联合会（CBI）就已经对Brexit提出警告。</p>
-<p>
-今年5月，英国文艺界近300名大腕发表公开信，表示欧盟的财政支持、跨境合作对于英国创意产业有着重要意义，脱离欧盟将会让英国成为"局外人"。"我们相信，英国作为欧盟的一部分有利于促进其在世界舞台的领导作用。"</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6Cw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：简直令人发指</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E5%86%B3%E8%AE%AE%E7%BD%91%E6%B0%91%E6%82%AC%E8%B5%8F%E5%88%BA%E6%9D%80%E5%9C%9F%E8%A3%94%E5%BE%B7%E5%9B%BD%E8%AE%AE%E5%91%98/a-19326521" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">亚美尼亚决议:网民悬赏刺杀土裔德国议员</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在德国通过“亚美尼亚决议”后，土耳其总统埃尔多安高调抨击柏林。多名土耳其裔议员人身安全受到威胁。德国媒体报道称，网上有人悬赏5万欧元索一名左翼党议员性命。
-(13.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%85%AC%E6%B0%91%E8%8E%B7%E6%AC%A7%E7%9B%9F%E5%85%8D%E7%AD%BE%E5%BE%85%E9%81%87%E6%9A%82%E7%BC%93/a-19322454" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其公民获欧盟免签待遇？暂缓！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>按照原先的计划，土耳其公民从今年7月1日起就将获得免签进入欧盟的待遇。欧盟以此来换取土耳其在难民问题上的合作。不过，由于重重阻碍，欧盟的这一许诺将不能如期兑现。这是否意味着欧盟与土耳其的难民合作协议也将受到动摇？
-(10.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89%E5%86%8D%E6%8A%AC%E9%AB%98%E6%8A%A8%E5%87%BB%E6%9F%8F%E6%9E%97%E5%A3%B0%E8%B0%83/a-19309026" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃尔多安再抬高抨击柏林声调</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其总统埃尔多安怒气不消，—随着德国联邦议院通过有关“亚美尼亚种族灭绝罪行”决议，他加紧了对德方的攻击，矛头所向，不仅是默克尔总理。土裔联邦议员人身安全受到威胁。
-(06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E5%86%B3%E8%AE%AE%E4%BD%99%E6%B3%A2%E6%9C%AA%E5%B9%B3/a-19303994" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“亚美尼亚决议”余波未平</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有将近30个国家已经将针对亚美尼亚人的大屠杀认定为“种族屠杀”，德国联邦议会昨天也通过决议加入这一阵营。安卡拉政府勃然大怒，为此召回驻德大使以示抗议。这一事件还将带来怎样的后果？ (03.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%85%E6%BB%A1%E4%BA%89%E8%AE%AE%E7%9A%84%E8%AE%AE%E6%A1%88/a-19299819" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">充满争议的议案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦议会周四就一个世纪前的历史公案进行表决，认定土耳其曾对亚美尼亚人进行了种族屠杀。目前，深陷难民危机的德国以及欧盟需要土耳其遵守协议，但土耳其方面已经多次就亚美尼亚问题议案提出威胁。德国政府正努力与这项表决保持距离。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网) 柏林的外交部"不推荐"近期土耳其裔的德国联邦议员前往土耳其，理由则是：无法确保这些议员的安全。这些议员在德国联邦议会投票时，没有符合土耳其总统埃尔多安的意愿。他们投票支持将一个世纪前奥斯曼帝国针对亚美尼亚人的暴行称为"种族屠杀"。而埃尔多安随后则质疑这些土耳其裔德国议员究竟是否具有土耳其血统，还要求对他们进行血检。在他的这番表态后，绿党主席厄兹德米尔(Cem Özdemir)等土裔德国议员们每天都会收到充满仇恨的信件，其情形也越来越严重。本周一，厄兹德米尔在前往柏林一电视演播室时，不得不依靠警方的保护。这真是令人发指。厄兹德米尔本人也再次强调，在压力面前绝不屈服。</p>
-<p>
-<b>厄兹德米尔捍卫基本权利</b></p>
-<p>
-尽管面临死亡威胁，厄兹德米尔依然尽到了作为公民以及民意代表的神圣职责。他捍卫了自由的言论，捍卫了民意代表的自由属性。同时，厄兹德米尔也依然保持了清醒的头脑，他指出，如果安卡拉尽到了相应的义务，德国当然应该给予土耳其公民免签证待遇。厄兹德米尔的意思是说，不能出尔反尔--尽管在此事件中，不少人难以理解这一点。</p>
-<p>
-上周四，联邦议会主席拉默特(Norbert Lammert)也就土耳其总统的行径进行了明确的表态。这样做非常好。然而，默克尔总理却对土耳其总统的行为赞许地点了点头。本周一，默克尔的一名发言人再次重复了总理前些天的无力措辞，称针对土裔德国议员的压力"不可理喻"。很明显，德国政府不想对土耳其统治者提更多的要求。这种做法几乎完全不能平息土耳其总统的情绪。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19328434/18376549" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376549_404,00.jpg" alt="Thurau Jens Kommentarbild App" title="本文作者Jens Thurau"></a>
-<p>本文作者Jens Thurau</p>
-</div> <p>
-<b>默克尔必须明确表态</b></p>
-<p>
-德国并非不能和政治体系不同的国家签订协议。高高在上地、以西方民主价值观去评判外交关系或者国家间的条约，这种做法行不通。如果欧盟想要在难民问题上与土耳其合作，而土耳其至少在表面上遵守一切协议，那么，欧盟以及德国就必须有所表示，给予土耳其以免签待遇。但是，同时也必须要明确：一个国家的议员不应当受到外来的威胁；而且，每一个民意代表都应当能够在这一点上获得本国政府可靠的保护。这不仅仅是指口头上的保护，也是行动上的保护。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
