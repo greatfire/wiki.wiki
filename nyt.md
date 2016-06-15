@@ -32,7 +32,7 @@
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称他兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对简单地把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/c15mao-1976/" target="nyt-mirror">毛泽东停止接见外宾，健康状况成谜</a>
 </h2>
@@ -44,13 +44,13 @@
 </h2>
 <p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/china-gao-zhisheng-book/" target="nyt-mirror">中国维权律师出书，大胆预言中共倒台</a>
 </h2>
 <p>曾为失地农民和法轮功练习者辩护的律师高智晟多次入狱。他的新书在台湾出版，书中大量篇幅描写了他在狱中遭受的酷刑，并预言2017年中共倒台。                Kin Cheung/Associated Press                周二，人权律师高智晟的女儿耿格在香港展示父亲的书《2017年，起来中国》。                                    Gemunu Amarasinghe/Associated Press                    2010年，人权律师高智晟在北京。                    香港——曾数次入...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/compare-these-gun-death-rates-the-us-is-in-a-different-world/" target="nyt-mirror">美国枪支暴力有多严重，数据告诉你</a>
 </h2>
