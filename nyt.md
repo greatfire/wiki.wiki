@@ -32,7 +32,7 @@
 </h2>
 <p>这名2岁男孩当时和家人在泻湖边趟水，一条鳄鱼拖走了他。父亲迅速下水和鳄鱼搏斗，但未能夺回孩子；搜救人员随后发现了尸体。据称事发的湖泊从未发生过鳄鱼袭击事件。                John Taggart/European Pressphoto Agency                奥兰多附近，迪士尼佛罗里达温泉度假大酒店的七海泻湖。两岁男孩莱恩·格雷夫斯周二晚上在这里被一条鳄鱼拖走。                佛罗里达州比尤纳维斯塔湖——县警长表示，潜水员在这里打捞到一名2岁男孩的尸体。男孩来自内布拉斯加州，本周三在一座迪士尼乐园被鳄鱼拖走。橙县警长杰里·德明斯(Jerry...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160616/15well-coffee-may-protect-against-cancer-who-concludes/" target="nyt-mirror">世卫组织为咖啡“翻案”：不仅不致癌，还防癌</a>
 </h2>
@@ -50,13 +50,13 @@
 </h2>
 <p>李金龙的父亲曾是国民党将领傅作义的属下，他因此从小受到歧视。文革一来，十几岁的他在学校见证老师挨斗，在工厂经历了各种运动，后来因偷听“敌台”而了解一些真相。                Associated Press                1967年，在北京，一面墙上贴满了海报，写着关于文革的新闻以及毛主席语录。                                    Courtesy of Li Jinlong                    1976年，李金龙于甘肃兰州。                                        Cour...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/obama-dalai-lama-meeting/" target="nyt-mirror">奥巴马再会达赖喇嘛，中国抗议</a>
 </h2>
 <p>中国官员周三抗议奥巴马会见达赖喇嘛，称此举将破坏中美关系。中国反对任何国家接待达赖喇嘛，视之为干涉中国内政。奥巴马上次会见达赖喇嘛是2014年。                Manuel Balce Ceneta/Associated Press                周一，华盛顿，达赖喇嘛在美利坚大学班德体育馆(Bender Arena)发表讲话后。                香港——一位中国官员警告说，定于周三在华盛顿举行的奥巴马总统与达赖喇嘛的会面，将“损害（中美两国之间的）互信与合作”。奥巴马计划于周三上午在白宫会见西藏流亡精神领袖。北京习惯性地向外国领导人施加压力，让他...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国���教育如何培养出了自干五</a>
 </h2>
