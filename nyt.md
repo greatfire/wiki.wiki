@@ -44,7 +44,7 @@
 </h2>
 <p>吴植辉因为商业纠纷被中国法院判处逾12年监禁，后被送回澳大利亚服刑。律师称该案为捏造，目的是让一家中国国企夺走吴的生意。吴植辉坚持上诉近3年后提前获释。                                        2011年，吴植辉被中国法院以贿赂和欺诈的罪名判处逾12年的徒刑。                    澳大利亚悉尼——一名澳大利亚商人从监狱提前获释。这名商人因有关公司的纠纷被中国判处监禁，根据中国与澳大利亚的条约，被送回澳大利亚继续服刑已经19个月了。为其获释做出努力的律师汤姆·伦诺克斯(Tom Lennox)说，这位名叫吴植辉(Matthew Ng)的商人周...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/cc16oralhistory-lijinlong/" target="nyt-mirror">文革口述史：在禁欲的时代，我偷听敌台</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>中国官员周三抗议奥巴马会见达赖喇嘛，称此举将破坏中美关系。中国反对任何国家接待达赖喇嘛，视之为干涉中国内政。奥巴马上次会见达赖喇嘛是2014年。                Manuel Balce Ceneta/Associated Press                周一，华盛顿，达赖喇嘛在美利坚大学班德体育馆(Bender Arena)发表讲话后。                香港——一位中国官员警告说，定于周三在华盛顿举行的奥巴马总统与达赖喇嘛的会面，将“损害（中美两国之间的）互信与合作”。奥巴马计划于周三上午在白宫会见西藏流亡精神领袖。北京习惯性地向外国领导人施加压力，让他...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160616/tencent-nears-deal-to-buy-supercell-maker-of-clash-of-clans/" target="nyt-mirror">腾讯拟重金收购芬兰手游公司，巩固游戏帝国</a>
+</h2>
+<p>腾讯接近达成收购热门游戏《部落冲突》开发商股权的协议，后者估值将超过90亿美元。若交易达成，将是BAT完成的最大收购，也将进巩固腾讯在游戏市场中的主导地位。                Thomas White/Reuters                手游《部落冲突》的欢迎界面。                                                        腾讯公司的股价示意图。                    知情人士周三透露，中国网络巨头腾讯接近达成收购芬兰手游公司Supercell多数股权的协议，后者是热门游戏《部落冲突》(Clash of ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/orlando-shooting/" target="nyt-mirror">官方称奥兰多枪案凶手曾威胁使用炸药</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”心态</a>
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称他兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对简单地把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160615/yes-there-have-been-aliens/" target="nyt-mirror">没错，宇宙中一定有过外星人</a>
-</h2>
-<p>天文学飞跃发展，让我们掌握了更多信息，足以得出关于外星生命的一些重要结论。在宇宙历史上，我们是第一个技术文明的可能性近乎零。                    Gérard DuBois                                        上个月，开普勒(Kepler)太空船团队中的天文学家们宣布他们已发现了1284颗新行星，它们都在太阳系外，沿着自己的轨道运行。经开普勒或其他途径所确认的“系外行星”如今已经超过3000颗。这代表人们对行星的认识有了革命性的飞跃。大约10年前，哪怕只发现一颗新的系外行星都是重大新闻。如今却已经不是如此了。天文观测技术的进步令我们可...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
