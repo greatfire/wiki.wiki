@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险���心态</a>
+</h2>
+<p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/donald-trump-hillary-clinton-speeches/" target="nyt-mirror">枪案之后，特朗普再次发飙攻击穆斯林</a>
 </h2>
 <p>特朗普发表奥兰多枪击案过后的首次讲话，称应该针对穆斯林采取一系列打压措施，禁止穆斯林移民。共和党人希望特朗普言行有所收敛，他们的希望落空了。                    Eric Thayer for The New York Times                    希拉里·克林顿周一在克利夫兰发表讲话。                                        Damon Winter/The New York Times                    唐纳德·J·特朗普本周一在新罕布什尔州曼彻斯特圣安塞姆学院发表演讲之前。          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/c15mao-1976/" target="nyt-mirror">毛泽东���止接见外宾，健康状况成谜</a>
 </h2>
 <p>1976年6月15日，中国政府宣布毛泽东不再接见外国领导人，对于毛的健康状况未做确切说明。此前毛泽东数次与外宾会面的时间变短，照片显示其身体似乎愈发虚弱。                                        《纽约时报》于1976年6月16日发布的本文原文。                     编者按：文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。 今天的人们大概了解那一年发生了些什么，然而40年前，中国民众和外国记者却无法...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160615/msci-delays-adding-china-stock-to-emerging-markets-benchmark/" target="nyt-mirror">MSCI指数再次拒绝A股，担忧中国政府干预</a>
-</h2>
-<p>指数供应商MSCI明晟再次决定，将延迟接纳中国A股，表示中国还未做好准备。这反映出全球投资者对中国股市和政府干预行为的持续担忧。                Aly Song/Reuters                在上海的一间股市交易厅，股民盯着显示股价的屏幕。                                                                            上海——中国股市看上去已经准备好加入一个重要的全球指数，以便为海外资金涌入国内市场铺平道路。然而，指数供应商MSCI明晟再次决定延迟将中国A股纳入这个重要的新兴市场指数，表示中...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
