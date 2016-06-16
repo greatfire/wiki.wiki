@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160616/gawker-article-on-trumps-hair-draws-lawsuit-threat/" target="nyt-mirror">谈论特朗普的头发，高客传媒惹麻烦</a>
+</h2>
+<p>特朗普的满头金发是假的？一家传媒公司因为刊文讨论此事，接到了律师信。律师代表一家头发诊所，指责这篇文章诽谤和侵犯隐私，威胁提起诉讼。                Damon Winter/The New York Times                稳获共和党总统提名的唐纳德·J·特朗普                                    Gerardo Mora/Getty Images                    退役摔跤运动员哈尔克·霍根和他的律师查尔斯·哈德。                    唐纳德·J·特朗普(Donald J. Trump)...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/cc16oralhistory-lijinlong/" target="nyt-mirror">文革口述史：在禁欲的时代，我偷听敌台</a>
 </h2>
 <p>李金龙的父亲曾是国民党将领傅作义的属下，他因此从小受到歧视。文革一来，十几岁的他在学校见证老师挨斗，在工厂经历了各种运动，后来因偷听“敌台”而了解一些真相。                Associated Press                1967年，在北京，一面墙上贴满了海报，写着关于文革的新闻以及毛主席语录。                                    Courtesy of Li Jinlong                    1976年，李金龙于甘肃兰州。                                        Cour...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/euro-soccer-just-as-good-as-the-world-cup-if-not-better/" target="nyt-mirror">世界杯和欧洲杯哪个更好看？</a>
 </h2>
 <p>欧洲杯和世界杯各有大批的拥蹙，究竟哪个比赛更加精彩？根据一家体育数据公司的数据，欧洲杯在比分差距等方面略胜一筹。但其实，国际赛事水平都不错，所以，每场都看吧。                Shawn Thew/European Pressphoto Agency                在刚过去的这个周末，在2016年欧洲杯上，德国队守门员杰罗姆·博阿滕把球挡出底线。在这场比赛中，德国队战胜了乌克兰队。德国队是2014年世界杯的冠军。                                    John Sibley/Reuters                    上周...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160615/chinese-food-sichuan-chengdu/" target="nyt-mirror">川菜的危机：传统的滋味哪儿去了</a>
-</h2>
-<p>川菜在中国和海外的扩张使其呈现出一幅欣欣向荣的景象，但烹饪工艺的改良带来了传承的危机。一些人在不满中寄希望于官方，希望中国人找回在饮食和烹饪文化上的根。                Adam Dean for The New York Times                                中国成都——街头餐馆林立，大名鼎鼎的川菜浓香四溢。火锅里的辣椒和油如同汹涌的火山。鸡、兔、蛙肉炖锅里放着红红绿绿的花椒，分外刺激。麻婆豆腐之类受欢迎的菜肴随处可见。但在四川省会成都，空气中除了刺激味觉的香味外，还有一丝恐慌。“川菜确实面临着一个危机，”71岁的厨师王开发说。他认为这个地区...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
