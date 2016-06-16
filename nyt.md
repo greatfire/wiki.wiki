@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160616/15well-coffee-may-protect-against-cancer-who-concludes/" target="nyt-mirror">世卫组织为咖啡“翻案”：不仅不致癌，还防癌</a>
+</h2>
+<p>世卫组织推翻此前认为咖啡“可能致癌”的说法，称经常喝咖啡或有助于预防某些癌症，如肝癌和子宫癌。但科学家也指出，喝“很热”的饮料则可能导致食道癌。                Jim Wilson/The New York Times                一杯拿铁咖啡。                6月15日（周三），世界卫生组织(World Health Organization)一个颇有影响力的专家小组得出结论，经常喝咖啡有助于预防某些癌症。数十年来，很多研究发现这种饮料具有很多健康益处。这一结论标志着这个研究小组罕见的逆转，1991年它曾认为咖啡“可能致癌”，认为它与膀胱癌有...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-matthew-ng-released/" target="nyt-mirror">澳大利亚提前释放被中国判刑的商人吴植辉</a>
 </h2>
 <p>吴植辉因为商业纠纷被中国法院判处逾12年监禁，后被送回澳大利亚服刑。律师称该案为捏造，目的是让一家中国国企夺走吴的生意。吴植辉坚持上诉近3年后提前获释。                                        2011年，吴植辉被中国法院以贿赂和欺诈的罪名判处逾12年的徒刑。                    澳大利亚悉尼——一名澳大利亚商人从监狱提前获释。这名商人因有关公司的纠纷被中国判处监禁，根据中国与澳大利亚的条约，被送回澳大利亚继续服刑已经19个月了。为其获释做出努力的律师汤姆·伦诺克斯(Tom Lennox)说，这位名叫吴植辉(Matthew Ng)的商人周...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国的教育如何培养出了自干五</a>
 </h2>
 <p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/china-gao-zhisheng-book/" target="nyt-mirror">中国维权律师出书，大胆预言中共倒台</a>
-</h2>
-<p>曾为失地农民和法轮功练习者辩护的律师高智晟多次入狱。他的新书在台湾出版，书中大量篇幅描写了他在狱中遭受的酷刑，并预言2017年中共倒台。                Kin Cheung/Associated Press                周二，人权律师高智晟的女儿耿格在香港展示父亲的书《2017年，起来中国》。                                    Gemunu Amarasinghe/Associated Press                    2010年，人权律师高智晟在北京。                    香港——曾数次入...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
