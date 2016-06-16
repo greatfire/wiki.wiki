@@ -231,7 +231,7 @@
 袭击发生后，英国首相卡梅伦办公室表示非常关切。考克斯代表自2015年起，代表在野党工党进入英国下议院。此前，她曾在发展援助 组织乐施会(Oxfam)以及盖茨基金会工作。现年41岁的她，是两个孩子的妈妈。</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8Dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">万达成为国际篮联顶级赞助商</a>
 </h2>
@@ -264,7 +264,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8DD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平出访东南欧 塞尔维亚期待投资</a>
 </h2>
