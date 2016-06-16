@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-taiwan-puzangalan-choir/" target="nyt-mirror">唱中华民国国歌的台湾儿童合唱团被中国封杀</a>
+</h2>
+<p>台湾希望儿童合唱团在蔡英文总统的就职仪式上演唱了中华民国国歌。事后，原定的赴广东演出计划被主办方取消了。大陆方面的理由是，该团身份“太敏感”。                Chiang Ying-Ying/Associated Press                5月20日，希望儿童合唱团和台湾新任总统蔡英文（左）、副总统陈建仁在台北的就职典礼上。                香港——对一个儿童合唱团来说，那可是一个大舞台：合唱团在台湾总统蔡英文上个月的就职仪式上演唱了国歌。但那次表演也有的代价。希望(Puzangalan)合唱团原定于今年7月份在中国南方的广东省表演，但据台湾官方的...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/alligator-child-florida-orlando-disney/" target="nyt-mirror">奥兰多迪士尼惨剧：2岁男童被鳄鱼拖走溺亡</a>
 </h2>
 <p>这名2岁男孩当时和家人在泻湖边趟水，一条鳄鱼拖走了他。父亲迅速下水和鳄鱼搏斗，但未能夺回孩子；搜救人员随后发现了尸体。据称事发的湖泊从未发生过鳄鱼袭击事件。                John Taggart/European Pressphoto Agency                奥兰多附近，迪士尼佛罗里达温泉度假大酒店的七海泻湖。两岁男孩莱恩·格雷夫斯周二晚上在这里被一条鳄鱼拖走。                佛罗里达州比尤纳维斯塔湖——县警长表示，潜水员在这里打捞到一名2岁男孩的尸体。男孩来自内布拉斯加州，本周三在一座迪士尼乐园被鳄鱼拖走。橙县警长杰里·德明斯(Jerry...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160615/act-citing-breach-cancels-exam-in-south-korea-and-hong-kong/" target="nyt-mirror">ACT考题泄露，香港韩国考试取消</a>
 </h2>
 <p>美国大学入学考试ACT的考题被泄露，韩国和香港的考试在最后一刻宣布取消，5500名考生受到影响。据称这是首次出现整个国家ACT考试遭到撤销的情况。韩国首尔——周六，在美国大学入学考试ACT的管理方称已证实考题泄露后，韩国和香港的ACT考试取消，数千名学生受影响。ACT发言人爱德华·R·科尔比(Edward R. Colby)表示，最后一刻取消考试导致韩国和香港56个考试中心、5500名学生受到影响。他在电子邮件中表示，学生的报名费将被退还。“ACT在6月10日周五收到可靠的泄题证据，不久后便决定撤销考试中心，”他说。“这是首次出现整个国家的ACT考试被撤销。”很多学生收到考试取消的消息时，离他...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”���态</a>
-</h2>
-<p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
