@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/to-secure-loans-chinese-women-supply-perilous-collateral-nude-photos/" target="nyt-mirror">拍裸照作抵押，中国网上高利贷的潜规则</a>
+</h2>
+<p>媒体报道，在中国P2P贷款平台借贷宝上，一些女性以手持身份证的裸照作为抵押进行贷款。如若逾期不还，或将面临裸照遭传播甚至被迫提供性服务的威胁。北京——据中国官方媒体报道，一些中国女性向个人对个人借贷平台（peer-to-peer leander，也作P2P借贷——编注）上的放贷人提供手持身份证的裸照作为贷款抵押。这个现象可能牵涉到数千人。据《北京青年报》报道，这种现象出现在一个名为借贷宝的热门P2P借贷平台上。此事在社交媒体上引发了担忧与同情，也有人因此呼吁女性要保护自己不受恶人的侵害。据称，倘若这些女性没法按照可能高达每周30%的利息还款，那么那些怀有恶意的放贷人便以裸照来敲诈她们，有时还会...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160616/tencent-nears-deal-to-buy-supercell-maker-of-clash-of-clans/" target="nyt-mirror">腾讯拟重金收购芬兰手游公司，巩固游戏帝国</a>
 </h2>
 <p>腾讯接近达成收购热门游戏《部落冲突》开发商股权的协议，后者估值将超过90亿美元。若交易达成，将是BAT完成的最大收购，也将进巩固腾讯在游戏市场中的主导地位。                Thomas White/Reuters                手游《部落冲突》的欢迎界面。                                                        腾讯公司的股价示意图。                    知情人士周三透露，中国网络巨头腾讯接近达成收购芬兰手游公司Supercell多数股权的协议，后者是热门游戏《部落冲突》(Clash of ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160615/chinese-food-sichuan-chengdu/" target="nyt-mirror">川菜的危机：传统的滋味哪儿去了</a>
 </h2>
 <p>川菜在中国和海外的扩张使其呈现出一幅欣欣向荣的景象，但烹饪工艺的改良带来了传承的危机。一些人在不满中寄希望于官方，希望中国人找回在饮食和烹饪文化上的根。                Adam Dean for The New York Times                                中国成都——街头餐馆林立，大名鼎鼎的川菜浓香四溢。火锅里的辣椒和油如同汹涌的火山。鸡、兔、蛙肉炖锅里放着红红绿绿的花椒，分外刺激。麻婆豆腐之类受欢迎的菜肴随处可见。但在四川省会成都，空气中除了刺激味觉的香味外，还有一丝恐慌。“川菜确实面临着一个危机，”71岁的厨师王开发说。他认为这个地区...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”心态</a>
-</h2>
-<p>奥巴马发表了迄今对特朗普最直白的批评，称他兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对简单地把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
