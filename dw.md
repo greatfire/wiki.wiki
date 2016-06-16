@@ -52,7 +52,7 @@
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8Kt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工党女政治家或因反对英国脱欧遭枪击</a>
 </h2>
@@ -87,7 +87,7 @@
 袭击发生后，英国首相卡梅伦办公室表示非常关切。考克斯代表自2015年起，代表在野党工党进入英国下议院。此前，她曾在发展援助 组织乐施会(Oxfam)以及盖茨基金会工作。现年41岁的她，是两个孩子的妈妈。</p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8Dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">万达成为国际篮联顶级赞助商</a>
 </h2>
