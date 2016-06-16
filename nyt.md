@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160616/world-anti-doping-agency-russia-cheating/" target="nyt-mirror">面对违禁药物举报，反兴奋剂机构无动于衷</a>
+</h2>
+<p>早在2012年，世界反兴奋剂机构就接到俄罗斯运动员的举报，称俄罗斯存在体制性服药行为。但利益冲突和政治算计让该机构选择了置若罔闻，不予调查。                Pool photo by Pawel Kopczynsk                铁饼运动员达娅·皮什查尔尼科娃（上）告知世界反兴奋剂机构，俄罗斯体育官员在开展一个兴奋剂计划。该机构却把她的邮件转发到了俄罗斯体育官员那里。                                    Johannes Eisele/AFP, via GettyImages                    2012年伦敦...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-matthew-ng-released/" target="nyt-mirror">澳大利亚提前释放被中国判刑的商人吴植辉</a>
 </h2>
 <p>吴植辉因为商业纠纷被中国法院判处逾12年监禁，后被送回澳大利亚服刑。律师称该案为捏造，目的是让一家中国国企夺走吴的生意。吴植辉坚持上诉近3年后提前获释。                                        2011年，吴植辉被中国法院以贿赂和欺诈的罪名判处逾12年的徒刑。                    澳大利亚悉尼——一名澳大利亚商人从监狱提前获释。这名商人因有关公司的纠纷被中国判处监禁，根据中国与澳大利亚的条约，被送回澳大利亚继续服刑已经19个月了。为其获释做出努力的律师汤姆·伦诺克斯(Tom Lennox)说，这位名叫吴植辉(Matthew Ng)的商人周...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马���斥特朗普言论，指其兜售“危险”心态</a>
-</h2>
-<p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险���心态</a>
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
 <p>
