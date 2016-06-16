@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J7nH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个娃两个妈 为什么不可以？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）故事的主角是一个小女孩和她的两个妈妈，联邦法院的裁决让这个不寻常的家庭在德国也被认可为合法家庭。</p>
+<p>
+2008年，这对女同性恋伴侣在南非登记结婚，一个是南非人，一个是德国人。在南非，同性恋人可以正式结婚，而按照德国法律只能登记为"生活伴侣"。这种关系不等同于婚姻，其权益受到诸多限制，例如双方不能共同领养子女。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%90%8C%E6%80%A7%E6%81%8B%E5%A9%9A%E5%A7%BB%E8%8E%B7%E5%90%8C%E7%AD%89%E6%9D%83%E5%88%A9%E6%98%AF%E5%85%AC%E5%B9%B3%E7%9A%84/a-16866972" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“同性恋婚姻获同等权利是公平的”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>联邦宪法法院判决，同性恋婚姻获得税务上的同等权利。德国政府将很快立法。Jens Thurau在评论中问道，为什么现在才实现？ (07.06.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%88%B0%E7%BE%8E%E5%9B%BD%E5%80%9F%E8%85%B9%E7%94%9F%E5%AD%90%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%BA%BA/a-17340072" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">到美国借腹生子的中国人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>多年来，中国一直是美国公民海外收养的一个重要源头。而如今，许多没有子女的中国人前往美国，希望通过代孕母亲实现自己为人父母的梦想。
+(05.01.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%89%AB%E9%99%A4%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB%E6%9C%80%E5%90%8E%E4%B8%80%E9%81%93%E9%9A%9C%E7%A2%8D/a-16822035" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国扫除同性婚姻最后一道障碍</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (17.05.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E5%B8%8C%E6%9C%9B%E5%8A%A0%E5%BC%BA%E4%BF%9D%E9%9A%9C%E5%90%8C%E6%80%A7%E6%81%8B%E8%80%85%E6%9D%83%E5%88%A9%E5%B9%B3%E7%AD%89/a-16777259" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长希望加强保障同性恋者权利平等</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (28.04.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%90%8C%E6%80%A7%E6%81%8B%E5%9C%A8%E5%BE%B7%E5%9B%BD%E8%83%BD%E7%BB%93%E5%A9%9A%E5%90%97/a-16105356" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">同性恋在德国能结婚吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>同性婚姻在德国还未完全合法化，而在西班牙则不然。如果一位西班牙女性打算和她的女友搬到德国居住，那问题也会随之而来。 (22.07.2012)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+这对伴侣婚后想要个孩子。其中的南非女性通过人工授精方式怀孕，2010年生下一个女儿。按照南非法律，这个女孩是两人共同的孩子，在出生证上，孩子的生母是"家长1"（parent1），她的德国伴侣是"家长2"（parent2）。</p>
+<p>
+在德国可没这么简单。当她们两年后搬到柏林，到市政府户籍登记处给孩子报户口时，发现遇到了问题。户籍官员说，孩子没有德国国籍，因为她的母亲是南非人。而德国法律不承认孩子与其德国"母亲"的亲属关系，除非后者办理领养手续，从法律上成为孩子的"养母"。</p>
+<p>
+这对伴侣就市政府的决定提出申诉，官司一直打到德国最高民事法庭--联邦法院。现在法院作出裁决，给了这家人一个说法。法官认为，虽然原告在南非缔结的婚姻在德国只能被承认为生活伴侣关系，但这并不意味着婚姻双方同子女的关系也得不到承认。认定亲子关系应适用亲属及出生关系方面的法律。因此小女孩应获得德国国籍，她可以有两个母亲。</p>
+<p>
+<strong>“结束对同性恋家庭的歧视”</strong></p>
+<p>
+本周三公布的这一裁决并不让人意外，却在德国具有标志意义。联邦法院的家庭法庭首次让德国法律条款服从于社会现实。2014年，在一桩涉及一对男同性恋伴侣在美国通过代孕母亲生子的案件中，联邦法院裁定应承认两人均为孩子的父亲；2015年在一件类似的案例中，联邦法院认定，一对并未正式"登记"的男性伴侣在南非领养的孩子，其亲属关系在德国也应得到承认。</p>
+<p>
+联邦法院的上述裁决，无疑是将孩子的健康成长作为判案的首要标准。在本周的判决中，法官也强调，在同性恋组成的家庭中，孩子同样可以像在父母双亲的家庭里一样得到照料和培养。换句话说，即使按照德国的具体法律，两个女性不可能结婚及共同抚养孩子，但如果她们（在外国）这样做了，至少并不违背德国法律的重要原则。</p>
+<p>
+德国联邦议院的绿党代表对联邦法院的裁决表示欢迎，并呼吁大联合政府以此为契机，"正视社会现实，结束对同性恋家庭的歧视"。绿党联邦议院党团主席格林-艾卡特（Katrin Göring-Eckardt）说，现在到了修改法律，开放同性婚姻及同性伴侣共同收养子女合法化的时候了。</p>
+<p>
+尽管修法不是马上就能实现，但对德国的同性恋者来说，联邦法院的新裁决无疑是个好消息。多一个开创先例的法院判决，他们实现拥有自己"家庭"的梦想就会容易一些，即便这意味着要"绕道"国外。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J7PR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国地方法院裁决不遣返本拉登一前保镖</a>
 </h2>
 <p>
@@ -950,69 +1030,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6co?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔结束访华   德中达成网络安全协议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德中今天（6月14日）达成网络安全协议。德国方面指出，这可以被视为默克尔此次三天之行的一大成果。根据该协议，德中双方承诺，"不为各自的企业或商业领域从事经济间谍活动，也不有意提供支持"。为此将建立一个监控机制，通过该机制，澄清、追究经济间谍行为。</p>
-<p>
-<b>北京向前跨出一步</b></p>
-<p>
-中国方面曾在数月时间里未在网络安全谈判中有所作为。此次达成协议，德方将其视为"一个重要的政治信号"。形成文字的德中协议超过了中国迄今分别于美国和英国达成的协议。德方称，现在"完成了开始阶段"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19330038/19329916" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19329916_404,00.jpg" alt="Angela Merkel Gelände des Kaiserpalastes China " title="默克尔访问沈阳故宫"></a>
-<p>默克尔访问沈阳故宫</p>
-</div> 
-<p>
-在访问中，默克尔总理一再指出，网络安全和保护不受黑客攻击对中国所希望的两国在联网生产链"工业4.0"上合作具有重要意义。</p>
-<p>
-多年来，包括德国在内，众多西方重要工业化国家怀疑并指责来自中国的黑客大规模从事对西方的经济间谍行为。北京始终予以否认。</p>
-<p>
-本周二是默克尔总理访华之行的最后一天。她强调了深化两国关系的重要性。她称，"总的来说，此次访华之行一方面加强了德中合作，另一方面没有回避利益分歧"。她在沈阳访问宝马和中国华晨合资工厂时表达了这一看法。</p>
-<p>
-在离开沈阳前，默克尔还强调了德国在华大、中企业的用处。她指出，它们也保障了德国自己的就业岗位。她表示，"竞争会更加激烈，因为，中国也在前进，也想生产自己的产品"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19330038/19324363" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19324363_404,00.jpg" alt="China Merkel in Peking erhält Ehrendoktorwürde" title="默克尔被授予中科院大学荣誉博士学位（2016.6.12）"></a>
-<p>默克尔被授予中科院大学荣誉博士学位（2016.6.12）</p>
-</div> 
-<p>
-<b>富有成果</b></p>
-<p>
-本周一，默克尔和中国总理李克强出席了德中第四轮政府磋商，就进一步扩展双边关系达成一致。当天，中共中央总书记、国家主席习近平会见了默克尔，就双边关系及共同关心的国际和地区问题交换了意见。</p>
-<p>
-两人在会谈中均认为，第四轮中德政府磋商十分成功，赞同增进互信，加紧落实德国"工业4.0"和"中国制造2025"的对接合作。习近平称，两国应加强外交和安全领域战略沟通，创新和丰富在国际事务中的合作模式，希望德国及欧盟客观看待竞争、合作关系，妥善解决贸易纠纷。</p>
-<p>
-有关承认中国完全市场经济地位问题，习近平要求德方及欧盟履行《中国加入世贸组织议定书》第15条义务。根据该条规定，为2001年正式"入世"的中国在15年后将自动获得完全市场经济体身份。默克尔在会晤中仅表示，德方重视履行相关义务，欢迎中国在国际事务中发挥重要作用。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19330038/15983402" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15983402_404,00.jpg" alt="Computervirus Flame" title="网络间谍战成为21世纪人类面临的新型战争"></a>
-<p>网络间谍战成为21世纪人类面临的新型战争</p>
-</div>
-<p>一旦被称为市场经济，作为全球第二大经济体的中国将不会因为以低于成本的价格倾销产品受到指控，并将免付昂贵的惩罚性关税。</p>
-<p>
-当天，默克尔还在德国驻华大使馆内会晤了中国公民的代表，其中有维权律师、一名艺术家、一名女作家和一名政治学家。</p>
-<p>
-此轮德中政府磋商会议中还涉及了一些敏感问题，其中包括法治、德国在华投资人的待遇、以及欧盟和北京之间围绕中国获得市场经济地位的争议。</p>
-
-
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
