@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-cultural-revolution-guobin-yang/" target="nyt-mirror">访谈：狂热文革如何播下异见的种子</a>
+</h2>
+<p>社会学家杨国斌认为，政治异见的潜流贯穿文革历史。从红卫兵派系斗争，到禁书的传播，到知青文艺，都是某种观点的交锋与表达。幻灭之后，变革发生。                Jean Vincent/Agence France-Presse — Getty Images                1966年末，红卫兵在北京城游行时，手中挥动着毛泽东的“红宝书”。                                    Annenberg School for Communication, University of Pennsylvania                    ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/hong-kong-housing-mortgages-2047/" target="nyt-mirror">“一国两制”到期后，香港人的房贷怎么办？</a>
 </h2>
 <p>香港的未来再一次面临不确定性。根据联合声明，中国政府承诺的高度自治将在2047年到期。面对之后的制度变动，银行在发放按揭的问题上选择了保守避险。                Dale De La Rey/Agence France-Presse — Getty Images                香港一处居住区的活动场所。随着房价高企，这座城市的许多人即便通过长期按揭购房也十分困难。                香港——在海怡半岛那些高耸入云的大楼里，买一套狭小但十分抢手的公寓，需要大约100万美元。这座俯瞰南海的中产阶级住宅楼盘位于全世界最昂贵的房地产市场内。在香港，正是鸭脷洲的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险���心态</a>
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/donald-trump-hillary-clinton-speeches/" target="nyt-mirror">枪案之后，特朗普再次发飙攻击穆斯林</a>
-</h2>
-<p>特朗普发表奥兰多枪击案过后的首次讲话，称应该针对穆斯林采取一系列打压措施，禁止穆斯林移民。共和党人希望特朗普言行有所收敛，他们的希望落空了。                    Eric Thayer for The New York Times                    希拉里·克林顿周一在克利夫兰发表讲话。                                        Damon Winter/The New York Times                    唐纳德·J·特朗普本周一在新罕布什尔州曼彻斯特圣安塞姆学院发表演讲之前。          ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

@@ -57,7 +57,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8Cc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国驱逐20名俄罗斯闹事球迷</a>
 </h2>
@@ -98,7 +98,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8C7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣彼得堡经济论坛 欧盟政要重又现身</a>
 </h2>
@@ -166,7 +166,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J7nH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个娃两个妈 为什么不可以？</a>
 </h2>
@@ -246,7 +246,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J7PR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国地方法院裁决不遣返本拉登一前保镖</a>
 </h2>
