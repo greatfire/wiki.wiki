@@ -94,6 +94,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160614/c14chinadisney1/" target="nyt-mirror">���士尼的魔法在中国失灵（上）：挫败与妥协</a>
+</h2>
+<p>迪士尼进入中国的道路漫长而艰辛：强硬的态度一度令中国领导人不满；一部关于达赖的电影几乎让他们前功尽弃。为尽快打入这个庞大的市场，迪士尼交出了魔法王国的钥匙。                Lam Yik Fei for The New York Times                                                    Lam Yik Fei for The New York Times                    试运营期间，白雪公主跟游人打招呼。                                        Lam Yik F...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160616/tencent-nears-deal-to-buy-supercell-maker-of-clash-of-clans/" target="nyt-mirror">腾讯拟重金收购芬兰手游公司，巩固游戏帝国</a>
 </h2>
 <p>腾讯接近达成收购热门游戏《部落冲突》开发商股权的协议，后者估值将超过90亿美元。若交易达成，将是BAT完成的最大收购，也将进巩固腾讯在游戏市场中的主导地位。                Thomas White/Reuters                手游《部落冲突》的欢迎界面。                                                        腾讯公司的股价示意图。                    知情人士周三透露，中国网络巨头腾讯接近达成收购芬兰手游公司Supercell多数股权的协议，后者是热门游戏《部落冲突》(Clash of ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”���态</a>
-</h2>
-<p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马���斥特朗普言论，指其兜售“危险”心态</a>
 </h2>
 <p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
 <p>
