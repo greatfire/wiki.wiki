@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/alligator-child-florida-orlando-disney/" target="nyt-mirror">奥兰多迪士尼惨剧：2岁男童被鳄鱼拖走溺亡</a>
+</h2>
+<p>这名2岁男孩当时和家人在泻湖边趟水，一条鳄鱼拖走了他。父亲迅速下水和鳄鱼搏斗，但未能夺回孩子；搜救人员随后发现了尸体。据称事发的湖泊从未发生过鳄鱼袭击事件。                John Taggart/European Pressphoto Agency                奥兰多附近，迪士尼佛罗里达温泉度假大酒店的七海泻湖。两岁男孩莱恩·格雷夫斯周二晚上在这里被一条鳄鱼拖走。                佛罗里达州比尤纳维斯塔湖——县警长表示，潜水员在这里打捞到一名2岁男孩的尸体。男孩来自内布拉斯加州，本周三在一座迪士尼乐园被鳄鱼拖走。橙县警长杰里·德明斯(Jerry...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160616/15well-coffee-may-protect-against-cancer-who-concludes/" target="nyt-mirror">世卫组织为咖啡“翻案”：不仅不致癌，还防癌</a>
 </h2>
 <p>世卫组织推翻此前认为咖啡“可能致癌”的说法，称经常喝咖啡或有助于预防某些癌症，如肝癌和子宫癌。但科学家也指出，喝“很热”的饮料则可能导致食道癌。                Jim Wilson/The New York Times                一杯拿铁咖啡。                6月15日（周三），世界卫生组织(World Health Organization)一个颇有影响力的专家小组得出结论，经常喝咖啡有助于预防某些癌症。数十年来，很多研究发现这种饮料具有很多健康益处。这一结论标志着这个研究小组罕见的逆转，1991年它曾认为咖啡“可能致癌”，认为它与膀胱癌有...</p>
@@ -67,6 +73,12 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160615/act-citing-breach-cancels-exam-in-south-korea-and-hong-kong/" target="nyt-mirror">ACT考题泄露，香港韩国考试取消</a>
 </h2>
 <p>美国大学入学考试ACT的考题被泄露，韩国和香港的考试在最后一刻宣布取消，5500名考生受到影响。据称这是首次出现整个国家ACT考试遭到撤销的情况。韩国首尔——周六，在美国大学入学考试ACT的管理方称已证实考题泄露后，韩国和香港的ACT考试取消，数千名学生受影响。ACT发言人爱德华·R·科尔比(Edward R. Colby)表示，最后一刻取消考试导致韩国和香港56个考试中心、5500名学生受到影响。他在电子邮件中表示，学生的报名费将被退还。“ACT在6月10日周五收到可靠的泄题证据，不久后便决定撤销考试中心，”他说。“这是首次出现整个国家的ACT考试被撤销。”很多学生收到考试取消的消息时，离他...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马怒斥特朗普言论，指其兜售“危险”���态</a>
+</h2>
+<p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160615/charlie-sheen-condoms/" target="nyt-mirror">与HIV作斗争的查理·辛有个新工作：推销安全套</a>
 </h2>
 <p>自从公开承认感染艾滋病毒之后，查理·辛开始身兼活动家和抗艾滋产品代言人的双重角色。他最近的一次宣传活动，是推介一款由一家情趣用品公司生产的安全套。                Peter Kramer/NBC                去年11月，查理·辛在《今日秀》节目上证实自己染上HIV。                周一晚上，查理·辛(Charlie Sheen)在曼哈顿的一场活动中登台。他站在一个套着避孕套的阴茎冰雕附近，帮助介绍一款由瑞典奢侈情趣用品品牌推出的名为HEX的避孕套。房间中央的一台电视播放了他的一段视频，他在视频中坦率讲述自己被诊断染上HIV。之后不久，他从房间角...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160615/china-alibaba-revenue-guidance/" target="nyt-mirror">增长压力下，阿里巴巴给投资人打气</a>
-</h2>
-<p>阿里巴巴第一次向投资人发布公司未来一年的财务指导，预言营收增幅将加速。阿里面临业绩不稳和来自监管部门的压力。关于假货，马云在承诺打假之余也说假货质量在提高。                China Network/Reuters                本周，阿里巴巴董事局主席马云发表演讲。他为阿里巴巴打击假货交易的努力进行了辩护。                                    The New York Times                    阿里巴巴在2016年6月14日之前的股价。                    香港——将近两年前，中国公司...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国的教育如何培养出了自干五</a>
-</h2>
-<p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
