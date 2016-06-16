@@ -32,7 +32,7 @@
 </h2>
 <p>世卫组织推翻此前认为咖啡“可能致癌”的说法，称经常喝咖啡或有助于预防某些癌症，如肝癌和子宫癌。但科学家也指出，喝“很热”的饮料则可能导致食道癌。                Jim Wilson/The New York Times                一杯拿铁咖啡。                6月15日（周三），世界卫生组织(World Health Organization)一个颇有影响力的专家小组得出结论，经常喝咖啡有助于预防某些癌症。数十年来，很多研究发现这种饮料具有很多健康益处。这一结论标志着这个研究小组罕见的逆转，1991年它曾认为咖啡“可能致癌”，认为它与膀胱癌有...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-matthew-ng-released/" target="nyt-mirror">澳大利亚提前释放被中国判刑的商人吴植辉</a>
 </h2>
