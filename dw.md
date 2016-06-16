@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8Kt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工党女政治家或因反对英国脱欧遭枪击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这位41岁的英国女议员妈妈周四（6月16日）在利兹附近的街道上遭遇枪击和匕首袭击，她当时受邀参加市民咨询活动。</p>
+<p>
+据英国媒体BBC报道，考克斯（Jo Cox）被直升机送往医院，面临生命危险。此外，还有一人受轻伤。警方逮捕了一名52岁的嫌犯。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">PICTURE: Man arrested after Jo Cox shooting via BBC <a href="https://t.co/g4nj2avuu9">https://t.co/g4nj2avuu9</a> <a href="https://t.co/guH5OmzuFl">pic.twitter.com/guH5OmzuFl</a></p>— Guido Fawkes (@GuidoFawkes) <a href="https://twitter.com/GuidoFawkes/status/743446994207682561">2016年6月16日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>袭击者高喊"</b><b>Britain first</b><b>"</b></p>
+<p>
+据英国《每日电讯报》报道，一名男子先高喊"Britain first"（英国优先），然后开始袭击。"Britain first"是"脱欧"阵营的口号，同时是英国一个极右翼小党派的名称。该党派力主英国脱离欧盟。据《卫报》报道，这名男子朝着考克斯跑去，然后开了两枪。</p>
+<p>
+在一周后，英国将举行决定是否继续留在欧盟的公投。考克斯在上周发出呼吁，希望英国留在欧盟。在这起袭击事件后，"留欧"和"脱欧"阵营都暂停了宣传活动。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Very concerned about reports Jo Cox has been injured. Our thoughts and prayers are with Jo and her family.</p>— David Cameron (@David_Cameron) <a href="https://twitter.com/David_Cameron/status/743435784968110082">2016年6月16日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+袭击发生后，英国首相卡梅伦办公室表示非常关切。考克斯代表自2015年起，代表在野党工党进入英国下议院。此前，她曾在发展援助 组织乐施会(Oxfam)以及盖茨基金会工作。现年41岁的她，是两个孩子的妈妈。</p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8Dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">万达成为国际篮联顶级赞助商</a>
 </h2>
 <p>
@@ -1028,35 +1063,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i>发送一封空白电子邮件</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6lM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本防卫省：中国军舰进入日本领海</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据共同社报道，日本防卫省15日发布消息称，日本海上自卫队一架P-3C巡逻机发现中国海军的一艘情报收集船于当天淩晨3点半左右进入鹿儿岛县口永良部岛以西的日本领海。</p>
-<p>
-据防卫省称，这可能是继2004年中国核潜艇在冲绳县先岛诸岛附近进入日本领海后中国军舰再次进入日本领海。这艘情报收集船于清晨5点左右从屋久岛以南驶离日本领海。</p>
-<p>
-领海是国家领土的组成部分。大部分国家领海宽度为12海里。据法新社报道，日本方面没有说明中国情报船进入日本领海的深度。这一事件涉及的水域是划分东海和太平洋的日本群岛的一部分，不属于中日存在领土争议的海域。</p>
-<p>
-共同社援引防卫省称，中国海军的情报收集船对在日本领海内航行的两艘印度舰船进行了尾随。这两艘舰船正在冲绳附近海域参加日本海上自卫队与美国、印度两国海军的联合训练"马拉巴尔"。</p>
-<p>
-<b>反应有别</b></p>
-<p>
-官房副长官世耕弘成在记者会上透露，日本外务省已向中国驻日大使馆表达了对中国军队整体活动的关切。</p>
-<p>
-上周四（6月9日）凌晨，一艘中国海军护卫舰一度出现在尖阁诸岛久场岛海域，即中国称钓鱼岛黄尾屿东北面海域。日方称这是中国海军军舰首次出现在尖阁诸岛附近"毗连区"海域。日本外务省事务次官斋木昭隆当天立即传召中国驻日大使程永华，对此事表示严重关切并提出抗议，要求中国不要令紧张局势进一步升级。</p>
-<p>
-与一周前日方的上述反应相比，对这次中国军舰进入日本领海，外务省仅表达了关切，显得低调许多。官房副长官世耕就此解释称："与在独自主张（尖阁诸岛）为自己领土的情况下驶入毗连区相比，在应对上有差异也是应该的。""毗连区"指的是领海外的12海里海域。根据国际法，毗连区并不属于国家领水的一部分，但沿海国在此区域内对海关、财政、移民等特定范围享有管治权。</p>
-<p>
-中国凤凰卫视15日援引日本防卫省官员称，从日本对国际法的立场来看，他国军舰无论是进入日本的领海还是毗邻区水域，都并不违反国际法。只要是无害航行，也并不需要对方国家的许可。</p>
-<p>
-日本防卫相中谷元当天在防卫省向媒体表示："今后也将充分关注中国舰艇的动向。做好警戒监视工作。"</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
