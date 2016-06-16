@@ -45,7 +45,7 @@
 </h2>
 <p>在英国即将举行公投决定是否脱离欧盟前夕，一份新发布的调查报告指出，欧洲的欧盟怀疑论者数量上升。</p>
 <p>
-	<small> ============== 8天前</small>
+	<small> ============== 9天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_clinton_new_jersey" target="bbc-mirror">美国大选2016：希拉里胜出新泽西州初选</a>
 </h2>

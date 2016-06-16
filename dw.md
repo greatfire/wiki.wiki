@@ -17,6 +17,80 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8MP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重磅：铜锣湾书店店长透露被关押细节</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据香港《苹果日报》、《明报》等媒体报道，林荣基在记者会上表示，他公开在内地被扣留的情况是因为这并非仅是书店的事，而是涉及到香港社会的自由。他对在场记者说："在座好多香港人、香港记者，大家差不多是坐在同一条船。我个人或者书店被干预，将来都回会生在大家身上。这个一定。"</p>
+<p>
+林荣基透露，他于去年经深圳海关前往东莞探访女友，在深圳海关被拘留，之后被带到派出所。他询问是因何事，但一整天没有得到回答。在派出所度过一晚后，他第二天一早被人蒙上眼罩带上火车。１３、１４小时后，他发现自己被带到了宁波。在宁波，他被要求在不能聘请律师、不能通知家人的文件上签字。在１１月至３月期间，他被关在一个小房间里，被六组人２４小时监守。两天前，他获准回港探望家人，但被要求提交书店的寄书记录并制成硬件交出。</p>
+<p>
+<b>李波曾透露是从香港被带返大陆</b></p>
+<p>
+林荣基还表示，他曾与铜锣湾书店股东李波见面，对方承认是在香港被人带返大陆的。此外，林荣基说，自己曾被安排拍摄录像，拍片时有导演，有台词，说得不对就得重拍。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19336709/19336662" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19336662_404,00.jpg" alt="Hongkong Buchhändler Lam Wing-kee"></a>
+
+</div> 
+<p>
+<b>事关香港社会对自由的诉求</b></p>
+<p>
+他原本计划本周四回内地交出记录客户名录的硬件，但在考虑两日后，最终决定不再去内地，而是站出来见媒体。他说，现在他的女友在内地被监视居住，他"好对不住我女朋友"，但是，该事件关系到香港社会的自由诉求，"中央政府逼到香港人无路可退。"他还说，"如果我做为五个人里面，负担最少的都不出声，香港就无得救。"</p>
+<p>
+林荣基透露，由于李波已复制了客户资料，因此中央已经取得５００至６００名书店客户的资料，其中大部分为内地人。</p>
+<p>
+<b>港府声明将调查跟进</b></p>
+<p>
+林荣基召开记者会的消息在周四下午五时许由民主党发布，几十名记者参加了记者会。此前，铜锣湾书店五名曾先后失踪书商都被安排在官媒及其他媒体上亮相，都称自己是在自愿的情况下回大陆的。</p>
+<p>
+香港政府在记者会后发表声明，称警方正主动联络林荣基本人了解情况，并会作出适当跟进。港府还回应说，"香港以外的执法机关，包括内地和海外的执法机关，在香港无权执法。所有香港境外的执法人员如果在香港执法，是违反香港法律，及不能接受的。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J8Kt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工党女政治家或因反对英国脱欧遇袭身亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这位41岁的英国女议员妈妈周四（6月16日）在利兹附近的街道上遭遇枪击和匕首袭击，被送往医院后伤重不治身亡。她在遇袭当天曾受邀参加市民咨询活动。据英国媒体BBC报道，还有一人受轻伤。警方逮捕了一名52岁的嫌犯。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">PICTURE: Man arrested after Jo Cox shooting via BBC <a href="https://t.co/g4nj2avuu9">https://t.co/g4nj2avuu9</a> <a href="https://t.co/guH5OmzuFl">pic.twitter.com/guH5OmzuFl</a></p>— Guido Fawkes (@GuidoFawkes) <a href="https://twitter.com/GuidoFawkes/status/743446994207682561">2016年6月16日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+<b>袭击者高喊"</b><b>Britain first</b><b>"</b></p>
+<p>
+据英国《每日电讯报》报道，一名男子先高喊"Britain first"（英国优先），然后开始袭击。"Britain first"是"脱欧"阵营的口号，同时是英国一个极右翼小党派的名称。该党派力主英国脱离欧盟。据《卫报》报道，这名男子朝着考克斯跑去，然后开了两枪。</p>
+<p>
+一周后，英国将举行决定是否继续留在欧盟的公投。考克斯在上周发出呼吁，希望英国留在欧盟。在这起袭击事件后，"留欧"和"脱欧"阵营都暂停了宣传活动。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">The death of Jo Cox is a tragedy. She was a committed and caring MP. My thoughts are with her husband Brendan and her two young children.</p>— David Cameron (@David_Cameron) <a href="https://twitter.com/David_Cameron/status/743480517023137792">2016年6月16日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+考克斯遇袭身亡的消息传出后，英国首相卡梅伦在推特上说：这是一个悲剧。</p>
+<p>
+考克斯代表自2015年起，代表在野党工党进入英国下议院。此前，她曾在发展援助组织乐施会(Oxfam)以及盖茨基金会工作。现年41岁的她，是两个孩子的妈妈。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8L8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：“北京让俄罗斯人碰了钉子”</a>
 </h2>
 <p>
@@ -203,7 +277,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8C7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣彼得堡经济论坛 欧盟政要重又现身</a>
 </h2>
@@ -797,249 +871,6 @@ rechts
 德国奥委会打算不断向参赛运动员提供与塞卡病毒有关的最新信息。而且，该组织还警告运动员应该采取针对蚊虫叮咬传染的预防性措施。德国奥运选手代表团将携带"Anti-Brumm"牌防蚊水前往巴西。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6o8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东京奥运诸多不顺 又有市长下台</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）舛添要一因被指公款私用而受到东京都议会的激烈质询。日本媒体报道称，舛添要一将于本月21日正式辞职。</p>
-<p>
-舛添原本计划出席8月里约热内卢奥运会的开幕式，并将在闭幕式上接过奥运会会旗。</p>
-<p>
-2020东京奥运会的筹备工作不断被
-<a href="http://dw.com/zh/%E4%B8%9C%E4%BA%AC%E5%A5%A5%E8%BF%90%E7%AD%B9%E5%8A%9E%E5%B7%A5%E4%BD%9C%E9%97%AE%E9%A2%98%E4%B8%9B%E7%94%9F/a-18999949">丑闻</a>阴云笼罩：主体育场的计划变更、会徽涉嫌抄袭、被指为取得主办权而行贿。</p>
-<p>
-前厚生劳动大臣前舛添于2014年2月在日本执政党的支持下轻松赢得东京都知事选举，他承诺2020年的奥运会将会成功举行。</p>
-<p>
-他主张节约奥运会举办成本，成功游说政府在已有地场地内举行部分比赛，从而不用在东京兴建价格不菲的新场馆。</p>
-<p>
-舛添会说英语和法语，被许多人视作奥运准备工作的一大优势。日本共同通信社称，奥委会执委会成员荒木田裕子指出："他对奥运会有强烈的感情，热情高涨地说要成功举办奥运会。他的外语能力有利于社交。（他的辞职）令人感到非常遗憾。"</p>
-<p>
-今年早些时候，舛添被曝光在欧洲和美国出差时用公款入住高级酒店，并定期使用公家的车前往周末别墅。</p>
-<p>
-另据中国媒体报道，舛添还用政治资金购买艺术品、小说，甚至《蜡笔小新》等漫画书。"律师说，作为政治家，舛添需要提高美术素养以用于政治活动，小说则被他用于研究日本风俗。购买艺术品'虽然不能说与政治活动无关，但是数量太多、总金额过高'。至于《蜡笔小新》，舛添当时出差，与家人同行，因而'即使说是为家人购买也无法辩驳'。虽然不能说这笔支出合适，但是不违法。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19330740/18685248" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18685248_401,00.jpg" alt="Belgien Theatre de Liege Plagiatsverdacht Olympisches Logo Tokyo 2020" title="最初设计的会徽涉嫌抄袭比利时列日剧场标志（右）"></a>
-<p>最初设计的会徽涉嫌抄袭比利时列日剧场标志（右）</p>
-</div> <p>
-前任东京都知事猪濑直树在任期间，东京获得2020年夏季奥运会的主办权。猪濑直树也因卷入挪用政治资金丑闻而于2013年年底辞职。</p>
-<p>
-主体育场首份设计方案的总工程费大大超出预算，导致新建场馆延期。最初设计的会徽也因涉嫌抄袭比利时列日剧场标志而被停用。</p>
-<p>
-东京申奥委员会高层承认曾向新加坡的Ian Tan Tong Han所拥有的公司Black Tidings支付200万美元。Ian Tan Tong Han与国际田径联合会（IAAF）前主席迪亚克（Lamine Diack）的儿子帕帕‧迪亚克关系密切。迪亚克已被法国司法部门起诉，罪名是间接腐败和私下金钱交易。</p>
-<p>
-日本奥委会主席竹田恒和是2020年东京申奥委员会的负责人。他坚称，所付钱款是合法的顾问费，不知道这家公司和迪亚克的关系。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6nj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">米老鼠的中国亿万淘金梦</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)位于上海浦东的迪斯尼乐园，其建设工程花费了49亿欧元。乐园里有着华特迪斯尼公司在全球范围内推广的各类娱乐形象。比如以电影《加勒比海盗》为主题的水上娱乐区、《冰雪奇缘》舞台剧、《星球大战》主题景点区等。当然，作为迪斯尼过去数十年的摇钱树，米老鼠和唐老鸭也不会缺席。</p>
-<p>
-上海迪斯尼乐园是在2011年破土动工的。迪斯尼总裁艾格(Bob Iger)将其称为"公司历史上的重要里程碑"。不过，几年后的今天，中国经济正面临拐点，增长率降到了25年来的最低值，北京当局正力推经济转型，从而使中国摆脱对出口的依赖，增加内需的比重。因此，迪斯尼也寄希望于政府采取措施提振国内消费，能够直接为上海迪斯尼乐园提供资金支持。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19330715/19279637" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19279637_404,00.jpg" alt="China Disneyland Shanghai" title="上海迪士尼乐园本周四就将正式开业"></a>
-<p>上海迪士尼乐园本周四就将正式开业</p>
-</div> <p>
-希望得到政府财政补贴的游乐场，可不止迪士尼一家。上海当地出版的英文报刊《每日经济新闻》(National Business Daily)指出，近几年，全国已有300多家游乐园开张营业，仅在去年就有21家；此外，还有20家正在筹备过程中，其中包括分别由迪士尼竞争对手环球影业计划在北京开设的环球影城主题公园，以及梦工厂计划开设的上海梦中心。</p>
-<p>
-上海对迪士尼乐园寄予厚望。这座城市特意为乐园调整了基础设施规划，让地铁线路接驳园区。十多年前，迪士尼乐园落户香港时，特区政府同样也信心满满；不过，这座乐园随后就陷入了多年的亏损，后来虽一度扭亏为盈，但随着去年大陆游客的减少，香港迪士尼乐园再度出现赤字。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%BD%E6%9E%97%E8%A7%86%E7%82%B9%E5%85%B3%E4%BA%8E%E5%A8%B1%E4%B9%90%E6%B6%88%E9%81%A3%E7%9A%84%E6%88%98%E6%96%97/a-19303440" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">泽林视点：关于娱乐消遣的战斗</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>迪士尼在中国还没开业，就收到了万达集团下的战书。谁能主宰这个行业，这个问题引人入胜。德国之声专栏作者泽林认为，迪士尼拥有品牌优势，而万达占据地利人和。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%8A%E6%B5%B7%E4%B8%BA%E4%BF%9D%E8%BF%AA%E5%A3%AB%E5%B0%BC%E8%93%9D%E6%8B%BF%E6%B1%A1%E6%9F%93%E4%BC%81%E4%B8%9A%E5%BC%80%E5%88%80/a-18703732" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">上海为保“迪士尼蓝”拿污染企业开刀</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上海为了保障实现“迪士尼蓝”，决定强制关停迪士尼园区附近的150多家企业。迪士尼公园作为后世博时代的上海发展引擎，承载着推动经济，同时改善生态环境的重任。 (09.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-目前，上海的迪士尼项目依然让投资者的满怀希望。乐园还没有正式运营，园区边上的购物区就已经迎来了一百多万顾客。根据测算，迪士尼乐园周边3小时车程范围内，居住有3.3亿人口。尽管高峰票499元、低谷票370元的价格对人均收入不到2000元的中国人来说有些高昂，但考虑到密集的人口，经营者依旧期望能够吸引大量的游客。</p>
-<p>
-上海财经大学旅游管理系主任何建民教授说，对于收入一般的民众而言，迪士尼乐园未免太贵，"但是上海园区依然具备成为全球盈利最丰厚的迪士尼乐园的潜力。" 何建民指出，迪士尼乐园应该专注于中高收入群体的腰包。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="上海迪士尼到底贵不贵？" data-id="19279479" data-date="20160524" data-datetime="201605241346">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279637_303,00.jpg" alt="China Disneyland Shanghai" title="最贵迪士尼？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>最贵迪士尼？</h2>
-<p>上海迪士尼的普通门票价格370元，高峰期价格为499元，与其它地方迪士尼相比，似乎并不算太贵。仔细观察游客们在网上的抱怨，焦点似乎也并不在门票上，而是“天价餐饮”，比如传说中6元一个的小笼包，80元一份的牛肉汉堡套餐。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18590458_303,00.jpg" alt="Bildergalerie 60 Jahre Disneyland" title="最老的迪士尼乐园">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>最老的迪士尼乐园</h2>
-<p>世界上第一个迪士尼乐园位于美国加州，1955年7月17日正式营业。图中展示的正是开幕当天的盛况。迪士尼卡通形象的高知名度，再加上精明的营销手段，使得迪士尼乐园自此成为许多孩子们心中的“圣地”，六十年后依然如此。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18590451_303,00.jpg" alt="Bildergalerie 60 Jahre Disneyland" title="生意兴隆">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>生意兴隆</h2>
-<p>每年前来加州迪士尼乐园的游客人次超过2000万，为迪士尼带来了丰厚的收入。但是，这里也曾经因为门票价格而引发不满。2012年，这里的门票价格曾大幅提升，许多游客对此颇有怨言。目前到这里游玩一天的门票费用在100美元左右。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279594_303,00.jpg" alt="USA Walt Disney World Resort in Florida" title="最大的迪士尼乐园">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>最大的迪士尼乐园</h2>
-<p>位于美国佛罗里达州奥兰多的迪士尼乐园1971年正式营运，占地高达170平方公里， 是迄今为止面积最大的一个迪士尼乐园。“一日游”的门票价格为100美元左右。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19280014_303,00.jpg" alt="Disneyland Tokio Frauen im Kimono" title="走出美利坚">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>走出美利坚</h2>
-<p>世界上第三家迪士尼乐园在1983年落户日本东京，同时也是第一家美国本土之外的迪士尼乐园。东京迪士尼的规模也相当大，其独特之处还在于拥有全球唯一一个迪士尼海洋主题公园。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279615_303,00.jpg" alt="Japan Disneyland Tokio" title="日本什么都贵？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>日本什么都贵？</h2>
-<p>或许日本确实物价高昂，但如果仅看门票价格的话，东京迪士尼却算得上非常“平易近人”。目前成人天票价格为7400日元，仅相当于65美元左右。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19178068_303,00.jpg" alt="Zehn spektakuläre Freizeitparks in Europa NEU" title="米老鼠“入侵”法国">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>米老鼠“入侵”法国</h2>
-<p>1992年开业的巴黎迪士尼乐园是欧洲第一家和唯一一家。但是，充满美式风格的迪士尼在欧洲却似乎有些“水土不服”。在筹备阶段就遭到许多法国知识分子的排斥，认为这是“文化帝国主义”的象征。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18096173_303,00.jpg" alt="Bildergalerie Eis Skulpturen Festival in Antwerpen" title="财务冰期">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>财务冰期</h2>
-<p>巴黎迪士尼近些年来经营不善，深陷债务危机，甚至不得不依靠总公司“接济度日”。但是，他们的门票价格倒也没有非常离谱，成人天票最低才60欧元左右，包含项目最多的豪华一日游价格也才100欧元。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19279628_303,00.jpg" alt="China Disneyland Hongkong" title="中国市场">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>上海迪士尼到底贵不贵？</h4>
-<h2>中国市场</h2>
-<p>在上海拥有迪士尼之前，2005年开业的香港迪士尼乐园曾是中国游客最喜爱的观光地点之一。据统计，来到这里的游客中，中国大陆几乎占了一半，甚至超过香港本地。香港迪士尼的标准门票价格是539港币，约合450元人民币。上海迪士尼的开业是否会对香港迪士尼产生冲击，值得观察。 </p>
-<p class="author">
-作者: 石涛
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
