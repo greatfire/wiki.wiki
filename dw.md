@@ -17,6 +17,115 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8Cc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国驱逐20名俄罗斯闹事球迷</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲足球杯期间马赛场地发生球迷骚乱之后，20名俄罗斯球迷被驱逐出境。据法国当局公布的消息，被驱逐者年龄在25岁至40岁之间。迄今还没有俄罗斯人因上周六在法国南部发生的骚乱受到起诉。周六球迷在马赛发生的暴力冲突，导致数十人受伤。其中一名英国人伤势严重，连续多日处于危险之中。本周初，法国警方在马赛附近地区对43名俄罗斯人给予临时拘捕。</p>
+<p>
+<b>里尔球迷骚乱 36人被拘留</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19336102/19332935" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19332935_404,00.jpg" alt="Frankreich Lille Polizei Krawalle Fußballfans" title="警方出动制止里尔球迷骚乱"></a>
+<p>警方出动制止里尔球迷骚乱</p>
+</div>
+<p>被拘捕者中还包括上周六在马赛也参与了严重街头骚乱的6名俄罗斯人。周三晚上至周四上午，有16名受伤者住院治疗。</p>
+<p>
+在朗斯比赛期间，警方将派遣2400名警员现场维护治安。估计将有大约5万英国人前往这里观看英国队与威尔士队的比赛，数百名俄罗斯人很可能将从40公里外的里尔前来朗斯观赛。出于安全考虑，周四朗斯所有学校一律停课。</p>
+<p>
+<b>欧洲足联的反应</b></p>
+<p>
+对于里尔再次发生的球迷骚乱，欧洲足联迄今尚未做出反应。比赛组织方每天早上8点开始与警方讨论局势。现在欧洲足联需要决定的是，是否将周三晚上的骚乱定为非常严重事件，交由欧洲足联执委会或者突发事件委员会进行处理。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19336102/19324028" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19324028_404,00.jpg" alt="UEFA EURO 2016 England - Russland Ausschreitungen in Marseille" title="俄罗斯与英国球迷发生暴力冲突"></a>
+<p>俄罗斯与英国球迷发生暴力冲突</p>
+</div> <p>
+上周日俄罗斯与英国球迷在马赛发生的骚乱事件就已经交给突发事件委员会处理。里尔的骚乱不在欧洲足联纪律委员会的管辖范围之内。因为比赛没有在欧洲足球锦标赛的指定赛场进行，而是在里尔市的体育场。因此，欧洲足联纪律委员会周二只是对参与了马赛骚乱的俄罗斯球迷进行了警告，并威胁如果继续闹事将被驱逐出赛场。</p>
+<p>
+周三，在从加莱至里尔的火车上，英国和威尔士球迷也发生冲突。火车到站后5名闹事者立刻被警方拘留。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J8C7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣彼得堡经济论坛 欧盟政要重又现身</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)自从俄罗斯吞并克里米亚、并暗中支持乌克兰东部分离势力之后，莫斯科就遭到了西方国家的孤立。欧盟以及美国都出台了针对俄罗斯的制裁措施，"八国集团"也缩水为"七国集团 "。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%B9%E5%85%8B%E4%B8%8D%E8%A6%81%E6%9C%9F%E5%BE%85%E6%88%91%E8%AE%BF%E4%BF%84%E6%97%B6%E5%8F%96%E6%B6%88%E5%AF%B9%E5%85%B6%E7%9A%84%E5%88%B6%E8%A3%81/a-19297086" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">容克：不要期待我访俄时取消对其的制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟委员会主席容克表示，不要指望他访问俄罗斯期间取消对该国的经济制裁。但德国政府却在考虑逐步放松制裁的方案。 (01.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E8%AE%BF%E9%97%AE%E5%B8%8C%E8%85%8A-%E5%AF%BB%E6%B1%82%E5%AF%86%E5%88%87%E5%90%88%E4%BD%9C/a-19290164" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京访问希腊 寻求密切合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯总统普京访问希腊。这是他自去年二月以来首次出访欧盟国家。周五，普京总统在雅典与希腊总理齐普拉斯举行了会晤。
+(28.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%80%83%E8%99%91%E6%94%BE%E6%9D%BE%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E5%88%B6%E8%A3%81/a-19287030" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府考虑放松对俄罗斯制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国政府考虑谨慎地放松对俄罗斯的制裁。德外长施泰因迈尔对《明镜》周刊表示，制裁本身并非目的。他说，如果明斯克协定的落实取得进步，也可以讨论放松制裁。 (27.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+过去两年间，缺席圣彼得堡论坛的，不仅仅是西方国家的政要。许多在俄罗斯开展长期业务的西方大型企业也没有在"俄罗斯达沃斯"上露面。</p>
+<p>
+今年的情况则有所不同。意大利总理伦齐(Matteo Renzi)、欧盟委员会主席容克(Jean-Claude Juncker)等欧盟政要将出席圣彼得堡论坛。这有可能暗示欧洲方面有意松动对俄罗斯的制裁措施。目前，欧盟对俄制裁主要包括停止向俄罗斯企业提供长期贷款等措施。作为反制，俄罗斯方面则禁止从欧盟进口某些农产品，这对希腊等相对依赖农业的欧洲国家构成了重大打击。</p>
+<p>
+周四，容克于圣彼得堡经济论坛上进行了演讲。这也是克里米亚遭吞并后，到访俄罗斯的最高级别欧盟政要。容克在讲话中称，欧盟与俄罗斯进行对话符合双方的利益；不过他同时也指出，真正的问题也不容忽略。容克的发言人此前曾表示，容克发表讲话并不代表欧盟将解除制裁；两个月后，欧盟将再次审议制裁事项。</p>
+<p>
+意大利总理伦齐也在论坛上进行发言。和希腊相似，俄罗斯的欧盟农产品进口禁令对意大利也构成了重大影响。目前，莫斯科方面正在寻求维系与罗马的良好关系。去年10月，普京访问意大利，受到了该国政要的热烈欢迎。这与其他国家对莫斯科的冷淡态度形成了鲜明反差。伦齐将到访的普京称为"亲爱的总统先生"，而且也未曾对俄罗斯在乌克兰危机中的角色提出批评。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19336071/18507442" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18507442_404,00.jpg" alt="Russland Italien Putin und Renzi bei Expo 2015 in Mailand" title="去年访问意大利时，普京被伦齐称为“亲爱的总统先生”。"></a>
+<p>去年访问意大利时，普京被伦齐称为“亲爱的总统先生”。</p>
+</div> <p>
+<b>美国政府：企业应爱惜自己的名誉</b></p>
+<p>
+前两年缺席论坛的欧洲经济界代表，今年也重新现身圣彼得堡，其中包括英国石油、雀巢集团等大企业的老总，这些企业都在俄罗斯参与一些长期的项目。</p>
+<p>
+对于俄罗斯而言，企业界高管出席论坛意味着欧洲商界并没有跟从政界的制裁意图。俄罗斯外长拉夫罗夫(Sergey Lavrov)周三表示，俄方不会到处游说欧美解除制裁。他说："应该让那些推动制裁的人自己决定，让他们决定如何对付自己制造的僵局。但是这个僵局现在正在慢慢消失，圣彼得堡论坛的与会名单就证明了这一点。"</p>
+<p>
+美国能源企业埃克森美孚公司也将出席此次论坛。白宫方面则迫切地想要将其称为"例外情况"。美国国务院发言人科尔比(John Kirby)认为，美国企业前往俄罗斯将面临"经济上以及名誉上的风险，尤其是和俄罗斯政府高层的互动。"科尔比强调，莫斯科政府悍然无视国际法基本原则，军事入侵邻国。这名发言人还指出，那些决定不去圣彼得堡的企业都意识到，参加此论坛会向外界传递错误的信息，让人以为他们认可俄罗斯的行为。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J7nH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个娃两个妈 为什么不可以？</a>
 </h2>
 <p>
@@ -189,7 +298,7 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J7Lu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">搜索人员找到多处埃航MS804客机残骸</a>
 </h2>
@@ -960,72 +1069,6 @@ rechts
 针对奥巴马的批评，特朗普反击称："他（奥巴马）对我的不满比对枪手的不满还要多，很多人都这样说……（奥巴马的）这种愤怒应该针对那位枪手和那些不应该来到这里的人。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6hK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一禁再禁 朝鲜“老大哥”说话算数</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国商务部14日在其网站公布消息称："为执行联合国安理会有关决议，根据《中华人民共和国对外贸易法》，禁止向朝鲜出口本公告所公布的与大规模杀伤性武器及其运载工具相关的两用物项和技术。本公告自公布之日起执行。"</p>
-<p>
-商务部网站刊登的增列禁止向朝鲜出口的两用物项和技术清单包括可用于核或导弹的物项，以及可用于化学/生物武器的物项。</p>
-<p>
-可用于核或导弹的物项包括激光焊接设备、4轴和5轴数控机床、等离子切割设备和金属氢化物等。可用于化学/生物武器的物项包括适合生产化学战剂的其他化学品、玻璃或玻璃内壁、钛及钛合金、石墨或碳素石墨等。</p>
-<p>
-美联社指出，北京曾长期支持朝鲜政府，但是愈加对朝鲜发展核武器不满。今年3月，针对朝鲜进行核试验并发射远程火箭，联合国安理会通过了加强对朝鲜制裁力度的决议。制裁措施包括责令各国检查所有来往于朝鲜的货物运输、禁止任何成员国向朝鲜提供飞行燃料、禁止朝鲜输出煤、铁、金、钛及稀土、全面禁止该国常规武器交易等。朝鲜最重要的盟友中国当时也表示将"切实恪守决议"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19330318/19088010" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088010_401,00.jpg" alt="UN Sicherheitsrat Nordkorea New York USA " title="今年3月,联合国安理会通过加强对朝鲜制裁力度的决议"></a>
-<p>今年3月,联合国安理会通过加强对朝鲜制裁力度的决议</p>
-</div> <p>
-作为对联合国制裁的回应，朝鲜领导人金正恩政府加强了该国的
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%9C%9D%E9%B2%9C%E7%AC%AC%E4%BA%94%E6%AC%A1%E6%A0%B8%E8%AF%95%E9%AA%8C%E5%B0%86%E5%BC%95%E5%8F%91%E6%9B%B4%E5%BC%BA%E5%88%B6%E8%A3%81/a-19199734">核活动</a>。中国是朝鲜的主要贸易伙伴和支援国，中国的配合是贸易制裁措施得以成功实施的关键。</p>
-<p>
-今年4月中国商务部已宣布，除两种情况外，禁止自朝鲜进口煤炭、铁、铁矿石，并禁止自朝鲜进口黄金矿、钛矿、钒矿和稀土矿物。煤炭和铁矿石是这一贫穷国家的重要收入来源。商务部当时还称，禁止对朝鲜出口航空燃油，下列两种情况除外："联合国安理会制裁委员会已逐案特别批准向朝鲜转让已核实用于满足基本人道主义需求的航空燃料，但须做出特别安排以有效监测运送和使用情况；向朝鲜境外的民用客机销售或供应仅供在往返朝鲜飞行期间使用的航空燃油。"</p>
-<p>
-北京此前拒绝华盛顿和其他政府对它提出的要求，即利用贸易作为遏制朝鲜的杠杆。中国外交官称，应考虑制裁措施造成的潜在人道主义影响。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6hK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一禁再禁  朝鲜"老大哥"说话算数</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国商务部14日在其网站公布消息称："为执行联合国安理会有关决议，根据《中华人民共和国对外贸易法》，禁止向朝鲜出口本公告所公布的与大规模杀伤性武器及其运载工具相关的两用物项和技术。本公告自公布之日起执行。"</p>
-<p>
-商务部网站刊登的增列禁止向朝鲜出口的两用物项和技术清单包括可用于核或导弹的物项，以及可用于化学/生物武器的物项。</p>
-<p>
-可用于核或导弹的物项包括激光焊接设备、4轴和5轴数控机床、等离子切割设备和金属氢化物等。可用于化学/生物武器的物项包括适合生产化学战剂的其他化学品、玻璃或玻璃内壁、钛及钛合金、石墨或碳素石墨等。</p>
-<p>
-美联社指出，北京曾长期支持朝鲜政府，但是愈加对朝鲜发展核武器不满。今年3月，针对朝鲜进行核试验并发射远程火箭，联合国安理会通过了加强对朝鲜制裁力度的决议。制裁措施包括责令各国检查所有来往于朝鲜的货物运输、禁止任何成员国向朝鲜提供飞行燃料、禁止朝鲜输出煤、铁、金、钛及稀土、全面禁止该国常规武器交易等。朝鲜最重要的盟友中国当时也表示将"切实恪守决议"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19330318/19088010" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19088010_401,00.jpg" alt="UN Sicherheitsrat Nordkorea New York USA " title="今年3月,联合国安理会通过加强对朝鲜制裁力度的决议"></a>
-<p>今年3月,联合国安理会通过加强对朝鲜制裁力度的决议</p>
-</div> <p>
-作为对联合国制裁的回应，朝鲜领导人金正恩政府加强了该国的
-<a href="http://dw.com/zh/%E7%BE%8E%E5%9B%BD%E6%9C%9D%E9%B2%9C%E7%AC%AC%E4%BA%94%E6%AC%A1%E6%A0%B8%E8%AF%95%E9%AA%8C%E5%B0%86%E5%BC%95%E5%8F%91%E6%9B%B4%E5%BC%BA%E5%88%B6%E8%A3%81/a-19199734">核活动</a>。中国是朝鲜的主要贸易伙伴和支援国，中国的配合是贸易制裁措施得以成功实施的关键。</p>
-<p>
-今年4月中国商务部已宣布，除两种情况外，禁止自朝鲜进口煤炭、铁、铁矿石，并禁止自朝鲜进口黄金矿、钛矿、钒矿和稀土矿物。煤炭和铁矿石是这一贫穷国家的重要收入来源。商务部当时还称，禁止对朝鲜出口航空燃油，下列两种情况除外："联合国安理会制裁委员会已逐案特别批准向朝鲜转让已核实用于满足基本人道主义需求的航空燃料，但须做出特别安排以有效监测运送和使用情况；向朝鲜境外的民用客机销售或供应仅供在往返朝鲜飞行期间使用的航空燃油。"</p>
-<p>
-北京此前拒绝华盛顿和其他政府对它提出的要求，即利用贸易作为遏制朝鲜的杠杆。中国外交官称，应考虑制裁措施造成的潜在人道主义影响。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 </p>
 <p>
