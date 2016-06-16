@@ -82,6 +82,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/obama-orlando-shooting/" target="nyt-mirror">奥巴马���斥特朗普言论，指其兜售“危险”心态</a>
+</h2>
+<p>奥巴马发表了迄今对特朗普最直白的批评，称其兜售“危险”心态，令人想起美国历史上最黑暗的时期。他重申反对把所有穆斯林归为一类，并再次呼吁控枪。                    Damon Winter/The New York Times                    唐纳德·J·特朗普在演讲时表示，所有的穆斯林移民都会对美国构成威胁。                    华盛顿——本周二，美国总统贝拉克·奥巴马(Barack Obama)愤怒地谴责了共和党总统提名人唐纳德·特朗普(Donald Trump)关于佛罗里达州奥兰多大规模枪击案的言论，称他兜售“危险”心态，令人想起美...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/donald-trump-hillary-clinton-speeches/" target="nyt-mirror">枪案之后，特朗普再次发飙攻击穆斯林</a>
 </h2>
 <p>特朗普发表奥兰多枪击案过后的首次讲话，称应该针对穆斯林采取一系列打压措施，禁止穆斯林移民。共和党人希望特朗普言行有所收敛，他们的希望落空了。                    Eric Thayer for The New York Times                    希拉里·克林顿周一在克利夫兰发表讲话。                                        Damon Winter/The New York Times                    唐纳德·J·特朗普本周一在新罕布什尔州曼彻斯特圣安塞姆学院发表演讲之前。          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160615/msci-delays-adding-china-stock-to-emerging-markets-benchmark/" target="nyt-mirror">MSCI指数再次拒绝A股，担忧中国政府干预</a>
 </h2>
 <p>指数供应商MSCI明晟再次决定，将延迟接纳中国A股，表示中国还未做好准备。这反映出全球投资者对中国股市和政府干预行为的持续担忧。                Aly Song/Reuters                在上海的一间股市交易厅，股民盯着显示股价的屏幕。                                                                            上海——中国股市看上去已经准备好加入一个重要的全球指数，以便为海外资金涌入国内市场铺平道路。然而，指数供应商MSCI明晟再次决定延迟将中国A股纳入这个重要的新兴市场指数，表示中...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160615/charlie-sheen-condoms/" target="nyt-mirror">与HIV作斗争的查理·辛有个新工作：推销安全套</a>
-</h2>
-<p>自从公开承认感染艾滋病毒之后，查理·辛开始身兼活动家和抗艾滋产品代言人的双重角色。他最近的一次宣传活动，是推介一款由一家情趣用品公司生产的安全套。                Peter Kramer/NBC                去年11月，查理·辛在《今日秀》节目上证实自己染上HIV。                周一晚上，查理·辛(Charlie Sheen)在曼哈顿的一场活动中登台。他站在一个套着避孕套的阴茎冰雕附近，帮助介绍一款由瑞典奢侈情趣用品品牌推出的名为HEX的避孕套。房间中央的一台电视播放了他的一段视频，他在视频中坦率讲述自己被诊断染上HIV。之后不久，他从房间角...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
