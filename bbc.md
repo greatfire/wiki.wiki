@@ -81,7 +81,7 @@
 </h2>
 <p>中国将允许包括Visa，万事达（Mastercard）等外国银行支付卡公司根据新的规则在中国展开营业。</p>
 <p>
-	<small> ============== 8天前</small>
+	<small> ============== 9天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_world_bank_global_growth" target="bbc-mirror">世界银行调低全球经济增长预测</a>
 </h2>
