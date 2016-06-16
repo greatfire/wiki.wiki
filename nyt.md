@@ -32,7 +32,7 @@
 </h2>
 <p>这名2岁男孩当时和家人在泻湖边趟水，一条鳄鱼拖走了他。父亲迅速下水和鳄鱼搏斗，但未能夺回孩子；搜救人员随后发现了尸体。据称事发的湖泊从未发生过鳄鱼袭击事件。                John Taggart/European Pressphoto Agency                奥兰多附近，迪士尼佛罗里达温泉度假大酒店的七海泻湖。两岁男孩莱恩·格雷夫斯周二晚上在这里被一条鳄鱼拖走。                佛罗里达州比尤纳维斯塔湖——县警长表示，潜水员在这里打捞到一名2岁男孩的尸体。男孩来自内布拉斯加州，本周三在一座迪士尼乐园被鳄鱼拖走。橙县警长杰里·德明斯(Jerry...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160616/15well-coffee-may-protect-against-cancer-who-concludes/" target="nyt-mirror">世卫组织为咖啡“翻案”：不仅不致癌，还防癌</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>吴植辉因为商业纠纷被中国法院判处逾12年监禁，后被送回澳大利亚服刑。律师称该案为捏造，目的是让一家中国国企夺走吴的生意。吴植辉坚持上诉近3年后提前获释。                                        2011年，吴植辉被中国法院以贿赂和欺诈的罪名判处逾12年的徒刑。                    澳大利亚悉尼——一名澳大利亚商人从监狱提前获释。这名商人因有关公司的纠纷被中国判处监禁，根据中国与澳大利亚的条约，被送回澳大利亚继续服刑已经19个月了。为其获释做出努力的律师汤姆·伦诺克斯(Tom Lennox)说，这位名叫吴植辉(Matthew Ng)的商人周...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-guo-feixiong-hunger-strike/" target="nyt-mirror">中国异见人士杨茂东狱中绝食抗议</a>
+</h2>
+<p>笔名郭飞雄的中国异见人士杨茂东已在狱中进行了一个多月的绝食，抗议自己受到的不公待遇，其中包括一项羞辱性的直肠检查。此外他还要求进行彻底的政治变革。                    Associated Press                    杨茂东，他的笔名“郭飞雄”知名度更高。图为2014年他在广州的一个看守所。                    北京——杨茂东是中国最知名的身陷囹圄的异见者之一。他的妻子和姐姐本周三表示，他进行了数周的绝食，本来已经不佳的健康状况更见恶化。他姐姐称，她请求监狱当局允许姐弟俩见面，并恳求他停止禁食，但没有成功。杨茂东的笔名“郭飞雄”知名度更...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160616/gawker-article-on-trumps-hair-draws-lawsuit-threat/" target="nyt-mirror">谈论特朗普的头发，高客传媒惹麻烦</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160615/chappatte-on-isis-and-the-nra/" target="nyt-mirror">步枪协会成了ISIS的帮凶？（漫画）</a>
 </h2>
 <p>奥兰多枪击案凶手马廷通过合法手段购买了两支枪；在作案前他报警宣誓效忠伊斯兰国。合法购买的武器成了ISIS的帮凶，再次引发争议。                                                奥马尔·马廷在作案前几天时间，合法购得了一把手枪和一支长枪。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。点击查看更多作品。欢迎访问其个人网站或在Twitter关注他。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/euro-soccer-just-as-good-as-the-world-cup-if-not-better/" target="nyt-mirror">世界杯和欧洲杯哪个更好看？</a>
-</h2>
-<p>欧洲杯和世界杯各有大批的拥蹙，究竟哪个比赛更加精彩？根据一家体育数据公司的数据，欧洲杯在比分差距等方面略胜一筹。但其实，国际赛事水平都不错，所以，每场都看吧。                Shawn Thew/European Pressphoto Agency                在刚过去的这个周末，在2016年欧洲杯上，德国队守门员杰罗姆·博阿滕把球挡出底线。在这场比赛中，德国队战胜了乌克兰队。德国队是2014年世界杯的冠军。                                    John Sibley/Reuters                    上周...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
