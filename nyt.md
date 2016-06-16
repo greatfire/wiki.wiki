@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-single-time-zone/" target="nyt-mirror">10点日出，半夜吃饭，在新疆用北京时间的烦恼</a>
+</h2>
+<p>基于中国人的大一统思想，新疆虽然和北京远隔千里，但也必须使用北京时间。在这里，作息规律与太阳无关，店铺营业到凌晨，学生在半夜参加全国性考试。                Antonio de Luca                                 有些日子里，太阳直到上午10点或更晚才升起。人们下午2点之后才吃午饭，或者甚至是下午4点，如果他们不着急的话。学校放学的时间这么晚，以至于孩子们都赶不上回家看他们喜爱的卡通节目。为什么在中国的乌鲁木齐，时钟与日出日落的时间有这么大的偏差？这是因为毛泽东和共产党渴望统一的控制而遗留下来的。虽然中国从东到西几乎与美国大陆一样宽，但是全...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-taiwan-puzangalan-choir/" target="nyt-mirror">唱中华民国国歌的台湾儿童合唱团被中国封杀</a>
 </h2>
 <p>台湾希望儿童合唱团在蔡英文总统的就职仪式上演唱了中华民国国歌。事后，原定的赴广东演出计划被主办方取消了。大陆方面的理由是，该团身份“太敏感”。                Chiang Ying-Ying/Associated Press                5月20日，希望儿童合唱团和台湾新任总统蔡英文（左）、副总统陈建仁在台北的就职典礼上。                香港——对一个儿童合唱团来说，那可是一个大舞台：合唱团在台湾总统蔡英文上个月的就职仪式上演唱了国歌。但那次表演也有的代价。希望(Puzangalan)合唱团原定于今年7月份在中国南方的广东省表演，但据台湾官方的...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/alligator-child-florida-orlando-disney/" target="nyt-mirror">奥兰多迪士尼惨剧：2岁男童被鳄鱼拖走溺亡</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐���：中国的教育如何培养出了自干五</a>
 </h2>
 <p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160615/act-citing-breach-cancels-exam-in-south-korea-and-hong-kong/" target="nyt-mirror">ACT考题泄露，香港韩国考试取消</a>
-</h2>
-<p>美国大学入学考试ACT的考题被泄露，韩国和香港的考试在最后一刻宣布取消，5500名考生受到影响。据称这是首次出现整个国家ACT考试遭到撤销的情况。韩国首尔——周六，在美国大学入学考试ACT的管理方称已证实考题泄露后，韩国和香港的ACT考试取消，数千名学生受影响。ACT发言人爱德华·R·科尔比(Edward R. Colby)表示，最后一刻取消考试导致韩国和香港56个考试中心、5500名学生受到影响。他在电子邮件中表示，学生的报名费将被退还。“ACT在6月10日周五收到可靠的泄题证据，不久后便决定撤销考试中心，”他说。“这是首次出现整个国家的ACT考试被撤销。”很多学生收到考试取消的消息时，离他...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
