@@ -32,13 +32,13 @@
 </h2>
 <p>李金龙的父亲曾是国民党将领傅作义的属下，他因此从小受到歧视。文革一来，十几岁的他在学校见证老师挨斗，在工厂经历了各种运动，后来因偷听“敌台”而了解一些真相。                Associated Press                1967年，在北京，一面墙上贴满了海报，写着关于文革的新闻以及毛主席语录。                                    Courtesy of Li Jinlong                    1976年，李金龙于甘肃兰州。                                        Cour...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/obama-dalai-lama-meeting/" target="nyt-mirror">奥巴马再会达赖喇嘛，中国抗议</a>
 </h2>
 <p>中国官员周三抗议奥巴马会见达赖喇嘛，称此举将破坏中美关系。中国反对任何国家接待达赖喇嘛，视之为干涉中国内政。奥巴马上次会见达赖喇嘛是2014年。                Manuel Balce Ceneta/Associated Press                周一，华盛顿，达赖喇嘛在美利坚大学班德体育馆(Bender Arena)发表讲话后。                香港——一位中国官员警告说，定于周三在华盛顿举行的奥巴马总统与达赖喇嘛的会面，将“损害（中美两国之间的）互信与合作”。奥巴马计划于周三上午在白宫会见西藏流亡精神领袖。北京习惯性地向外国领导人施加压力，让他...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲：中国���教育如何培养出了自干五</a>
 </h2>
