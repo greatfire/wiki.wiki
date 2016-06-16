@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8RN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟与俄罗斯在圣彼德堡重新接近</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧委会主席容克(Jean-Claude Juncker)将全面落实有关乌克兰冲突的和平协议，作为解除对俄罗斯经济制裁的前提条件。容克在圣彼得堡经济论坛发表讲话时说，俄罗斯是明斯克协议的签署伙伴，对此负有义务。他说，下一步很清楚，那就是全面贯彻协议，只有这样才能解除对俄罗斯的制裁。作为克里米亚遭吞并后访问俄罗斯的最高级别欧盟政要，容克表示，他的此次俄罗斯之行受到一些欧盟国家的批评，但他"很高兴来到这里"</p>
+<p>
+因亲俄罗斯的分裂分子在东乌克兰制造冲突以及俄罗斯吞并克里米亚，欧盟从２０１４年７月开始对俄罗斯实施全面经济制裁，目标既针对俄罗斯国家银行，也针对俄罗斯的武器进出口以及石油、天然气工业。到本月底，欧盟将决定是否延长对俄罗斯的制裁。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337017/19336117" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19336117_404,00.jpg" alt="Russland St. Petersburg Jean-Claude Juncker auf Wirtschaftsforum" title="欧委会主席容克(在圣彼得堡论坛上发表讲话"></a>
+<p>欧委会主席容克(在圣彼得堡论坛上发表讲话</p>
+</div> 
+<p>
+２０１５年２月的明斯克协议要求结束战斗，并从乌克兰东部地区撤出重型武器。容克说："一个稳定、民主、继续推动经济转型的的乌克兰对俄罗斯，对俄罗斯经济和人民都有益处。"</p>
+<p>
+针对欧盟对俄经济制裁，俄罗斯也采取了反制措施，包括禁止从欧盟进口某些农产品，这对希腊等相对依赖农业的欧洲国家构成了严重打击。</p>
+<p>
+意大利总理伦齐周五将在论坛上发言。和希腊相似，俄罗斯的欧盟农产品进口禁令对意大利也构成了重大影响。去年10月，普京曾访问意大利并受到该国政要的热烈欢迎。伦齐将到访的普京称为"亲爱的总统先生"，而且未对俄罗斯在乌克兰危机中的角色提出批评。</p>
+<p>
+<strong>经济界也重新现身</strong></p>
+<p>
+前两年缺席圣彼得堡论坛的欧洲经济界代表，今年也重新现身，其中包括英国石油、雀巢集团等大企业的总裁。这些企业在俄罗斯参与了一些长期的项目。美国能源企业埃克森美孚(ExxonMobil)等企业总裁也不顾美国政府的建议出席了此次论坛。</p>
+<p>
+俄罗斯外长拉夫罗夫则在论坛上表示，美国和欧盟应该要求乌克兰遵守明斯克协议，就反叛地区举行选举的问题与叛军谈判。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8MP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重磅：铜锣湾书店店长透露被关押细节</a>
 </h2>
 <p>
@@ -52,7 +85,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8Kt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工党女政治家或因反对英国脱欧遇袭身亡</a>
 </h2>
@@ -825,52 +858,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6oB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">世卫组织：寨卡仍在 奥运不变</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对于全世界的奥运之友来说，这是一个好消息：尽管寨卡病毒仍然存在，但世界卫生组织没有给出不要前往巴西的建议。本周二（6月14日），世界卫生组织的突发事件委员会在日内瓦宣称，目前没有推迟举行奥运赛事的必要。一份最新的分析报告显示，到目前为止的预防性建议措施完全足以防止寨卡病毒扩散。</p>
-<p>
-世界卫生组织突发事件委员会主席海曼（David Heymann）表示："（寨卡）病毒在国际上扩散的风险很低"。尤其奥运会8月份举办期间是南美洲的冬天，病毒的传播能力很弱。</p>
-<p>
-<b>大型活动不影响病毒传播风险</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19330743/19330111" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19330111_404,00.jpg" alt="Schweiz WHO David L. Heymann und Bruce Aylward in Genf" title="世界卫生组织突发事件委员会主席海曼（David Heymanny左）"></a>
-<p>世界卫生组织突发事件委员会主席海曼（David Heymanny左）</p>
-</div>
-<p>世卫组织指出，寨卡病毒目前已经在全球几乎60个国家中出现。所以转移奥运会举办地的做法无法显著影响病毒的传播。大约有200名健康问题专家早就通过一封公开信
-<a href="http://dw.com/zh/%E5%AF%A8%E5%8D%A1%E7%96%AB%E6%83%85%E9%A3%8E%E9%99%A9%E9%AB%98-%E5%AD%A6%E8%80%85%E5%91%BC%E5%90%81%E6%8E%A8%E8%BF%9F%E9%87%8C%E7%BA%A6%E5%A5%A5%E8%BF%90/a-19290145">呼吁</a>世卫组织改变奥运会赛事举办的时间和地点，因为他们担心病毒进一步扩散的风险。这个病毒有可能造成婴儿
-<a href="http://dw.com/zh/%E5%AF%A8%E5%8D%A1%E4%B9%9F%E5%8F%AF%E8%83%BD%E8%AE%A9%E6%88%90%E5%B9%B4%E4%BA%BA%E8%84%91%E6%AE%8B/a-19112359">大脑发育畸形。</a>巴西政府不久前强调，寨卡病毒的感染病例已经大幅降低。</p>
-<p>
-海曼认为，像奥运会这样的大型活动虽然有可能影响病毒的传染情况，但这种说法并不适用于寨卡病毒。世卫组织更新后的建议声称："无论是否举办大型活动，病毒扩散地区的风险不会发生改变。"同时，该组织强调，没有必要因为寨卡病毒而颁布一般性的旅游入境警告。这适用于举办奥运会和残疾人奥运会的所有巴西城市。</p>
-<p>
-<b>冬天的好处</b></p>
-<p>
-世卫组织的建议还包括，
-<a href="http://dw.com/zh/%E4%B8%BA%E9%98%B2%E5%AF%A8%E5%8D%A1-%E4%B8%96%E5%8D%AB%E5%BB%BA%E8%AE%AE8%E5%91%A8%E7%A6%81%E6%80%A76%E6%9C%88%E7%A6%81%E5%AD%95/a-19295782">孕妇</a>不应该前往相关地区。而且，如果她们的伴侣生活在相关地区，或刚刚返回，孕妇与其只能进行"安全的性行为"。研究结果显示，蚊虫携带的传染性病毒在体液内潜伏的时间比原先估计的要长。寨卡病毒主要靠蚊虫叮咬传播。但世卫组织指出，这一病毒也有可能通过性行为传播。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19330743/19278899" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19278899_401,00.jpg" alt="Brasilien Aedes aegypti mosquito - Forschung Zika Virus" title="寨卡病毒主要靠蚊虫叮咬传播"></a>
-<p>寨卡病毒主要靠蚊虫叮咬传播</p>
-</div> <p>
-巴西奥委会主席努兹曼（Carlos Nuzman）不久前保证，在大赛期间不会有"公众的健康风险"。"这不是什么严重的问题，因为那时的巴西正在过冬"。</p>
-<p>
-德国奥委会打算不断向参赛运动员提供与塞卡病毒有关的最新信息。而且，该组织还警告运动员应该采取针对蚊虫叮咬传染的预防性措施。德国奥运选手代表团将携带"Anti-Brumm"牌防蚊水前往巴西。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
