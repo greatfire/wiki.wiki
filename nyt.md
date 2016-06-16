@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/hong-kong-housing-mortgages-2047/" target="nyt-mirror">“一国两制”到期后，香港人的房贷怎么办？</a>
+</h2>
+<p>香港的未来再一次面临不确定性。根据联合声明，中国政府承诺的高度自治将在2047年到期。面对之后的制度变动，银行在发放按揭的问题上选择了保守避险。                Dale De La Rey/Agence France-Presse — Getty Images                香港一处居住区的活动场所。随着房价高企，这座城市的许多人即便通过长期按揭购房也十分困难。                香港——在海怡半岛那些高耸入云的大楼里，买一套狭小但十分抢手的公寓，需要大约100万美元。这座俯瞰南海的中产阶级住宅楼盘位于全世界最昂贵的房地产市场内。在香港，正是鸭脷洲的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-guo-feixiong-hunger-strike/" target="nyt-mirror">中国异见人士杨茂东狱中绝食抗议</a>
 </h2>
 <p>笔名郭飞雄的中国异见人士杨茂东已在狱中进行了一个多月的绝食，抗议自己受到的不公待遇，其中包括一项羞辱性的直肠检查。此外他还要求进行彻底的政治变革。                    Associated Press                    杨茂东，他的笔名“郭飞雄”知名度更高。图为2014年他在广州的一个看守所。                    北京——杨茂东是中国最知名的身陷囹圄的异见者之一。他的妻子和姐姐本周三表示，他进行了数周的绝食，本来已经不佳的健康状况更见恶化。他姐姐称，她请求监狱当局允许姐弟俩见面，并恳求他停止禁食，但没有成功。杨茂东的笔名“郭飞雄”知名度更...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160615/donald-trump-hillary-clinton-speeches/" target="nyt-mirror">枪案之后，特朗普再次发飙攻击穆斯林</a>
 </h2>
 <p>特朗普发表奥兰多枪击案过后的首次讲话，称应该针对穆斯林采取一系列打压措施，禁止穆斯林移民。共和党人希望特朗普言行有所收敛，他们的希望落空了。                    Eric Thayer for The New York Times                    希拉里·克林顿周一在克利夫兰发表讲话。                                        Damon Winter/The New York Times                    唐纳德·J·特朗普本周一在新罕布什尔州曼彻斯特圣安塞姆学院发表演讲之前。          ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160615/chappatte-on-isis-and-the-nra/" target="nyt-mirror">步枪协会成了ISIS的帮凶？（漫画）</a>
-</h2>
-<p>奥兰多枪击案凶手马廷通过合法手段购买了两支枪；在作案前他报警宣誓效忠伊斯兰国。合法购买的武器成了ISIS的帮凶，再次引发争议。                                                奥马尔·马廷在作案前几天时间，合法购得了一把手枪和一支长枪。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。点击查看更多作品。欢迎访问其个人网站或在Twitter关注他。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
