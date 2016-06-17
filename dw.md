@@ -110,7 +110,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8st?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">医生提醒：德国每年上万名儿童受虐</a>
 </h2>
@@ -337,7 +337,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8em?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：英国全民公投应延后举行</a>
 </h2>
@@ -368,7 +368,7 @@
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8bP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“公开庭审就是一个笑话”</a>
 </h2>
