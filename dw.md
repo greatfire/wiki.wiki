@@ -17,6 +17,34 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8st?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">医生提醒：德国每年上万名儿童受虐</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国的儿科医生组织呼吁各界加大努力，打击虐待儿童的现象。"平均每天都有约40名儿童成为性暴力侵害的受害者。"德国儿科、青少年专科医师协会的主席菲施巴赫（Thomas Fischbach）对德新社表示，大多数案件发生在家人亲友的圈子里。</p>
+<p>
+菲施巴赫介绍说，每天平均有11名儿童受到肢体或精神上的严重虐待，从而使他们的案件进入刑事犯罪记录。此外平均每周至少有2名儿童被虐待、殴打致死。德国联邦刑事局（BKA）不久前公布的刑事犯罪统计显示，2015年德国有3900多名儿童受到肢体虐待，130名儿童死于暴力，其中81%不到6岁。此外还有14000名儿童受到性侵。</p>
+<p>
+因此儿科医生认为，应该采取更多的预防措施，民众应提高对这一问题的敏感度，政界也应付出更多努力。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19338723/19181204" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19181204_404,00.jpg" alt="Symboldild Arme Kinder sind öfter krank" title="儿科医生发现可疑迹象应通知有关部门"></a>
+<p>儿科医生发现可疑迹象应通知有关部门</p>
+</div> <p>
+在本周五在柏林召开的全德儿科医生大会上，部分代表希望将这一议题提到中心日程上来。尽管德国于5年前颁布了首部《儿童保护法》，对儿童有权在没有暴力的环境中成长这一观念在社会上也已形成共识，但实施有效的预防措施难度较大。</p>
+<p>
+儿科医生协会主席菲施巴赫呼吁将将保护儿童权益写入德国基本法，并要求联邦议院设立儿童权益专员。他认为儿科医生应对儿童受虐的迹象提高敏感度，并加强与青少年局等政府机构的沟通。目前德国的儿科医生在遇到疑似儿童受虐案例时，不必受医患保密义务的约束，对此医师协会表示欢迎。</p>
+<p>
+<i><font face="SimSun">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</font></i></p>
+<p>
+<i><font face="SimSun">阅读每日时事通讯，天下大事一览无余！</font></i><a href="mailto:%13%C2%B8%C3%B8xinwen@dingyue.info"><i><font face="SimSun">给</font><font face="Times New Roman">xinwen@dingyue.info</font></i></a><i><font face="SimSun">发送一封空白电子邮件就能完成订阅！</font></i></p>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8hH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逾50名美外交官呼吁对阿萨德采取军事打击</a>
 </h2>
 <p>
@@ -214,7 +242,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8em?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：英国全民公投应延后举行</a>
 </h2>
@@ -245,7 +273,7 @@
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8bP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“公开庭审就是一个笑话”</a>
 </h2>
@@ -844,47 +872,6 @@ rechts
 塞尔维亚由于在90年代前南战争后长期受到国际孤立，经济发展迟滞，对国际投资有迫切需求。加入欧盟是该国的战略目标之一，但贝尔格莱德同时希望保持其与俄罗斯和中国传统上的良好关系。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8Cc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国驱逐20名俄罗斯闹事球迷</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧洲足球杯期间马赛场地发生球迷骚乱之后，20名俄罗斯球迷被驱逐出境。据法国当局公布的消息，被驱逐者年龄在25岁至40岁之间。迄今还没有俄罗斯人因上周六在法国南部发生的骚乱受到起诉。周六球迷在马赛发生的暴力冲突，导致数十人受伤。其中一名英国人伤势严重，连续多日处于危险之中。本周初，法国警方在马赛附近地区对43名俄罗斯人给予临时拘捕。</p>
-<p>
-<b>里尔球迷骚乱 36人被拘留</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19336102/19332935" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19332935_404,00.jpg" alt="Frankreich Lille Polizei Krawalle Fußballfans" title="警方出动制止里尔球迷骚乱"></a>
-<p>警方出动制止里尔球迷骚乱</p>
-</div>
-<p>被拘捕者中还包括上周六在马赛也参与了严重街头骚乱的6名俄罗斯人。周三晚上至周四上午，有16名受伤者住院治疗。</p>
-<p>
-在朗斯比赛期间，警方将派遣2400名警员现场维护治安。估计将有大约5万英国人前往这里观看英国队与威尔士队的比赛，数百名俄罗斯人很可能将从40公里外的里尔前来朗斯观赛。出于安全考虑，周四朗斯所有学校一律停课。</p>
-<p>
-<b>欧洲足联的反应</b></p>
-<p>
-对于里尔再次发生的球迷骚乱，欧洲足联迄今尚未做出反应。比赛组织方每天早上8点开始与警方讨论局势。现在欧洲足联需要决定的是，是否将周三晚上的骚乱定为非常严重事件，交由欧洲足联执委会或者突发事件委员会进行处理。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19336102/19324028" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19324028_404,00.jpg" alt="UEFA EURO 2016 England - Russland Ausschreitungen in Marseille" title="俄罗斯与英国球迷发生暴力冲突"></a>
-<p>俄罗斯与英国球迷发生暴力冲突</p>
-</div> <p>
-上周日俄罗斯与英国球迷在马赛发生的骚乱事件就已经交给突发事件委员会处理。里尔的骚乱不在欧洲足联纪律委员会的管辖范围之内。因为比赛没有在欧洲足球锦标赛的指定赛场进行，而是在里尔市的体育场。因此，欧洲足联纪律委员会周二只是对参与了马赛骚乱的俄罗斯球迷进行了警告，并威胁如果继续闹事将被驱逐出赛场。</p>
-<p>
-周三，在从加莱至里尔的火车上，英国和威尔士球迷也发生冲突。火车到站后5名闹事者立刻被警方拘留。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
