@@ -47,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8xK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周永康侄子获刑12年，被罚5900万</a>
 </h2>
@@ -199,7 +199,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8eY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林荣基事件延烧 李波否认“在港被拘”</a>
 </h2>
