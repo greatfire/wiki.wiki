@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8WA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国女议员考克斯遇袭身亡震惊欧洲</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一周后，英国将举行决定是否继续留在欧盟的公投。英国女议员考克斯（Jo Cox）在上周发出呼吁，希望英国留在欧盟。在这起袭击事件后，"留欧"和"脱欧"阵营宣布周五（6月17日）暂停所有宣传活动。英国工党主席科尔宾（Jeremy Corbyn）在为其遇害的党内同事考克斯守夜时说：“仇恨永远不能解决问题。”伦敦的英国议会大厦降半旗致哀。英国首相卡梅伦赞扬考克斯是一位拥有“极大热情和伟大胸怀”的政治家。同时他对暂停所有公投宣传活动表示赞同。<br><br>
+找到袭击武器<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337314/19336883" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19336883_404,00.jpg" alt="Großbritannien Labour-Politikerin Jo Cox" title="英国工党女议员遇袭身亡"></a>
+<p>英国工党女议员遇袭身亡</p>
+</div>
+<p>现年41岁的考克斯和大多数英国工党议员一样支持英国留在欧盟。周四，她在她的西约克郡选区遇袭身亡。英国当局对袭击过程和袭击者的可能动机表态谨慎。警方仅表示在案发现场找到了袭击者的枪支和其它武器。<br><br>
+英国媒体报道说，有目击者称，这名男子朝考克斯跑去，用匕首将其刺倒在地之后又朝其脸部开枪射击，并高喊"Britain first"（英国优先）。"Britain first"是"脱欧"阵营的口号，同时是英国一个极右翼小党派的名称。该党派力主英国脱离欧盟。<br><br>
+新纳粹支持者<br><br>
+之后警方逮捕了袭击者。据称这名52岁男子犯有精神病，同时是新纳粹的支持者。据英国《每日电讯报》报道，该男子有长期的精神病史。<br><br>
+美国知名的反种族主义组织-南方贫困法律中心（ Southern Poverty Law Center）公布消息说，根据他们所掌握的资料，该嫌疑人因长期支持美国新纳粹团体全国联盟（NA）而被美国驱逐出境。全国联盟（NA）是将矛头指向所有非白人的种族主义组织。<br><br>
+英国女议员考克斯遇袭身亡事件在全世界引起震惊。德国总理默克尔、法国总理瓦尔斯，都表示“深受震撼。”</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337314/19336362" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19336362_404,00.jpg" alt="Großbritannien Angriff auf Labour-Politikerin Jo Cox" title="警方封锁事发现场"></a>
+<p>警方封锁事发现场</p>
+</div>
+<p><br><br>
+默克尔总理严厉谴责了袭击事件。她表示，鉴于袭击可能与一周后的脱盟公投有关，必须“尽快查明原因。”意大利总理伦齐（Matteo Renzi ）表示，“这是一种可怕的仇恨行为。但是无论是在英国还是其它地方，仇恨不会占上风。”</p>
+<p>
+<br>
+英国女议员考克斯遇袭身亡之后，国际货币基金组织宣布推迟原定在英国举行的介绍经济形势的新闻发布会。<br><br></p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8Tv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港专稿：林荣基记者会亲历记</a>
 </h2>
 <p>
@@ -813,46 +853,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J7DO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国社会对穆斯林的排斥正在加剧？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国社会对穆斯林的排斥增加了，这是莱比锡大学与三家基金会（海因里希伯尔基金会、罗莎卢森堡基金会、奥托布伦纳基金会）合作调查得出的结论。</p>
-<p>
-调查共采访了2420人，从14岁至93岁不等。其中一半受访者表示，"因为（德国）有很多穆斯林……有时感觉在自己的国家像是外来者"；超过40%的人认为，应该禁止穆斯林移民德国。这两个数字对比两年前都有所上升。</p>
-<p>
-此外，对于同性恋者、难民等人群的排斥态度也有所上升。在2014年，只有20%的受访者认为，同性恋在公共场所亲吻是"恶心的"，该比例在今年上升至40%；60%受访者认为，"大部分寻求避难者在故土并没有真的受到迫害"，两年前，持这种观点者为55%。</p>
-<p>
-<b>"社会两极化愈加明显 "</b></p>
-<p>
-自2002年起，莱比锡大学的学者们每两年都会对德国社会中的政治观点进行调查，其中的调查核心是一份针对极端右翼观点的问卷。</p>
-<p>
-从事此次调查的教授德克尔（Oliver Decker）说，对比两年前，持极端右翼观点的人数没有增加，但是该极右翼人群更倾向于使用暴力手段来维护、实现自身利益。该群体对警察、政党等社会政治机构的信心也明显下降。"他们感到社会体系没有代表他们"。</p>
-<p>
-此外，该群体对待极端右翼政党的态度也发生了变化。在2014年，该群体中的四分之一对社民党（SPD）有好感；而在2016年，该群体中的35%表示，在大选中可能会投票给极右翼的德国选项党（AfD），选择社民党和联盟党的比例则下降了10%。</p>
-<p>
-与此同时，调查显示：德国社会的主体坚决反对极端右翼思想和使用暴力，他们对政治民主怀有信心。德克尔说："我们有一些积极为难民奔走的人，也有一些积极拒绝难民的人。"</p>
-<p>
-
-<a href="http://www.zv.uni-leipzig.de/pressedaten/dokumente/dok_20160615153919_948ead63a9.pdf" rel="nofollow" target="external" class="icon external">研究者们得出的结论是：在政治观点上，德国社会的两极化愈加明显。</a></p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19332306/19327641" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19327641_401,00.jpg" alt="Deutschland Berlin Bundespräsident Joachim Gauck nimmt am öffentlichen Fastenbrechen teil"></a>
-
-</div> <p>
-<b>社会主体重视自由意识</b></p>
-<p>
-无独有偶，德国著名民意调查机构阿伦斯巴赫（Allensbach）几乎同时间也在《法兰克福汇报》发表了一项调查，其中大多数德国人认为，伊斯兰教不属于德国的一部分，只有13%的受访者持相反观点。然而这并不意味着，德国人笼统地反对信仰该教。</p>
-<p>
-大部分受访的德国公民认为，宗教自由是德国文化一个重要组成部分。他们接受一个人信仰伊斯兰教，就像接受这个人信仰基督教或者不信教一样。对于四分之三的受访者而言，德国以自由意识为主的价值观必须享有优先地位，这其中包括言论自由、法律面前人认平等以及没有性别歧视。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
