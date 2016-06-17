@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160617/the-soviet-union-is-gone-why-do-lenin-statues-remain/" target="nyt-mirror">苏联完了，列宁像为何不倒？</a>
+</h2>
+<p>在苏联解体20多年后的今天，俄罗斯各地仍然矗立着成千上万大大小小的列宁像。近年来，共产主义历史再度被美化，列宁更是不容批判。                Mikhail Tereshchenko\TASS, via Getty Images                莫斯科的一座列宁像在6月7日被发现遭到了破坏。                在莫斯科市中心这片安静的庭院，已经完全看不出曾经发生过什么。几个年轻人在游乐场里摇着两架老式婴儿车，她们告诉我，这里就是我要找的地方。“他们已经把它弄走了，”其中一位母亲说。“怎么弄的？”我问。“用挖掘机。把他给㧟起来了。他很重。”她表示自己不想再...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/control-and-fear-what-mass-killings-and-domestic-violence-have-in-common/" target="nyt-mirror">家庭暴力和恐怖主义有什么共同之处</a>
 </h2>
 <p>数据显示，很多大规模枪击事件的行凶者也是家庭暴力的实施者。这种关联性该如何解释？社会学家的研究揭示出，这两种暴力行为的成因有极高的相似性。                    Autumn Parry/Daily Camera, via Associated Press                    周日，佛罗里达州奥兰多夜店枪击案中枪手的前妻西托拉·优素菲与她的未婚夫马西奥·迪亚斯在科罗拉多州博尔德的家门外。                                        via Agence France-Presse — Getty Images         ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160617/jo-cox-british-mp/" target="nyt-mirror">英国女议员惨遭枪杀，生前支持英国留在欧盟</a>
 </h2>
 <p>41岁的工党女议员考克斯在与选民会面后遭枪杀，震动英国政坛，留欧和退欧阵营双方停止了拉票活动。考克斯生前支持留在欧盟。英国枪支管制严格，罕见政治暴力事件。                Oli Scarff/Agence France-Presse — Getty Images                警方痕检人员在英格兰伯斯托尔的一座图书馆外检查鞋子。本周四，英国下院议员乔·考克斯在那里遭枪击身亡。                                    Yui Mok/Press Association, via Associated Press            ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/alligator-child-florida-orlando-disney/" target="nyt-mirror">奥兰多迪士尼惨剧：2岁男童被鳄鱼拖走溺亡</a>
-</h2>
-<p>这名2岁男孩当时和家人在泻湖边趟水，一条鳄鱼拖走了他。父亲迅速下水和鳄鱼搏斗，但未能夺回孩子；搜救人员随后发现了尸体。据称事发的湖泊从未发生过鳄鱼袭击事件。                John Taggart/European Pressphoto Agency                奥兰多附近，迪士尼佛罗里达温泉度假大酒店的七海泻湖。两岁男孩莱恩·格雷夫斯周二晚上在这里被一条鳄鱼拖走。                佛罗里达州比尤纳维斯塔湖——县警长表示，潜水员在这里打捞到一名2岁男孩的尸体。男孩来自内布拉斯加州，本周三在一座迪士尼乐园被鳄鱼拖走。橙县警长杰里·德明斯(Jerry...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
