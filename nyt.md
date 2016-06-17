@@ -40,11 +40,23 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛���故乡在哪里？印度尼泊尔争执不休</a>
+</h2>
+<p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
+<p>
+	<small> ============== 10小时前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊���争执不休</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/a-funeral-for-a-fire-chief-15-years-after-he-died-on-9-11/" target="nyt-mirror">迟到15年的葬礼，为了9·11救火英雄</a>
+</h2>
+<p>纽约市在本周五为一位殉职的消防队长举行葬礼。斯戴克是在9·11袭击现场牺牲的美国消防员之一，他的遗体至今未找到，家人决定安葬他生前留下的一小瓶血液样本。                Heather Walsh for The New York Times                劳伦斯·斯戴克于2001年9月11日去世，时年58岁。去世前，他已从事了近33年的消防工作。                                                        消防大队长劳伦斯·T·斯戴克                                        ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-single-time-zone/" target="nyt-mirror">10点日出，半夜吃饭，在新疆用北京时间的烦恼</a>
 </h2>
@@ -135,18 +147,6 @@
 <p>香港的未来再一次面临不确定性。根据联合声明，中国政府承诺的高度自治将在2047年到期。面对之后的制度变动，银行在发放按揭的问题上选择了保守避险。                Dale De La Rey/Agence France-Presse — Getty Images                香港一处居住区的活动场所。随着房价高企，这座城市的许多人即便通过长期按揭购房也十分困难。                香港——在海怡半岛那些高耸入云的大楼里，买一套狭小但十分抢手的公寓，需要大约100万美元。这座俯瞰南海的中产阶级住宅楼盘位于全世界最昂贵的房地产市场内。在香港，正是鸭脷洲的...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-guo-feixiong-hunger-strike/" target="nyt-mirror">中国异见人士杨茂东狱中绝食抗议</a>
-</h2>
-<p>笔名郭飞雄的中国异见人士杨茂东已在狱中进行了一个多月的绝食，抗议自己受到的不公待遇，其中包括一项羞辱性的直肠检查。此外他还要求进行彻底的政治变革。                    Associated Press                    杨茂东，他的笔名“郭飞雄”知名度更高。图为2014年他在广州的一个看守所。                    北京——杨茂东是中国最知名的身陷囹圄的异见者之一。他的妻子和姐姐本周三表示，他进行了数周的绝食，本来已经不佳的健康状况更见恶化。他姐姐称，她请求监狱当局允许姐弟俩见面，并恳求他停止禁食，但没有成功。杨茂东的笔名“郭飞雄”知名度更...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160616/gawker-article-on-trumps-hair-draws-lawsuit-threat/" target="nyt-mirror">谈论特朗普的头发，高客传媒惹麻烦</a>
-</h2>
-<p>特朗普的满头金发是假的？一家传媒公司因为刊文讨论此事，接到了律师信。律师代表一家头发诊所，指责这篇文章诽谤和侵犯隐私，威胁提起诉讼。                Damon Winter/The New York Times                稳获共和党总统提名的唐纳德·J·特朗普                                    Gerardo Mora/Getty Images                    退役摔跤运动员哈尔克·霍根和他的律师查尔斯·哈德。                    唐纳德·J·特朗普(Donald J. Trump)...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
