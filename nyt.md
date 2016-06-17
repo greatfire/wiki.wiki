@@ -56,7 +56,7 @@
 </h2>
 <p>台湾希望儿童合唱团在蔡英文总统的就职仪式上演唱了中华民国国歌。事后，原定的赴广东演出计划被主办方取消了。大陆方面的理由是，该团身份“太敏感”。                Chiang Ying-Ying/Associated Press                5月20日，希望儿童合唱团和台湾新任总统蔡英文（左）、副总统陈建仁在台北的就职典礼上。                香港——对一个儿童合唱团来说，那可是一个大舞台：合唱团在台湾总统蔡英文上个月的就职仪式上演唱了国歌。但那次表演也有的代价。希望(Puzangalan)合唱团原定于今年7月份在中国南方的广东省表演，但据台湾官方的...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/prince-william-appears-on-the-cover-of-attitude-a-gay-magazine/" target="nyt-mirror">威廉王子登上同志杂志封面</a>
 </h2>
