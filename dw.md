@@ -44,7 +44,7 @@
 <em>使用我们的App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8fW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对手变队友：桑德斯宣布支持克林顿</a>
 </h2>
