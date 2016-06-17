@@ -44,7 +44,7 @@
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8y6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯田径队继续被禁赛 无缘里约奥运会</a>
 </h2>
@@ -59,7 +59,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8st?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">医生提醒：德国每年上万名儿童受虐</a>
 </h2>
@@ -369,7 +369,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8bP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">夏霖案：“公开庭审就是一个笑话”</a>
 </h2>
@@ -421,7 +421,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8aR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在德土耳其裔调查：半数认为宗教高于法律</a>
 </h2>
@@ -564,7 +564,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8WA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国女议员考克斯遇袭身亡震惊欧洲</a>
 </h2>
@@ -604,7 +604,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8Tv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港专稿：林荣基记者会亲历记</a>
 </h2>
