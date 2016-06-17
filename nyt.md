@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160617/jo-cox-british-mp/" target="nyt-mirror">英国女议员惨遭枪杀，生前支持英国留在欧盟</a>
+</h2>
+<p>41岁的工党女议员考克斯在与选民会面后遭枪杀，震动英国政坛，留欧和退欧阵营双方停止了拉票活动。考克斯生前支持留在欧盟。英国枪支管制严格，罕见政治暴力事件。                Oli Scarff/Agence France-Presse — Getty Images                警方痕检人员在英格兰伯斯托尔的一座图书馆外检查鞋子。本周四，英国下院议员乔·考克斯在那里遭枪击身亡。                                    Yui Mok/Press Association, via Associated Press            ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/alligator-child-florida-orlando-disney/" target="nyt-mirror">奥兰多迪士尼惨剧：2岁男童被鳄鱼拖走溺亡</a>
 </h2>
 <p>这名2岁男孩当时和家人在泻湖边趟水，一条鳄鱼拖走了他。父亲迅速下水和鳄鱼搏斗，但未能夺回孩子；搜救人员随后发现了尸体。据称事发的湖泊从未发生过鳄鱼袭击事件。                John Taggart/European Pressphoto Agency                奥兰多附近，迪士尼佛罗里达温泉度假大酒店的七海泻湖。两岁男孩莱恩·格雷夫斯周二晚上在这里被一条鳄鱼拖走。                佛罗里达州比尤纳维斯塔湖——县警长表示，潜水员在这里打捞到一名2岁男孩的尸体。男孩来自内布拉斯加州，本周三在一座迪士尼乐园被鳄鱼拖走。橙县警长杰里·德明斯(Jerry...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160616/disneyland-china-robert-iger-disney/" target="nyt-mirror">阴影与压力之下，上海迪士尼正式开业</a>
 </h2>
 <p>奥兰多枪击案和2岁男童被鳄鱼拖走溺亡的惨剧给上海迪士尼盛大的开业庆典蒙上阴影。不过，该项目历经近20年终于得以实现，迪士尼的盈利前景仍被看好。                Red Huber/Orlando Sentinel, via Associated Press                周三，在佛罗里达州的迪斯尼世界附近，当局搜索被鳄鱼拖走的一名幼儿的尸体。                上海——事情的发展就像是在坐过山车。六天前，迪士尼的首席执行官罗伯特·A·艾格(Robert A. Iger)还喜气洋洋地带着记者参观即将开放的上海迪士尼度假区。然后佛罗里达州奥兰多枪击案发生了...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20151014/t14trending-starwars/" target="nyt-mirror">迪士尼将打造《星球大战》主题公园</a>
-</h2>
-<p>迪士尼将依据新电影打造《星球大战》主题公园，游客可亲身体验千年隼飞船之旅和太空之战。日本全日空下月将推出《星球大战》主题特制飞机。相关主题博物馆也在筹备中。                Disney Parks/European Pressphoto Agency                计划在迪士尼乐园修建的星球大战主题区。                《星球大战》(Star Wars)系列的第七部《星球大战：原力觉醒》(Star Wars: The Force Awakens)要到12月份才上映，但是其中的机器人、绝地武士(Jedi)和冲锋队员正通过新的主题公园、特制飞机和相关博...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
