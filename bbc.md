@@ -117,7 +117,7 @@
 </h2>
 <p>1977年中国恢复了全国高考，那一年全国570万青年报名进入考场期待改变自己的命运。我那年还是个小学生，但清楚地记得自己哥哥参加高考的情形。</p>
 <p>
-	<small> ============== 9天前</small>
+	<small> ============== 10天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_north_korea_nuclear" target="bbc-mirror">朝鲜承诺发展更多核武器以提高“战略杠杆”</a>
 </h2>
