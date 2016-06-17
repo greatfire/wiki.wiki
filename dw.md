@@ -71,7 +71,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8MP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">重磅：铜锣湾书店店长透露“失踪”内幕</a>
 </h2>
@@ -370,7 +370,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8C7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣彼得堡经济论坛 欧盟政要重又现身</a>
 </h2>
