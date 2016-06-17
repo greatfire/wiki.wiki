@@ -349,7 +349,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8ZU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：保持冷静 勿热血沸腾</a>
 </h2>
@@ -390,6 +390,57 @@ rechts
 </p>
 <p>
 	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J8WA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国女议员被害 犯罪者动机不明</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一周后，英国将举行决定是否继续留在欧盟的公投。英国女议员考克斯（Jo Cox）在上周发出呼吁，希望英国留在欧盟。在这起袭击事件后，"留欧"和"脱欧"阵营宣布周五（6月17日）暂停所有宣传活动。英国工党主席科尔宾（Jeremy Corbyn）在为其遇害的党内同事考克斯守夜时说：“仇恨永远不能解决问题。”伦敦的英国议会大厦降半旗致哀。英国首相卡梅伦赞扬考克斯是一位拥有“极大热情和伟大胸怀”的政治家。同时他对暂停所有公投宣传活动表示赞同。<br><br>
+找到袭击武器<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337314/19336883" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19336883_404,00.jpg" alt="Großbritannien Labour-Politikerin Jo Cox" title="英国工党女议员遇袭身亡"></a>
+<p>英国工党女议员遇袭身亡</p>
+</div>
+<p>现年41岁的考克斯是2个年幼孩子的母亲，她和大多数英国工党议员一样支持英国留在欧盟。。警方称，数月前她就收到恐吓信。之后一名男子被拘留并受到惩罚警告。但是该男子与此次行凶的犯罪嫌疑人不是同一人。据英国〈泰晤士报〉报道，考克斯3个月来一直收到恶毒攻击和恐吓信件。</p>
+<p>
+<br>
+周四，考克斯在她的西约克郡选区遇袭身亡。英国当局对袭击过程和袭击者的可能动机表态谨慎。警方仅表示在案发现场找到了袭击者的枪支和其它武器。<br><br>
+英国媒体报道说，有目击者称，这名男子朝考克斯跑去，用匕首将其刺倒在地之后又朝其脸部开枪射击，并高喊"Britain first"（英国优先）。"Britain first是"脱欧"阵营的口号。此消息尚未得到证实。同时报道称，"Britain first是英国一个极右翼小党派的名称。该党派力主英国脱离欧盟。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337314/19336362" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19336362_404,00.jpg" alt="Großbritannien Angriff auf Labour-Politikerin Jo Cox" title="警方封锁事发现场"></a>
+<p>警方封锁事发现场</p>
+</div>
+<p><br><br>
+新纳粹支持者<br><br>
+据报道，在案发地点被逮捕的52岁男子患有精神障碍，并且同新纳粹有联系。其邻居称其不太合群，但是友善并乐于助人。犯罪嫌疑人的哥哥无法相信其兄弟犯下的暴行。他说：“我的兄弟没有暴力倾向，对政治也并非很感兴趣。”<br><br>
+美国知名的反种族主义组织-南方贫困法律中心（ Southern Poverty Law Center）公布消息说，根据他们所掌握的资料，该嫌疑人长期支持美国新纳粹团体全国联盟（NA）。全国联盟（NA）是将矛头指向所有非白人的种族主义组织。<br><br>
+英国女议员考克斯遇袭身亡事件在全世界引起震惊。德国总理默克尔、法国总理瓦尔斯，都表示“深受震撼。”<br><br></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337314/19337204" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19337204_404,00.jpg" alt="Trauer um Jo Cox" title="民众敬献鲜花悼念遇难女政治家"></a>
+<p>民众敬献鲜花悼念遇难女政治家</p>
+</div>
+<p>默克尔总理严厉谴责了袭击事件。她表示，鉴于袭击可能与一周后的脱盟公投有关，必须“尽快查明原因。”意大利总理伦齐（Matteo Renzi ）表示，“这是一种可怕的仇恨行为。但是无论是在英国还是其它地方，仇恨不会占上风。”</p>
+<p>
+<br>
+英国女议员考克斯遇袭身亡之后，国际货币基金组织宣布推迟原定在英国举行的介绍经济形势的新闻发布会。<br><br></p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+
+</p>
+<p>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8WA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国女议员考克斯遇袭身亡震惊欧洲</a>
 </h2>
@@ -850,86 +901,6 @@ rechts
 美国能源企业埃克森美孚公司也将出席此次论坛。白宫方面则迫切地想要将其称为"例外情况"。美国国务院发言人科尔比(John Kirby)认为，美国企业前往俄罗斯将面临"经济上以及名誉上的风险，尤其是和俄罗斯政府高层的互动。"科尔比强调，莫斯科政府悍然无视国际法基本原则，军事入侵邻国。这名发言人还指出，那些决定不去圣彼得堡的企业都意识到，参加此论坛会向外界传递错误的信息，让人以为他们认可俄罗斯的行为。</p>
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J7nH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一个娃两个妈 为什么不可以？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）故事的主角是一个小女孩和她的两个妈妈，联邦法院的裁决让这个不寻常的家庭在德国也被认可为合法家庭。</p>
-<p>
-2008年，这对女同性恋伴侣在南非登记结婚，一个是南非人，一个是德国人。在南非，同性恋人可以正式结婚，而按照德国法律只能登记为"生活伴侣"。这种关系不等同于婚姻，其权益受到诸多限制，例如双方不能共同领养子女。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%90%8C%E6%80%A7%E6%81%8B%E5%A9%9A%E5%A7%BB%E8%8E%B7%E5%90%8C%E7%AD%89%E6%9D%83%E5%88%A9%E6%98%AF%E5%85%AC%E5%B9%B3%E7%9A%84/a-16866972" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“同性恋婚姻获同等权利是公平的”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联邦宪法法院判决，同性恋婚姻获得税务上的同等权利。德国政府将很快立法。Jens Thurau在评论中问道，为什么现在才实现？ (07.06.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%88%B0%E7%BE%8E%E5%9B%BD%E5%80%9F%E8%85%B9%E7%94%9F%E5%AD%90%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%BA%BA/a-17340072" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">到美国借腹生子的中国人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多年来，中国一直是美国公民海外收养的一个重要源头。而如今，许多没有子女的中国人前往美国，希望通过代孕母亲实现自己为人父母的梦想。
-(05.01.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E6%89%AB%E9%99%A4%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB%E6%9C%80%E5%90%8E%E4%B8%80%E9%81%93%E9%9A%9C%E7%A2%8D/a-16822035" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国扫除同性婚姻最后一道障碍</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (17.05.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%A4%96%E9%95%BF%E5%B8%8C%E6%9C%9B%E5%8A%A0%E5%BC%BA%E4%BF%9D%E9%9A%9C%E5%90%8C%E6%80%A7%E6%81%8B%E8%80%85%E6%9D%83%E5%88%A9%E5%B9%B3%E7%AD%89/a-16777259" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德外长希望加强保障同性恋者权利平等</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (28.04.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%90%8C%E6%80%A7%E6%81%8B%E5%9C%A8%E5%BE%B7%E5%9B%BD%E8%83%BD%E7%BB%93%E5%A9%9A%E5%90%97/a-16105356" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">同性恋在德国能结婚吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>同性婚姻在德国还未完全合法化，而在西班牙则不然。如果一位西班牙女性打算和她的女友搬到德国居住，那问题也会随之而来。 (22.07.2012)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-这对伴侣婚后想要个孩子。其中的南非女性通过人工授精方式怀孕，2010年生下一个女儿。按照南非法律，这个女孩是两人共同的孩子，在出生证上，孩子的生母是"家长1"（parent1），她的德国伴侣是"家长2"（parent2）。</p>
-<p>
-在德国可没这么简单。当她们两年后搬到柏林，到市政府户籍登记处给孩子报户口时，发现遇到了问题。户籍官员说，孩子没有德国国籍，因为她的母亲是南非人。而德国法律不承认孩子与其德国"母亲"的亲属关系，除非后者办理领养手续，从法律上成为孩子的"养母"。</p>
-<p>
-这对伴侣就市政府的决定提出申诉，官司一直打到德国最高民事法庭--联邦法院。现在法院作出裁决，给了这家人一个说法。法官认为，虽然原告在南非缔结的婚姻在德国只能被承认为生活伴侣关系，但这并不意味着婚姻双方同子女的关系也得不到承认。认定亲子关系应适用亲属及出生关系方面的法律。因此小女孩应获得德国国籍，她可以有两个母亲。</p>
-<p>
-<strong>“结束对同性恋家庭的歧视”</strong></p>
-<p>
-本周三公布的这一裁决并不让人意外，却在德国具有标志意义。联邦法院的家庭法庭首次让德国法律条款服从于社会现实。2014年，在一桩涉及一对男同性恋伴侣在美国通过代孕母亲生子的案件中，联邦法院裁定应承认两人均为孩子的父亲；2015年在一件类似的案例中，联邦法院认定，一对并未正式"登记"的男性伴侣在南非领养的孩子，其亲属关系在德国也应得到承认。</p>
-<p>
-联邦法院的上述裁决，无疑是将孩子的健康成长作为判案的首要标准。在本周的判决中，法官也强调，在同性恋组成的家庭中，孩子同样可以像在父母双亲的家庭里一样得到照料和培养。换句话说，即使按照德国的具体法律，两个女性不可能结婚及共同抚养孩子，但如果她们（在外国）这样做了，至少并不违背德国法律的重要原则。</p>
-<p>
-德国联邦议院的绿党代表对联邦法院的裁决表示欢迎，并呼吁大联合政府以此为契机，"正视社会现实，结束对同性恋家庭的歧视"。绿党联邦议院党团主席格林-艾卡特（Katrin Göring-Eckardt）说，现在到了修改法律，开放同性婚姻及同性伴侣共同收养子女合法化的时候了。</p>
-<p>
-尽管修法不是马上就能实现，但对德国的同性恋者来说，联邦法院的新裁决无疑是个好消息。多一个开创先例的法院判决，他们实现拥有自己"家庭"的梦想就会容易一些，即便这意味着要"绕道"国外。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
