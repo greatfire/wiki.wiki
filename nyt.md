@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/t17weekinpictures/" target="nyt-mirror">一周图片精选：子弹从这里穿过</a>
+</h2>
+<p>奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。                Hilary Swift for The New York Times                                奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160617/eat-whole-grains-live-longer/" target="nyt-mirror">多吃全谷物，可能活得更长久</a>
 </h2>
 <p>研究者使用45项研究的数据计算出，每天食用90克全谷物的人，比完全不食用全谷物的人的全因死亡率低17%。按估算，一片100%全麦面包的全谷物含量大约为16克。                Karsten Moran for The New York Times                                两项大型回顾研究得出了相同的结论：食用全谷物能显著降低早逝风险。《英国医学杂志》(BMJ)上的一篇报道发现，食用全谷物能降低因患癌症、冠心病、呼吸疾病、传染病和糖尿病死亡的风险。研究者们使用45项研究的数据计算出，每天食用90克全谷物的人比完全不食用全谷物的人的全因死亡率(...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160616/world-anti-doping-agency-russia-cheating/" target="nyt-mirror">面对违禁药物举报，反兴奋剂机构无动于衷</a>
 </h2>
 <p>早在2012年，世界反兴奋剂机构就接到俄罗斯运动员的举报，称俄罗斯存在体制性服药行为。但利益冲突和政治算计让该机构选择了置若罔闻，不予调查。                Pool photo by Pawel Kopczynsk                铁饼运动员达娅·皮什查尔尼科娃（上）告知世界反兴奋剂机构，俄罗斯体育官员在开展一个兴奋剂计划。该机构却把她的邮件转发到了俄罗斯体育官员那里。                                    Johannes Eisele/AFP, via GettyImages                    2012年伦敦...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-matthew-ng-released/" target="nyt-mirror">澳大利亚提前释放被中国判刑的商人吴植辉</a>
-</h2>
-<p>吴植辉因为商业纠纷被中国法院判处逾12年监禁，后被送回澳大利亚服刑。律师称该案为捏造，目的是让一家中国国企夺走吴的生意。吴植辉坚持上诉近3年后提前获释。                                        2011年，吴植辉被中国法院以贿赂和欺诈的罪名判处逾12年的徒刑。                    澳大利亚悉尼——一名澳大利亚商人从监狱提前获释。这名商人因有关公司的纠纷被中国判处监禁，根据中国与澳大利亚的条约，被送回澳大利亚继续服刑已经19个月了。为其获释做出努力的律师汤姆·伦诺克斯(Tom Lennox)说，这位名叫吴植辉(Matthew Ng)的商人周...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
