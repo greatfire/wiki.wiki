@@ -299,6 +299,58 @@
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1J8bP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">夏霖案：“公开庭审就是一个笑话”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）夏霖的代理律师丁锡奎向德国之声介绍，经过近6个小时的庭审，法庭没有宣判，也没有宣布宣判时间。丁锡奎表示，“我们认为夏霖并不足以构成诈骗罪，所以为其作了无罪辩护。”</p>
+<p>
+他透露，庭审的旁听座位仅有六席，除了夏霖的哥哥，其他都是不相干的人。夏霖代理过的杀死城管的小贩崔英杰的父亲和哥哥都被拒之门外。</p>
+<p>
+一直在场外等候、和夏霖一样同为郭玉闪律师的李瑾告诉德国之声，她在开庭前进入法院，也要求旁听，无人理应，她从法警那里获悉，最后一个可以旁听的名额给了本院的人。因此，李瑾认为"公开庭审就是一个笑话"。</p>
+<p>
+夏霖曾代理艾未未发课税案、冉云飞、谭作人、浦志强和郭玉闪等海内外关注的维权案件，于2014年11月8日以涉嫌赌博、诈骗罪被警方从家中带走。</p>
+<p>
+6月14日夏霖案召开庭前会议，律师丁锡奎翌日向德国之声介绍，夏霖申请包括浦志强、郭玉闪等证人以及受害人出庭作证，但是法院都没有同意。</p>
+<p>
+丁锡奎说：“我们认为要排除所有证据，因为取证程序是非法的，立案是非法的。他们因为夏霖的律师职业行为和政治观点，就因为他代理了郭玉闪案而对其进行追诉，这违法了宪法的平等保护原则。"</p>
+<p>
+丁锡奎还说："他们甚至把夏霖的太太列为证人，所以原本想旁听的她也无法到场。因为根据规定，证人无法旁听。"</p>
+<p>
+<b>一拖再拖</b></p>
+<p>
+夏霖的妻子林茹几天前在维权网发文介绍，夏霖自被北京警方带走已经超过一年半，"从公安到检察院到法院，一次次的延期，几乎已经将诉讼程序上可以用的时间全部用足。在最开始的长达三个月的时间里， 律师一次又一次的申请会见从未被允许过，从未能依法会见夏霖。"</p>
+<p>
+中国政法大学副教授萧瀚14日在微信公众号"诗与帝国"上发文指出："北京市公安局办案警方在侦查阶段涉嫌长期非法剥夺夏霖的律师会见权，以其拒绝安排会见的理由而论，恣意歪曲甚至践踏法律已经到了完全肆意妄为的地步。"</p>
+<p>
+萧瀚认为，该案"比普通的同类案件多延期七次"，"一个案情如此简单的案件，警方却需要自行申请二次延期侦查，检方退侦二次，延长审查起诉三次。这一极度不正常的现象，处处显示出警方与检方涉嫌超期羁押夏霖。"</p>
+<p>
+萧瀚对各个阶段的"蹊跷延期"的解读是："法院主审法官看了卷宗后觉得没法开庭--案子做得不地道才会觉得没法开庭，不然一个诈骗罪有什么好一延再延的。"</p>
+<p>
+<b>"</b><b>不会是最后一个</b><b>"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337639/19185542" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19185542_404,00.jpg" alt="China Pu Zhiqiang" title="律师：夏霖申请包括浦志强（图中）、郭玉闪等证人出庭作证，但是被拒"></a>
+<p>律师：夏霖申请包括浦志强（图中）、郭玉闪等证人出庭作证，但是被拒</p>
+</div>
+<p>林茹还写道："夏霖被带走，到底是受政治案件所牵连，还是因自己的经济问题，外界有很多猜测，为此我也承受了巨大的精神压力。但随着我知道的事实越多，我越坚信他的无罪 --'诈骗案'的'受害人'无一是主动报案，而全是公安机关在带走夏霖后主动告知他们'夏霖涉嫌诈骗被抓'、要求他们'配合调查'的，有数人甚至是在被羁 押状态下做的笔录。"</p>
+<p>
+"夏霖在被拘留后的第一个30天里，侦查机关并没有询问涉嫌罪名的相关事实，而是大量询问夏霖以前承办或参与的'敏感'案件，如冉云飞案、谭作人案、艾未未案、浦志强案，以及当时正在代理的郭玉闪案和香港'占中'事件，" 林茹如是写道。在文章最后，林茹强调："我也知道，夏霖不是第一个、也不会是最后一个因代理案件而惹上'麻烦'的律师。"　</p>
+<p>
+萧瀚在有关夏霖的文章中还指出："夏霖案的司法程序时间线，包含着从警方、检方、法方累计共10次的期限延期，这或许预示着一个泥案正在如何被制作成所谓铁案、钢案的过程，只是这个过程尚未终结，正在进入最后阶段罢了。"</p>
+<p>
+萧瀚另外坦言："出于谨慎，我向来很少讨论司法程序正在进行的刑事案件的实体问题，但夏霖案不得不讨论，这不只是涉及夏霖个人的名誉问题，还涉及北京检方涉嫌配合北京警方制作假案的问题。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8aR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在德土耳其裔调查：半数认为宗教高于法律</a>
 </h2>
 <p>
@@ -389,7 +441,7 @@ rechts
 <i><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8WA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国女议员被害 犯罪者动机不明</a>
 </h2>
@@ -833,74 +885,6 @@ rechts
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8C7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">圣彼得堡经济论坛 欧盟政要重又现身</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)自从俄罗斯吞并克里米亚、并暗中支持乌克兰东部分离势力之后，莫斯科就遭到了西方国家的孤立。欧盟以及美国都出台了针对俄罗斯的制裁措施，"八国集团"也缩水为"七国集团 "。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%B9%E5%85%8B%E4%B8%8D%E8%A6%81%E6%9C%9F%E5%BE%85%E6%88%91%E8%AE%BF%E4%BF%84%E6%97%B6%E5%8F%96%E6%B6%88%E5%AF%B9%E5%85%B6%E7%9A%84%E5%88%B6%E8%A3%81/a-19297086" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">容克：不要期待我访俄时取消对其的制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟委员会主席容克表示，不要指望他访问俄罗斯期间取消对该国的经济制裁。但德国政府却在考虑逐步放松制裁的方案。 (01.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E8%AE%BF%E9%97%AE%E5%B8%8C%E8%85%8A-%E5%AF%BB%E6%B1%82%E5%AF%86%E5%88%87%E5%90%88%E4%BD%9C/a-19290164" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京访问希腊 寻求密切合作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯总统普京访问希腊。这是他自去年二月以来首次出访欧盟国家。周五，普京总统在雅典与希腊总理齐普拉斯举行了会晤。
-(28.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%80%83%E8%99%91%E6%94%BE%E6%9D%BE%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E5%88%B6%E8%A3%81/a-19287030" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府考虑放松对俄罗斯制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国政府考虑谨慎地放松对俄罗斯的制裁。德外长施泰因迈尔对《明镜》周刊表示，制裁本身并非目的。他说，如果明斯克协定的落实取得进步，也可以讨论放松制裁。 (27.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-过去两年间，缺席圣彼得堡论坛的，不仅仅是西方国家的政要。许多在俄罗斯开展长期业务的西方大型企业也没有在"俄罗斯达沃斯"上露面。</p>
-<p>
-今年的情况则有所不同。意大利总理伦齐(Matteo Renzi)、欧盟委员会主席容克(Jean-Claude Juncker)等欧盟政要将出席圣彼得堡论坛。这有可能暗示欧洲方面有意松动对俄罗斯的制裁措施。目前，欧盟对俄制裁主要包括停止向俄罗斯企业提供长期贷款等措施。作为反制，俄罗斯方面则禁止从欧盟进口某些农产品，这对希腊等相对依赖农业的欧洲国家构成了重大打击。</p>
-<p>
-周四，容克于圣彼得堡经济论坛上进行了演讲。这也是克里米亚遭吞并后，到访俄罗斯的最高级别欧盟政要。容克在讲话中称，欧盟与俄罗斯进行对话符合双方的利益；不过他同时也指出，真正的问题也不容忽略。容克的发言人此前曾表示，容克发表讲话并不代表欧盟将解除制裁；两个月后，欧盟将再次审议制裁事项。</p>
-<p>
-意大利总理伦齐也在论坛上进行发言。和希腊相似，俄罗斯的欧盟农产品进口禁令对意大利也构成了重大影响。目前，莫斯科方面正在寻求维系与罗马的良好关系。去年10月，普京访问意大利，受到了该国政要的热烈欢迎。这与其他国家对莫斯科的冷淡态度形成了鲜明反差。伦齐将到访的普京称为"亲爱的总统先生"，而且也未曾对俄罗斯在乌克兰危机中的角色提出批评。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19336071/18507442" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18507442_404,00.jpg" alt="Russland Italien Putin und Renzi bei Expo 2015 in Mailand" title="去年访问意大利时，普京被伦齐称为“亲爱的总统先生”。"></a>
-<p>去年访问意大利时，普京被伦齐称为“亲爱的总统先生”。</p>
-</div> <p>
-<b>美国政府：企业应爱惜自己的名誉</b></p>
-<p>
-前两年缺席论坛的欧洲经济界代表，今年也重新现身圣彼得堡，其中包括英国石油、雀巢集团等大企业的老总，这些企业都在俄罗斯参与一些长期的项目。</p>
-<p>
-对于俄罗斯而言，企业界高管出席论坛意味着欧洲商界并没有跟从政界的制裁意图。俄罗斯外长拉夫罗夫(Sergey Lavrov)周三表示，俄方不会到处游说欧美解除制裁。他说："应该让那些推动制裁的人自己决定，让他们决定如何对付自己制造的僵局。但是这个僵局现在正在慢慢消失，圣彼得堡论坛的与会名单就证明了这一点。"</p>
-<p>
-美国能源企业埃克森美孚公司也将出席此次论坛。白宫方面则迫切地想要将其称为"例外情况"。美国国务院发言人科尔比(John Kirby)认为，美国企业前往俄罗斯将面临"经济上以及名誉上的风险，尤其是和俄罗斯政府高层的互动。"科尔比强调，莫斯科政府悍然无视国际法基本原则，军事入侵邻国。这名发言人还指出，那些决定不去圣彼得堡的企业都意识到，参加此论坛会向外界传递错误的信息，让人以为他们认可俄罗斯的行为。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
