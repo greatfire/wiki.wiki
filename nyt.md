@@ -136,15 +136,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/china-didi-chuxing/" target="nyt-mirror">滴滴再融资73亿美元，拼车应用“烧钱大战”加剧</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/china-didi-chuxing/" target="nyt-mirror">���滴再融资73亿美元，拼车应用“烧钱大战”加剧</a>
 </h2>
 <p>滴滴出行的估值达到280亿美元，与主要竞争对手优步的竞争白热化。相比滴滴的持续融资，优步打算将其他市场获得的利润投入中国。此外，优步还在小城市向滴滴施压。                CHINATOPIX, via Associated Press                一名司机在上海的一处滴滴出行车辆停靠点等待乘客。滴滴出行和优步一直处于烧钱大战之中。                香港——中国拥有比其他任何国家都多的互联网用户，还有一个快速壮大的中产阶级，由此成为全球最炙手可热的市场之一。拼车应用市场最近出现的融资动作则显示出，这也是最昂贵的市场之一。中国打车软件滴滴出行周四表示...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160617/jo-cox-british-mp/" target="nyt-mirror">英国女议员惨遭枪杀，生前支持英国留在欧盟</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/china-didi-chuxing/" target="nyt-mirror">滴滴再融资73亿美元，拼车应用“烧钱大战”加剧</a>
 </h2>
-<p>41岁的工党女议员考克斯在与选民会面后遭枪杀，震动英国政坛，留欧和退欧阵营双方停止了拉票活动。考克斯生前支持留在欧盟。英国枪支管制严格，罕见政治暴力事件。                Oli Scarff/Agence France-Presse — Getty Images                警方痕检人员在英格兰伯斯托尔的一座图书馆外检查鞋子。本周四，英国下院议员乔·考克斯在那里遭枪击身亡。                                    Yui Mok/Press Association, via Associated Press            ...</p>
+<p>滴滴出行的估值达到280亿美元，与主要竞争对手优步的竞争白热化。相比滴滴的持续融资，优步打算将其他市场获得的利润投入中国。此外，优步还在小城市向滴滴施压。                CHINATOPIX, via Associated Press                一名司机在上海的一处滴滴出行车辆停靠点等待乘客。滴滴出行和优步一直处于烧钱大战之中。                香港——中国拥有比其他任何国家都多的互联网用户，还有一个快速壮大的中产阶级，由此成为全球最炙手可热的市场之一。拼车应用市场最近出现的融资动作则显示出，这也是最昂贵的市场之一。中国打车软件滴滴出行周四表示...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

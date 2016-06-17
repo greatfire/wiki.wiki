@@ -51,7 +51,7 @@
 </h2>
 <p>希拉里在新泽西州初选胜出，向取得民主党总统选举提名又进一步。</p>
 <p>
-	<small> ============== 9天前</small>
+	<small> ============== 10天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_south_china_sea_china_maritime_philippines" target="bbc-mirror">中国发表南海仲裁案声明：中菲应展开双边谈判</a>
 </h2>
