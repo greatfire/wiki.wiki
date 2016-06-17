@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8xK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周永康侄子获刑12年，被罚5900万</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一年前，曾有着中国"安全沙皇"之称的周永康被判处无期徒刑--这位前中共政治局常委、政法委书记成为了习近平反腐运动以来级别最高的落马官员。</p>
+<p>
+如今，他的身边人也纷纷获刑：其妻贾晓晔因受贿罪被判处9年有期徒刑；
+<a href="http://dw.com/zh/%E5%91%A8%E6%B0%B8%E5%BA%B7%E5%A6%BB%E5%84%BF%E5%9B%A0%E5%8F%97%E8%B4%BF%E7%BD%AA%E8%A2%AB%E5%88%A4%E5%88%91/a-19331150">其子周滨获刑18年</a>，同时被处以3.5亿元的巨额罚款；本周五传出消息，周永康的侄子周锋也被判处有期徒刑12年，并处以5900万元罚款。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19338998/18512158" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18512158_401,00.jpg" alt="China Zhou Yongkang ehemaliger Polizeichef " title="2015年6月周永康在天津出庭受审"></a>
+<p>2015年6月周永康在天津出庭受审</p>
+</div> <p>
+据中国媒体《新京报》报道，湖北宜昌市夷陵区人民法院周五（6月17日）做出了上述判决，其中周锋的罪名是"虚开增值税专用发票罪"和"利用影响力受贿罪"。</p>
+<p>
+报道称，周锋在宣判后表示，服从法庭判决，不上诉。此前，贾晓晔和周滨也做出了同样不上诉的决定。三人的受审地都在湖北宜昌。</p>
+<p>
+在周永康落马后，中国官媒刊文盘点周的关系网，称他的麾下曾聚集着"四大帮派"（"秘书帮"、"石油系"、"政法系"、"四川系"）。如今，他的老部下多因贪腐问题而遭查、获刑。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8y6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯田径队继续被禁赛 无缘里约奥运会</a>
 </h2>
 <p>
@@ -30,7 +59,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8st?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">医生提醒：德国每年上万名儿童受虐</a>
 </h2>
@@ -812,39 +841,6 @@ rechts
 </div>
 <p>
 袭击发生后，英国首相卡梅伦办公室表示非常关切。考克斯代表自2015年起，代表在野党工党进入英国下议院。此前，她曾在发展援助 组织乐施会(Oxfam)以及盖茨基金会工作。现年41岁的她，是两个孩子的妈妈。</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8Dz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">万达成为国际篮联顶级赞助商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据所签协议，从2016至2033年，万达和国际篮联建立战略伙伴关系，成为国际篮联顶级赞助商。</p>
-<p>
-双方未透露合同费数量。</p>
-<p>
-万达新近刚获得国际足联顶级赞助商身份。此外，万达集团还拥有本年度欧洲冠军杯决赛队之一马德里竞技足球俱乐部（Atlético Madrid）20％的股权。</p>
-<p>
-在与国际篮联的合作框架内，万达旗下的瑞士盈方体育传媒（Infront Sports & Media）将获得至２０３３年的世界杯篮球赛的赞助权；欧洲杯赛在内的男子、女子各大洲杯赛也属于新的赞助项目。盈方体育传媒董事长是前国际足联主席布拉特（Joseph S. Blatter）的侄子、瑞士人菲利浦·布拉特（Philippe Blatter）。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19336187/19132082" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19132082_404,00.jpg" alt="China Wanda Group - Vorstandsvorsitzender Wang Jianlin" title="万达2016年3月刚与国际足联缔结战略伙伴关系"></a>
-<p>万达2016年3月刚与国际足联缔结战略伙伴关系</p>
-</div> <p>
-王健林称，万达与国际篮联的伙伴关系不仅是为现有的赛事作宣传，更重要的是，创办新赛事、扩大国际篮联的影响力。国际篮联秘书长鲍曼（Patrick Baumann）称，没有比与万达这个中国头号企业联姻更好的事情了。</p>
-<p>
-下一届世界杯篮球赛将于2019年在中国举行。</p>
-<p>
-从2017年11月起，国际篮联开始推出仿照足球世界杯赛的新赛制，实施主客场预选赛，世界杯赛的参赛队数量将从目前的24支扩大到32支。</p>
-<p>
-万达今年3月以数亿欧元的价格购得国际足联赞助商身份，合同期至2030年。</p>
-<p>
-中国媒体报道称，作为世界公认的第二大球的篮球运动在中国有广泛群众基础，篮球人口达3亿，为世界之最；职业联赛发展良好，市场潜力巨大，万达集团和国际篮联的战略合作占据天时地利，世界篮球运动将迎来全新时代。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
