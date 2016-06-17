@@ -17,6 +17,156 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8eY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林荣基事件延烧 李波否认“在港被拘”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在当地时间周四（6月16日）举行的记者会上，林荣基表示回到香港后曾与铜锣湾书店股东李波见面，对方承认是在香港被人带回大陆，而非此前对外界所称"自愿回大陆接受调查"。林荣基更表示，负责对他们进行调查的并非一般大陆警方、国安或军方，而是"中央专案组"。</p>
+<p>
+针对林荣基的这些说法，李波在其个人脸书帐号上发文否认："我在和林荣基谈话时，根本没有提到过我怎样返回内地的事，更没有跟他说过'非自愿被带返内地'或类似的话"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B8%93%E7%A8%BF%E6%9E%97%E8%8D%A3%E5%9F%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E4%BA%B2%E5%8E%86%E8%AE%B0/a-19337175" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港专稿：林荣基记者会亲历记</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>铜锣湾书店店长林荣基失踪近八个月后，突然宣布召开记者会，并披露过去半年经历，除了受压被迫撒谎，他亦形容自己为“孤立无援”。 本网记者从新闻发布会现场发回报道。 (16.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%87%8D%E7%A3%85%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E5%BA%97%E9%95%BF%E9%80%8F%E9%9C%B2%E5%A4%B1%E8%B8%AA%E5%86%85%E5%B9%95/a-19336709" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重磅：铜锣湾书店店长透露“失踪”内幕</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>6月16日，“失踪”近8个月并于两天前突然从内地返港的香港铜锣湾书店店长林荣基突然召开记者会，向公众透露了大量在内地被关押的细节，包括被要求交出给客户名录、铜锣湾书店股东李波曾对他承认自己是在香港被人带返大陆的。 (16.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A1%82%E6%B0%91%E6%B5%B7%E5%A5%B3%E5%84%BF%E5%87%BA%E5%B8%AD%E7%BE%8E%E5%9B%BD%E4%BC%9A%E5%90%AC%E8%AF%81%E4%BC%9A-%E7%9B%BC%E7%BE%8E%E5%8A%A9%E7%88%B6%E8%8E%B7%E9%87%8A/a-19281559" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">桂民海女儿出席美国会听证会 盼美助父获释</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>铜锣湾书店书商桂民海的女儿周二出席美国国会听证会，呼吁美国当局协助结束其父亲在中国被“非法扣押”的情况。 (25.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E6%B3%A2%E8%BF%94%E6%B8%AF%E9%94%80%E6%A1%88%E6%AC%A1%E6%97%A5-%E5%86%8D%E5%BA%A6%E5%89%8D%E5%BE%80%E5%86%85%E5%9C%B0/a-19142837" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李波返港销案次日 再度前往内地</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据港媒报道，周四下午返回香港的铜锣湾书店股东李波，周五早晨乘坐一辆中港牌照的黑色七人车过关前往内地。 (25.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B9%A6%E5%95%86%E6%9D%8E%E6%B3%A2%E8%BF%94%E6%B8%AF-%E8%A6%81%E6%B1%82%E9%94%80%E6%A1%88/a-19140926" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港书商李波返港 要求销案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>失踪多月的香港书商李波周四下午返回香港。他在与香港当局会面时表示，他是自愿前往内地，并不涉及绑架。他还要求香港警方注销与他有关的失踪案件。 (24.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%B1%E8%B8%AA%E4%B9%A6%E5%BA%97%E4%BA%BA%E5%91%98%E4%BF%9D%E9%87%8A%E5%90%8E%E5%86%8D%E7%8E%B0%E8%BA%AB%E9%A6%99%E6%B8%AF/a-19121887" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">失踪书店人员保释后再现身香港</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>铜锣湾书店母公司的总经理助理张志平日前在香港街头接受媒体采访称，自己获准取保候审之后已经可以自由往返于香港内地之间，并否认之前“认罪”是出于胁迫。 (17.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>李波还表示，"我配合调查的是宁波公安机关，没听说过'中央专案组'这回事"。</p>
+<p>
+据媒体报道，周五当天，大批记者聚集李波住所楼下守候，但并没看到李波离开寓所。</p>
+<p>
+对于李波的否认和其他质疑意见，周四陪伴林荣基出席记者会的香港立法委员何俊仁表示，目前事件出现不同版本，相信大众可以简单用常识判断谁更可信。他还透露，林荣基将出席泛民阵营周六（6月18日）组织的游行集会。</p>
+<p>
+<b>是否"跨境执法"成争议焦点</b></p>
+<p>
+2015年10月至12月期间，以销售"禁书"知名的香港铜锣湾书店五名相关人士相继失踪，引爆"铜锣湾书店事件"。各界此后关注的两大焦点分别集中在"言论与出版自由"和"一国两制"的问题上。就前者而言，人们关心的问题是"铜锣湾书店五子"是否因为出版描写中共官场及领导人感情逸事的书籍而遭到整肃或威胁。而就后者而言，如果有关大陆执法人员直接到香港扣押嫌疑人的指控成立，将是对"一国两制"的极大冲击。</p>
+<p>
+有鉴于此，香港特区政府在林荣基举行记者会之后随即发表声明，表示警方将主动联络林荣基了解情况，此外声明中还表示："香港以外的执法机关，包括内地和海外的执法机关，在香港无权执法。所有香港境外的执法人员如果在香港执法，是违反香港法律，及不能接受的。"</p>
+<p>
+香港署理行政长官、财政司司长曾俊华也表示，特区政府一直非常重视香港居民的人身安全，会继续坚决依法保障香港市民的权利及自由。</p>
+<p>
+立法会保安事务委员会主席、民建联立法委员叶国谦则表示，内地机关只是让林荣基提供资料，林在香港仍有自由，并没有涉及"跨境执法"，"如果他被（内地）人用刀顶住脖子，才是跨境执法"。</p>
+<p>
+与民建联被视为同属亲北京"建制派"的新民党立法会议员田北辰表示，林荣基与李波说法不一致，事件成为"罗生门"，纠缠下去没有意义。他表示将以全国人大代表身份向北京中央政府表达意见。</p>
+<p>
+田北辰去年3月曾向中国人大常委办公室发信，要求澄清李波事件是否涉及"跨境执法"，但迄今没有得到回复。</p>
+<p>
+与此同时，多名泛民派议员则要求立法会及相关事务委员会对"林荣基事件"展开讨论。公民党议员杨岳桥还要求特区政府向中央政府提出严正交涉。</p>
+<p>
+德国之声就"林荣基事件"致电中国中央政府驻香港特区联络办公室（中联办），但没有得到回复。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337834/19337310" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19337310_401,00.jpg" alt="Hongkong Protest Verhaftung Lam Wing-kee " title="香港泛民支持者在中联办门前声援林荣基"></a>
+<p>香港泛民支持者在中联办门前声援林荣基</p>
+</div> <p>
+<b>北京的回应</b></p>
+<p>
+据香港多家传媒报道，中国外交部发言人华春莹在周五举行的例行新闻发布会上表示，宁波公安机构已经接受一家香港传媒采访并澄清事实。她强调，林荣基是中国公民，在内地违法中国法律，中国部门当然有权依法处理。在被问及"铜锣湾书店五子"中唯一仍未回到香港的店主桂民海情况时，华春莹表示没有新消息可提供。到本文截稿时，中国外交部官方网站的"发言人表态"栏目中还没有相关内容。</p>
+<p>
+据信，华春莹所说的报道应指香港《星岛日报》周五刊登的一篇文章。该报记者称，曾致电宁波警方询问林荣基所说情况。一名负责该案的民警透露，林荣基等人"明知违反内地法律，长期向内地非法销售大量未经有关部门许可的书籍，涉非法经营罪。"</p>
+<p>
+该名民警指称，林荣基在2013年10月至2015年10月间，"采取伪装封面等手段，以直邮或由内地涉案人员胡某等人转寄的方式，将书籍销售给内地购书人，并通过在内地申办银行卡收取书款。</p>
+<p>
+该报还引述该名民警称，林荣基及同样涉案的胡姓女友因为"自身原因"，主动书写了不聘请律师、不会见家人的声明。</p>
+<p>
+报道称，宁波警方表示，鉴于林目前的情况，"办案部门将适时提请启动与香港警方的相关工作机制。"</p>
+<p>
+中国官媒《环球时报》周五也发表题为《铜锣湾店长"翻供"的实质内容不多》的社评，是内地媒体罕见提及该起事件的一篇评论。文章称林荣基本人承认自己是在深圳被抓，因此没有"跨境执法"的问题。此外，"林一回到香港就开这个记者会，并且不担心自己的安全，这从一个侧面也证明了香港的自由。"</p>
+<p>
+《环球时报》社评中也提到林荣基有关"电视认罪有导演有台词"的说法，并承认"电视认罪"在内地也引发争议，舆论效果见仁见智，但这种做法是否妥当，"与有关方面对林荣基采取的措施是否合法是两回事。"</p>
+<p>
+目前"环球网"上的这篇社评已经被撤下，其他内地网站的大部分转载文章也遭删除。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J8em?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：英国全民公投应延后举行</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国处在震惊中。不仅如此。很多对英国的全民公投感兴趣的欧洲人、很多在布鲁塞尔担负重任的欧洲人，同样震惊。人们不能不自问：这一切值得吗？有关英国所走路线的政治争执导致了一个人的死亡，这怎么可以？</p>
+<p>
+那位怯懦的凶手似乎是因恨而杀人。遇害女议员哀伤的丈夫也这么看。对政界人士的仇恨、对上层的仇恨、对那个完全错误的欧盟图像的仇恨。它不仅是对一位母亲、一个政治天才的阴险而毫无意义的谋杀，它也是对英国民主制度的攻击。事情怎么会发展到这一步的？</p>
+<p>
+两边阵营都以罕见的无情态度、令人难以置信的诬陷战、说谎、错误数字、荒唐言辞及耸人听闻的手段，毒化了政治气候。"退盟"的赞成者挥舞"希特勒"、"苏联"、"入侵"和"难民潮"大棒，恐吓人们；"退盟"的反对者们则强调世界和平、富裕生活和欧洲将整个儿受到威胁。反对者们虽也制造害怕情绪，但远未像右翼民粹主义的"退出"运动那么偏激。教条主义的独立党主席法拉奇（Nigel Farage）应该自问，是不是把弦绷得太紧了。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19337848/18472405" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18472405_404,00.jpg" alt="Riegert Bernd Kommentarbild App" title="本文作者"></a>
+<p>本文作者</p>
+</div>
+<p>极右翼政党-"英国优先"党走得更远。该党在网页上声称，仇恨白人左翼人士和批评性记者。凶手在实施这一令人不齿的行为时是否呼喊过"英国优先"的口号，目前尚不清楚，但有目击者称，凶手就是这么做的。"英国优先"党的一名发言人恬不知耻地否认两者间有任何关联，并攻击媒体的相关报道。</p>
+<p>
+虽然，英国各政党、激烈的全民公决宣传战中的各阵营对此次犯罪行为不负法律责任，但有政治责任，要对可能使作案人受到鼓动的那种氛围的产生承担责任。联合王国在同北爱尔兰恐怖主义分子的冲突中经历过政治谋杀。然而，最后一次刺杀议员的犯罪行为发生在26年前。</p>
+<p>
+在德国，政治情绪也越来越富于攻击性。围绕难民政策，来自右翼和左翼的有政治动机的暴力在增加。在德国，也发生过类似于谋杀考克斯行为的刺杀事件。所幸，前社民党总理候选人拉方丹（Oskar Lafontaine，１９９０）、前联邦内政部长朔伊布勒（Wolfang Schäuble，１９９０）以及前科隆市长候选人雷克尔（Henriette Reker，２０１５）活了下来。（译者注：拉方丹，朔伊布勒和雷克尔曾分别在选战或政治集会期间遭到"精神错乱者"刺杀受重伤，基民盟籍的朔伊布勒还落下下肢瘫痪，但三人均得以幸存。）</p>
+<p>
+根据现计划，一周后，英国人要举行全民公投，决定是否退出欧盟。现在，这还可能吗？欧盟的赞同者暂停宣传战２４小时，"退盟"阵营也已跟进。但是，停战一天是不够的：全民公决应延后数星期，以便使情绪平静下来，清除宣传战里的害怕和仇恨。现在，应该退后一步，并扪心自问，事情怎么会发展到这一步？我们真的愿意继续这么下去吗？至少，这一点是眼下的英国有欠于考克斯及其家属的。</p>
+<p>
+<em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8bP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“公开庭审就是一个笑话”</a>
 </h2>
 <p>
@@ -222,7 +372,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8RN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟与俄罗斯在圣彼德堡重新接近</a>
 </h2>
@@ -794,67 +944,6 @@ rechts
 当然莫斯科方面也已经对北约的新驻军计划作出了反应。早在5月份，俄罗斯外交部高级官员克林（Andrei Kelin）表示对北约增兵的计划抱有巨大的担忧。俄罗斯国防部也多次宣布，到今年年底将会在俄罗斯西部军区增加部署3个师的部队（每个师有1万兵力）以及5个装备有核武器的团。就在北约国防部长在布鲁塞尔开会的同时，俄罗斯总统普京还宣布要对预备役部队的准备就绪情况进行审核。但莫斯科方面表示，这只是一个时间上的巧合。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J7Lu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">搜索人员找到多处埃航MS804客机残骸</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 埃及调查当局透露，发现客机残骸的法国深海科研船"莱斯布里奇号"(John Lethbridge)已经向调查人员传回了海底残骸的图片。莱斯布里奇号除了载有定位设备，还携带了一具深海探测机器人，最深能够下潜至6000米。目前，调查人员正在大约74平方公里的海域内搜索残骸，搜索区内最深处约为3000米。</p>
-<p>
-调查人员现在迫切地想要知道失事客机两个黑匣子的方位，以便尽快打捞。6月初，法国海军已经接受到了其中一个黑匣子发出的无线电信号，不过并没能对其成功定位。目前民航客机黑匣子的水下无线电发射器，其电池电量大约只能支撑5个星期左右。调查人员估算，黑匣子大约会在5月24日前后电量耗尽、停止发送无线电信号。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19332834/19267960" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19267960_404,00.jpg" alt="Ägypten Flugzeug A320 der EgyptAir" title="失事原因解开还有赖于黑匣子"></a>
-<p>失事原因解开还有赖于黑匣子</p>
-</div> <p>
-埃及航空MS804航班于今年5月19日坠毁于地中海东部海域。该航班从巴黎起飞，目的地是开罗，事发时机上载有66人。调查当局至今没有排除客机遭袭击的可能性。此前，法国空难调查局曾透露，飞机在坠毁前曾向地面自动发送多条机舱火警信息：系统先是报告了卫生间内出现烟雾，随后报告电子设备舱发生火灾。一度还有传言称，飞机坠毁前曾发生爆炸，不过调查人员驳斥了这一消息，认为这只是无端的猜测。真实的空难原因，还有赖于黑匣子数据的解读。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J7Lx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">不顾反对会见达赖喇嘛  奥巴马惹恼中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这是奥巴马在过去八年任期内第四次在白宫接见达赖喇嘛。此次闭门会议的地点是白宫的地图室，媒体没有受到邀请。白宫发言人厄尼思特（Josh Earnest）说，地点的选择突出了"他们见面的个人性质"， 这是总统不在通常会见外国元首的椭圆办公室会晤达赖喇嘛的原因。</p>
-<p>
-厄尼思特介绍，奥巴马感谢达赖喇嘛就奥兰多枪击事件表示的慰问。这名发言人补充道，奥巴马表示对达赖喇嘛有着"热烈的个人感情"，并支持维护"西藏独特的宗教、文化和语言传统"。厄尼思特同时强调，美国的西藏政策没有改变，承认西藏是中国的一部分。</p>
-<p>
-达赖喇嘛周三在会面后接受福克斯新闻台采访时表示，他和奥巴马谈到西藏的现状。达赖喇嘛否认在寻求独立。他说，西藏留在中国符合西藏利益，"但前提是我们要有全权保障自己的文化、浓厚的佛学知识，佛教哲学知识等"。</p>
-<p>
-达赖喇嘛在采访中还提到，习近平也说过，佛教是中国文化的一个重要组成部分。</p>
-<p>
-<b>"西藏牌"</b></p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19332837/17450328" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17450328_401,00.jpg" alt="Barack Obama empfängt den Dalai Lama" title="2014年2月，奥巴马与达赖喇嘛也在白宫地图室会晤"></a>
-<p>2014年2月，奥巴马与达赖喇嘛也在白宫地图室会晤</p>
-</div>
-<p>中国官方将诺贝尔和平奖得主达赖喇嘛称作"西藏分裂主义分子"、"披着羊皮的狼"，但奥巴马则称达赖喇嘛是"好朋友"。</p>
-<p>
-奥巴马与达赖喇嘛会晤前，中国外交 部发言人陆慷15日在例行
-<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%8B%9F%E8%A7%81%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B-%E4%B8%AD%E5%9B%BD%E4%B8%8D%E4%B9%90%E6%84%8F/a-19331699">记者会</a>上表示："中国外交部已向美国驻华使馆提出严正交涉，对美方有关安排表示坚决反对。中方强调，西藏事务是中国内政，任何外 国无权干涉。"他还表示，"第十四世达赖喇嘛不是一个单纯的宗教人士，而是长期打着宗教幌子从事反华分裂活动的政治流亡者。美方如果安排上述会见，将会向 '藏独'分裂势力发出错误信号， 损害中美互信与合作。中方敦促美方信守"承认西藏是中国一部分、不支持西藏独立"的承诺，停止对'藏独'势力的任何支持。"</p>
-<p>
-中国官媒新华社在一篇英文评论文章中指出美国应停止打"西藏牌"，并指责美国通过举行会晤破坏其不支持西藏的承诺。文章写道："严重破坏了中美关系，深深地伤害了中国人民的感情。"</p>
-<p>
-该篇评论还写道："支持藏独是明显干涉中国内政的行为，严重违反国际关系准则的。打'西藏牌"显示美国政府正在透支其政治信用和国际声誉。"</p>
-<p>
-这篇评论暂时还没有出现在新华社中文页面上。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
