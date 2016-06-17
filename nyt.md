@@ -50,7 +50,13 @@
 </h2>
 <p>基于中国人的大一统思想，新疆虽然和北京远隔千里，但也必须使用北京时间。在这里，作息规律与太阳无关，店铺营业到凌晨，学生在半夜参加全国性考试。                Antonio de Luca                                 有些日子里，太阳直到上午10点或更晚才升起。人们下午2点之后才吃午饭，或者甚至是下午4点，如果他们不着急的话。学校放学的时间这么晚，以至于孩子们都赶不上回家看他们喜爱的卡通节目。为什么在中国的乌鲁木齐，时钟与日出日落的时间有这么大的偏差？这是因为毛泽东和共产党渴望统一的控制而遗留下来的。虽然中国从东到西几乎与美国大陆一样宽，但是全...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160617/in-a-race-to-save-a-man-on-the-tracks-a-reminder-of-whats-good-in-the-world/" target="nyt-mirror">纽约地铁惊险一幕，让人看到人间的美好</a>
+</h2>
+<p>目击者在纽约地铁里用手机记录下惊险的一幕。一名男子突然晕倒跌下铁轨，在场的陌生人立即跳下铁轨将其救起。在丑闻和恐袭频频发生的年代，这样的情景让人感动。                Gothamist.com                周五，三名男子在曼哈顿的一个地铁站跳下铁轨，救起一名从站台上晕倒后跌下的男子。                按理说，在春末一个明媚的周五下午，苏梅娅·图利克(Sumeja Tulic)完全有理由享受在纽约街头散步的时光。九个月前，她从伦敦来到纽约攻读硕士学位。“天气好的时候，你没有理由情绪低落，感到抑郁，或者对这座城市有什么不满，”图利克说。不过，她在纽约...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-taiwan-puzangalan-choir/" target="nyt-mirror">唱中华民国国歌的台湾儿童合唱团被中国封杀</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160616/gawker-article-on-trumps-hair-draws-lawsuit-threat/" target="nyt-mirror">谈论特朗普的头发，高客传媒惹麻烦</a>
 </h2>
 <p>特朗普的满头金发是假的？一家传媒公司因为刊文讨论此事，接到了律师信。律师代表一家头发诊所，指责这篇文章诽谤和侵犯隐私，威胁提起诉讼。                Damon Winter/The New York Times                稳获共和党总统提名的唐纳德·J·特朗普                                    Gerardo Mora/Getty Images                    退役摔跤运动员哈尔克·霍根和他的律师查尔斯·哈德。                    唐纳德·J·特朗普(Donald J. Trump)...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/cc16oralhistory-lijinlong/" target="nyt-mirror">文革口述史：在禁欲的时代，我偷听敌台</a>
-</h2>
-<p>李金龙的父亲曾是国民党将领傅作义的属下，他因此从小受到歧视。文革一来，十几岁的他在学校见证老师挨斗，在工厂经历了各种运动，后来因偷听“敌台”而了解一些真相。                Associated Press                1967年，在北京，一面墙上贴满了海报，写着关于文革的新闻以及毛主席语录。                                    Courtesy of Li Jinlong                    1976年，李金龙于甘肃兰州。                                        Cour...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
