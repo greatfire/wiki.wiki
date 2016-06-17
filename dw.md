@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J8fW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">对手变队友：桑德斯宣布支持克林顿</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在美国民主党提名总统大选候选人的竞争中，桑德斯（Bernie Sanders）还不愿意承认失败。但在日前的一次演讲中，他也明确表示，愿意和党内竞争对手希拉里·克林顿进行合作。因为，归根到底未来几个月里的"主要政治任务"就是，确保"打败（共和党的）特朗普，而且要以明显的优势打败他"。桑德斯宣布，他本人愿意"很快进入在这一进程中自己所承担的角色"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%8B%E6%9E%97%E9%A1%BF%E8%B5%A2%E5%BE%97%E6%9C%80%E5%90%8E%E5%88%9D%E9%80%89-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%90%91%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%80%E7%82%AE/a-19330319" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">克林顿赢得最后初选 奥巴马向特朗普“开炮”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在本周二进行的民主党最后一轮初选中，克林顿把她最重要的对手甩在了身后。同时，已经宣布支持克林顿的美国总统奥巴马也开始正式把矛头指向特朗普。 (15.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%91%E8%B0%83%E5%85%8B%E6%9E%97%E9%A1%BF%E7%BB%A7%E7%BB%AD%E6%98%8E%E6%98%BE%E9%A2%86%E5%85%88%E4%BA%8E%E7%89%B9%E6%9C%97%E6%99%AE/a-19322992" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民调：克林顿继续明显领先于特朗普</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一份最新的民调结果显示，美国民主党候选人希拉里·克林顿比其共和党的对手多出11分。但初选的胜利和奥巴马的支持看上去并没有给她带来多少新的支持者。 (11.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A5%A5%E5%B7%B4%E9%A9%AC%E6%AD%A3%E5%BC%8F%E8%A1%A8%E6%80%81%E6%94%AF%E6%8C%81%E5%B8%8C%E6%8B%89%E9%87%8C/a-19320205" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">奥巴马正式表态支持希拉里</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>希拉里·克林顿的总统竞选现在正式获得奥巴马的支持。在同桑德斯会晤之后，奥巴马总统正式宣布支持希拉里竞选总统。尽管如此，参议员桑德斯仍将继续参加竞选。
+(10.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>但是自己的竞选活动还要继续，桑德斯在一段对拥护者发表的网络视频讲话中表示，这是为了让自己所倡仪的党内"政治革命"更加深入人心。他希望尽可能地与有望成为民主党候选人的克林顿共同努力，推进党的更新变革，"让它成为代表劳动者和年轻人的政党，而不是去代表那些富有的捐资者"。</p>
+<p>
+自称是"民主社会主义者"的桑德斯要求民主党回归最初的基本诉求：代表工人利益、公民权利，保护环境，保护妇女和同性恋群体的利益。"这就是政治革命的宗旨"，74岁的他表示。</p>
+<p>
+今年7月，希拉里·克林顿将在民主党党代会上正式被提名成为总统候选人。现任总统奥巴马最近也明确表示了对她的支持。克林顿获得提名基本没有悬念，因为在初选过程中，她获得的支持远远超过桑德斯。人们猜测，桑德斯应该很快就会正式宣布结束自己的竞选活动，这样民主党才能够团结一致，集中精力去迎战共和党候选人、亿万富豪特朗普。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8eY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林荣基事件延烧 李波否认“在港被拘”</a>
 </h2>
 <p>
@@ -134,7 +185,7 @@
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8em?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：英国全民公投应延后举行</a>
 </h2>
@@ -165,7 +216,7 @@
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8bP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“公开庭审就是一个笑话”</a>
 </h2>
@@ -897,53 +948,6 @@ rechts
 不过，目前， "马格勒布国家"- 摩洛哥、突尼斯和阿尔及利亚常常不让被遣返的避难申请人重新入境。</p>
 <p>
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><a href="mailto:yingyong@dingyue.info"><em>yingyong@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J7Po?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">威慑俄罗斯 北约增加在东欧驻军</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北约继续加强在其东翼的存在，尤其是在波罗的海沿岸国家和波兰。在俄罗斯吞并克里米亚并且持续在乌克兰边界进行大规模军事演习的背景下，北约各成员国的国防部长对他们感知到的来自莫斯科的威胁作出了反应。北约秘书长斯托尔滕贝格（Jens Stoltenberg）在布鲁塞尔召开的部长会议上表示，这是"自冷战结束以来对集体防卫进行的最大规模扩展"。立陶宛防长奥莱卡斯（Juozas Olekas）认为，俄罗斯入侵波罗的海诸国的可能性虽然很小，但也指出："我们不能排除这种可能性。"</p>
-<p>
-<b>在边线加强存在</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19333076/19327208" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19327208_404,00.jpg" alt="Belgien Brüssel NATO Generalsekretär Jens Stoltenberg während Pressekonferenz" title="北约秘书长斯托尔滕贝格"></a>
-<p>北约秘书长斯托尔滕贝格</p>
-</div>
-<p>主要是波罗的海沿岸的几个小国要求北约在自己的国土上增加军事存在。在7月初的华沙峰会上，北约将会正式提交相关计划。美国驻北约大使卢特（Douglas Lute）表示，从目前的迹象看，可能会有四个营的多国部队将会转移部署到波兰，每个营大约有八百到一千的兵力。德国、美国和英国应该会各承担一个营的领导责任。"德国已经做好承担责任的准备"，德国国防部长冯德莱恩表示。不过，究竟哪国部队将负责在哪里的驻扎任务，目前尚未分配确定。</p>
-<p>
-除了上述三支部队之外，还有计划驻扎波兰的一支部队尚没有领头的国家。美国正在试图说服加拿大来接这个班，因为很多欧洲的北约国家都以实力不足而推脱了。据北约外交官透露，南欧的成员国比如西班牙和意大利更愿意在北约的南翼集中精力应对非法移民问题。法国在这个问题上保持低调，是因为社会党领导的巴黎政府对华沙的保守派政府抱有强烈的不满。</p>
-<p>
-<b>为了不对俄罗斯违约</b></p>
-<p>
-在黑海沿岸、主要是北约成员国罗马尼亚的国土上，该军事联盟也计划增加军事存在。"对于东南欧地区，我们将会因地制宜地制定计划"，北约秘书长斯托尔滕贝格说。他所考虑的措施主要包括加强多国军队在那里的演习，但不会像在波罗的海国家那样直接驻军。</p>
-<p>
-所有额外增加的北约部队都需要遵从一个规则，那就是他们不能在昔日苏联领导的华沙条约所在地区的固定军营里永久驻扎，而是每次停驻几个月之后就解散，然后换别的部队再来"轮岗"。利用这个方法，就可以避免违反1997年北约和俄罗斯签署的条约规定，即北约不得在俄罗斯邻国永久驻扎"规模可观的"战斗部队。在德国的敦促之下，北约希望以此来继续遵守与俄罗斯的协议。但是也有不少东欧国家抱怨道，因为是俄罗斯先采取了咄咄逼人的攻势，所以北约根本不必再遵守这些条约。</p>
-<p>
-<b>新冷战时代来临？</b></p>
-<p>
-已经退役的前北约欧洲司令部总司令、美军上将布里德洛夫（Philip Breedlove）在三月份访问拉脱维亚的时候就已经明确指出北约的意图："这已经不再是多一重保险的问题了，而是在于威慑。"瑞典斯德哥尔摩和平研究所（SIPRI）的军事专家野人为，北约和俄罗斯之间的关系正在走向一种新形式的冷战。包括五角大楼也对此深信不疑。"俄罗斯正在倒退回到过去"，美国防长卡特5月初也这么说，"我们不是要把俄罗斯当作敌人。但是我们要捍卫我们的盟友、我们的国际秩序和我们的未来前景。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19333076/18713143" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18713143_404,00.jpg" alt="Russland Manöver Militär Armee Soldaten " title="俄罗斯军队2015年在西部地区军事演习资料照片"></a>
-<p>俄罗斯军队2015年在西部地区军事演习资料照片</p>
-</div>
-<p>"其实就这么几个营的兵力，他们不会真正向哪里开进的"，美国驻北约大使卢特在布鲁塞尔表示。对于北约在东线增加驻军会不会给俄罗斯造成威胁的问题，他表示，这些措施只是为了向莫斯科发出一个信号，并且提高俄罗斯一旦采取入侵之后所要面临的风险和可能付出的代价。</p>
-<p>
-当然莫斯科方面也已经对北约的新驻军计划作出了反应。早在5月份，俄罗斯外交部高级官员克林（Andrei Kelin）表示对北约增兵的计划抱有巨大的担忧。俄罗斯国防部也多次宣布，到今年年底将会在俄罗斯西部军区增加部署3个师的部队（每个师有1万兵力）以及5个装备有核武器的团。就在北约国防部长在布鲁塞尔开会的同时，俄罗斯总统普京还宣布要对预备役部队的准备就绪情况进行审核。但莫斯科方面表示，这只是一个时间上的巧合。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
