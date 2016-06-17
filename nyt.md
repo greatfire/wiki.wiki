@@ -32,7 +32,13 @@
 </h2>
 <p>林荣基称去年10月他被中国安全人员带往大陆，被独自关押长达五个月，遭受各种精神折磨，被迫招供。他表示自己不会再配合大陆，交出铜锣湾书店客户名单。香港——去年五名香港书商的失踪引发了国际社会的关注。本周四，在座无虚席的新闻发布会上，其中一名书商讲述了自己被中国大陆拘押数个月的经历。这名书商叫林荣基，他讲述了自己的经历：他于去年10月在香港与内地的边境遭到绑架，然后被单独关押了几个月，最终被迫招供。“我只能日日看着天，孤立无援。不可以请律师，不可以打电话给家人，”林荣基说。林荣基是唯一讲出自己失踪经历的书商。几个月前返回香港的其他几名书商拒绝谈及任何细节；其中一人声称是自愿去的内地。这些香港书商销...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/control-and-fear-what-mass-killings-and-domestic-violence-have-in-common/" target="nyt-mirror">家庭暴力和恐怖主义有什么共同之处</a>
+</h2>
+<p>数据显示，很多大规模枪击事件的行凶者也是家庭暴力的实施者。这种关联性该如何解释？社会学家的研究揭示出，这两种暴力行为的成因有极高的相似性。                    Autumn Parry/Daily Camera, via Associated Press                    周日，佛罗里达州奥兰多夜店枪击案中枪手的前妻西托拉·优素菲与她的未婚夫马西奥·迪亚斯在科罗拉多州博尔德的家门外。                                        via Agence France-Presse — Getty Images         ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪���？印度尼泊尔争执不休</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/alligator-child-florida-orlando-disney/" target="nyt-mirror">奥兰多迪士尼惨剧：2岁男童被鳄鱼拖走溺亡</a>
 </h2>
 <p>这名2岁男孩当时和家人在泻湖边趟水，一条鳄鱼拖走了他。父亲迅速下水和鳄鱼搏斗，但未能夺回孩子；搜救人员随后发现了尸体。据称事发的湖泊从未发生过鳄鱼袭击事件。                John Taggart/European Pressphoto Agency                奥兰多附近，迪士尼佛罗里达温泉度假大酒店的七海泻湖。两岁男孩莱恩·格雷夫斯周二晚上在这里被一条鳄鱼拖走。                佛罗里达州比尤纳维斯塔湖——县警长表示，潜水员在这里打捞到一名2岁男孩的尸体。男孩来自内布拉斯加州，本周三在一座迪士尼乐园被鳄鱼拖走。橙县警长杰里·德明斯(Jerry...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160616/15well-coffee-may-protect-against-cancer-who-concludes/" target="nyt-mirror">世卫组织为咖啡“翻案”：不仅不致癌，还防癌</a>
-</h2>
-<p>世卫组织推翻此前认为咖啡“可能致癌”的说法，称经常喝咖啡或有助于预防某些癌症，如肝癌和子宫癌。但科学家也指出，喝“很热”的饮料则可能导致食道癌。                Jim Wilson/The New York Times                一杯拿铁咖啡。                6月15日（周三），世界卫生组织(World Health Organization)一个颇有影响力的专家小组得出结论，经常喝咖啡有助于预防某些癌症。数十年来，很多研究发现这种饮料具有很多健康益处。这一结论标志着这个研究小组罕见的逆转，1991年它曾认为咖啡“可能致癌”，认为它与膀胱癌有...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
