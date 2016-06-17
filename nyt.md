@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/microsoft-following-the-clouds-to-offer-marijuana-tracking-software/" target="nyt-mirror">微软涉足大麻产业，打破大企业“叶子”禁忌</a>
+</h2>
+<p>微软公司宣布，基于云计算业务的一款新软件将开始为医用或娱乐用大麻合法化的州实施大麻产业监控。行业人士预计，今年美国合法大麻销售收入将增至65亿美元。                Elizabeth Lippman for The New York Times                Kind创始人及首席执行官大卫·迪南伯格说：“我们大麻行业内的每一家企业，全都急迫地想要获得合法性。”                                    Elizabeth Lippman for The New York Times                    Kind推出了...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/t17weekinpictures/" target="nyt-mirror">一周图片精选：子弹从这里穿过</a>
 </h2>
 <p>奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。                Hilary Swift for The New York Times                                奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160616/15well-coffee-may-protect-against-cancer-who-concludes/" target="nyt-mirror">世卫组织为咖啡“翻案”：不仅不致癌，还防癌</a>
 </h2>
 <p>世卫组织推翻此前认为咖啡“可能致癌”的说法，称经常喝咖啡或有助于预防某些癌症，如肝癌和子宫癌。但科学家也指出，喝“很热”的饮料则可能导致食道癌。                Jim Wilson/The New York Times                一杯拿铁咖啡。                6月15日（周三），世界卫生组织(World Health Organization)一个颇有影响力的专家小组得出结论，经常喝咖啡有助于预防某些癌症。数十年来，很多研究发现这种饮料具有很多健康益处。这一结论标志着这个研究小组罕见的逆转，1991年它曾认为咖啡“可能致癌”，认为它与膀胱癌有...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160616/world-anti-doping-agency-russia-cheating/" target="nyt-mirror">面对违禁药物举报，反兴奋剂机构无动于衷</a>
-</h2>
-<p>早在2012年，世界反兴奋剂机构就接到俄罗斯运动员的举报，称俄罗斯存在体制性服药行为。但利益冲突和政治算计让该机构选择了置若罔闻，不予调查。                Pool photo by Pawel Kopczynsk                铁饼运动员达娅·皮什查尔尼科娃（上）告知世界反兴奋剂机构，俄罗斯体育官员在开展一个兴奋剂计划。该机构却把她的邮件转发到了俄罗斯体育官员那里。                                    Johannes Eisele/AFP, via GettyImages                    2012年伦敦...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
