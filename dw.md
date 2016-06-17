@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8aR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">在德土耳其裔调查：半数认为宗教高于法律</a>
 </h2>
@@ -199,7 +199,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8Tv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港专稿：林荣基记者会亲历记</a>
 </h2>
