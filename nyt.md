@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160617/eat-whole-grains-live-longer/" target="nyt-mirror">多吃全谷物，可能活得更长久</a>
+</h2>
+<p>研究者使用45项研究的数据计算出，每天食用90克全谷物的人，比完全不食用全谷物的人的全因死亡率低17%。按估算，一片100%全麦面包的全谷物含量大约为16克。                Karsten Moran for The New York Times                                两项大型回顾研究得出了相同的结论：食用全谷物能显著降低早逝风险。《英国医学杂志》(BMJ)上的一篇报道发现，食用全谷物能降低因患癌症、冠心病、呼吸疾病、传染病和糖尿病死亡的风险。研究者们使用45项研究的数据计算出，每天食用90克全谷物的人比完全不食用全谷物的人的全因死亡率(...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160617/orlando-shooting/" target="nyt-mirror">奥兰多枪手是Facebook活跃用户，边行凶边上网</a>
 </h2>
 <p>据称，奥兰多枪手在案发前曾利用多个Facebook账号来宣传和搜索伊斯兰国，甚至包括在与警方对峙时。官方请求Facebook提供与凶手有关的账户信息配合调查。                Sam Hodgson for The New York Times                周三，执法官员和电视台记者在佛罗里达州奥兰多事发夜店的现场。                一位联邦参议员本周四透露，在奥兰多一家热门同性恋夜店发生的大规模枪击案中，凶手使用了多个Facebook账户来发帖子以及搜索伊斯兰国(Islamic State)的消息。“现在来尝尝伊斯兰国复仇的滋味吧，”他宣称，并对...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-matthew-ng-released/" target="nyt-mirror">澳大利亚提前释放被中国判刑的商人吴植辉</a>
 </h2>
 <p>吴植辉因为商业纠纷被中国法院判处逾12年监禁，后被送回澳大利亚服刑。律师称该案为捏造，目的是让一家中国国企夺走吴的生意。吴植辉坚持上诉近3年后提前获释。                                        2011年，吴植辉被中国法院以贿赂和欺诈的罪名判处逾12年的徒刑。                    澳大利亚悉尼——一名澳大利亚商人从监狱提前获释。这名商人因有关公司的纠纷被中国判处监禁，根据中国与澳大利亚的条约，被送回澳大利亚继续服刑已经19个月了。为其获释做出努力的律师汤姆·伦诺克斯(Tom Lennox)说，这位名叫吴植辉(Matthew Ng)的商人周...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/china-cultural-revolution-guobin-yang/" target="nyt-mirror">访谈：狂热文革如何播下异见的种子</a>
-</h2>
-<p>社会学家杨国斌认为，政治异见的潜流贯穿文革历史。从红卫兵派系斗争，到禁书的传播，到知青文艺，都是某种观点的交锋与表达。幻灭之后，变革发生。                Jean Vincent/Agence France-Presse — Getty Images                1966年末，红卫兵在北京城游行时，手中挥动着毛泽东的“红宝书”。                                    Annenberg School for Communication, University of Pennsylvania                    ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
