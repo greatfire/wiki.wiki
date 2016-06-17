@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 3小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊���争执不休</a>
+</h2>
+<p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-single-time-zone/" target="nyt-mirror">10点日出，半夜吃饭，在新疆用北京时间的烦恼</a>
 </h2>
 <p>基于中国人的大一统思想，新疆虽然和北京远隔千里，但也必须使用北京时间。在这里，作息规律与太阳无关，店铺营业到凌晨，学生在半夜参加全国性考试。                Antonio de Luca                                 有些日子里，太阳直到上午10点或更晚才升起。人们下午2点之后才吃午饭，或者甚至是下午4点，如果他们不着急的话。学校放学的时间这么晚，以至于孩子们都赶不上回家看他们喜爱的卡通节目。为什么在中国的乌鲁木齐，时钟与日出日落的时间有这么大的偏差？这是因为毛泽东和共产党渴望统一的控制而遗留下来的。虽然中国从东到西几乎与美国大陆一样宽，但是全...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160616/orlando-shooting/" target="nyt-mirror">官方称奥兰多枪案凶手曾威胁使用炸药</a>
 </h2>
 <p>奥兰多市长称凶手曾告诉警方，会把炸药绑在人质身上，警方因此决定派特警队进入现场。此外，凶手在作案前还曾四处踩点，物色屠杀目标。                Sam Hodgson for The New York Times                周三，执法人员在佛罗里达州奥兰多Pulse夜店大规模枪击事件的现场。                佛罗里达州奥兰多——奥兰多市长周三称，于周日凌晨袭击一家同性恋夜店的杀手曾告诉警方，他会把炸药绑在四名人质身上，并将人质精心安置在夜店的不同角落。这也解释了警方决定派特警队进入夜店，并且没有迅速挪走尸体的原因。巴迪·戴尔(Buddy Dyer...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160616/disneyland-china-robert-iger-disney/" target="nyt-mirror">阴影与压力之下，上海迪士尼正式开业</a>
-</h2>
-<p>奥兰多枪击案和2岁男童被鳄鱼拖走溺亡的惨剧给上海迪士尼盛大的开业庆典蒙上阴影。不过，该项目历经近20年终于得以实现，迪士尼的盈利前景仍被看好。                Red Huber/Orlando Sentinel, via Associated Press                周三，在佛罗里达州的迪斯尼世界附近，当局搜索被鳄鱼拖走的一名幼儿的尸体。                上海——事情的发展就像是在坐过山车。六天前，迪士尼的首席执行官罗伯特·A·艾格(Robert A. Iger)还喜气洋洋地带着记者参观即将开放的上海迪士尼度假区。然后佛罗里达州奥兰多枪击案发生了...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
