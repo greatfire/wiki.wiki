@@ -38,13 +38,13 @@
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊���争执不休</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-single-time-zone/" target="nyt-mirror">10点日出，半夜吃饭，在新疆用北京时间的烦恼</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>李金龙的父亲曾是国民党将领傅作义的属下，他因此从小受到歧视。文革一来，十几岁的他在学校见证老师挨斗，在工厂经历了各种运动，后来因偷听“敌台”而了解一些真相。                Associated Press                1967年，在北京，一面墙上贴满了海报，写着关于文革的新闻以及毛主席语录。                                    Courtesy of Li Jinlong                    1976年，李金龙于甘肃兰州。                                        Cour...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
