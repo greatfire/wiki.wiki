@@ -138,7 +138,7 @@
 <i><font face="SimSun">阅读每日时事通讯，天下大事一览无余！</font></i><a href="mailto:%13%C2%B8%C3%B8xinwen@dingyue.info"><i><font face="SimSun">给</font><font face="Times New Roman">xinwen@dingyue.info</font></i></a><i><font face="SimSun">发送一封空白电子邮件就能完成订阅！</font></i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8hH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逾50名美外交官呼吁对阿萨德采取军事打击</a>
 </h2>
