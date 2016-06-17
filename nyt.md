@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160617/orlando-shooting/" target="nyt-mirror">奥兰多枪手是Facebook活跃用户，边行凶边上网</a>
+</h2>
+<p>据称，奥兰多枪手在案发前曾利用多个Facebook账号来宣传和搜索伊斯兰国，甚至包括在与警方对峙时。官方请求Facebook提供与凶手有关的账户信息配合调查。                Sam Hodgson for The New York Times                周三，执法官员和电视台记者在佛罗里达州奥兰多事发夜店的现场。                一位联邦参议员本周四透露，在奥兰多一家热门同性恋夜店发生的大规模枪击案中，凶手使用了多个Facebook账户来发帖子以及搜索伊斯兰国(Islamic State)的消息。“现在来尝尝伊斯兰国复仇的滋味吧，”他宣称，并对...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/a-funeral-for-a-fire-chief-15-years-after-he-died-on-9-11/" target="nyt-mirror">迟到15年的葬礼，为了9·11救火英雄</a>
 </h2>
 <p>纽约市在本周五为一位殉职的消防队长举行葬礼。斯戴克是在9·11袭击现场牺牲的美国消防员之一，他的遗体至今未找到，家人决定安葬他生前留下的一小瓶血液样本。                Heather Walsh for The New York Times                劳伦斯·斯戴克于2001年9月11日去世，时年58岁。去世前，他已从事了近33年的消防工作。                                                        消防大队长劳伦斯·T·斯戴克                                        ...</p>
@@ -141,12 +147,6 @@
 <p>社会学家杨国斌认为，政治异见的潜流贯穿文革历史。从红卫兵派系斗争，到禁书的传播，到知青文艺，都是某种观点的交锋与表达。幻灭之后，变革发生。                Jean Vincent/Agence France-Presse — Getty Images                1966年末，红卫兵在北京城游行时，手中挥动着毛泽东的“红宝书”。                                    Annenberg School for Communication, University of Pennsylvania                    ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160616/hong-kong-housing-mortgages-2047/" target="nyt-mirror">“一国两制”到期后，香港人的房贷怎么办？</a>
-</h2>
-<p>香港的未来再一次面临不确定性。根据联合声明，中国政府承诺的高度自治将在2047年到期。面对之后的制度变动，银行在发放按揭的问题上选择了保守避险。                Dale De La Rey/Agence France-Presse — Getty Images                香港一处居住区的活动场所。随着房价高企，这座城市的许多人即便通过长期按揭购房也十分困难。                香港——在海怡半岛那些高耸入云的大楼里，买一套狭小但十分抢手的公寓，需要大约100万美元。这座俯瞰南海的中产阶级住宅楼盘位于全世界最昂贵的房地产市场内。在香港，正是鸭脷洲的...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
