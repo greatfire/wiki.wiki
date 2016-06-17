@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J93E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被告山寨国产手机 苹果中国再受挫</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国多家媒体对一家中国企业就苹果公司侵犯其手机设计专利的起诉进行了报道。周五（6月17日）澎湃新闻的报道称，北京市知识产权局裁定，苹果公司两款手机iPhone6和iPhone6 Plus手机的外观设计侵犯了深圳佰利公司的专利权，禁止苹果在北京销售该产品。</p>
+<p>
+北京知识产权局审理后认为，苹果公司的iPhone6和iPhone6 Plus与佰利公司的手机100C虽然有差距，但均属普通消费者难以注意到的，故认定两者无显著区别。依据《中华人民共和国专利法》第60条作出的决定，禁止苹果和北京中复电讯设备有限责任公司许诺销售、销售这两款苹果手机。</p>
+<p>
+苹果公司和中复不服判决，认为上述两款手机与佰利公司的手机有很多显著差距，两者既不相同，也不近相似，因此向北京知识产权法院提出行政诉讼，要求法院撤销决定。</p>
+<p>
+然而，这并不是苹果公司在中国大陆遭到的唯一官司。据称，除2009年深圳唯冠科技与苹果的商标案外，苹果还与江苏雪豹日化公司、新通天地科技有限公司等中国企业存在法律纠纷。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19339364/17917561" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17917561_401,00.jpg" alt="Bildergalerie iPhone 6" title="苹果手机在中国始终受到果粉的追捧"></a>
+<p>苹果手机在中国始终受到果粉的追捧</p>
+</div> <p>
+台湾自由时报引述分析人士称，这次外观设计侵权案，以及最近苹果公司旗下网络电影"iTunes Movie"和电子书"iBooks"的下载服务在中国推出仅几个月就遭中国国家广电总局强制关闭--种种迹象显示苹果作为美国最大科技公司，恐遭北京当作中美贸易战的祭旗。</p>
+<p>
+这样看来，苹果公司在中国的投资似乎没有像预计的那样奏效。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J8xK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周永康侄子获刑12年，被罚5900万</a>
 </h2>
 <p>
@@ -473,7 +505,7 @@ rechts
 <em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8ZU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：保持冷静 勿热血沸腾</a>
 </h2>
@@ -806,41 +838,6 @@ rechts
 文章随后写道，迪士尼也面临来自中方娱乐场和其他西方主题公园的强烈竞争。"对此，迪士尼信心满满地表示，其在上海的乐园将会甩开竞争者。《上海日报》援引一名迪士尼中方员工称，中国的经营者们缺乏打理娱乐场的敏锐度，很多乐园在短短几年后就衰败了。"</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点]</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8Kt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工党女政治家或因反对英国脱欧遭枪击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这位41岁的英国女议员妈妈周四（6月16日）在利兹附近的街道上遭遇枪击和匕首袭击，她当时受邀参加市民咨询活动。</p>
-<p>
-据英国媒体BBC报道，考克斯（Jo Cox）被直升机送往医院，面临生命危险。此外，还有一人受轻伤。警方逮捕了一名52岁的嫌犯。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">PICTURE: Man arrested after Jo Cox shooting via BBC <a href="https://t.co/g4nj2avuu9">https://t.co/g4nj2avuu9</a> <a href="https://t.co/guH5OmzuFl">pic.twitter.com/guH5OmzuFl</a></p>— Guido Fawkes (@GuidoFawkes) <a href="https://twitter.com/GuidoFawkes/status/743446994207682561">2016年6月16日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-<b>袭击者高喊"</b><b>Britain first</b><b>"</b></p>
-<p>
-据英国《每日电讯报》报道，一名男子先高喊"Britain first"（英国优先），然后开始袭击。"Britain first"是"脱欧"阵营的口号，同时是英国一个极右翼小党派的名称。该党派力主英国脱离欧盟。据《卫报》报道，这名男子朝着考克斯跑去，然后开了两枪。</p>
-<p>
-在一周后，英国将举行决定是否继续留在欧盟的公投。考克斯在上周发出呼吁，希望英国留在欧盟。在这起袭击事件后，"留欧"和"脱欧"阵营都暂停了宣传活动。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Very concerned about reports Jo Cox has been injured. Our thoughts and prayers are with Jo and her family.</p>— David Cameron (@David_Cameron) <a href="https://twitter.com/David_Cameron/status/743435784968110082">2016年6月16日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-袭击发生后，英国首相卡梅伦办公室表示非常关切。考克斯代表自2015年起，代表在野党工党进入英国下议院。此前，她曾在发展援助 组织乐施会(Oxfam)以及盖茨基金会工作。现年41岁的她，是两个孩子的妈妈。</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
