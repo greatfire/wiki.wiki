@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/taiwan-american-suicide/" target="nyt-mirror">美籍男子在台种大麻获刑四年，当庭割颈自杀</a>
+</h2>
+<p>李玛翰因走私大麻及罂粟种子入境、种植大麻被定罪，宣判后他用剪刀割喉而亡。法院怀疑他将剪刀藏在杂志内带入法庭，金属探测器未予以报警。台湾司法系统安全标准受质疑。香港——一名美国公民因在台湾种植大麻被判四年监禁，宣判后他当庭自杀。根据彰化地方法院公布的一份声明，41岁的李玛翰(Tyrel Martin Marhanka)在周四用一把剪刀割开了自己的喉咙。他立即被送往医院，但不治身亡。李玛翰因走私大麻及罂粟种子入境、在彰化家中种植大麻被定罪。彰化位于台湾中部。该罪行最高刑期为7年，但由于他种植大麻的目的系自用，并未进行售卖，法院轻判其四年监禁。《台北时报》(The Taipei Times)援引目击...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/china-didi-chuxing/" target="nyt-mirror">滴滴再融资73亿美元，拼车应用“烧钱大战”加剧</a>
 </h2>
 <p>滴滴出行的估值达到280亿美元，与主要竞争对手优步的竞争白热化。相比滴滴的持续融资，优步打算将其他市场获得的利润投入中国。此外，优步还在小城市向滴滴施压。                CHINATOPIX, via Associated Press                一名司机在上海的一处滴滴出行车辆停靠点等待乘客。滴滴出行和优步一直处于烧钱大战之中。                香港——中国拥有比其他任何国家都多的互联网用户，还有一个快速壮大的中产阶级，由此成为全球最炙手可热的市场之一。拼车应用市场最近出现的融资动作则显示出，这也是最昂贵的市场之一。中国打车软件滴滴出行周四表示...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160614/c14chinadisney1/" target="nyt-mirror">���士尼的魔法在中国失灵（上）：挫败与妥协</a>
 </h2>
 <p>迪士尼进入中国的道路漫长而艰辛：强硬的态度一度令中国领导人不满；一部关于达赖的电影几乎让他们前功尽弃。为尽快打入这个庞大的市场，迪士尼交出了魔法王国的钥匙。                Lam Yik Fei for The New York Times                                                    Lam Yik Fei for The New York Times                    试运营期间，白雪公主跟游人打招呼。                                        Lam Yik F...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160616/tencent-nears-deal-to-buy-supercell-maker-of-clash-of-clans/" target="nyt-mirror">腾讯拟重金收购芬兰手游公司，巩固游戏帝国</a>
-</h2>
-<p>腾讯接近达成收购热门游戏《部落冲突》开发商股权的协议，后者估值将超过90亿美元。若交易达成，将是BAT完成的最大收购，也将进巩固腾讯在游戏市场中的主导地位。                Thomas White/Reuters                手游《部落冲突》的欢迎界面。                                                        腾讯公司的股价示意图。                    知情人士周三透露，中国网络巨头腾讯接近达成收购芬兰手游公司Supercell多数股权的协议，后者是热门游戏《部落冲突》(Clash of ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
