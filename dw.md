@@ -205,7 +205,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9F4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及前总统穆尔西被判终身监禁</a>
 </h2>
@@ -915,7 +915,7 @@ $('.share_whatsapp').show();
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J93T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迟到的正义？前纳粹集中营看守获刑5年</a>
 </h2>
