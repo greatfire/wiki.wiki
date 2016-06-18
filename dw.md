@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J9Go?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：按 “中国史塔西”的剧本认罪</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《南德意志报》本周五（6月17日）发表了题为
+<a href="http://www.sueddeutsche.de/politik/china-gestaendnis-nach-drehbuch-1.3038750" rel="nofollow" target="external" class="icon external">《按剧本认罪》（Geständnis nach Drehbuch）</a>的文章，关注香港铜锣湾书店店长林荣基打破沉寂，对外公开中国政府将其非法拘禁的过程。指出：林荣基周四晚间的表态改变了一切。"林荣基把自己弹射至这一戏剧性事件的中央。他的记者会就像一枚重磅炸弹一样空降香港。对于香港的民主阵营来说，他从此变成了一位英雄。而对于中国共产党来说，他的露面肯定应该是一场噩梦。"</p>
+<p>
+文章作者随后写道："北京的故事版本到目前为止是这样的：5名香港人完全没有在违背自己的意愿下被拘捕或者甚至被绑架。正相反，他们完全是自愿的，充满悔意地奔向中国安全机关。"</p>
+<p>
+"至少在今年2月时候，这5个人自己是这样说的。当时他们失踪了几乎4个月后，接受了凤凰卫视的采访。在镜头前，林荣基'承认'自己触犯了中国法律，当时表示：'我愿意接受惩罚'：林和其他几人强调，他们完全是自愿'协助'中国当局进行调查的。"</p>
+<p>
+作者写道："在香港，没有人相信这样的说法。只是没人能拿出证据予以反驳。直到林荣基本周四公开表态，仅在他重获自由两天后。"</p>
+<p>
+<b>香港人更愿意相信的说法</b></p>
+<p>
+文章随后详细介绍了林荣基周四向公众透露自己被中国当局扣押，并被迫录制认罪视频的内容。作者指出，林荣基此次回港本来是得到了中国当局的信任，委托他拿到一个存有书店客户信息的硬盘。"为什么他决定走向公众呢？林荣基说，他是5名书商中唯一一个在大陆没有近亲的。'如果我不这么做，谁又会呢？'"</p>
+<p>
+作者在文章结尾写道："林荣基的说法无法得到证实。但看上去香港人愿意相信这种说法。这不仅让人能够窥见中国安全部门的运作方式，也证实了这个城市害怕失去北京曾承诺给予的自治权的担忧……林荣基给香港人发出了一个讯息：'每个人都有可能成为下一个'，也给世界发出了一个信息：'香港不会屈服于暴力。'"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19340206/19339854" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19339854_401,00.jpg" alt="Hongkong Protest Buchhändler Lam Wing-kee" title="本周六，香港泛民阵营组织游行，声援铜锣湾书店事件当事人之一林荣基。《南华早报》指出，逾千人参加集会。"></a>
+<p>本周六，香港泛民阵营组织游行，声援"铜锣湾书店事件"当事人之一林荣基。《南华早报》指出，逾千人参加集会。</p>
+</div> <p>
+<b>被中国史塔西暴力绑架</b></p>
+<p>
+同时，德国销量最大的报纸《图片报》也在其网络报道上关注了林荣基的最新公开表态。
+<a href="http://www.bild.de/politik/ausland/hongkong/china-entfuehrter-verleger-46354688.bild.html" rel="nofollow" target="external" class="icon external">有关报道</a>的题目为："香港书商打破静寂，被中国史塔西暴力绑架，因为他想要出版一本批评中国国家主席的书"（HONGKONG-VERLEGER PACKT AUS|Von China-Stasi brutal verschleppt Weil er ein kritisches Buch über Chinas Präsidenten veröffentlichen wollte …）</p>
+<p>
+文章在开头写道："言论和新闻自由？中国政府与此的距离还非常非常的远！取而代之的是批评政府的作家和他们的出版人遭绑架和拘禁--甚至在香港也是如此。而中国的政府机关其实不可以在这里采取行动。"</p>
+<p>
+文章在介绍了林荣基的核心表态内容后写道："名为'巨流传媒'的出版社曾发行了许多以关注中国政治高层领导人传闻而出名的书籍，这些书籍在大陆被禁。据称它不久前正在准备出版一本揭露中国国家主席习近平感情生活的书。"</p>
+<p>
+报道指出："林荣基的表态攻破了中国当局的谎言……自从香港1997回归中国后，就在'一国两制'的框架下享有自治权。中国的政府机关不能在这个港口城市中展开行动。"</p>
+<p>
+作者在文章结尾写道："在林荣基之前返回香港的三位书商曾要求警察不要再就其失踪进行调查--（他们）估计是受令于中国当局，也是因为害怕再次被绑架。林荣基表示，他被要求回到香港后应平缓局势。允许他返港的条件是交出一个存有其出版社客户信息的硬盘。这位勇敢的书商没有这样做，而是走向了公众。"</p>
+<p>
+<i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比警方逮捕逾十名计划恐袭欧洲杯嫌犯</a>
 </h2>
 <p>
@@ -693,7 +738,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J97x?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾蔡英文政府挥别“蜜月期”</a>
 </h2>
@@ -1069,125 +1114,6 @@ $('.share_whatsapp').show();
 自称是"民主社会主义者"的桑德斯要求民主党回归最初的基本诉求：代表工人利益、公民权利，保护环境，保护妇女和同性恋群体的利益。"这就是政治革命的宗旨"，74岁的他表示。</p>
 <p>
 今年7月，希拉里·克林顿将在民主党党代会上正式被提名成为总统候选人。现任总统奥巴马最近也明确表示了对她的支持。克林顿获得提名基本没有悬念，因为在初选过程中，她获得的支持远远超过桑德斯。人们猜测，桑德斯应该很快就会正式宣布结束自己的竞选活动，这样民主党才能够团结一致，集中精力去迎战共和党候选人、亿万富豪特朗普。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8eY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林荣基事件延烧 李波否认“在港被拘”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在当地时间周四（6月16日）举行的记者会上，林荣基表示回到香港后曾与铜锣湾书店股东李波见面，对方承认是在香港被人带回大陆，而非此前对外界所称"自愿回大陆接受调查"。林荣基更表示，负责对他们进行调查的并非一般大陆警方、国安或军方，而是"中央专案组"。</p>
-<p>
-针对林荣基的这些说法，李波在其个人脸书帐号上发文否认："我在和林荣基谈话时，根本没有提到过我怎样返回内地的事，更没有跟他说过'非自愿被带返内地'或类似的话"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B8%93%E7%A8%BF%E6%9E%97%E8%8D%A3%E5%9F%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E4%BA%B2%E5%8E%86%E8%AE%B0/a-19337175" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港专稿：林荣基记者会亲历记</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>铜锣湾书店店长林荣基失踪近八个月后，突然宣布召开记者会，并披露过去半年经历，除了受压被迫撒谎，他亦形容自己为“孤立无援”。 本网记者从新闻发布会现场发回报道。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%8D%E7%A3%85%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E5%BA%97%E9%95%BF%E9%80%8F%E9%9C%B2%E5%A4%B1%E8%B8%AA%E5%86%85%E5%B9%95/a-19336709" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重磅：铜锣湾书店店长透露“失踪”内幕</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>6月16日，“失踪”近8个月并于两天前突然从内地返港的香港铜锣湾书店店长林荣基突然召开记者会，向公众透露了大量在内地被关押的细节，包括被要求交出给客户名录、铜锣湾书店股东李波曾对他承认自己是在香港被人带返大陆的。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A1%82%E6%B0%91%E6%B5%B7%E5%A5%B3%E5%84%BF%E5%87%BA%E5%B8%AD%E7%BE%8E%E5%9B%BD%E4%BC%9A%E5%90%AC%E8%AF%81%E4%BC%9A-%E7%9B%BC%E7%BE%8E%E5%8A%A9%E7%88%B6%E8%8E%B7%E9%87%8A/a-19281559" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">桂民海女儿出席美国会听证会 盼美助父获释</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>铜锣湾书店书商桂民海的女儿周二出席美国国会听证会，呼吁美国当局协助结束其父亲在中国被“非法扣押”的情况。 (25.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E6%B3%A2%E8%BF%94%E6%B8%AF%E9%94%80%E6%A1%88%E6%AC%A1%E6%97%A5-%E5%86%8D%E5%BA%A6%E5%89%8D%E5%BE%80%E5%86%85%E5%9C%B0/a-19142837" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李波返港销案次日 再度前往内地</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据港媒报道，周四下午返回香港的铜锣湾书店股东李波，周五早晨乘坐一辆中港牌照的黑色七人车过关前往内地。 (25.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B9%A6%E5%95%86%E6%9D%8E%E6%B3%A2%E8%BF%94%E6%B8%AF-%E8%A6%81%E6%B1%82%E9%94%80%E6%A1%88/a-19140926" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港书商李波返港 要求销案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>失踪多月的香港书商李波周四下午返回香港。他在与香港当局会面时表示，他是自愿前往内地，并不涉及绑架。他还要求香港警方注销与他有关的失踪案件。 (24.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%B1%E8%B8%AA%E4%B9%A6%E5%BA%97%E4%BA%BA%E5%91%98%E4%BF%9D%E9%87%8A%E5%90%8E%E5%86%8D%E7%8E%B0%E8%BA%AB%E9%A6%99%E6%B8%AF/a-19121887" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">失踪书店人员保释后再现身香港</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>铜锣湾书店母公司的总经理助理张志平日前在香港街头接受媒体采访称，自己获准取保候审之后已经可以自由往返于香港内地之间，并否认之前“认罪”是出于胁迫。 (17.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>李波还表示，"我配合调查的是宁波公安机关，没听说过'中央专案组'这回事"。</p>
-<p>
-据媒体报道，周五当天，大批记者聚集李波住所楼下守候，但并没看到李波离开寓所。</p>
-<p>
-对于李波的否认和其他质疑意见，周四陪伴林荣基出席记者会的香港立法委员何俊仁表示，目前事件出现不同版本，相信大众可以简单用常识判断谁更可信。他还透露，林荣基将出席泛民阵营周六（6月18日）组织的游行集会。</p>
-<p>
-<b>是否"跨境执法"成争议焦点</b></p>
-<p>
-2015年10月至12月期间，以销售"禁书"知名的香港铜锣湾书店五名相关人士相继失踪，引爆"铜锣湾书店事件"。各界此后关注的两大焦点分别集中在"言论与出版自由"和"一国两制"的问题上。就前者而言，人们关心的问题是"铜锣湾书店五子"是否因为出版描写中共官场及领导人感情逸事的书籍而遭到整肃或威胁。而就后者而言，如果有关大陆执法人员直接到香港扣押嫌疑人的指控成立，将是对"一国两制"的极大冲击。</p>
-<p>
-有鉴于此，香港特区政府在林荣基举行记者会之后随即发表声明，表示警方将主动联络林荣基了解情况，此外声明中还表示："香港以外的执法机关，包括内地和海外的执法机关，在香港无权执法。所有香港境外的执法人员如果在香港执法，是违反香港法律，及不能接受的。"</p>
-<p>
-香港署理行政长官、财政司司长曾俊华也表示，特区政府一直非常重视香港居民的人身安全，会继续坚决依法保障香港市民的权利及自由。</p>
-<p>
-立法会保安事务委员会主席、民建联立法委员叶国谦则表示，内地机关只是让林荣基提供资料，林在香港仍有自由，并没有涉及"跨境执法"，"如果他被（内地）人用刀顶住脖子，才是跨境执法"。</p>
-<p>
-与民建联被视为同属亲北京"建制派"的新民党立法会议员田北辰表示，林荣基与李波说法不一致，事件成为"罗生门"，纠缠下去没有意义。他表示将以全国人大代表身份向北京中央政府表达意见。</p>
-<p>
-田北辰去年3月曾向中国人大常委办公室发信，要求澄清李波事件是否涉及"跨境执法"，但迄今没有得到回复。</p>
-<p>
-与此同时，多名泛民派议员则要求立法会及相关事务委员会对"林荣基事件"展开讨论。公民党议员杨岳桥还要求特区政府向中央政府提出严正交涉。</p>
-<p>
-德国之声就"林荣基事件"致电中国中央政府驻香港特区联络办公室（中联办），但没有得到回复。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19337834/19337310" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19337310_401,00.jpg" alt="Hongkong Protest Verhaftung Lam Wing-kee " title="香港泛民支持者在中联办门前声援林荣基"></a>
-<p>香港泛民支持者在中联办门前声援林荣基</p>
-</div> <p>
-<b>北京的回应</b></p>
-<p>
-据香港多家传媒报道，中国外交部发言人华春莹在周五举行的例行新闻发布会上表示，宁波公安机构已经接受一家香港传媒采访并澄清事实。她强调，林荣基是中国公民，在内地违法中国法律，中国部门当然有权依法处理。在被问及"铜锣湾书店五子"中唯一仍未回到香港的店主桂民海情况时，华春莹表示没有新消息可提供。到本文截稿时，中国外交部官方网站的"发言人表态"栏目中还没有相关内容。</p>
-<p>
-据信，华春莹所说的报道应指香港《星岛日报》周五刊登的一篇文章。该报记者称，曾致电宁波警方询问林荣基所说情况。一名负责该案的民警透露，林荣基等人"明知违反内地法律，长期向内地非法销售大量未经有关部门许可的书籍，涉非法经营罪。"</p>
-<p>
-该名民警指称，林荣基在2013年10月至2015年10月间，"采取伪装封面等手段，以直邮或由内地涉案人员胡某等人转寄的方式，将书籍销售给内地购书人，并通过在内地申办银行卡收取书款。</p>
-<p>
-该报还引述该名民警称，林荣基及同样涉案的胡姓女友因为"自身原因"，主动书写了不聘请律师、不会见家人的声明。</p>
-<p>
-报道称，宁波警方表示，鉴于林目前的情况，"办案部门将适时提请启动与香港警方的相关工作机制。"</p>
-<p>
-中国官媒《环球时报》周五也发表题为《铜锣湾店长"翻供"的实质内容不多》的社评，是内地媒体罕见提及该起事件的一篇评论。文章称林荣基本人承认自己是在深圳被抓，因此没有"跨境执法"的问题。此外，"林一回到香港就开这个记者会，并且不担心自己的安全，这从一个侧面也证明了香港的自由。"</p>
-<p>
-《环球时报》社评中也提到林荣基有关"电视认罪有导演有台词"的说法，并承认"电视认罪"在内地也引发争议，舆论效果见仁见智，但这种做法是否妥当，"与有关方面对林荣基采取的措施是否合法是两回事。"</p>
-<p>
-目前"环球网"上的这篇社评已经被撤下，其他内地网站的大部分转载文章也遭删除。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 </p>
