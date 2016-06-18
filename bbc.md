@@ -123,7 +123,7 @@
 </h2>
 <p>朝鲜官方媒体说，由于现有核武器有助于提高处理对外关系的战略杠杆，朝鲜承诺发展更多核武器。</p>
 <p>
-	<small> ============== 10天前</small>
+	<small> ============== 11天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_euro2016_security" target="bbc-mirror">欧洲杯在即 英国外交部呼吁球迷警惕</a>
 </h2>
