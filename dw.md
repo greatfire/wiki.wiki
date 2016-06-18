@@ -495,7 +495,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9F4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及前总统穆尔西被判终身监禁</a>
 </h2>
