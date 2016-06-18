@@ -32,7 +32,7 @@
 </h2>
 <p>美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。                Associated Press                                美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。相关文章:迎面飞来的棒球棒与一位父亲的本能童书绘本讲述动物界的爸爸们纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160618/fang-lizhi-chinese-physicist-and-dissident-dies-at-76/" target="nyt-mirror">时报档案：2012年方励之讣告</a>
 </h2>
