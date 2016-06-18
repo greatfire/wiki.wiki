@@ -60,7 +60,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9Ab?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林荣基现身游行     铜锣湾书店"罗生门"未解</a>
 </h2>
@@ -138,7 +138,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J98C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杀英女议员 凶嫌被正式起诉</a>
 </h2>
@@ -164,7 +164,7 @@
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em><br><br></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J98C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英女议员遇害 凶嫌被正式起诉</a>
 </h2>
@@ -193,7 +193,7 @@
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em><br><br></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J97w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌坎民选村主任被立案调查</a>
 </h2>
