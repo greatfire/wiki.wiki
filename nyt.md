@@ -128,7 +128,7 @@
 </h2>
 <p>迪士尼乐园终于来到了中国。为了这个东方市场，迪士尼让政府切走大块蛋糕，并极力揣摩中国人喜好。上海开业庆典上下着雨，中国副总理汪洋说：“下的是美元和人民币”。                Johannes Eisele/Agence France-Presse — Getty Images                这是迪士尼迄今打造的最大、最高（197英尺）的童话式城堡。城堡内一家华丽的公主主题餐厅，有着铅框玻璃窗、绘有精美图案的天花板以及看上去仿佛属于凡尔赛宫的吊灯。                                    Ng Han Guan/Associated P...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/c17maohealth-1976/" target="nyt-mirror">中国竭力掩饰毛泽东的衰弱，权力斗争扑朔迷离</a>
 </h2>
