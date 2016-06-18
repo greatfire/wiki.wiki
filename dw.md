@@ -17,6 +17,149 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭嫌犯比利时落网 欧洲杯赛场或是袭击目标</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继去年11月巴黎系列恐袭造成130人丧生、今年3月布鲁塞尔自杀式袭击导致32人死亡后，在2016年法国欧锦赛期间，欧洲各国都备加警惕。</p>
+<p>
+比利时联邦检察官办公室在一份声明中表示："在与有关恐怖主义的刑事调查......共有40人被问话，其中12人被逮捕。周六晚些时候，比利时检方表示，3人因涉嫌发动恐怖谋杀以及参与恐怖组织而被起诉，另外9人在接受审问后又被释放。被捕的三人均为比利时籍男子，年龄分别为27岁、29岁和40岁。</p>
+<p>
+调查人员发现了布鲁塞尔恐袭嫌犯和巴黎恐袭嫌犯的一些关联，其中一些嫌犯的"老巢"在比利时。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19155772">
+<div class="mediaItem" data-media-id="19155772">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160331_001_terro_01v_sd"><input type="hidden" name="file_duration" value="289"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="恐怖袭击后的比利时"><input type="hidden" name="media_id" value="19155772"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160331_001_terro_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">04:49</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>恐怖袭击后的比利时</h2>
+<p>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1INI4%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6+http%3A%2F%2Fdw.com%2Fp%2F1INI4%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Weibo-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Renren-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Digg-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1INI4</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>恐怖袭击后的比利时</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>比利时联邦检察官办公室称，在搜索行动中没有发现任何武器或者爆炸物品。被搜查的也包括152个可疑的上锁车库。德新社指出，周五夜间，警察在16个地区进行了搜捕行动，其中包括布鲁塞尔"问题街区"莫伦贝克。该区由于同带有伊斯兰背景的恐怖袭击相关而一度成为媒体关注的焦点。今年3月，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）就在莫伦贝克区落网。</p>
+<p>
+正举行欧洲杯赛事的法国本周一晚（6月14日）发生一起
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%88%80%E6%89%8B%E6%9D%80%E8%AD%A6%E5%91%BD%E6%A1%88-%E6%8D%AE%E7%A7%B0is%E6%88%90%E5%91%98%E6%89%80%E4%B8%BA/a-19328003">杀警事件</a>。一对法国警察夫妇在巴黎郊区住所被一名男子刺死。凶手叫拉罗西·阿巴拉（Larossi Abballa），他声称自己效忠"伊斯兰国"，他在社交媒体上载的视频中表示"欧洲杯将变成一个坟场"并将视频@欧锦赛。</p>
+<p>
+与此同时，法国司法部门知情人士周五向路透社透露，一名22岁的恐嫌分子本周初因涉嫌策划对游客进行袭击而被捕。</p>
+<p>
+比利时电视台VTM称，比利时警方夜间搜捕的嫌疑人涉嫌计划在周末在比利时队参加欧洲杯比赛时在布鲁塞尔发动攻击。比利时《晚报》（Le Soir）援引安保人士称，球迷观看比赛的地点以及一些热闹拥挤的地区，如商场、车站都是恐袭的潜在目标。</p>
+<p>
+安全官员透露，比利时警方本周三（6月15日）收到了反恐警告，警告称一组"伊斯兰国"分支的武装分子最近离开叙利亚前往欧洲，计划在比利时和法国发动攻击。</p>
+<p>
+比利时RTBF电视台报道，比利时危机处理中心加强了对总理以及多名部长的保护措施。另外，警方本周五还拘捕了一名比利时籍男子，这名叫做Youssef E.A的男子涉嫌参与了布鲁塞尔恐袭事件。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比警方大搜捕 计划恐袭欧洲杯嫌犯被捕</a>
 </h2>
 <p>
@@ -162,7 +305,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9Go?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：按 “中国史塔西”的剧本认罪</a>
 </h2>
@@ -1183,35 +1326,6 @@ $('.share_whatsapp').show();
 <i><font face="SimSun">使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</font></i></p>
 <p>
 <i><font face="SimSun">阅读每日时事通讯，天下大事一览无余！</font></i><a href="mailto:%13%C2%B8%C3%B8xinwen@dingyue.info"><i><font face="SimSun">给</font><font face="Times New Roman">xinwen@dingyue.info</font></i></a><i><font face="SimSun">发送一封空白电子邮件就能完成订阅！</font></i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8hH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">逾50名美外交官呼吁对阿萨德采取军事打击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国国务院内部有人反对政府目前的叙利亚政策。美国国务院发言人约翰·柯比（John Kirby）在华盛顿证实，一群外交官在一份内部备忘录中提出了他们的不同意见。但是国务院不愿评论此备忘录的内容。美国媒体报道说，这些有异议的外交官们要求美国军方对叙利亚总统巴沙尔·阿萨德的政府进行直接军事打击。必须终止阿萨德政府一贯违反停火协议的行为。</p>
-<p>
-根据“纽约时报”的报道，该备忘录的起草者建议使用导弹、无人机，必要时甚至包括美国空军，对阿萨德的军队进行打击。一个由美国展开的、使用上述武器的“理性打击”，或能改变目前冲突僵持不下的局面。据“华尔街日报”报道说，有51名中级到高级的外交官在该备忘录上签字。</p>
-<p>
-根据国务院发言人的说法，该备忘录是由国务院特为接收不同意见而设立的“异议渠道”转交的。外交官可以在这里对白宫的政策进行批评，而不用担心产生不良后果。</p>
-<p>
-<strong>奥巴马改变政策可能甚微</strong></p>
-<p>
-与外交官们要求的不同，奥巴马总统推行的战略是，使美军尽可能不参与中东的冲突。五角大楼给予一些反政府武装军事上的支持，但不是在反对阿萨德的斗争，而是为了抗击恐怖武装组织“伊斯兰国”。针对“伊斯兰国”的空袭是由国际联盟进行的。</p>
-<p>
-奥巴马的立场是，与本身是阿萨德盟友、且在叙利亚积极活动的俄罗斯联合起来，为实现永久性停火而努力，而且通过外交谈判来解决矛盾。但这种努力目前并无进展。</p>
-<p>
-<strong>俄罗斯究竟意欲何为？</strong></p>
-<p>
-因此，美国政府现在对俄罗斯空军对反政府武装发动进攻非常恼怒，这些反政府武装借助美国的支持，现在正在与伊斯兰极端分子对抗。美国国务院一名代表说，俄罗斯方面的空袭引起了“对俄罗斯意图的高度关注”。“我们要求俄罗斯方面对此事件作出解释，并保证类似事件不再发生。”</p>
-<p>
-根据不愿意透露姓名的美国国务院代表的说法，俄罗斯空军在周四对反政府武装发动了“一系列袭击”。而该武装正在坦夫口岸（Al-Tanf）地区试图阻止“伊斯兰国”的圣战者。这名美国官员说，在这些武装组织中，也有“得到美国支持的人”。</p>
-<p>
-他指出，一段较长的时间以来，俄罗斯空军在叙利亚南部的这一地区并未投入战斗。在该地区，即没有俄罗斯地面武装力量，也没有叙利亚政府军的地面武装力量。</p>
-<p>
-<em>使用我们的App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
