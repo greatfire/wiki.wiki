@@ -122,7 +122,7 @@
 </h2>
 <p>《态度》(Atititude)的7月刊封面使用了威廉王子的照片。在一同发表的声明中，他呼吁年轻人应该向成年人反映虐待现象，反对基于性取向的歧视和欺凌。                    Attitude Magazine                    威廉王子出现在《态度》杂志七月刊的封面上。                                        Pool photo by Philip Toscano                    周二，威廉王子，右，和妻子剑桥公爵夫人凯瑟琳在一本悼念簿上签名，纪念奥兰多枪击案的受害者。              ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160617/disney-shanghai-opens/" target="nyt-mirror">55亿美元的华丽梦想：米老鼠来到中国</a>
 </h2>
