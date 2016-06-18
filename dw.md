@@ -17,6 +17,134 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J6Px?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国投资者真有那么差？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）尽管人们对于中国投资者仍有不少成见，但德国奥斯纳布吕克大学教授马丁·弗朗茨（Martin Franz）依然认为："中国人往往扮演了雪中送炭的角色"。他与耶拿大学的海恩（Sebastian Henn）以及PCG项目咨询公司的维恩加滕（Jörg Weingarten）共同进行一项研究项目，题目是巴西、俄罗斯、印度和中国（也就是所谓的"金砖四国"）对德国的投资情况。研究结果将在今年6月汇编成书。这位奥斯纳布吕克的经济地理学者在整个研究项目中主要负责印度和中国部分。他表示："我们在启动研究项目时曾经以为，经常会碰到收购（德国）企业所带来的负面效应。"但从事后结果来看，无论是德方经理人员还是企业理事会和工会代表都对中国投资者作出了较为积极的评价。来自中国的投资促进经济增长。在所有的研究案例中，超过60%的被并购企业当时都陷入财政危机或已经宣告破产。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B9%B6%E8%B4%AD%E9%A6%96%E9%80%89%E7%9B%AE%E6%A0%87/a-19321761" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国成为中国企业并购首选目标</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国在德收购企业规模创下新高。北京希望尽快借助德国的帮助，由世界工厂转变为高技术国家。
+(10.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%A3%8E%E9%99%A9%E7%9B%B8%E4%BC%B4/a-19322097" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：风险相伴</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周五的德语报刊，关注了中国的网络间谍行为对欧洲企业的威胁。此外，德中之间生意兴隆的铁路货运也吸引了一些媒体的目光。 (10.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E5%9C%A8%E5%BE%B7%E4%B9%B0%E4%B8%8D%E5%81%9C%E4%B8%89%E5%B3%A1%E9%9B%86%E5%9B%A2%E6%AC%B2%E8%B4%AD%E5%8C%97%E6%B5%B7%E9%A3%8E%E7%94%B5%E5%9C%BA/a-19319989" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企在德买不停：三峡集团欲购北海风电场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据路透社和彭博社援引知情人士报道称，中国最大的水力发电运营商中国长江三峡集团有意收购德国北海沿岸的Meerwind风力发电场。 (09.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%92%B1%E5%A4%9A%E4%B8%8D%E5%9C%A8%E4%B9%8E%E5%92%8C%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BE%88%E7%94%9F%E6%B0%94/a-19310187" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：钱多不在乎和中国人很生气</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>《柏林报》周一将目光投向中国在全球范围内的大举投资。《日报》则报道了周日举行的悼念遇害女学生李洋洁的活动。 (06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF%E4%B8%8D%E4%BC%9A%E5%87%BA%E5%8F%B0%E5%BA%93%E5%8D%A1%E6%9D%A1%E6%AC%BE/a-19314426" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德经济部长：不会出台“库卡条款”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦经济部长加布里尔表示，不会因为中国企业有意增持德国库卡公司股份便修法阻挡外国投资。但他呼吁在全球市场上实施公平竞争规则，并警告国家不应插手干预商业竞争。 (08.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%BA%93%E5%8D%A1%E7%8E%B0%E5%9C%A8%E6%98%AF%E5%B0%86%E6%9D%A5%E4%B9%9F%E6%98%AF%E4%B8%80%E5%AE%B6%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-19307691" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁："库卡现在是、将来也是一家德国企业"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国机器人制造商库卡的总裁周日在接受德国《法兰克福汇报》周日版采访时，试图打消政界的忧虑："库卡的基因是德国的，并继续以强势立足德国"。 (05.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BA%93%E5%8D%A1%E7%9A%84%E4%BA%8B%E4%B8%8D%E5%8A%B3%E4%BD%A0%E4%BB%AC%E6%8F%92%E5%98%B4/a-19304966" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：库卡的事，不劳你们插嘴！</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>警笛长鸣！中国人想买库卡！德国经济部长加布里尔为此夜不成寐。德国之声记者Henrik Böhme认为，他还是少插手为妙。 (05.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%80%E7%82%B9%E7%82%B9%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E/a-19307023" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：一点点市场经济</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周六的德语媒体关注中国渴望得到国际社会对其市场经济地位的认可，以及该国对国外高科技领域和旅游业的浓厚兴趣。 (04.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%8D%E6%87%82%E7%8E%B0%E4%BB%A3%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF/a-19305448" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：不懂现代经济的德国经济部长</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德语报刊关注了德国政界对库卡收购案的担忧，以及南海岛礁之争背后的中美较量。 (03.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9F%8F%E6%9E%97%E8%AF%A5%E4%B8%8D%E8%AF%A5%E5%AE%B3%E6%80%95%E5%8D%96%E5%BA%93%E5%8D%A1/a-19303093" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：柏林该不该害怕卖库卡？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>伴随着中国在德投资的增加，德方的顾虑与考量也多了起来。《商报》发表评论，反对向美的出售库卡股权，认为这可能给德国经济带来威胁。《新苏黎世报》文章则不认同这个观点，称德方应该利用这个商业机会为自己争取砝码。 (02.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A0%E5%BC%BA%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E4%BF%9D%E9%9A%9C%E5%BE%B7%E5%9B%BD%E5%B7%A5%E4%BD%9C%E5%B2%97%E4%BD%8D/a-19328882" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔：加强对华合作保障德国工作岗位</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周二，德国总理默克尔继续其在中国的行程。她在沈阳表示，德方有意进一步深化德中关系，其中既包括促进中国民主，也包括增进两国商贸联系。 (14.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>对于企业员工而言，更换老板也并没有带来什么坏处。在收购谈判过程中，往往会就保留厂址和保障工作岗位达成一致，学徒能够进入工厂正式工作，工会成员也能继续参与活动。"中国投资者不希望给人留下负面印象，不愿意强行赶人"，弗朗茨表示。"他们对于德国管理层也颇为珍视，因为中方管理人员往往缺乏国际经验。许多人会以为，被收购的企业会被中国人远程控制，德国管理层毫无权力。但我们无法证实这一说法。大多数情况下，企业会继续在德方领导层的管理下运行，日常业务中的变动之处相对较少。"而被收购企业的老客户们在经历了起初阶段的怀疑观望之后，也会发现情况并未发生翻天覆地的变化。</p>
+<p>
+<b>双品牌战略</b></p>
+<p>
+毫无疑问，中国母公司对于所收购德国企业的技术很感兴趣。但研究学者们表示，这并不意味着技术专利会被转移到位于中国的企业总部，然后立即在当地制造同样的产品。如果母公司和子公司在收购之前是同一行业领域的竞争者，那么在收购之后，中方往往会采取"双品牌战略"。也就是说，德国公司的产品会被打造成高端品牌，而中方产品则主打低端市场</p>
+<p>
+有专家认为，中国投资者的另一项新战略是：将企业厂址留在德国，甚至还要扩建研发部门。与工会关系密切的汉斯-伯克勒尔-基金会（Hans-Böckler-Stiftung）专家奥利弗·埃蒙斯（Oliver Emons）就持这一观点。他对2015年之前被中资收购的德国中型企业进行了一番调查。他认为，这一新战略基于两个事实情况："首先，由于面临国内和国际竞争，中国企业所需要的已经不止是廉价的成本结构；第二，也不是每一个企业都能随随便便地'嫁接'到中国去的。德国企业的制胜秘诀正是其企业文化、工艺流程和员工。"</p>
+<p>
+<b>典型的学习曲线</b></p>
+<p>
+中国领导人所倡导的"走向全球"战略让中国投资者在海外收购时底气十足。北京政府向进军海外的企业提供低息贷款。在某些国家和行业进行并购甚至还能获得海关和税收优待。比如德国的电子技术、汽车工业、机械制造、环境和能源技术以及新材料领域都被中国政府定义为具有吸引力的投资收购目标。此外，有些中国企业在国内市场发展壮大，盈利丰厚，他们现在转而部分投资海外，也是一种分散风险的做法。</p>
+<p>
+起初，中国投资者的眼光主要投向一些较为不发达的国家，现在他们则开始瞄准工业强国。比如正在
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9F%8F%E6%9E%97%E8%AF%A5%E4%B8%8D%E8%AF%A5%E5%AE%B3%E6%80%95%E5%8D%96%E5%BA%93%E5%8D%A1/a-19303093">计划收购德国工业机器人厂商库卡（Kuka）</a>的美的集团，他们就经历了一条极为典型的学习曲线。学者弗朗茨分析道："美的首先在越南、白俄罗斯、埃及、巴西、阿根廷、智利和印度一试身手，现在才开始考虑在发达国家进行投资。"</p>
+<p>
+中国人为何尤其喜欢收购德国企业呢？埃蒙斯列出了一大堆理由：较高的技术标准、法律框架完善、劳动力素质较高、市场动力强大、位居欧盟中心、坚挺的欧元以及德国的良好形象。反过来，一些德国中小型企业甚至自己寻找买家：他们认为，中国市场的重要性日益增加，而没有一个强大的中国伙伴，他们在中国无法立足。</p>
+<p>
+在企业并购案例中，人们往往会担心出现所谓的"蝗虫现象"，也就是收购的目的只是为了快速出手，短期内赚取差价。而中国投资者则恰恰相反，往往制定较为长远的目标，而且在收购初期会向企业投入大量资金。不过埃蒙斯也承认，目前中国企业在德国的收购尚未遭遇到严重考验，比如经历剧烈的景气滑坡，导致德国子公司和中国母公司都陷入困境。只有在类似情景发生之后，人们才能真正了解，这样的"德中企业联姻"是否能够经受检验。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J93T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迟到的正义？前纳粹集中营看守获刑5年</a>
 </h2>
 <p>
@@ -783,43 +911,6 @@ rechts
 香港政府在记者会后发表声明，称警方正主动联络林荣基本人了解情况，并会作出适当跟进。港府还回应说，"香港以外的执法机关，包括内地和海外的执法机关，在香港无权执法。所有香港境外的执法人员如果在香港执法，是违反香港法律，及不能接受的。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息</i>！</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8Kt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">工党女政治家或因反对英国脱欧遇袭身亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这位41岁的英国女议员妈妈周四（6月16日）在利兹附近的街道上遭遇枪击和匕首袭击，被送往医院后伤重不治身亡。她在遇袭当天曾受邀参加市民咨询活动。据英国媒体BBC报道，还有一人受轻伤。警方逮捕了一名52岁的嫌犯。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">PICTURE: Man arrested after Jo Cox shooting via BBC <a href="https://t.co/g4nj2avuu9">https://t.co/g4nj2avuu9</a> <a href="https://t.co/guH5OmzuFl">pic.twitter.com/guH5OmzuFl</a></p>— Guido Fawkes (@GuidoFawkes) <a href="https://twitter.com/GuidoFawkes/status/743446994207682561">2016年6月16日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-<b>袭击者高喊"</b><b>Britain first</b><b>"</b></p>
-<p>
-据英国《每日电讯报》报道，一名男子先高喊"Britain first"（英国优先），然后开始袭击。"Britain first"是"脱欧"阵营的口号，同时是英国一个极右翼小党派的名称。该党派力主英国脱离欧盟。据《卫报》报道，这名男子朝着考克斯跑去，然后开了两枪。</p>
-<p>
-一周后，英国将举行决定是否继续留在欧盟的公投。考克斯在上周发出呼吁，希望英国留在欧盟。在这起袭击事件后，"留欧"和"脱欧"阵营都暂停了宣传活动。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">The death of Jo Cox is a tragedy. She was a committed and caring MP. My thoughts are with her husband Brendan and her two young children.</p>— David Cameron (@David_Cameron) <a href="https://twitter.com/David_Cameron/status/743480517023137792">2016年6月16日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-考克斯遇袭身亡的消息传出后，英国首相卡梅伦在推特上说：这是一个悲剧。</p>
-<p>
-考克斯代表自2015年起，代表在野党工党进入英国下议院。此前，她曾在发展援助组织乐施会(Oxfam)以及盖茨基金会工作。现年41岁的她，是两个孩子的妈妈。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
