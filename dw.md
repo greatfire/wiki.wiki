@@ -34,7 +34,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J93E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被告山寨国产手机 苹果中国再受挫</a>
 </h2>
