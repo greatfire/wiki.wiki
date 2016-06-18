@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160407/t07underground/" target="nyt-mirror">巴黎的秘密���下派对是什么样的？</a>
+</h2>
+<p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/microsoft-following-the-clouds-to-offer-marijuana-tracking-software/" target="nyt-mirror">微软涉足大麻产业，打破大企业“叶子”禁忌</a>
 </h2>
 <p>微软公司宣布，基于云计算业务的一款新软件将开始为医用或娱乐用大麻合法化的州实施大麻产业监控。行业人士预计，今年美国合法大麻销售收入将增至65亿美元。                Elizabeth Lippman for The New York Times                Kind创始人及首席执行官大卫·迪南伯格说：“我们大麻行业内的每一家企业，全都急迫地想要获得合法性。”                                    Elizabeth Lippman for The New York Times                    Kind推出了...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/china-didi-chuxing/" target="nyt-mirror">���滴再融资73亿美元，拼车应用“烧钱大战”加剧</a>
-</h2>
-<p>滴滴出行的估值达到280亿美元，与主要竞争对手优步的竞争白热化。相比滴滴的持续融资，优步打算将其他市场获得的利润投入中国。此外，优步还在小城市向滴滴施压。                CHINATOPIX, via Associated Press                一名司机在上海的一处滴滴出行车辆停靠点等待乘客。滴滴出行和优步一直处于烧钱大战之中。                香港——中国拥有比其他任何国家都多的互联网用户，还有一个快速壮大的中产阶级，由此成为全球最炙手可热的市场之一。拼车应用市场最近出现的融资动作则显示出，这也是最昂贵的市场之一。中国打车软件滴滴出行周四表示...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/china-didi-chuxing/" target="nyt-mirror">滴滴再融资73亿美元，拼车应用“烧钱大战”加剧</a>
 </h2>
 <p>滴滴出行的估值达到280亿美元，与主要竞争对手优步的竞争白热化。相比滴滴的持续融资，优步打算将其他市场获得的利润投入中国。此外，优步还在小城市向滴滴施压。                CHINATOPIX, via Associated Press                一名司机在上海的一处滴滴出行车辆停靠点等待乘客。滴滴出行和优步一直处于烧钱大战之中。                香港——中国拥有比其他任何国家都多的互联网用户，还有一个快速壮大的中产阶级，由此成为全球最炙手可热的市场之一。拼车应用市场最近出现的融资动作则显示出，这也是最昂贵的市场之一。中国打车软件滴滴出行周四表示...</p>
 <p>
