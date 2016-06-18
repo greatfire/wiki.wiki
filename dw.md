@@ -17,6 +17,151 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比警方逮捕逾十名计划恐袭欧洲杯嫌犯</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继去年11月巴黎系列恐袭造成130人丧生，今年三月布鲁塞尔自杀式袭击导致32人死亡后，2016年法国欧锦赛时期，欧洲各国都备加警惕。</p>
+<p>
+比利时联邦检察官办公室在一份声明中表示："在与有关恐怖主义的刑事调查......共有40人被问话，其中12人被逮捕。比利时调查法官将在今天晚些时候决定是否对他们进行拘留。调查结果显示有立即采取干预措施的必要。调查仍在继续。"</p>
+<p>
+比利时首相米歇尔（Charles Michel）的一名发言人表示，政府安全委员会在中午举行会议，之后可能举办新闻发布会。该委员会成员包括国防、司法、内政和外交部长。</p>
+<p>
+调查人员发现了布鲁塞尔恐袭嫌犯和巴黎恐袭嫌犯的一些关联，其中一些嫌犯的"老巢"在比利时。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="19155772">
+<div class="mediaItem" data-media-id="19155772">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160331_001_terro_01v_sd"><input type="hidden" name="file_duration" value="289"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="恐怖袭击后的比利时"><input type="hidden" name="media_id" value="19155772"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160331_001_terro_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">04:49</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>恐怖袭击后的比利时</h2>
+<p>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1INI4%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6+http%3A%2F%2Fdw.com%2Fp%2F1INI4%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Weibo-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Renren-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Digg-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1INI4</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>恐怖袭击后的比利时</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>比利时联邦检察官办公室称，在搜索行动中没有发现任何武器或者爆炸物品。被搜查的也包括152个可疑的上锁车库。德新社指出，周五夜间，警察在16个地区进行了搜捕行动，其中包括布鲁塞尔"问题街区"莫伦贝克。该区由于同带有伊斯兰背景的恐怖袭击相关而一度成为媒体关注的焦点。今年3月，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）就在莫伦贝克区落网。</p>
+<p>
+正举行欧洲杯赛事的法国本周一晚（6月14日）发生一起
+<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%88%80%E6%89%8B%E6%9D%80%E8%AD%A6%E5%91%BD%E6%A1%88-%E6%8D%AE%E7%A7%B0is%E6%88%90%E5%91%98%E6%89%80%E4%B8%BA/a-19328003">杀警事件</a>。一对法国警察夫妇在巴黎郊区住所被一名男子刺死。凶手叫拉罗西·阿巴拉（Larossi Abballa），他声称自己效忠"伊斯兰国"，他在社交媒体上载的视频中表示"欧洲杯将变成一个坟场"并将视频@欧锦赛。</p>
+<p>
+与此同时，法国司法部门知情人士周五向路透社透露，一名22岁的恐嫌分子本周初因涉嫌策划对游客进行袭击而被捕。</p>
+<p>
+比利时电视台VTM称，比利时警方夜间搜捕的嫌疑人涉嫌计划在周末在比利时队参加欧洲杯比赛时在布鲁塞尔发动攻击。比利时《晚报》（Le Soir）援引安保人士称，球迷观看比赛的地点以及一些热闹拥挤的地区，如商场、车站都是恐袭的潜在目标。</p>
+<p>
+安全官员透露，比利时警方本周三（6月15日）收到了反恐警告，警告称一组"伊斯兰国"分支的武装分子最近离开叙利亚前往欧洲，计划在比利时和法国发动攻击。</p>
+<p>
+比利时RTBF电视台报道，比利时危机处理中心加强了对总理以及多名部长的保护措施。另外，警方本周五还拘捕了一名比利时籍男子，这名叫做Youssef E.A的男子涉嫌参与了布鲁塞尔恐袭事件。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J9F4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃及前总统穆尔西被判终身监禁</a>
 </h2>
 <p>
@@ -1045,37 +1190,6 @@ $('.share_whatsapp').show();
 目前"环球网"上的这篇社评已经被撤下，其他内地网站的大部分转载文章也遭删除。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J8em?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：英国全民公投应延后举行</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英国处在震惊中。不仅如此。很多对英国的全民公投感兴趣的欧洲人、很多在布鲁塞尔担负重任的欧洲人，同样震惊。人们不能不自问：这一切值得吗？有关英国所走路线的政治争执导致了一个人的死亡，这怎么可以？</p>
-<p>
-那位怯懦的凶手似乎是因恨而杀人。遇害女议员哀伤的丈夫也这么看。对政界人士的仇恨、对上层的仇恨、对那个完全错误的欧盟图像的仇恨。它不仅是对一位母亲、一个政治天才的阴险而毫无意义的谋杀，它也是对英国民主制度的攻击。事情怎么会发展到这一步的？</p>
-<p>
-两边阵营都以罕见的无情态度、令人难以置信的诬陷战、说谎、错误数字、荒唐言辞及耸人听闻的手段，毒化了政治气候。"退盟"的赞成者挥舞"希特勒"、"苏联"、"入侵"和"难民潮"大棒，恐吓人们；"退盟"的反对者们则强调世界和平、富裕生活和欧洲将整个儿受到威胁。反对者们虽也制造害怕情绪，但远未像右翼民粹主义的"退出"运动那么偏激。教条主义的独立党主席法拉奇（Nigel Farage）应该自问，是不是把弦绷得太紧了。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19337848/18472405" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18472405_404,00.jpg" alt="Riegert Bernd Kommentarbild App" title="本文作者"></a>
-<p>本文作者</p>
-</div>
-<p>极右翼政党-"英国优先"党走得更远。该党在网页上声称，仇恨白人左翼人士和批评性记者。凶手在实施这一令人不齿的行为时是否呼喊过"英国优先"的口号，目前尚不清楚，但有目击者称，凶手就是这么做的。"英国优先"党的一名发言人恬不知耻地否认两者间有任何关联，并攻击媒体的相关报道。</p>
-<p>
-虽然，英国各政党、激烈的全民公决宣传战中的各阵营对此次犯罪行为不负法律责任，但有政治责任，要对可能使作案人受到鼓动的那种氛围的产生承担责任。联合王国在同北爱尔兰恐怖主义分子的冲突中经历过政治谋杀。然而，最后一次刺杀议员的犯罪行为发生在26年前。</p>
-<p>
-在德国，政治情绪也越来越富于攻击性。围绕难民政策，来自右翼和左翼的有政治动机的暴力在增加。在德国，也发生过类似于谋杀考克斯行为的刺杀事件。所幸，前社民党总理候选人拉方丹（Oskar Lafontaine，１９９０）、前联邦内政部长朔伊布勒（Wolfang Schäuble，１９９０）以及前科隆市长候选人雷克尔（Henriette Reker，２０１５）活了下来。（译者注：拉方丹，朔伊布勒和雷克尔曾分别在选战或政治集会期间遭到"精神错乱者"刺杀受重伤，基民盟籍的朔伊布勒还落下下肢瘫痪，但三人均得以幸存。）</p>
-<p>
-根据现计划，一周后，英国人要举行全民公投，决定是否退出欧盟。现在，这还可能吗？欧盟的赞同者暂停宣传战２４小时，"退盟"阵营也已跟进。但是，停战一天是不够的：全民公决应延后数星期，以便使情绪平静下来，清除宣传战里的害怕和仇恨。现在，应该退后一步，并扪心自问，事情怎么会发展到这一步？我们真的愿意继续这么下去吗？至少，这一点是眼下的英国有欠于考克斯及其家属的。</p>
-<p>
-<em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
