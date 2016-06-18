@@ -50,7 +50,7 @@
 </h2>
 <p>数据显示，很多大规模枪击事件的行凶者也是家庭暴力的实施者。这种关联性该如何解释？社会学家的研究揭示出，这两种暴力行为的成因有极高的相似性。                    Autumn Parry/Daily Camera, via Associated Press                    周日，佛罗里达州奥兰多夜店枪击案中枪手的前妻西托拉·优素菲与她的未婚夫马西奥·迪亚斯在科罗拉多州博尔德的家门外。                                        via Agence France-Presse — Getty Images         ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪���？印度尼泊尔争执不休</a>
 </h2>
