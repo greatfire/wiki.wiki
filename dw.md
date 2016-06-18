@@ -236,7 +236,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方逮捕逾十名欧洲杯恐袭嫌犯</a>
 </h2>
@@ -381,7 +381,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比利时警方逮捕逾十名计划恐袭嫌犯</a>
 </h2>
@@ -526,7 +526,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9BK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国国家元首32年来首访塞尔维亚</a>
 </h2>
