@@ -44,7 +44,7 @@
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em><br><br></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J97w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌坎民选村主任被立案调查</a>
 </h2>
@@ -255,7 +255,7 @@
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J93T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迟到的正义？前纳粹集中营看守获刑5年</a>
 </h2>
