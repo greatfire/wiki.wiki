@@ -939,7 +939,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J98C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杀英女议员 凶嫌被正式起诉</a>
 </h2>
