@@ -44,7 +44,7 @@
 </h2>
 <p>在苏联解体20多年后的今天，俄罗斯各地仍然矗立着成千上万大大小小的列宁像。近年来，共产主义历史再度被美化，列宁更是不容批判。                Mikhail Tereshchenko\TASS, via Getty Images                莫斯科的一座列宁像在6月7日被发现遭到了破坏。                在莫斯科市中心这片安静的庭院，已经完全看不出曾经发生过什么。几个年轻人在游乐场里摇着两架老式婴儿车，她们告诉我，这里就是我要找的地方。“他们已经把它弄走了，”其中一位母亲说。“怎么弄的？”我问。“用挖掘机。把他给㧟起来了。他很重。”她表示自己不想再...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/control-and-fear-what-mass-killings-and-domestic-violence-have-in-common/" target="nyt-mirror">家庭暴力和恐怖主义有什么共同之处</a>
 </h2>
