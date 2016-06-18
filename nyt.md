@@ -92,7 +92,7 @@
 </h2>
 <p>据称，奥兰多枪手在案发前曾利用多个Facebook账号来宣传和搜索伊斯兰国，甚至包括在与警方对峙时。官方请求Facebook提供与凶手有关的账户信息配合调查。                Sam Hodgson for The New York Times                周三，执法官员和电视台记者在佛罗里达州奥兰多事发夜店的现场。                一位联邦参议员本周四透露，在奥兰多一家热门同性恋夜店发生的大规模枪击案中，凶手使用了多个Facebook账户来发帖子以及搜索伊斯兰国(Islamic State)的消息。“现在来尝尝伊斯兰国复仇的滋味吧，”他宣称，并对...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/a-funeral-for-a-fire-chief-15-years-after-he-died-on-9-11/" target="nyt-mirror">迟到15年的葬礼，为了9·11救火英雄</a>
 </h2>
