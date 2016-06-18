@@ -80,7 +80,7 @@
 </h2>
 <p>微软公司宣布，基于云计算业务的一款新软件将开始为医用或娱乐用大麻合法化的州实施大麻产业监控。行业人士预计，今年美国合法大麻销售收入将增至65亿美元。                Elizabeth Lippman for The New York Times                Kind创始人及首席执行官大卫·迪南伯格说：“我们大麻行业内的每一家企业，全都急迫地想要获得合法性。”                                    Elizabeth Lippman for The New York Times                    Kind推出了...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/t17weekinpictures/" target="nyt-mirror">一周图片精选：子弹从这里穿过</a>
 </h2>
