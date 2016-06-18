@@ -305,7 +305,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9Go?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：按 “中国史塔西”的剧本认罪</a>
 </h2>
@@ -900,7 +900,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9Ab?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林荣基现身游行队伍     铜锣湾书店"罗生门"未解</a>
 </h2>
