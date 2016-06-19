@@ -90,7 +90,7 @@
 </h2>
 <p>SPAM //@朱国斌HK: 乌坎，这道坎能过去吗？ //@新启蒙熊伟://@去V的刘建锋: 乌坎。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3988179486666772" target="freeweibo-mirror">什么情况？ //@lvzhizi:求扩散转发，谢谢@新浪新闻…</a>
 </h2>
