@@ -1256,7 +1256,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8xK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">周永康侄子获刑12年，被罚5900万</a>
 </h2>
