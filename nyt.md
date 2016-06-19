@@ -122,7 +122,7 @@
 </h2>
 <p>纽约市在本周五为一位殉职的消防队长举行葬礼。斯戴克是在9·11袭击现场牺牲的美国消防员之一，他的遗体至今未找到，家人决定安葬他生前留下的一小瓶血液样本。                Heather Walsh for The New York Times                劳伦斯·斯戴克于2001年9月11日去世，时年58岁。去世前，他已从事了近33年的消防工作。                                                        消防大队长劳伦斯·T·斯戴克                                        ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-single-time-zone/" target="nyt-mirror">10点日出，半夜吃饭，在新疆用北京时间的烦恼</a>
 </h2>
