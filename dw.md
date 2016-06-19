@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8p9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十年后的相会--"武士"温德尔再次牵手兵马俑</a>
 </h2>
