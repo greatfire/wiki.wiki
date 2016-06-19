@@ -104,7 +104,7 @@
 </h2>
 <p>奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。                Hilary Swift for The New York Times                                奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160617/eat-whole-grains-live-longer/" target="nyt-mirror">多吃全谷物，可能活得更长久</a>
 </h2>
