@@ -82,7 +82,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9VM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：香港人可以说不！</a>
 </h2>
@@ -148,7 +148,7 @@
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J8p9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">十年后的相会--"武士"温德尔再次牵手兵马俑</a>
 </h2>
@@ -188,7 +188,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭嫌犯比利时落网 欧洲杯赛场或是袭击目标</a>
 </h2>
