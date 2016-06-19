@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/hong-kong-bookseller-lam-wing-kee-girlfriend-sing-tao-protest/" target="nyt-mirror">其他被拘书商及女友反驳林荣基说辞</a>
+</h2>
+<p>两名被拘书商吕波和张志平接受采访，否认自己在电视上认罪是受到指使；李波重申自己是自愿前往大陆。一名自称林女友的女子则称自己被骗，代寄禁书至大陆。                Vincent Yu/Associated Press                周日，林荣基在香港。三天前他召开新闻发布会，讲述了自己去年十月被大陆警方绑架，并遭到长期拘押的经历。但他的前同事、及一名自称是其女友的女性公开反驳他的说法。                香港——担当举报人的重任很少会没有后果。爱德华·J·斯诺登(Edward J. Snowden)由于泄漏了美国国家安全局的秘密目前在俄罗斯流亡。以揭露...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160619/first-dad/" target="nyt-mirror">我的总统爸爸</a>
 </h2>
 <p>美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。                Associated Press                                美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。相关文章:迎面飞来的棒球棒与一位父亲的本能童书绘本讲述动物界的爸爸们纽约时报中文网 国际纵览...</p>
@@ -88,6 +94,12 @@
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲���中国的教育如何培养出了自干五</a>
+</h2>
+<p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160407/t07underground/" target="nyt-mirror">巴黎的秘密���下派对是什么样的？</a>
 </h2>
 <p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160617/in-a-race-to-save-a-man-on-the-tracks-a-reminder-of-whats-good-in-the-world/" target="nyt-mirror">纽约地铁惊险一幕，让人看到人间的美好</a>
 </h2>
 <p>目击者在纽约地铁里用手机记录下惊险的一幕。一名男子突然晕倒跌下铁轨，在场的陌生人立即跳下铁轨将其救起。在丑闻和恐袭频频发生的年代，这样的情景让人感动。                Gothamist.com                周五，三名男子在曼哈顿的一个地铁站跳下铁轨，救起一名从站台上晕倒后跌下的男子。                按理说，在春末一个明媚的周五下午，苏梅娅·图利克(Sumeja Tulic)完全有理由享受在纽约街头散步的时光。九个月前，她从伦敦来到纽约攻读硕士学位。“天气好的时候，你没有理由情绪低落，感到抑郁，或者对这座城市有什么不满，”图利克说。不过，她在纽约...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-taiwan-puzangalan-choir/" target="nyt-mirror">唱中华民国国歌的台湾儿童合唱团被中国封杀</a>
-</h2>
-<p>台湾希望儿童合唱团在蔡英文总统的就职仪式上演唱了中华民国国歌。事后，原定的赴广东演出计划被主办方取消了。大陆方面的理由是，该团身份“太敏感”。                Chiang Ying-Ying/Associated Press                5月20日，希望儿童合唱团和台湾新任总统蔡英文（左）、副总统陈建仁在台北的就职典礼上。                香港——对一个儿童合唱团来说，那可是一个大舞台：合唱团在台湾总统蔡英文上个月的就职仪式上演唱了国歌。但那次表演也有的代价。希望(Puzangalan)合唱团原定于今年7月份在中国南方的广东省表演，但据台湾官方的...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/prince-william-appears-on-the-cover-of-attitude-a-gay-magazine/" target="nyt-mirror">威廉王子登上同志杂志封面</a>
-</h2>
-<p>《态度》(Atititude)的7月刊封面使用了威廉王子的照片。在一同发表的声明中，他呼吁年轻人应该向成年人反映虐待现象，反对基于性取向的歧视和欺凌。                    Attitude Magazine                    威廉王子出现在《态度》杂志七月刊的封面上。                                        Pool photo by Philip Toscano                    周二，威廉王子，右，和妻子剑桥公爵夫人凯瑟琳在一本悼念簿上签名，纪念奥兰多枪击案的受害者。              ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
