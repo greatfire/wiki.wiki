@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160619/first-dad/" target="nyt-mirror">我的总统爸爸</a>
+</h2>
+<p>美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。                Associated Press                                美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。相关文章:迎面飞来的棒球棒与一位父亲的本能童书绘本讲述动物界的爸爸们纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160619/first-dad/" target="nyt-mirror">图集：我的总统爸爸</a>
 </h2>
 <p>美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。                Associated Press                                美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。相关文章:迎面飞来的棒球棒与一位父亲的本能童书绘本讲述动物界的爸爸们纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/prince-william-appears-on-the-cover-of-attitude-a-gay-magazine/" target="nyt-mirror">威廉王子登上同志杂志封面</a>
 </h2>
 <p>《态度》(Atititude)的7月刊封面使用了威廉王子的照片。在一同发表的声明中，他呼吁年轻人应该向成年人反映虐待现象，反对基于性取向的歧视和欺凌。                    Attitude Magazine                    威廉王子出现在《态度》杂志七月刊的封面上。                                        Pool photo by Philip Toscano                    周二，威廉王子，右，和妻子剑桥公爵夫人凯瑟琳在一本悼念簿上签名，纪念奥兰多枪击案的受害者。              ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160617/disney-shanghai-opens/" target="nyt-mirror">55亿美元的华丽梦想：米老鼠来到中国</a>
-</h2>
-<p>迪士尼乐园终于来到了中国。为了这个东方市场，迪士尼让政府切走大块蛋糕，并极力揣摩中国人喜好。上海开业庆典上下着雨，中国副总理汪洋说：“下的是美元和人民币”。                Johannes Eisele/Agence France-Presse — Getty Images                这是迪士尼迄今打造的最大、最高（197英尺）的童话式城堡。城堡内一家华丽的公主主题餐厅，有着铅框玻璃窗、绘有精美图案的天花板以及看上去仿佛属于凡尔赛宫的吊灯。                                    Ng Han Guan/Associated P...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
