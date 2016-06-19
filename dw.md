@@ -1328,7 +1328,7 @@ $('.share_whatsapp').show();
 <i><font face="SimSun">阅读每日时事通讯，天下大事一览无余！</font></i><a href="mailto:%13%C2%B8%C3%B8xinwen@dingyue.info"><i><font face="SimSun">给</font><font face="Times New Roman">xinwen@dingyue.info</font></i></a><i><font face="SimSun">发送一封空白电子邮件就能完成订阅！</font></i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
