@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J9WX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">访百年钢厂 习近平盛赞中塞关系</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%90%86%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E4%B8%80%E5%88%B0%E4%BD%8D-%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%B0%86%E7%BF%BB%E7%95%AA/a-19168079" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塞尔维亚总理：中国投资一到位 经济增长将翻番</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国河北钢铁集团拟收购塞尔维亚一家大型钢铁厂。塞尔维亚总理武契奇表示，协议一旦完成，将显著提升该国明年的经济增长率。 (06.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%85%83%E9%A6%9632%E5%B9%B4%E6%9D%A5%E9%A6%96%E8%AE%BF%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A/a-19339866" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国国家元首32年来首访塞尔维亚 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>为了继续规划布局“一带一路”，习近平在贝尔格莱德与塞国政府签署了一份涉及内容广泛的战略合作协定，并见证了其它20多项协议的签署。 (18.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E8%AE%BF%E4%B8%9C%E5%8D%97%E6%AC%A7-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%9C%9F%E5%BE%85%E6%8A%95%E8%B5%84/a-19336139" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平出访东南欧 塞尔维亚期待投资</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平即将对塞尔维亚和波兰进行国事访问。中国一直将巴尔干和东南欧国家视为通往欧洲的重要门户。 (16.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）中国国家主席习近平周日（6月19日）表示，在北京旨在促进与欧亚非贸易的新"丝绸之路"计划中，塞尔维亚或可扮演重要的角色。</p>
+<p>
+习近平访问塞尔维亚期间表示，愿与该国加强合作。双方签署20余项金融与基础设施协议。</p>
+<p>
+习近平在一家中国企业收购的钢厂向员工和管理层表示："我们正在开发一带一路项目。凭借其地位和优势，塞尔维亚将扮演重要的角色。"</p>
+<p>
+习近平说，这一合作应成为中国与东南欧国家合作的典范。</p>
+<p>
+今年4月，河北钢铁股份有限公司（Hesteel）签署价值4600万欧元的协议，收购有百年历史的斯梅代雷沃（Smederevo）钢铁公司。20世纪初，斯梅代雷沃曾是美国钢铁公司的一部分，后来被移交给塞尔维亚政府。</p>
+<p>
+河钢董事长于勇表示，将把斯梅代雷沃打造成欧洲最富竞争力的钢铁厂之一。</p>
+<p>
+欧盟钢铁工业曾表示，一个申请加入欧盟国家的钢铁厂被中国国有企业收购，令人对公平竞争担忧。</p>
+<p>
+塞尔维亚总理武契奇表示，正与中国就在斯梅代雷沃市建立自由贸易区进行谈判。斯梅代雷沃位于多瑙河畔，距离首都贝尔格莱德不远。</p>
+<p>
+武契奇还邀请中国企业投资塞尔维亚困境中的铜和石化工业。</p>
+<p>
+自2009年中国与塞尔维亚签署战略伙伴关系协议以来，中国已投资超过10亿美元，大部分是用于基建和能源项目的软性贷款。</p>
+<p>
+习近平之后访问波兰。他还将前往乌兹别克斯坦出席由中俄主导的上海合作组织峰会。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J9VM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：香港人可以说不！</a>
 </h2>
 <p>
@@ -1328,38 +1395,6 @@ $('.share_whatsapp').show();
 针对汉宁、格勒宁的司法程序，属于对奥斯威辛罪行的最后一批审判。在二战结束、纳粹政权终结70多年后，很多被告已经过世或者失去了行为能力。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J93E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">被告山寨国产手机 苹果中国再受挫</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国多家媒体对一家中国企业就苹果公司侵犯其手机设计专利的起诉进行了报道。周五（6月17日）澎湃新闻的报道称，北京市知识产权局裁定，苹果公司两款手机iPhone6和iPhone6 Plus手机的外观设计侵犯了深圳佰利公司的专利权，禁止苹果在北京销售该产品。</p>
-<p>
-北京知识产权局审理后认为，苹果公司的iPhone6和iPhone6 Plus与佰利公司的手机100C虽然有差距，但均属普通消费者难以注意到的，故认定两者无显著区别。依据《中华人民共和国专利法》第60条作出的决定，禁止苹果和北京中复电讯设备有限责任公司许诺销售、销售这两款苹果手机。</p>
-<p>
-苹果公司和中复不服判决，认为上述两款手机与佰利公司的手机有很多显著差距，两者既不相同，也不近相似，因此向北京知识产权法院提出行政诉讼，要求法院撤销决定。</p>
-<p>
-然而，这并不是苹果公司在中国大陆遭到的唯一官司。据称，除2009年深圳唯冠科技与苹果的商标案外，苹果还与江苏雪豹日化公司、新通天地科技有限公司等中国企业存在法律纠纷。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19339364/17917561" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17917561_401,00.jpg" alt="Bildergalerie iPhone 6" title="苹果手机在中国始终受到果粉的追捧"></a>
-<p>苹果手机在中国始终受到果粉的追捧</p>
-</div> <p>
-台湾自由时报引述分析人士称，这次外观设计侵权案，以及最近苹果公司旗下网络电影"iTunes Movie"和电子书"iBooks"的下载服务在中国推出仅几个月就遭中国国家广电总局强制关闭--种种迹象显示苹果作为美国最大科技公司，恐遭北京当作中美贸易战的祭旗。</p>
-<p>
-这样看来，苹果公司在中国的投资似乎没有像预计的那样奏效。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
