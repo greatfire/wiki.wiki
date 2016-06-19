@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 2天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故���在哪里？印度尼泊尔争执不休</a>
+</h2>
+<p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
+<p>
+	<small> ============== 2天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊���争执不休</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160617/disney-shanghai-opens/" target="nyt-mirror">55亿美元的华丽梦想：米老鼠来到中国</a>
 </h2>
 <p>迪士尼乐园终于来到了中国。为了这个东方市场，迪士尼让政府切走大块蛋糕，并极力揣摩中国人喜好。上海开业庆典上下着雨，中国副总理汪洋说：“下的是美元和人民币”。                Johannes Eisele/Agence France-Presse — Getty Images                这是迪士尼迄今打造的最大、最高（197英尺）的童话式城堡。城堡内一家华丽的公主主题餐厅，有着铅框玻璃窗、绘有精美图案的天花板以及看上去仿佛属于凡尔赛宫的吊灯。                                    Ng Han Guan/Associated P...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/c17maohealth-1976/" target="nyt-mirror">中国竭力掩饰毛泽东的衰弱，权力斗争扑朔迷离</a>
-</h2>
-<p>毛泽东身体日渐衰弱，中国决定不再让他接见外宾，这令人怀疑他能否还能担负领导国家的重任。这也让中共内部权力斗争更显得扑朔迷离，文化大革命也似乎陷入停滞。                                        《纽约时报》于1976年6月17日刊登的本文原文。                    编者按：文革爆发50周年这个特殊的时点，让许多的注意力重新聚焦那个山雨欲来的年代，而10年之后文革的收场，却没有得到同样多的关注。那是中国大震荡的一年，以毛泽东捍卫其革命路线开始，以他的逝世告终。今天的人们大概了解那一年发生了些什么，然而40年前，中国民众和外国记者却无法确知，伴...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
