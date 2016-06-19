@@ -92,7 +92,7 @@
 </h2>
 <p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/microsoft-following-the-clouds-to-offer-marijuana-tracking-software/" target="nyt-mirror">微软涉足大麻产业，打破大企业“叶子”禁忌</a>
 </h2>
