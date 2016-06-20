@@ -38,7 +38,7 @@
 </h2>
 <p>美官员透露美军故意选择此时进行演习，派出两艘航母及随行舰队，进行武力展示；演习水域并不毗邻南海，但比较接近。分析称中国把称霸西太平洋作为其长期战略的一部分。                Specialist 3rd Class Jake Greenberg/U.S. Navy                上周六，约翰·C·斯坦尼斯号（左）、罗纳德·里根号（右）航空母舰和其他舰艇在菲律宾海上。                 北京——在一个国际法庭就中国的南海领土主张做出裁决之前，美国海军上周六派出两艘航母及其随行舰艇在西太平洋开展训练演习，以此作为一种武力展示。 驻扎在夏威夷的美国太平洋舰...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转首获NBA总冠军</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>两名被拘书商吕波和张志平接受采访，否认自己在电视上认罪是受到指使；李波重申自己是自愿前往大陆。一名自称林女友的女子则称自己被骗，代寄禁书至大陆。                Vincent Yu/Associated Press                周日，林荣基在香港。三天前他召开新闻发布会，讲述了自己去年十月被大陆警方绑架，并遭到长期拘押的经历。但他的前同事、及一名自称是其女友的女性公开反驳他的说法。                香港——担当举报人的重任很少会没有后果。爱德华·J·斯诺登(Edward J. Snowden)由于泄漏了美国国家安全局的秘密目前在俄罗斯流亡。以揭露...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160620/wanted-in-china-more-male-teachers-to-make-boys-men/" target="nyt-mirror">阴盛阳衰，中国学校急招男性教师“拯救”男孩</a>
+</h2>
+<p>中国教师行业的性别比例严重失衡，一些官员和教育工作者担心男孩缺少男性榜样。一些学校因此大力招募男性教师，并设置男生班，希望重塑传统的男子汉气概。                Lam Yik Fei for The New York Times                林伟是中国福州某小学六年级的一位教师。中国教育者担心缺乏男教师会导致一代怯懦、自我中心的学生。                                    Lam Yik Fei for The New York Times                    福州闽江师范高等专科学校的男学生们。       ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/venezuelans-ransack-stores-as-hunger-stalks-crumbling-nation/" target="nyt-mirror">骚乱频发，委内瑞拉在饥饿中失控</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄���河三角洲：越南农民陷入生存困境</a>
-</h2>
-<p>受厄尔尼诺影响，该地区正遭受90年来最严重的旱灾。越南政府多年来“稻米优先”的政策耗尽了土地养分；中国云南修建大坝更让情况雪上加霜。越南稻米种植陷入困境。                The New York Times                34岁的黄清勇在位于越南朔庄省的自家农田里。因海水灌入，他的稻田今年2月出现歉收的状况。                                    The New York Times                    38岁的林诗莱在朔庄省的家里。“我从13岁就开始种稻，从没见到过这样的情况，”林诗莱说。           ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄公河三角洲：���南农民陷入生存困境</a>
 </h2>
 <p>受厄尔尼诺影响，该地区正遭受90年来最严重的旱灾。越南政府多年来“稻米优先”的政策耗尽了土地养分；中国云南修建大坝更让情况雪上加霜。越南稻米种植陷入困境。                The New York Times                34岁的黄清勇在位于越南朔庄省的自家农田里。因海水灌入，他的稻田今年2月出现歉收的状况。                                    The New York Times                    38岁的林诗莱在朔庄省的家里。“我从13岁就开始种稻，从没见到过这样的情况，”林诗莱说。           ...</p>
 <p>
