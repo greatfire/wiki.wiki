@@ -62,7 +62,7 @@
 </h2>
 <p>美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。                Associated Press                                美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。相关文章:迎面飞来的棒球棒与一位父亲的本能童书绘本讲述动物界的爸爸们纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160618/fang-lizhi-chinese-physicist-and-dissident-dies-at-76/" target="nyt-mirror">时报档案：2012年方励之讣告</a>
 </h2>
@@ -124,6 +124,12 @@
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄公河三角洲：越南农民陷入生���困境</a>
+</h2>
+<p>受厄尔尼诺影响，该地区正遭受90年来最严重的旱灾。越南政府多年来“稻米优先”的政策耗尽了土地养分；中国云南修建大坝更让情况雪上加霜。越南稻米种植陷入困境。                The New York Times                34岁的黄清勇在位于越南朔庄省的自家农田里。因海水灌入，他的稻田今年2月出现歉收的状况。                                    The New York Times                    38岁的林诗莱在朔庄省的家里。“我从13岁就开始种稻，从没见到过这样的情况，”林诗莱说。           ...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160407/t07underground/" target="nyt-mirror">巴黎的秘密地下派对是���么样的？</a>
 </h2>
 <p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160617/microsoft-following-the-clouds-to-offer-marijuana-tracking-software/" target="nyt-mirror">微软涉足大麻产业，打破大企业“叶子”禁忌</a>
 </h2>
 <p>微软公司宣布，基于云计算业务的一款新软件将开始为医用或娱乐用大麻合法化的州实施大麻产业监控。行业人士预计，今年美国合法大麻销售收入将增至65亿美元。                Elizabeth Lippman for The New York Times                Kind创始人及首席执行官大卫·迪南伯格说：“我们大麻行业内的每一家企业，全都急迫地想要获得合法性。”                                    Elizabeth Lippman for The New York Times                    Kind推出了...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/t17weekinpictures/" target="nyt-mirror">一周图片精选：子弹从这里穿过</a>
-</h2>
-<p>奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。                Hilary Swift for The New York Times                                奥兰多枪击案后续，奥巴马批评特朗普言论；世界无童工日；上海迪士尼乐园开业；“棒球芭蕾”；伦敦男装周……一周图片精选带你回顾本周重要的新闻事件。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
