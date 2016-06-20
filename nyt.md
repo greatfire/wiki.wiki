@@ -32,7 +32,13 @@
 </h2>
 <p>苹果被要求停售部分型号iPhone，已对此提起诉讼。苹果在中国面临与日俱增的监管压力，此案也凸显出中国官方支持本土公司、反对大国际品牌的现象日渐加剧。                Tomohiro Ohsumi/Bloomberg                两人在北京的一家苹果店里体验iPhone 6。                香港——在中国，相对不知名的公司模仿名牌设计生产的廉价智能手机随处可见。通常是大品牌追究小公司侵犯专利的责任。但最近，中国一家低价手机生产商在北京对苹果(Apple)提起专利申诉——目前暂时取得了胜利。由于接下来将进入诉讼程序，这项裁决不太可能给苹果带来大的...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/letters-by-and-about-barack-obamas-father/" target="nyt-mirror">父亲留下的信，仍在静候奥巴马</a>
+</h2>
+<p>几年前，美国一家机构发现了奥巴马父亲的一批信件。它们帮他获取了奖学金，离开肯尼亚来到美国念大学。该中心邀请总统前来阅读，但自幼缺乏父爱的奥巴马一直没有给予回复。                Peter Macdiarmid/Getty Images                家庭照，贝拉克·奥巴马总统父亲（中）的照片悬挂在他位于西肯尼亚科盖洛的家中，摄于2008年。                                                        老贝拉克·奥巴马的照片，日期不详。                                        ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/letters-by-and-about-barack-obamas-father/" target="nyt-mirror">父亲留下的信，仍在等候奥巴马的亲启</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160617/the-soviet-union-is-gone-why-do-lenin-statues-remain/" target="nyt-mirror">苏联完了，列宁像为何不倒？</a>
 </h2>
 <p>在苏联解体20多年后的今天，俄罗斯各地仍然矗立着成千上万大大小小的列宁像。近年来，共产主义历史再度被美化，列宁更是不容批判。                Mikhail Tereshchenko\TASS, via Getty Images                莫斯科的一座列宁像在6月7日被发现遭到了破坏。                在莫斯科市中心这片安静的庭院，已经完全看不出曾经发生过什么。几个年轻人在游乐场里摇着两架老式婴儿车，她们告诉我，这里就是我要找的地方。“他们已经把它弄走了，”其中一位母亲说。“怎么弄的？”我问。“用挖掘机。把他给㧟起来了。他很重。”她表示自己不想再...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/control-and-fear-what-mass-killings-and-domestic-violence-have-in-common/" target="nyt-mirror">家庭暴力和恐怖主义有什么共同之处</a>
-</h2>
-<p>数据显示，很多大规模枪击事件的行凶者也是家庭暴力的实施者。这种关联性该如何解释？社会学家的研究揭示出，这两种暴力行为的成因有极高的相似性。                    Autumn Parry/Daily Camera, via Associated Press                    周日，佛罗里达州奥兰多夜店枪击案中枪手的前妻西托拉·优素菲与她的未婚夫马西奥·迪亚斯在科罗拉多州博尔德的家门外。                                        via Agence France-Presse — Getty Images         ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
