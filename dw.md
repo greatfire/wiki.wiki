@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J9rj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜女外交官预计在京出席会议 与美特使同台</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据韩国方面消息，这名朝鲜外交官名为崔鲜姬（音译，Choe Son Hui），是朝鲜外交部美国事务局副局长。她曾作为代表参加由中国主持的朝核问题六方会谈。</p>
+<p>
+据报道，崔鲜姬预计将出席在北京举行的东北亚合作对话闭门会议。该对话由美国加州大学全球冲突与合作研究所主持。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%B3%E4%B8%8D%E5%85%81%E8%AE%B8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E7%94%9F%E6%88%98%E7%94%9F%E4%B9%B1/a-19221601" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国决不允许朝鲜半岛生战生乱”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>习近平在亚信外长会议上表示，朝鲜半岛的战乱对都谁没有好处，中国不会允许其“生战生乱”。同时习近平也对南中国海争端表态，称愿直接与当事国协商，影射美国对该问题的干预。 (28.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/2016%E5%B9%B4%E9%A6%96%E6%AC%A1%E5%A5%A5%E4%B9%A0%E4%BC%9A%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98/a-19138185" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年首次“奥习会”聚焦朝核问题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家主席习近平即将赴美参加核安全峰会。届时朝鲜半岛的核安全问题将是2016年第一次“奥习会”所关注的话题。 (24.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E4%BF%84%E5%A4%96%E9%95%BF%E4%BC%9A%E6%99%A4-%E5%8F%8D%E6%9C%9D%E6%A0%B8-%E5%8F%8D%E8%90%A8%E5%BE%B7/a-19110924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中俄外长会晤： 反朝核 反萨德</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>正在俄罗斯进行访问的中国外交部长王毅周五在莫斯科与俄罗斯外长拉夫罗夫举行了会晤。双方就朝鲜核谈判，美国在韩国部署反导弹系统进行了磋商。与此同时，两国外长还讨论了筹备普京今年访华事宜。
+(11.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9C%9D%E9%B2%9C%E7%9A%84%E8%80%81%E5%A4%A7%E5%93%A5%E6%84%A4%E6%80%92%E4%BA%86/a-18965968" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：朝鲜的老大哥愤怒了</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜本1月6日宣布成功进行氢弹试验，国际社会一片哗然。德语媒体认为，朝鲜在核试验前未事先告知中国，无疑是打了有意使中朝关系回温的北京一记耳光。 (07.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>这一年度对话是非正式多边会议，由美、韩、日、俄、中五国政府官员和学者参与。这五国正是朝核问题六方会谈的参与方。</p>
+<p>
+上周，美国国务院表示，美国参与六方会谈的特使金成（Sung Kim）将出席在北京举行的东北亚合作对话。日本共同社报道，日本也可能派出首席谈判代表。</p>
+<p>
+据加州大学全球冲突与合作研究所信息，崔鲜姬曾于2012年参加在中国举行的东北亚合作对话，但此后，朝鲜方面没有再派出代表出席。</p>
+<p>
+数周前，中国国家主席习近平在北京接见朝鲜领导人金正恩的特使崔龙海，表示中方希望重启六方会谈。自2008年以来，六方会谈中断。</p>
+
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J9kr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">客座评论：夏霖案的关键是警方违法在先</a>
 </h2>
 <p>
@@ -1373,32 +1439,6 @@ $('.share_whatsapp').show();
 <p>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J98C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杀英女议员 凶嫌被正式起诉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）现年52岁的托马斯·迈尔（ Thomas Mair）在英国北部的伯斯托尔作案后被立即抓获。他向41岁的工党女议员考克斯（Jo Cox ）开枪射击并用刀行刺。当天晚上托马斯·迈尔正式被控犯有谋杀罪以及严重伤害人身罪和出于犯罪动机持有枪支罪。调查人员搜查了他的住宅。今天（6月18日），托马斯·迈尔出庭应讯。当被法官问及姓名时，他回答：“对叛徒而言是死神、对英国来说是自由”。<br><br><strong>与极端右翼组织有联系</strong><br><br>
-根据警方初步掌握的资料，迈尔属于单独作案。但是他明确将考克斯作为袭击目标。目前警方正在调查案犯与右翼极端分子之间可能的联系以及其精神健康状况。调查人员称，目前还没有获得有关其袭击动机的具体线索。<br><br>
-英国BBC 广播电台报道说，在案犯的住宅内发现纳粹徽章。此前有媒体报道，案犯与美国新纳粹和南非种族主义分子有联系。据《华盛顿邮报》报道，这名一直深居简出的园丁也是美国右翼组织“全国联盟”的支持者。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19339672/19339566" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19339566_401,00.jpg" alt="Barack Obama an Bord von Air Force One" title="奥巴马旅行途中慰问被杀害的英国女议员亲属"></a>
-<p>奥巴马旅行途中慰问被杀害的英国女议员亲属</p>
-</div>
-<p><br><br><strong>奥巴马电话慰问女议员亲属</strong><br><br>
-据美国白宫公布的消息，美国总统奥巴马在旅行途中从其总统专机上打电话慰问考克斯的丈夫和他们3岁和5岁的两个幼子。<br><br>
-英国首相卡梅伦也在案发地伯斯托尔和民众一起献鲜花，向遇袭身亡的女议员考克斯表示哀悼。<br><br><strong>公投蒙阴影</strong><br><br>
-与袭身亡的女议员考克斯生前在所谓的留欧还是脱欧辩论中一直主张英国继续留在欧盟。现在尚无证据能够证明凶犯的作案动机与此有关。计划中，英国将在6月23日就英国是否留在欧盟举行公投。</p>
-<p>
-<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br><br>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em><br><br></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
