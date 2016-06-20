@@ -32,7 +32,7 @@
 </h2>
 <p>骑士队获得球队46年历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板。                Bob Donnan/USA Today Sports, via Reuters                骑士队的勒布朗·詹姆斯面对勇士队斯蒂芬·库里的防守。                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队46年历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三...</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/hong-kong-bookseller-lam-wing-kee-girlfriend-sing-tao-protest/" target="nyt-mirror">其他被拘书商及女友反驳林荣基说辞</a>
 </h2>
@@ -112,6 +112,12 @@
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160407/t07underground/" target="nyt-mirror">巴黎的秘密地下派对是���么样的？</a>
+</h2>
+<p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160407/t07underground/" target="nyt-mirror">巴黎的秘密���下派对是什么样的？</a>
 </h2>
 <p>人们想要的不只是在酒吧喝酒，而是刺激和疯狂。穿着共产主义服装，狂欢者会穿梭在巴黎的城堡、地下墓地和废弃铁道，跳着艳舞，骑着骆驼，吸着水烟袋，开始整晚的派对。                Dmitry Kostyukov for The New York Times                                在今年1月一个周五的夜晚，650多名狂欢者身穿及地长袍、头戴卷曲的白色假发、面戴羽毛面具，聚集在凯旋门附近一座有70个房间的7层废弃楼房里。一个几乎全裸的女人留着巨大的蓬松发型，穿着花朵装饰的内衣，戴着粉色翅膀，表演淫荡的舞蹈，旁边还有个人在用法语滔滔不绝地说着淫词艳语...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160617/orlando-shooting/" target="nyt-mirror">奥兰多枪手是Facebook活跃用户，边行凶边上网</a>
 </h2>
 <p>据称，奥兰多枪手在案发前曾利用多个Facebook账号来宣传和搜索伊斯兰国，甚至包括在与警方对峙时。官方请求Facebook提供与凶手有关的账户信息配合调查。                Sam Hodgson for The New York Times                周三，执法官员和电视台记者在佛罗里达州奥兰多事发夜店的现场。                一位联邦参议员本周四透露，在奥兰多一家热门同性恋夜店发生的大规模枪击案中，凶手使用了多个Facebook账户来发帖子以及搜索伊斯兰国(Islamic State)的消息。“现在来尝尝伊斯兰国复仇的滋味吧，”他宣称，并对...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/a-funeral-for-a-fire-chief-15-years-after-he-died-on-9-11/" target="nyt-mirror">迟到15年的葬礼，为了9·11救火英雄</a>
-</h2>
-<p>纽约市在本周五为一位殉职的消防队长举行葬礼。斯戴克是在9·11袭击现场牺牲的美国消防员之一，他的遗体至今未找到，家人决定安葬他生前留下的一小瓶血液样本。                Heather Walsh for The New York Times                劳伦斯·斯戴克于2001年9月11日去世，时年58岁。去世前，他已从事了近33年的消防工作。                                                        消防大队长劳伦斯·T·斯戴克                                        ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
