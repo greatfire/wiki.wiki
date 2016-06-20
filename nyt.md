@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/a-publisher-in-exile-gets-the-big-scoops-on-chinas-elite/" target="nyt-mirror">何频，不会失踪的明镜出版商</a>
+</h2>
+<p>因报道“六四”逃亡海外的湖南人何频创立明镜集团，出版有关中国高层的政治书籍。他因常得到内线消息而引人瞩目。他是否被来自中国政府内部的消息源利用？                Caitlin Ochs for The New York Times                今年2月，经营着一家中文出版公司的何频在纽约皇后区。住在美国是他确保自己即便冒犯了共产党，也不会落入中国警方手中的一种策略。                何频从事着一份非常危险的工作。他经手出版的书籍记录了种种政治斗争、广泛深远的商业利益，有时还涉及中国高层领导人及其家属的私生活。他的一位竞争对手于去年10月在泰国失踪...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-climate-change-nu-river-greenhouse-gases/" target="nyt-mirror">怒江水电站开发之争会“复活”吗？</a>
 </h2>
 <p>环保主义者一直努力捍卫中国最后一条没有水坝的河流怒江。但为了减少对煤炭的依赖，中国政府正试图修建水坝来满足不断增长的电力需求。怒江的水电开发之争，似乎并未了断。                Gilles Sabrie for The New York Times                从老姆登村看去的怒江河谷。                                    Gilles Sabrie for The New York Times                    丙中洛乡的怒江江景。多年来，多个政府机构和国有企业计划在怒江1700英里的河道上修建大坝发电。...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛���故乡在哪里？印度尼泊尔争执不休</a>
-</h2>
-<p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故���在哪里？印度尼泊尔争执不休</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
 <p>
