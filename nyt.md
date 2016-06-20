@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转首获NBA总冠军</a>
+</h2>
+<p>骑士队获得球队46年历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板。                Bob Donnan/USA Today Sports, via Reuters                骑士队的勒布朗·詹姆斯面对勇士队斯蒂芬·库里的防守。                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队46年历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/hong-kong-bookseller-lam-wing-kee-girlfriend-sing-tao-protest/" target="nyt-mirror">其他被拘书商及女友反驳林荣基说辞</a>
 </h2>
 <p>两名被拘书商吕波和张志平接受采访，否认自己在电视上认罪是受到指使；李波重申自己是自愿前往大陆。一名自称林女友的女子则称自己被骗，代寄禁书至大陆。                Vincent Yu/Associated Press                周日，林荣基在香港。三天前他召开新闻发布会，讲述了自己去年十月被大陆警方绑架，并遭到长期拘押的经历。但他的前同事、及一名自称是其女友的女性公开反驳他的说法。                香港——担当举报人的重任很少会没有后果。爱德华·J·斯诺登(Edward J. Snowden)由于泄漏了美国国家安全局的秘密目前在俄罗斯流亡。以揭露...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/a-funeral-for-a-fire-chief-15-years-after-he-died-on-9-11/" target="nyt-mirror">迟到15年的葬礼，为了9·11救火英雄</a>
 </h2>
 <p>纽约市在本周五为一位殉职的消防队长举行葬礼。斯戴克是在9·11袭击现场牺牲的美国消防员之一，他的遗体至今未找到，家人决定安葬他生前留下的一小瓶血液样本。                Heather Walsh for The New York Times                劳伦斯·斯戴克于2001年9月11日去世，时年58岁。去世前，他已从事了近33年的消防工作。                                                        消防大队长劳伦斯·T·斯戴克                                        ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/china-single-time-zone/" target="nyt-mirror">10点日出，半夜吃饭，在新疆用北京时间的烦恼</a>
-</h2>
-<p>基于中国人的大一统思想，新疆虽然和北京远隔千里，但也必须使用北京时间。在这里，作息规律与太阳无关，店铺营业到凌晨，学生在半夜参加全国性考试。                Antonio de Luca                                 有些日子里，太阳直到上午10点或更晚才升起。人们下午2点之后才吃午饭，或者甚至是下午4点，如果他们不着急的话。学校放学的时间这么晚，以至于孩子们都赶不上回家看他们喜爱的卡通节目。为什么在中国的乌鲁木齐，时钟与日出日落的时间有这么大的偏差？这是因为毛泽东和共产党渴望统一的控制而遗留下来的。虽然中国从东到西几乎与美国大陆一样宽，但是全...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
