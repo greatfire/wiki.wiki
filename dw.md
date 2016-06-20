@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JAIq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">1.45亿股换1号店 京东联手沃尔玛</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北京时间6月20至21日夜间，京东集团宣布，沃尔玛成为京东集团的战略投资者，双方达成深度战略合作。</p>
+<p>
+作为此次协议的一部分，沃尔玛将获得约1.45亿股京东A股，约为京东发行总股本数的5%。同时各方将在多个战略领域进行合作，其中包括沃尔玛与京东将联手，利用各自供应链扩大中国消费者的商品选择范围，包括增加进口产品种类。</p>
+<p>
+京东将拥有1号商城主要资产，包括"1号店"的品牌、网站、APP。沃尔玛将继续经营1号店自营业务，并入驻1号商城；"1号店"将继续保持其品牌名称和市场定位。</p>
+<p>
+几天来，有关京东收购沃尔玛旗下1号店的消息传得沸沸扬扬。尽管有媒体也就此发出置评请求，但是双方均表示"不予置评"。现在这一消息终于得到证实。</p>
+<p>
+法新社介绍，1号店在中国东南部颇有名气，该电商网站覆盖食品、家具用品、箱包珠宝、电子产品等多个种类。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19344176/18776133" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18776133_404,00.jpg" alt="JingDong Direktor Tony Qiu" title="沃尔玛旗下山姆会员店也将在京东网站开设旗舰店"></a>
+<p>沃尔玛旗下山姆会员店也将在京东网站开设旗舰店</p>
+</div>
+<p>根据网络百科的时间表，2008年7月，1号店网站正式上线，并称为顾客提供一站式网络购物；2011年5月沃尔玛入股1号店，占股17.7%；2012年10月沃尔玛携手1号店正式运营中国电子商务；2015年7月沃尔玛从创始人和中国平安手中收购一号店股份。沃尔玛收购尚未持有的一号店股份，将对后者全资控股。一号店将继续以现有名称运营。沃尔玛全球电子商务亚洲区总裁王路将执掌1号店。</p>
+<p>
+根据新协议，沃尔玛旗下山姆会员店也将在京东网站开设旗舰店。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JAHu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌坎逾千村民游行 要求放人还地</a>
 </h2>
 <p>
@@ -1101,151 +1135,6 @@ $('.share_whatsapp').show();
 作者在文章结尾写道："在林荣基之前返回香港的三位书商曾要求警察不要再就其失踪进行调查--（他们）估计是受令于中国当局，也是因为害怕再次被绑架。林荣基表示，他被要求回到香港后应平缓局势。允许他返港的条件是交出一个存有其出版社客户信息的硬盘。这位勇敢的书商没有这样做，而是走向了公众。"</p>
 <p>
 <i>[</i><i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i><i>]</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比警方逮捕逾十名计划恐袭欧洲杯嫌犯</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）继去年11月巴黎系列恐袭造成130人丧生，今年三月布鲁塞尔自杀式袭击导致32人死亡后，2016年法国欧锦赛时期，欧洲各国都备加警惕。</p>
-<p>
-比利时联邦检察官办公室在一份声明中表示："在与有关恐怖主义的刑事调查......共有40人被问话，其中12人被逮捕。比利时调查法官将在今天晚些时候决定是否对他们进行拘留。调查结果显示有立即采取干预措施的必要。调查仍在继续。"</p>
-<p>
-比利时首相米歇尔（Charles Michel）的一名发言人表示，政府安全委员会在中午举行会议，之后可能举办新闻发布会。该委员会成员包括国防、司法、内政和外交部长。</p>
-<p>
-调查人员发现了布鲁塞尔恐袭嫌犯和巴黎恐袭嫌犯的一些关联，其中一些嫌犯的"老巢"在比利时。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19155772">
-<div class="mediaItem" data-media-id="19155772">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160331_001_terro_01v_sd"><input type="hidden" name="file_duration" value="289"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="恐怖袭击后的比利时"><input type="hidden" name="media_id" value="19155772"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160331_001_terro_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">04:49</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>恐怖袭击后的比利时</h2>
-<p>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1INI4%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6+http%3A%2F%2Fdw.com%2Fp%2F1INI4%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Weibo-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Renren-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Digg-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1INI4</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>恐怖袭击后的比利时</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>比利时联邦检察官办公室称，在搜索行动中没有发现任何武器或者爆炸物品。被搜查的也包括152个可疑的上锁车库。德新社指出，周五夜间，警察在16个地区进行了搜捕行动，其中包括布鲁塞尔"问题街区"莫伦贝克。该区由于同带有伊斯兰背景的恐怖袭击相关而一度成为媒体关注的焦点。今年3月，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）就在莫伦贝克区落网。</p>
-<p>
-正举行欧洲杯赛事的法国本周一晚（6月14日）发生一起
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%88%80%E6%89%8B%E6%9D%80%E8%AD%A6%E5%91%BD%E6%A1%88-%E6%8D%AE%E7%A7%B0is%E6%88%90%E5%91%98%E6%89%80%E4%B8%BA/a-19328003">杀警事件</a>。一对法国警察夫妇在巴黎郊区住所被一名男子刺死。凶手叫拉罗西·阿巴拉（Larossi Abballa），他声称自己效忠"伊斯兰国"，他在社交媒体上载的视频中表示"欧洲杯将变成一个坟场"并将视频@欧锦赛。</p>
-<p>
-与此同时，法国司法部门知情人士周五向路透社透露，一名22岁的恐嫌分子本周初因涉嫌策划对游客进行袭击而被捕。</p>
-<p>
-比利时电视台VTM称，比利时警方夜间搜捕的嫌疑人涉嫌计划在周末在比利时队参加欧洲杯比赛时在布鲁塞尔发动攻击。比利时《晚报》（Le Soir）援引安保人士称，球迷观看比赛的地点以及一些热闹拥挤的地区，如商场、车站都是恐袭的潜在目标。</p>
-<p>
-安全官员透露，比利时警方本周三（6月15日）收到了反恐警告，警告称一组"伊斯兰国"分支的武装分子最近离开叙利亚前往欧洲，计划在比利时和法国发动攻击。</p>
-<p>
-比利时RTBF电视台报道，比利时危机处理中心加强了对总理以及多名部长的保护措施。另外，警方本周五还拘捕了一名比利时籍男子，这名叫做Youssef E.A的男子涉嫌参与了布鲁塞尔恐袭事件。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
