@@ -166,7 +166,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9kr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">客座评论：夏霖案的关键是警方违法在先</a>
 </h2>
@@ -308,7 +308,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9jU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访问“中东欧领头羊” 路遇抗议者</a>
 </h2>

@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/letters-by-and-about-barack-obamas-father/" target="nyt-mirror">父亲留下的信，仍在等候奥巴马的亲启</a>
+</h2>
+<p>几年前，美国一家机构发现了奥巴马父亲的一批信件。它们帮他获取了奖学金，离开肯尼亚来到美国念大学。该中心邀请总统前来阅读，但自幼缺乏父爱的奥巴马一直没有给予回复。                Peter Macdiarmid/Getty Images                家庭照，贝拉克·奥巴马总统父亲（中）的照片悬挂在他位于西肯尼亚科盖洛的家中，摄于2008年。                                                        老贝拉克·奥巴马的照片，日期不详。                                        ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160620/us-carriers-sail-in-western-pacific-hoping-china-takes-notice/" target="nyt-mirror">南海仲裁前夕，美国两艘航母在西太平洋演习</a>
 </h2>
 <p>美官员透露美军故意选择此时进行演习，派出两艘航母及随行舰队，进行武力展示；演习水域并不毗邻南海，但比较接近。分析称中国把称霸西太平洋作为其长期战略的一部分。                Specialist 3rd Class Jake Greenberg/U.S. Navy                上周六，约翰·C·斯坦尼斯号（左）、罗纳德·里根号（右）航空母舰和其他舰艇在菲律宾海上。                 北京——在一个国际法庭就中国的南海领土主张做出裁决之前，美国海军上周六派出两艘航母及其随行舰艇在西太平洋开展训练演习，以此作为一种武力展示。 驻扎在夏威夷的美国太平洋舰...</p>
@@ -134,17 +140,11 @@
 </h2>
 <p>在苏联解体20多年后的今天，俄罗斯各地仍然矗立着成千上万大大小小的列宁像。近年来，共产主义历史再度被美化，列宁更是不容批判。                Mikhail Tereshchenko\TASS, via Getty Images                莫斯科的一座列宁像在6月7日被发现遭到了破坏。                在莫斯科市中心这片安静的庭院，已经完全看不出曾经发生过什么。几个年轻人在游乐场里摇着两架老式婴儿车，她们告诉我，这里就是我要找的地方。“他们已经把它弄走了，”其中一位母亲说。“怎么弄的？”我问。“用挖掘机。把他给㧟起来了。他很重。”她表示自己不想再...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160617/control-and-fear-what-mass-killings-and-domestic-violence-have-in-common/" target="nyt-mirror">家庭暴力和恐怖主义有什么共同之处</a>
 </h2>
 <p>数据显示，很多大规模枪击事件的行凶者也是家庭暴力的实施者。这种关联性该如何解释？社会学家的研究揭示出，这两种暴力行为的成因有极高的相似性。                    Autumn Parry/Daily Camera, via Associated Press                    周日，佛罗里达州奥兰多夜店枪击案中枪手的前妻西托拉·优素菲与她的未婚夫马西奥·迪亚斯在科罗拉多州博尔德的家门外。                                        via Agence France-Presse — Getty Images         ...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪���？印度尼泊尔争执不休</a>
-</h2>
-<p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
