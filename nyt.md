@@ -32,7 +32,7 @@
 </h2>
 <p>苹果被要求停售部分型号iPhone，已对此提起诉讼。苹果在中国面临与日俱增的监管压力，此案也凸显出中国官方支持本土公司、反对大国际品牌的现象日渐加剧。                Tomohiro Ohsumi/Bloomberg                两人在北京的一家苹果店里体验iPhone 6。                香港——在中国，相对不知名的公司模仿名牌设计生产的廉价智能手机随处可见。通常是大品牌追究小公司侵犯专利的责任。但最近，中国一家低价手机生产商在北京对苹果(Apple)提起专利申诉——目前暂时取得了胜利。由于接下来将进入诉讼程序，这项裁决不太可能给苹果带来大的...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160620/us-carriers-sail-in-western-pacific-hoping-china-takes-notice/" target="nyt-mirror">南海仲裁前夕，美国两艘航母在西太平洋演习</a>
 </h2>
