@@ -215,7 +215,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JA6G?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">罗马迎来首位女市长 - 人气旺 颜值高</a>
 </h2>
@@ -408,7 +408,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9o3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年全球难民报告十问十答</a>
 </h2>
@@ -473,7 +473,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9m9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特朗普：应将“种族定性”作为调查手段</a>
 </h2>
