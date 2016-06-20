@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160620/us-carriers-sail-in-western-pacific-hoping-china-takes-notice/" target="nyt-mirror">南海仲裁前夕，美国两艘航母在西太平洋演习</a>
+</h2>
+<p>美官员透露美军故意选择此时进行演习，派出两艘航母及随行舰队，进行武力展示；演习水域并不毗邻南海，但比较接近。分析称中国把称霸西太平洋作为其长期战略的一部分。                Specialist 3rd Class Jake Greenberg/U.S. Navy                上周六，约翰·C·斯坦尼斯号（左）、罗纳德·里根号（右）航空母舰和其他舰艇在菲律宾海上。                 北京——在一个国际法庭就中国的南海领土主张做出裁决之前，美国海军上周六派出两艘航母及其随行舰艇在西太平洋开展训练演习，以此作为一种武力展示。 驻扎在夏威夷的美国太平洋舰...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转首获NBA总冠军</a>
 </h2>
 <p>骑士队获得球队46年历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板。                Bob Donnan/USA Today Sports, via Reuters                骑士队的勒布朗·詹姆斯面对勇士队斯蒂芬·库里的防守。                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队46年历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/hong-kong-bookseller-lam-wing-kee-girlfriend-sing-tao-protest/" target="nyt-mirror">其他被拘书商及女友反驳林荣基说辞</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160617/eat-whole-grains-live-longer/" target="nyt-mirror">多吃全谷物，可能活得更长久</a>
 </h2>
 <p>研究者使用45项研究的数据计算出，每天食用90克全谷物的人，比完全不食用全谷物的人的全因死亡率低17%。按估算，一片100%全麦面包的全谷物含量大约为16克。                Karsten Moran for The New York Times                                两项大型回顾研究得出了相同的结论：食用全谷物能显著降低早逝风险。《英国医学杂志》(BMJ)上的一篇报道发现，食用全谷物能降低因患癌症、冠心病、呼吸疾病、传染病和糖尿病死亡的风险。研究者们使用45项研究的数据计算出，每天食用90克全谷物的人比完全不食用全谷物的人的全因死亡率(...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160617/orlando-shooting/" target="nyt-mirror">奥兰多枪手是Facebook活跃用户，边行凶边上网</a>
-</h2>
-<p>据称，奥兰多枪手在案发前曾利用多个Facebook账号来宣传和搜索伊斯兰国，甚至包括在与警方对峙时。官方请求Facebook提供与凶手有关的账户信息配合调查。                Sam Hodgson for The New York Times                周三，执法官员和电视台记者在佛罗里达州奥兰多事发夜店的现场。                一位联邦参议员本周四透露，在奥兰多一家热门同性恋夜店发生的大规模枪击案中，凶手使用了多个Facebook账户来发帖子以及搜索伊斯兰国(Islamic State)的消息。“现在来尝尝伊斯兰国复仇的滋味吧，”他宣称，并对...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
