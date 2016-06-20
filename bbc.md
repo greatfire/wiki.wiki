@@ -75,7 +75,7 @@
 </h2>
 <p>巴拿马总统胡安卡洛斯‧巴雷拉总统颁布特别行政命令，针对2016年1月1日前合法入境后非法滞留的中国公民提供解套。</p>
 <p>
-	<small> ============== 12天前</small>
+	<small> ============== 13天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_china_clearingmarket_visamatercard" target="bbc-mirror">中国向外国银行卡公司开放市场</a>
 </h2>
