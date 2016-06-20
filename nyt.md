@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/venezuelans-ransack-stores-as-hunger-stalks-crumbling-nation/" target="nyt-mirror">骚乱频发，委内瑞拉在饥饿中失控</a>
+</h2>
+<p>两周内该国发生了50多起食物引发的骚乱、抗议等。商店被绝望的民众洗劫，警察和暴民冲突不断，街头帮派为食物大打出手，死亡事件层出不穷。饥饿让这个国家走向失控。                Meridith Kohut for The New York Times                                委内瑞拉库马纳——因为货车持续遭到袭击，这个国家的食物现在是在武装警卫护送下运输的。有士兵为面包店站岗。警方向突袭杂货店、药店和肉铺的绝望暴民发射橡皮子弹。在街头帮派争抢食物的过程中，一名4岁的女孩被枪击致死。饥饿问题撼动了整个委内瑞拉。库马纳是美洲地区一位独立战争民族英雄...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160620/heng-on-brexit/" target="nyt-mirror">英国“出走”之后怎样（漫画）</a>
 </h2>
 <p>本周四，英国公民将就是否脱离欧盟举行公投。从希腊债务危机到中东移民问题，欧盟似乎积重难返，但离开欧盟的英国真的能独善其身吗？                                                本周四，拥有投票资格的英国公民将公投决定英国是否脱离欧盟。相关文章:纽约时报中文网 国际纵览...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄公河三角洲：���南农民陷入生存困境</a>
-</h2>
-<p>受厄尔尼诺影响，该地区正遭受90年来最严重的旱灾。越南政府多年来“稻米优先”的政策耗尽了土地养分；中国云南修建大坝更让情况雪上加霜。越南稻米种植陷入困境。                The New York Times                34岁的黄清勇在位于越南朔庄省的自家农田里。因海水灌入，他的稻田今年2月出现歉收的状况。                                    The New York Times                    38岁的林诗莱在朔庄省的家里。“我从13岁就开始种稻，从没见到过这样的情况，”林诗莱说。           ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄公河三角洲：越南农民陷入生���困境</a>
 </h2>
 <p>受厄尔尼诺影响，该地区正遭受90年来最严重的旱灾。越南政府多年来“稻米优先”的政策耗尽了土地养分；中国云南修建大坝更让情况雪上加霜。越南稻米种植陷入困境。                The New York Times                34岁的黄清勇在位于越南朔庄省的自家农田里。因海水灌入，他的稻田今年2月出现歉收的状况。                                    The New York Times                    38岁的林诗莱在朔庄省的家里。“我从13岁就开始种稻，从没见到过这样的情况，”林诗莱说。           ...</p>
 <p>
