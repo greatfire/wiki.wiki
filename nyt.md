@@ -44,13 +44,19 @@
 </h2>
 <p>骑士队获得球队46年历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板。                Bob Donnan/USA Today Sports, via Reuters                骑士队的勒布朗·詹姆斯面对勇士队斯蒂芬·库里的防守。                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队46年历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/hong-kong-bookseller-lam-wing-kee-girlfriend-sing-tao-protest/" target="nyt-mirror">其他被拘书商及女友反驳林荣基说辞</a>
 </h2>
 <p>两名被拘书商吕波和张志平接受采访，否认自己在电视上认罪是受到指使；李波重申自己是自愿前往大陆。一名自称林女友的女子则称自己被骗，代寄禁书至大陆。                Vincent Yu/Associated Press                周日，林荣基在香港。三天前他召开新闻发布会，讲述了自己去年十月被大陆警方绑架，并遭到长期拘押的经历。但他的前同事、及一名自称是其女友的女性公开反驳他的说法。                香港——担当举报人的重任很少会没有后果。爱德华·J·斯诺登(Edward J. Snowden)由于泄漏了美国国家安全局的秘密目前在俄罗斯流亡。以揭露...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-tiananmen-liquor-bottle-label/" target="nyt-mirror">六四纪念酒瓶案继续发酵：另有三人被拘</a>
+</h2>
+<p>一名四川男子上个月因传播相关照片被拘，警方随后扩大了调查范围，以“煽动颠覆国家政权”及“寻衅滋事”罪名又拘留了三人。这款纪念六四的酒瓶上贴有“坦克人”照片。                Jeff Widener/Associated Press                1989年6月，北京天安门广场附近，一名男子站在一列坦克前面。五月开始在微信上流传的一种酒瓶再现了这一幕。                北京——据涉事者的朋友和其中一人的妻子透露，中国警方在针对一种酒瓶的调查中又拘留了三人，涉案酒瓶上有一名男子孤身挡在一列坦克前面的图片，影射的是那个以一己之力反抗1989年军队镇压天安...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160620/wanted-in-china-more-male-teachers-to-make-boys-men/" target="nyt-mirror">阴盛阳衰，中国学校急招男性教师“拯救”男孩</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">���贲：中国的教育如何培养出了自干五</a>
 </h2>
 <p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160530/t30mekong/" target="nyt-mirror">干涸的湄���河三角洲：越南农民陷入生存困境</a>
-</h2>
-<p>受厄尔尼诺影响，该地区正遭受90年来最严重的旱灾。越南政府多年来“稻米优先”的政策耗尽了土地养分；中国云南修建大坝更让情况雪上加霜。越南稻米种植陷入困境。                The New York Times                34岁的黄清勇在位于越南朔庄省的自家农田里。因海水灌入，他的稻田今年2月出现歉收的状况。                                    The New York Times                    38岁的林诗莱在朔庄省的家里。“我从13岁就开始种稻，从没见到过这样的情况，”林诗莱说。           ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
