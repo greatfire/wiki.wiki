@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/the-lion-king-disneyland-shanghai/" target="nyt-mirror">在上海迪斯尼，“狮子王”开腔说起中国方言</a>
+</h2>
+<p>中文版《狮子王》亮相上海迪士尼。为增强效果，创作人员让动物们说话带上了中国各地的口音，插入中文流行歌曲片段，而且首次加入一个新角色——根据孙悟空塑造的猴子巫师。                Phillip Jarrell                《狮子王》中文版中的一幕。                                    Lam Yik Fei for The New York Times                    百老汇音乐剧《狮子王》在上海迪士尼完全以中文演出形式呈现。                    上海——多年来，丁满(Timon)和彭彭(...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-lu-gengsong-chen-shuqing/" target="nyt-mirror">浙江异议人士再度因言获罪遭重判</a>
 </h2>
 <p>中国杭州法院上周以“颠覆国家政权罪”，判处民主党两名资深成员吕耿松和陈树庆十年以上有期徒刑。两人因在海外中文网发表民运文章，并表示支持民主党而遭到指控。                Alex Hofford/European Pressphoto Agency                去年，人们在香港抗议拘押支持香港雨伞运动的活动人士，这些活动人士中包括吕耿松和陈树庆。                北京——上周五，在中国东部城市杭州的法院，在中国处境艰难的民主反对派的两名资深成员被判犯有颠覆罪，处十年以上有期徒刑。今年晚些时候，该市将举办一个全球领导人峰会。吕耿松在海外网站上发表民运...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊���争执不休</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160615/cc15xuben/" target="nyt-mirror">徐贲���中国的教育如何培养出了自干五</a>
-</h2>
-<p>徐贲在杨绛去世后的一篇文章，激怒了不少人。在采访中，他对此做了回应。此外，他还以中国大妈在联合国总部门前唱红歌为例，分析了海外华人中的自干五现象。                Fairlink Exhibition Services                曾在北京举办的一场国际教育展。                                    Courtesy of Xu Jie                    2016年6月13日，徐贲于苏州东山。                    近年来，美国加州圣玛利学院英文系教授徐贲是大陆最为活跃的公共知识分子之一。从2...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
