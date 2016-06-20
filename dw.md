@@ -17,6 +17,127 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1J9jU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平访问“中东欧领头羊” 路遇抗议者</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一面是"粉丝团"的数百人拿着标语牌，在酒店前欢迎习近平主席；一面是数十名抗议者在机场至酒店沿途高举横幅，要求北京"结束对法轮功的迫害"。在两群人的"等待"中，这位中国党和国家一把手在周日（6月19日）晚抵达华沙。</p>
+<p>
+在波兰的三天里，习近平将与波兰总统安杰伊·杜达（Andrzej Duda）、波兰总理贝娅塔·席多（Beata Szydlo）举行会谈。其此行重点在于中国在波兰的投资项目以及两国贸易关系。</p>
+<p>
+预计，北京与华沙将签署多项协议，其中就包括在两国取消航空运输增值税，以及促进波兰对中国的食品出口。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19341984/19341980" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19341980_404,00.jpg" alt="Polen Besuch von Xi Jinping in Warschau" title="习近平抵达波兰时的欢迎人群"></a>
+<p>习近平抵达波兰时的欢迎人群</p>
+</div> <p>
+<b>东欧最大经济体</b></p>
+<p>
+拥有3800万人口的波兰，属于欧盟最有活力的经济体之一。自从1989年告别共产政权统治以来，经济上一直呈现增长态势。根据欧委会数字，波兰在2016年的经济增长目标为3.7%，2017年为3.6%。</p>
+<p>
+法新社报道称，中方对波兰的食品工业、电子工业、可再生能源技术、汽车制造以及大型家用电器领域比较感兴趣。</p>
+<p>
+目前，波兰是中国在该地区的最大贸易伙伴。据中国官方数据统计，两国在2015年的双边贸易额达到170.9亿美元，不过在外贸上，波兰对中国明显呈现贸易逆差。</p>
+<p>
+华沙大学的教授格洛茨克（Bogdan Goralczyk）对法新社表示，华沙想要通过波兰中部罗兹与四川成都之间的铁路来促进外贸，向中国销售更多牛奶、肉制品、苹果等波兰农产品。</p>
+<p>
+2014年，中国在波兰出现非洲猪瘟病例后，停止从该国进口猪肉。对于波兰这个欧盟主要肉制品出口国，中国、俄罗斯等国的进口禁令无疑给该国的农业经济带来打击。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19341984/19341979" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19341979_404,00.jpg" alt="Polen Besuch von Xi Jinping in Warschau" title="习近平抵达波兰时的欢迎人群"></a>
+<p>习近平抵达波兰时的欢迎人群</p>
+</div> <p>
+<b>火车线路促进外贸</b></p>
+<p>
+据中国官媒新华社报道，习近平在周日晚抵达华沙后与波兰总统杜达会面。在当晚的会谈中，习近平强调了中波"友好感情"，中方愿同波方携手，促进中国与中东欧国家的合作以及中欧关系发展。其间，习近平称波兰是"中东欧地区领头羊"、"琥珀之路"和"丝绸之路"的交汇点。</p>
+<p>
+周一（6月20日），习近平与杜达将在华沙共同参加2016年新丝路论坛。此外，两人还将在周一共同见证，一列货车从中国成都经过13天的旅程驶入华沙。</p>
+<p>
+中国与波兰自2013年起开始通火车。铁路承运方表示，两国间的火车通行历时11至14天，而海运则要40至50天。</p>
+<p>
+中波之间的铁路是中国大力宣传的"一带一路"项目的一部分，也属于世界最长的铁路线路之一。</p>
+<p>
+美联社此前分析称，中国一直将巴尔干和东南欧这些"一带一路"项目的沿途国家视为通往欧洲的重要门户，并寻找加深同东南欧国家关系的机会。中国感兴趣的是能源、基础设施等大型项目，以期在国内劳动力成本上升、出口萎缩的情况下为中国经济提供新动力。中国投资者也希望加强在这一地区的活动。</p>
+<p>
+过去几年，中国和东南欧国家领导人的互访往往伴随着大笔经贸投资协议的签署。</p>
+<p>
+在习近平访问波兰前，他已经对塞尔维亚进行了两天的国事访问。他的此次欧亚之行还将到访乌兹别克斯坦，并参加在该国首都塔什干举行的"上海合作组织"成员国元首理事会第十六次会议。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1J9jT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林荣基继续“爆料” 梁振英首次表态</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周四召开记者会，讲述个人被关押期间经历后，林荣基近日继续通过参与游行活动和接受媒体访谈发声。在接受美联社和BBC采访时，他均提到在被关押期间曾试图自杀。林荣基表示，自己曾打算用衣裤拧成绳子上吊（因为皮带已被收走），但拘押房间内没有可供悬挂绳子的地方，因此无法成功。</p>
+<p>
+在周四记者会上，林荣基也曾表示他被关押的房间内"桌椅都被包上软胶"，牙刷指甲刀都必须用完收回，防止他自杀。</p>
+<p>
+林荣基对美联社表示，在调查最后阶段，对方要求他提供书籍作者名称，是否与他们认识，以及稿件来源。调查人员要求他提供详尽信息，但林荣基表示自己仅是一名书商，只能向对方提供自己所知的有限信息。</p>
+<p>
+而据林荣基表示，整个调查过程中让他最为惊恐的时刻是，两名来自北京的不明身份男子对他进行了严厉审讯，指责他"向大陆顾客邮寄图书，诬蔑中国领导人，造成恶劣影响，破坏社会安定，试图颠覆国家政权。"</p>
+<p>
+林荣基称："他们对我说，我可能会被判入狱二、三十年，甚至是无期徒刑，判决之后不会有任何消息。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19341983/18188898" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18188898_401,00.jpg" alt="Hongkong Rede von Leung Chun-ying 14.01.2015" title="梁振英表示理解港人顾虑（资料图片）"></a>
+<p>梁振英表示理解港人顾虑（资料图片）</p>
+</div> <p>
+<b>特首梁振英首次表态</b></p>
+<p>
+在将事情公之于众后，他不再担忧自己的安全问题，"这已经不是我关心的主要问题，不再那么重要了。我知道自己做出了正确的决定。"</p>
+<p>
+香港特首梁振英周一（6月20日）表示，特区政府非常重视"铜锣湾书店事件"，也理解港人的关注。香港电台引述梁振英报道称，特区政府当天召开跨部门会议，决定要做三件事，其中包括以书面向中央反映港人的关注和顾虑、检讨本港和内地的通报机制，以及有需要时派官员到内地跟进。</p>
+<p>
+此外香港保安局局长黎栋国表示，香港警方与大陆部门有协作机制，针对对方提出的要求，香港警方会依据香港法律，做法律允许做的事情。</p>
+<p>
+中国外交部发言人华春莹早前也曾回应林荣基的指控，称林荣基在中国内地违法，调查机关有权进行处理。</p>
+<p>
+<b>林荣基：有大陆调查人员跟随返港</b></p>
+<p>
+香港铜锣湾书店主要销售以中共高层内幕以及领导人情史为主题的书籍，这些书籍在中国大陆被列为禁书，无法出版。2015年10月至12月间，该书店五名主要负责人员先后失踪，包括总经理吕波（46岁）、业务经理张志平（32岁）、股东桂民海（51岁）与李波（65岁）以及店长林荣基（60岁）。除了桂民海目前仍被扣留在大陆之外，其他四人都已经先后返回香港。</p>
+<p>
+而林荣基上周四记者会上讲述的事件经过与此前返回香港三人的叙述版本差异明显。三人均称是"自愿返回内地配合调查"。林荣基在记者会上曾表示，李波在私下会面时透露是在香港被大陆方面的人带走。</p>
+<p>
+如果这一说法属实，将是违反"一国两制"原则的做法。但李波此后在脸书上发文表示否认有过类似说法。但此后香港媒体报道称，林荣基更正说，李波并未"直接说到"相关内容，而是自己根据语气推测李波并非自愿前往内地接受调查。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19341983/19339854" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19339854_401,00.jpg" alt="Hongkong Protest Buchhändler Lam Wing-kee" title="香港周日（6月18日）千人游行支持林荣基"></a>
+<p>香港周日（6月18日）千人游行支持林荣基</p>
+</div>
+<p>此外，林荣基还透露几名当事人在电视上的"认罪"内容并非真实想法，都是官方安排-"有台词有导演"。另外，他在此后接受媒体采访时更表示有两名大陆调查人员随同他回到香港，并且用手机与其保持联系，试图对其进行操控和监视。</p>
+<p>
+<b>林荣基女友接受采访称"被骗"</b></p>
+<p>
+香港媒体《星岛日报》在周日刊登林荣基胡姓女友的访谈。胡女士因为与林荣基涉及同一案件遭受调查。《星岛日报》报道称，目前仍身处大陆的胡女士在访谈中称，林荣基利用她将禁书寄给内地客户，而她本人则并不知道这样的做法是犯罪行为。此外，她还在报道中大骂林荣基"不是男人"，"不顾别人死活"，还否认大陆调查当局禁止他们接受律师帮助的说法。该报此前也曾采访负责此案调查的宁波警方以及另外"铜锣湾书店事件"另两名当事人吕波和张志平，他们均否认林荣基对于事件过程的描述。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1J9WX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">访百年钢厂 习近平盛赞中塞关系</a>
 </h2>
 <p>
@@ -331,7 +452,7 @@ $('.share_whatsapp').show();
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比警方大搜捕 计划恐袭欧洲杯嫌犯被捕</a>
 </h2>
@@ -1248,153 +1369,6 @@ $('.share_whatsapp').show();
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J6Px?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国投资者真有那么差？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）尽管人们对于中国投资者仍有不少成见，但德国奥斯纳布吕克大学教授马丁·弗朗茨（Martin Franz）依然认为："中国人往往扮演了雪中送炭的角色"。他与耶拿大学的海恩（Sebastian Henn）以及PCG项目咨询公司的维恩加滕（Jörg Weingarten）共同进行一项研究项目，题目是巴西、俄罗斯、印度和中国（也就是所谓的"金砖四国"）对德国的投资情况。研究结果将在今年6月汇编成书。这位奥斯纳布吕克的经济地理学者在整个研究项目中主要负责印度和中国部分。他表示："我们在启动研究项目时曾经以为，经常会碰到收购（德国）企业所带来的负面效应。"但从事后结果来看，无论是德方经理人员还是企业理事会和工会代表都对中国投资者作出了较为积极的评价。来自中国的投资促进经济增长。在所有的研究案例中，超过60%的被并购企业当时都陷入财政危机或已经宣告破产。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%88%90%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%B9%B6%E8%B4%AD%E9%A6%96%E9%80%89%E7%9B%AE%E6%A0%87/a-19321761" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国成为中国企业并购首选目标</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国在德收购企业规模创下新高。北京希望尽快借助德国的帮助，由世界工厂转变为高技术国家。
-(10.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%A3%8E%E9%99%A9%E7%9B%B8%E4%BC%B4/a-19322097" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：风险相伴</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周五的德语报刊，关注了中国的网络间谍行为对欧洲企业的威胁。此外，德中之间生意兴隆的铁路货运也吸引了一些媒体的目光。 (10.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E5%9C%A8%E5%BE%B7%E4%B9%B0%E4%B8%8D%E5%81%9C%E4%B8%89%E5%B3%A1%E9%9B%86%E5%9B%A2%E6%AC%B2%E8%B4%AD%E5%8C%97%E6%B5%B7%E9%A3%8E%E7%94%B5%E5%9C%BA/a-19319989" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企在德买不停：三峡集团欲购北海风电场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据路透社和彭博社援引知情人士报道称，中国最大的水力发电运营商中国长江三峡集团有意收购德国北海沿岸的Meerwind风力发电场。 (09.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E9%92%B1%E5%A4%9A%E4%B8%8D%E5%9C%A8%E4%B9%8E%E5%92%8C%E4%B8%AD%E5%9B%BD%E4%BA%BA%E5%BE%88%E7%94%9F%E6%B0%94/a-19310187" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：钱多不在乎和中国人很生气</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>《柏林报》周一将目光投向中国在全球范围内的大举投资。《日报》则报道了周日举行的悼念遇害女学生李洋洁的活动。 (06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF%E4%B8%8D%E4%BC%9A%E5%87%BA%E5%8F%B0%E5%BA%93%E5%8D%A1%E6%9D%A1%E6%AC%BE/a-19314426" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德经济部长：不会出台“库卡条款”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦经济部长加布里尔表示，不会因为中国企业有意增持德国库卡公司股份便修法阻挡外国投资。但他呼吁在全球市场上实施公平竞争规则，并警告国家不应插手干预商业竞争。 (08.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%BA%93%E5%8D%A1%E7%8E%B0%E5%9C%A8%E6%98%AF%E5%B0%86%E6%9D%A5%E4%B9%9F%E6%98%AF%E4%B8%80%E5%AE%B6%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-19307691" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁："库卡现在是、将来也是一家德国企业"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国机器人制造商库卡的总裁周日在接受德国《法兰克福汇报》周日版采访时，试图打消政界的忧虑："库卡的基因是德国的，并继续以强势立足德国"。 (05.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E5%BA%93%E5%8D%A1%E7%9A%84%E4%BA%8B%E4%B8%8D%E5%8A%B3%E4%BD%A0%E4%BB%AC%E6%8F%92%E5%98%B4/a-19304966" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：库卡的事，不劳你们插嘴！</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>警笛长鸣！中国人想买库卡！德国经济部长加布里尔为此夜不成寐。德国之声记者Henrik Böhme认为，他还是少插手为妙。 (05.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%80%E7%82%B9%E7%82%B9%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E/a-19307023" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：一点点市场经济</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周六的德语媒体关注中国渴望得到国际社会对其市场经济地位的认可，以及该国对国外高科技领域和旅游业的浓厚兴趣。 (04.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%8D%E6%87%82%E7%8E%B0%E4%BB%A3%E7%BB%8F%E6%B5%8E%E7%9A%84%E5%BE%B7%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%83%A8%E9%95%BF/a-19305448" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：不懂现代经济的德国经济部长</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德语报刊关注了德国政界对库卡收购案的担忧，以及南海岛礁之争背后的中美较量。 (03.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9F%8F%E6%9E%97%E8%AF%A5%E4%B8%8D%E8%AF%A5%E5%AE%B3%E6%80%95%E5%8D%96%E5%BA%93%E5%8D%A1/a-19303093" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：柏林该不该害怕卖库卡？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>伴随着中国在德投资的增加，德方的顾虑与考量也多了起来。《商报》发表评论，反对向美的出售库卡股权，认为这可能给德国经济带来威胁。《新苏黎世报》文章则不认同这个观点，称德方应该利用这个商业机会为自己争取砝码。 (02.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E5%8A%A0%E5%BC%BA%E5%AF%B9%E5%8D%8E%E5%90%88%E4%BD%9C%E4%BF%9D%E9%9A%9C%E5%BE%B7%E5%9B%BD%E5%B7%A5%E4%BD%9C%E5%B2%97%E4%BD%8D/a-19328882" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔：加强对华合作保障德国工作岗位</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周二，德国总理默克尔继续其在中国的行程。她在沈阳表示，德方有意进一步深化德中关系，其中既包括促进中国民主，也包括增进两国商贸联系。 (14.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>对于企业员工而言，更换老板也并没有带来什么坏处。在收购谈判过程中，往往会就保留厂址和保障工作岗位达成一致，学徒能够进入工厂正式工作，工会成员也能继续参与活动。"中国投资者不希望给人留下负面印象，不愿意强行赶人"，弗朗茨表示。"他们对于德国管理层也颇为珍视，因为中方管理人员往往缺乏国际经验。许多人会以为，被收购的企业会被中国人远程控制，德国管理层毫无权力。但我们无法证实这一说法。大多数情况下，企业会继续在德方领导层的管理下运行，日常业务中的变动之处相对较少。"而被收购企业的老客户们在经历了起初阶段的怀疑观望之后，也会发现情况并未发生翻天覆地的变化。</p>
-<p>
-<b>双品牌战略</b></p>
-<p>
-毫无疑问，中国母公司对于所收购德国企业的技术很感兴趣。但研究学者们表示，这并不意味着技术专利会被转移到位于中国的企业总部，然后立即在当地制造同样的产品。如果母公司和子公司在收购之前是同一行业领域的竞争者，那么在收购之后，中方往往会采取"双品牌战略"。也就是说，德国公司的产品会被打造成高端品牌，而中方产品则主打低端市场</p>
-<p>
-有专家认为，中国投资者的另一项新战略是：将企业厂址留在德国，甚至还要扩建研发部门。与工会关系密切的汉斯-伯克勒尔-基金会（Hans-Böckler-Stiftung）专家奥利弗·埃蒙斯（Oliver Emons）就持这一观点。他对2015年之前被中资收购的德国中型企业进行了一番调查。他认为，这一新战略基于两个事实情况："首先，由于面临国内和国际竞争，中国企业所需要的已经不止是廉价的成本结构；第二，也不是每一个企业都能随随便便地'嫁接'到中国去的。德国企业的制胜秘诀正是其企业文化、工艺流程和员工。"</p>
-<p>
-<b>典型的学习曲线</b></p>
-<p>
-中国领导人所倡导的"走向全球"战略让中国投资者在海外收购时底气十足。北京政府向进军海外的企业提供低息贷款。在某些国家和行业进行并购甚至还能获得海关和税收优待。比如德国的电子技术、汽车工业、机械制造、环境和能源技术以及新材料领域都被中国政府定义为具有吸引力的投资收购目标。此外，有些中国企业在国内市场发展壮大，盈利丰厚，他们现在转而部分投资海外，也是一种分散风险的做法。</p>
-<p>
-起初，中国投资者的眼光主要投向一些较为不发达的国家，现在他们则开始瞄准工业强国。比如正在
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9F%8F%E6%9E%97%E8%AF%A5%E4%B8%8D%E8%AF%A5%E5%AE%B3%E6%80%95%E5%8D%96%E5%BA%93%E5%8D%A1/a-19303093">计划收购德国工业机器人厂商库卡（Kuka）</a>的美的集团，他们就经历了一条极为典型的学习曲线。学者弗朗茨分析道："美的首先在越南、白俄罗斯、埃及、巴西、阿根廷、智利和印度一试身手，现在才开始考虑在发达国家进行投资。"</p>
-<p>
-中国人为何尤其喜欢收购德国企业呢？埃蒙斯列出了一大堆理由：较高的技术标准、法律框架完善、劳动力素质较高、市场动力强大、位居欧盟中心、坚挺的欧元以及德国的良好形象。反过来，一些德国中小型企业甚至自己寻找买家：他们认为，中国市场的重要性日益增加，而没有一个强大的中国伙伴，他们在中国无法立足。</p>
-<p>
-在企业并购案例中，人们往往会担心出现所谓的"蝗虫现象"，也就是收购的目的只是为了快速出手，短期内赚取差价。而中国投资者则恰恰相反，往往制定较为长远的目标，而且在收购初期会向企业投入大量资金。不过埃蒙斯也承认，目前中国企业在德国的收购尚未遭遇到严重考验，比如经历剧烈的景气滑坡，导致德国子公司和中国母公司都陷入困境。只有在类似情景发生之后，人们才能真正了解，这样的"德中企业联姻"是否能够经受检验。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J93T?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">迟到的正义？前纳粹集中营看守获刑5年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"你曾驻奥斯威辛近两年半，从而助长了大屠杀"，法官在陈述判决理由时说。德国代特莫尔德法院本周五（6月17日）宣布，前纳粹党卫军成员、奥斯威辛集中营的看守汉宁（Reinhold Hanning）在17万起案例中的胁从谋杀罪名成立，被处以五年有期徒刑。</p>
-<p>
-针对汉宁的庭审程序于今年2月开始。汉宁在4月底的庭审上发表了一份长达23页的个人声明，在其中承认了对于大屠杀的知情。声明中，他表示无法逃避在奥斯威辛的服役，而作为警卫队的成员，防止犯人逃跑是他的任务。</p>
-<p>
-在律师宣读完声明后，这位94岁的被告又宣读了一纸道歉书，从而打破了他自2月庭审以来的沉默。他说："我对自己成为一个对许多人的死亡负责的犯罪组织的成员，感到深深忏悔。我为自己对不法行为的视而不见感到羞愧。我愿进行任何形式的道歉，表达我的真诚歉意。"</p>
-<p>
-二战期间，有至少110万人在奥斯威辛惨遭杀害。在有关奥斯威辛的审判程序中，数名幸存者讲述了集中营的暴行。一年前，曾在奥斯威辛负责财务工作的格勒宁（Oskar Gröning）被指协助杀害30万名奥斯威辛集中营囚犯，获刑4年。目前，这一判决还未生效。德国联邦法院还要做出复审判决。</p>
-<p>
-针对汉宁、格勒宁的司法程序，属于对奥斯威辛罪行的最后一批审判。在二战结束、纳粹政权终结70多年后，很多被告已经过世或者失去了行为能力。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
