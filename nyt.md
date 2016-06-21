@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/brexit-britain-european-union-membership/" target="nyt-mirror">关于英国退欧公投，你应该知道的12个问题</a>
+</h2>
+<p>英国要决定什么？反对和支持英国退出欧盟的理由分别是什么？为什么在现在举行公投？这对英国经济将产生怎样的影响？了解这些问题的答案将帮助你更好地认识这场公投。                Andy Rain/European Pressphoto Agency                                                    Daniel Leal-Olivas/Agence France-Presse — Getty Images                    伦敦议会广场的乔·考克斯悼念活动，这位议员于上周四在英格兰北部被杀害。          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160620/apple-iphone-6-china/" target="nyt-mirror">iPhone在中国被判侵犯国产手机专利</a>
 </h2>
 <p>苹果被要求停售部分型号iPhone，已对此提起诉讼。苹果在中国面临与日俱增的监管压力，此案也凸显出中国官方支持本土公司、反对大国际品牌的现象日渐加剧。                Tomohiro Ohsumi/Bloomberg                两人在北京的一家苹果店里体验iPhone 6。                香港——在中国，相对不知名的公司模仿名牌设计生产的廉价智能手机随处可见。通常是大品牌追究小公司侵犯专利的责任。但最近，中国一家低价手机生产商在北京对苹果(Apple)提起专利申诉——目前暂时取得了胜利。由于接下来将进入诉讼程序，这项裁决不太可能给苹果带来大的...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160620/wanted-in-china-more-male-teachers-to-make-boys-men/" target="nyt-mirror">阴盛阳衰，中国学校急招男性教师“拯救”男孩</a>
 </h2>
 <p>中国教师行业的性别比例严重失衡，一些官员和教育工作者担心男孩缺少男性榜样。一些学校因此大力招募男性教师，并设置男生班，希望重塑传统的男子汉气概。                Lam Yik Fei for The New York Times                林伟是中国福州某小学六年级的一位教师。中国教育者担心缺乏男教师会导致一代怯懦、自我中心的学生。                                    Lam Yik Fei for The New York Times                    福州闽江师范高等专科学校的男学生们。       ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/venezuelans-ransack-stores-as-hunger-stalks-crumbling-nation/" target="nyt-mirror">骚乱频发，委内瑞拉在饥饿中失控</a>
-</h2>
-<p>两周内该国发生了50多起食物引发的骚乱、抗议等。商店被绝望的民众洗劫，警察和暴民冲突不断，街头帮派为食物大打出手，死亡事件层出不穷。饥饿让这个国家走向失控。                Meridith Kohut for The New York Times                                委内瑞拉库马纳——因为货车持续遭到袭击，这个国家的食物现在是在武装警卫护送下运输的。有士兵为面包店站岗。警方向突袭杂货店、药店和肉铺的绝望暴民发射橡皮子弹。在街头帮派争抢食物的过程中，一名4岁的女孩被枪击致死。饥饿问题撼动了整个委内瑞拉。库马纳是美洲地区一位独立战争民族英雄...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
