@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JAYc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：英国退欧将铸成大错</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）工党议员考克斯（Jo Cox）遇袭身亡的血案将英国退欧公投的选战推入了一个新低谷。尽管这位女政治家支持留在欧盟的立场和她被谋杀之间的关联还不能十分确定，但在退欧运动的助长下，针对留欧派的潮水般的仇视言论似乎对一些头脑不清的个人起到了煽风点火的作用。那些口号让他们觉得有了对自己仇视的人动杀机的理由。</p>
+<p>
+这起谋杀案给这场由无数论点和情绪交织而成的错综复杂的纠葛又增添了一个过节。这反而掩盖了争论的本质所在。英国是退出还是留在欧盟，事关我们所有人。英国的离开可能会助长民族主义和威权政治，由此危及我们的政治基础。退欧可能成为现代历史上最大的一个失误。</p>
+<p>
+<b>民粹之毒</b></p>
+<p>
+像英国独立党（Ukip）主席法拉奇（Nigel Farage）这样的退欧运动的领军人物，是英国版的右翼民粹政治家。与法国右翼政党领袖玛琳·勒庞（Marine Le Pen）一样，法拉奇喜欢抨击现有制度，但他同时也知道如何利用现有制度来获取更多权力。英国目前的情况可能更复杂一些，野心勃勃的伦敦前市长约翰逊（Boris Johnson）正在窥视政绩平平的卡梅伦的首相宝座，不惜冒着让他本人隶属的保守党败得头破血流的风险，而该党内部反欧派的戈罗弗（Michael Glove）则把退欧的前景吹得天花乱坠，就像一个童子军少年在向往下一次冒险远足。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19345154/19275216" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19275216_401,00.jpg" alt="Großbritanien Nigel Farage Brexit Bus " title="英国独立党（Ukip）主席法拉奇"></a>
+<p>英国独立党（Ukip）主席法拉奇</p>
+</div> <p>
+这些原本截然不同的盟友传达着一个同样的信息：跳下贼船，游向未知的彼岸。他们的核心口号是"让我们重新做主"。他们所吹捧的幻想，对那些自认为全球化失意者的英国人尤其具有吸引力。站到反欧盟的阵营里，这很容易，英国的媒体数十年来一直把布鲁塞尔描绘成所有弊端的渊源。这种观点在经济不振的英国北部和受到重创的沿海城市大行其道。那些失去了工作，受到结构转型冲击的人认为，现在自卫反击的时候终于到了。</p>
+<p>
+<b>事实并不重要</b></p>
+<p>
+退欧运动的成员始终在传播错误的数据和颠倒黑白的谎言。为了给自己的反欧洲立场加分，戈罗弗甚至编造了自己的家史。事实已经变得无关紧要，人们在意的已经不是真相，而是自己的感情。大家就是要看到自己的观点得到证实，根本不愿意听对方的意见。这在电视辩论中体现得尤为明显，观点的交锋变成了肮脏的口水战。</p>
+<p>
+因此，强调支持欧盟的理性观点已经无济于事。英格兰银行行长、知名学者、欧盟国家领导人和有影响力的大企业高管都曾建议英国留在欧盟。他们几乎是跪求英国人，试图说服其回心转意。但在退欧派看来，这些人恰恰都属于要剥夺民众自决权的精英阶层。在退出欧盟的英国，生活将变得更加不便，不确定因素更多。但在一片对旧体制的报复狂热中，这看来已经无足轻重了。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19345154/19082397" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19082397_404,00.jpg" alt="Barbara Wesel Kommentarbild App *PROVISORISCH*" title="评论作者Barbara Wesel"></a>
+<p>评论作者Barbara Wesel</p>
+</div> <p>
+<b>英国人会悬崖勒马？</b></p>
+<p>
+目前不管是说什么还是做什么，要想影响公投的走向已经不可能。有人认为，考克斯之死或许会让人们冷静思考一下。如果英国选民真的选择离开欧盟，不仅涉及英国人的未来，也将影响到我们所有人。欧盟自建立以来，始终是一个积极的力量。但要承认这样一个事实，现在已经变得很不讨人喜欢。</p>
+<p>
+现在只有期待英国选民在投出这一票前，能意识到退欧是毁灭性的一步；希望英国人的正常理智能抵御住退欧派诱人的蛊惑。没有人能预言，英国退出欧盟会带来什么样的后果，希望人们永远不会知道答案。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 22分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JAXW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">19岁英国青年刺杀特朗普未遂</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周六，美国共和党总统候选人特朗普出席在拉斯维加斯举行的竞选集会时，在场的一名19岁名叫Michael S.的英国青年突然试图抢夺一名警察的佩枪。这名青年旋即被制服。他在内华达州法庭上表示，他专程从加州前往拉斯维加斯，目的就是"为了刺杀特朗普"。</p>
+<p>
+内华达州法庭公布的嫌疑人证词显示，Michael S.表示他估计自己只有射击一两次的机会，他相信自己刺杀特朗普的过程中将被安全人员击毙。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19345086/19344316" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19344316_401,00.jpg" alt="USA Republikaner Donald Trump in Las Vegas" title="特朗普"></a>
+<p>特朗普</p>
+</div> <p>
+据报道，Michael S.并不是一个有经验的枪手。他只是在展开刺杀行动前一天专门跑去靶场练了练手。在此之前他还从来没有接触过武器。</p>
+<p>
+警方表示，Michael S.被逮捕时身上带有一张英国驾照。他在美国居留了18个月。有报道称，他属于逾期非法滞留美国。美国警方表示，如果Michael S.现在获释，他将随时再重新尝试刺杀特朗普。他对警方表示，他花了大概一年左右的时间计划刺杀特朗普，之所以现在动手是因为自己觉得一切准备就绪了。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 26分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JAUC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安徽治理“官场酒桌文化” 酒业股票下跌</a>
 </h2>
 <p>
@@ -171,7 +242,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JAHu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌坎：村民欲上访 官方公布林祖恋认罪视频</a>
 </h2>
@@ -912,113 +983,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9WX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">访百年钢厂 习近平盛赞中塞关系</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%90%86%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E4%B8%80%E5%88%B0%E4%BD%8D-%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF%E5%B0%86%E7%BF%BB%E7%95%AA/a-19168079" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">塞尔维亚总理：中国投资一到位 经济增长将翻番</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国河北钢铁集团拟收购塞尔维亚一家大型钢铁厂。塞尔维亚总理武契奇表示，协议一旦完成，将显著提升该国明年的经济增长率。 (06.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%85%83%E9%A6%9632%E5%B9%B4%E6%9D%A5%E9%A6%96%E8%AE%BF%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A/a-19339866" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国国家元首32年来首访塞尔维亚 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为了继续规划布局“一带一路”，习近平在贝尔格莱德与塞国政府签署了一份涉及内容广泛的战略合作协定，并见证了其它20多项协议的签署。 (18.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E8%AE%BF%E4%B8%9C%E5%8D%97%E6%AC%A7-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%9C%9F%E5%BE%85%E6%8A%95%E8%B5%84/a-19336139" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">习近平出访东南欧 塞尔维亚期待投资</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平即将对塞尔维亚和波兰进行国事访问。中国一直将巴尔干和东南欧国家视为通往欧洲的重要门户。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）中国国家主席习近平周日（6月19日）表示，在北京旨在促进与欧亚非贸易的新"丝绸之路"计划中，塞尔维亚或可扮演重要的角色。</p>
-<p>
-习近平访问塞尔维亚期间表示，愿与该国加强合作。双方签署20余项金融与基础设施协议。</p>
-<p>
-习近平在一家中国企业收购的钢厂向员工和管理层表示："我们正在开发一带一路项目。凭借其地位和优势，塞尔维亚将扮演重要的角色。"</p>
-<p>
-习近平说，这一合作应成为中国与东南欧国家合作的典范。</p>
-<p>
-今年4月，河北钢铁股份有限公司（Hesteel）签署价值4600万欧元的协议，收购有百年历史的斯梅代雷沃（Smederevo）钢铁公司。20世纪初，斯梅代雷沃曾是美国钢铁公司的一部分，后来被移交给塞尔维亚政府。</p>
-<p>
-河钢董事长于勇表示，将把斯梅代雷沃打造成欧洲最富竞争力的钢铁厂之一。</p>
-<p>
-欧盟钢铁工业曾表示，一个申请加入欧盟国家的钢铁厂被中国国有企业收购，令人对公平竞争担忧。</p>
-<p>
-塞尔维亚总理武契奇表示，正与中国就在斯梅代雷沃市建立自由贸易区进行谈判。斯梅代雷沃位于多瑙河畔，距离首都贝尔格莱德不远。</p>
-<p>
-武契奇还邀请中国企业投资塞尔维亚困境中的铜和石化工业。</p>
-<p>
-自2009年中国与塞尔维亚签署战略伙伴关系协议以来，中国已投资超过10亿美元，大部分是用于基建和能源项目的软性贷款。</p>
-<p>
-习近平之后访问波兰。他还将前往乌兹别克斯坦出席由中俄主导的上海合作组织峰会。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9VM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：香港人可以说不！</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港《独立媒体》发表进步教师同盟就“铜锣湾书店五人失踪”事件的声明，声明感谢铜锣湾书店店长林荣基，因为他勇敢站出来向强权说不，揭出了北京和香港政府以种种谎言遮盖的丑恶的真相。声明说，“在大陆政权强压之下，香港社会的法治、香港公民的自由，已被严重践踏，港人必须团结，向强权说不！”</p>
-<p>
-进步教师同盟呼吁全港市民站出来，捍卫港人自由与人权。要求：1. 中共遵守宪法，不能剥夺人民自由和人权，立即释放铜锣湾书店员工；2. 特区政府依基本法办事，保护港人的人身安全和自由，尤其是现在肯站出来说出真相的林荣基。</p>
-<p>
-<strong>“在真实中生活是可能的”</strong></p>
-<p>
-香港《端传媒》发表评论《活在真实中──“我都可以，为什么你不可以？”》，作者邓小桦说，林荣基的所为，恰如捷克前诗人总统哈维尔在《无权者的权力》中所描述的：“他撕开一切，而颠覆了权力的结构。他证明了活在谎言中，就是活在谎言中。他从高耸的正面直接打穿体制，让权力的真实基础脱然于世。”仅仅是一个赤手空拳的平民百姓，就可以动摇整个体制，因为“他向大家显示，在真实中生活是可能的。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19341108/19336664" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19336664_401,00.jpg" alt="Hongkong Buchhändler Lam Wing-kee" title="林荣基"></a>
-<p>林荣基</p>
-</div> <p>
-邓小桦认为，“香港人的痛苦，在于我们尚保有些许光明的记忆，而现正目击黑暗的覆临。官员长期指鹿为马，并用主流媒体与官方渠道去播放粗劣犯驳的谎言，真实的声音常被淹没，你感觉到自己将要活在不义之中，然而身边好像还有许多人对此根本不闻不问”。因此，林荣基的形象有特殊的时代意义。在这个分裂式政治抬头的年代，“我都可以，为什么你不可以？”发出一种跨世代、跨背景与跨政治阵营的吁求，指向了“共同的政治”。香港人得以用行动，再连结为一个希望的共同体。</p>
-<p>
-<strong>香港人不应该放弃发声</strong></p>
-<p>
-香港《苹果日报》发表评论《我都可以，点解你唔可以？》，作者李怡说，林荣基说“我都可以”，显示他即使明知站出来“向强权说不”有很大风险，但他仍然选择为了维护香港人的人身安全而发声。“点解你唔可以？”是针对许多香港人在涉及港人的人身安全和法律权利的底线时，选择沉默的反诘。“香港的沦落，主要当然是中共的侵凌，特区政府的自宫，大批政商界向北跪拜，但众多香港人心中的‘我们可以说不吗？’却是自我放弃发声、放弃权益的主因”。</p>
-<p>
-李怡说，林荣基挺身而出，维护了日后千千万万香港人的人身安全。“而他的挺身而出，正是因为看到有六千香港人为他们的事向强权说不，事实上，六千人的背后有更多人对铜锣湾五子表示深度关注”。</p>
-<p>
-<strong>“内地强力部门严重违法”</strong></p>
-<p>
-香港《明报》发表评论《从林荣基证言看内地执法部门如何违法》，作者江关生反驳内地警方说，一个不熟悉内地法制、失去自由、孤立无援的香港人，有什么“自身的原因，会主动要求不聘请律师、不通知家人”呢？强力部门显然一开始就不打算让林荣基与家人见面，甚至不准他通知家人，否则，为什么要千里迢迢，跨省把他送到浙江宁波？林荣基所感所受，正和联合国《保护所有人免遭强迫失踪国际公约》规定的相反﹕“任何人不应遭到强迫失踪。”</p>
-<p>
-江关生认为，强力部门处理铜锣湾书店事件的粗暴手段，完全违反《中华人民共和国刑事诉讼法》，破坏一国两制，打击港人对中港两地法治的信心，国际影响亦极其恶劣，损害中国“依法治国”的观瞻，而且违法事实明显，情节十分严重。“此地的什么人代、政协，无论是惺惺作态，还是不表态，都是在侮辱港人智慧”。</p>
-<p>
-<em>[摘编自其它媒体，不代表德国之声观点]</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
