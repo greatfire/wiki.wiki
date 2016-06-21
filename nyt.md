@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160621/why-you-should-exercise-no-not-to-lose-weight/" target="nyt-mirror">搞不到灵丹妙药？那就试试运动吧！</a>
+</h2>
+<p>一说起运动改善健康，人们总以为要马拉松、动感单车这一类才有效。其实每个工作日30分钟左右的中等强度锻炼便可，哪怕是用吸尘器打扫卫生、遛狗都令你的健康受益。                Dominic Kesterton                                去年我写过一篇文章，称想要减肥，最重要的是节食，而非锻炼。有些读者认为，那意味着锻炼毫无价值，这让我深感不安。那种想法简直是大错特错。在医生给出的关于健康的建议中，几乎没什么能比得上体育活动。2015年，皇家医学院学会(Academy of Medical Royal Colleges)发布了一份报告，称运动是“灵...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160621/china-us-cyber-spying/" target="nyt-mirror">报告称中国减少对美国网络攻击</a>
 </h2>
 <p>一份研究报告称，中国针对美国的网络攻击在数量上有所下降，但其复杂程度却有所提高。报告认为，这恐怕与习近平将中国军方进一步置于自己的掌控之下有关。                Doug Mills/The New York Times                去年9月，美国总统奥巴马与前来进行国事访问的中国国家主席习近平。两位领导人宣布，双方达成了一项打击网络间谍活动的协议。                华盛顿——奥巴马总统与中国国家主席习近平此前曾达成一致：中美双方将开展更为广泛的打击网络攻击行为的行动，以便对知识产权盗窃起到遏制作用。9个月后，第一项详细探究中国黑客行为的研究表明，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">克林顿挑副总统候选人：先看化学反应</a>
 </h2>
 <p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/a-publisher-in-exile-gets-the-big-scoops-on-chinas-elite/" target="nyt-mirror">何频，不会失踪的明镜出版商</a>
-</h2>
-<p>因报道“六四”逃亡海外的湖南人何频创立明镜集团，出版有关中国高层的政治书籍。他因常得到内线消息而引人瞩目。他是否被来自中国政府内部的消息源利用？                Caitlin Ochs for The New York Times                今年2月，经营着一家中文出版公司的何频在纽约皇后区。住在美国是他确保自己即便冒犯了共产党，也不会落入中国警方手中的一种策略。                何频从事着一份非常危险的工作。他经手出版的书籍记录了种种政治斗争、广泛深远的商业利益，有时还涉及中国高层领导人及其家属的私生活。他的一位竞争对手于去年10月在泰国失踪...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
