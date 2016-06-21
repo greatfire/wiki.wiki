@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/dog-meat-and-lychees-a-pairing-meant-to-make-you-feel-warm-inside/" target="nyt-mirror">“以热攻热”的玉林养生法：荔枝配狗肉</a>
+</h2>
+<p>中国传统医学奉行“阴”和“阳”，食物不仅含有蛋白质、脂肪，还被认为带有驱寒或去火功效。随着广西玉林狗肉节的开幕，一种在地方流行的滋补食谱引起关注。                Illustration by Antonio de Luca; Photos by Eric Isselee and Eak Moto/shutterstock                                玉林将在本周迎来一年一度的夏至荔枝狗肉节。狗肉节遭到了国内外动物权益保护群体的谴责，但它的其中一个方面却鲜有人关注：为什么用荔枝搭配狗肉？对食物持有一种整体性观念的中医提供了一些解释。食材不仅仅被...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160621/china-tops-list-of-fastest-computers-again/" target="nyt-mirror">超级计算机之争，中国力压美国</a>
 </h2>
 <p>来自江苏的“神威·太湖之光”帮助中国连续第七次拿下500强最快超级计算机的头名。中国占据榜单的份额也首次超过美国。不过，上榜计算机中91%的芯片仍来自英特尔。                Zhao Zilong/Imaginechina, via Associated Press                2013年，占据500强名单榜首的是长沙国防科学技术大学的“天河二号”。                                    By The New York Times                                                  ...</p>
@@ -141,12 +147,6 @@
 <p>中文版《狮子王》亮相上海迪士尼。为增强效果，创作人员让动物们说话带上了中国各地的口音，插入中文流行歌曲片段，而且首次加入一个新角色——根据孙悟空塑造的猴子巫师。                Phillip Jarrell                《狮子王》中文版中的一幕。                                    Lam Yik Fei for The New York Times                    百老汇音乐剧《狮子王》在上海迪士尼完全以中文演出形式呈现。                    上海——多年来，丁满(Timon)和彭彭(...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-lu-gengsong-chen-shuqing/" target="nyt-mirror">浙江异议人士再度因言获罪遭重判</a>
-</h2>
-<p>中国杭州法院上周以“颠覆国家政权罪”，判处民主党两名资深成员吕耿松和陈树庆十年以上有期徒刑。两人因在海外中文网发表民运文章，并表示支持民主党而遭到指控。                Alex Hofford/European Pressphoto Agency                去年，人们在香港抗议拘押支持香港雨伞运动的活动人士，这些活动人士中包括吕耿松和陈树庆。                北京——上周五，在中国东部城市杭州的法院，在中国处境艰难的民主反对派的两名资深成员被判犯有颠覆罪，处十年以上有期徒刑。今年晚些时候，该市将举办一个全球领导人峰会。吕耿松在海外网站上发表民运...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
