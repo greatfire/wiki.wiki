@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160621/china-us-cyber-spying/" target="nyt-mirror">报告称中国减少对美国网络攻击</a>
+</h2>
+<p>一份研究报告称，中国针对美国的网络攻击在数量上有所下降，但其复杂程度却有所提高。报告认为，这恐怕与习近平将中国军方进一步置于自己的掌控之下有关。                Doug Mills/The New York Times                去年9月，美国总统奥巴马与前来进行国事访问的中国国家主席习近平。两位领导人宣布，双方达成了一项打击网络间谍活动的协议。                华盛顿——奥巴马总统与中国国家主席习近平此前曾达成一致：中美双方将开展更为广泛的打击网络攻击行为的行动，以便对知识产权盗窃起到遏制作用。9个月后，第一项详细探究中国黑客行为的研究表明，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">希拉里物色副总统人选：像结一场不能离的婚</a>
 </h2>
 <p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
@@ -141,12 +147,6 @@
 <p>因报道“六四”逃亡海外的湖南人何频创立明镜集团，出版有关中国高层的政治书籍。他因常得到内线消息而引人瞩目。他是否被来自中国政府内部的消息源利用？                Caitlin Ochs for The New York Times                今年2月，经营着一家中文出版公司的何频在纽约皇后区。住在美国是他确保自己即便冒犯了共产党，也不会落入中国警方手中的一种策略。                何频从事着一份非常危险的工作。他经手出版的书籍记录了种种政治斗争、广泛深远的商业利益，有时还涉及中国高层领导人及其家属的私生活。他的一位竞争对手于去年10月在泰国失踪...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-climate-change-nu-river-greenhouse-gases/" target="nyt-mirror">怒江水电站开发之争会“复活”吗？</a>
-</h2>
-<p>环保主义者一直努力捍卫中国最后一条没有水坝的河流怒江。但为了减少对煤炭的依赖，中国政府正试图修建水坝来满足不断增长的电力需求。怒江的水电开发之争，似乎并未了断。                Gilles Sabrie for The New York Times                从老姆登村看去的怒江河谷。                                    Gilles Sabrie for The New York Times                    丙中洛乡的怒江江景。多年来，多个政府机构和国有企业计划在怒江1700英里的河道上修建大坝发电。...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
