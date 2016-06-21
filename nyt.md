@@ -44,7 +44,7 @@
 </h2>
 <p>9·11那样导致大规模死亡的袭击并不典型，恐怖袭击中的平均死亡人数接近于零。1970年来全球发生了14万起袭击，超过一半并未致人死亡。但坏消息是，情况正在恶化。                Hilary Swift for The New York Times                                像上周的奥兰多事件或9·11这类惊人的袭击，既血腥又令人毛骨悚然，但它们并不典型。事实上，恐怖袭击中的平均死亡人数接近于零。由联邦政府提供资金的马里兰大学(University of Maryland)全球恐怖主义数据库(Global Terrorism Database)...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">希拉里物色副总统人选：像结一场不能离的婚</a>
 </h2>
@@ -56,13 +56,13 @@
 </h2>
 <p>李江琳来自一个红色家庭，留学美国后，她成为一名西藏当代史专家。通过中国已经公开的资料，走访流亡藏人以及对达赖的数次采访，她揭开了发生在藏区的秘密战争真相。                Agence France-Presse — Getty Images                1959年3月10日，藏人在布达拉宫前聚集，发动对抗中国统治的起义，但最终失败。                                    AFP/Getty Images                    1956年，班禅喇嘛（左）、达赖喇嘛（右）与毛泽东在一起。那一年，一场失败的起义在西藏东...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160621/china-wukan-protest/" target="nyt-mirror">大批防暴警察进驻，乌坎气氛再度紧张</a>
 </h2>
 <p>原定近期上访的乌坎村民，因2011年抗议活动领袖、现任村支书林祖銮突遭当局带走，周末和周一走上街头。解决基层争议的所谓“乌坎模式”似乎并不成功。                Vincent Yu/Associated Press                乌坎村党支部书记林祖銮。                香港——中国一个以其行动而闻名于世的渔村的居民周一说，该村的抗议者近日来再次走上街头，呼吁释放一名被拘留的当地领导，并要求解决土地出售遗留下来的长期争议。2011年，因为村民对土地出售的愤怒将地方当局暂时逼迫下台，广东省东南部的乌坎村成为中国和外国关注的焦点。村民最终与当局达成妥协...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/brexit-britain-european-union-membership/" target="nyt-mirror">关于英国退欧公投，你应该知道的12个问题</a>
 </h2>
