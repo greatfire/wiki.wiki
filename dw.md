@@ -74,7 +74,74 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JAHu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌坎村民欲上访 官方公布林祖恋认罪视频</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在广东陆丰市乌坎村准备上访省市政府，争回土地之际，其村委主任林祖恋（曾用名林祖銮）于上周五被指涉贪污带走。周一（6月20日），过千居民上街游行，手持国旗及党旗并呼喊"还我书记"、"还我土地"等口号。现场有大批武警戒备。傍晚时分，游行队伍逐渐散去。</p>
+<p>
+村民拟于周二上访，重申释放林祖恋及要求归还被占土地。截至周一晚，居民已经收集到数千个签名。</p>
+<p>
+<strong>林祖恋电视认罪</strong></p>
+<p>
+周二，《新快报》等多家媒体报道称，汕尾人民检察院检察长在新闻发布会上作出通报，并播放了林祖恋供认收受贿赂的视频。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19344118/15785810" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15785810_404,00.jpg" alt="China Wukan Kommunalwahl Lin Zuluan" title="周一游行中，过千居民呼喊还我书记、还我土地"></a>
+<p>周一游行中，过千居民呼喊"还我书记"、"还我土地"</p>
+</div> <p>
+视频中，林祖恋表示：“由于自己对于法律事实的淡薄和无知，在民生工程中收受了各项目回扣，以及在村集体购买资产中也收受了巨大的回扣，这点是我最大的犯罪行为……我在这个问题上一定如实地向检察机关投案自首，对这点我会如实坦白地交待”。</p>
+<p>
+报道称，林祖恋目前已被免去乌坎村党总支部书记职务，其受贿问题正受到进一步侦办。乌坎村党总支副书记张水金主持村全面工作。</p>
+<p>
+<strong>轰动中外的乌坎</strong></p>
+<p>
+五年前，乌坎村因土地私下变卖问题发生官民冲突，引起大规模示威，轰动中外。事件后来推动了村委会进行民主改选，以解决村委会与村民之间的积怨，政府亦承诺会追回被卖土地。然而，五年过去，土地仍然未能追回。最近，华辉地产项目在未有征求乌坎村村民同意下于村内耕地施工，再次引发居民上街。</p>
+<p>
+追回土地不果，一众村民打算于21日集体到市及省政府上访，并已提交相关申请。至18日凌晨，一批武警却突然以滥用职权及受贿为由带走领导众人的村委主任林祖恋。村民对此大感不满，并发起签名活动声援他，要求放人。</p>
+<p>
+据香港媒体报道，陆丰市检查院称收到通举报指林贪污，经初步调查后认为林祖恋在2012年出任乌坎村党总支书记及村委会主任期间收受职务便利，数额巨大，行为触犯刑法。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19344118/19344135" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19344135_404,00.jpg" alt="China Proteste Demonstration in Wukan Polizei" title="游行当天，防暴警察和武警严阵以待"></a>
+<p>游行当天，防暴警察和武警严阵以待</p>
+</div>
+<p>村民陈白（化名）表示，这次示威与五年前气氛极不一样，以前是单纯推翻村委会，有过激行动，但这次完全文明正常的诉求。即使林书记被抓，第二天有特警武警来，也只是游行，让媒体知道，" 陈白如是说。</p>
+<p>
+<b>抗争到底</b></p>
+<p>
+""大家心里都相信林书记没有贪污，"村民陈白表示："在居民心里这个罪名是莫须有的。如果他们有真凭实据的话不用半夜过来抓人。""他又指，19日下午有武警来驱赶记者，"而且政府又叫人不要去签字上访还林书记一个公道。"</p>
+<p>
+陈白亦表示，村民这次会坚持上访，争取到底。陈白说："除了释放林祖恋，居民亦要求中央政府彻查事件。"广东省内官员村民都觉得他们没心处理，事情涉及的范围太过大。""</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,6681479_4,00.jpg" alt="China Wukan Guangdong Protest Demonstration" title="2011年，乌坎爆发大规模示威活动"><p>2011年，乌坎爆发大规模示威活动</p>
+</div>
+<p>问及有没有担心自身安危时，他说："我是有想过。但事情到了这地步，如果乌坎的人不出面支持，那乌坎发展下去就一寸土地也没有了。" 他指出，若拿图则出来比较，村内土地跟老一辈所持的相比只餘下约两至三成。</p>
+<p>
+至于这次乌坎村居民再次站起来，陈白表示不清楚后路。他希望事件能圆满解决。""921事件（五年前乌坎村事件）我亲身经历过，可以的话我不想再经历一次。""</p>
+<p>
+截至发稿，居民已收集到数千个签名，并拟于21日照原定计划上访，重申释放林祖恋及要求归还被占土地。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JAIq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">1.45亿股换1号店 京东联手沃尔玛</a>
 </h2>
@@ -870,153 +937,6 @@ rechts
 （德国之声中文网）继去年11月巴黎系列恐袭造成130人丧生、今年3月布鲁塞尔自杀式袭击导致32人死亡后，在2016年法国欧锦赛期间，欧洲各国都备加警惕。</p>
 <p>
 比利时联邦检察官办公室在一份声明中表示："在与有关恐怖主义的刑事调查......共有40人被问话，其中12人被逮捕。周六晚些时候，比利时检方表示，3人因涉嫌发动恐怖谋杀以及参与恐怖组织而被起诉，另外9人在接受审问后又被释放。被捕的三人均为比利时籍男子，年龄分别为27岁、29岁和40岁。</p>
-<p>
-调查人员发现了布鲁塞尔恐袭嫌犯和巴黎恐袭嫌犯的一些关联，其中一些嫌犯的"老巢"在比利时。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19155772">
-<div class="mediaItem" data-media-id="19155772">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160331_001_terro_01v_sd"><input type="hidden" name="file_duration" value="289"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="恐怖袭击后的比利时"><input type="hidden" name="media_id" value="19155772"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160331_001_terro_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">04:49</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>恐怖袭击后的比利时</h2>
-<p>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1INI4%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6+http%3A%2F%2Fdw.com%2Fp%2F1INI4%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Weibo-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Renren-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Digg-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1INI4</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>恐怖袭击后的比利时</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>比利时联邦检察官办公室称，在搜索行动中没有发现任何武器或者爆炸物品。被搜查的也包括152个可疑的上锁车库。德新社指出，周五夜间，警察在16个地区进行了搜捕行动，其中包括布鲁塞尔"问题街区"莫伦贝克。该区由于同带有伊斯兰背景的恐怖袭击相关而一度成为媒体关注的焦点。今年3月，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）就在莫伦贝克区落网。</p>
-<p>
-正举行欧洲杯赛事的法国本周一晚（6月14日）发生一起
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%88%80%E6%89%8B%E6%9D%80%E8%AD%A6%E5%91%BD%E6%A1%88-%E6%8D%AE%E7%A7%B0is%E6%88%90%E5%91%98%E6%89%80%E4%B8%BA/a-19328003">杀警事件</a>。一对法国警察夫妇在巴黎郊区住所被一名男子刺死。凶手叫拉罗西·阿巴拉（Larossi Abballa），他声称自己效忠"伊斯兰国"，他在社交媒体上载的视频中表示"欧洲杯将变成一个坟场"并将视频@欧锦赛。</p>
-<p>
-与此同时，法国司法部门知情人士周五向路透社透露，一名22岁的恐嫌分子本周初因涉嫌策划对游客进行袭击而被捕。</p>
-<p>
-比利时电视台VTM称，比利时警方夜间搜捕的嫌疑人涉嫌计划在周末在比利时队参加欧洲杯比赛时在布鲁塞尔发动攻击。比利时《晚报》（Le Soir）援引安保人士称，球迷观看比赛的地点以及一些热闹拥挤的地区，如商场、车站都是恐袭的潜在目标。</p>
-<p>
-安全官员透露，比利时警方本周三（6月15日）收到了反恐警告，警告称一组"伊斯兰国"分支的武装分子最近离开叙利亚前往欧洲，计划在比利时和法国发动攻击。</p>
-<p>
-比利时RTBF电视台报道，比利时危机处理中心加强了对总理以及多名部长的保护措施。另外，警方本周五还拘捕了一名比利时籍男子，这名叫做Youssef E.A的男子涉嫌参与了布鲁塞尔恐袭事件。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">比警方大搜捕 计划恐袭欧洲杯嫌犯被捕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）继去年11月巴黎系列恐袭造成130人丧生、今年3月布鲁塞尔自杀式袭击导致32人死亡后，在2016年法国欧锦赛期间，欧洲各国都备加警惕。</p>
-<p>
-比利时联邦检察官办公室在一份声明中表示："在与有关恐怖主义的刑事调查......共有40人被问话，其中12人被逮捕。</p>
-<p>
-周六晚些时候，比利时检方表示，3人因为涉嫌发动恐怖谋杀被正式逮捕，另外9人在接受审问后又被释放。</p>
-<p>
-比利时首相米歇尔（Charles Michel）的一名发言人表示，政府安全委员会在中午举行会议，之后可能举办新闻发布会。该委员会成员包括国防、司法、内政和外交部长。</p>
 <p>
 调查人员发现了布鲁塞尔恐袭嫌犯和巴黎恐袭嫌犯的一些关联，其中一些嫌犯的"老巢"在比利时。</p>
 
