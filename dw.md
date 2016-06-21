@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JApM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：心存芥蒂</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)瑞士《新苏黎世报》关注了即将在本周末访华的俄罗斯总统普京。文章以"普京只不过是一个小伙伴"为题，指出虽然在乌克兰危机之后，俄罗斯与中国的关系更加紧密了，但是北京方面却谨慎地保持着距离。作者认为，中国方面不愿意因为俄罗斯而疏远西方。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E8%AE%BF%E5%8D%8E-%E4%B8%AD%E4%BF%84%E6%88%96%E7%AD%BE%E7%BD%B2%E9%AB%98%E9%93%81%E9%A1%B9%E7%9B%AE%E5%8D%8F%E8%AE%AE/a-19342970" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京访华 中俄或签署高铁项目协议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯总统普京本周末将访问北京。观察人士估计，俄中双方将扩展在军事、能源和基础设施领域的合作。中方投资的莫斯科-喀山高铁项目合作协议有其受到观注。 (20.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%90%A8%E5%BE%B7%E5%8D%97%E6%B5%B7%E4%B8%AD%E4%BF%84%E7%AB%8B%E5%9C%BA%E4%B8%80%E8%87%B4/a-19224106" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">萨德、南海：中俄立场一致</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在联合国安理会讨论朝鲜新近一再试射导弹、向国际社会不断挑衅问题之际，中俄两国外长周五表态，共同反对美国在韩国部署萨德反导弹系统的计划，并警告美国不要"插手"南海问题。
+(29.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+文章首先回顾了乌克兰危机之后，俄中两国之间的关系迅速升温。俄罗斯需要拓展西方以外的经贸联系，而北京方面则希望在资源进口方面摆脱对海上航线的依赖。"经历了持久的谈判，俄罗斯天然气集团(Gazprom)终于在两年前与中国方面签订了价值4000亿美元的供气协议。协议还包括远东地区气田的开采，并修建相应的油气管道。在这场合作里，俄罗斯是有求于中国的小伙伴。但只要能让莫斯科的统治精英们稳固权力，普京等人也能够接受这个局面，毕竟别无选择。"</p>
+<p>
+"不过，对于中共领导层而言，俄罗斯吞并克里米亚的行为却让人头冒冷汗。中国领导人也在官方场合呼吁冲突双方通过对话解决问题。但在北京，也有人结合历史背景对俄罗斯表示了理解。而对于中共的宣传部门而言，这仿佛就是走钢丝：吞并克里米亚的行为，不符合中国推崇的不干涉他国内政原则。"</p>
+<p>
+文章接着指出，除了经济方面，俄罗斯与中国在内政外交上有着不少相似之处，并且都有意在中亚地区展开合作。"但是，尽管俄罗斯百般迎合，北京方面还是不会为此而疏远西方国家。中国领导层非常现实。固然，由于南海争端，中美关系受到了一定的影响，但是中国同时也清楚地知道，中国经济升级离不开西方企业的关键技术。此外，中美双边贸易额六倍于中俄贸易。俄罗斯在乌克兰的所做所为，已经让北京引以为戒。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19346192/19342131" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19342131_401,00.jpg" alt="China Spitzenreiter bei Supercomputern: Tianhe-2" title="天河一号计算机2010年就取得了最快头衔，如今再被超越"></a>
+<p>天河一号计算机2010年就取得了最快头衔，如今再被超越</p>
+</div> <p>
+《南德意志报》则注意到了中国突飞猛进的超级计算机。文章以"来自远东的冲击波"为题，写道：</p>
+<p>
+"2010年就已经有了第一次警讯。当时，专家们就为中国的'天河一号'成为全球最快计算机而震惊。而这次在法兰克福国际超算大会(ISC)上，中国代表所公布的信息引发的就远不止是震惊了。一方面，中国国家并行计算机工程技术研究中心的科学家们研发出了全球最快的超级计算机(取代了天河一号)。另一方面，就拥有的超级计算机数量、以及相应的超算能力而言，中国也首次超越了美国。德国莱布尼茨运算中心拥有多台超级计算机，中心主任波德教授(Arndt Bode)指出，中国显然有意为未来科技大举投资。而这次的特别之处在于，中国科学家并不只是花巨资采购西方科技产品然后在中国组装。'神威太湖之光'的芯片也是中国自主研发的。"</p>
+<p>
+文章在结尾处指出，当今许多工作都只能由超级计算机完成，因此在超算领域取得领先地位非常重要。"ISC超算大会上公布的全球500台最快的超级计算机中，中国占据了167台，相对应的运算总容量达每秒21.1亿亿次(211 Peta-Flops)。而美国则拥有165台，对应每秒17.3亿亿次的运算能力。美国国会已经开始讨论如何赶超中国的方案。"</p>
+<p>
+<em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JAjk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：乌坎，“一国两制”的境内试验</a>
 </h2>
 <p>
@@ -926,56 +983,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JA4K?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">10位诺奖得主：经济学角度 英国退欧不利</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这10名诺奖得主致信《卫报》表示："我们相信，留在欧盟对英国经济更有好处。"他们指出，英国公司和工人需要对欧洲共同市场拥有完全的准入权，英国退欧将对该国与欧洲市场及美国、加拿大和中国市场未来的贸易条件带来极大的不确定性。</p>
-<p>
-这10位经济学家是：乔治·阿克洛夫，肯尼斯·阿罗，安格斯·迪顿，彼得·戴蒙德，詹姆斯·赫克曼，埃里克·马斯金，詹姆斯·莫理斯，克里斯托弗·皮萨里德斯，罗伯特·索洛和让·梯若尔。</p>
-<p>
-他们中有6位美国人、3位英国人和1位法国人。10位诺奖得主表示，英国退欧的经济后果将持续很多年，"从经济学角度看，留在欧盟明显更有利"。</p>
-<p>
-英国将于周四（6月23日）就是否退欧举行公投，目前双方不相上下。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19343276/19277719" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19277719_401,00.jpg" alt="China ICC Hochhaus in Hongkong" title="香港与英国金融经贸联系紧密，中国大陆或间接受到英国退欧影响"></a>
-<p>香港与英国金融经贸联系紧密，中国大陆或间接受到英国退欧影响</p>
-</div> <p>
-<b>冲击波临到亚洲</b></p>
-<p>
-香港《南华早报》文章认为，英国退欧的冲击波也将临到亚洲，特别是英国前殖民地国家更易受影响。在亚太经济体中，香港与英国的贸易、投资和金融关系特别紧密。孟加拉、新加坡和澳大利亚则程度稍轻。</p>
-<p>
-文章认为，中国受冲击程度预计不大，主要是因为中国最主要的贸易伙伴是美国、日本和韩国，而非英国。尽管如此，因为中国依赖香港作为金融中介，大陆经济仍会受到英国退欧的影响。此外，中英两国之间的经济合作近年来不断增加，比如伦敦加入亚投行、支持人民币作为国际储备货币就是证据之一。这些合作也会受到英国退欧的冲击。</p>
-<p>
-<b>德国经济学家多数反对退欧</b></p>
-<p>
-据德国慕尼黑Ifo研究所和《法兰克福汇报》近期进行的调查，85%的德国经济学家反对英国退欧。半数以上经济学家认为，英国退欧会给该国带来严重经济损失，另有32%预计，会带来消极影响但程度不大。65%认为英国退欧会对德国经济有所影响，另有12%认为影响程度很大。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19343276/19341121" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19341121_401,00.jpg" alt="Berlin Anti-Brexit Aktion A Kiss for Europe - Ein Kuss gegen Hass" title="柏林的行为艺术家反对英国退欧"></a>
-<p>柏林的行为艺术家反对英国退欧</p>
-</div> <p>
-<b>东欧受影响明显</b></p>
-<p>
-欧盟东扩后，英国是首个向新成员国开放就业市场的老成员国之一。越来越多的东欧学者和专业技术人员前往英国。其中大部分来自波兰，目前有近100万波兰人在英工作生活。此外还有20万保加利亚和罗马尼亚人。如果英国退欧，欧盟公民在英国的就业自由是否继续得到保障，尚为未知数。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
