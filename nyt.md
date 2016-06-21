@@ -44,7 +44,7 @@
 </h2>
 <p>9·11那样导致大规模死亡的袭击并不典型，恐怖袭击中的平均死亡人数接近于零。1970年来全球发生了14万起袭击，超过一半并未致人死亡。但坏消息是，情况正在恶化。                Hilary Swift for The New York Times                                像上周的奥兰多事件或9·11这类惊人的袭击，既血腥又令人毛骨悚然，但它们并不典型。事实上，恐怖袭击中的平均死亡人数接近于零。由联邦政府提供资金的马里兰大学(University of Maryland)全球恐怖主义数据库(Global Terrorism Database)...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160621/why-you-should-exercise-no-not-to-lose-weight/" target="nyt-mirror">搞不到灵丹妙药？那就试试运动吧！</a>
 </h2>
@@ -136,15 +136,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转首获NBA总冠军</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160620/us-carriers-sail-in-western-pacific-hoping-china-takes-notice/" target="nyt-mirror">南海仲裁前夕，美国两艘航母在西太平洋���习</a>
 </h2>
-<p>骑士队获得球队46年历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板。                Bob Donnan/USA Today Sports, via Reuters                骑士队的勒布朗·詹姆斯面对勇士队斯蒂芬·库里的防守。                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队46年历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三...</p>
+<p>美官员透露美军故意选择此时进行演习，派出两艘航母及随行舰队，进行武力展示；演习水域并不毗邻南海，但比较接近。分析称中国把称霸西太平洋作为其长期战略的一部分。                Specialist 3rd Class Jake Greenberg/U.S. Navy                上周六，约翰·C·斯坦尼斯号（左）、罗纳德·里根号（右）航空母舰和其他舰艇在菲律宾海上。                 北京——在一个国际法庭就中国的南海领土主张做出裁决之前，美国海军上周六派出两艘航母及其随行舰艇在西太平洋开展训练演习，以此作为一种武力展示。 驻扎在夏威夷的美国太平洋舰...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">克林顿挑副总统候选人：先看化学反应</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转首获NBA总冠军</a>
 </h2>
-<p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
+<p>骑士队获得球队46年历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板。                Bob Donnan/USA Today Sports, via Reuters                骑士队的勒布朗·詹姆斯面对勇士队斯蒂芬·库里的防守。                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队46年历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
