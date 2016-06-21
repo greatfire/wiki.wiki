@@ -32,7 +32,7 @@
 </h2>
 <p>本周四，英国公民将就是否脱离欧盟举行公投。从希腊债务危机到中东移民问题，欧盟似乎积重难返，但离开欧盟的英国真的能独善其身吗？                                                本周四，拥有投票资格的英国公民将公投决定英国是否脱离欧盟。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声再起：印尼扣留中国渔船及船员</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>原定近期上访的乌坎村民，因2011年抗议活动领袖、现任村支书林祖銮突遭当局带走，周末和周一走上街头。解决基层争议的所谓“乌坎模式”似乎并不成功。                Vincent Yu/Associated Press                乌坎村党支部书记林祖銮。                香港——中国一个以其行动而闻名于世的渔村的居民周一说，该村的抗议者近日来再次走上街头，呼吁释放一名被拘留的当地领导，并要求解决土地出售遗留下来的长期争议。2011年，因为村民对土地出售的愤怒将地方当局暂时逼迫下台，广东省东南部的乌坎村成为中国和外国关注的焦点。村民最终与当局达成妥协...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160621/china-tops-list-of-fastest-computers-again/" target="nyt-mirror">超级计算机之争，中国力压美国</a>
+</h2>
+<p>来自江苏的“神威·太湖之光”帮助中国连续第七次拿下500强最快超级计算机的头名。中国占据榜单的份额也首次超过美国。不过，上榜计算机中91%的芯片仍来自英特尔。                Zhao Zilong/Imaginechina, via Associated Press                2013年，占据500强名单榜首的是长沙国防科学技术大学的“天河二号”。                                    By The New York Times                                                  ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/architects-see-potential-in-chinas-countryside/" target="nyt-mirror">中国建筑师“上山下乡”：回农村，盖房子</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-lu-gengsong-chen-shuqing/" target="nyt-mirror">浙江异议人士再度因言获罪遭重判</a>
 </h2>
 <p>中国杭州法院上周以“颠覆国家政权罪”，判处民主党两名资深成员吕耿松和陈树庆十年以上有期徒刑。两人因在海外中文网发表民运文章，并表示支持民主党而遭到指控。                Alex Hofford/European Pressphoto Agency                去年，人们在香港抗议拘押支持香港雨伞运动的活动人士，这些活动人士中包括吕耿松和陈树庆。                北京——上周五，在中国东部城市杭州的法院，在中国处境艰难的民主反对派的两名资深成员被判犯有颠覆罪，处十年以上有期徒刑。今年晚些时候，该市将举办一个全球领导人峰会。吕耿松在海外网站上发表民运...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-tiananmen-liquor-bottle-label/" target="nyt-mirror">六四纪念酒瓶案继续发酵：另有三人被拘</a>
-</h2>
-<p>一名四川男子上个月因传播相关照片被拘，警方随后扩大了调查范围，以“煽动颠覆国家政权”及“寻衅滋事”罪名又拘留了三人。这款纪念六四的酒瓶上贴有“坦克人”照片。                Jeff Widener/Associated Press                1989年6月，北京天安门广场附近，一名男子站在一列坦克前面。五月开始在微信上流传的一种酒瓶再现了这一幕。                北京——据涉事者的朋友和其中一人的妻子透露，中国警方在针对一种酒瓶的调查中又拘留了三人，涉案酒瓶上有一名男子孤身挡在一列坦克前面的图片，影射的是那个以一己之力反抗1989年军队镇压天安...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
