@@ -32,7 +32,7 @@
 </h2>
 <p>本周四，英国公民将就是否脱离欧盟举行公投。从希腊债务危机到中东移民问题，欧盟似乎积重难返，但离开欧盟的英国真的能独善其身吗？                                                本周四，拥有投票资格的英国公民将公投决定英国是否脱离欧盟。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声再起：印尼扣留中国渔船及船员</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>原定近期上访的乌坎村民，因2011年抗议活动领袖、现任村支书林祖銮突遭当局带走，周末和周一走上街头。解决基层争议的所谓“乌坎模式”似乎并不成功。                Vincent Yu/Associated Press                乌坎村党支部书记林祖銮。                香港——中国一个以其行动而闻名于世的渔村的居民周一说，该村的抗议者近日来再次走上街头，呼吁释放一名被拘留的当地领导，并要求解决土地出售遗留下来的长期争议。2011年，因为村民对土地出售的愤怒将地方当局暂时逼迫下台，广东省东南部的乌坎村成为中国和外国关注的焦点。村民最终与当局达成妥协...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/architects-see-potential-in-chinas-countryside/" target="nyt-mirror">中国建筑师“上山下乡”：回农村，盖房子</a>
+</h2>
+<p>从最美图书馆到最美猪圈，越来越多的中国建筑师将目光投向偏远农村。为了复兴农村，建筑师们推进各种项目，提升旅游业或农业的发展，尝试建立可持续发展的模式。                Lam Yik Fei for The New York Times                                                    Lam Yik Fei for The New York Times                    太阳公社距离华东城市杭州有100公里，是群山之间蓬勃发展的一个生态农场。                                 ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/brexit-britain-european-union-membership/" target="nyt-mirror">关于英国退欧公投，你应该知道的12个问题</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-tiananmen-liquor-bottle-label/" target="nyt-mirror">六四纪念酒瓶案继续发酵：另有三人被拘</a>
 </h2>
 <p>一名四川男子上个月因传播相关照片被拘，警方随后扩大了调查范围，以“煽动颠覆国家政权”及“寻衅滋事”罪名又拘留了三人。这款纪念六四的酒瓶上贴有“坦克人”照片。                Jeff Widener/Associated Press                1989年6月，北京天安门广场附近，一名男子站在一列坦克前面。五月开始在微信上流传的一种酒瓶再现了这一幕。                北京——据涉事者的朋友和其中一人的妻子透露，中国警方在针对一种酒瓶的调查中又拘留了三人，涉案酒瓶上有一名男子孤身挡在一列坦克前面的图片，影射的是那个以一己之力反抗1989年军队镇压天安...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160620/wanted-in-china-more-male-teachers-to-make-boys-men/" target="nyt-mirror">阴盛阳衰，中国学校急招男性教师“拯救”男孩</a>
-</h2>
-<p>中国教师行业的性别比例严重失衡，一些官员和教育工作者担心男孩缺少男性榜样。一些学校因此大力招募男性教师，并设置男生班，希望重塑传统的男子汉气概。                Lam Yik Fei for The New York Times                林伟是中国福州某小学六年级的一位教师。中国教育者担心缺乏男教师会导致一代怯懦、自我中心的学生。                                    Lam Yik Fei for The New York Times                    福州闽江师范高等专科学校的男学生们。       ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
