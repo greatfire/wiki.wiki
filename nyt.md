@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声再起：印尼扣留中国渔船及船员</a>
+</h2>
+<p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/how-many-die-in-a-typical-terror-attack-fewer-than-you-think/" target="nyt-mirror">恐怖分子杀了多少人？也许比你想象的少</a>
 </h2>
 <p>9·11那样导致大规模死亡的袭击并不典型，恐怖袭击中的平均死亡人数接近于零。1970年来全球发生了14万起袭击，超过一半并未致人死亡。但坏消息是，情况正在恶化。                Hilary Swift for The New York Times                                像上周的奥兰多事件或9·11这类惊人的袭击，既血腥又令人毛骨悚然，但它们并不典型。事实上，恐怖袭击中的平均死亡人数接近于零。由联邦政府提供资金的马里兰大学(University of Maryland)全球恐怖主义数据库(Global Terrorism Database)...</p>
@@ -38,7 +44,7 @@
 </h2>
 <p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160621/china-tibet-lhasa-1959-dalai-lama/" target="nyt-mirror">西藏的秘密战争，究竟发生了什么？（上）</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>本周四，英国公民将就是否脱离欧盟举行公投。从希腊债务危机到中东移民问题，欧盟似乎积重难返，但离开欧盟的英国真的能独善其身吗？                                                本周四，拥有投票资格的英国公民将公投决定英国是否脱离欧盟。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160619/first-dad/" target="nyt-mirror">我的总统爸爸</a>
-</h2>
-<p>美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。                Associated Press                                美国总统向来是国际政坛的风云人物，但与此同时，他们也在家庭当中扮演着为人父的角色。跟随图集来一同回顾“总统爸爸”们的温情家庭时光。相关文章:迎面飞来的棒球棒与一位父亲的本能童书绘本讲述动物界的爸爸们纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
