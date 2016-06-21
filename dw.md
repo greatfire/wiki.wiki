@@ -17,6 +17,192 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JAjk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：乌坎，“一国两制”的境内试验</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2011年末，我从德国去法国访友，途中遇到暴风雪及铁路工人罢工改道。为了有足够的时间写一篇文章，我索性取消了这趟筹划已久的行程，在亚琛（Aachen）火车站一家咖啡店里打开了电脑。那篇文章是《乌坎人，历史的浮雕》，发表在我任主编的《阳光时务》。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%9D%8E%E6%9D%91%E6%B0%91%E6%AC%B2%E4%B8%8A%E8%AE%BF-%E5%AE%98%E6%96%B9%E5%85%AC%E5%B8%83%E6%9E%97%E7%A5%96%E6%81%8B%E8%AE%A4%E7%BD%AA%E8%A7%86%E9%A2%91/a-19344118" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌坎村民欲上访 官方公布林祖恋认罪视频</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>广东乌坎村村民周一发起游行，并拟于周二上访。中国官方在此时公布了林祖恋接受审讯的画面，称林“主动供认收受巨额贿赂”。此外，汕尾市政府对部分“境外媒体”提出点名批评，称其在乌坎进行煽动、策划、导演。
+(21.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%9D%8E%E6%B0%91%E9%80%89%E6%9D%91%E4%B8%BB%E4%BB%BB%E8%A2%AB%E7%AB%8B%E6%A1%88%E8%B0%83%E6%9F%A5/a-19339656" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌坎民选村主任被立案调查</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2011年发生维权事件的广东乌坎再起波澜，路透社报道，乌坎村民以一人一票方式选举出来的村主任林祖恋周五深夜被当局带走。当地公安局称，他因涉嫌受贿被立案调查。 (18.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%9D%8E%E7%BB%B4%E6%9D%83%E9%A2%86%E8%A2%96%E5%BA%84%E7%83%88%E5%AE%8F%E7%BE%8E%E5%9B%BD%E5%AF%BB%E5%BA%87%E6%8A%A4/a-17521147" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌坎维权领袖庄烈宏美国寻庇护</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>被称为中国基层民主“试验田”的广东乌坎，继几天前两位民选村委副主任相继被拘后，再传来消息，该村又一维权领袖人物、前村委庄烈宏因担忧政治报复，拟向美国寻求政治庇护。 (26.03.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"乌坎人"，是这份周刊当年选出的年度人物。在此之前和之后，我的同事对乌坎事件进行了一再深入的连续报道，并拍摄了大型记录片。几个月之后，我的文章获得2012 年亚洲出版业协会（SOPA）华语卓越评论奖，这一系列报道则获得2012香港人权新闻奖。我们为此感到自豪。</p>
+<p>
+乌坎为什么重要？我在文章中写道，它是中国人在中共建政以后，第一次迫使政府承认大多村民都是利益诉求主体，收回"被国外敌对势力煽动和利用"的愚蠢说辞；第一次脱离政府控制，实现民主自治三个月；第一次迫使政府承认被它宣布为非法组织的理事会合法，有效运作并争取到公民权利。</p>
+<p>
+乌坎并不完美，因为完美并非民主的追求。我当时写道："接下来他们还可能面临政府的失信，利益的纷争，宗族势力与民选代表的矛盾，年轻人与老年人的代沟，甚至产生新的腐败。"</p>
+<p>
+<b>夷平"历史丰碑"</b></p>
+<p>
+五年之后，我的前述隐忧全都变成了现实，而且现实远远比人们想象的更加残酷。只是新的腐败者到底是谁，村民与官方有不同的看法。官方将一顶顶"腐败"的帽子戴在抗争者头上，大多村民们却认为这是"秋后算账"。</p>
+<p>
+当年的抗争领袖中，薛锦波在抗争初始就不明不白地死在看守所，杨色茂、洪锐潮三年后以"受贿罪"被判刑入狱，庄烈宏流亡美国。核心领袖林祖恋（又名林祖銮）做了两届村官，关键问题土地维权并无任何实质进展。</p>
+<p>
+林祖恋计划于今年6月19日再次发起大规模"集体上访"，并与太太签订离婚协议，作出决一死战的姿态，却在6月18日凌晨被警方带走。不出所料地，政府发布公告，称他收受巨额贿赂。再过一天，和近年来众多异议分子、维权人士一样，他被当局录制了"认罪视频"，在视频中表示向警方"坦白交代犯罪事实"。</p>
+<p>
+村民如期聚集游行，要求当局释放林祖恋，归还被强占的耕地。尽管他们挥动着五星红旗，高呼着"共产党万岁"，但是当局发布措辞强硬的告示，要求他们 "不要被少数不法分子煽动利用而采取过激行为"，并警告称"对采取违法犯罪行为特别是趁机打砸抢的，公安机关将依法予以严厉打击，决不手软"。</p>
+<p>
+乌坎再次吸引了全球媒体的关注。当年，林祖銮在灯火通明的乌坎小学会场宣布选委会名单，我的同事张洁平在现场报道中写道，"他嘶哑的嗓音刚刚落下，远处传来了零点的钟声。仿佛一个寓言，乌坎，新的一天开始了。"如今，张洁平是香港新媒体《端传媒》执行主编，而她的刊物在跟进报道时，却被管辖乌坎的汕尾市政府指责为"在乌坎村内进行煽动、策划、导演"的境外媒体之一，要被"依法采取措施"。</p>
+<p>
+<b>"一国"岂容"两制"？</b></p>
+<p>
+立下历史丰碑的乌坎人，成为中国再也普通不过的一个受打压者。拘捕、污名、恐吓、电视认罪、武警镇压……当局使用的全是老掉牙的手法，也根本不在乎人们是否相信它的说辞，是否怨声载道。当检察院公开播放林祖恋的"认罪视频"后，律师孙斌给出了很好的评论："检方（若）公布，他承认自己是外星人，我也不觉得惊讶。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101357/c-19345844/19152120" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19152120_404,00.jpg" alt="Chinesischer Journalist Chang Ping" title="本人作者"></a>
+<p>本人作者</p>
+</div> <p>
+近年来，针对乌坎民主的艰难处境，当局控制的舆论一直企图将话题引到同样老掉牙的论调：中国人不适合民主。</p>
+<p>
+事实上，正如我多次谈到的那样，这个问题的实质是：专制政治下有多少民主的空间？无数中国人设想过、迄今仍被很多人迷恋的一种安全的转型模式是：上层专制，基层民主；整体专制，局部民主；由下而上，从小到大；先局部后整体，最终实现全面民主。当局也希望这个假想模式被香港人接受，正如全国人大2014年"8·31"决议所安排的那样。</p>
+<p>
+人们似乎忘了，中国法律早已规定，中国内地近50万个村实行村民自治，村民委员会及村长由村民一人一票直接选举。官方甚至还主动试验或者默认过乡长、镇长直选。1998年，四川省遂宁市步云乡，6000选民一人一票选举出"新中国"第一位直选乡长。随后，深圳等地也进行了类似试验。</p>
+<p>
+有若干学者对这些试验做过研究，其结论不难理解：在一个整体专制的大环境中，小范围的民主选举困难重重，必然走入死胡同。</p>
+<p>
+五年乌坎故事，是村民誓死抗争、当局被迫接受的一个新的试验。今天，试验的结果昭然若揭：民主与专制势同水火，"一国"岂容"两制"？</p>
+<p>
+<i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JAeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">腾讯计划重金收购芬兰手游公司股权</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，腾讯公司在港交所发布的公告称，周二，"由软银联属公司、Supercell、员工股东等几方订立的有条件股份收购协议，总对价分三期支付，目前预计约为86亿美元"。</p>
+<p>
+Supercell是一家在芬兰注册成立的私人公司及移动游戏开发商，成立于2010年。"部落冲突"（Clash of Clans）等游戏由这家公司推出。</p>
+<p>
+据悉，收购协议条款中还规定，"Supercell的现有管理层将维持独立营运并将继续以芬兰为总部。双方就在中国分销Supercell开发的游戏订立若干市场营销及合作安排"。</p>
+<p>
+据报道，在2013年，日本软银集团以15.3亿美元收购了Supercell 51%股份。去年又将持股比例提升到了73%。</p>
+<p>
+业内媒体在报道此收购案时分析认为，收购Supercell有助于巩固腾讯公司作为全球领先PC和移动游戏厂商的地位。5年前，腾讯以大约2.3亿美元收购了开发了热门网络游戏"英雄联盟"的美国开发商Riot Games的控股股份。研究数据显示，"英雄联盟"去年收入达到16.3亿美元。是全球收入最高的PC游戏。与此同时，去年全球收入最高的移动游戏则是Supercell推出的"部落冲突"，收入达到13.5亿美元。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JAgy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟延长对俄制裁六个月</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）外交圈内人士称，欧盟28国驻布鲁塞尔代表一致同意，延长针对俄罗斯的严厉经济制裁措施。</p>
+<p>
+延期六个月的制裁措施对象包括从俄罗斯的石油业、金融业和军工行业。 俄罗斯产品出口欧盟国家将受到阻碍，而俄罗斯银行业也无法进入欧洲市场。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%9C%A3%E5%BD%BC%E5%BE%B7%E5%A0%A1%E9%87%8D%E6%96%B0%E6%8E%A5%E8%BF%91/a-19337017" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟与俄罗斯在圣彼德堡重新接近</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟委员会主席容克在圣彼得堡经济论坛上表示，欧盟结束对俄罗斯的制裁是可能的，但前提是乌克兰和平计划得到落实。 (16.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%A3%E5%BD%BC%E5%BE%97%E5%A0%A1%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B-%E6%AC%A7%E7%9B%9F%E6%94%BF%E8%A6%81%E9%87%8D%E5%8F%88%E7%8E%B0%E8%BA%AB/a-19336071" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">圣彼得堡经济论坛 欧盟政要重又现身</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>圣彼得堡国际经济论坛素有“俄罗斯达沃斯”之称。最近两年来，由于俄罗斯与西方国家关系紧张，欧洲政要一般并不出席该论坛。不过，如今的形势似乎起了变化。 (16.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%B9%E5%85%8B%E4%B8%8D%E8%A6%81%E6%9C%9F%E5%BE%85%E6%88%91%E8%AE%BF%E4%BF%84%E6%97%B6%E5%8F%96%E6%B6%88%E5%AF%B9%E5%85%B6%E7%9A%84%E5%88%B6%E8%A3%81/a-19297086" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">容克：不要期待我访俄时取消对其的制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟委员会主席容克表示，不要指望他访问俄罗斯期间取消对该国的经济制裁。但德国政府却在考虑逐步放松制裁的方案。 (01.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E8%AE%BF%E9%97%AE%E5%B8%8C%E8%85%8A-%E5%AF%BB%E6%B1%82%E5%AF%86%E5%88%87%E5%90%88%E4%BD%9C/a-19290164" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京访问希腊 寻求密切合作</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄罗斯总统普京访问希腊。这是他自去年二月以来首次出访欧盟国家。周五，普京总统在雅典与希腊总理齐普拉斯举行了会晤。
+(28.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%80%83%E8%99%91%E6%94%BE%E6%9D%BE%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E5%88%B6%E8%A3%81/a-19287030" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府考虑放松对俄罗斯制裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国政府考虑谨慎地放松对俄罗斯的制裁。德外长施泰因迈尔对《明镜》周刊表示，制裁本身并非目的。他说，如果明斯克协定的落实取得进步，也可以讨论放松制裁。 (27.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>这一系列制裁措施原本将于7月底到期，现在经过延长之后将持续到2017年1月。欧盟理事会预计在周五正式通过这一决定。</p>
+<p>
+欧盟本轮对俄经济制裁的起因之一是2014年7月发生的马航MH17坠机事件。西方国家指责乌克兰东部的亲俄反叛武装击落该架客机。2014年7月17日，马航MH17班机在从阿姆斯特丹飞往吉隆坡途中被击落，机上298人无一生还。此前的2014年3月，俄罗斯吞并乌克兰克里米亚地区，引发布鲁塞尔和华盛顿的制裁行动。</p>
+<p>
+欧盟上周还通过了针对俄罗斯所吞并的克里米亚半岛的制裁措施。在2017年6月之前，欧盟成员国都将禁止从克里米亚地区进口货物，不准在该地区进行投资或进行旅游业合作，同时也不能像那里出口特定货物或服务。</p>
+<p>
+此外，2014年还制定了一套单独的制裁措施，禁止一些支持乌克兰分裂势力的俄罗斯和乌克兰人士入境欧盟，并冻结他们在欧盟境内的资产。这一制裁将在今年9月到期。</p>
+<p>
+2015年3月，欧盟理事会表示，对俄经济措施的持续时间将取决于明斯克协议何时得到完全执行。</p>
+<p>
+欧盟成员国之间对于对俄制裁从一开始就不无争议，德国、意大利和匈牙利担心这些制裁会导致欧盟与俄罗斯之间的对峙局面。这些国家依然视俄罗斯为重要的政治与经济伙伴。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JAf6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">唐奖法治奖授予前南国际法庭检察官</a>
 </h2>
 <p>
@@ -791,179 +977,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9rj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜女外交官预计在京出席会议 与美特使同台</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据韩国方面消息，这名朝鲜外交官名为崔鲜姬（音译，Choe Son Hui），是朝鲜外交部美国事务局副局长。她曾作为代表参加由中国主持的朝核问题六方会谈。</p>
-<p>
-据报道，崔鲜姬预计将出席在北京举行的东北亚合作对话闭门会议。该对话由美国加州大学全球冲突与合作研究所主持。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%86%B3%E4%B8%8D%E5%85%81%E8%AE%B8%E6%9C%9D%E9%B2%9C%E5%8D%8A%E5%B2%9B%E7%94%9F%E6%88%98%E7%94%9F%E4%B9%B1/a-19221601" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“中国决不允许朝鲜半岛生战生乱”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>习近平在亚信外长会议上表示，朝鲜半岛的战乱对都谁没有好处，中国不会允许其“生战生乱”。同时习近平也对南中国海争端表态，称愿直接与当事国协商，影射美国对该问题的干预。 (28.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/2016%E5%B9%B4%E9%A6%96%E6%AC%A1%E5%A5%A5%E4%B9%A0%E4%BC%9A%E8%81%9A%E7%84%A6%E6%9C%9D%E6%A0%B8%E9%97%AE%E9%A2%98/a-19138185" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">2016年首次“奥习会”聚焦朝核问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家主席习近平即将赴美参加核安全峰会。届时朝鲜半岛的核安全问题将是2016年第一次“奥习会”所关注的话题。 (24.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E4%BF%84%E5%A4%96%E9%95%BF%E4%BC%9A%E6%99%A4-%E5%8F%8D%E6%9C%9D%E6%A0%B8-%E5%8F%8D%E8%90%A8%E5%BE%B7/a-19110924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中俄外长会晤： 反朝核 反萨德</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>正在俄罗斯进行访问的中国外交部长王毅周五在莫斯科与俄罗斯外长拉夫罗夫举行了会晤。双方就朝鲜核谈判，美国在韩国部署反导弹系统进行了磋商。与此同时，两国外长还讨论了筹备普京今年访华事宜。
-(11.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E6%9C%9D%E9%B2%9C%E7%9A%84%E8%80%81%E5%A4%A7%E5%93%A5%E6%84%A4%E6%80%92%E4%BA%86/a-18965968" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：朝鲜的老大哥愤怒了</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜本1月6日宣布成功进行氢弹试验，国际社会一片哗然。德语媒体认为，朝鲜在核试验前未事先告知中国，无疑是打了有意使中朝关系回温的北京一记耳光。 (07.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>这一年度对话是非正式多边会议，由美、韩、日、俄、中五国政府官员和学者参与。这五国正是朝核问题六方会谈的参与方。</p>
-<p>
-上周，美国国务院表示，美国参与六方会谈的特使金成（Sung Kim）将出席在北京举行的东北亚合作对话。日本共同社报道，日本也可能派出首席谈判代表。</p>
-<p>
-据加州大学全球冲突与合作研究所信息，崔鲜姬曾于2012年参加在中国举行的东北亚合作对话，但此后，朝鲜方面没有再派出代表出席。</p>
-<p>
-数周前，中国国家主席习近平在北京接见朝鲜领导人金正恩的特使崔龙海，表示中方希望重启六方会谈。自2008年以来，六方会谈中断。</p>
-
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9kr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">客座评论：夏霖案的关键是警方违法在先</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）夏霖案因郭玉闪而起。民间智库传知行创始人郭玉闪，当年曾千里驰援陈光诚，从而激怒有司，终于在2014年10月遭“秋后算账”，被北京警方抓捕，罪名是策划声援香港占中。律师夏霖受托为郭玉闪辩护，但仅一个月之后，夏霖即步郭玉闪后尘，也遭北京警方抓捕。</p>
-<p>
-在国内外强大的舆论压力下，去年9月，北京警方不得不以“取保”之名释放郭玉闪。夏霖却依然身陷囹圄，只不过罪名有了变化，变成所谓“诈骗”，有如郭玉闪的罪名一度变成所谓“非法经营”。很清楚，无论所谓“非法经营”，还是所谓“诈骗”，都无非构陷手法而已，都掩盖不了政治迫害的底色。</p>
-<p>
-这就注定了有司今天的尴尬。在耗时17个月，花费公款无数之后，17号夏霖案开庭，控方居然不能提供任何物理证据；所谓赌博，除一人外，也没有第二个证人证言。郭玉闪在随后致法官易大庆的公开信中，对庭审中的种种荒诞情节，有详细披露：</p>
-<p>
-一、控方不能确认所谓诈骗案涉案金额。起诉书指控夏霖骗取王某、方某、罗某及一家投资公司共一千余万。律师当庭质疑控方：一千余万，到底是1千999万还是1001万？控方居然沉默以对。</p>
-<p>
-二、控方认定所谓诈骗金额的去向是归还赌债及个人挥霍，却没有证据。律师当庭追问，控方的回应只有逻辑推导：在2014年世界杯期间借钱，可以认为就是赌球。</p>
-<p>
-三、检方没有全案移送案卷。2015年5月份案子进检以后，夏霖向“负责督查公安机关是否违法办案”的检察院提交了两份控告书，控告警方出于政治原因构陷迫害，同时控告警方刑讯逼供。这两份控告书所涉事实，检方不仅没有查证，而且没有提交给法院，这明显有“隐匿证据”之嫌。</p>
-<p>
-四、夏霖在开庭时要求涉嫌“隐匿证据”的检察官回避。依据法律，对检察人员的回避申请应由同级检察长做出决定。法官一再驳回回避申请，但拒不说明驳回决定是否由检察长做出。</p>
-<p>
-郭玉闪罗列的这些情节是致命的，庭审之毫无权威性和严肃性可言，已无可争辩。这不只是儿戏法律，暴露了有司对法律的轻蔑；更可怕的是，公检法配合默契，彼此几乎没有制约，让人不禁联想到“公检法联合办案”这一文革幽灵。很多人言之凿凿地断言文革不可能重来，文革当然不可能原样重来，但局部复活并非不可能，这种“公检法联合办案”，不就是其中一种么？</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19342069/19342301" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19342301_401,00.jpg" alt="Xiao Shu, chinesische Journalist und Kolumnist" title="本文作者笑蜀"></a>
-<p>本文作者笑蜀</p>
-</div> <p>
-不过话又说回来，庭审固然荒诞之极，但我并不认为这有多重要。在我看来，无论装模作样的庭审，还是庭审之前长达17个月的侦查，其实都多余，都是对司法资源的浪费。关键在于，案子一开头就错了。作为夏霖案起因的郭玉闪案，是众所周知的错案，郭玉闪从不曾策划声援占中，以致于警方不得不中途变更罪名，但新罪名仍不能成立，最后不得不放人。被错案株连的夏霖案，显然一开始也错了。现在已经得知，所谓赌博唯一的证据，是庄家周某的证言。这证言是周某在被警方羁押状态下做出的，真实性颇为可疑。更重要的是其中一个细节：周某因夏霖案株连，在成都被捕带到北京，警方将他的电子设备送去鉴定时，写的案由就是“涉占中”，这足以印证夏霖案与郭玉闪案的关联度，印证夏霖案纯属政治迫害。</p>
-<p>
- 既有迫害在先，即北京警方违法在先，所谓案情就不重要了。迫害在先、违法在先的北京警方，就构成了跟夏霖冲突的当事方，就无中立可言，无客观公正可言。其后一切行为，无非是跟夏霖冲突的延续，其后所谓案情，无非为了证明警方迫害有理，即属于警方为了掩盖一个错误而犯下的更多错误。为北京警方无条件背书，依据他们为掩盖一个错误而犯下的更多错误来给夏霖定罪，司法史上很难有比这更荒诞的事。</p>
-<p>
-
-<a href="http://dw.com/zh/%E5%A4%8F%E9%9C%96%E6%A1%88%E5%85%AC%E5%BC%80%E5%BA%AD%E5%AE%A1%E5%B0%B1%E6%98%AF%E4%B8%80%E4%B8%AA%E7%AC%91%E8%AF%9D/a-19337639">夏霖案开庭</a>之前，当局曾宣布重启聂树斌案，并扭转雷洋案的方向，试图多少为中国法制挽回一点体面。但这有什么用？一个夏霖案，马上就把所谓法制打回原形。不取消夏霖案，宣布夏霖无罪同时问责犯错在先的北京警方，不止17号的庭审是出闹剧，中国的所谓法制就都可能是闹剧。</p>
-<p>
-<i>笑蜀为</i><i>独立学者，前《南方周末》评论员。</i></p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9o3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">2015年全球难民报告十问十答</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）<b>全世界难民总数是多少？</b></p>
-<p>
-据联合国难民署统计估测，2015年全球难民人数高达6530万，其中2130万人前往海外寻求避难，多数人选择在邻国避难。目前全球平均每113人当中就有一人属于难民身份。很多人多年来一直生活在难民营。</p>
-<p>
-<b>2015年流离失所的难民人数有多少？</b></p>
-<p>
-2015年为躲避暴力或者遭到驱赶的难民人数达到近1250万，相当于平均每24分钟就有一名新的难民产生。去年，每三名难民中就有一人逃往海外。叙利亚冲突等近些年新形成的冲突战争加剧了全球难民危机，而阿富汗和索马里等数十年来一直动荡不定的国家也不断造成更多的人流离失所。</p>
-<p>
-<b>难民大多来自哪些国家？</b></p>
-<p>
-全球一半以上的难民来自三个国家：叙利亚、阿富汗和索马里。另外还有520万在中东地区生活的巴勒斯坦难民。全球范围内冲突不断，令难民们生活状况获得改善变得希望渺茫。2015年只有大约20万难民有机会重返家园。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19342267/19327724" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19327724_401,00.jpg" alt="Afrika Mogadishu Abdi Rashid" title="全球一半以上的难民来自三个国家：叙利亚、阿富汗和索马里"></a>
-<p>全球一半以上的难民来自三个国家：叙利亚、阿富汗和索马里</p>
-</div> <p>
-<b>哪些国家接纳难民的数量最多？</b></p>
-<p>
-接纳难民数量最多的国家往往是产生难民国家的邻国。土耳其是全世界接纳难民数量最多的国家，紧随其后的为巴基斯坦、黎巴嫩和伊朗。非洲国家当中接纳难民人数最多的国家为埃塞尔比亚、肯尼亚、乌干达、刚果和乍得。</p>
-<p>
-<b>难民为什么会逃离自己的国家？</b></p>
-<p>
-主要的原因是武装冲突、战争和内战。对少数族裔的迫害，例如罗兴亚人在缅甸的遭遇，另外政治、宗教迫害以及性别歧视往往也造成难民背井离乡。与此同时，不断增加的有组织性犯罪也逼迫很多人逃离家园。例如，去年萨尔瓦多、瓜地马拉和洪都拉斯三国大约总共有11万人因为生活区域的暴力犯罪数量不断增加而被迫逃往墨西哥和美国生活。</p>
-<p>
-<b>什么是国内难民？</b></p>
-<p>
-全球大约三分之二的难民属于"国内难民"。国内难民指难民在自己国家范围内寻找新的安全居所生活。这些难民往往是因为先前生活的地区发生武装冲突而被迫逃离。这些冲突常常会持续数年之久，难民很难重返家园。联合国难民署登记统计的2015年国内难民数量达到4100万。去年也门国内难民数量为250万人，占其国内人口总数的近十分之一。哥伦比亚国内难民数量为690万。南苏丹国内难民数量为180万。乌克兰政府公布的数字显示，由于乌克兰东部边境地区武装冲突尚未停止，160万人被迫逃离家园。</p>
-<p>
-<b>难民中未成年人所占比例有多大？</b></p>
-<p>
-2015年，根据联合国《儿童权利公约》以及联合国针对儿童的主导原则，全球51%18岁以下的未成年人难民享受特殊保护。大约10万儿童和青少年独自一人逃亡或者在逃亡路上与父母失散。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19342267/19307423" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19307423_401,00.jpg" alt="Mexiko Tijuana Flüchtlinge Mädchen mit Teddybär" title="不断增加的有组织性犯罪也逼迫很多人逃离家园"></a>
-<p>不断增加的有组织性犯罪也逼迫很多人逃离家园</p>
-</div> <p>
-<b>谁有资格申请难民？</b></p>
-<p>
-联合国难民地位公约（也称《日内瓦公约》）中对难民权利有着明确定义。根据这项公约，每个因其宗教信仰、政治信念以及种族或者社会属性等因素受到国家机构迫害的人都可以在其它国家申请避难。在德国，按照基本法的规定，受到政治迫害的难民应该受到保护且有权利要求获得难民身份。但是由于战争或者暴力等原因流离失所的人不能在德国申请难民身份。不过这些人可以获得人道主义保护，实际地位形同难民身份。</p>
-<p>
-<b>多少人属于无国籍？</b></p>
-<p>
-据官方数据，全球78个国家中总共生活着370万无国籍者。但联合国难民署估测，全球范围内无国籍人士（包括没有有效身份证件的案例）的数量则高达1000万。无国籍者在任何国家都无法享有公民权，也不具有获得教育、享受医疗保健以及其它公共服务的权利。联合国难民署计划到2024年取消无国籍这一身份。</p>
-<p>
-<b>联合国难民署担负着哪些任务和责任？</b></p>
-<p>
-联合国难民署的职责是在全世界范围内保护难民的安全并且保障难民的人权获得尊重，以及确保难民地位公约获得有效执行。联合国难民署最高长官是难民署高级官员。2016年，意大利人菲利普·格兰迪（Filippo Grandi）担任新一任联合国难民署高级专员。联合国难民署在120个国家都设有分支机构，该部门的总部设置在瑞士日内瓦。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
