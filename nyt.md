@@ -44,7 +44,7 @@
 </h2>
 <p>9·11那样导致大规模死亡的袭击并不典型，恐怖袭击中的平均死亡人数接近于零。1970年来全球发生了14万起袭击，超过一半并未致人死亡。但坏消息是，情况正在恶化。                Hilary Swift for The New York Times                                像上周的奥兰多事件或9·11这类惊人的袭击，既血腥又令人毛骨悚然，但它们并不典型。事实上，恐怖袭击中的平均死亡人数接近于零。由联邦政府提供资金的马里兰大学(University of Maryland)全球恐怖主义数据库(Global Terrorism Database)...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">希拉里物色副总统人选：像结一场不能离的婚</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>李江琳来自一个红色家庭，留学美国后，她成为一名西藏当代史专家。通过中国已经公开的资料，走访流亡藏人以及对达赖的数次采访，她揭开了发生在藏区的秘密战争真相。                Agence France-Presse — Getty Images                1959年3月10日，藏人在布达拉宫前聚集，发动对抗中国统治的起义，但最终失败。                                    AFP/Getty Images                    1956年，班禅喇嘛（左）、达赖喇嘛（右）与毛泽东在一起。那一年，一场失败的起义在西藏东...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160621/china-wukan-protest/" target="nyt-mirror">大批防暴警察进驻，乌坎气氛再度紧张</a>
 </h2>
