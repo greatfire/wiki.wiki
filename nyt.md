@@ -134,7 +134,7 @@
 </h2>
 <p>几年前，美国一家机构发现了奥巴马父亲的一批信件。它们帮他获取了奖学金，离开肯尼亚来到美国念大学。该中心邀请总统前来阅读，但自幼缺乏父爱的奥巴马一直没有给予回复。                Peter Macdiarmid/Getty Images                家庭照，贝拉克·奥巴马总统父亲（中）的照片悬挂在他位于西肯尼亚科盖洛的家中，摄于2008年。                                                        老贝拉克·奥巴马的照片，日期不详。                                        ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/letters-by-and-about-barack-obamas-father/" target="nyt-mirror">父亲留下的信，仍在等候奥巴马的亲启</a>
 </h2>
