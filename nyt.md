@@ -38,7 +38,7 @@
 </h2>
 <p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/how-many-die-in-a-typical-terror-attack-fewer-than-you-think/" target="nyt-mirror">恐怖分子杀了多少人？也许比你想象的少</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160621/china-tibet-lhasa-1959-dalai-lama/" target="nyt-mirror">西藏的秘密战争，究竟发生了什么？（上）</a>
 </h2>
