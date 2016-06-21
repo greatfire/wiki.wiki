@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/donald-trump-roy-cohn/" target="nyt-mirror">是谁塑造了今天这样的特朗普？</a>
+</h2>
+<p>科恩曾是美国最令人畏惧的律师。他作风强硬、铁石心肠，曾帮助特朗普打赢了很多官司，甚至为他的婚姻出谋划策。特朗普如今咄咄逼人、出言不逊的风格就是来自于他的影响。                Ron Galella/WireImage                1982年，罗伊·科恩在曼哈顿，他以罗森博格间谍案成名，曾担任过约瑟夫·麦卡锡参议员的助手，为特朗普担任律师长达13年。                                                        科恩·特朗普与Studio 54创始人之一的史蒂夫·拉贝尔，以及特朗普的第一任妻子伊万娜，日期不详。  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160621/why-you-should-exercise-no-not-to-lose-weight/" target="nyt-mirror">搞不到灵丹妙药？那就试试运动吧！</a>
 </h2>
 <p>一说起运动改善健康，人们总以为要马拉松、动感单车这一类才有效。其实每个工作日30分钟左右的中等强度锻炼便可，哪怕是用吸尘器打扫卫生、遛狗都令你的健康受益。                Dominic Kesterton                                去年我写过一篇文章，称想要减肥，最重要的是节食，而非锻炼。有些读者认为，那意味着锻炼毫无价值，这让我深感不安。那种想法简直是大错特错。在医生给出的关于健康的建议中，几乎没什么能比得上体育活动。2015年，皇家医学院学会(Academy of Medical Royal Colleges)发布了一份报告，称运动是“灵...</p>
@@ -106,6 +112,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声���起：印尼扣留中国渔船及船员</a>
+</h2>
+<p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/brexit-britain-european-union-membership/" target="nyt-mirror">关于英国退欧公投，你应该知道的12个问题</a>
 </h2>
 <p>英国要决定什么？反对和支持英国退出欧盟的理由分别是什么？为什么在现在举行公投？这对英国经济将产生怎样的影响？了解这些问题的答案将帮助你更好地认识这场公投。                Andy Rain/European Pressphoto Agency                                                    Daniel Leal-Olivas/Agence France-Presse — Getty Images                    伦敦议会广场的乔·考克斯悼念活动，这位议员于上周四在英格兰北部被杀害。          ...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160620/us-carriers-sail-in-western-pacific-hoping-china-takes-notice/" target="nyt-mirror">南海仲裁前夕，美国两艘航母在西太平洋演习</a>
 </h2>
 <p>美官员透露美军故意选择此时进行演习，派出两艘航母及随行舰队，进行武力展示；演习水域并不毗邻南海，但比较接近。分析称中国把称霸西太平洋作为其长期战略的一部分。                Specialist 3rd Class Jake Greenberg/U.S. Navy                上周六，约翰·C·斯坦尼斯号（左）、罗纳德·里根号（右）航空母舰和其他舰艇在菲律宾海上。                 北京——在一个国际法庭就中国的南海领土主张做出裁决之前，美国海军上周六派出两艘航母及其随行舰艇在西太平洋开展训练演习，以此作为一种武力展示。 驻扎在夏威夷的美国太平洋舰...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160620/us-carriers-sail-in-western-pacific-hoping-china-takes-notice/" target="nyt-mirror">南海仲裁前夕，美国两艘航母在西太平洋���习</a>
-</h2>
-<p>美官员透露美军故意选择此时进行演习，派出两艘航母及随行舰队，进行武力展示；演习水域并不毗邻南海，但比较接近。分析称中国把称霸西太平洋作为其长期战略的一部分。                Specialist 3rd Class Jake Greenberg/U.S. Navy                上周六，约翰·C·斯坦尼斯号（左）、罗纳德·里根号（右）航空母舰和其他舰艇在菲律宾海上。                 北京——在一个国际法庭就中国的南海领土主张做出裁决之前，美国海军上周六派出两艘航母及其随行舰艇在西太平洋开展训练演习，以此作为一种武力展示。 驻扎在夏威夷的美国太平洋舰...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转首获NBA总冠军</a>
-</h2>
-<p>骑士队获得球队46年历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板。                Bob Donnan/USA Today Sports, via Reuters                骑士队的勒布朗·詹姆斯面对勇士队斯蒂芬·库里的防守。                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队46年历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
