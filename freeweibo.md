@@ -54,7 +54,7 @@
 </h2>
 <p>SPAM 【丢人丢成国耻了！】波兰民众在中国大使馆和广场抗议6.21玉林大屠杀！Cruelty Not Tradition Stop Yulin （残忍、不是传统，阻止玉林 ！） ；POLAND SAYS NO！TO YULIN（波兰对玉林说不 ！）。中国政府应彻查玉林政府和黑色产业链！迅即颁发《反对虐待动物法》！！！@人民日报 @央视新闻 @新华网 ...全文： http://m.weibo.cn/1220970732/3988863335120777<br><img src="http://ww2.sinaimg.cn/large/48c688ecgw1f52zpe4avej20hs1cxtg7.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3988859568288556" target="freeweibo-mirror">有意思的是…包子上台咁多年冇一年升過</a>
 </h2>
