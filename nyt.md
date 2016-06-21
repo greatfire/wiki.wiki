@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/dog-meat-and-lychees-a-pairing-meant-to-make-you-feel-warm-inside/" target="nyt-mirror">“温补”的玉林养生法：荔枝配狗肉</a>
+</h2>
+<p>中国传统医学奉行“阴”和“阳”，食物不仅含有蛋白质、脂肪，还被认为带有驱寒或祛火功效。随着广西玉林狗肉节的开幕，一种在地方流行的滋补食谱引起关注。                Illustration by Antonio de Luca; Photos by Eric Isselee and Eak Moto/shutterstock                                玉林将在本周迎来一年一度的夏至荔枝狗肉节。狗肉节遭到了国内外动物权益保护群体的谴责，但它的其中一个方面却鲜有人关注：为什么用荔枝搭配狗肉？对食物持有一种整体性观念的中医提供了一些解释。食材不仅仅被...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/dog-meat-and-lychees-a-pairing-meant-to-make-you-feel-warm-inside/" target="nyt-mirror">“以热攻热”的玉林养生法：荔枝配狗肉</a>
 </h2>
 <p>中国传统医学奉行“阴”和“阳”，食物不仅含有蛋白质、脂肪，还被认为带有驱寒或去火功效。随着广西玉林狗肉节的开幕，一种在地方流行的滋补食谱引起关注。                Illustration by Antonio de Luca; Photos by Eric Isselee and Eak Moto/shutterstock                                玉林将在本周迎来一年一度的夏至荔枝狗肉节。狗肉节遭到了国内外动物权益保护群体的谴责，但它的其中一个方面却鲜有人关注：为什么用荔枝搭配狗肉？对食物持有一种整体性观念的中医提供了一些解释。食材不仅仅被...</p>
@@ -141,12 +147,6 @@
 <p>两名被拘书商吕波和张志平接受采访，否认自己在电视上认罪是受到指使；李波重申自己是自愿前往大陆。一名自称林女友的女子则称自己被骗，代寄禁书至大陆。                Vincent Yu/Associated Press                周日，林荣基在香港。三天前他召开新闻发布会，讲述了自己去年十月被大陆警方绑架，并遭到长期拘押的经历。但他的前同事、及一名自称是其女友的女性公开反驳他的说法。                香港——担当举报人的重任很少会没有后果。爱德华·J·斯诺登(Edward J. Snowden)由于泄漏了美国国家安全局的秘密目前在俄罗斯流亡。以揭露...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/the-lion-king-disneyland-shanghai/" target="nyt-mirror">在上海迪斯尼，“狮子王”开腔说起中国方言</a>
-</h2>
-<p>中文版《狮子王》亮相上海迪士尼。为增强效果，创作人员让动物们说话带上了中国各地的口音，插入中文流行歌曲片段，而且首次加入一个新角色——根据孙悟空塑造的猴子巫师。                Phillip Jarrell                《狮子王》中文版中的一幕。                                    Lam Yik Fei for The New York Times                    百老汇音乐剧《狮子王》在上海迪士尼完全以中文演出形式呈现。                    上海——多年来，丁满(Timon)和彭彭(...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
