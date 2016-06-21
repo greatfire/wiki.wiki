@@ -38,7 +38,7 @@
 </h2>
 <p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/how-many-die-in-a-typical-terror-attack-fewer-than-you-think/" target="nyt-mirror">恐怖分子杀了多少人？也许比你想象的少</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>原定近期上访的乌坎村民，因2011年抗议活动领袖、现任村支书林祖銮突遭当局带走，周末和周一走上街头。解决基层争议的所谓“乌坎模式”似乎并不成功。                Vincent Yu/Associated Press                乌坎村党支部书记林祖銮。                香港——中国一个以其行动而闻名于世的渔村的居民周一说，该村的抗议者近日来再次走上街头，呼吁释放一名被拘留的当地领导，并要求解决土地出售遗留下来的长期争议。2011年，因为村民对土地出售的愤怒将地方当局暂时逼迫下台，广东省东南部的乌坎村成为中国和外国关注的焦点。村民最终与当局达成妥协...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160621/think-less-think-better/" target="nyt-mirror">大脑减负，可以丰富思维增加快感</a>
+</h2>
+<p>研究发现，大脑的探索和利用活动之间存在一种矛盾，当思维负荷较轻时，人的思考往往更容易富有创造性和独特性。冥想有利于为思维“减负”。                    Gérard DuBois                                        我的一位朋友有一个不好的习惯，就是在事情发生的同时叙述自己的体验。我开玩笑，说他是自己生活的旁观者。公平地讲，我们都没能最充分地体验生活。我们的头脑往往被太多思绪占据，无法完全沉浸于哪怕就在眼前的东西。有时候，这是没问题的。我乐意不记得日常通勤中度过的大段时间，因为我的思绪会游荡开来，会在早上驱车时进入“自动驾驶”状态。但...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/dog-meat-and-lychees-a-pairing-meant-to-make-you-feel-warm-inside/" target="nyt-mirror">“温补”的玉林养生法：荔枝配狗肉</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/china-climate-change-nu-river-greenhouse-gases/" target="nyt-mirror">怒江水电站开发之争会“复活”吗？</a>
 </h2>
 <p>环保主义者一直努力捍卫中国最后一条没有水坝的河流怒江。但为了减少对煤炭的依赖，中国政府正试图修建水坝来满足不断增长的电力需求。怒江的水电开发之争，似乎并未了断。                Gilles Sabrie for The New York Times                从老姆登村看去的怒江河谷。                                    Gilles Sabrie for The New York Times                    丙中洛乡的怒江江景。多年来，多个政府机构和国有企业计划在怒江1700英里的河道上修建大坝发电。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/hong-kong-bookseller-lam-wing-kee-girlfriend-sing-tao-protest/" target="nyt-mirror">其他被拘书商及女友反驳林荣基说辞</a>
-</h2>
-<p>两名被拘书商吕波和张志平接受采访，否认自己在电视上认罪是受到指使；李波重申自己是自愿前往大陆。一名自称林女友的女子则称自己被骗，代寄禁书至大陆。                Vincent Yu/Associated Press                周日，林荣基在香港。三天前他召开新闻发布会，讲述了自己去年十月被大陆警方绑架，并遭到长期拘押的经历。但他的前同事、及一名自称是其女友的女性公开反驳他的说法。                香港——担当举报人的重任很少会没有后果。爱德华·J·斯诺登(Edward J. Snowden)由于泄漏了美国国家安全局的秘密目前在俄罗斯流亡。以揭露...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
