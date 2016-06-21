@@ -201,7 +201,7 @@ Supercell是一家在芬兰注册成立的私人公司及移动游戏开发商�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JAf6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">唐奖法治奖授予前南国际法庭检察官</a>
 </h2>
@@ -627,7 +627,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JAHu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌坎村民欲上访 官方公布林祖恋认罪视频</a>
 </h2>
@@ -694,7 +694,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JAIq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">1.45亿股换1号店 京东联手沃尔玛</a>
 </h2>
