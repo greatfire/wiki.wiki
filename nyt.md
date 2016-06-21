@@ -50,7 +50,7 @@
 </h2>
 <p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160621/china-tibet-lhasa-1959-dalai-lama/" target="nyt-mirror">西藏的秘密战争，究竟发生了什么？（上）</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>中文版《狮子王》亮相上海迪士尼。为增强效果，创作人员让动物们说话带上了中国各地的口音，插入中文流行歌曲片段，而且首次加入一个新角色——根据孙悟空塑造的猴子巫师。                Phillip Jarrell                《狮子王》中文版中的一幕。                                    Lam Yik Fei for The New York Times                    百老汇音乐剧《狮子王》在上海迪士尼完全以中文演出形式呈现。                    上海——多年来，丁满(Timon)和彭彭(...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
