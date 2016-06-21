@@ -32,7 +32,7 @@
 </h2>
 <p>9·11那样导致大规模死亡的袭击并不典型，恐怖袭击中的平均死亡人数接近于零。1970年来全球发生了14万起袭击，超过一半并未致人死亡。但坏消息是，情况正在恶化。                Hilary Swift for The New York Times                                像上周的奥兰多事件或9·11这类惊人的袭击，既血腥又令人毛骨悚然，但它们并不典型。事实上，恐怖袭击中的平均死亡人数接近于零。由联邦政府提供资金的马里兰大学(University of Maryland)全球恐怖主义数据库(Global Terrorism Database)...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">希拉里物色副总统人选：像结一场不能离的婚</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>原定近期上访的乌坎村民，因2011年抗议活动领袖、现任村支书林祖銮突遭当局带走，周末和周一走上街头。解决基层争议的所谓“乌坎模式”似乎并不成功。                Vincent Yu/Associated Press                乌坎村党支部书记林祖銮。                香港——中国一个以其行动而闻名于世的渔村的居民周一说，该村的抗议者近日来再次走上街头，呼吁释放一名被拘留的当地领导，并要求解决土地出售遗留下来的长期争议。2011年，因为村民对土地出售的愤怒将地方当局暂时逼迫下台，广东省东南部的乌坎村成为中国和外国关注的焦点。村民最终与当局达成妥协...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160620/apple-iphone-6-china/" target="nyt-mirror">iPhone在中国被判侵犯国产手机专利</a>
 </h2>
