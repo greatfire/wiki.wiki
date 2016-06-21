@@ -130,6 +130,12 @@
 <p>
 	<small> ============== 2天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转���获NBA总冠军</a>
+</h2>
+<p>骑士队获得球队历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，生涯第三次当选总决赛最有价值球员。                Ezra Shaw/Getty Images                                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板；凯尔·欧文贡献26分。勇士队双星斯蒂芬·库里和克莱·汤普森分别...</p>
+<p>
+	<small> ============== 2天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/letters-by-and-about-barack-obamas-father/" target="nyt-mirror">父亲留下的信，仍在静候奥巴马</a>
 </h2>
 <p>几年前，美国一家机构发现了奥巴马父亲的一批信件。它们帮他获取了奖学金，离开肯尼亚来到美国念大学。该中心邀请总统前来阅读，但自幼缺乏父爱的奥巴马一直没有给予回复。                Peter Macdiarmid/Getty Images                家庭照，贝拉克·奥巴马总统父亲（中）的照片悬挂在他位于西肯尼亚科盖洛的家中，摄于2008年。                                                        老贝拉克·奥巴马的照片，日期不详。                                        ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/letters-by-and-about-barack-obamas-father/" target="nyt-mirror">父亲留下的信，仍在等候奥巴马的亲启</a>
 </h2>
 <p>几年前，美国一家机构发现了奥巴马父亲的一批信件。它们帮他获取了奖学金，离开肯尼亚来到美国念大学。该中心邀请总统前来阅读，但自幼缺乏父爱的奥巴马一直没有给予回复。                Peter Macdiarmid/Getty Images                家庭照，贝拉克·奥巴马总统父亲（中）的照片悬挂在他位于西肯尼亚科盖洛的家中，摄于2008年。                                                        老贝拉克·奥巴马的照片，日期不详。                                        ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160620/us-carriers-sail-in-western-pacific-hoping-china-takes-notice/" target="nyt-mirror">南海仲裁前夕，美国两艘航母在西太平洋演习</a>
-</h2>
-<p>美官员透露美军故意选择此时进行演习，派出两艘航母及随行舰队，进行武力展示；演习水域并不毗邻南海，但比较接近。分析称中国把称霸西太平洋作为其长期战略的一部分。                Specialist 3rd Class Jake Greenberg/U.S. Navy                上周六，约翰·C·斯坦尼斯号（左）、罗纳德·里根号（右）航空母舰和其他舰艇在菲律宾海上。                 北京——在一个国际法庭就中国的南海领土主张做出裁决之前，美国海军上周六派出两艘航母及其随行舰艇在西太平洋开展训练演习，以此作为一种武力展示。 驻扎在夏威夷的美国太平洋舰...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
