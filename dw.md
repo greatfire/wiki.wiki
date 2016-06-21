@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JAMW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">梁振英致函中央 林荣基:“去北京也没用”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）特首梁振英在周二（6月21日）特区政府行政会议中表示，已经就"铜锣湾书店事件"向中央政府发出函件，转述及表达港人对于事件的关注。</p>
+<p>
+梁振英透露，函件内容主要包括四个方面：内地部门如何地处理香港居民违反内地法律的个案、内地部门有无跨境在香港执法、香港居民如在内地被拘留，现有通报机制是否能够保障香港居民的合法权益，有关机制是否具备透明度，以及事件的处理是否会影响一国两制和基本法保障香港居民的自由和权利，其中包括言论、出版及人身自由。</p>
+<p>
+梁振英此举也是实现他此前一天的承诺。周一他曾为此召开跨部门会议，表示
+<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E7%BB%A7%E7%BB%AD%E7%88%86%E6%96%99-%E6%A2%81%E6%8C%AF%E8%8B%B1%E9%A6%96%E6%AC%A1%E8%A1%A8%E6%80%81/a-19341983">将做三件事情</a>，其中便包括以书面方式向中央反映香港人的关注和顾虑，其他两件事情则是检讨本港和内地的通报机制以及有需要时派官员到内地跟进。</p>
+<p>
+<b>铜锣湾书店事件</b></p>
+<p>
+2015年10月至12月期间，以销售"禁书"知名的香港铜锣湾书店五名相关人士相继失踪，引发"铜锣湾书店事件"。该书店所售书籍的主题许多与所谓中共官场内幕和领导人感情逸事有关。港人此后对此事件给予极大关注，担心相关人员是因为销售"禁书"受到内地整肃，而出版销售这些书籍并未违反香港法律。内地调查人员是否在香港"跨境执法"也成为事件的另一焦点。</p>
+<p>
+作为失踪的五人之一，林荣基返回香港后召开记者会，透露在
+<a href="http://dw.com/zh/%E9%87%8D%E7%A3%85%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E5%BA%97%E9%95%BF%E9%80%8F%E9%9C%B2%E5%A4%B1%E8%B8%AA%E5%86%85%E5%B9%95/a-19336709">八个月被押期间的经历</a>，指责内地检查机关对其施压，要求得到"禁书"撰稿人资料。此外，与此前几位回到香港的当事人不同，他否认自己是"自愿回到内地配合调查"，而是受到内地警方强制拘押。</p>
+<p>
+中国政府则表示，林荣基等人触犯内地法律，理当受到内地机关调查。而包括
+<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E4%BA%8B%E4%BB%B6%E5%BB%B6%E7%83%A7-%E6%9D%8E%E6%B3%A2%E5%90%A6%E8%AE%A4%E5%9C%A8%E6%B8%AF%E8%A2%AB%E6%8B%98/a-19337834">股东李波</a>、林荣基在内地的胡姓女友在内的其他几位当事人则先后对媒体表示，林荣基所言并非事实。</p>
+<p>
+<b>林荣基：梁振英亲自到北京也没用</b></p>
+<p>
+对于特首梁振英致函中央政府的举动，事件当事人之一的林荣基并未寄予许多希望。他在接受香港电台《千禧年代》节目访谈时表示，即便特首亲自前往北京跟进事件，也不会有用。"如果一个打工的要求老板做一些老板不愿意的事情，会有什么用呢？现在香港政府与内地政府不是对等的，是上下层关系，这是大家都清楚的。"</p>
+<p>
+他表示，自己只承认通过选举产生的合法政府，独立是香港的出路之一，一国两制也是一条出路，是目前解决香港问题唯一较为有效的方法。但将来香港还可以思考如何选择，路不止一条。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19344404/19336664" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19336664_401,00.jpg" alt="Hongkong Buchhändler Lam Wing-kee" title="林荣基在记者会上曾表示“电视认罪”并非自愿"></a>
+<p>林荣基在记者会上曾表示“电视认罪”并非自愿</p>
+</div>
+<p>此外，林荣基在参与访谈时还提及，中国内地加强插手干预香港出版业，以前只是在"背后做事"，用钱封杀，例如买断敏感书籍的版权，不出版有关书籍。现在则改为用行动封杀，有些印刷厂不敢印这类书，有书店也不敢多卖这类书。</p>
+<p>
+<b>爆料是否有选举背景？</b></p>
+<p>
+节目主持人同时问道，有人质疑林荣基此番回到香港后频繁现身媒体，是否与即将到来的选举有关？比如他回港之后召开记者会，一共出席的是泛民派的民主党议员何俊仁。何同时也是"香港市民支援爱国民主运动联合会"（支联会）主席。林荣基对此表示，港人对此自有分析。他本人没有投过票，也没有申请选民资格，虽然有政治取向，但并没有政党背景。</p>
+<p>
+今年9月4日，香港将举行立法会改选。这也是2014年"占中运动"发生以及2015年香港政改方案遭否决之后，首次举行立法会选举。外界普遍将本次选举视为对香港政治力量分布的一次检验。亲北京的建制派、传统泛民阵营以及最近崛起的本土力量在选举中变现如何，将在很大程度上影响香港今后数年的政治走向。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JAHu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">乌坎：村民欲上访 官方公布林祖恋认罪视频</a>
 </h2>
 <p>
@@ -926,149 +976,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9FD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐袭嫌犯比利时落网 欧洲杯赛场或是袭击目标</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）继去年11月巴黎系列恐袭造成130人丧生、今年3月布鲁塞尔自杀式袭击导致32人死亡后，在2016年法国欧锦赛期间，欧洲各国都备加警惕。</p>
-<p>
-比利时联邦检察官办公室在一份声明中表示："在与有关恐怖主义的刑事调查......共有40人被问话，其中12人被逮捕。周六晚些时候，比利时检方表示，3人因涉嫌发动恐怖谋杀以及参与恐怖组织而被起诉，另外9人在接受审问后又被释放。被捕的三人均为比利时籍男子，年龄分别为27岁、29岁和40岁。</p>
-<p>
-调查人员发现了布鲁塞尔恐袭嫌犯和巴黎恐袭嫌犯的一些关联，其中一些嫌犯的"老巢"在比利时。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19155772">
-<div class="mediaItem" data-media-id="19155772">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160331_001_terro_01v_sd"><input type="hidden" name="file_duration" value="289"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="恐怖袭击后的比利时"><input type="hidden" name="media_id" value="19155772"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160331_001_terro_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">04:49</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>恐怖袭击后的比利时</h2>
-<p>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1INI4%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6+http%3A%2F%2Fdw.com%2Fp%2F1INI4%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Tumblr-sharing&name=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Weibo-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Renren-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Kaixin-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Digg-sharing&title=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6%2Fav-19155772%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E5%90%8E%E7%9A%84%E6%AF%94%E5%88%A9%E6%97%B6', '19155772', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1INI4</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>恐怖袭击后的比利时</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>比利时联邦检察官办公室称，在搜索行动中没有发现任何武器或者爆炸物品。被搜查的也包括152个可疑的上锁车库。德新社指出，周五夜间，警察在16个地区进行了搜捕行动，其中包括布鲁塞尔"问题街区"莫伦贝克。该区由于同带有伊斯兰背景的恐怖袭击相关而一度成为媒体关注的焦点。今年3月，去年11月巴黎恐袭案的主要嫌犯阿布德萨拉姆（Salah Abdeslam）就在莫伦贝克区落网。</p>
-<p>
-正举行欧洲杯赛事的法国本周一晚（6月14日）发生一起
-<a href="http://dw.com/zh/%E5%B7%B4%E9%BB%8E%E5%88%80%E6%89%8B%E6%9D%80%E8%AD%A6%E5%91%BD%E6%A1%88-%E6%8D%AE%E7%A7%B0is%E6%88%90%E5%91%98%E6%89%80%E4%B8%BA/a-19328003">杀警事件</a>。一对法国警察夫妇在巴黎郊区住所被一名男子刺死。凶手叫拉罗西·阿巴拉（Larossi Abballa），他声称自己效忠"伊斯兰国"，他在社交媒体上载的视频中表示"欧洲杯将变成一个坟场"并将视频@欧锦赛。</p>
-<p>
-与此同时，法国司法部门知情人士周五向路透社透露，一名22岁的恐嫌分子本周初因涉嫌策划对游客进行袭击而被捕。</p>
-<p>
-比利时电视台VTM称，比利时警方夜间搜捕的嫌疑人涉嫌计划在周末在比利时队参加欧洲杯比赛时在布鲁塞尔发动攻击。比利时《晚报》（Le Soir）援引安保人士称，球迷观看比赛的地点以及一些热闹拥挤的地区，如商场、车站都是恐袭的潜在目标。</p>
-<p>
-安全官员透露，比利时警方本周三（6月15日）收到了反恐警告，警告称一组"伊斯兰国"分支的武装分子最近离开叙利亚前往欧洲，计划在比利时和法国发动攻击。</p>
-<p>
-比利时RTBF电视台报道，比利时危机处理中心加强了对总理以及多名部长的保护措施。另外，警方本周五还拘捕了一名比利时籍男子，这名叫做Youssef E.A的男子涉嫌参与了布鲁塞尔恐袭事件。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
