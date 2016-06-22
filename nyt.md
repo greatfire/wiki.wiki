@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/the-lion-king-disneyland-shanghai/" target="nyt-mirror">在上海迪士尼，“狮子王”开腔说起中国方言</a>
+</h2>
+<p>中文版《狮子王》亮相上海迪士尼。为增强效果，创作人员让动物们说话带上了中国各地的口音，插入中文流行歌曲片段，而且首次加入一个新角色——根据孙悟空塑造的猴子巫师。                Phillip Jarrell                《狮子王》中文版中的一幕。                                    Lam Yik Fei for The New York Times                    百老汇音乐剧《狮子王》在上海迪士尼完全以中文演出形式呈现。                    上海——多年来，丁满(Timon)和彭彭(...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160622/europe-integration-timeline/" target="nyt-mirror">联合的欧洲，充满波折的公投历史</a>
 </h2>
 <p>过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上的投票者总是习惯于临时刹车，后来好几次他们改变了主意。英国退欧公投在即，历史为人们提供警示和借鉴。                Keystone/Getty Images                英国保守党领袖玛格丽特·撒切尔（中），此时为1975年6月英国举行脱欧公投的前几天。                过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上各地的投票者总是习惯于临时刹车——尽管好几次，他们后来改变了主意。1975年，英国曾对欧盟说“Yes”。英国在1973年加入欧盟的前身欧洲经济共同体，当时执政的是保守党...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160620/heng-on-brexit/" target="nyt-mirror">英国“出走”后会怎样（漫画）</a>
 </h2>
 <p>本周四，英国公民将就是否脱离欧盟举行公投。从希腊债务危机到中东移民问题，欧盟似乎积重难返，但离开欧盟的英国真的能独善其身吗？                                                本周四，拥有投票资格的英国公民将公投决定英国是否脱离欧盟。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声再起：印尼扣留中国渔船及船员</a>
-</h2>
-<p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
