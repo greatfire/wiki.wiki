@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
+</h2>
+<p>“准备好屁股！”在一段银行进行绩效培训的视频中，一名培训师挥舞着木棍，反复抽打员工。这一羞辱性的体罚事件在中国引发愤怒，培训师公开道歉，两名银行高管被停职。北京——培训课程以恶劣的公开羞辱为开端。一位绩效培训师走上舞台，要求一家中国银行的八名员工对着一屋子的同事解释自己为什么落在最后。“没有配合，”一名女子说。“勇气不够，”另一位讲道。之后这项课程出现奇怪的转折。培训师挥舞着一根木棍大喊，“准备好屁股！”他上前抽打这些员工的臀部，来回打了四遍。有一名女子忍不住痛往前迈了几步，好几名员工喘着气。至周二，一段有关该事件的视频在中国引发普遍的愤怒。名为姜洋的培训师公开道歉。长治漳泽农商银行两名负责组...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当局指责外媒煽动抗议</a>
 </h2>
 <p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声���起：印尼扣留中国渔船及船员</a>
 </h2>
 <p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/brexit-britain-european-union-membership/" target="nyt-mirror">关于英国退欧公投，你应该知道的12个问题</a>
-</h2>
-<p>英国要决定什么？反对和支持英国退出欧盟的理由分别是什么？为什么在现在举行公投？这对英国经济将产生怎样的影响？了解这些问题的答案将帮助你更好地认识这场公投。                Andy Rain/European Pressphoto Agency                                                    Daniel Leal-Olivas/Agence France-Presse — Getty Images                    伦敦议会广场的乔·考克斯悼念活动，这位议员于上周四在英格兰北部被杀害。          ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
