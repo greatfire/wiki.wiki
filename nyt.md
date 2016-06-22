@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/tencent-softcell-softbank-deal/" target="nyt-mirror">腾讯收购芬兰游戏公司引发玩家担忧</a>
+</h2>
+<p>对芬兰Supercell的收购是腾讯迄今为止最大的交易，它可能凭此成为一个真正全球化的竞争主体。但也面临一个问题：能否留住让Supercell大获成功的人才？                Supercell                视频游戏《部落冲突》中的角色之一野蛮人                                    Supercell                    很多《部落冲突》和其他Supercell游戏的忠实玩家用真金白银购买虚拟货币和其他资源，来打造自己在游戏中的力量和影响力。                                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/cc22lijianglin2/" target="nyt-mirror">西藏的秘密战争，究竟发生了什么？（下）</a>
 </h2>
 <p>达赖为什么要离开西藏？是毛故意放走的，还是CIA的策划？为什么毛要发动拉萨战役？1959年和1989年的屠杀有什么相似之处？西藏当代史专家李江琳一一作答。                Associated Press                1959年3月21日，西藏南部，时年23岁的达赖喇嘛骑着白马在逃往印度的第四天。                                    Courtesy of Li Jianglin                    2012年8月，李江琳于青海省海南藏族自治州兴海县中铁沟，这里是1958年”兴海东南部围歼战“的主要作战地点之一...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160621/why-you-should-exercise-no-not-to-lose-weight/" target="nyt-mirror">搞不到灵丹妙药？那就试试运动吧！</a>
 </h2>
 <p>一说起运动改善健康，人们总以为要马拉松、动感单车这一类才有效。其实每个工作日30分钟左右的中等强度锻炼便可，哪怕是用吸尘器打扫卫生、遛狗都令你的健康受益。                Dominic Kesterton                                去年我写过一篇文章，称想要减肥，最重要的是节食，而非锻炼。有些读者认为，那意味着锻炼毫无价值，这让我深感不安。那种想法简直是大错特错。在医生给出的关于健康的建议中，几乎没什么能比得上体育活动。2015年，皇家医学院学会(Academy of Medical Royal Colleges)发布了一份报告，称运动是“灵...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160621/china-us-cyber-spying/" target="nyt-mirror">报告称中国减少对美国网络攻击</a>
-</h2>
-<p>一份研究报告称，中国针对美国的网络攻击在数量上有所下降，但其复杂程度却有所提高。报告认为，这恐怕与习近平将中国军方进一步置于自己的掌控之下有关。                Doug Mills/The New York Times                去年9月，美国总统奥巴马与前来进行国事访问的中国国家主席习近平。两位领导人宣布，双方达成了一项打击网络间谍活动的协议。                华盛顿——奥巴马总统与中国国家主席习近平此前曾达成一致：中美双方将开展更为广泛的打击网络攻击行为的行动，以便对知识产权盗窃起到遏制作用。9个月后，第一项详细探究中国黑客行为的研究表明，...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
