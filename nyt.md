@@ -32,7 +32,7 @@
 </h2>
 <p>韩国军方称，朝鲜在周三早上连续发射两枚“舞水端”导弹，其中第一次试射确认失败。分析人士称金正恩急于证明其军事能力，工程师没有足够时间修复舞水端的问题。                Wong Maye-E/Associated Press                去年10月，朝鲜领导人金正恩。今年，金正恩下令军队增加对能够运载核弹头的弹道导弹的试验。                 韩国首尔——韩国军方于本周三表示，朝鲜在其东海岸发射了一枚远程弹道导弹，但测试以失败告终。朝鲜企图证明自己拥有发射弹道导弹的能力，从而扩大其打击范围，这是它连续第五次失败。韩国军方参谋长联席会议办公室(Off...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>在过去，中国的环保努力往往以失败告终。在中国首例行政公益诉讼案中，庆云检察院诉环保局行政违法胜诉。这一新的监管措施在未来是否有效，还有待观察。                Kevin Frayer/Getty Images                去年，一些生活在中国山西的居民行走在一家燃煤电厂附近。                北京——据中国最高检察院消息，东部省份一家检察机关因地方环保局惩罚工业污染力度不够将其告上法庭，法院支持了检察官的诉讼。去年，此案作为公益诉讼改革试点案例提交给法院时，最高检察院曾将其描述为“全国首例行政公益诉讼案件”。行政公益诉讼案包括对被指控未履行职责的...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160622/victoria-and-david-beckham-brexit/" target="nyt-mirror">贝克汉姆夫妇发声力挺，留欧阵营再添强援</a>
+</h2>
+<p>这对夫妇加入英国时尚界人士的行列，公开表明反对Brexit，在社交媒体上收获广泛支持。此前，退欧阵营试图利用维多利亚批评欧盟护照的往事造势，却弄巧成拙。                Will Oliver/European Pressphoto Agency                大卫和维多利亚·贝克汉姆宣布支持英国留在欧盟。图为这对夫妇在2015年英国时尚大奖颁奖礼上。                维多利亚·贝克汉姆和大卫·贝克汉姆(Victoria and David Beckham)加入了英国时尚界业内人士的行列，表达对Brexit的反对。Brexit指的是英国退出欧盟的提议...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160622/judge-allows-lawsuit-claiming-starbucks-underfills-lattes/" target="nyt-mirror">星巴克的拿铁没装满？美国法官说，可以告他们</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/dog-meat-and-lychees-a-pairing-meant-to-make-you-feel-warm-inside/" target="nyt-mirror">“温补”的玉林养生法：荔枝配狗肉</a>
 </h2>
 <p>中国传统医学奉行“阴”和“阳”，食物不仅含有蛋白质、脂肪，还被认为带有驱寒或祛火功效。随着广西玉林狗肉节的开幕，一种在地方流行的滋补食谱引起关注。                Illustration by Antonio de Luca; Photos by Eric Isselee and Eak Moto/shutterstock                                玉林将在本周迎来一年一度的夏至荔枝狗肉节。狗肉节遭到了国内外动物权益保护群体的谴责，但它的其中一个方面却鲜有人关注：为什么用荔枝搭配狗肉？对食物持有一种整体性观念的中医提供了一些解释。食材不仅仅被...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/dog-meat-and-lychees-a-pairing-meant-to-make-you-feel-warm-inside/" target="nyt-mirror">“以热攻热”的玉林养生法：荔枝配狗肉</a>
-</h2>
-<p>中国传统医学奉行“阴”和“阳”，食物不仅含有蛋白质、脂肪，还被认为带有驱寒或去火功效。随着广西玉林狗肉节的开幕，一种在地方流行的滋补食谱引起关注。                Illustration by Antonio de Luca; Photos by Eric Isselee and Eak Moto/shutterstock                                玉林将在本周迎来一年一度的夏至荔枝狗肉节。狗肉节遭到了国内外动物权益保护群体的谴责，但它的其中一个方面却鲜有人关注：为什么用荔枝搭配狗肉？对食物持有一种整体性观念的中医提供了一些解释。食材不仅仅被...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
