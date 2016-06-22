@@ -32,7 +32,7 @@
 </h2>
 <p>韩国军方称，朝鲜在周三早上连续发射两枚“舞水端”导弹，其中第一次试射确认失败。分析人士称金正恩急于证明其军事能力，工程师没有足够时间修复舞水端的问题。                Wong Maye-E/Associated Press                去年10月，朝鲜领导人金正恩。今年，金正恩下令军队增加对能够运载核弹头的弹道导弹的试验。                 韩国首尔——韩国军方于本周三表示，朝鲜在其东海岸发射了一枚远程弹道导弹，但测试以失败告终。朝鲜企图证明自己拥有发射弹道导弹的能力，从而扩大其打击范围，这是它连续第五次失败。韩国军方参谋长联席会议办公室(Off...</p>
 <p>
-	<small> ============== 4分钟前</small>
+	<small> ============== 9分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>达赖为什么要离开西藏？是毛故意放走的，还是CIA的策划？为什么毛要发动拉萨战役？1959年和1989年的屠杀有什么相似之处？西藏当代史专家李江琳一一作答。                Associated Press                1959年3月21日，西藏南部，时年23岁的达赖喇嘛骑着白马在逃往印度的第四天。                                    Courtesy of Li Jianglin                    2012年8月，李江琳于青海省海南藏族自治州兴海县中铁沟，这里是1958年”兴海东南部围歼战“的主要作战地点之一...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-environment-pollution/" target="nyt-mirror">检察院起诉环保局，中国环保新举措？</a>
 </h2>
