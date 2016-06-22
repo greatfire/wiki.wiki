@@ -32,7 +32,7 @@
 </h2>
 <p>韩国军方称，朝鲜在周三早上连续发射两枚“舞水端”导弹，其中第一次试射确认失败。分析人士称金正恩急于证明其军事能力，工程师没有足够时间修复舞水端的问题。                Wong Maye-E/Associated Press                去年10月，朝鲜领导人金正恩。今年，金正恩下令军队增加对能够运载核弹头的弹道导弹的试验。                 韩国首尔——韩国军方于本周三表示，朝鲜在其东海岸发射了一枚远程弹道导弹，但测试以失败告终。朝鲜企图证明自己拥有发射弹道导弹的能力，从而扩大其打击范围，这是它连续第五次失败。韩国军方参谋长联席会议办公室(Off...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
 </h2>
