@@ -82,6 +82,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/taiwan-american-suicide/" target="nyt-mirror">美籍男子在台种大麻获刑4年，当庭割颈自杀</a>
+</h2>
+<p>李玛翰因走私大麻及罂粟种子入境、种植大麻被定罪，宣判后他用剪刀割喉而亡。法院怀疑他将剪刀藏在杂志内带入法庭，金属探测器未予以报警。台湾司法系统安全标准受质疑。香港——一名美国公民因在台湾种植大麻被判四年监禁，宣判后他当庭自杀。根据彰化地方法院公布的一份声明，41岁的李玛翰(Tyrel Martin Marhanka)在周四用一把剪刀割开了自己的喉咙。他立即被送往医院，但不治身亡。李玛翰因走私大麻及罂粟种子入境、在彰化家中种植大麻被定罪。彰化位于台湾中部。该罪行最高刑期为7年，但由于他种植大麻的目的系自用，并未进行售卖，法院轻判其四年监禁。《台北时报》(The Taipei Times)援引目击...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160622/north-south-korea-defectors/" target="nyt-mirror">人权律师指控韩国非法扣押脱北者</a>
 </h2>
 <p>12名女性脱北者今年4月从驻中国餐厅逃往首尔，随后被长期关押在韩国情报机构的秘密设施中。一家韩国人权组织指控当局非法扣押她们，并阻止她们获得法律服务。                Kim Kwang Hyon/Associated Press                今年5月，12名脱北女服务员的同事和家人被集合在一起，在朝鲜平壤接受媒体采访。                韩国首尔——因12名从朝鲜叛逃至韩国的女服务员，朝韩两国在周二走上法庭。在位于首尔的这座法院里，人权律师指控韩国当局非法扣押她们。 今年四月，这12名女子和她们的男性经理从朝鲜政府在中国城市宁波开办的一家餐厅逃离，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">希拉里物色副总统人选：像结一场不能离的婚</a>
 </h2>
 <p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160621/china-tibet-lhasa-1959-dalai-lama/" target="nyt-mirror">西藏的秘密战争，究竟发生了什么？（上）</a>
-</h2>
-<p>李江琳来自一个红色家庭，留学美国后，她成为一名西藏当代史专家。通过中国已经公开的资料，走访流亡藏人以及对达赖的数次采访，她揭开了发生在藏区的秘密战争真相。                Agence France-Presse — Getty Images                1959年3月10日，藏人在布达拉宫前聚集，发动对抗中国统治的起义，但最终失败。                                    AFP/Getty Images                    1956年，班禅喇嘛（左）、达赖喇嘛（右）与毛泽东在一起。那一年，一场失败的起义在西藏东...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
