@@ -38,7 +38,13 @@
 </h2>
 <p>“准备好屁股！”在一段银行进行绩效培训的视频中，一名培训师挥舞着木棍，反复抽打员工。这一羞辱性的体罚事件在中国引发愤怒，培训师公开道歉，两名银行高管被停职。北京——培训课程以恶劣的公开羞辱为开端。一位绩效培训师走上舞台，要求一家中国银行的八名员工对着一屋子的同事解释自己为什么落在最后。“没有配合，”一名女子说。“勇气不够，”另一位讲道。之后这项课程出现奇怪的转折。培训师挥舞着一根木棍大喊，“准备好屁股！”他上前抽打这些员工的臀部，来回打了四遍。有一名女子忍不住痛往前迈了几步，好几名员工喘着气。至周二，一段有关该事件的视频在中国引发普遍的愤怒。名为姜洋的培训师公开道歉。长治漳泽农商银行两名负责组...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当���指责外媒煽动抗议</a>
+</h2>
+<p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当局指责外媒煽动抗议</a>
 </h2>
@@ -56,7 +62,7 @@
 </h2>
 <p>在过去，中国的环保努力往往以失败告终。在中国首例行政公益诉讼案中，庆云检察院诉环保局行政违法胜诉。这一新的监管措施在未来是否有效，还有待观察。                Kevin Frayer/Getty Images                去年，一些生活在中国山西的居民行走在一家燃煤电厂附近。                北京——据中国最高检察院消息，东部省份一家检察机关因地方环保局惩罚工业污染力度不够将其告上法庭，法院支持了检察官的诉讼。去年，此案作为公益诉讼改革试点案例提交给法院时，最高检察院曾将其描述为“全国首例行政公益诉讼案件”。行政公益诉讼案包括对被指控未履行职责的...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160622/judge-allows-lawsuit-claiming-starbucks-underfills-lattes/" target="nyt-mirror">星巴克的拿铁没装满？美国法官说，可以告他们</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160621/china-tops-list-of-fastest-computers-again/" target="nyt-mirror">超级计算机之争，中国力压美国</a>
-</h2>
-<p>来自江苏的“神威·太湖之光”帮助中国连续第七次拿下500强最快超级计算机的头名。中国占据榜单的份额也首次超过美国。不过，上榜计算机中91%的芯片仍来自英特尔。                Zhao Zilong/Imaginechina, via Associated Press                2013年，占据500强名单榜首的是长沙国防科学技术大学的“天河二号”。                                    By The New York Times                                                  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160621/china-tops-list-of-fastest-computers-again/" target="nyt-mirror">超级计算机之争，中国���压美国</a>
 </h2>
 <p>来自江苏的“神威·太湖之光”帮助中国连续第七次拿下500强最快超级计算机的头名。中国占据榜单的份额也首次超过美国。不过，上榜计算机中91%的芯片仍来自英特尔。                Zhao Zilong/Imaginechina, via Associated Press                2013年，占据500强名单榜首的是长沙国防科学技术大学的“天河二号”。                                    By The New York Times                                                  ...</p>
 <p>
