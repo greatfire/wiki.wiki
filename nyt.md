@@ -32,7 +32,7 @@
 </h2>
 <p>达赖为什么要离开西藏？是毛故意放走的，还是CIA的策划？为什么毛要发动拉萨战役？1959年和1989年的屠杀有什么相似之处？西藏当代史专家李江琳一一作答。                Associated Press                1959年3月21日，西藏南部，时年23岁的达赖喇嘛骑着白马在逃往印度的第四天。                                    Courtesy of Li Jianglin                    2012年8月，李江琳于青海省海南藏族自治州兴海县中铁沟，这里是1958年”兴海东南部围歼战“的主要作战地点之一...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-environment-pollution/" target="nyt-mirror">检察院起诉环保局，中国环保新举措？</a>
 </h2>
