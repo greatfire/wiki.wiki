@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160622/north-korean-missile-test-fails-south-korea-says/" target="nyt-mirror">朝鲜连续第五次试射“舞水端”导弹失败</a>
+</h2>
+<p>韩国军方称，朝鲜在周三早上连续发射两枚“舞水端”导弹，其中第一次试射确认失败。分析人士称金正恩急于证明其军事能力，工程师没有足够时间修复舞水端的问题。                Wong Maye-E/Associated Press                去年10月，朝鲜领导人金正恩。今年，金正恩下令军队增加对能够运载核弹头的弹道导弹的试验。                 韩国首尔——韩国军方于本周三表示，朝鲜在其东海岸发射了一枚远程弹道导弹，但测试以失败告终。朝鲜企图证明自己拥有发射弹道导弹的能力，从而扩大其打击范围，这是它连续第五次失败。韩国军方参谋长联席会议办公室(Off...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
 </h2>
 <p>“准备好屁股！”在一段银行进行绩效培训的视频中，一名培训师挥舞着木棍，反复抽打员工。这一羞辱性的体罚事件在中国引发愤怒，培训师公开道歉，两名银行高管被停职。北京——培训课程以恶劣的公开羞辱为开端。一位绩效培训师走上舞台，要求一家中国银行的八名员工对着一屋子的同事解释自己为什么落在最后。“没有配合，”一名女子说。“勇气不够，”另一位讲道。之后这项课程出现奇怪的转折。培训师挥舞着一根木棍大喊，“准备好屁股！”他上前抽打这些员工的臀部，来回打了四遍。有一名女子忍不住痛往前迈了几步，好几名员工喘着气。至周二，一段有关该事件的视频在中国引发普遍的愤怒。名为姜洋的培训师公开道歉。长治漳泽农商银行两名负责组...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/architects-see-potential-in-chinas-countryside/" target="nyt-mirror">中国建筑师“上山下乡”：回农村，盖房子</a>
 </h2>
 <p>从最美图书馆到最美猪圈，越来越多的中国建筑师将目光投向偏远农村。为了复兴农村，建筑师们推进各种项目，提升旅游业或农业的发展，尝试建立可持续发展的模式。                Lam Yik Fei for The New York Times                                                    Lam Yik Fei for The New York Times                    太阳公社距离华东城市杭州有100公里，是群山之间蓬勃发展的一个生态农场。                                 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声���起：印尼扣留中国渔船及船员</a>
-</h2>
-<p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
