@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160622/europe-integration-timeline/" target="nyt-mirror">联合的欧洲，充满波折的公投历史</a>
+</h2>
+<p>过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上的投票者总是习惯于临时刹车，后来好几次他们改变了主意。英国退欧公投在即，历史为人们提供警示和借鉴。                Keystone/Getty Images                英国保守党领袖玛格丽特·撒切尔（中），此时为1975年6月英国举行脱欧公投的前几天。                过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上各地的投票者总是习惯于临时刹车——尽管好几次，他们后来改变了主意。1975年，英国曾对欧盟说“Yes”。英国在1973年加入欧盟的前身欧洲经济共同体，当时执政的是保守党...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/donald-trump-self-funding-payments/" target="nyt-mirror">特朗普：第一个在竞选中赚钱的总统候选人？</a>
 </h2>
 <p>特朗普曾说他有可能成为第一个在大选中赚钱的总统候选人。新的竞选财报显示，在今年5月，竞选团队向特朗普的企业及家人支付了至少110万美元，使其招致广泛批评。                Eric Thayer for The New York Times                上周，在得州开展的唐纳德·特朗普竞选活动中的一名支持者。                唐纳德·J·特朗普(Donald J. Trump)经常标榜自己开展总统竞选活动的资金是自筹的，但新的竞选财务报备文件显示，他还在这个过程中把大量资金返还给了自己。提交给联邦选举委员会（Federal Election Com...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160621/indonesia-south-china-sea-fishing/" target="nyt-mirror">南海枪声再起：印尼扣留中国渔船及船员</a>
 </h2>
 <p>三个月来两国在该海域发生三次冲突。印尼指中国渔船非法捕鱼，鸣枪示警后扣留船只和船员；中国称遭到印尼海军舰船袭扰和枪击。中国与东盟国家在南海的领土争端日益激化。                    European Pressphoto Agency                    周日，中国外交部发言人华春莹发表声明，称该渔船在南海“中国西南传统渔场正常作业”。                    印度尼西亚雅加达——印尼一位官员周一证实，该国扣留了一艘中国渔船及船上的船员，印尼称这艘渔船上周在南海非法捕鱼。这是在过去的三个月中，两国在海上发生的第三次小冲突，每次都涉及鸣枪示警。最近...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/how-many-die-in-a-typical-terror-attack-fewer-than-you-think/" target="nyt-mirror">恐怖分子杀了多少人？也许比你想象的少</a>
-</h2>
-<p>9·11那样导致大规模死亡的袭击并不典型，恐怖袭击中的平均死亡人数接近于零。1970年来全球发生了14万起袭击，超过一半并未致人死亡。但坏消息是，情况正在恶化。                Hilary Swift for The New York Times                                像上周的奥兰多事件或9·11这类惊人的袭击，既血腥又令人毛骨悚然，但它们并不典型。事实上，恐怖袭击中的平均死亡人数接近于零。由联邦政府提供资金的马里兰大学(University of Maryland)全球恐怖主义数据库(Global Terrorism Database)...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
