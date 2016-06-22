@@ -258,7 +258,7 @@ Supercell是一家在芬兰注册成立的私人公司及移动游戏开发商�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JAf6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">唐奖法治奖授予前南国际法庭检察官</a>
 </h2>
