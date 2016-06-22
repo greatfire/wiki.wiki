@@ -487,7 +487,7 @@ BBC的相关报道显示，在欧盟会费方面，支持退欧的一方指出�
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JB5Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛在犹他州传递和平讯息</a>
 </h2>
