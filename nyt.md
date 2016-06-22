@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160622/judge-allows-lawsuit-claiming-starbucks-underfills-lattes/" target="nyt-mirror">星巴克的拿铁没装满？美国法官说，可以告他们</a>
+</h2>
+<p>一项针对星巴克的集体诉讼认为，他们的拿铁咖啡分量不足，很少装满整杯，比广告中少了约1/4。旧金山地方法院法官支持了这一控告。此前星巴克还曾因加冰太多被起诉。                Tony Cenicola/The New York Times                一杯摩卡拿铁                加利福尼亚州一位联邦法官对星巴克(Starbucks)被控的罪名做出了三项驳回，但做出了五项保留的决定。两名消费者在之后可继续控告这家饮品零售商故意提供不足量的拿铁咖啡。原告谢拉·斯特鲁姆劳夫(Siera Strumlauf)和本杰明·罗布尔斯(Benjamin Robl...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160620/heng-on-brexit/" target="nyt-mirror">英国“出走”后会怎样（漫画）</a>
 </h2>
 <p>本周四，英国公民将就是否脱离欧盟举行公投。从希腊债务危机到中东移民问题，欧盟似乎积重难返，但离开欧盟的英国真的能独善其身吗？                                                本周四，拥有投票资格的英国公民将公投决定英国是否脱离欧盟。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160621/china-tops-list-of-fastest-computers-again/" target="nyt-mirror">超级计算机之争，中国���压美国</a>
 </h2>
 <p>来自江苏的“神威·太湖之光”帮助中国连续第七次拿下500强最快超级计算机的头名。中国占据榜单的份额也首次超过美国。不过，上榜计算机中91%的芯片仍来自英特尔。                Zhao Zilong/Imaginechina, via Associated Press                2013年，占据500强名单榜首的是长沙国防科学技术大学的“天河二号”。                                    By The New York Times                                                  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/architects-see-potential-in-chinas-countryside/" target="nyt-mirror">中国建筑师“上山下乡”：回农村，盖房子</a>
-</h2>
-<p>从最美图书馆到最美猪圈，越来越多的中国建筑师将目光投向偏远农村。为了复兴农村，建筑师们推进各种项目，提升旅游业或农业的发展，尝试建立可持续发展的模式。                Lam Yik Fei for The New York Times                                                    Lam Yik Fei for The New York Times                    太阳公社距离华东城市杭州有100公里，是群山之间蓬勃发展的一个生态农场。                                 ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
