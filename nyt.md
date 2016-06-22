@@ -118,6 +118,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160621/china-tops-list-of-fastest-computers-again/" target="nyt-mirror">超级计算机之争，中国���压美国</a>
+</h2>
+<p>来自江苏的“神威·太湖之光”帮助中国连续第七次拿下500强最快超级计算机的头名。中国占据榜单的份额也首次超过美国。不过，上榜计算机中91%的芯片仍来自英特尔。                Zhao Zilong/Imaginechina, via Associated Press                2013年，占据500强名单榜首的是长沙国防科学技术大学的“天河二号”。                                    By The New York Times                                                  ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160620/architects-see-potential-in-chinas-countryside/" target="nyt-mirror">中国建筑师“上山下乡”：回农村，盖房子</a>
 </h2>
 <p>从最美图书馆到最美猪圈，越来越多的中国建筑师将目光投向偏远农村。为了复兴农村，建筑师们推进各种项目，提升旅游业或农业的发展，尝试建立可持续发展的模式。                Lam Yik Fei for The New York Times                                                    Lam Yik Fei for The New York Times                    太阳公社距离华东城市杭州有100公里，是群山之间蓬勃发展的一个生态农场。                                 ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160620/apple-iphone-6-china/" target="nyt-mirror">iPhone在中国被判侵犯国产手机专利</a>
 </h2>
 <p>苹果被要求停售部分型号iPhone，已对此提起诉讼。苹果在中国面临与日俱增的监管压力，此案也凸显出中国官方支持本土公司、反对大国际品牌的现象日渐加剧。                Tomohiro Ohsumi/Bloomberg                两人在北京的一家苹果店里体验iPhone 6。                香港——在中国，相对不知名的公司模仿名牌设计生产的廉价智能手机随处可见。通常是大品牌追究小公司侵犯专利的责任。但最近，中国一家低价手机生产商在北京对苹果(Apple)提起专利申诉——目前暂时取得了胜利。由于接下来将进入诉讼程序，这项裁决不太可能给苹果带来大的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/cc20nba/" target="nyt-mirror">詹姆斯三双，骑士惊天逆转���获NBA总冠军</a>
-</h2>
-<p>骑士队获得球队历史上首个总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，生涯第三次当选总决赛最有价值球员。                Ezra Shaw/Getty Images                                2015-2016赛季NBA总决赛第七场，勒布朗·詹姆斯率领克利夫兰骑士队上演惊天逆转，以93-89战胜卫冕冠军金州勇士队，夺取球队历史上首个NBA总冠军，也成为NBA历史上首支在1-3落后情况下逆转夺冠的球队。詹姆斯豪取三双，得到27分11次助攻11个篮板；凯尔·欧文贡献26分。勇士队双星斯蒂芬·库里和克莱·汤普森分别...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
