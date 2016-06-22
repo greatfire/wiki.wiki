@@ -21,13 +21,13 @@
 </h2>
 <p>据乌兹别克斯坦航空公司声明说，一架由开罗飞往北京的埃及航空客机因受到炸弹威胁，在乌兹别克斯坦的乌尔根奇迫降。</p>
 <p>
-	<small> ============== 14天前</small>
+	<small> ============== 15天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_egypt_china_flight_uzbekistan" target="bbc-mirror">埃及飞北京一架客机因“炸弹威胁”迫降</a>
 </h2>
 <p>据乌兹别克斯坦航空公司声明说，一架由开罗飞往北京的埃及航空客机因受到炸弹威胁，在乌兹别克斯坦的乌尔根奇迫降。</p>
 <p>
-	<small> ============== 14天前</small>
+	<small> ============== 15天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160608_china_nie_shubin_case_re-trial" target="bbc-mirror">中国最高法院决定重审聂树斌奸杀案</a>
 </h2>
