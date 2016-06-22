@@ -32,7 +32,7 @@
 </h2>
 <p>韩国军方称，朝鲜在周三早上连续发射两枚“舞水端”导弹，其中第一次试射确认失败。分析人士称金正恩急于证明其军事能力，工程师没有足够时间修复舞水端的问题。                Wong Maye-E/Associated Press                去年10月，朝鲜领导人金正恩。今年，金正恩下令军队增加对能够运载核弹头的弹道导弹的试验。                 韩国首尔——韩国军方于本周三表示，朝鲜在其东海岸发射了一枚远程弹道导弹，但测试以失败告终。朝鲜企图证明自己拥有发射弹道导弹的能力，从而扩大其打击范围，这是它连续第五次失败。韩国军方参谋长联席会议办公室(Off...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
 </h2>
@@ -106,6 +106,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/tencent-softcell-softbank-deal/" target="nyt-mirror">腾讯收购芬兰游戏公司引发玩家担���</a>
+</h2>
+<p>对芬兰Supercell的收购是腾讯迄今为止最大的交易，它可能凭此成为一个真正全球化的竞争主体。但也面临一个问题：能否留住让Supercell大获成功的人才？                Supercell                视频游戏《部落冲突》中的角色之一野蛮人                                    Supercell                    很多《部落冲突》和其他Supercell游戏的忠实玩家用真金白银购买虚拟货币和其他资源，来打造自己在游戏中的力量和影响力。                                   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/cc22lijianglin2/" target="nyt-mirror">西藏的秘密战争，究竟发生了什么？（下）</a>
 </h2>
 <p>达赖为什么要离开西藏？是毛故意放走的，还是CIA的策划？为什么毛要发动拉萨战役？1959年和1989年的屠杀有什么相似之处？西藏当代史专家李江琳一一作答。                Associated Press                1959年3月21日，西藏南部，时年23岁的达赖喇嘛骑着白马在逃往印度的第四天。                                    Courtesy of Li Jianglin                    2012年8月，李江琳于青海省海南藏族自治州兴海县中铁沟，这里是1958年”兴海东南部围歼战“的主要作战地点之一...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160622/victoria-and-david-beckham-brexit/" target="nyt-mirror">贝克汉姆夫妇发声力挺，留欧阵营再添强援</a>
 </h2>
 <p>这对夫妇加入英国时尚界人士的行列，公开表明反对Brexit，在社交媒体上收获广泛支持。此前，退欧阵营试图利用维多利亚批评欧盟护照的往事造势，却弄巧成拙。                Will Oliver/European Pressphoto Agency                大卫和维多利亚·贝克汉姆宣布支持英国留在欧盟。图为这对夫妇在2015年英国时尚大奖颁奖礼上。                维多利亚·贝克汉姆和大卫·贝克汉姆(Victoria and David Beckham)加入了英国时尚界业内人士的行列，表达对Brexit的反对。Brexit指的是英国退出欧盟的提议...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160622/judge-allows-lawsuit-claiming-starbucks-underfills-lattes/" target="nyt-mirror">星巴克的拿铁没装满？美国法官说，可以告他们</a>
-</h2>
-<p>一项针对星巴克的集体诉讼认为，他们的拿铁咖啡分量不足，很少装满整杯，比广告中少了约1/4。旧金山地方法院法官支持了这一控告。此前星巴克还曾因加冰太多被起诉。                Tony Cenicola/The New York Times                一杯摩卡拿铁                加利福尼亚州一位联邦法官对星巴克(Starbucks)被控的罪名做出了三项驳回，但做出了五项保留的决定。两名消费者在之后可继续控告这家饮品零售商故意提供不足量的拿铁咖啡。原告谢拉·斯特鲁姆劳夫(Siera Strumlauf)和本杰明·罗布尔斯(Benjamin Robl...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
