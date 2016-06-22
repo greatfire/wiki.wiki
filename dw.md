@@ -17,6 +17,170 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JBXB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚美尼亚决议余震：土耳其向德国说"不"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国国防部国务秘书布劳克希派（Ralf Brauksiepe）率领的德国代表团被土耳其军事基地因斯里克（Incirlik）列为不受欢迎的访客：根据《明镜在线》报道，土耳其取消了德国议员们7月中旬探访该空军基地的计划。因斯里克空军基地位于土耳其南部。据悉，安卡拉基于德国联邦议会通过的一项议案做出了这个决定。本月初，德国议会就一个世纪前的历史公案进行表决，认定土耳其曾对奥斯曼帝国境内的亚美尼亚人进行了种族屠杀。《明镜在线》的消息来源是瓦内克中将（Dieter Warnecke)，他向国防委员会作出了这样的说明。</p>
+<p>
+在联邦议会6月2日亚美尼亚决议后几天，土耳其方面在最后时刻突然取消了德国媒体参观位于因斯里克的德国国防军龙卷风战机的行程。当时土耳其当局并没有说明作出这种安排的原因。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19348909/18652529" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18652529_404,00.jpg" alt="Deutschland Bundestag" title="有将近30个国家已经将针对亚美尼亚人的大屠杀认定为“种族屠杀”，德国联邦议会也通过决议加入这一阵营"></a>
+<p>有将近30个国家已经将针对亚美尼亚人的大屠杀认定为“种族屠杀”，德国联邦议会也通过决议加入这一阵营</p>
+</div>
+<p>布劳克希派一行希望能够了解打击"伊斯兰国"国际联盟的工作情况，除了因斯里克之外，他们还计划将前往伊拉克北部以及科威特和卡塔尔。德国国防部表示："这种行程安排"依然存在。</p>
+<p>
+作为对国际联盟战机打击"伊斯兰国"的支持，联邦国防军向叙利亚和伊拉克派遣出侦察机和空中加油机。在土耳其主权管辖范围内的因斯里克军事基地也部署了外国士兵。那里共有250名德国士兵以及德国战机和一架空中加油机。美军长期驻扎此地。上个世纪50年代末，美军在这里建立了该军事基地。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JBXP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众股东大会  投资者怨气冲天</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）自去年9月大众惊爆出"尾气门"，承认在全球约1100万辆柴油车安装了作弊软件后，股东们如今终于有机会释放出一肚子的怒气和怨言。开幕仪式上就火药味十足：一名怒气冲冲的股东抓起麦克风直接向新大众监事会主席珀奇（Hans Dieter Pötsch）发出批评，对股东大会制定的发言顺序表示不满，他没有被安排在第一个发言，按照计划，这位股东的讲话排在大众监事会主席和CEO之后。</p>
+<p>
+大会上充斥着对大众管理层和管控机制的尖锐批评。在曝光了"尾气门"9个月之后，包括一些大型机构的股东们要求大众做出彻底澄清并采取有效的保障。</p>
+<p>
+最近的大众业务数据显示，重新赢回信任将是一场艰苦的战斗。2016年前五个月销售额比去年同期下降2％，而在美国市场汽车销量大降13％。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18975811">
+<div class="mediaItem" data-media-id="18975811">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160113_002_vw_01f_sd"><input type="hidden" name="file_duration" value="139"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“重燃美国对大众车的热爱”"><input type="hidden" name="media_id" value="18975811"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18971475_302,00.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:19</span>
+</div>
+
+</div>
+
+<div class="teaserContentWrap share" style="display:none;">
+<div class="buttons">
+<span class="button right closeShare"></span>
+</div>
+<div class="shareInfo">
+<h4>分享</h4>
+<h2>“重燃美国对大众车的热爱”</h2>
+<p>
+<span dir="ltr">
+<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HcTT%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'facebook')">Facebook</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D+http%3A%2F%2Fdw.com%2Fp%2F1HcTT%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'twitter')">推特</a>
+</span>
+<span dir="ltr">
+<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'google')">Google+</a>
+</span>
+
+<span dir="ltr" class="share_whatsapp" style="display: none;">
+<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'whatsapp')">Whatsapp</a>
+</span>
+
+<script type="text/javascript">
+$(document).ready(function(){
+if (typeof WURFL === 'object') {
+if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
+$('.share_whatsapp').show();
+}
+}
+});
+</script><span dir="ltr" class="share_tumblr">
+<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Tumblr-sharing&name=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'tumblr')">Tumblr</a>
+</span>
+
+
+
+<span dir="ltr" class="share_qzone">
+<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'qzone')">Qzone</a>
+</span>
+
+
+
+<span dir="ltr" class="share_weibo">
+<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Weibo-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'weibo')">Weibo</a>
+</span>
+
+
+
+<span dir="ltr" class="share_renren">
+<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Renren-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'renren')">Renren</a>
+</span>
+
+
+
+<span dir="ltr" class="share_douban">
+<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'douban')">Douban</a>
+</span>
+
+
+
+<span dir="ltr" class="share_kaixin">
+<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Kaixin-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'kaixin')">Kaixin</a>
+</span>
+
+
+
+<span dir="ltr" class="share_digg">
+<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Digg-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'digg')">Digg</a>
+</span>
+
+
+
+<span dir="ltr" class="share_newsvine">
+<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'newsvine')">Newsvine</a>
+</span>
+
+
+</p>
+<p><strong>固定链接</strong> http://dw.com/p/1HcTT</p>
+</div>
+</div>
+<div class="teaserContentWrap information">
+<h2>“重燃美国对大众车的热爱”</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>大众监事会主席珀奇在会上的态度是道歉、宣传和建立信心。他反驳了大众向金融市场披露造假事件过晚的指责。德国检方在调查时怀疑德国大众汽车公司前总裁文德恩（Martin Winterkorn）和现任品牌总监迪斯（Herbert Diess）向金融市场太晚通报了被曝光的尾气丑闻。同时，珀奇也为存在争议的管理层奖金做出辩护。他也请求股东们的原谅："我想给各位道歉，辜负了你们的信任我们深感遗憾。" 文德恩的后任穆勒（Matthias Müller）也表示："我们不能改变过去，我们能够做的是负责任地处理它。"大众希望成为一个注重诚信和守法的"典范"，他也在会上向股东道歉。</p>
+<p>
+大众创始家族保时捷及皮耶希家族、下萨克森州和卡塔尔酋长国控制着大众约89%表决权股份，因此，尽管众多股东们态度不满，实际上并不会出现任何的意外。</p>
+<p>
+就在大众召开股东大会的前一天，德国联邦金融监管局（Bafin)要求检方，要对大众前董事会披露作弊行为的时间进行调查，表示，不能排除管理层当时为了操纵股价故意给出市场错误讯息，</p>
+<p>
+年度股东大会后大众将马上迎来一个重要的日子，下周二（6月28日），大众须向加利福尼亚一家法院提交对召回的涉"尾气门"60万柴油车的具体补偿方案。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JBO4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯纪念苏德战争爆发75周年</a>
 </h2>
 <p>
@@ -912,92 +1076,6 @@ rechts
 现在只有期待英国选民在投出这一票前，能意识到退欧是毁灭性的一步；希望英国人的正常理智能抵御住退欧派诱人的蛊惑。没有人能预言，英国退出欧盟会带来什么样的后果，希望人们永远不会知道答案。</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JAXW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">19岁英国青年刺杀特朗普未遂</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周六，美国共和党总统候选人特朗普出席在拉斯维加斯举行的竞选集会时，在场的一名19岁名叫Michael S.的英国青年突然试图抢夺一名警察的佩枪。这名青年旋即被制服。他在内华达州法庭上表示，他专程从加州前往拉斯维加斯，目的就是"为了刺杀特朗普"。</p>
-<p>
-内华达州法庭公布的嫌疑人证词显示，Michael S.表示他估计自己只有射击一两次的机会，他相信自己刺杀特朗普的过程中将被安全人员击毙。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19345086/19344316" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19344316_401,00.jpg" alt="USA Republikaner Donald Trump in Las Vegas" title="特朗普"></a>
-<p>特朗普</p>
-</div> <p>
-据报道，Michael S.并不是一个有经验的枪手。他只是在展开刺杀行动前一天专门跑去靶场练了练手。在此之前他还从来没有接触过武器。</p>
-<p>
-警方表示，Michael S.被逮捕时身上带有一张英国驾照。他在美国居留了18个月。有报道称，他属于逾期非法滞留美国。美国警方表示，如果Michael S.现在获释，他将随时再重新尝试刺杀特朗普。他对警方表示，他花了大概一年左右的时间计划刺杀特朗普，之所以现在动手是因为自己觉得一切准备就绪了。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JAUC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安徽治理“官场酒桌文化” 酒业股票下跌</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）近日中国各大新闻网站纷纷发表一条短讯，指安徽颁布"最严禁酒令"，重点整治"酒桌办公"。媒体引述安徽纪委称，该省各县市已经陆续开展"酒桌办公"专项整治工作，规定省内公务接待除外事、招商活动外，一律不准饮酒。</p>
-<p>
-中国新闻网评论称，"酒桌禁令成了安徽官场上的一条高压红线"。</p>
-<p>
-据称，安徽这次整治"酒桌办公"的重点是"不请客吃饭不办事"、"请客吃饭乱办事"现象；规定党员干部及公职人员严禁通过"酒桌办公"要资金、跑项目、争考核名次或谋取不当利益；严禁接受可能影响公正执行公务的宴请。</p>
-<p>
-媒体报道称，安徽曾经发生多起因为喝酒导致公务人员意外死亡的事件，"引发恶劣的社会影响"。</p>
-<p>
-虽然这次媒体报道安徽的做法称为"最严禁酒令"，但类似说法并非首次出现。就在今年年1月，《湖南日报》曾报道称，湖南娄底市纪委实施"最严禁酒令"，要求纪检干部节假日值班不能饮酒，参与非公务活动时也要带头不喝酒。而这份"最严禁酒令"所规定的例外情况同样是"外事和招商活动"。</p>
-<p>
-另外，综合中国媒体报道可见，山东邹平县、江苏赣榆县、河南信阳市和湖南衡阳市等地均曾发布"禁酒令"，主要内容之一是禁止党政机关及事业单位工作人员在工作日午餐饮酒。</p>
-<p>
-<b>巡视组"回头看"引发"禁酒令"</b></p>
-<p>
-而导致此次安徽政府发布"酒桌禁令"的直接原因是，中共中央第五巡视组在6月2日向安徽省反馈了"回头看"的情况。按照官方说法，所谓"回头看"意味着巡视组再次进行巡视，对没有发现的问题进行"再发现"，对尚未深入了解的问题进行"再了解"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19344880/19344870" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19344870_401,00.jpg" alt="China Flaschen Kweichow Moutai - Likör" title=" 高档白酒是中国公款消费的“主力军”"></a>
-<p> 高档白酒是中国公款消费的“主力军”</p>
-</div>
-<p>6月2日，中共中央纪律检查委员会官方网站上刊登标题为"中央第五巡视组向安徽省反馈巡视'回头看'情况"，其中总结的主要问题中，第二条就是"酒桌文化尚未得到有效治理"。</p>
-<p>
-中国官场喝酒风气极盛，多年来相关报道络绎不绝。甚至曾有消息称，一些地方政府为了推动本地酒厂的业绩，向下属机构制定"喝酒指标"。2012年，九三学社提交《关于遏制公款吃喝的建议》，其中提到当年中国全国一年公款吃喝的开销达到3000亿元人民币。</p>
-<p>
-2012年12月下旬，中央军委印发《中央军委加强自身作风建设十项规定》，要求在接待工作中"不安排宴请，不喝酒，不上高档菜肴"，禁止在军队公务接待中喝酒。</p>
-<p>
-同年，中国全国政协委员、扶贫开发协会执行副会长林嘉騋提交《关于禁止使用公款消费茅台酒的提案》，引发舆论关注，甚至还为此引发时任茅台酒产地贵州省委书记栗战书的不满。他当时在两会期间接受媒体提问时曾表示，"有的地方说不能上茅台酒，但不上茅台酒，上一瓶进口的拉菲(一种法国葡萄酒)，会比茅台酒高得多。上一碗鲍鱼多少钱、上一碗鱼翅多少钱？"</p>
-<p>
-栗战书目前的职务是中共政治局委员、中央书记处书记以及中央办公厅主任。 
-</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19344880/19344615" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19344615_401,00.jpg" alt="Screenshot Börse in China" title="安徽“禁酒令”颁布当天，中国酒业股票下跌"></a>
-<p>安徽“禁酒令”颁布当天，中国酒业股票下跌</p>
-</div> 
-<p>
-<b>禁酒令冲击中国酒业</b></p>
-<p>
-按照中国媒体报道，作为反腐运动的一部分，"禁酒令"对中国酿酒行业造成巨大冲击，尤其是公款消费的"主力军"高档白酒业持续低迷。</p>
-<p>
-6月21日，在媒体报道安徽整治"酒桌文化"的当天，中国A股的"酿酒板块"集体下滑，只有"中葡股份"和"通葡股份"两个葡萄酒企业"幸免于难"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
