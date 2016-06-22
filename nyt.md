@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160622/falluja-restaurant-is-reborn-in-baghdad-offering-nostalgia-with-its-kebab/" target="nyt-mirror">一家在反恐战火中重生的烤肉餐厅</a>
+</h2>
+<p>成为ISIS圣战者天堂的费卢杰，曾经因为哈吉侯赛因餐厅而闻名伊拉克。该餐厅多次遭到美军、伊拉克的轰炸而被迫迁至巴格达。如今，新餐厅依旧在见证不同派别间的共处。                Bryan Denton for The New York Times                顾客享用当天的开斋饭之际，哈吉侯赛因餐厅的服务员拿着一大堆裹着烤肉的馕。该餐厅的烤肉在伊拉克堪称传奇，这既是因为其品质，也是因为其出处。                                    Bryan Denton for The New York Times               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
 </h2>
 <p>“准备好屁股！”在一段银行进行绩效培训的视频中，一名培训师挥舞着木棍，反复抽打员工。这一羞辱性的体罚事件在中国引发愤怒，培训师公开道歉，两名银行高管被停职。北京——培训课程以恶劣的公开羞辱为开端。一位绩效培训师走上舞台，要求一家中国银行的八名员工对着一屋子的同事解释自己为什么落在最后。“没有配合，”一名女子说。“勇气不够，”另一位讲道。之后这项课程出现奇怪的转折。培训师挥舞着一根木棍大喊，“准备好屁股！”他上前抽打这些员工的臀部，来回打了四遍。有一名女子忍不住痛往前迈了几步，好几名员工喘着气。至周二，一段有关该事件的视频在中国引发普遍的愤怒。名为姜洋的培训师公开道歉。长治漳泽农商银行两名负责组...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160622/north-south-korea-defectors/" target="nyt-mirror">人权律师指控韩国非法扣押脱北者</a>
 </h2>
 <p>12名女性脱北者今年4月从驻中国餐厅逃往首尔，随后被长期关押在韩国情报机构的秘密设施中。一家韩国人权组织指控当局非法扣押她们，并阻止她们获得法律服务。                Kim Kwang Hyon/Associated Press                今年5月，12名脱北女服务员的同事和家人被集合在一起，在朝鲜平壤接受媒体采访。                韩国首尔——因12名从朝鲜叛逃至韩国的女服务员，朝韩两国在周二走上法庭。在位于首尔的这座法院里，人权律师指控韩国当局非法扣押她们。 今年四月，这12名女子和她们的男性经理从朝鲜政府在中国城市宁波开办的一家餐厅逃离，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160622/victoria-and-david-beckham-brexit/" target="nyt-mirror">贝克汉姆夫妇发声力挺，留欧阵营再添强援</a>
-</h2>
-<p>这对夫妇加入英国时尚界人士的行列，公开表明反对Brexit，在社交媒体上收获广泛支持。此前，退欧阵营试图利用维多利亚批评欧盟护照的往事造势，却弄巧成拙。                Will Oliver/European Pressphoto Agency                大卫和维多利亚·贝克汉姆宣布支持英国留在欧盟。图为这对夫妇在2015年英国时尚大奖颁奖礼上。                维多利亚·贝克汉姆和大卫·贝克汉姆(Victoria and David Beckham)加入了英国时尚界业内人士的行列，表达对Brexit的反对。Brexit指的是英国退出欧盟的提议...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
