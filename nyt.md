@@ -82,6 +82,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/britain-eu-referendum-families/" target="nyt-mirror">退欧留欧，英国普通家庭呈现代际差异</a>
+</h2>
+<p>关于欧盟的争论在英国上上下下让夫妻对立、子女与父母争执。许多年纪较长的英格兰蓝领选民主张退出欧盟，而年轻一些受过良好教育的人青睐留下，经济是他们的主要顾虑。                Tom Jamieson for The New York Times                莱斯莉·德里斯科尔（右）与女儿路易丝在伦敦的一家餐吧辩论。在全家人里头，只有路易丝想要英国留在欧盟。                伦敦——德里斯科尔家的人一般不闹别扭。就算闹的话，争论的也是轮到谁去打扫卫生了。现年55岁的莱斯莉·德里斯科尔(Leslie Driscoll)在伦敦的一家英式烘培店销售热十字包...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160617/taiwan-american-suicide/" target="nyt-mirror">美籍男子在台种大麻获刑4年，当庭割颈自杀</a>
 </h2>
 <p>李玛翰因走私大麻及罂粟种子入境、种植大麻被定罪，宣判后他用剪刀割喉而亡。法院怀疑他将剪刀藏在杂志内带入法庭，金属探测器未予以报警。台湾司法系统安全标准受质疑。香港——一名美国公民因在台湾种植大麻被判四年监禁，宣判后他当庭自杀。根据彰化地方法院公布的一份声明，41岁的李玛翰(Tyrel Martin Marhanka)在周四用一把剪刀割开了自己的喉咙。他立即被送往医院，但不治身亡。李玛翰因走私大麻及罂粟种子入境、在彰化家中种植大麻被定罪。彰化位于台湾中部。该罪行最高刑期为7年，但由于他种植大麻的目的系自用，并未进行售卖，法院轻判其四年监禁。《台北时报》(The Taipei Times)援引目击...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160621/china-us-cyber-spying/" target="nyt-mirror">报告称中国减少对美国网络攻击</a>
 </h2>
 <p>一份研究报告称，中国针对美国的网络攻击在数量上有所下降，但其复杂程度却有所提高。报告认为，这恐怕与习近平将中国军方进一步置于自己的掌控之下有关。                Doug Mills/The New York Times                去年9月，美国总统奥巴马与前来进行国事访问的中国国家主席习近平。两位领导人宣布，双方达成了一项打击网络间谍活动的协议。                华盛顿——奥巴马总统与中国国家主席习近平此前曾达成一致：中美双方将开展更为广泛的打击网络攻击行为的行动，以便对知识产权盗窃起到遏制作用。9个月后，第一项详细探究中国黑客行为的研究表明，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160620/hillary-clinton-vice-president/" target="nyt-mirror">希拉里物色副总统人选：像结一场不能离的婚</a>
-</h2>
-<p>随着克林顿开始考虑副总统人选，一些民主党人进入面试状态。克林顿需要考虑的因素包括能力、在政策上的意见一致性，以及地理因素。不过更难把握的是双方的默契。                Doug Mills/The New York Times                今年1月在爱荷华州，希拉里·克林顿和新泽西州参议员科里·布克在一起。布克是多位有抱负的民主党人中的一个，他们正想方设法成为克林顿的竞选搭档。                                    Ilana Panich-Linsman for The New York Times               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
