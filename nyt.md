@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/donald-trump-self-funding-payments/" target="nyt-mirror">特朗普：第一个在竞选中赚钱的总统候选人？</a>
+</h2>
+<p>特朗普曾说他有可能成为第一个在大选中赚钱的总统候选人。新的竞选财报显示，在今年5月，竞选团队向特朗普的企业及家人支付了至少110万美元，使其招致广泛批评。                Eric Thayer for The New York Times                上周，在得州开展的唐纳德·特朗普竞选活动中的一名支持者。                唐纳德·J·特朗普(Donald J. Trump)经常标榜自己开展总统竞选活动的资金是自筹的，但新的竞选财务报备文件显示，他还在这个过程中把大量资金返还给了自己。提交给联邦选举委员会（Federal Election Com...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/tencent-softcell-softbank-deal/" target="nyt-mirror">腾讯收购芬兰游戏公司引发玩家担忧</a>
 </h2>
 <p>对芬兰Supercell的收购是腾讯迄今为止最大的交易，它可能凭此成为一个真正全球化的竞争主体。但也面临一个问题：能否留住让Supercell大获成功的人才？                Supercell                视频游戏《部落冲突》中的角色之一野蛮人                                    Supercell                    很多《部落冲突》和其他Supercell游戏的忠实玩家用真金白银购买虚拟货币和其他资源，来打造自己在游戏中的力量和影响力。                                   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160621/donald-trump-roy-cohn/" target="nyt-mirror">是谁塑造了今天这样的特朗普？</a>
 </h2>
 <p>科恩曾是美国最令人畏惧的律师。他作风强硬、铁石心肠，曾帮助特朗普打赢了很多官司，甚至为他的婚姻出谋划策。特朗普如今咄咄逼人、出言不逊的风格就是来自于他的影响。                Ron Galella/WireImage                1982年，罗伊·科恩在曼哈顿，他以罗森博格间谍案成名，曾担任过约瑟夫·麦卡锡参议员的助手，为特朗普担任律师长达13年。                                                        科恩·特朗普与Studio 54创始人之一的史蒂夫·拉贝尔，以及特朗普的第一任妻子伊万娜，日期不详。  ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160621/why-you-should-exercise-no-not-to-lose-weight/" target="nyt-mirror">搞不到灵丹妙药？那就试试运动吧！</a>
-</h2>
-<p>一说起运动改善健康，人们总以为要马拉松、动感单车这一类才有效。其实每个工作日30分钟左右的中等强度锻炼便可，哪怕是用吸尘器打扫卫生、遛狗都令你的健康受益。                Dominic Kesterton                                去年我写过一篇文章，称想要减肥，最重要的是节食，而非锻炼。有些读者认为，那意味着锻炼毫无价值，这让我深感不安。那种想法简直是大错特错。在医生给出的关于健康的建议中，几乎没什么能比得上体育活动。2015年，皇家医学院学会(Academy of Medical Royal Colleges)发布了一份报告，称运动是“灵...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
