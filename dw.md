@@ -323,7 +323,7 @@ BBC的相关报道显示，在欧盟会费方面，支持退欧的一方指出�
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JB5Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达赖喇嘛在犹他州传递和平讯息</a>
 </h2>
@@ -433,7 +433,7 @@ BBC的相关报道显示，在欧盟会费方面，支持退欧的一方指出�
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JB0t?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜连续试射两枚“舞水端”中程导弹</a>
 </h2>
@@ -486,7 +486,7 @@ BBC的相关报道显示，在欧盟会费方面，支持退欧的一方指出�
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JApM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：心存芥蒂</a>
 </h2>
