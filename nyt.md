@@ -32,13 +32,13 @@
 </h2>
 <p>1966年，北京47中的食堂门口出现了一副鼓吹“血统论”的对联，该校学生沈云彪是最早的反对者之一。采访中，他回忆了文革期间与同学们下乡搬救兵“同仇敌忾”等经历。                Jean Vincent/Agence France-Presse — Getty Images                1966年，红卫兵在北京游行时，手中挥动着毛泽东的“红宝书”。                受访人简介　沈云彪：1946年出生于上海，父亲1949年以后在《东北日报》工作，在1955年的“反胡风”运动中受到政治审查。母亲系新华社高级记者。1958年，随同母亲工作调动来到北京，文...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/hong-kong-long-hair-jimmy-lai/" target="nyt-mirror">香港廉政公署起诉泛民主派立法会议员梁国雄</a>
 </h2>
 <p>香港廉政公署起诉泛民主派立法会议员“长毛”梁国雄公职人员行为失当罪，指控他隐瞒一笔来自壹传媒集团创办人黎智英的捐款。梁和黎都是“占中”核心人物。                Anthony Wallace/Agence France-Presse — Getty Images                立法会议员梁国雄（中）曾经是“占中”运动的核心人物之一。                香港——香港立法会的一名反对派议员周四被逮捕、并被指控未申报或披露来自黎智英的25万港元（约合3.2万美元）捐款，黎智英是一位直言不讳的媒体大亨，常批评北京政府。这位立法会议员是梁国雄，因留着长头发，外...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
 </h2>
