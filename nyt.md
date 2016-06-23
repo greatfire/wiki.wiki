@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江苏北部遭冰雹龙卷风袭击，数十人伤亡</a>
+</h2>
+<p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上8点，已造成51人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。据新华社消息，截至晚上8点，已造成51人死亡，多人受伤，具体灾情正在进一步核实中。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人“造梦”变难了，在中国不一样</a>
 </h2>
 <p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160622/falluja-restaurant-is-reborn-in-baghdad-offering-nostalgia-with-its-kebab/" target="nyt-mirror">一家在反恐战火中重生的烤肉餐厅</a>
 </h2>
 <p>成为ISIS圣战者天堂的费卢杰，曾经因为哈吉侯赛因餐厅而闻名伊拉克。该餐厅多次遭到美军、伊拉克的轰炸而被迫迁至巴格达。如今，新餐厅依旧在见证不同派别间的共处。                Bryan Denton for The New York Times                顾客享用当天的开斋饭之际，哈吉侯赛因餐厅的服务员拿着一大堆裹着烤肉的馕。该餐厅的烤肉在伊拉克堪称传奇，这既是因为其品质，也是因为其出处。                                    Bryan Denton for The New York Times               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/chinese-bank-spanks-workers-and-the-internet-gives-it-a-flogging/" target="nyt-mirror">银行职工被当众打屁股，羞辱式培训引发众怒</a>
-</h2>
-<p>“准备好屁股！”在一段银行进行绩效培训的视频中，一名培训师挥舞着木棍，反复抽打员工。这一羞辱性的体罚事件在中国引发愤怒，培训师公开道歉，两名银行高管被停职。北京——培训课程以恶劣的公开羞辱为开端。一位绩效培训师走上舞台，要求一家中国银行的八名员工对着一屋子的同事解释自己为什么落在最后。“没有配合，”一名女子说。“勇气不够，”另一位讲道。之后这项课程出现奇怪的转折。培训师挥舞着一根木棍大喊，“准备好屁股！”他上前抽打这些员工的臀部，来回打了四遍。有一名女子忍不住痛往前迈了几步，好几名员工喘着气。至周二，一段有关该事件的视频在中国引发普遍的愤怒。名为姜洋的培训师公开道歉。长治漳泽农商银行两名负责组...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
