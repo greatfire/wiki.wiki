@@ -473,7 +473,7 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBcU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“退”还是“留”？英国人开始“答题”</a>
 </h2>
