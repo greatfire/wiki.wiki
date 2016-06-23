@@ -32,13 +32,13 @@
 </h2>
 <p>1966年，北京47中的食堂门口出现了一副鼓吹“血统论”的对联，该校学生沈云彪是最早的反对者之一。采访中，他回忆了文革期间与同学们下乡搬救兵“同仇敌忾”等经历。                Jean Vincent/Agence France-Presse — Getty Images                1966年，红卫兵在北京游行时，手中挥动着毛泽东的“红宝书”。                受访人简介　沈云彪：1946年出生于上海，父亲1949年以后在《东北日报》工作，在1955年的“反胡风”运动中受到政治审查。母亲系新华社高级记者。1958年，随同母亲工作调动来到北京，文...</p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/hong-kong-long-hair-jimmy-lai/" target="nyt-mirror">香港廉政公署起诉泛民主派立法会议员梁国雄</a>
 </h2>
 <p>香港廉政公署起诉泛民主派立法会议员“长毛”梁国雄公职人员行为失当罪，指控他隐瞒一笔来自壹传媒集团创办人黎智英的捐款。梁和黎都是“占中”核心人物。                Anthony Wallace/Agence France-Presse — Getty Images                立法会议员梁国雄（中）曾经是“占中”运动的核心人物之一。                香港——香港立法会的一名反对派议员周四被逮捕、并被指控未申报或披露来自黎智英的25万港元（约合3.2万美元）捐款，黎智英是一位直言不讳的媒体大亨，常批评北京政府。这位立法会议员是梁国雄，因留着长头发，外...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
 </h2>
@@ -136,15 +136,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/t23panama/" target="nyt-mirror">新巴拿马运河的豪赌（上）：问题重重的大项目</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人���造梦”变难了，在中国不一样</a>
 </h2>
-<p>历时7年，巴拿马运河扩建项目终于完工。巴拿马试图借此维系自己的经济动脉地位，但这条百年运河的未来阴云密布，在安全性、建设质量和经济可行性上问题重重。                                                                    Fred R. Conrad for The New York Times                    拖轮船长工会的负责人伊万·德拉瓜迪亚说，“西班牙的拖轮非常糟糕。”                    巴拿马市——2009年7月8日，终于可以畅饮香槟了。在进行了两年的激烈竞争之后，由一家西班牙公司...</p>
+<p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/house-democrats-stage-sit-in-to-push-for-action-on-gun-control/" target="nyt-mirror">美国众院民主党静坐抗议国会控枪不作为</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/t23panama/" target="nyt-mirror">新巴拿马运河的豪赌（上）：问题重重的大项目</a>
 </h2>
-<p>美国国会两党关于枪支立法的对立演变成众议院的一场骚乱。民主党在会场静坐，要求对提案进行投票。共和党切断电视信号后，民主党用Twitter视频直播。                House Television, via Associated Press                众议院议长保罗·D·瑞安在讲台上，民主党议员挥着写有枪击遇难者名字的纸张。                美国国会两党关于枪支管控立法的对立立场在周三晚间演变成众议院会议大厅里的一场混乱的对抗。民主党议员席地而坐，高呼口号，要求就新法案开始投票。共和党人宣布休会，并切断了会场的电视直播。稍早时候，众院议长保罗·D...</p>
+<p>历时7年，巴拿马运河扩建项目终于完工。巴拿马试图借此维系自己的经济动脉地位，但这条百年运河的未来阴云密布，在安全性、建设质量和经济可行性上问题重重。                                                                    Fred R. Conrad for The New York Times                    拖轮船长工会的负责人伊万·德拉瓜迪亚说，“西班牙的拖轮非常糟糕。”                    巴拿马市——2009年7月8日，终于可以畅饮香槟了。在进行了两年的激烈竞争之后，由一家西班牙公司...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
