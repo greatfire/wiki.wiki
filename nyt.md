@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">历届美国总统怎么看待自己的年龄？</a>
+</h2>
+<p>无论对于美国总统，还是普通人来说，年龄都决定这我们是谁，影响着我们对于生活的决定。八位历任美国总统就分享了他们对于年龄的观察。                                                                                                                                                                                                                                             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江苏北部遭冰雹龙卷风袭击，数十人伤亡</a>
 </h2>
 <p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上8点，已造成51人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。据新华社消息，截至晚上8点，已造成51人死亡，多人受伤，具体灾情正在进一步核实中。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160616/tencent-nears-deal-to-buy-supercell-maker-of-clash-of-clans/" target="nyt-mirror">腾讯拟重金收购芬兰手游公司</a>
 </h2>
 <p>腾讯接近达成收购热门游戏《部落冲突》开发商股权的协议，后者估值将超过90亿美元。若交易达成，将是BAT完成的最大收购，也将巩固腾讯在游戏市场中的主导地位。                Thomas White/Reuters                手游《部落冲突》的欢迎界面。                                                        腾讯公司的股价示意图。                    知情人士周三透露，中国网络巨头腾讯接近达成收购芬兰手游公司Supercell多数股权的协议，后者是热门游戏《部落冲突》(Clash of C...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160622/falluja-restaurant-is-reborn-in-baghdad-offering-nostalgia-with-its-kebab/" target="nyt-mirror">一家在反恐战火中重生的烤肉餐厅</a>
-</h2>
-<p>成为ISIS圣战者天堂的费卢杰，曾经因为哈吉侯赛因餐厅而闻名伊拉克。该餐厅多次遭到美军、伊拉克的轰炸而被迫迁至巴格达。如今，新餐厅依旧在见证不同派别间的共处。                Bryan Denton for The New York Times                顾客享用当天的开斋饭之际，哈吉侯赛因餐厅的服务员拿着一大堆裹着烤肉的馕。该餐厅的烤肉在伊拉克堪称传奇，这既是因为其品质，也是因为其出处。                                    Bryan Denton for The New York Times               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
