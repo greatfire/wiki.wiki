@@ -32,13 +32,13 @@
 </h2>
 <p>奥兰多枪击事件后，有消息称枪手曾到迪士尼踩点；鳄鱼袭击男童致其溺亡事件也给迪士尼蒙上阴影。新近开业的上海迪士尼乐园，似乎没有受到美国的困扰，依旧是一方梦幻之地。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。             ...</p>
 <p>
-	<small> ============== 3分钟前</small>
+	<small> ============== 8分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/brexit-britain-gambling-bookies/" target="nyt-mirror">“全世界最大的政治赌局”已经有了赢家</a>
 </h2>
 <p>对于英国退欧公投来说，博彩市场正在成为一个罕见的接近民众真实想法的信息来源。立场坚定的彩民在这场政治赌局中投入巨大的赌注，无论结果如何，博彩业已经成为赢家。                Andrew Testa for The New York Times                伦敦一家威廉希尔(William Hill)博彩店。                                    Andrew Testa for The New York Times                    威廉希尔的屏幕上显示着公投的赔率。                     ...</p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/trump-speech-clinton/" target="nyt-mirror">特朗普向希拉里“开炮”：世界级骗子</a>
 </h2>

@@ -753,7 +753,7 @@ BBC的相关报道显示，在欧盟会费方面，支持退欧的一方指出�
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点</em></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JAjk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：乌坎，“一国两制”的境内试验</a>
 </h2>
