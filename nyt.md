@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
+</h2>
+<p>苹果将出新功能，iPhone用户打字后“点，点，点”，文字就会变成表情符。大牌明星相继推出个性表情包，在流行和淘汰的交替背后，是科技公司和快消品牌的精心策划。                Emojipedia                                                    Apple                                        上周，在苹果(Apple)的年度新技术展示会——全球开发者大会(Worldwide Developers Conference)上，该公司宣布，一项特殊的输入功能将很快出现在你身边的iPhone上...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼的魔法，在中国依旧有效</a>
 </h2>
 <p>奥兰多枪击事件后，有消息称枪手曾到迪士尼踩点；鳄鱼袭击男童致其溺亡事件也给迪士尼蒙上阴影。新近开业的上海迪士尼乐园，似乎没有受到美国的困扰，依旧是一方梦幻之地。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。             ...</p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/brexit-britain-gambling-bookies/" target="nyt-mirror">“全世界最大的政治赌局”已经有了赢家</a>
 </h2>
@@ -50,13 +56,13 @@
 </h2>
 <p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人“造梦”变难了，在���国不一样</a>
 </h2>
 <p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160623/north-korea-missile-test/" target="nyt-mirror">朝鲜导弹技术取得进步：高度与射程增加</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160620/the-lion-king-disneyland-shanghai/" target="nyt-mirror">在上海迪士尼，“狮子王”开腔说起中国方言</a>
 </h2>
 <p>中文版《狮子王》亮相上海迪士尼。为增强效果，创作人员让动物们说话带上了中国各地的口音，插入中文流行歌曲片段，而且首次加入一个新角色——根据孙悟空塑造的猴子巫师。                Phillip Jarrell                《狮子王》中文版中的一幕。                                    Lam Yik Fei for The New York Times                    百老汇音乐剧《狮子王》在上海迪士尼完全以中文演出形式呈现。                    上海——多年来，丁满(Timon)和彭彭(...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160622/europe-integration-timeline/" target="nyt-mirror">联合的欧洲，充满波折的公投历史</a>
-</h2>
-<p>过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上的投票者总是习惯于临时刹车，后来好几次他们改变了主意。英国退欧公投在即，历史为人们提供警示和借鉴。                Keystone/Getty Images                英国保守党领袖玛格丽特·撒切尔（中），此时为1975年6月英国举行脱欧公投的前几天。                过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上各地的投票者总是习惯于临时刹车——尽管好几次，他们后来改变了主意。1975年，英国曾对欧盟说“Yes”。英国在1973年加入欧盟的前身欧洲经济共同体，当时执政的是保守党...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
