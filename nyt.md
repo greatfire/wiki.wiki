@@ -32,13 +32,13 @@
 </h2>
 <p>苹果将出新功能，iPhone用户打字后“点，点，点”，文字就会变成表情符。大牌明星相继推出个性表情包，在流行和淘汰的交替背后，是科技公司和快消品牌的精心策划。                Emojipedia                                                    Apple                                        上周，在苹果(Apple)的年度新技术展示会——全球开发者大会(Worldwide Developers Conference)上，该公司宣布，一项特殊的输入功能将很快出现在你身边的iPhone上...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
 </h2>
 <p>苹果将出新功能，iPhone用户打字后“点，点，点”，文字就会变成表情符。大牌明星相继推出个性表情包，在流行和淘汰的交替背后，是科技公司和快消品牌的精心策划。                Emojipedia                                                    Apple                                        上周，在苹果(Apple)的年度新技术展示会——全球开发者大会(Worldwide Developers Conference)上，该公司宣布，一项特殊的输入功能将很快出现在你身边的iPhone上...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼的魔法，在中国依旧有效</a>
 </h2>
@@ -74,7 +74,7 @@
 </h2>
 <p>日韩官方称，朝鲜周三试射的第二枚舞水端导弹显示出其技术正在进步。这枚导弹升空高度达620英里，飞行了250英里。前五次试射均是升空即坠海或爆炸。                Shizuo Kambayashi/Associated Press                周二，日本自卫队队员在架设导弹装备。                韩国首尔——韩国分析人士说，朝鲜周三上午将一枚中程弹道导弹发射进入高空，这表明，在两个多月里接连经历了五次失败之后，朝鲜取得了进步。韩国参谋长联席会议办公室在一份声明中说，这枚“舞水端”导弹是从朝鲜首都平壤以东的港口城市元山发射的，导弹在朝鲜与日本之间的水...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160622/north-korean-missile-test-fails-south-korea-says/" target="nyt-mirror">朝鲜连续第五次试射“舞水端”导弹失败</a>
 </h2>
