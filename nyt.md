@@ -50,7 +50,7 @@
 </h2>
 <p>对于英国退欧公投来说，博彩市场正在成为一个罕见的接近民众真实想法的信息来源。立场坚定的彩民在这场政治赌局中投入巨大的赌注，无论结果如何，博彩业已经成为赢家。                Andrew Testa for The New York Times                伦敦一家威廉希尔(William Hill)博彩店。                                    Andrew Testa for The New York Times                    威廉希尔的屏幕上显示着公投的赔率。                     ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/trump-speech-clinton/" target="nyt-mirror">特朗普向希拉里“开炮”：世界级骗子</a>
 </h2>
