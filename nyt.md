@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼的魔法，在中国依旧有效</a>
+</h2>
+<p>奥兰多枪击事件后，有消息称枪手曾到迪士尼踩点；鳄鱼袭击男童致其溺亡事件也给迪士尼蒙上阴影。新近开业的上海迪士尼乐园，似乎没有受到美国的困扰，依旧是一方梦幻之地。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。             ...</p>
+<p>
+	<small> ============== 3分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/brexit-britain-gambling-bookies/" target="nyt-mirror">“全世界最大的政治赌局”已经有了赢家</a>
 </h2>
 <p>对于英国退欧公投来说，博彩市场正在成为一个罕见的接近民众真实想法的信息来源。立场坚定的彩民在这场政治赌局中投入巨大的赌注，无论结果如何，博彩业已经成为赢家。                Andrew Testa for The New York Times                伦敦一家威廉希尔(William Hill)博彩店。                                    Andrew Testa for The New York Times                    威廉希尔的屏幕上显示着公投的赔率。                     ...</p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/trump-speech-clinton/" target="nyt-mirror">特朗普向希拉里“开炮”：世界级骗子</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160622/europe-integration-timeline/" target="nyt-mirror">联合的欧洲，充满波折的公投历史</a>
 </h2>
 <p>过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上的投票者总是习惯于临时刹车，后来好几次他们改变了主意。英国退欧公投在即，历史为人们提供警示和借鉴。                Keystone/Getty Images                英国保守党领袖玛格丽特·撒切尔（中），此时为1975年6月英国举行脱欧公投的前几天。                过去几十年中，当就是否加强欧洲联合举行公投时，这块大陆上各地的投票者总是习惯于临时刹车——尽管好几次，他们后来改变了主意。1975年，英国曾对欧盟说“Yes”。英国在1973年加入欧盟的前身欧洲经济共同体，当时执政的是保守党...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/donald-trump-self-funding-payments/" target="nyt-mirror">特朗普：第一个在竞选中赚钱的总统候选人？</a>
-</h2>
-<p>特朗普曾说他有可能成为第一个在大选中赚钱的总统候选人。新的竞选财报显示，在今年5月，竞选团队向特朗普的企业及家人支付了至少110万美元，使其招致广泛批评。                Eric Thayer for The New York Times                上周，在得州开展的唐纳德·特朗普竞选活动中的一名支持者。                唐纳德·J·特朗普(Donald J. Trump)经常标榜自己开展总统竞选活动的资金是自筹的，但新的竞选财务报备文件显示，他还在这个过程中把大量资金返还给了自己。提交给联邦选举委员会（Federal Election Com...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
