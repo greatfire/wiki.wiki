@@ -97,7 +97,7 @@
 此外，奥尔登堡警察局长居默还严厉指责了两地医院的负责人。他说："种种不正常情况，医院方面都是知晓的，但为什么不通知警察以及检察院？" 居默猜测，医院负责人想通过隐瞒事实的做法来维护医院的声誉。不过，检察官希莱克-博尔曼并没有透露是否会对医院负责人提起公诉。</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBrg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜大干快干200天 经济梦想万里行</a>
 </h2>
@@ -434,7 +434,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBcU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“退”还是“留”？英国人开始“答题”</a>
 </h2>
