@@ -191,7 +191,7 @@ Barbara Wesel(伦敦)/Bernd Riegert (布鲁塞尔)</p>
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBXB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚美尼亚决议余震：土耳其向德国说"不"</a>
 </h2>
