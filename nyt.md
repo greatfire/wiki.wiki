@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/brexit-britain-gambling-bookies/" target="nyt-mirror">“全世界最大的政治赌局”已经有了赢家</a>
+</h2>
+<p>对于英国退欧公投来说，博彩市场正在成为一个罕见的接近民众真实想法的信息来源。立场坚定的彩民在这场政治赌局中投入巨大的赌注，无论结果如何，博彩业已经成为赢家。                Andrew Testa for The New York Times                伦敦一家威廉希尔(William Hill)博彩店。                                    Andrew Testa for The New York Times                    威廉希尔的屏幕上显示着公投的赔率。                     ...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/trump-speech-clinton/" target="nyt-mirror">特朗普向希拉里“开炮”：世界级骗子</a>
 </h2>
 <p>特朗普抨击希拉里腐败、不会创造就业机会、关心自己更甚于美国民众，两人的选战愈演愈烈。此前，因为对法官进行种族攻击和奥兰多枪案后的自我吹嘘，特朗普选情堪忧。                Damon Winter/The New York Times                周三，唐纳德·特朗普在纽约特朗普休南酒店阐述他对美国的愿景，同时对民主党对手希拉里·克林顿发起了攻击。                唐纳德·特朗普(Donald Trump)本周三对希拉里·克林顿(Hillary Clinton)发起了恶毒攻击，称她很不可靠，关心自己更甚于关心美国公众。特朗普这个月的竞选形势堪忧，正...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/donald-trump-self-funding-payments/" target="nyt-mirror">特朗普：第一个在竞选中赚钱的总统候选人？</a>
 </h2>
 <p>特朗普曾说他有可能成为第一个在大选中赚钱的总统候选人。新的竞选财报显示，在今年5月，竞选团队向特朗普的企业及家人支付了至少110万美元，使其招致广泛批评。                Eric Thayer for The New York Times                上周，在得州开展的唐纳德·特朗普竞选活动中的一名支持者。                唐纳德·J·特朗普(Donald J. Trump)经常标榜自己开展总统竞选活动的资金是自筹的，但新的竞选财务报备文件显示，他还在这个过程中把大量资金返还给了自己。提交给联邦选举委员会（Federal Election Com...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/tencent-softcell-softbank-deal/" target="nyt-mirror">腾讯收购芬兰游戏公司引发玩家担忧</a>
-</h2>
-<p>对芬兰Supercell的收购是腾讯迄今为止最大的交易，它可能凭此成为一个真正全球化的竞争主体。但也面临一个问题：能否留住让Supercell大获成功的人才？                Supercell                视频游戏《部落冲突》中的角色之一野蛮人                                    Supercell                    很多《部落冲突》和其他Supercell游戏的忠实玩家用真金白银购买虚拟货币和其他资源，来打造自己在游戏中的力量和影响力。                                   ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
