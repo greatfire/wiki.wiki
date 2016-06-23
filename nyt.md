@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/trump-speech-clinton/" target="nyt-mirror">特朗普向希拉里“开炮”：世界级骗子</a>
+</h2>
+<p>特朗普抨击希拉里腐败、不会创造就业机会、关心自己更甚于美国民众，两人的选战愈演愈烈。此前，因为对法官进行种族攻击和奥兰多枪案后的自我吹嘘，特朗普选情堪忧。                Damon Winter/The New York Times                周三，唐纳德·特朗普在纽约特朗普休南酒店阐述他对美国的愿景，同时对民主党对手希拉里·克林顿发起了攻击。                唐纳德·特朗普(Donald Trump)本周三对希拉里·克林顿(Hillary Clinton)发起了恶毒攻击，称她很不可靠，关心自己更甚于关心美国公众。特朗普这个月的竞选形势堪忧，正...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人“造梦”变难了，在中国不一样</a>
 </h2>
 <p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/tencent-softcell-softbank-deal/" target="nyt-mirror">腾讯收购芬兰游戏公司引发玩家担忧</a>
-</h2>
-<p>对芬兰Supercell的收购是腾讯迄今为止最大的交易，它可能凭此成为一个真正全球化的竞争主体。但也面临一个问题：能否留住让Supercell大获成功的人才？                Supercell                视频游戏《部落冲突》中的角色之一野蛮人                                    Supercell                    很多《部落冲突》和其他Supercell游戏的忠实玩家用真金白银购买虚拟货币和其他资源，来打造自己在游戏中的力量和影响力。                                   ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/tencent-softcell-softbank-deal/" target="nyt-mirror">腾讯收购芬兰游戏公司引发玩家担���</a>
 </h2>
 <p>对芬兰Supercell的收购是腾讯迄今为止最大的交易，它可能凭此成为一个真正全球化的竞争主体。但也面临一个问题：能否留住让Supercell大获成功的人才？                Supercell                视频游戏《部落冲突》中的角色之一野蛮人                                    Supercell                    很多《部落冲突》和其他Supercell游戏的忠实玩家用真金白银购买虚拟货币和其他资源，来打造自己在游戏中的力量和影响力。                                   ...</p>
 <p>
