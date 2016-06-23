@@ -44,7 +44,7 @@
 </h2>
 <p>奥兰多枪击事件后，有消息称枪手曾到迪士尼踩点；鳄鱼袭击男童致其溺亡事件也给迪士尼蒙上阴影。新近开业的上海迪士尼乐园，似乎没有受到美国的困扰，依旧是一方梦幻之地。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。             ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/brexit-britain-gambling-bookies/" target="nyt-mirror">“全世界最大的政治赌局”已经有了赢家</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>特朗普抨击希拉里腐败、不会创造就业机会、关心自己更甚于美国民众，两人的选战愈演愈烈。此前，因为对法官进行种族攻击和奥兰多枪案后的自我吹嘘，特朗普选情堪忧。                Damon Winter/The New York Times                周三，唐纳德·特朗普在纽约特朗普休南酒店阐述他对美国的愿景，同时对民主党对手希拉里·克林顿发起了攻击。                唐纳德·特朗普(Donald Trump)本周三对希拉里·克林顿(Hillary Clinton)发起了恶毒攻击，称她很不可靠，关心自己更甚于关心美国公众。特朗普这个月的竞选形势堪忧，正...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人“造梦”变难了，在中国不一样</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>日韩官方称，朝鲜周三试射的第二枚舞水端导弹显示出其技术正在进步。这枚导弹升空高度达620英里，飞行了250英里。前五次试射均是升空即坠海或爆炸。                Shizuo Kambayashi/Associated Press                周二，日本自卫队队员在架设导弹装备。                韩国首尔——韩国分析人士说，朝鲜周三上午将一枚中程弹道导弹发射进入高空，这表明，在两个多月里接连经历了五次失败之后，朝鲜取得了进步。韩国参谋长联席会议办公室在一份声明中说，这枚“舞水端”导弹是从朝鲜首都平壤以东的港口城市元山发射的，导弹在朝鲜与日本之间的水...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/t23panama/" target="nyt-mirror">新巴拿马运河的豪赌（上）：问题重重的大项目</a>
+</h2>
+<p>历时7年，巴拿马运河扩建项目终于完工。巴拿马试图借此维系自己的经济动脉地位，但这条百年运河的未来阴云密布，在安全性、建设质量和经济可行性上问题重重。                                                                    Fred R. Conrad for The New York Times                    拖轮船长工会的负责人伊万·德拉瓜迪亚说，“西班牙的拖轮非常糟糕。”                    巴拿马市——2009年7月8日，终于可以畅饮香槟了。在进行了两年的激烈竞争之后，由一家西班牙公司...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/house-democrats-stage-sit-in-to-push-for-action-on-gun-control/" target="nyt-mirror">美国众院民主党静坐抗议国会控枪不作为</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当���指责外媒煽动抗议</a>
-</h2>
-<p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当局指责外媒煽动抗���</a>
 </h2>
 <p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
 <p>
