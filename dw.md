@@ -194,7 +194,7 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBjS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“毒跑道”之觞 治标还是治本？</a>
 </h2>
@@ -526,7 +526,7 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 Barbara Wesel(伦敦)/Bernd Riegert (布鲁塞尔)</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBY4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟最新对华政策文件主要写了啥？</a>
 </h2>
