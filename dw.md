@@ -526,7 +526,7 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 Barbara Wesel(伦敦)/Bernd Riegert (布鲁塞尔)</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBY4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟最新对华政策文件主要写了啥？</a>
 </h2>
