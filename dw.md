@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JBcu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜强硬表态 称六方会谈已死</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E8%BF%9E%E7%BB%AD%E8%AF%95%E5%B0%84%E4%B8%A4%E6%9E%9A%E8%88%9E%E6%B0%B4%E7%AB%AF%E4%B8%AD%E7%A8%8B%E5%AF%BC%E5%BC%B9/a-19346907" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜连续试射两枚“舞水端”中程导弹</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>韩国国防部称，朝鲜周三连续两次试射中程导弹。美国和日本均已对此表示谴责。 (22.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%80%E7%A6%81%E5%86%8D%E7%A6%81-%E6%9C%9D%E9%B2%9C%E8%80%81%E5%A4%A7%E5%93%A5%E8%AF%B4%E8%AF%9D%E7%AE%97%E6%95%B0/a-19330318" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一禁再禁 朝鲜"老大哥"说话算数</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国增加禁止向朝鲜出口的物品，包括可能用于制造核武器或导弹以及其他武器的技术和材料。美联社认为，这是中国对朝鲜发展核武器的最新回应。 (15.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%AA%92%E4%BD%93%E8%B5%9E%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%AF%E7%9D%BF%E6%99%BA%E7%9A%84%E6%94%BF%E6%B2%BB%E5%AE%B6/a-19298339" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜媒体赞特朗普是“睿智的政治家” </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国共和党总统候选人特朗普似乎在海外多了一个“惺惺相惜”的支持者。特朗普此前表示若当选愿与金正恩会晤，如今朝鲜媒体在一篇社论中称赞他“有远见”，可使美国人免于活在对朝鲜核武的恐惧下。 (01.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E6%B4%BE%E9%AB%98%E5%B1%82%E5%90%8C%E5%8C%97%E4%BA%AC%E4%BA%92%E5%8A%A8/a-19294836" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党派高层同北京互动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>朝鲜派遣劳动党高层访问北京，以期突破双边关系的困境。而同时，朝鲜据称再次进行了弹道导弹试验。美国则计划利用即将举行的美中战略经济对话，商讨如何尽快迫使平壤回到谈判桌。
+(31.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网) 崔善姬(音译)是朝鲜外交部美国事务局副局长，她正在北京参加东北亚合作对话闭门会议。该对话由美国加州大学全球冲突与合作研究所主持，与会方还包括中国、美国、韩国、日本、俄罗斯，这正是当年朝核会谈的六个参与国。崔善姬也曾作为朝方代表参加六方会谈。</p>
+<p>
+崔善姬说，由于美国依然采取敌视朝鲜的政策，因此朝鲜不会讨论半岛无核化。</p>
+<p>
+目前，迫切想要恢复六方会谈的是朝鲜最重要的盟友中国。不过，美国、韩国以及日本方面则坚持认为，平壤应当先切实有效地推动无核化进程，然后再来讨论会谈问题。</p>
+<p>
+就在此前一天，朝鲜连续试射了两枚"舞水端"中程导弹。由于这违法了联合国的相关决议，正在北京一同参加会议的美、日、韩代表已经对此进行了谴责。联合国安理会也一度为此召开紧急磋商。</p>
+<p>
+朝中社报道称，朝鲜领导人金正恩亲自观摩了周三的导弹试射。他称赞了这次试验，认为朝鲜的先发制人核打击能力获得了显著提升。金正恩还强硬地表示，朝鲜已经有能力打击美军在太平洋地区的基地。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19349264/19031777" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031777_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="朝鲜今年2月7日进行了弹道导弹试射，招致了联合国更严厉的制裁"></a>
+<p>朝鲜今年2月7日进行了弹道导弹试射，招致了联合国更严厉的制裁</p>
+</div> <p>
+而中国方面至今并未就这次试射进行官方表态。近年来，由于朝鲜一再无视国际社会的反对，进行了多次核试验以及弹道导弹试射，中国与朝鲜的关系已经受到了很大的影响。朝鲜现任领导人金正恩上台至今，未曾到访过中国。</p>
+<p>
+今年初，朝鲜进行了第四次核试验以及弹道导弹试射之后，联合国安理会再次加强了对朝鲜的制裁力度。而握有安理会否决权的中国则更倾向于尽快恢复六方会谈。</p>
+<p>
+但是朝鲜方面显然并不领情。正在北京参加会议的崔善姬表示，朝鲜并没有感到缺乏来自邻国中国的支持，"我们根本就没有对中国感到失望……中国正在做他们必须做的，我们则在做我们所必须做的事。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JBcU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“退”还是“留”？英国人开始“答题”</a>
 </h2>
 <p>
@@ -1024,69 +1101,6 @@ Supercell是一家在芬兰注册成立的私人公司及移动游戏开发商�
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JAej?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国的职场精英，什么样？怎么想？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）想象一下，典型的德国经理人是什么样的？如果你猜想：已婚男性，50岁左右。那么恭喜你，答对了！</p>
-<p>
-五年来，美国人力咨询公司Odgers Berndtson每年进行一次关于德语地区（德国、瑞士和奥地利）的经理人调查。去年9月的调查显示：德语地区典型的经理人48岁，已婚或有固定的生活伴侣，有两个孩子，每周工作超过53小时。</p>
-<p>
-<b>"经理人晴雨表"</b></p>
-<p>
-
-<a href="http://www.odgersberndtson.com/media/2271/ob_manager_barometer_2015.pdf" rel="nofollow" target="external" class="icon external">这项名叫"经理人晴雨表"</a>（Manager-Barometer）的调查对德国、瑞士和奥地利的1800名高管进行了采访。他们（她们）来自各行各业，其中工业领域和金融领域所占比例最大。超过三分之一（35.7%)是高管，约三分之一（33.8%）是区域负责人，其余是部门负责人、团队负责人等等。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32753/c-19345533/18204042" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18204042_404,00.jpg" alt="Frauenquote Symbolbild" title="在该项调查中，女性经理人只占一成"></a>
-<p>在该项调查中，女性经理人只占一成</p>
-</div> <p>
-这其中绝大多数（89.7%）是男性。大部分（63.2%）属于"X一代"（出生于1965-1980年间）；34.6%属于西方"婴儿潮"的一代（早于1965年）；而八零后的"Y一代"只占区区2.2%。</p>
-<p>
-大部分人（81.4%）并非来自经理人世家。伴侣多半（70.1%）也工作。两个孩子的情况最普遍（39.3%）；其次是没有孩子（24.7%）和一个孩子（18.2%）。</p>
-<p>
-他们（她们）一周平均工作53.5小时，而心中期望的平均工作时间则是45.9小时。大部分人（超过80%）表示，希望有更多的私人时间来从事业余爱好、做运动。</p>
-<p>
-<b>为事业作牺牲的意愿减少</b></p>
-<p>
-超过四分之三的受访者对其目前的岗位满意或者非常满意。然而可以想象迎来事业转型的人还要多。83.8%的受访者表示，可以想象在未来12个月内，换到其他行业去工作。不过，该数字对比2014年（88.9%）、2013年（88.7%）略有下降。</p>
-<p>
-大幅下滑的则是搬家的意愿，在2013年和2014年，愿意为事业而在德国国内搬家的人还超过62%，在2015年下降至54.6%；愿意为了事业发展，而在较长时间里与伴侣两地分居者的比例，也下滑了超过5个百分点。</p>
-<p>
-总体而言，大家没有前两年那么愿意为事业牺牲了。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32753/c-19345533/16397596" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16397596_404,00.jpg" alt="Symbolbild Geschäftsleute "></a>
-
-</div> <p>
-不过有所意思的是：年龄大，反而更愿意为了工作而作出改变。在三组人群中，"婴儿潮"这代人接受搬家和两地分居的意愿最强。此外，女性在这两方面的意愿也比男性要强。</p>
-<p>
-<b>头衔没那么重要！</b></p>
-<p>
-对于这些经理人而言，未来职场的发展动力中特别重要的是个人天赋、工作内容和对领导工作的兴趣；其次是影响力；钱只是一般重要；过半的人（50.1%）认为头衔不怎么重要。</p>
-<p>
-近一半（49.4%)的人表示，想要继续升迁；超过四成的人对目前状况满意；还有近一成（9.6%）的人愿意接受降级，少承担领导工作。</p>
-<p>
-对于这些愿意退一步的人而言，最重要的原因是头衔没有以前那么重要了，其次是自己目前的家庭与私人时间太少。</p>
-<p>
-在对目前工作满意的原因中，最主要（77.4%）是工作乐趣，遥遥领先于排在第二位的工作生活平衡。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
