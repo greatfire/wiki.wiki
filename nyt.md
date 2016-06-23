@@ -142,9 +142,9 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/t23panama/" target="nyt-mirror">新巴拿马运河的豪赌（上）：问题重重的大项目</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人“造梦”变难了，在中国���一样</a>
 </h2>
-<p>历时7年，巴拿马运河扩建项目终于完工。巴拿马试图借此维系自己的经济动脉地位，但这条百年运河的未来阴云密布，在安全性、建设质量和经济可行性上问题重重。                                                                    Fred R. Conrad for The New York Times                    拖轮船长工会的负责人伊万·德拉瓜迪亚说，“西班牙的拖轮非常糟糕。”                    巴拿马市——2009年7月8日，终于可以畅饮香槟了。在进行了两年的激烈竞争之后，由一家西班牙公司...</p>
+<p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
