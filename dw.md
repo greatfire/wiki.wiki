@@ -17,6 +17,138 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JBjV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：推销“丝路”之旅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在对待小国的时候，中国国家主席习近平尤其注意"给对方面子"，让对方感觉受到尊重。因此，当周二抵达塔什干机场，开始中亚东欧三国之行的最后一站时，习近平所发表的讲话特别意义深厚。这次的对象是乌兹别克斯坦。该国并非属于中国最重要的外交伙伴，但是习近平的讲话里让人完全听不出这样的意思。恰恰相反，他对东道主吹捧有加：中国和乌兹别克斯坦之间的关系历史悠久；两千多年前，两国就共同开辟了当时的丝绸之路。</p>
+<p>
+按照习近平的说法，两国应该再现历史，修建一条"新丝绸之路"横穿中亚、直抵东欧。为了实现这一想法，这位中国国家主席上周前往塞尔维亚、波兰并最终抵达乌兹别克斯坦，进行"推销之旅"。他在乌兹别克斯坦停留四天，表面上看，是为了参加上海合作组织第16次峰会。不过，习近平前往中亚的主要目的是为了推动他的"新丝绸之路"计划。</p>
+<p>
+塔什干政府对于这次高级别来访非常自豪，但同时也保持警惕，不让北京"喧宾夺主"。乌兹别克斯坦是第一批公开支持习近平"新丝路"项目的国家之一。上合组织也将是讨论这一议题的良好平台，今年来到这个当年丝路之畔的城市参与峰会的大部分国家都是该组织的对话伙伴或观察员。</p>
+<p>
+<b>目标：建立互信</b></p>
+<p>
+按照既定日程安排，峰会期间将举行中俄蒙三方会谈。在其他会晤期间，习近平也把目标设定为建立互信。庞大的中国与许多小国打交道的时候，保持互信并不是一件容易的事情。但是，如何才能不抢了主人的风头呢？这是北京必须面对的一个关键问题。习近平为此行的各个东道主国家都准备了具有吸引力的投资计划。比如，他在塞尔维亚参观的斯梅代雷沃钢厂，是由中国河北钢铁集团出价5100万美元收购的。只要谈到"新丝绸之路"计划，相关国家都能指望来自北京的基础设施投资。塞尔维亚为此与中方签署了20多份合同。</p>
+<p>
+习近平周初访问的波兰已经是中国在东欧地区的最重要出口对象。2015年，连接中国成都与波兰罗兹（Lodz）的世界最长铁路线已经实现170亿美元的贸易额。两国在通讯、贸易、金融和农业领域也实现了良好合作。习近平就此表示，中国和波兰应该将双方的政治互信持续转化为实际合作成果。而波兰总统杜达则立即表示，波兰是中国前往欧洲的门户。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19349673/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="德国之声专栏作家"></a>
+<p>德国之声专栏作家</p>
+</div> <p>
+<b>为"新丝绸之路"投入巨资</b></p>
+<p>
+乌兹别克斯坦向中国靠拢也得到了回报。过去三年里，中国是这个拥有3100万人口国家的最大投资方。超过600家中国企业在乌兹别克斯坦开展业务，投资总额达到65亿美元。这次两国会晤的议题中还包括修建中亚与中国之间的天然气管道。四周前，就在习近平即将开始访问之时，一条只有20公里长、却已经是中亚最长的铁路隧道在乌兹别克斯坦建成。这条隧道由中国企业承建，计划建造时间三年，而实际完工比原先预计还早了三个月。</p>
+<p>
+在建造速度方面，几乎没有人能比中国人更快。这会打造信任感，并长期而言为中国企业获得更多订单。这条甘姆齐克隧道（Qamchiq Tunnel）是新铁路网络的一部分，也将用于"新丝绸之路"的货物运输。习近平实现计划的步骤虽然比他自己设想的要缓慢，却依然在稳步向前。他恭维塞尔维亚是"丝绸之路的里程碑"。在波兰，他为一座枢纽火车站启用揭幕。而乌兹别克斯坦则被他称为"丝绸之路的老伙伴"。各国都得到奉承，言辞决不重复。他试图以此凸显与各国关系上的独特之处。这让相关国家的政治人物非常受用。但是，最后检验习近平及相关国家领导人的，将是"新丝绸之路"项目能从多大程度上改善这些国家民众的生活质量。即便一座火车站全新耸立，要是只有列车从此呼啸而过，那也是远远不够的。</p>
+<p>
+<i>德国之声专栏作者泽林（Frank Sieren）已在北京生活了20多年。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JBio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼总统访纳土纳群岛 登战舰</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%8A%97%E8%AE%AE%E5%8D%B0%E5%B0%BC%E6%B5%B7%E5%86%9B%E6%9E%AA%E5%87%BB%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9/a-19342252" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京抗议印尼海军枪击中国渔船 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国渔船上周在南海与印尼海军发生冲突后，中国外交部就中国渔船遭到“袭击”提出强烈抗议，而印尼方面则称当时印尼军警只是“射击示警”。 (20.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE-%E5%90%84%E5%9B%BD%E5%A6%82%E4%BD%95%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19326945" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议 各国如何选边站队</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾诉诸海牙国际仲裁庭的南海仲裁案，让一些与南海争议本无关联的国家陷入外交上的两难境地，许多国家采取尽量不开口表态的策略。 (13.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E6%8B%92%E6%94%BE%E4%B8%AD%E5%9B%BD%E6%B8%94%E6%B0%91-%E7%AB%8B%E5%9C%BA%E5%BC%BA%E7%A1%AC%E6%88%96%E6%88%90%E8%BD%AC%E6%8A%98%E7%82%B9/a-19137928" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼拒放中国渔民 立场强硬或成转折点？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>印尼安全统筹部长称，8名被扣押的中国船员将受到司法追究。他说，印尼将与中国保持良好关系，但“不能以牺牲主权为代价”。 (24.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E5%8F%AC%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF-%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%AD%A6%E8%88%B9%E4%BE%B5%E7%8A%AF%E9%A2%86%E6%B5%B7/a-19130918" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼召中国大使 抗议中国海警船侵犯领海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>印尼上周六在该国拥有的纳土纳群岛海域试图扣留一艘越境的中国渔船时，遭到中国海警船的阻止。印尼周一召见中国驻雅加达大使，要求中方就此事做出说明。 (21.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E4%BC%81%E5%90%91%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E5%90%AF%E7%A8%8B%E6%A2%A6%E4%B9%8B%E6%97%85/a-19344727" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央企向南海争议岛礁启程“梦之旅” </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国央企中远集团计划开启从中国三亚通往南海争议岛屿的邮轮航线，践行国家“一带一路”的战略。与此同时，南海上冲突不断。在向中方渔船开火后，印尼政府声称将继续严打非法捕鱼。 (21.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）印尼总统佐科·维多多率领高级别代表团，前往该国在南中国海的岛屿纳土纳群岛访问。代表团成员包括外长和军队负责人。他们抵达一个海军基地后，被护送至一艘战舰上。战斗机在上空盘旋，海军舰只在海岸附近执行了演习。</p>
+<p>
+按照日程，佐科·维多多在战舰上举行内阁会议。上周，这艘战舰扣押了一艘印尼方面称在该国海域非法作业的中国渔船。</p>
+<p>
+安全部长潘加伊坦（Luhut Panjaitan）表示，此次访问旨在发出明确信号：印尼"保护主权的努力十分严肃"。"有史以来，我们从未如此坚定过。"</p>
+<p>
+内阁秘书长阿农（Pramono Anung）表示，纳土纳是印尼领土，没什么好说的。</p>
+<p>
+与一些东南亚邻国不同，长期以来，印尼一直坚持认为与中国没有海事争议，也没有对岩礁、岛屿的主权要求重叠。</p>
+<p>
+北京也表示过，承认印尼队纳土纳群岛的主权。</p>
+<p>
+上周的冲突后，中国外交部发言人华春莹表示，中国渔船是在"正常作业"，"遭多艘印尼海军舰船袭扰和枪击，造成中国渔船受损，1名船员中弹受伤，另外1艘渔船和船上7名人员被印尼方抓扣"。</p>
+<p>
+华春莹说，事发海域为中国渔民的传统渔场和中印尼双方海洋权益主张重叠海域。</p>
+<p>
+这一表态引发外界担心，北京是否采取更为强硬的立场。</p>
+<p>
+印尼外长周三（6月23日）仍表示，该国与中国没有主权要求重叠的海域。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19349630/18344851" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18344851_404,00.jpg" alt="China Indonesien Widodo bei Xi Jinping" title="去年3月佐科·维多多访华"></a>
+<p>去年3月佐科·维多多访华</p>
+</div>
+<p>但印尼海军方面担心，中国渔船在纳土纳群岛海域"非法捕捞"是变相的"宣示主权"。</p>
+<p>
+上周的事件是今年以来两国船只第三次发生类似冲突。雅加达方面称，事件中印尼海军舰只进行了警告性射击。</p>
+<p>
+佐科·维多多周四对纳土纳群岛的访问是任总统以来首次。总统办公室称，在战舰上举行的内阁会议，其官方主题是纳土纳群岛的"经济潜力"和未来发展。</p>
+<p>
+自雅加达2014年开始打击非法捕捞以来，印尼与中国船只在纳土纳群岛附近的冲突加剧。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JBhi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“长毛”涉嫌公职人员行为失当遭港廉署起诉</a>
 </h2>
 <p>
@@ -176,7 +308,7 @@
 Barbara Wesel(伦敦)/Bernd Riegert (布鲁塞尔)</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBY4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟最新对华政策文件主要写了啥？</a>
 </h2>
@@ -998,105 +1130,6 @@ BBC的相关报道显示，在欧盟会费方面，支持退欧的一方指出�
 <i>长平是中国资深媒体人、时事评论作家，现居德国。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JAeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">腾讯计划重金收购芬兰手游公司股权</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，腾讯公司在港交所发布的公告称，周二，"由软银联属公司、Supercell、员工股东等几方订立的有条件股份收购协议，总对价分三期支付，目前预计约为86亿美元"。</p>
-<p>
-Supercell是一家在芬兰注册成立的私人公司及移动游戏开发商，成立于2010年。"部落冲突"（Clash of Clans）等游戏由这家公司推出。</p>
-<p>
-据悉，收购协议条款中还规定，"Supercell的现有管理层将维持独立营运并将继续以芬兰为总部。双方就在中国分销Supercell开发的游戏订立若干市场营销及合作安排"。</p>
-<p>
-据报道，在2013年，日本软银集团以15.3亿美元收购了Supercell 51%股份。去年又将持股比例提升到了73%。</p>
-<p>
-业内媒体在报道此收购案时分析认为，收购Supercell有助于巩固腾讯公司作为全球领先PC和移动游戏厂商的地位。5年前，腾讯以大约2.3亿美元收购了开发了热门网络游戏"英雄联盟"的美国开发商Riot Games的控股股份。研究数据显示，"英雄联盟"去年收入达到16.3亿美元。是全球收入最高的PC游戏。与此同时，去年全球收入最高的移动游戏则是Supercell推出的"部落冲突"，收入达到13.5亿美元。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JAgy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟延长对俄制裁六个月</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）外交圈内人士称，欧盟28国驻布鲁塞尔代表一致同意，延长针对俄罗斯的严厉经济制裁措施。</p>
-<p>
-延期六个月的制裁措施对象包括从俄罗斯的石油业、金融业和军工行业。 俄罗斯产品出口欧盟国家将受到阻碍，而俄罗斯银行业也无法进入欧洲市场。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E5%9C%A8%E5%9C%A3%E5%BD%BC%E5%BE%B7%E5%A0%A1%E9%87%8D%E6%96%B0%E6%8E%A5%E8%BF%91/a-19337017" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟与俄罗斯在圣彼德堡重新接近</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟委员会主席容克在圣彼得堡经济论坛上表示，欧盟结束对俄罗斯的制裁是可能的，但前提是乌克兰和平计划得到落实。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%A3%E5%BD%BC%E5%BE%97%E5%A0%A1%E7%BB%8F%E6%B5%8E%E8%AE%BA%E5%9D%9B-%E6%AC%A7%E7%9B%9F%E6%94%BF%E8%A6%81%E9%87%8D%E5%8F%88%E7%8E%B0%E8%BA%AB/a-19336071" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">圣彼得堡经济论坛 欧盟政要重又现身</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>圣彼得堡国际经济论坛素有“俄罗斯达沃斯”之称。最近两年来，由于俄罗斯与西方国家关系紧张，欧洲政要一般并不出席该论坛。不过，如今的形势似乎起了变化。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%B9%E5%85%8B%E4%B8%8D%E8%A6%81%E6%9C%9F%E5%BE%85%E6%88%91%E8%AE%BF%E4%BF%84%E6%97%B6%E5%8F%96%E6%B6%88%E5%AF%B9%E5%85%B6%E7%9A%84%E5%88%B6%E8%A3%81/a-19297086" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">容克：不要期待我访俄时取消对其的制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟委员会主席容克表示，不要指望他访问俄罗斯期间取消对该国的经济制裁。但德国政府却在考虑逐步放松制裁的方案。 (01.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E8%AE%BF%E9%97%AE%E5%B8%8C%E8%85%8A-%E5%AF%BB%E6%B1%82%E5%AF%86%E5%88%87%E5%90%88%E4%BD%9C/a-19290164" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京访问希腊 寻求密切合作</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄罗斯总统普京访问希腊。这是他自去年二月以来首次出访欧盟国家。周五，普京总统在雅典与希腊总理齐普拉斯举行了会晤。
-(28.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%80%83%E8%99%91%E6%94%BE%E6%9D%BE%E5%AF%B9%E4%BF%84%E7%BD%97%E6%96%AF%E5%88%B6%E8%A3%81/a-19287030" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国政府考虑放松对俄罗斯制裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国政府考虑谨慎地放松对俄罗斯的制裁。德外长施泰因迈尔对《明镜》周刊表示，制裁本身并非目的。他说，如果明斯克协定的落实取得进步，也可以讨论放松制裁。 (27.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>这一系列制裁措施原本将于7月底到期，现在经过延长之后将持续到2017年1月。欧盟理事会预计在周五正式通过这一决定。</p>
-<p>
-欧盟本轮对俄经济制裁的起因之一是2014年7月发生的马航MH17坠机事件。西方国家指责乌克兰东部的亲俄反叛武装击落该架客机。2014年7月17日，马航MH17班机在从阿姆斯特丹飞往吉隆坡途中被击落，机上298人无一生还。此前的2014年3月，俄罗斯吞并乌克兰克里米亚地区，引发布鲁塞尔和华盛顿的制裁行动。</p>
-<p>
-欧盟上周还通过了针对俄罗斯所吞并的克里米亚半岛的制裁措施。在2017年6月之前，欧盟成员国都将禁止从克里米亚地区进口货物，不准在该地区进行投资或进行旅游业合作，同时也不能像那里出口特定货物或服务。</p>
-<p>
-此外，2014年还制定了一套单独的制裁措施，禁止一些支持乌克兰分裂势力的俄罗斯和乌克兰人士入境欧盟，并冻结他们在欧盟境内的资产。这一制裁将在今年9月到期。</p>
-<p>
-2015年3月，欧盟理事会表示，对俄经济措施的持续时间将取决于明斯克协议何时得到完全执行。</p>
-<p>
-欧盟成员国之间对于对俄制裁从一开始就不无争议，德国、意大利和匈牙利担心这些制裁会导致欧盟与俄罗斯之间的对峙局面。这些国家依然视俄罗斯为重要的政治与经济伙伴。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
