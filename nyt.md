@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/mark-zuckerberg-covers-his-laptop-camera-you-should-consider-it-too/" target="nyt-mirror">扎克伯格为何用胶带遮住电脑摄像头和麦克风？</a>
+</h2>
+<p>为庆祝Instagram增加用户，扎克伯格在Facebook上发了一张照片。一个细心的网友注意到，在照片的背景中他的电脑摄像头和麦克风插口似乎用胶带遮住了。                Hazem Bader/Agence France-Presse — Getty Images                2013年，一名巴勒斯坦黑客指着马克·扎克伯格的Facebook页面。他自称进入过该页面。                由于数十亿人允许他创办的Facebook自由访问他们的个人信息，马克·扎克伯格(Mark Zuckerberg)成了全世界最有影响力的人之一。而反过来，用户只能看到...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/t23panama/" target="nyt-mirror">新巴拿马运河的豪赌（上）：问题重重的大项目</a>
 </h2>
 <p>历时7年，巴拿马运河扩建项目终于完工。巴拿马试图借此维系自己的经济动脉地位，但这条百年运河的未来阴云密布，在安全性、建设质量和经济可行性上问题重重。                                                                    Fred R. Conrad for The New York Times                    拖轮船长工会的负责人伊万·德拉瓜迪亚说，“西班牙的拖轮非常糟糕。”                    巴拿马市——2009年7月8日，终于可以畅饮香槟了。在进行了两年的激烈竞争之后，由一家西班牙公司...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当局指责外媒煽���抗议</a>
-</h2>
-<p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当���指责外媒煽动抗议</a>
 </h2>
 <p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
 <p>
