@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160623/my-first-gay-bar-rosie-odonnell-rachel-maddow-alexander-wang-andy-cohen-share/" target="nyt-mirror">王大仁等名人讲述自己的第一次同志酒吧经历</a>
+</h2>
+<p>奥兰多枪击事件后，设计师王大仁、演员简·林奇等人向时报回忆了他们第一次去同志酒吧的情形，以及同志酒吧对他们的意义——那往往是他们“出柜”过程的第一步。                Christian Hansen for The New York Times                格林尼治村的Duplex酒吧。                                    Robyn Beck/Agence France-Presse — Getty Images                    简·林奇                                 ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/mark-zuckerberg-covers-his-laptop-camera-you-should-consider-it-too/" target="nyt-mirror">扎克伯格为何用胶带遮住电脑摄像头和麦克风？</a>
 </h2>
 <p>为庆祝Instagram增加用户，扎克伯格在Facebook上发了一张照片。一个细心的网友注意到，在照片的背景中他的电脑摄像头和麦克风插口似乎用胶带遮住了。                Hazem Bader/Agence France-Presse — Getty Images                2013年，一名巴勒斯坦黑客指着马克·扎克伯格的Facebook页面。他自称进入过该页面。                由于数十亿人允许他创办的Facebook自由访问他们的个人信息，马克·扎克伯格(Mark Zuckerberg)成了全世界最有影响力的人之一。而反过来，用户只能看到...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当局指���外媒煽动抗议</a>
-</h2>
-<p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160622/china-wukan-confession-lin-zuluan/" target="nyt-mirror">乌坎村官林祖銮承认受贿，当局指责外媒煽���抗议</a>
 </h2>
 <p>林妻怀疑丈夫被迫做出供述。林祖銮因涉嫌贿赂和滥用职权被拘，引发上千村民游行，大批防暴警察进驻乌坎。政府指责外媒在乌坎进行“煽动、策划和导演”。                James Pomfret/Reuters                本周一，乌坎村民拿着中国国旗抗议当地领袖林祖銮遭到拘留。                香港——中国广东省的一名村干部在周二公布的一个录像中承认受贿，这名村官的被拘留曾引起村民上周末的抗议活动。但是，这名村官的妻子表示，她认为供认是被迫的，而且目前还不清楚，供认录像的播出是否会对乌坎渔村的示威起到驱散的效果。广东省的乌坎曾在五年前成为国际社会关注的焦...</p>
 <p>
