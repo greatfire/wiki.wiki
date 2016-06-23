@@ -28,6 +28,18 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-cultural-revolution-oral-history-shenyunbiao/" target="nyt-mirror">文革口述史：47中红卫兵忆“阳光灿烂的日子”</a>
+</h2>
+<p>1966年，北京47中的食堂门口出现了一副鼓吹“血统论”的对联，该校学生沈云彪是最早的反对者之一。采访中，他回忆了文革期间与同学们下乡搬救兵“同仇敌忾”等经历。                Jean Vincent/Agence France-Presse — Getty Images                1966年，红卫兵在北京游行时，手中挥动着毛泽东的“红宝书”。                受访人简介　沈云彪：1946年出生于上海，父亲1949年以后在《东北日报》工作，在1955年的“反胡风”运动中受到政治审查。母亲系新华社高级记者。1958年，随同母亲工作调动来到北京，文...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/hong-kong-long-hair-jimmy-lai/" target="nyt-mirror">香港廉政公署起诉泛民主派立法会议员梁国雄</a>
+</h2>
+<p>香港廉政公署起诉泛民主派立法会议员“长毛”梁国雄公职人员行为失当罪，指控他隐瞒一笔来自壹传媒集团创办人黎智英的捐款。梁和黎都是“占中”核心人物。                Anthony Wallace/Agence France-Presse — Getty Images                立法会议员梁国雄（中）曾经是“占中”运动的核心人物之一。                香港——香港立法会的一名反对派议员周四被逮捕、并被指控未申报或披露来自黎智英的25万港元（约合3.2万美元）捐款，黎智英是一位直言不讳的媒体大亨，常批评北京政府。这位立法会议员是梁国雄，因留着长头发，外...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
 </h2>
 <p>苹果将出新功能，iPhone用户打字后“点，点，点”，文字就会变成表情符。大牌明星相继推出个性表情包，在流行和淘汰的交替背后，是科技公司和快消品牌的精心策划。                Emojipedia                                                    Apple                                        上周，在苹果(Apple)的年度新技术展示会——全球开发者大会(Worldwide Developers Conference)上，该公司宣布，一项特殊的输入功能将很快出现在你身边的iPhone上...</p>
@@ -135,18 +147,6 @@
 <p>美国国会两党关于枪支立法的对立演变成众议院的一场骚乱。民主党在会场静坐，要求对提案进行投票。共和党切断电视信号后，民主党用Twitter视频直播。                House Television, via Associated Press                众议院议长保罗·D·瑞安在讲台上，民主党议员挥着写有枪击遇难者名字的纸张。                美国国会两党关于枪支管控立法的对立立场在周三晚间演变成众议院会议大厅里的一场混乱的对抗。民主党议员席地而坐，高呼口号，要求就新法案开始投票。共和党人宣布休会，并切断了会场的电视直播。稍早时候，众院议长保罗·D...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160623/t23well-smoking/" target="nyt-mirror">研究称吸烟可能降低男性精子质量</a>
-</h2>
-<p>巴西研究人员发现，吸烟者精子中的DNA出现了断裂，这可能降低卵子成功受精的几率，还可能为婴儿带来健康问题。不光是备孕中的女性该戒烟，男性更应该如此。                Dann Tardif/LWA, via Corbis                                人人都知道，吸烟的女性如果计划怀孕，就应该戒烟。一项新研究表明，计划要孩子的男性也应该戒烟。巴西的一些研究人员分析了20位吸烟者和20位不吸烟者的精子，发现吸烟者的精子受到了损伤，而这可能降低卵子成功受精的几率，还可能为婴儿带来健康问题。吸烟者精子中的DNA出现了断裂，究其原因或许是香烟烟雾中的镉和尼...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160622/north-korean-missile-test-fails-south-korea-says/" target="nyt-mirror">朝鲜连续第五次试射“舞水端”导弹失败</a>
-</h2>
-<p>韩国军方称，朝鲜在周三早上连续发射两枚“舞水端”导弹，其中第一次试射确认失败。分析人士称金正恩急于证明其军事能力，工程师没有足够时间修复舞水端的问题。                Wong Maye-E/Associated Press                去年10月，朝鲜领导人金正恩。今年，金正恩下令军队增加对能够运载核弹头的弹道导弹的试验。                 韩国首尔——韩国军方于本周三表示，朝鲜在其东海岸发射了一枚远程弹道导弹，但测试以失败告终。朝鲜企图证明自己拥有发射弹道导弹的能力，从而扩大其打击范围，这是它连续第五次失败。韩国军方参谋长联席会议办公室(Off...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
