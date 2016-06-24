@@ -101,7 +101,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCC1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哥伦比亚政府与反叛武装达成历史性停火协议</a>
 </h2>
@@ -693,7 +693,7 @@ Barbara Wesel(伦敦)/Bernd Riegert (布鲁塞尔)</p>
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBXB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚美尼亚决议余震：土耳其向德国说"不"</a>
 </h2>
