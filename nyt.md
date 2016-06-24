@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取代人类成微信敏感话题</a>
+</h2>
+<p>中国不可公开讨论之事又多了几样：带衬垫的文胸致癌、地球即将进入六日黑暗期、机器人取代人类劳动力。共产党官方意见的忠诚卫士似乎把注意力转到了更为世俗的事情上。                    Illustration by Cari Vander Yacht                                         在今天的中国，不可公开讨论之事的清单上又多了几样：带衬垫的文胸致癌。地球即将进入六日黑暗期。机器人很快就要在所有产业大行其道，取代所有人类劳动力。多伦多大学(University of Toronto)“公民实验室”(Citizen Lab)的研究显示，包...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/the-risks-of-referendums-and-why-they-are-worth-taking/" target="nyt-mirror">退欧公投会损害英国的民主吗？</a>
 </h2>
 <p>公投是民主最危险的工具之一。就单一问题举行投票，一小部分人可能影响一个国家几代人的际遇，可能把复杂的问题变成一个简单的选择。但它真的对英国的民主不利吗？                Leon Neal/Agence France-Presse — Getty Images                在切尔西皇家医院养老的退伍军人前往投票点，参加就英国是否应该留在欧盟举行的公投。                                    Leon Neal/Agence France-Presse — Getty Images                    在切尔西皇家...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/trump-speech-clinton/" target="nyt-mirror">特朗普向希拉里“开炮”：世界级骗子</a>
 </h2>
 <p>特朗普抨击希拉里腐败、不会创造就业机会、关心自己更甚于美国民众，两人的选战愈演愈烈。此前，因为对法官进行种族攻击和奥兰多枪案后的自我吹嘘，特朗普选情堪忧。                Damon Winter/The New York Times                周三，唐纳德·特朗普在纽约特朗普休南酒店阐述他对美国的愿景，同时对民主党对手希拉里·克林顿发起了攻击。                唐纳德·特朗普(Donald Trump)本周三对希拉里·克林顿(Hillary Clinton)发起了恶毒攻击，称她很不可靠，关心自己更甚于关心美国公众。特朗普这个月的竞选形势堪忧，正...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160623/in-college-turmoil-signs-of-a-changed-relationship-with-students/" target="nyt-mirror">美国高等教育领域最为惊人的转变——讨好学生</a>
-</h2>
-<p>如今美国大学与学生之间的关系发生了惊人转变。学校将学生视为消费者，用精良硬件设施去百般取悦学生，而这些设施或许与学习关联甚少。而给老师打分也成为了通行做法。                Chris Gash                                                    David Bowser for The New York Times                    位于拉伯克的得州理工大学内的嬉水池。                                        Dan Gill for The New York Times...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
