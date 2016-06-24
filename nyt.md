@@ -44,7 +44,7 @@
 </h2>
 <p>周四，一场异常猛烈的龙卷风肆虐中国盐城。当局称导致至少98人死亡，800人受伤，车辆、银杏树和手机信号塔被风卷走，数以千计的房屋和商店被毁损。 北京——本周四，一场异常猛烈的龙卷风肆虐中国东部的一座城市，当局称导致至少98人死亡，800人受伤，车辆、银杏树和手机信号塔被风卷走，一些住宅变为废墟。 发生灾害的盐城市座落在黄海边，有710万人口，一些人说，这次龙卷风的时速超过了80英里。“天黑了，以为要下暴雨，立刻躲回家中，”门户网站新浪网在文字直播中援引盐城居民的话说。“在窗户上看到前面房屋瓦片都被掀了起来……轰隆一声房子塌了”电视上播出的画面令人心惊：医院里挤满了伤者，居民从废墟里爬出来，尘土...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/tornado-yancheng-china/" target="nyt-mirror">强龙卷风袭击江苏盐城，至少78人死亡</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>香港廉政公署起诉泛民主派立法会议员“长毛”梁国雄公职人员行为失当罪，指控他隐瞒一笔来自壹传媒集团创办人黎智英的捐款。梁和黎都是“占中”核心人物。                Anthony Wallace/Agence France-Presse — Getty Images                立法会议员梁国雄（中）曾经是“占中”运动的核心人物之一。                香港——香港立法会的一名反对派议员周四被逮捕、并被指控未申报或披露来自黎智英的25万港元（约合3.2万美元）捐款，黎智英是一位直言不讳的媒体大亨，常批评北京政府。这位立法会议员是梁国雄，因留着长头发，外...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/led-zeppelin-did-not-steal-stairway-to-heaven-jury-says/" target="nyt-mirror">一桩摇滚神曲抄袭案，“齐柏林飞艇”赢了</a>
+</h2>
+<p>名曲《通向天堂的阶梯》被指控“剽窃”一支无名乐队的歌曲前奏中的和弦，该案引发了音乐界关于版权保护限度的讨论。最终，联邦法院宣布“齐柏林飞艇”获胜。                Evan Agostini/Invision, via Associated Press                “齐柏林飞艇”的吉米·佩奇（左）与罗伯特·普朗特。两人作证说，在这场诉讼之前，他们根本不熟悉《金牛座》这首歌。                洛杉矶——它很长，它是经典，而且，这个星期四，法庭宣布它是原创的。一个联邦陪审团宣判，“齐柏林飞艇”(Led Zeppelin)的摇滚名曲《通向天堂的阶梯》(S...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取代人类成微信敏感话题</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/postcard-from-shanghai-disney-chinas-mirror-on-the-wall/" target="nyt-mirror">时报记者亲探上海迪士尼：魔镜来到了中国后</a>
 </h2>
 <p>在高楼林立的市中心外，上海迪士尼吸引了包括《纽约时报》记者狄雨霏在内的探访者。她发现，七个小矮人与中国权威主义式的领导人之间，有着某种相似性。                Lam Yik Fei for The New York Times                6月10日，白雪公主在上海迪士尼度假区迎接游客。                                    Didi Kirsten Tatlow                    筷子和薯条可以玩挑棍子游戏。                                        Didi Kirst...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/trump-speech-clinton/" target="nyt-mirror">特朗普向希拉里“开炮”：世界级骗子</a>
-</h2>
-<p>特朗普抨击希拉里腐败、不会创造就业机会、关心自己更甚于美国民众，两人的选战愈演愈烈。此前，因为对法官进行种族攻击和奥兰多枪案后的自我吹嘘，特朗普选情堪忧。                Damon Winter/The New York Times                周三，唐纳德·特朗普在纽约特朗普休南酒店阐述他对美国的愿景，同时对民主党对手希拉里·克林顿发起了攻击。                唐纳德·特朗普(Donald Trump)本周三对希拉里·克林顿(Hillary Clinton)发起了恶毒攻击，称她很不可靠，关心自己更甚于关心美国公众。特朗普这个月的竞选形势堪忧，正...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
