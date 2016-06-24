@@ -53,7 +53,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCC1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哥伦比亚政府与反叛武装达成历史性停火协议</a>
 </h2>
@@ -127,7 +127,7 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBxb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：中国无须借力俄罗斯</a>
 </h2>
