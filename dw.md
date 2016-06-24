@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JCuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文外交处女航启动</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E6%80%BB%E7%BB%9F%E8%94%A1%E8%8B%B1%E6%96%87/a-18984158">蔡英文总统</a>今天启程
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E8%AE%BF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E5%B7%B4%E6%8B%89%E5%9C%AD/a-19283625">访问巴拿马与巴拉圭，</a>来回过境美国迈阿密、洛杉磯。蔡英文此行主要目的是出席巴拿马运河拓宽工程竣工仪式，届时也将与巴拿马、宏都拉斯等邦交国元首进行双边会晤、和巴拿马签署"有关移民事务与防制人口贩运合作协定"，并接受巴京市长呈赠市钥。在巴拉圭期间，蔡英文将拜会巴拉圭总统及国会议长，并接受赠勋及签署联合声明。在国会发表演说，并出席相关活动。</p>
+<p>
+台湾外交部為这次出访取名為"英翔专案"，但蔡英文强调，这不是她个人的飞翔，而是台湾人民集体意志的飞翔。行前谈话中她表示此行有3个任务：提高台湾的国际能见度、为台湾侨胞、台商以及驻当地的外交人员打气、加强和拉丁美洲各国的经贸合作。</p>
+<p>
+<b>不玩"过境外交"</b></p>
+<p>
+淡江大学美洲研究所教授陈一新在接受德国之声访问时称，"过境外交"也是蔡英文总统出访的一项重头戏，因为蔡英文可以藉此和美国国会议员、政治人物见面或是电话联络，加强和美国的关系。"过境外交"一直是台湾外交的重要一环。陈水扁总统时代，甚至多次传出以"出访为辅，过境为主"的说法。但这次的蔡英文团队在出访前就强调，不会大玩"过境外交"，而会保持低调。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,1980439_4,00.jpg" alt="Ein Container-Schiff passiert den Panama Kanal" title="蔡英文此行主要目的是出席巴拿马运河拓宽工程竣工仪式(资料图片)"><p>蔡英文此行主要目的是出席巴拿马运河拓宽工程竣工仪式(资料图片)</p>
+</div>
+<p>陈一新指出，蔡英文的另一个重要任务是：稳固巴拿马和巴拉圭的邦交，因为这两国已经多次传出想和中华民国断交的消息。另外，蔡英文也想藉此展现新政府推动外交的决心和作为。</p>
+<p>
+<b>"踏实外交"</b></p>
+<p>
+蔡英文行前提到："踏实外交"就是新政府的外交新思维，而所谓"踏实"，就是脚踏实地，一步一脚印，勤劳、努力、务实，往目标稳健前进。陈一新相信，蔡英文不会延续台湾早年常见的"支票簿外交"，而会实质加强和巴拿马以及巴拉圭的经贸关系，来游说这两国不要和台湾断交。至于这样的努力是否可以抵挡住中国大陆的强大的政治和经济资源，就另当别论。</p>
+<p>
+淡江大学国际事务与战略研究所翁明贤教授对德国之声记者说，台湾和巴拿马签有自由贸易协定，双方只要在此基础上加强经贸关系，增加投资，就应该可以稳住双边关系。台湾甚至可以输出成功的民主经验到巴拿马，提供该国更多发展的空间。民主、自由是重要的价值，如果巴拿马有这样的发展，美国应该会乐见其成。至于巴拉圭，翁明贤则称，台湾可以提供该国农业、卫生、医疗等协助。</p>
+<p>
+<b>"踏实外交"</b><b>vs. </b><b>"活路外交"</b></p>
+<p>
+2008年到2016年马英九政府时代推行所谓的"活路外交"，又称"外交休兵"。这个外交政策与之前的"务实外交"类似，但更强调与大陆的友善关系，尽量避免触及"一个中国原则"。"外交休兵"往往被绿营人士戏称是"外交休克"。翁明贤称，在"外交休兵"的过程中，台湾不主动争取更多的邦交国，只和原有的邦交国交往，避免刺激大陆，也不突显台湾主权独立的事实。这其实是一种消极被动的外交行为。</p>
+<p>
+翁明贤又称，大陆近年来推展的经济外交和政治外交，让许多国家知道，大陆的主要目的是掠夺资源，并且平衡美国在该地的影响力。而蔡英文的"踏实外交"重点是：台湾不会争什么东西，只想加强和友邦的关系；至于和台湾没有邦交的国家，如果愿意和台湾来往，台湾也乐于伸出友谊的手，不会要求对方一定要先和台湾建交。所以"踏实外交"是一种积极的外交作为。翁明贤称："存在就是事实。积极参与，才是台湾外交的活路之道"。</p>
+<p>
+陈一新却认为，蔡英文在选前批评马英九的"外交休兵"是"外交休克"，外交上处处看大陆脸色。但蔡英文执政后，恐怕还是得看大陆脸色，因为大陆的外交资源远比台湾雄厚。陈一新称，民进党其实也不想让台湾的22个邦交国全被大陆拿走，不然台湾卫服部长林奏延去日内瓦参加世卫组织大会时，就不需要"低调"至此，连一次"台湾"都不敢说出口。可见民进党也想维持在国际上的生存空间。不然何必如此低调，干脆大吵一架，然后退出世卫组织大会；由此可见，民进党虽然爱说狠话、气话，但心里不是这么想的。</p>
+<p>
+<b>大陆态度</b></p>
+<p>
+有关蔡英文总统出访巴拿马及巴拉圭一事，大陆国台办之前对此重申"一个中国"原则，强调反对任何在国际上製造"两个中国"、"一中一台"的台独分裂活动。台湾媒体认为，大陆将会密切关注美方如何接待蔡英文，以及蔡英文在海外的一言一行有没有违反大陆所谓的"一中原则"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19354186/18692793" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18692793_404,00.jpg" alt="Symbolbild USA China Beziehungen Hacking" title="陈一新:“蔡英文此行有两个婆婆，一个是美国，一个是大陆。”"></a>
+<p>陈一新:“蔡英文此行有两个婆婆，一个是美国，一个是大陆。”</p>
+</div>
+<p>陈一新称，大陆应不会打压蔡英文次此的外交之旅。到今年年底前，大陆还继续对蔡英文"听其言、观其行"；所以这段时间内，还会展现善意。除了双巴之行，大陆也不会阻扰蔡英文的美国过境访问。大陆的善意可能持续到9月份召开的国际民航组织大会，以及10、11月份的APEC会议。之后，如果蔡英文在"九二共识"上没有更正面的回应，大陆就可能出手打压蔡英文政府。</p>
+<p>
+<b>"雪崩式断交"？</b></p>
+<p>
+台湾今年一月份大选之前，许多专家预言，如果
+<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%97%B6%E4%BB%A3%E6%AD%A3%E5%BC%8F%E5%B1%95%E5%BC%80/a-19274601">蔡英文当选</a>，台湾可能迎来"雪崩式断交"。翁明贤称："如果有一天大陆真的拿下台湾所有邦交国，只会造成美、中关系的紧张，到时，该伤脑筋的先是美国，而不是中华民国。大陆如果继续挖台湾的墙角，只会造成两岸关系的紧张，不利于两岸关系的和平、稳定发展。大陆应该会从这些角度来审视这个议题。"</p>
+<p>
+陈一新则呼吁蔡英文政府：正视"九二共识"，并和大陆建立沟通管道，才可以彻底解决问题。陈一新说："如果台湾的邦交国全给断掉，恐怕连国境美国都不容易"。陈一新称，蔡英文此行有两个婆婆，一个是美国，一个是大陆。美国婆婆比较好相处，只要符合规定，基本上会帮台湾的忙。北京婆婆暂时释出善意，一旦翻脸就可能很凶狠。"大陆脸色虽然不好看，还是得看着，还是要小心因应大陆的压力。 "</p>
+<p>
+蔡英文预计7月2日下午返抵台北，结束9天8夜的行程。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JCfq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑森州影院枪击案犯背景进一步曝光</a>
 </h2>
 <p>
@@ -143,7 +209,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCSh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论: 英国人决定退盟</a>
 </h2>
@@ -788,102 +854,6 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 <i>德国之声专栏作者泽林（Frank Sieren）已在北京生活了20多年。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印尼总统访纳土纳群岛 登战舰</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%8A%97%E8%AE%AE%E5%8D%B0%E5%B0%BC%E6%B5%B7%E5%86%9B%E6%9E%AA%E5%87%BB%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9/a-19342252" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京抗议印尼海军枪击中国渔船 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国渔船上周在南海与印尼海军发生冲突后，中国外交部就中国渔船遭到“袭击”提出强烈抗议，而印尼方面则称当时印尼军警只是“射击示警”。 (20.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE-%E5%90%84%E5%9B%BD%E5%A6%82%E4%BD%95%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19326945" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议 各国如何选边站队</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾诉诸海牙国际仲裁庭的南海仲裁案，让一些与南海争议本无关联的国家陷入外交上的两难境地，许多国家采取尽量不开口表态的策略。 (13.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E6%8B%92%E6%94%BE%E4%B8%AD%E5%9B%BD%E6%B8%94%E6%B0%91-%E7%AB%8B%E5%9C%BA%E5%BC%BA%E7%A1%AC%E6%88%96%E6%88%90%E8%BD%AC%E6%8A%98%E7%82%B9/a-19137928" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼拒放中国渔民 立场强硬或成转折点？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>印尼安全统筹部长称，8名被扣押的中国船员将受到司法追究。他说，印尼将与中国保持良好关系，但“不能以牺牲主权为代价”。 (24.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%B0%E5%B0%BC%E5%8F%AC%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF-%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E6%B5%B7%E8%AD%A6%E8%88%B9%E4%BE%B5%E7%8A%AF%E9%A2%86%E6%B5%B7/a-19130918" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">印尼召中国大使 抗议中国海警船侵犯领海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>印尼上周六在该国拥有的纳土纳群岛海域试图扣留一艘越境的中国渔船时，遭到中国海警船的阻止。印尼周一召见中国驻雅加达大使，要求中方就此事做出说明。 (21.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%A4%AE%E4%BC%81%E5%90%91%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE%E5%B2%9B%E7%A4%81%E5%90%AF%E7%A8%8B%E6%A2%A6%E4%B9%8B%E6%97%85/a-19344727" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国央企向南海争议岛礁启程“梦之旅” </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国央企中远集团计划开启从中国三亚通往南海争议岛屿的邮轮航线，践行国家“一带一路”的战略。与此同时，南海上冲突不断。在向中方渔船开火后，印尼政府声称将继续严打非法捕鱼。 (21.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）印尼总统佐科·维多多率领高级别代表团，前往该国在南中国海的岛屿纳土纳群岛访问。代表团成员包括外长和军队负责人。他们抵达一个海军基地后，被护送至一艘战舰上。战斗机在上空盘旋，海军舰只在海岸附近执行了演习。</p>
-<p>
-按照日程，佐科·维多多在战舰上举行内阁会议。上周，这艘战舰扣押了一艘印尼方面称在该国海域非法作业的中国渔船。</p>
-<p>
-安全部长潘加伊坦（Luhut Panjaitan）表示，此次访问旨在发出明确信号：印尼"保护主权的努力十分严肃"。"有史以来，我们从未如此坚定过。"</p>
-<p>
-内阁秘书长阿农（Pramono Anung）表示，纳土纳是印尼领土，没什么好说的。</p>
-<p>
-与一些东南亚邻国不同，长期以来，印尼一直坚持认为与中国没有海事争议，也没有对岩礁、岛屿的主权要求重叠。</p>
-<p>
-北京也表示过，承认印尼队纳土纳群岛的主权。</p>
-<p>
-上周的冲突后，中国外交部发言人华春莹表示，中国渔船是在"正常作业"，"遭多艘印尼海军舰船袭扰和枪击，造成中国渔船受损，1名船员中弹受伤，另外1艘渔船和船上7名人员被印尼方抓扣"。</p>
-<p>
-华春莹说，事发海域为中国渔民的传统渔场和中印尼双方海洋权益主张重叠海域。</p>
-<p>
-这一表态引发外界担心，北京是否采取更为强硬的立场。</p>
-<p>
-印尼外长周三（6月23日）仍表示，该国与中国没有主权要求重叠的海域。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19349630/18344851" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18344851_404,00.jpg" alt="China Indonesien Widodo bei Xi Jinping" title="去年3月佐科·维多多访华"></a>
-<p>去年3月佐科·维多多访华</p>
-</div>
-<p>但印尼海军方面担心，中国渔船在纳土纳群岛海域"非法捕捞"是变相的"宣示主权"。</p>
-<p>
-上周的事件是今年以来两国船只第三次发生类似冲突。雅加达方面称，事件中印尼海军舰只进行了警告性射击。</p>
-<p>
-佐科·维多多周四对纳土纳群岛的访问是任总统以来首次。总统办公室称，在战舰上举行的内阁会议，其官方主题是纳土纳群岛的"经济潜力"和未来发展。</p>
-<p>
-自雅加达2014年开始打击非法捕捞以来，印尼与中国船只在纳土纳群岛附近的冲突加剧。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
