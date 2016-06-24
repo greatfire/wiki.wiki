@@ -38,7 +38,7 @@ BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投�
 </div>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCBe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投：热议数月久 今朝定乾坤</a>
 </h2>
