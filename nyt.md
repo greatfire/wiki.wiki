@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/tornado-yancheng-china/" target="nyt-mirror">强龙卷风袭击江苏盐城，至少78人死亡</a>
+</h2>
+<p>周四，一场异常猛烈的龙卷风肆虐中国盐城。当局称导致至少78人死亡，500人受伤，车辆、银杏树和手机信号塔被风卷走，数以千计的房屋和商店被毁损。 北京——本周四，一场异常猛烈的龙卷风肆虐中国东部的一座城市，当局称导致至少78人死亡，500人受伤，车辆、银杏树和手机信号塔被风卷走，一些住宅变为废墟。 发生灾害的盐城市座落在黄海边，有710万人口，一些人说，这次龙卷风的时速超过了80英里。“天黑了，以为要下暴雨，立刻躲回家中，”门户网站新浪网在文字直播中援引盐城居民的话说。“在窗户上看到前面房屋瓦片都被掀了起来……轰隆一声房子塌了”电视上播出的画面令人心惊：医院里挤满了伤者，居民从废墟里爬出来，尘土...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">美国总统年龄观察</a>
 </h2>
 <p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160623/my-first-gay-bar-rosie-odonnell-rachel-maddow-alexander-wang-andy-cohen-share/" target="nyt-mirror">王大仁等名人讲述自己的第一次同志酒吧经历</a>
 </h2>
 <p>奥兰多枪击事件后，设计师王大仁、演员简·林奇等人向时报回忆了他们第一次去同志酒吧的情形，以及同志酒吧对他们的意义——那往往是他们“出柜”过程的第一步。                Christian Hansen for The New York Times                格林尼治村的Duplex酒吧。                                    Robyn Beck/Agence France-Presse — Getty Images                    简·林奇                                 ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/mark-zuckerberg-covers-his-laptop-camera-you-should-consider-it-too/" target="nyt-mirror">扎克伯格为何用胶带遮住电脑摄像头和麦克风？</a>
-</h2>
-<p>为庆祝Instagram增加用户，扎克伯格在Facebook上发了一张照片。一个细心的网友注意到，在照片的背景中他的电脑摄像头和麦克风插口似乎用胶带遮住了。                Hazem Bader/Agence France-Presse — Getty Images                2013年，一名巴勒斯坦黑客指着马克·扎克伯格的Facebook页面。他自称进入过该页面。                由于数十亿人允许他创办的Facebook自由访问他们的个人信息，马克·扎克伯格(Mark Zuckerberg)成了全世界最有影响力的人之一。而反过来，用户只能看到...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
