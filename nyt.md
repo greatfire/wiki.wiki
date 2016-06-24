@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160624/supreme-court-affirmative-action-university-of-texas/" target="nyt-mirror">法院裁定：族裔可继续成为美大学招生考虑因素</a>
+</h2>
+<p>最高法院驳回了得克萨斯大学奥斯汀分校一个具有种族意识的招生计划所遭受的挑战，这代表着平权的重大胜利，大学可继续把族裔作为招生的考虑因素，以确保学生的多元化。                J. Scott Applewhite/Associated Press                去年12月，阿比盖尔·费希尔（右）与“公平代表计划”主管爱德华·布鲁姆在华盛顿最高法院进行口头辩论后离开。她称得克萨大学奥斯汀分校因为她的种族而没有录取她。                华盛顿——本周四，得克萨斯大学奥斯汀分校(University of Texas at Austin)一个具有种族意识的...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/tornado-yancheng-china/" target="nyt-mirror">强龙卷风袭击江苏盐城，至少78人死亡</a>
 </h2>
 <p>周四，一场异常猛烈的龙卷风肆虐中国盐城。当局称导致至少78人死亡，500人受伤，车辆、银杏树和手机信号塔被风卷走，数以千计的房屋和商店被毁损。 北京——本周四，一场异常猛烈的龙卷风肆虐中国东部的一座城市，当局称导致至少78人死亡，500人受伤，车辆、银杏树和手机信号塔被风卷走，一些住宅变为废墟。 发生灾害的盐城市座落在黄海边，有710万人口，一些人说，这次龙卷风的时速超过了80英里。“天黑了，以为要下暴雨，立刻躲回家中，”门户网站新浪网在文字直播中援引盐城居民的话说。“在窗户上看到前面房屋瓦片都被掀了起来……轰隆一声房子塌了”电视上播出的画面令人心惊：医院里挤满了伤者，居民从废墟里爬出来，尘土...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/t24camron/" target="nyt-mirror">英国首相卡梅伦宣布将辞职</a>
 </h2>
 <p>英国退欧公投结果揭晓后，首相戴维·卡梅伦在唐宁街10号发表讲话，称英国人民的意愿必须得到尊重，但宣布自己将辞职。                Radek Pietruszka/European Pressphoto Agency                上周出访波兰的大卫·卡梅伦首相在华沙。                英国退欧公投结果揭晓后，首相戴维·卡梅伦在唐宁街10号发表讲话，称英国人民的意愿必须得到尊重，但宣布自己将辞职。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/elvis-madonna-mao-china/" target="nyt-mirror">猫王、麦当娜和毛：“假照片”中的真实认同</a>
-</h2>
-<p>在艺术家张巍看来，媒体和广告塑造了人的身份感，而自我价值是通过和艺人、领袖和英雄相比较来衡量的。他合成了一系列名人的虚拟肖像，称他们塑造了当今中国人的心态。                Zhang Wei                                                    Zhang Wei                    “约翰·F·肯尼迪”                                        Zhang Wei                    “金正恩”                    母亲在剧团里唱歌、跳舞，...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
