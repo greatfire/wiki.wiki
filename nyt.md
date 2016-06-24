@@ -62,7 +62,7 @@
 </h2>
 <p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-cultural-revolution-oral-history-shenyunbiao/" target="nyt-mirror">文革口述史：47中红卫兵忆“阳光灿烂的日子”</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>香港廉政公署起诉泛民主派立法会议员“长毛”梁国雄公职人员行为失当罪，指控他隐瞒一笔来自壹传媒集团创办人黎智英的捐款。梁和黎都是“占中”核心人物。                Anthony Wallace/Agence France-Presse — Getty Images                立法会议员梁国雄（中）曾经是“占中”运动的核心人物之一。                香港——香港立法会的一名反对派议员周四被逮捕、并被指控未申报或披露来自黎智英的25万港元（约合3.2万美元）捐款，黎智英是一位直言不讳的媒体大亨，常批评北京政府。这位立法会议员是梁国雄，因留着长头发，外...</p>
 <p>
 	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/the-risks-of-referendums-and-why-they-are-worth-taking/" target="nyt-mirror">退欧公投会损害英国的民主吗？</a>
+</h2>
+<p>公投是民主最危险的工具之一。就单一问题举行投票，一小部分人可能影响一个国家几代人的际遇，可能把复杂的问题变成一个简单的选择。但它真的对英国的民主不利吗？                Leon Neal/Agence France-Presse — Getty Images                在切尔西皇家医院养老的退伍军人前往投票点，参加就英国是否应该留在欧盟举行的公投。                                    Leon Neal/Agence France-Presse — Getty Images                    在切尔西皇家...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/t24camron/" target="nyt-mirror">英国首相卡梅伦宣布将辞职</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160623/in-college-turmoil-signs-of-a-changed-relationship-with-students/" target="nyt-mirror">美国高等教育领域最为惊人的转变——讨好学生</a>
 </h2>
 <p>如今美国大学与学生之间的关系发生了惊人转变。学校将学生视为消费者，用精良硬件设施去百般取悦学生，而这些设施或许与学习关联甚少。而给老师打分也成为了通行做法。                Chris Gash                                                    David Bowser for The New York Times                    位于拉伯克的得州理工大学内的嬉水池。                                        Dan Gill for The New York Times...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">历届美国总统怎么看待自己的年龄？</a>
-</h2>
-<p>无论对于美国总统，还是普通人来说，年龄都决定这我们是谁，影响着我们对于生活的决定。八位历任美国总统就分享了他们对于年龄的观察。                                                                                                                                                                                                                                             ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
