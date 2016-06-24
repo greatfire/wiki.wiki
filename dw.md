@@ -927,7 +927,7 @@ uh/stu (dpa, epd)</p>
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBMC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港高院驳回黄之锋降低参选年龄申请</a>
 </h2>
