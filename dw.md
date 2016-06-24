@@ -81,7 +81,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCfq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑森州影院枪击案犯背景进一步曝光</a>
 </h2>
@@ -245,7 +245,7 @@ rechts
 <br><br><br><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><br></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCPq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国"退盟"      经济界哀鸿一片</a>
 </h2>
