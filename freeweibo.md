@@ -108,7 +108,7 @@
 </h2>
 <p>SPAM 大概统计了一下，差不多有一千篇文章了。为勤奋的科罗廖夫老师点赞。大家还可以订；阅科罗廖夫的温馨公共号：Keluoliaofucn【科罗廖夫的军事客厅】http://t.cn/R28lZJe<br><img src="http://ww1.sinaimg.cn/large/53ae0b70gw1f56jun57glj20qo1bewlv.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3989966260512832" target="freeweibo-mirror">转：很多内地人不知道在1982年9月，撒切尔夫人访华后来香港…</a>
 </h2>
@@ -132,7 +132,7 @@
 </h2>
 <p>//@大肚弥勒佛8888://@铁骑军会所01://@坐家剩闲: //@惊醒的家奴37://@遗失De曼珠沙华: 转发微博</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p>
 <table>
     <tr>
