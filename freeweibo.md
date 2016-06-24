@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM #情感树洞#前段时间他家里出了事，现在他压力很大满脑子都想赚钱，他想创业，我说再等我半年我毕业之后去赚钱支持他，他再等我半年，我还他一辈子。他爱我，但在一些事情上我又觉得他并没有那么爱我，我在广州他要去云南，我怕这样的爱抵不过距离。我不想他走，我怕他走了我们就完了。<br><img src="http://ww1.sinaimg.cn/large/8063a3d3jw1f55y4rq0nxj20ku1123zl.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3989788577621056" target="freeweibo-mirror">雷洋离开人间49天，人大同学自发追思，追问死因，希望早日公布…</a>
 </h2>
@@ -72,7 +72,7 @@
 </h2>
 <p>午夜，来自人大校友群……[蜡烛]<br><img src="http://ww4.sinaimg.cn/large/70d85613jw1f55mz8q6fbj20jg0elgma.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3989668691019145" target="freeweibo-mirror">SPAM “春眠不觉晓 发型很重要 看潮美发型 颜值增不少”…</a>
 </h2>
