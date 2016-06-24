@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江苏北���遭冰雹龙卷风袭击，数十人伤亡</a>
+</h2>
+<p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上10点，已造成78人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。根据当地民政部门的数字，截至晚上10点，已造成78人死亡，近200人重伤。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/24britain/" target="nyt-mirror">英国公投决定退出欧盟</a>
 </h2>
 <p>这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。                Francois Lenoir/Reuters                民调显示英国人此前在欧盟公投上存在分歧，                英国公投决定退出欧盟。这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。虽然周四投票前，民调并未显示哪一方有足够优势获胜，但这一结果多少还是令许多英国、欧洲及跨大西洋盟国为之震惊。相关文章:关于英国退欧公投，你应该知道的12个问题退欧留欧，英国普通家庭呈现代际差异联合的欧洲，充满波折的公投历史奥巴马：世界需...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/brexit-britain-gambling-bookies/" target="nyt-mirror">“全世界最大的政治赌局”已经有了赢家</a>
 </h2>
 <p>对于英国退欧公投来说，博彩市场正在成为一个罕见的接近民众真实想法的信息来源。立场坚定的彩民在这场政治赌局中投入巨大的赌注，无论结果如何，博彩业已经成为赢家。                Andrew Testa for The New York Times                伦敦一家威廉希尔(William Hill)博彩店。                                    Andrew Testa for The New York Times                    威廉希尔的屏幕上显示着公投的赔率。                     ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/postcard-from-shanghai-disney-chinas-mirror-on-the-wall/" target="nyt-mirror">时报记者亲探上海迪士尼：魔镜来到了中国后</a>
-</h2>
-<p>在高楼林立的市中心外，上海迪士尼吸引了包括《纽约时报》记者狄雨霏在内的探访者。她发现，七个小矮人与中国权威主义式的领导人之间，有着某种相似性。                Lam Yik Fei for The New York Times                6月10日，白雪公主在上海迪士尼度假区迎接游客。                                    Didi Kirsten Tatlow                    筷子和薯条可以玩挑棍子游戏。                                        Didi Kirst...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
