@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江���北部遭冰雹龙卷风袭击，数十人伤亡</a>
+</h2>
+<p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上10点，已造成78人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。根据当地民政部门的数字，截至晚上10点，已造成78人死亡，近200人重伤。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 9小时前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江苏北���遭冰雹龙卷风袭击，数十人伤亡</a>
 </h2>
 <p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上10点，已造成78人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。根据当地民政部门的数字，截至晚上10点，已造成78人死亡，近200人重伤。相关文章:纽约时报中文网 国际纵览...</p>
@@ -57,6 +63,12 @@
 <p>周四，一场异常猛烈的龙卷风肆虐中国盐城。当局称导致至少78人死亡，500人受伤，车辆、银杏树和手机信号塔被风卷走，数以千计的房屋和商店被毁损。 北京——本周四，一场异常猛烈的龙卷风肆虐中国东部的一座城市，当局称导致至少78人死亡，500人受伤，车辆、银杏树和手机信号塔被风卷走，一些住宅变为废墟。 发生灾害的盐城市座落在黄海边，有710万人口，一些人说，这次龙卷风的时速超过了80英里。“天黑了，以为要下暴雨，立刻躲回家中，”门户网站新浪网在文字直播中援引盐城居民的话说。“在窗户上看到前面房屋瓦片都被掀了起来……轰隆一声房子塌了”电视上播出的画面令人心惊：医院里挤满了伤者，居民从废墟里爬出来，尘土...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/brexit-financial-economic-impact-leave/" target="nyt-mirror">史无前例：英国退欧震动全球市场</a>
+</h2>
+<p>面对世界格局的又一次剧变，全球市场对英国退出欧盟作出了避险反应：英镑跳水，各国股市震荡。反移民思潮和分离主义运动料将更加高涨，60年的欧洲一体化面临危机。                Eugene Hoshiko/Associated Press                周五，在东京一家证券公司的屏幕上显示的汇率。                • 英国退出欧盟的决定震动全球市场，释放出巨大的不确定性。• 英镑贬值至1985年以来的最低点。• 投资人逃离风险资产，转向美元和日元。• 反复遭受打击的欧盟还能撑多久？没人真正知道接下来会怎样。但人们的集体猜想指向一个乌云密布的未来。英国周四...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">美国总统年龄观察</a>
 </h2>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160622/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
 </h2>
 <p>苹果将出新功能，iPhone用户打字后“点，点，点”，文字就会变成表情符。大牌明星相继推出个性表情包，在流行和淘汰的交替背后，是科技公司和快消品牌的精心策划。                Emojipedia                                                    Apple                                        上周，在苹果(Apple)的年度新技术展示会——全球开发者大会(Worldwide Developers Conference)上，该公司宣布，一项特殊的输入功能将很快出现在你身边的iPhone上...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼的魔法，在中国依旧有效</a>
-</h2>
-<p>奥兰多枪击事件后，有消息称枪手曾到迪士尼踩点；鳄鱼袭击男童致其溺亡事件也给迪士尼蒙上阴影。新近开业的上海迪士尼乐园，似乎没有受到美国的困扰，依旧是一方梦幻之地。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。             ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160623/brexit-britain-gambling-bookies/" target="nyt-mirror">“全世界最大的政治赌局”已经有了赢家</a>
-</h2>
-<p>对于英国退欧公投来说，博彩市场正在成为一个罕见的接近民众真实想法的信息来源。立场坚定的彩民在这场政治赌局中投入巨大的赌注，无论结果如何，博彩业已经成为赢家。                Andrew Testa for The New York Times                伦敦一家威廉希尔(William Hill)博彩店。                                    Andrew Testa for The New York Times                    威廉希尔的屏幕上显示着公投的赔率。                     ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
