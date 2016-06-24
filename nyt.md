@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/30chinese/" target="nyt-mirror">华裔移民的故事：从暗处来到聚光灯下</a>
+</h2>
+<p>1936年，洪敦丰拿着假身份来到美国。这一直是个令人感到羞耻的家庭秘密。但他凭借辛苦的工作，供子女读完大学。现在，他的故事成为美国华人博物馆的永久展览项目。                Suzanne DeChillo/The New York Times                洪敦丰和妻子洪玉媛、女儿多萝西在重新开放的美国华人博物馆。                这位男士现年88岁，看起来有些虚弱，但不失体面。他拄着手杖微笑着，身后的博物馆墙面上正在播放他1936年移民来美国的故事。他名为洪敦丰（Tun Funn Hom，音），当年是以“纸生仔”(paper son)的身份进入美...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/tornado-yancheng-china/" target="nyt-mirror">强龙卷风袭击江苏盐城，至少98人死亡</a>
 </h2>
 <p>周四，一场异常猛烈的龙卷风肆虐中国盐城。当局称导致至少98人死亡，800人受伤，车辆、银杏树和手机信号塔被风卷走，数以千计的房屋和商店被毁损。 北京——本周四，一场异常猛烈的龙卷风肆虐中国东部的一座城市，当局称导致至少98人死亡，800人受伤，车辆、银杏树和手机信号塔被风卷走，一些住宅变为废墟。 发生灾害的盐城市座落在黄海边，有710万人口，一些人说，这次龙卷风的时速超过了80英里。“天黑了，以为要下暴雨，立刻躲回家中，”门户网站新浪网在文字直播中援引盐城居民的话说。“在窗户上看到前面房屋瓦片都被掀了起来……轰隆一声房子塌了”电视上播出的画面令人心惊：医院里挤满了伤者，居民从废墟里爬出来，尘土...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取代人类成微信敏感话题</a>
 </h2>
 <p>中国不可公开讨论之事又多了几样：带衬垫的文胸致癌、地球即将进入六日黑暗期、机器人取代人类劳动力。共产党官方意见的忠诚卫士似乎把注意力转到了更为世俗的事情上。                    Illustration by Cari Vander Yacht                                         在今天的中国，不可公开讨论之事的清单上又多了几样：带衬垫的文胸致癌。地球即将进入六日黑暗期。机器人很快就要在所有产业大行其道，取代所有人类劳动力。多伦多大学(University of Toronto)“公民实验室”(Citizen Lab)的研究显示，包...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/the-risks-of-referendums-and-why-they-are-worth-taking/" target="nyt-mirror">退欧公投会损害英国的民主吗？</a>
-</h2>
-<p>公投是民主最危险的工具之一。就单一问题举行投票，一小部分人可能影响一个国家几代人的际遇，可能把复杂的问题变成一个简单的选择。但它真的对英国的民主不利吗？                Leon Neal/Agence France-Presse — Getty Images                在切尔西皇家医院养老的退伍军人前往投票点，参加就英国是否应该留在欧盟举行的公投。                                    Leon Neal/Agence France-Presse — Getty Images                    在切尔西皇家...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
