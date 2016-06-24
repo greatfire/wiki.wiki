@@ -17,6 +17,134 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JCfq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑森州影院枪击案犯背景进一步曝光</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据包括德新社在内的媒体消息，案犯是一名来自曼海姆（Mannheim）的19岁年轻人。本周四，他在菲尔恩海姆的一家影院内
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%BB%91%E6%A3%AE%E5%B7%9E%E5%B0%8F%E5%9F%8E%E5%BD%B1%E9%99%A2%E6%8C%81%E6%9E%AA%E6%A1%88%E7%8A%AF%E8%A2%AB%E5%87%BB%E6%AF%99/a-19350893">挟持了多名人质，</a>其中包括多名儿童。</p>
+<p>
+黑森州内政部长博伊特（Peter Beuth）曾在事发不久后表示，警方于周四（6月23日）下午14点45分收到第一个求救电话。来电称有一名头戴面具的男子手持长枪闯入当地一家影院。据称他曾4次开火，情绪看上去相当混乱。后来检察机关掌握的信息显示，案犯手中武器并无法发射实弹，只具有威慑作用。另外，他声称随身携带了手榴弹，最后警方发现这些手榴弹都是仿造品。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19353290/19351140" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19351140_404,00.jpg" alt="Deutschland Viernheim Kino Geiselnahme" title="警方全面封锁了事发现场"></a>
+<p>警方全面封锁了事发现场</p>
+</div>
+<p>德新社报道称，案犯当时挟持了18个人质，其中包括儿童。随后乘直升飞机赶赴现场的特警将躲在影院中的案犯击毙。整个援救过程没有导致人质受伤。</p>
+<p>
+<b>无政治或恐怖主义背景</b></p>
+<p>
+本周五，仍不清楚这名案犯究竟有怎样的作案动机。当地检察机关的一位发言人表示："我们还没有掌握与此有关的证据"。同时她表示，没有迹象显示案犯的作案动机有政治或恐怖主义背景。</p>
+<p>
+事发的电影院位于当地的一家大型购物中心附近。有4名影院工作人员以及14名观众一度被扣为人质。</p>
+<p>
+犯罪学专家班能贝尔格（Britta Bannenberg）向德新社表示，这可能是一场蓄谋已久的袭击行动。袭击者可能数月、甚至数年以来都在考虑此事。也许之前也已经对此有所暗示。犯罪心理学家艾格（Rudolf Egg）则认为，有很多迹象表明袭击者想要挑衅后自杀。"在他用一种恐怖袭击的方式展示力量和暴力的同时，就应该想到可能被警察击毙的后果。他甚至有可能故意想要得到这一后果。"</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19353290/19351082" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19351082_404,00.jpg" alt="Deutschland Viernheim Kino Geiselnahme" title="事发的电影院附近是一家大型购物中心"></a>
+<p>事发的电影院附近是一家大型购物中心</p>
+</div>
+<p><b> 警察开枪也必须接受刑事调查</b></p>
+<p>
+目前，德国检察机关没有进一步透露与袭击者身份有关的信息。也不清楚这位19岁的年轻人是否还在上学抑或是已经就业、为什么选择了菲尔恩海姆地区。安全问题专家声称，他是一名精神混乱的个别案犯。检察机关对此没有置评。目前也不清楚他之前是否已经接受精神病治疗或是否有犯罪前科。</p>
+<p>
+当地，警方声称案犯在挟持了人质后曾四次开枪，随后被警方当场击毙。检察机关表示尚不清楚具体开枪的数目。在德国，不论是何原因，如果警察在执行任务的过程中开枪，就必须接受刑事侦查部门的调查。照此规定，开枪击毙袭击者的警察目前也正处于接受调查的过程中。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JCdO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林对英国脱欧大呼遗憾</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）默克尔说，她对英国作出的选择感到"非常遗憾"。"今天对欧洲和欧洲统一进程是意义重大的一天。"默克尔表示应对欧洲出现的新情况作出"冷静平和"的反应，包括对英国以外公民对欧盟的抵触情绪予以重视。</p>
+<p>
+她说，人们应该再度认识到，欧盟对改善他们的生活起到了多大的推动作用。下周二，默克尔将在联邦议院发表政府声明，阐述德国的下一步对策。周一，她还要同法国总统奥朗德、意大利总理伦齐及欧盟理事会主席图斯克在柏林会晤磋商。</p>
+<p>
+<b>"黑色星期五"</b></p>
+<p>
+"这是欧洲糟糕的一天"，德国副总理和经济部长加布里尔（Sigmar Gabriel，社民党）在周五一早发出的推文被广为转发。联邦议院外交委员会主席勒特根（Norbert Röttgen，基民盟）更是惊呼："这是欧洲一体化历史上最大的灾难！"司法部长马斯（Heiko Maas，社民党）也称之为"欧洲的黑色星期五"。</p>
+<p>
+德国外长施泰因迈尔（Frank-Walter Steinmeier，社民党）则感到来自英伦的消息让人"从希望的破灭中清醒过来"，是"让欧洲和英国感到难过的一天"。施泰因迈尔周六将和法国、意大利、比利时、荷兰、卢森堡五个欧盟创始国外长在柏林举行磋商。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19353138/19348752" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348752_401,00.jpg" alt="Deutschland Bundestag Berlin - Außenminister Frank-Walter Steinmeier " title="德国外长施泰因迈尔：幻灭之后是清醒"></a>
+<p>德国外长施泰因迈尔：幻灭之后是清醒</p>
+</div> <p>
+德国财政部长朔伊布勒（Wolfgang Schäuble，基民盟）也表示，自己曾期望出现另一个结果。他强调欧洲现在必须团结，"我们必须在我们的英国朋友作出的选择基础上尽力争取最好的结果。"</p>
+<p>
+德国执政的联盟党议会党团主席考德尔（Volker Kauder，基民盟）表达了自己的失望："这是对统一欧洲的一个打击"，并提醒人们警惕欧盟出现"解体征兆"，他说欧盟并不完美，但回归民族国家对欧洲公民来说并不是更好的选择。"这一天应成为激励我们为加强欧洲而努力，尽管有一个成员国要离开欧盟。"</p>
+<p>
+<b>危机与机遇</b></p>
+<p>
+在德国左翼党看来，英国公投的结果表明欧盟处在一场深刻的危机之中。欧盟机构的技术官僚和他们的新自由主义政策助长了欧盟怀疑论和民族主义，左翼党呼吁欧盟走向"新的开端"，认为此次公投也开启了一个让欧洲民众重新获得话语权的"历史机遇"。</p>
+<p>
+德国联邦议院议长拉默特（Norbert Lammert，基民盟）宣布，联邦议院将于下周二召开特别会议，就英国脱欧进行讨论。此外议会各党团和党派主席还要同默克尔在总理府会面磋商。</p>
+<p>
+拉默特试图平息一下柏林政界对英国脱欧的失望和激动情绪，他说："英国已经决定离开欧盟。但今天早上太阳还是照样升起了，如果说前者令人百般遗憾，那么后者还是可以让我们感到宽慰的。"</p>
+<p>
+<span style="display: none;"> </span></p>
+<p>
+<i>使用我们的App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i><span style="display: none;"> </span></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JCca?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“这是我们的独立日”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）一阵暴雨过后，伦敦的天气大有转好之势。阳光下的好天气让支持退欧的英国人喜上眉梢，他们当中有些人披着英国国旗。还有些人举着写着"投票退欧"的大标语。有汽车从他们身边经过时，这些人就兴奋地大叫。</p>
+<p>
+<b>"民主的胜利"</b></p>
+<p>
+周五一早上公布的公投结果显示，近52%的投票者选择离开欧盟。苏西和她的朋友们一宿没睡，一直在等待公投结果。她说："这是我们的独立日。这是自由之日。我们为此进行了抗争。对我们来说这就是非常美妙的一天。"</p>
+<p>
+在苏西看来，公投的结果意味着民主的胜利。提到欧盟她就会想到腐败。"现在（英国）人民发出了他们的声音：我们要自己管理自己了！"</p>
+<p>
+佛雷斯特穿着一条印有米字旗的裤子，头上还戴着一定印有英国国旗的帽子。她说："我为退盟做了很多宣传工作。我的团队非常棒。虽然（距离真正退出）还要花一些时间，但是不久后我们就不需要听布鲁塞尔的指指点点了。我们将重新获得独立。"佛雷斯特并不担心退出欧盟有可能产生的后果："英国也可以独立存在。当初有人说，我们不加入欧元就会引发一场灾难，可到最后事实完全相反。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19353088/19351550" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19351550_401,00.jpg" alt="Großbritannien EU-Referendum Brexit Wahlergebnis Sunderland"></a>
+
+</div> <p>
+<b>对经济的担忧</b></p>
+<p>
+伦敦滑铁卢车站迎来了早高峰时期。人们脚下生风，急匆匆地从城际火车换乘地铁。斯坦布里正忙着赶去上班，他说他是在手机上看到英国退出欧盟的消息。"我很失望。我投的是希望英国留在欧盟的票。"他说，"现在一切都变得前途未卜了。"未来的经济发展走向让斯坦布里心存忧虑。</p>
+<p>
+克莱福德的态度则不然。她对公投的结果感到满意："我们身处的局势不差，但是我觉得单干可能对我们更好。"克莱福德投票支持英国退出欧盟的主要理由是移民问题。她所居住的街区基本没有英国住户了："有时候上班的路上我会问自己，我到底生活在什么国家？我觉得好像不是生活在自己的国家里。"</p>
+<p>
+投票支持英国留在欧盟的格拉姆说，那些现在支持英国脱欧的人不久之后就会懊恼不已。他说："我一直对欧元抱有怀疑的态度，不过我们也都应该现实一些。现在世界已经发生改变，我们不是生活在50年代了。但是有些人却不这么想。"</p>
+<p>
+格拉姆想到未来就感到担忧。"我们现在不清楚，退欧对经济、社会以及英国的未来意味着什么。苏格兰和北爱尔兰为了重新加入欧盟有可能会从英国分离出去。股市可能会崩盘，英镑贬值。另外，这一切对欧洲意味着什么呢？没准我们只是第一个（退出欧盟的）。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JCSh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论: 英国人决定退盟</a>
 </h2>
 <p>
@@ -756,167 +884,6 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBhi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“长毛”涉嫌公职人员行为失当遭港廉署起诉</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）泛民主派立法会议员梁国雄绰号"长毛"，是香港泛民运动中著名的活动人士。据香港商业电台报道，此次香港廉政公署指控梁国雄涉嫌于2015年5月22日至2016年6月23日期间，在执行公职过程中或在与公职有关的事上，"无合理辩解或理由而故意及蓄意做出失当行为，即没有向立法会申报或披露，或隐瞒他透过Mark Herman Simon（注：黎智英的助手）从壹传媒创办人黎智英接受一笔港币25万元的款项"。</p>
-<p>
-壹传媒旗下的《苹果日报》经常发表对北京持批评意见的文章。</p>
-<p>
-梁国雄已获廉署准予保释，以待周五在法庭应讯。梁国雄在接受法新社采访时表示，几个月后香港即将举行立法会选举，现在对他的逮捕带有"政治含义"。 </p>
-<p>
-2004年梁国雄当选议员以来，给人留下印象最深的两项标志就是他的一头长发和印有切·格瓦拉头像的T恤衫。</p>
-<p>
-他在接受法新社采访时说："每个香港人都清楚这意味着什么。我是香港最知名的反对派人士之一，所以（对我的指控）带有某些政治含义。"</p>
-<p>
-他补充说："这将对下一次（立法会）选举产生一系列的政治影响。"</p>
-<p>
-当被问道是否拒绝廉政公署做出的指控时，梁国雄说："我会在法庭上正式否认这项指控。"</p>
-<p>
-梁国雄没有回应他是否参加9月即将举行的立法会选举。</p>
-<p>
-黎智英的助手Mark Simon没有对梁国雄受到廉政公署指控一事发表评论。</p>
-<p>
-梁国雄此前曾有多项刑事定罪的记录，全部与示威游行等事有关。他曾经焚烧香港特别行政区区旗、中共前领导人江泽民肖像。因"扰乱公众秩序罪"，2014年6月被判入狱4星期，是首次以立法会议员身份入狱。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBcu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">朝鲜强硬表态 称六方会谈已死</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E8%BF%9E%E7%BB%AD%E8%AF%95%E5%B0%84%E4%B8%A4%E6%9E%9A%E8%88%9E%E6%B0%B4%E7%AB%AF%E4%B8%AD%E7%A8%8B%E5%AF%BC%E5%BC%B9/a-19346907" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜连续试射两枚“舞水端”中程导弹</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>韩国国防部称，朝鲜周三连续两次试射中程导弹。美国和日本均已对此表示谴责。 (22.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%80%E7%A6%81%E5%86%8D%E7%A6%81-%E6%9C%9D%E9%B2%9C%E8%80%81%E5%A4%A7%E5%93%A5%E8%AF%B4%E8%AF%9D%E7%AE%97%E6%95%B0/a-19330318" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">一禁再禁 朝鲜"老大哥"说话算数</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国增加禁止向朝鲜出口的物品，包括可能用于制造核武器或导弹以及其他武器的技术和材料。美联社认为，这是中国对朝鲜发展核武器的最新回应。 (15.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%AA%92%E4%BD%93%E8%B5%9E%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%AF%E7%9D%BF%E6%99%BA%E7%9A%84%E6%94%BF%E6%B2%BB%E5%AE%B6/a-19298339" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜媒体赞特朗普是“睿智的政治家” </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国共和党总统候选人特朗普似乎在海外多了一个“惺惺相惜”的支持者。特朗普此前表示若当选愿与金正恩会晤，如今朝鲜媒体在一篇社论中称赞他“有远见”，可使美国人免于活在对朝鲜核武的恐惧下。 (01.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E6%B4%BE%E9%AB%98%E5%B1%82%E5%90%8C%E5%8C%97%E4%BA%AC%E4%BA%92%E5%8A%A8/a-19294836" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳动党派高层同北京互动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>朝鲜派遣劳动党高层访问北京，以期突破双边关系的困境。而同时，朝鲜据称再次进行了弹道导弹试验。美国则计划利用即将举行的美中战略经济对话，商讨如何尽快迫使平壤回到谈判桌。
-(31.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>(德国之声中文网) 崔善姬(音译)是朝鲜外交部美国事务局副局长，她正在北京参加东北亚合作对话闭门会议。该对话由美国加州大学全球冲突与合作研究所主持，与会方还包括中国、美国、韩国、日本、俄罗斯，这正是当年朝核会谈的六个参与国。崔善姬也曾作为朝方代表参加六方会谈。</p>
-<p>
-崔善姬说，由于美国依然采取敌视朝鲜的政策，因此朝鲜不会讨论半岛无核化。</p>
-<p>
-目前，迫切想要恢复六方会谈的是朝鲜最重要的盟友中国。不过，美国、韩国以及日本方面则坚持认为，平壤应当先切实有效地推动无核化进程，然后再来讨论会谈问题。</p>
-<p>
-就在此前一天，朝鲜连续试射了两枚"舞水端"中程导弹。由于这违法了联合国的相关决议，正在北京一同参加会议的美、日、韩代表已经对此进行了谴责。联合国安理会也一度为此召开紧急磋商。</p>
-<p>
-朝中社报道称，朝鲜领导人金正恩亲自观摩了周三的导弹试射。他称赞了这次试验，认为朝鲜的先发制人核打击能力获得了显著提升。金正恩还强硬地表示，朝鲜已经有能力打击美军在太平洋地区的基地。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19349264/19031777" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19031777_401,00.jpg" alt="Nordkorea Start von Langstreckenrakete" title="朝鲜今年2月7日进行了弹道导弹试射，招致了联合国更严厉的制裁"></a>
-<p>朝鲜今年2月7日进行了弹道导弹试射，招致了联合国更严厉的制裁</p>
-</div> <p>
-而中国方面至今并未就这次试射进行官方表态。近年来，由于朝鲜一再无视国际社会的反对，进行了多次核试验以及弹道导弹试射，中国与朝鲜的关系已经受到了很大的影响。朝鲜现任领导人金正恩上台至今，未曾到访过中国。</p>
-<p>
-今年初，朝鲜进行了第四次核试验以及弹道导弹试射之后，联合国安理会再次加强了对朝鲜的制裁力度。而握有安理会否决权的中国则更倾向于尽快恢复六方会谈。</p>
-<p>
-但是朝鲜方面显然并不领情。正在北京参加会议的崔善姬表示，朝鲜并没有感到缺乏来自邻国中国的支持，"我们根本就没有对中国感到失望……中国正在做他们必须做的，我们则在做我们所必须做的事。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBcU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“退”还是“留”？英国人开始“答题”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周四当地时间7点，遍布全英的41000多个投票站已经全部开放。总共4650万合法选民在上班路上就可以完成投票。</p>
-<p>
-德新社报道称，据估计，本次公投的投票率将会很高，可能达到2015年议会下院选举时66.1%的水平。不过，传统上从不对政治事务表态的英国女王不会参与投票。</p>
-<p>
-普遍认为，投票率越高，英国留在欧盟的可能性就越大。但博彩业所开出的赔率和投资者意见都显示，英国"退欧"的概率更高。</p>
-<p>
-<b>布鲁塞尔：一边工作，一边等待</b></p>
-<p>
-在布鲁塞尔，欧盟官员、各专职委员及欧盟议会议员们都高度关注这次公投。但因为周四是一个工作日，因此日常事务仍将按计划进行。比如欧盟委员会主席荣克周四一天行程满满，其中包括会见以色列总统。而欧盟议会主席舒尔茨(Martin Schulz)在上午会见巴勒斯坦自治权力机构主席阿巴斯。后者下午还将对欧盟议员发表讲话。听众中当然也包括一些来自英国的议员。</p>
-<p>
-不过在总共73名英国欧盟议员中，大部分人都投身本次选战，并会留在各自的选区内静待公投结果。而这一结果也关系到他们未来的"饭碗"。</p>
-<p>
-<b>卡梅伦和约翰逊占据媒体版面</b></p>
-<p>
-当地时间10点左右，英国首相卡梅伦和"退欧"派的头面人物、前伦敦市长约翰逊将在电视上发表直播讲话，一般而言，地点都会选择在自己的选区。也就是说，英国今天中午时段的新闻画面很可能被这两人所占据。不过真正的选战活动已经在周三晚间结束，周四当天不会有任何的造势活动。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19349238/19347495" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347495_401,00.png" alt="Karte Brexit EU ohne Großbritannien Symbolbild" title="英国会从欧盟版图中消失吗？"></a>
-<p>英国会从欧盟版图中消失吗？</p>
-</div>
-<p>投票前一刻公布的民调结果显示，支持"退欧"的民众占45%，反对"退欧"的则有44%，另外仍有9%的民众尚未作出最后决定。</p>
-<p>
-《每日电讯报》周三晚间评论称，"一场充斥着人身攻击和误导性言论的血腥辩论，逐渐让'退欧'阵营步步进逼一度占据优势的'留欧'阵营。"</p>
-<p>
-<b>公投结果周五才知</b></p>
-<p>
-当地时间周四晚间22点，总共382个选区内的投票站将全部关闭。与英国其他的全国性选举不同，这次公投不会有官方举行的"出口民调"（在投票站出口直接询问刚刚投票完毕选民的意见）。由于本次公投的独特性，因此选举专家们无法将其与以往的投票结果进行对比，以作出预测。</p>
-<p>
-不过，一些对冲基金可能会自己进行"出口民调"，可能让人们提前对选举结果有所了解。这些对冲基金往往投入巨资"压注"英镑贬值或升值，而这又与是否"退欧"密切相关。</p>
-<p>
-当地时间晚间23点30分左右，英国东北部的桑德兰将第一个公布当地投票结果。按照传统，英国选举投票都是通过人工清点。而在当晚，英国其他地方的选举结果也将陆续公布。</p>
-<p>
-到周五凌晨4点左右，大约一半的选票将清点完毕，人们从中也可看出大势所趋。到当地时间周五7点左右，公投结果将正式公布。</p>
-<p>
-英国人到底是"退欧"，还是"留欧"？这个问题届时也将答案揭晓。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-<p>
-Barbara Wesel(伦敦)/Bernd Riegert (布鲁塞尔)</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
