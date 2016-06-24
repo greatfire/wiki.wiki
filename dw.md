@@ -38,7 +38,7 @@ BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投�
 </div>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCEl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国“退欧”成定局 卡梅伦十月辞职</a>
 </h2>
@@ -96,7 +96,7 @@ BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投�
 </div>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCEl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Bye-bye EU! 英国“退欧”已成定局</a>
 </h2>
@@ -121,7 +121,7 @@ BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投�
 </div>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JCBe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投：热议数月久 今朝定乾坤</a>
 </h2>
