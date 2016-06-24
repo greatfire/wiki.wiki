@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">美国总统年龄观察</a>
+</h2>
+<p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">对美国总统来说，年龄意味着什么</a>
 </h2>
 <p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-cultural-revolution-oral-history-shenyunbiao/" target="nyt-mirror">文革口述史：47中红卫兵忆“阳光灿烂的日子”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/mark-zuckerberg-covers-his-laptop-camera-you-should-consider-it-too/" target="nyt-mirror">扎克伯格为何用胶带遮住电脑摄像头和麦克风？</a>
 </h2>
 <p>为庆祝Instagram增加用户，扎克伯格在Facebook上发了一张照片。一个细心的网友注意到，在照片的背景中他的电脑摄像头和麦克风插口似乎用胶带遮住了。                Hazem Bader/Agence France-Presse — Getty Images                2013年，一名巴勒斯坦黑客指着马克·扎克伯格的Facebook页面。他自称进入过该页面。                由于数十亿人允许他创办的Facebook自由访问他们的个人信息，马克·扎克伯格(Mark Zuckerberg)成了全世界最有影响力的人之一。而反过来，用户只能看到...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人���造梦”变难了，在中国不一样</a>
-</h2>
-<p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
