@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JCOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中俄蒙打造经济走廊 普京再批中蒙大坝项目</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家主席习近平于6月23日至24日在乌兹别克斯坦首都塔什干与俄罗斯总统普京、蒙古国总统额勒贝格道尔吉举行三国元首会晤，之后签署建立中俄蒙三国经济走廊的协议。</p>
+<p>
+国家媒体的报道称，早在2014年中俄蒙三国元首会晤时，习近平就提出建立三国经济走廊建议的倡议，中国企业在两国的投资达150亿美元。</p>
+<p>
+报道还说，习近平在三国元首会晤时表示，三方要落实好钢要内容，推进交通运输、口岸建设、产能、投资、经贸、人文、生态环保等领域的合作。</p>
+<p>
+习近平又称，"三方要积极探讨开展三国跨境经济合作区建设，加强产业对接，推进三国毗邻地区次区域合作，带动三国毗邻地区共同发展。"</p>
+<p>
+协议签署后，普京与额勒贝格道尔吉均表示，俄方与蒙方致力于按照三方发成的共识，共同落实交通运输、基础建设等领域的合作。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19352240/19351159" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19351159_401,00.jpg" alt="Usbekistan SCO-Gipfel in Taschkent - Putin, Jinping & Elbegdorj" title="习近平说，三国共发展"></a>
+<p>习近平说，三国共发展</p>
+</div> <p>
+<b>普京再批援助蒙项目</b></p>
+<p>
+但普京也表示，俄罗斯强烈反对关于中方投巨资在蒙古国建立多座水电站的项目，指该项目将破坏俄罗斯贝尔加湖的生态环境。</p>
+<p>
+周四普京在三国领导人会晤时表示，中方在蒙古国色楞格河投资兴建多座水电站将危及贝尔加湖的生态环境，该河是世界上最深的湖畔。普京建议,俄罗斯可向蒙古国多输送电力，以满足该国的电力需求。</p>
+<p>
+据报道，去年底，中蒙曾发表联合声明，宣布将联合发展大型工业项目，其中包括在蒙古国境内的色楞格河及其支流上建造3座大型水电站。蒙古国还计划在贝尔加湖盆地再建10个大坝，以减少对俄罗斯的能源依赖。中国向该项目提供超过10亿美元的贷款，它也是中国"一带一路"框架下对蒙古国的投资之一。</p>
+<p>
+由于80%的色楞格河河水会在下游流入贝加尔湖，因此修建水电站项目也遭到环保团体的批评。甚至有环保人士警告说，该计划或可能导致贝加尔湖干涸。</p>
+<p>
+早前俄罗斯媒体报道称，在俄蒙最近举行的一次特别会晤中，双方已达成协议，水电站项目立即停止，在所有评估做出决议前不进行项目实施。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JCM6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾华航突然罢工 2万多乘客受影响</a>
 </h2>
 <p>
@@ -844,143 +886,6 @@ Barbara Wesel(伦敦)/Bernd Riegert (布鲁塞尔)</p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBXP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众股东大会  投资者怨气冲天</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）自去年9月大众惊爆出"尾气门"，承认在全球约1100万辆柴油车安装了作弊软件后，股东们如今终于有机会释放出一肚子的怒气和怨言。开幕仪式上就火药味十足：一名怒气冲冲的股东抓起麦克风直接向新大众监事会主席珀奇（Hans Dieter Pötsch）发出批评，对股东大会制定的发言顺序表示不满，他没有被安排在第一个发言，按照计划，这位股东的讲话排在大众监事会主席和CEO之后。</p>
-<p>
-大会上充斥着对大众管理层和管控机制的尖锐批评。在曝光了"尾气门"9个月之后，包括一些大型机构的股东们要求大众做出彻底澄清并采取有效的保障。</p>
-<p>
-最近的大众业务数据显示，重新赢回信任将是一场艰苦的战斗。2016年前五个月销售额比去年同期下降2％，而在美国市场汽车销量大降13％。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18975811">
-<div class="mediaItem" data-media-id="18975811">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160113_002_vw_01f_sd"><input type="hidden" name="file_duration" value="139"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="“重燃美国对大众车的热爱”"><input type="hidden" name="media_id" value="18975811"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="/image/0,,18971475_302,00.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:19</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>“重燃美国对大众车的热爱”</h2>
-<p>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1HcTT%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D+http%3A%2F%2Fdw.com%2Fp%2F1HcTT%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Tumblr-sharing&name=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Weibo-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Renren-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Kaixin-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Digg-sharing&title=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%2Fav-18975811%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '%E2%80%9C%E9%87%8D%E7%87%83%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%A4%A7%E4%BC%97%E8%BD%A6%E7%9A%84%E7%83%AD%E7%88%B1%E2%80%9D', '18975811', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1HcTT</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>“重燃美国对大众车的热爱”</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>大众监事会主席珀奇在会上的态度是道歉、宣传和建立信心。他反驳了大众向金融市场披露造假事件过晚的指责。德国检方在调查时怀疑德国大众汽车公司前总裁文德恩（Martin Winterkorn）和现任品牌总监迪斯（Herbert Diess）向金融市场太晚通报了被曝光的尾气丑闻。同时，珀奇也为存在争议的管理层奖金做出辩护。他也请求股东们的原谅："我想给各位道歉，辜负了你们的信任我们深感遗憾。" 文德恩的后任穆勒（Matthias Müller）也表示："我们不能改变过去，我们能够做的是负责任地处理它。"大众希望成为一个注重诚信和守法的"典范"，他也在会上向股东道歉。</p>
-<p>
-大众创始家族保时捷及皮耶希家族、下萨克森州和卡塔尔酋长国控制着大众约89%表决权股份，因此，尽管众多股东们态度不满，实际上并不会出现任何的意外。</p>
-<p>
-就在大众召开股东大会的前一天，德国联邦金融监管局（Bafin)要求检方，要对大众前董事会披露作弊行为的时间进行调查，表示，不能排除管理层当时为了操纵股价故意给出市场错误讯息，</p>
-<p>
-年度股东大会后大众将马上迎来一个重要的日子，下周二（6月28日），大众须向加利福尼亚一家法院提交对召回的涉"尾气门"60万柴油车的具体补偿方案。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
