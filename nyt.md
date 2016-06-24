@@ -62,7 +62,7 @@
 </h2>
 <p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-cultural-revolution-oral-history-shenyunbiao/" target="nyt-mirror">文革口述史：47中红卫兵忆“阳光灿烂的日子”</a>
 </h2>
