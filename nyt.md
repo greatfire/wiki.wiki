@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-running-tracks-poison-toxic/" target="nyt-mirror">中国官员承诺拆除学校“毒跑道”</a>
+</h2>
+<p>在中国最近的一起公共卫生丑闻中，教育部承诺将在暑假期间检查全国学校的塑胶跑道，拆除不合格产品。橡胶行业专家指出，很多跑道生产商使用劣质材料压低成本。                How Hwee Young/European Pressphoto Agency                北京一所小学的操场。教育部称跑道将受到检查，若发现使用了有毒材料，将被拆除。                北京——中国官员已承诺换下学校用工业废料做的跑道，据报道，这些跑道已让数千名儿童患病。这是在这个遭受从空气污染到土壤污染等各种环境问题困扰的国家发生的最近一起公共卫生丑闻。教育部周三晚间表示，将在暑...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/24britain/" target="nyt-mirror">英国公投决定退出欧盟</a>
 </h2>
 <p>这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。                Francois Lenoir/Reuters                民调显示英国人此前在欧盟公投上存在分歧，                英国公投决定退出欧盟。这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。虽然周四投票前，民调并未显示哪一方有足够优势获胜，但这一结果多少还是令许多英国、欧洲及跨大西洋盟国为之震惊。相关文章:关于英国退欧公投，你应该知道的12个问题退欧留欧，英国普通家庭呈现代际差异联合的欧洲，充满波折的公投历史奥巴马：世界需...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/tornado-yancheng-china/" target="nyt-mirror">强龙卷风袭击江苏盐城，至少98人死亡</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160623/north-korea-missile-test/" target="nyt-mirror">朝鲜导弹技术取得进步：高度与射程增加</a>
 </h2>
 <p>日韩官方称，朝鲜周三试射的第二枚舞水端导弹显示出其技术正在进步。这枚导弹升空高度达620英里，飞行了250英里。前五次试射均是升空即坠海或爆炸。                Shizuo Kambayashi/Associated Press                周二，日本自卫队队员在架设导弹装备。                韩国首尔——韩国分析人士说，朝鲜周三上午将一枚中程弹道导弹发射进入高空，这表明，在两个多月里接连经历了五次失败之后，朝鲜取得了进步。韩国参谋长联席会议办公室在一份声明中说，这枚“舞水端”导弹是从朝鲜首都平壤以东的港口城市元山发射的，导弹在朝鲜与日本之间的水...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/postcard-from-shanghai-disney-chinas-mirror-on-the-wall/" target="nyt-mirror">时报记者亲探迪士尼：在魔法王国反思中央帝国</a>
-</h2>
-<p>在高楼林地的市中心之外，上海迪士尼吸引了包括《纽约时报》记者狄雨霏在内的一批好奇的探访者。她发现，七个小矮人与中国权威主义式的领导人之间，有着某种相似性。                Lam Yik Fei for The New York Times                6月10日，白雪公主在上海迪士尼度假区迎接游客。                                    Didi Kirsten Tatlow                    筷子和薯条可以玩挑棍子游戏。                                        Didi...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
