@@ -44,7 +44,7 @@
 </h2>
 <p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">对美国总统来说，年龄意味着什么</a>
 </h2>
