@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/elvis-madonna-mao-china/" target="nyt-mirror">猫王、麦当娜和毛：“假照片”中的真实认同</a>
+</h2>
+<p>在艺术家张巍看来，媒体和广告塑造了人的身份感，而自我价值是通过和艺人、领袖和英雄相比较来衡量的。他合成了一系列名人的虚拟肖像，称他们塑造了当今中国人的心态。                Zhang Wei                                                    Zhang Wei                    “约翰·F·肯尼迪”                                        Zhang Wei                    “金正恩”                    母亲在剧团里唱歌、跳舞，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/lens/20160624/13lens-picturing-the-remnants-of-anti-chinese-violence/" target="nyt-mirror">重现被人遗忘的美国暴力排华史</a>
 </h2>
 <p>摄影师格雷哈文斯的图片展里没有人物，也没有明显的历史地标。一张张看似平凡的街道、铁路图片默默地提醒人们，100年前曾有成批华人在那些地方被驱逐，被杀戮。                Tim Greyhavens                                本文最初发表于2012年8月13日。很多人通过保护或统计历史遗存，表示对历史的敬意。然而西雅图摄影记者蒂姆·格雷哈文斯(Tim Greyhavens)却向他的受众提出一个挑战，让他们自己补完历史的空白，用这种方式去纪念一个历史片段。100多年前，美国西部曾经发生过一系列排华事件。格雷哈文斯在一个新的网络项目中，根据文件记录...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江苏北部遭冰雹龙卷风袭击，数十人伤亡</a>
 </h2>
 <p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上8点，已造成51人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。据新华社消息，截至晚上8点，已造成51人死亡，多人受伤，具体灾情正在进一步核实中。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人“造梦”变难了，在中国不一样</a>
-</h2>
-<p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
