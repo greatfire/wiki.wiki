@@ -40,6 +40,31 @@ BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投�
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JCEl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Bye-bye EU! 英国“退欧”已成定局</a>
+</h2>
+<p>
+<div>
+（德国之声中文网）截至当地时间周五（6月24日）上午，总共382个选区中超过300个选区的选票已经清点完毕。 官方数据显示，支持“退欧”阵营领先4个百分点。投票率为72%。</div>
+<div>
+BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投胜利。</div>
+<div>
+从目前已知的投票结果来看，英国在是否“退欧”的问题上出现明显分裂。大部分威尔士人投票支持“退欧”，而北爱尔兰和苏格兰则明显支持继续留在欧盟。</div>
+<div>
+支持“退欧”的象征性人物、英国独立党(UKIP)领袖法拉奇(Nigel Farage)在公投结果大局抵定后表示，这是“庶民的胜利”。而在当地时间周四22点，投票站关闭之后不久，他还曾表示，似乎支持“留欧”的阵营将赢得胜利。</div>
+<div>
+而苏格兰自治政府首席部长尼古拉·斯特金（Nicola Sturgeon）则表示，苏格兰将考虑是否进行第二次独立公投。2014年，苏格兰曾举行独立公投，结果是55%选民支持继续留在英国。</div>
+<div>
+英镑和亚洲及澳大利亚股市受此影响大幅下挫。英镑对美元汇率跌至1：1.33，达到三十年来最低点。欧元汇率也出现下滑。日本日经指数下跌8%。</div>
+<div>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</div>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JCBe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投：热议数月久 今朝定乾坤</a>
 </h2>
 <p>
@@ -985,43 +1010,6 @@ uh/stu (dpa, epd)</p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBKD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外派雇员生活成本 香港全球最贵</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）安哥拉首都罗安达曾连续三年当选全球外派雇员生活成本最高的城市。不过，今年，这一榜首位置要让给一个亚洲城市--香港。</p>
-<p>
-由美世（Mercer）咨询公司进行的调查对全球200余个城市的200多项生活开销进行了比较，如住房、饮食、交通和娱乐。</p>
-<p>
-"总体而言，世界各地的价格保持稳定，"美世法国分公司的洛克蒙（Bruno Rocquemont）表示，一个城市的排名主要与汇率的波动相关。美元去年显著走强，而港币与美元挂钩。</p>
-<p>
-日元的走强则推动东京成为世界第五大最昂贵的外派雇员居住地。排名第三和第四的是苏黎世和新加坡。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19348105/18299668" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18299668_404,00.jpg" alt="China Wirtschaft Symbolbild" title="上海排名全球第七"></a>
-<p>上海排名全球第七</p>
-</div> <p>
-上海排名第7，北京排名第10。</p>
-<p>
-德国城市中最贵的是慕尼黑。排名77，法兰克福排名88，柏林排名100，杜塞尔多夫排名107位。</p>
-<p>
-受美元走强的影响，多个美国城市也纷纷上榜。</p>
-<p>
-相反，货币贬值国家的城市则生活成本降低。最极端的例子是莫斯科，从排名17位直落至67位。</p>
-<p>
-209个城市的排行榜榜尾是纳米比亚首都温得和克。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

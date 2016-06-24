@@ -56,7 +56,7 @@
 </h2>
 <p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">对美国总统来说，年龄意味着什么</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>香港廉政公署起诉泛民主派立法会议员“长毛”梁国雄公职人员行为失当罪，指控他隐瞒一笔来自壹传媒集团创办人黎智英的捐款。梁和黎都是“占中”核心人物。                Anthony Wallace/Agence France-Presse — Getty Images                立法会议员梁国雄（中）曾经是“占中”运动的核心人物之一。                香港——香港立法会的一名反对派议员周四被逮捕、并被指控未申报或披露来自黎智英的25万港元（约合3.2万美元）捐款，黎智英是一位直言不讳的媒体大亨，常批评北京政府。这位立法会议员是梁国雄，因留着长头发，外...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/24britain/" target="nyt-mirror">英国退欧成定局，震动西方政治经济秩序</a>
+</h2>
+<p>英国成为首个退出欧盟的国家。这一决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治秩序。结果公布后，金融市场震荡，英镑大幅贬值。                Toby Melville/Reuters                                伦敦——英国公投决定退出欧盟。这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治秩序。周五早间，英国382个大小城市中已有309个报告了投票结果，脱欧阵营的得票率是52%，领先对方的48%得票率。凌晨4点45分不到，已统计有1310万张票支持脱欧，有1220万票支持留下；BBC预测脱欧阵营获胜。...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160622/at-disney-reality-shadows-a-fantasy-world/" target="nyt-mirror">迪士尼给美国人“造梦”变难了，在���国不一样</a>
 </h2>
 <p>现实阴影下，迪士尼越来越难动员美国人为带有乌托邦色彩的主题公园概念埋单。但中国游客没有遭遇过大规模袭击，没有在人群聚集时的心理压力，仍能被梦幻感吸引和打动。                European Pressphoto Agency                上周新开业的上海迪士尼度假区上空绽放的烟火。                                    Spencer Platt/Getty Images                    佛罗里达州奥兰多，迪士尼世界内一家酒店附近的沙滩上，新增添了提醒游人防范鳄鱼和蛇的警示牌。               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160623/north-korea-missile-test/" target="nyt-mirror">朝鲜导弹技术取得进步：高度与射程增加</a>
-</h2>
-<p>日韩官方称，朝鲜周三试射的第二枚舞水端导弹显示出其技术正在进步。这枚导弹升空高度达620英里，飞行了250英里。前五次试射均是升空即坠海或爆炸。                Shizuo Kambayashi/Associated Press                周二，日本自卫队队员在架设导弹装备。                韩国首尔——韩国分析人士说，朝鲜周三上午将一枚中程弹道导弹发射进入高空，这表明，在两个多月里接连经历了五次失败之后，朝鲜取得了进步。韩国参谋长联席会议办公室在一份声明中说，这枚“舞水端”导弹是从朝鲜首都平壤以东的港口城市元山发射的，导弹在朝鲜与日本之间的水...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
