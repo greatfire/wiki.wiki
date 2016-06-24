@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/israel-rabbinate-jewish-conversion/" target="nyt-mirror">在美国皈依犹太教的特朗普女儿，算犹太人吗？</a>
+</h2>
+<p>由于以色列拉比不认可美国的非正统派犹太教分支，一名皈依的美国女性在以色列结婚时受阻。事件引发人们关于伊万卡·特朗普的犹太人身份能否在以色列全境获得认可的怀疑。                Ruth Fremson/The New York Times                曼哈顿正统派犹太会堂Kehilath Jeshurun的拉比哈斯克尔·卢克斯坦，摄于2009年。                耶路撒冷——长期以来，以色列大拉比的批评者一直抱怨很多改信犹太教的美国人很难在以色列获准结婚。现在，有一个牵涉名人的此类案例，可能会破解大拉比制度下长期以来关于哪些外国拉比可以获准主持皈依...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/brexit-financial-economic-impact-leave/" target="nyt-mirror">史无前例：英国退欧震动全球市场</a>
 </h2>
 <p>面对世界格局的又一次剧变，全球市场对英国退出欧盟作出了避险反应：英镑跳水，各国股市震荡。反移民思潮和分离主义运动料将更加高涨，60年的欧洲一体化面临危机。                Eugene Hoshiko/Associated Press                周五，在东京一家证券公司的屏幕上显示的汇率。                • 英国退出欧盟的决定震动全球市场，释放出巨大的不确定性。• 英镑贬值至1985年以来的最低点。• 投资人逃离风险资产，转向美元和日元。• 反复遭受打击的欧盟还能撑多久？没人真正知道接下来会怎样。但人们的集体猜想指向一个乌云密布的未来。英国周四...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/24britain/" target="nyt-mirror">英国退欧成定局，震动西方政治经济秩序</a>
 </h2>
 <p>英国成为首个退出欧盟的国家。这一决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治秩序。结果公布后，金融市场震荡，英镑大幅贬值。                Toby Melville/Reuters                                伦敦——英国公投决定退出欧盟。这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治秩序。周五早间，英国382个大小城市中已有309个报告了投票结果，脱欧阵营的得票率是52%，领先对方的48%得票率。凌晨4点45分不到，已统计有1310万张票支持脱欧，有1220万票支持留下；BBC预测脱欧阵营获胜。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160623/hands-off-my-smiley-face-emoji-become-corporate-tools/" target="nyt-mirror">科技公司用Emoji“绑架”了我们吗？</a>
-</h2>
-<p>苹果将出新功能，iPhone用户打字后“点，点，点”，文字就会变成表情符。大牌明星相继推出个性表情包，在流行和淘汰的交替背后，是科技公司和快消品牌的精心策划。                Emojipedia                                                    Apple                                        上周，在苹果(Apple)的年度新技术展示会——全球开发者大会(Worldwide Developers Conference)上，该公司宣布，一项特殊的输入功能将很快出现在你身边的iPhone上...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
