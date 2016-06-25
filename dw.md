@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDVP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">里约兴奋剂检测实验室被叫停</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）世界反兴奋剂机构（WADA）在奥运会开幕6周前宣布，关停在里约热内卢的这家兴奋剂检测实验室。该机构称，关停的原因是，这家实验室不符合国际标准。眼下，实验室禁止任何血样和尿样分析。不过里约该实验可以在21天时间内向瑞士的国际体育仲裁法庭提起上诉。</p>
+<p>
+世界反兴奋剂组织主席尼格里（ Olivier Niggli）表示，"在此期间，世界反兴奋剂组织奖和里约实验室紧密合作，解决已发现的问题。"尼格里表示，"只有实验室在满足纪律委员会的整改要求后，才能解除对实验室的禁令。这样做是确保赴里约参赛的奥运选手获得可信检测数据的最佳解决办法。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356487/18849167" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849167_401,00.jpg" alt="Weltverband IAAF Leichtathletik Doping Skandal Russland" title="俄罗斯兴奋剂检测实验室被指“存在问题”"></a>
+<p>俄罗斯兴奋剂检测实验室被指“存在问题”</p>
+</div> 
+<p>
+<b>转移样本</b></p>
+<p>
+暂停检测的期限暂为6个月，但在此之前，如世界反兴奋剂组织经审查合格后可做出提前解除禁令的决定。同时，世界反兴奋剂组织称，直到获得新的通知前，实验室的样本将被安全快速的转移到其他机构进行检测。此前，北京和莫斯科的兴奋剂检测实验室也遭世界反兴奋剂组织暂停。</p>
+<p>
+<b>实验室希望奥运前重开</b></p>
+
+<p>
+本应负责对5000个奥运选手样本进行检测的这间实验室已经不是第一次发现出问题了。2014年足球世界杯时，里约热内卢这间实验室也没有正常运转。所有生物样本只能送到瑞士洛桑的一个实验室。原因是，2013年8月，里约这间实验室的世界反兴奋剂组织认证资格遭取消。之后为获得资格证书，该实验室花费5000万欧元更新了设施，并培训了超过90名检测技术人员。</p>
+<p>
+实验室透过世界反兴奋剂组织表示，希望实验室可以在WADA审核之后于7月恢复正常运转。</p>
+
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDTs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退盟   卡梅伦成替罪羊</a>
 </h2>
 <p>
@@ -853,44 +891,6 @@ BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JCBe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投：热议数月久 今朝定乾坤</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在英国首都伦敦，许多人在6月23日这天都冒雨前往投票站。本台记者前往伦敦进行报道时发现，在投票日当天清晨，地铁站里还有为"留欧"做宣传的志愿者。接受采访的一名年轻男子表示，他希望提醒人们参加投票： "支持留欧的群体积极参加选举非常重要，我怕他们中的许多人都不去投票。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19351418/19349425" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19349425_404,00.jpg" alt="Großbritannien Brexit EU Referendum David Cameron und seine Frau" title="卡梅伦偕妻子参加投票"></a>
-<p>卡梅伦偕妻子参加投票</p>
-</div> <p>
-总共4650万注册选民可以在周四参加公投。普遍认为，投票率越高，英国留在欧盟的可能性就越大。选前的大多民调显示，支持"退欧"和反对"退欧"的人数旗鼓相当。英国法律允许在投票当日举行竞选活动。直到当地时间周四晚22：00投票站关闭，两个阵营都可以继续拉票。</p>
-<p>
-公投当天英国股市上涨，英镑兑美元汇率上涨，国际原油价格上涨，法新社援引德国商业银行原油分析师卡斯滕·弗里奇（Carsten Fritsch）表示：“虽然民调显示双方支持率不相上下，但市场坚信，亲欧派将取得胜利。”</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19351418/19349780" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19349780_404,00.jpg" alt="Großbritannien Brexit EU Referendum Wähler" title="总共4650万注册选民可以在周四参加公投"></a>
-<p>总共4650万注册选民可以在周四参加公投</p>
-</div> <p>
-在投票这一天，英国首相卡梅伦惜字如金，他周四与妻子现身投票站仅说了一句"早安"。英国退欧无疑对他来说是一大打击，这种结果也或会让欧盟陷入前所未有的危机。</p>
-<p>
-在保加利亚进行访问的德国总统高克也就英国公投进行了表态："我们应从危机中汲取经验教训，继续讨论我们在欧洲未来的生活方式。……关于所谓英国退欧的讨论中最好的部分是讨论的本身。"它让对欧盟暗自不满的情绪公开化。</p>
-<p>
-德国总理默克尔希望英国能留在欧盟，她与奥地利总理克里斯蒂安·科安（Christian Kern)举行联合新闻发布会时表示："我们当然希望看到英国依旧是欧盟一部分这个结果。"她还补充表示，无论英国公投结果如何，在未来期待一个统一的欧洲和所有欧盟成员的共同合作。她说，欧洲应共同且在心平气和的情况下对投票结果进行讨论。欧盟峰会将在下周二和周三就英国公投结果进行商讨。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
