@@ -85,7 +85,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海基会董事长至今难产</a>
 </h2>
@@ -159,7 +159,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDTs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退盟   卡梅伦成替罪羊</a>
 </h2>
@@ -257,7 +257,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林-巴黎寻求新开端</a>
 </h2>
