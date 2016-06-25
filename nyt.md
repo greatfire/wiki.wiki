@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/the-week-in-pictures-june-24-2016/" target="nyt-mirror">一周图片精选：伦敦公投站的英国老兵</a>
+</h2>
+<p>奥兰多枪击事件后的葬礼；美国一处峡谷发生大火；战火中的伊拉克重镇；斋月中的穆斯林；陷入饥饿的委内瑞拉……一周图片带你了解本周的重要新闻事件。                Adam Ferguson for The New York Times                英国伦敦。周四下午，切尔西老兵们就英国是否应该留在欧盟投票后，离开了位于伦敦的投票站。                奥兰多枪击事件后的葬礼；美国一处峡谷发生大火；战火中的伊拉克重镇；斋月中的穆斯林；陷入饥饿的委内瑞拉……一周图片带你了解本周的重要新闻事件。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 2分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-running-tracks-poison-toxic/" target="nyt-mirror">中国官员承诺拆除学校“毒跑道”</a>
 </h2>
 <p>在中国最近的一起公共卫生丑闻中，教育部承诺将在暑假期间检查全国学校的塑胶跑道，拆除不合格产品。橡胶行业专家指出，很多跑道生产商使用劣质材料压低成本。                How Hwee Young/European Pressphoto Agency                北京一所小学的操场。教育部称跑道将受到检查，若发现使用了有毒材料，将被拆除。                北京——中国官员已承诺换下学校用工业废料做的跑道，据报道，这些跑道已让数千名儿童患病。这是在这个遭受从空气污染到土壤污染等各种环境问题困扰的国家发生的最近一起公共卫生丑闻。教育部周三晚间表示，将在暑...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/led-zeppelin-did-not-steal-stairway-to-heaven-jury-says/" target="nyt-mirror">一桩摇滚神曲抄袭案，“齐柏林飞艇”赢了</a>
 </h2>
 <p>名曲《通向天堂的阶梯》被指控“剽窃”一支无名乐队的歌曲前奏中的和弦，该案引发了音乐界关于版权保护限度的讨论。最终，联邦法院宣布“齐柏林飞艇”获胜。                Evan Agostini/Invision, via Associated Press                “齐柏林飞艇”的吉米·佩奇（左）与罗伯特·普朗特。两人作证说，在这场诉讼之前，他们根本不熟悉《金牛座》这首歌。                洛杉矶——它很长，它是经典，而且，这个星期四，法庭宣布它是原创的。一个联邦陪审团宣判，“齐柏林飞艇”(Led Zeppelin)的摇滚名曲《通向天堂的阶梯》(S...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取代人类成微信敏感话题</a>
-</h2>
-<p>中国不可公开讨论之事又多了几样：带衬垫的文胸致癌、地球即将进入六日黑暗期、机器人取代人类劳动力。共产党官方意见的忠诚卫士似乎把注意力转到了更为世俗的事情上。                    Illustration by Cari Vander Yacht                                         在今天的中国，不可公开讨论之事的清单上又多了几样：带衬垫的文胸致癌。地球即将进入六日黑暗期。机器人很快就要在所有产业大行其道，取代所有人类劳动力。多伦多大学(University of Toronto)“公民实验室”(Citizen Lab)的研究显示，包...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
