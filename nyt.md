@@ -82,6 +82,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取���人类成微信敏感话题</a>
+</h2>
+<p>中国不可公开讨论之事又多了几样：带衬垫的文胸致癌、地球即将进入六日黑暗期、机器人取代人类劳动力。共产党官方意见的忠诚卫士似乎把注意力转到了更为世俗的事情上。                    Illustration by Cari Vander Yacht                     点击可查看动图。                    在今天的中国，不可公开讨论之事的清单上又多了几样：带衬垫的文胸致癌。地球即将进入六日黑暗期。机器人很快就要在所有产业大行其道，取代所有人类劳动力。多伦多大学(University of Toronto)“公民实验室”(Citizen Lab...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160624/supreme-court-affirmative-action-university-of-texas/" target="nyt-mirror">法院裁定：族裔可继续成为美大学招生考虑因素</a>
 </h2>
 <p>最高法院驳回了得克萨斯大学奥斯汀分校一个具有种族意识的招生计划所遭受的挑战，这代表着平权的重大胜利，大学可继续把族裔作为招生的考虑因素，以确保学生的多元化。                J. Scott Applewhite/Associated Press                去年12月，阿比盖尔·费希尔（右）与“公平代表计划”主管爱德华·布鲁姆在华盛顿最高法院进行口头辩论后离开。她称得克萨大学奥斯汀分校因为她的种族而没有录取她。                华盛顿——本周四，得克萨斯大学奥斯汀分校(University of Texas at Austin)一个具有种族意识的...</p>
@@ -98,7 +104,7 @@
 </h2>
 <p>2014年，奥巴马总统下令允许近500万非法移民在美国境内合法工作。周四，最高法院以4比4的票数维持判定：奥巴马逾越总统职权。相关行政令在任期剩余时间内冻结。                Stephen Crowley/The New York Times                2014年11月，奥巴马在空军一号上签署了关于移民问题的总统令。                华盛顿——那次总统权力的主张体现出了宏大的规模。在2014年感恩节前夕，奥巴马总统大笔一挥，下令允许近500万非法移民“走出阴影”，在美国境内合法工作。当时，奥巴马站在三年前他宣布奥萨马·本·拉登(Osama bi...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/israel-rabbinate-jewish-conversion/" target="nyt-mirror">特朗普的女儿在美国皈依犹太教，算犹太人吗？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/hong-kong-long-hair-jimmy-lai/" target="nyt-mirror">香港廉政公署起诉泛民主派立法会议员梁国雄</a>
 </h2>
 <p>香港廉政公署起诉泛民主派立法会议员“长毛”梁国雄公职人员行为失当罪，指控他隐瞒一笔来自壹传媒集团创办人黎智英的捐款。梁和黎都是“占中”核心人物。                Anthony Wallace/Agence France-Presse — Getty Images                立法会议员梁国雄（中）曾经是“占中”运动的核心人物之一。                香港——香港立法会的一名反对派议员周四被逮捕、并被指控未申报或披露来自黎智英的25万港元（约合3.2万美元）捐款，黎智英是一位直言不讳的媒体大亨，常批评北京政府。这位立法会议员是梁国雄，因留着长头发，外...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/led-zeppelin-did-not-steal-stairway-to-heaven-jury-says/" target="nyt-mirror">一桩摇滚神曲抄袭案，“齐柏林飞艇”赢了</a>
-</h2>
-<p>名曲《通向天堂的阶梯》被指控“剽窃”一支无名乐队的歌曲前奏中的和弦，该案引发了音乐界关于版权保护限度的讨论。最终，联邦法院宣布“齐柏林飞艇”获胜。                Evan Agostini/Invision, via Associated Press                “齐柏林飞艇”的吉米·佩奇（左）与罗伯特·普朗特。两人作证说，在这场诉讼之前，他们根本不熟悉《金牛座》这首歌。                洛杉矶——它很长，它是经典，而且，这个星期四，法庭宣布它是原创的。一个联邦陪审团宣判，“齐柏林飞艇”(Led Zeppelin)的摇滚名曲《通向天堂的阶梯》(S...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
