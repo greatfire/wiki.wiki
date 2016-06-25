@@ -86,7 +86,7 @@
 </h2>
 <p>中国不可公开讨论之事又多了几样：带衬垫的文胸致癌、地球即将进入六日黑暗期、机器人取代人类劳动力。共产党官方意见的忠诚卫士似乎把注意力转到了更为世俗的事情上。                    Illustration by Cari Vander Yacht                     点击可查看动图。                    在今天的中国，不可公开讨论之事的清单上又多了几样：带衬垫的文胸致癌。地球即将进入六日黑暗期。机器人很快就要在所有产业大行其道，取代所有人类劳动力。多伦多大学(University of Toronto)“公民实验室”(Citizen Lab...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160624/supreme-court-affirmative-action-university-of-texas/" target="nyt-mirror">法院裁定：族裔可继续成为美大学招生考虑因素</a>
 </h2>
