@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDXr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦继任者之战开张 热门人选有哪些？</a>
+</h2>
+<p>
+<p>
+《德国之声中文网）从宣布在今年10月保守党大会之际辞去首相职务的一刻起，卡梅伦就已经是一只"跛脚鸭"。可能的候选人之间将展开激烈竞争。所有迹象显示，鉴于多数公民选择了"退盟"，保守派阵营将选举一名欧洲怀疑派人士担任党首和政府首脑。</p>
+<p>
+<b>挑战</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/19340828" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19340828_404,00.jpg" alt="Großbritannien Premierminister David Cameron NEU" title="谁会是我的继任？"></a>
+<p>谁会是我的继任？</p>
+</div>
+<p>作为卡梅伦可能的继任，其首要任务是整合分裂的国家和保守党，表现出一名能胜任与欧盟谈判退出事宜的候选人形象。对任何一位新首相而言，这都将是一个巨大挑战。在有了此次痛苦、导致极端化的公投之后，更是如此。围绕公投争议，党内同仁和朋友之间早已发生激烈的个人冲突。2013年，卡梅伦在党内欧洲怀疑派的压力下宣布3年后的6月23日就英国是否退出欧盟举行全民公投，意图平息内部争议。结果却是惨败，"损了夫人又折兵"-欧盟沦入迄今最大危机，他自己的政治生涯亦被葬送。</p>
+<p>
+即使新首相不来自党内右翼，日子也绝不会轻松，因为受到胜利的鼓舞的欧洲怀疑派们会要求在同欧盟的谈判中采取强硬立场，绝不轻易妥协。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/19351605" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19351605_404,00.jpg" alt="London Boris Johnson EU-Referendum Stimmabgabe" title="前伦敦市长约翰逊"></a>
+<p>前伦敦市长约翰逊</p>
+</div>
+<p>数十年来，英国保守党内一直存在欧盟反对派和支持派之间的路线之争。而这一冲突还会因此次全民公投十分接近的最终结果而继续，毕竟，48%的公民选择留在欧盟内。</p>
+<p>
+那么，可能的候选人都有哪些呢？在伦敦权力走廊内层出不穷的猜测中，鲍里斯·约翰逊（Boris Johnson）这一名字自然首先被提出。</p>
+<p>
+<b>前伦敦市长约翰逊</b></p>
+<p>
+同卡梅伦一样，这位颇具个人魅力的前伦敦市长是精英寄宿学校-伊顿公学和牛津大学毕业生。他被公认为是卡梅伦的热门继承者候选人。作为"退出"运动的智力型头脑，目下，他手上握有全部王牌。持续了４个月的公投宣传战为他提供了公开表现自己的充分机会。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/18083209" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18083209_404,00.jpg" alt="Großbritannien erhöhte Terrorgefahr Rede Theresa May 24.11.2014" title="内政大臣梅"></a>
+<p>内政大臣梅</p>
+</div>
+<p>"鲍里斯"出口成章、精力充沛、干练、风趣，也吸引了那些本来不看好保守党政治家的众多选民。喜欢他的英国人所在多有。不过，关于他的弱点，现在也有公开讨论。这些弱点中包括：某种肤浅、不擅深究复杂事物的细节。即使是很多粉丝也怀疑，他们的这位喜欢以不拘小节的丑角形象出现的"鲍里斯"是否具备担任首相所需的那份尊严。</p>
+<p>
+<b>司法大臣米夏埃尔·戈夫</b></p>
+<p>
+司法大臣米夏埃尔·戈夫（Michael Gove）是另一位潜在的候选人。虽然他过去曾表示，对最高的政府职位本无兴趣，但同时也说过，若约翰逊无心于此，他会出马。戈夫曾担任过教育部长，被公认为精明能干，不过，亦因公开场合下惯常表现出偏执态度而得罪不少人。就像不原谅约翰逊一样，党内温和派人士不会原谅他，因为，两人在"退盟"争论中与卡梅伦作对，从而成为卡梅伦辞职的原因之一。</p>
+<p>
+<b>内政大臣特雷西亚·梅</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/19062523" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19062523_404,00.jpg" alt="London Außenminister Philip Hammond Downing Street in London" title="外交大臣哈蒙德"></a>
+<p>外交大臣哈蒙德</p>
+</div>
+<p>现任内政大臣特雷西亚·梅（Theresa May）亦可能成为候选人。数月来，这位女政治家明智地选择了谨慎态度，避免尴尬：公开场合，表现出忠诚；在非正式场合则发出对欧洲怀疑派有高度同情的信号。梅执掌内政部以来，政绩显著，自她任职以来，英国未再发生大的恐怖袭击事件。她被认为能力超强，不过，同时也被视为冷漠、精于算计。</p>
+<p>
+<b>外交大臣哈蒙德</b></p>
+<p>
+迄今被认为相当苍白的现任外交大臣菲利普·哈蒙德（Philip Hammond）也有可能获得某种机会，替代在很长时间里被视为卡梅伦最大热门后继者的财政大臣奥斯本（George Osborne），进入候选人名单。哈蒙德早有欧洲怀疑者色彩，但数星期来，他相当克制，没有对留盟派发出尖锐攻击。</p>
+
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海基会董事长至今难产</a>
 </h2>
 <p>
@@ -228,7 +298,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟“创始国”要求英国立即启动退盟</a>
 </h2>
@@ -275,7 +345,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟“创始国”外长聚首寻求新开端</a>
 </h2>
@@ -316,7 +386,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧之后：奥巴马强调德美紧密合作</a>
 </h2>
@@ -865,29 +935,6 @@ rechts
 中国媒体也在关注英国脱欧可能对中国产生的影响。复旦大学欧洲问题研究中心主任丁纯24日在接受《环球时报》记者采访时表示，对于中国来说，英国脱欧的影响亦有两面性。中国一直希望英国能在中欧关系中发挥更大的作用，尤其是人民币国际一体化、金融等领域，都希望借英国成为"桥头堡"，然后进一步进入欧洲，从这一角度来说，英国脱欧或许会为中英、中欧关系带来一些不利影响。但从另一方面，脱欧之后，英国很可能需要加强和中国这个世界第二大经济体的合作，且脱离欧盟可以使英国不再为欧盟的一些规定而约束，为中英合作带来更大的机会。</p>
 <p>
 <em>摘编自其他媒体的内容，不代表德国之声的立场或观点。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JCEl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体预测：英国“退欧”已成定局</a>
-</h2>
-<p>
-<div>
-（德国之声中文网）截至当地时间周五（6月24日）上午，总共382个选区中超过300个选区的选票已经清点完毕。 官方数据显示，支持“退欧”阵营领先4个百分点。投票率为72%。</div>
-<div>
-BBC，ITV和天空新闻均发表预测称，“退欧”阵营将获得公投胜利。</div>
-<div>
-从目前已知的投票结果来看，英国在是否“退欧”的问题上出现明显分裂。大部分威尔士人投票支持“退欧”，而北爱尔兰和苏格兰则明显支持继续留在欧盟。</div>
-<div>
-苏格兰自治政府首席部长尼古拉·斯特金（Nicola Sturgeon）已经表示，苏格兰将考虑是否进行第二次“脱离英国”的全民公投。</div>
-<div>
-英镑和亚洲及澳大利亚股市受此影响大幅下挫。</div>
-<div>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</div>
 </p>
 <p>
 	<small> ============== 1天前</small>
