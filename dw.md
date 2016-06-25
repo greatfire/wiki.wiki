@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林-巴黎寻求新开端</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在英国全民公投决定退盟后，德法两国显示强烈愿望，共同为欧盟的进一步发展作出努力。联邦德国外长施泰因迈尔在今天（6月25日）一期的《星期日法兰克福汇报》上表示，此刻，欧洲需要知道行进方向，"法德两国对此负有特殊责任"。</p>
+<p>
+<b>建设"灵活联盟"</b></p>
+<p>
+《星期日法兰克福汇报》报道说，施泰因迈尔和法国外长艾罗（Jean-Marc Ayrault）周六在柏林向意大利、荷兰、卢森堡及比利时4国外长提出一份相关文件，进行磋商。这6个国家是欧盟前身-欧洲经济共同体的创始成员。报道称，德法两国外长在该文件中提出建设一个"灵活欧盟"建议。文件指出，欧盟欧盟成员不愿走使联盟日趋紧密的道路，因此，应为这一立场提供空间。</p>
+<p>
+<b>"倾听信息"</b></p>
+<p>
+施泰因迈尔外长此前在接受电视采访时作了某些解释。他指出，德法两国的这一动议是对这一问题的回答："我们在未来数天和数月内应传达何种信息"，因为，在有了英国全民公投这一结果后，"我们绝不能忽视这一公投传达出来的信息，继续跨出融合进程大步伐"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356288/19234495" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19234495_404,00.jpg" alt="Deutschland Steinmeier und Ayrault bei Syrien-Gespräch in Berlin" title="德国外长施泰因迈尔和法国外长艾罗"></a>
+<p>德国外长施泰因迈尔和法国外长艾罗</p>
+</div>
+<p>这位德国首席外交官提醒说，欧盟各国政府必须"倾听人民的声音"。他说，他相信，接下来有关欧盟前景的磋商将围绕这3大议题进行：恐怖主义时代的安全、欧洲政治庇护及移民政策、就业与经济增长。</p>
+<p>
+<b>巴黎希望有一个更有效力的欧盟</b></p>
+<p>
+法国外长艾罗在巴黎表示，法德两国应使欧盟更有效力。他指出，寻求使欧盟更有效运作的具体解决办法至关重要。他强调，问题不在于如何使成员国的主权更多转让给布鲁塞尔。他警告说，如果仅以此为努力方向，就会出现一切都受阻的风险。</p>
+<p>
+艾罗外长透露，过去数月内，他与施泰因迈尔在相关议题上费了大量心力，取得了具体结果，并将分别交由奥朗德总统和默克尔总理审议。</p>
+<p>
+下周一，奥朗德和默克尔将在柏林会晤，就英国退盟公投带来的影响举行磋商。</p>
+
+
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧之后：奥巴马强调德美紧密合作</a>
 </h2>
 <p>
@@ -122,7 +163,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚投行正式通过首批融资案 没有中国项目</a>
 </h2>
@@ -817,53 +858,6 @@ Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这
 <i>戴昕昊(</i><i>Thomas Eder</i><i>),墨卡托中国研究中心（</i><i>Merics</i><i>）研究员，著有《中俄在中亚地区关系：能源政策、北京的新自信与21世纪地缘政治》（</i><i>China-Russia Relations in Central Asia. Energy Policy, Beijing's New Assertiveness and 21</i><i>st</i> <i>Century Geopolitics</i><i>），研究重点为中国外交政策、中国与国际法。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBtf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">医院护工连环杀人  只求证明自己能力</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)在奥尔登堡警察局长居默(Johann Kühme)本周三召开新闻发布会之前，尼尔斯就已经被认为是二战后德国罪行最为严重的杀人犯之一。而在新闻发布会之后，也许可以删去"之一"两字。居默透露，目前的调查结果显示，尼尔斯至少在德尔蒙霍斯特(Delmenhorst)以及奥尔登堡(Oldenburg)两地的医院杀害了33名病人；这名医院护工的杀人方式是向病人注射高剂量的阿义马林、钾等药物，导致病人心律失常而死。下萨克森州高级检察院表示，由于可能需要开棺验尸，调查工作有可能无法在今年内完成。</p>
-<p>
-目前，警方以及检察院都还无法确证尼尔斯到底杀了多少人。目前，德尔蒙霍斯特医院的重症监护病房内，平均每年有约80名病人过世。而当年尼尔斯在此工作期间，这个数字却是目前的两倍。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%89%8D%E6%8A%A4%E5%A3%AB%E5%9B%A0%E8%BF%9E%E7%8E%AF%E8%B0%8B%E6%9D%80%E6%A1%88%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81/a-18283636" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国前护士因连环谋杀案被判终身监禁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国男护士尼尔斯·H.可能是德国战后以来最恶劣的连环杀手。他承认在担任护士期间向多名病患注射过量药物，造成30名病患死亡。奥尔登堡法院周四以杀人罪判处其无期徒刑。 (26.02.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-调查人员已经对该医院的99名过世病人进行了开棺验尸，并且在其中27具遗体中发现了阿义马林的成分。加上此前已经判决的谋杀案中的6名受害者，尼尔斯总共向至少33名重症监护病人注射了过量的阿义马林。</p>
-<p>
-另外，还有一名独立调查人员指出，尼尔斯可能还在奥尔登堡的医院里向病人注射了钾。高级警官施密特(Arne Schmidt)指出，尼尔斯这样做是为了此后能够对病人实行抢救。调查人员现在还未确认尼尔斯是否还使用过其他药物。</p>
-<p>
-施密特同时也承认，尼尔斯到底杀害了多少人，也许永远无法为人知晓。他表示，尼尔斯任职期间，德尔蒙霍斯特医院内过世的病人中，有100多人已经被火化。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19350303/19347625" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19347625_404,00.jpg" alt="Deutschland PK zum Fall des ehemaligen Krankenpflegers Niels H. Oberstaatsanwältin Daniela Schiereck-Bohlmann" title="检察官希莱克-博尔曼:尼尔斯的作案动机始终是想要证明自己的能力"></a>
-<p>检察官希莱克-博尔曼:尼尔斯的作案动机始终是"想要证明自己的能力"</p>
-</div> 
-<p>
-根据目前的调查结果，德尔蒙霍斯特医院内，一名护工当班期间接连去世两名病人的情况，几乎只出现在尼尔斯身上。该院还出现过九次在一个值班期内接连去世3名病人的情况，而当时的当班护工都是尼尔斯。州高级检察院表示，尼尔斯对上述案情"供认不讳"。检察官希莱克-博尔曼(Daniela Schiereck-Bohlmann)说，尼尔斯的作案动机始终是"想要证明自己的能力"。她还表示，检方将结合新的证据，再次对尼尔斯提起公诉；不过，最终的判决结果依然会是终身监禁。</p>
-<p>
-此外，奥尔登堡警察局长居默还严厉指责了两地医院的负责人。他说："种种不正常情况，医院方面都是知晓的，但为什么不通知警察以及检察院？" 居默猜测，医院负责人想通过隐瞒事实的做法来维护医院的声誉。不过，检察官希莱克-博尔曼并没有透露是否会对医院负责人提起公诉。</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
