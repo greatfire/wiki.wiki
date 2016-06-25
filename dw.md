@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDTs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退盟   卡梅伦成替罪羊</a>
+</h2>
+<p>
+
+<p>
+（德国之声中文网）直至最后一刻都在疾呼"英国留盟"的欧盟委员会主席容克难抑胸中块垒，在德国发行量最大的《图片报》上一吐为快："要是哪个人从周一到周六尽在那里骂欧盟，及至周日，人们自然不会相信他会是铁杆欧洲派"。容克此言明显隐射卡梅伦在全民公投问题上所扮演的角色。作为首相，卡梅伦虽首先倡议公投，但同时又始终呼吁英国留在欧盟内。而现在，鉴于英国公民们作出别样选择，卡梅伦宣布今年10月辞职。</p>
+
+<p>
+<b>"把欧盟当人质"</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356392/19352499" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19352499_404,00.jpg" alt="Brexit David Cameron" title="卡梅伦宣布10月辞职。（2016.6.24）"></a>
+<p>卡梅伦宣布10月辞职。（2016.6.24）</p>
+</div>
+<p>对欧盟议会议长舒尔茨而言，这一辞职日期太晚。他在德国电视台上抨击说，卡梅伦计划迟至秋季才走人，实在"闻所未闻"。这位德国社民党籍政治家指出，卡梅伦这一计划其实是"使整个欧洲再度被英国保守党内部争议扣作人质"。</p>
+
+<p>
+舒尔茨指出，还在卡梅伦3年前为平息党内竞争对手而提出公投建议时，他就表示过，此举是将整个欧洲扣为其战术谈判的人质。而在英国人经由公投做出与自己之所愿相反的退盟决定后，卡梅伦又再度将欧洲扣为人质，要一直等到10月份保守党大会召开。舒尔茨强调指出，如果真的愿意，完全可以安排明天就召集党会。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356392/19352866" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19352866_404,00.jpg" alt="Brüssel PK Brexit Jean-Claude Juncker" title="欧委会主席容克"></a>
+<p>欧委会主席容克</p>
+</div>
+<p>德国外长施泰因迈尔也指责英国政府将欧盟成员国身份当儿戏。他在接受一项电视采访时同样提醒说，全民公投的起因是卡梅伦保守派执政党内的纷争。社民党籍的施泰因迈尔毫不客气地指出，英国 "政府以欧洲命运作筹码赌博，结果输了"。</p>
+<p>
+德国基民盟籍的欧盟议会外交委员会主席布洛克（Elmar Brook）在接受德国之声电视台采访时表示，卡梅伦缺乏可信度。他指出，一个人可不能10年一贯制传播欧盟如何糟糕，却突然有一天宣称，英国应留在欧盟内。</p>
+
+<p>
+<b>容克要求尽快厘清</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356392/19160764" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19160764_404,00.jpg" alt="Belgien EU Gipfel Martin Schulz" title="欧盟议会议长舒尔茨"></a>
+<p>欧盟议会议长舒尔茨</p>
+</div>
+<p>欧委会主席容克要求英国政府立即就"退盟"事宜举行谈判。他说，他无法理解，伦敦当局何以要等到10月份才能就送交正式退盟信件作出决定。容克在接受德国电视台采访时表示，若是他，会即刻送出。</p>
+<p>
+根据欧盟章程，自正式提请退出起算，在两年时间内，伦敦政府必须同欧盟谈判松绑双边关系事宜。</p>
+<p>
+有关报道称，英国退盟营垒中有部分人算计着，英国将获得更长过渡期，时间将延续至2019年。</p>
+
+
+
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDTa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京"动真格"？两岸沟通机制已停摆</a>
 </h2>
 <p>
@@ -820,45 +882,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JC2b?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：海航的世界牌</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"Domhnal Slattery有着近30年的从业经验，经历过大风大浪，但是遇到这样的事情（还是头一遭），今年1月，中国海航集团有限公司收购了飞机租赁公司Avolon， 将其与该集团租赁部门合并。一个星期后Avolon行政总裁Slattery接到了海航总裁打来的电话。对方表示，为了支撑计划中的发展目标，该集团向Avolon公司增投12亿美元。难怪Slattery感觉头六个月是一种'美妙的体验'。"《南德意志报》一篇文章开头这样写道。</p>
-<p>
-文章接着写道，这家集团积极扩张海外市场，收购Avolon公司只是海航集团转变成国际集团之路上的一步："约一年之内，海航集团砸下逾200亿美元在全球各地进行并购，显然大部分是通过贷款。海航集团旗下有14家中国航空公司，另外它也收购了法国Aigle Azur，巴西Azul与加纳的Africa World Airways航空公司。可能还会继续收购。"<br><br>
-作者JENS FLOTTAU指出，海航集团旗下有酒店、交通运输、物流等等多个业务板块。该集团在城市项目开发上也表现活跃，最近成立了海航生态科技集团HNA EcoTech公司，这家企业有18万员工，8万员工是海外员工。</p>
-<p>
-标题为"从海南走向世界"（Von Hainan in die Welt）的文章写道："这一切要从1993年讲起，为了发展相对落后海南，当地政府决定投资一家航空公司提振经济。如今，海南航空是继国航、南航和东航的中国第四大航空公司。海航集团一名业务主任曾说过，该公司是首个全球化的中国企业。中国政府目前鼓励企业的这种发展方向。"</p>
-<p>
-Avolon行政总裁Slattery毫不怀疑海航的收购脚步会继续前行。这家集团已经表达了对CIT集团旗下飞机租赁部门CIT Aerospace的兴趣："因此Slattery有理由相信，到2025年海航集团将发展成波音和空客的最大客户。"</p>
-<p>
-风雨15年</p>
-<p>
-德国《新德意志报》（Neues Deutschland）周四发表的文章关注到了上合组织成立15周年文章写道，2001年上合组织成立，不久后它得到了联合国的认可："主张成立该组织的初衷来自普京。在这之前一年，他被选为俄罗斯总统，他在外交上的长期目标是建立一个'欧亚联盟'。上合组织这个项目拥有这方面的潜质。"</p>
-<p>
-作者接着写道："确实，该组织目前拥有成员国、观察国和对话伙伴国共18个成员。去年在俄罗斯主持的乌法峰会批准了印度和巴基斯坦成为成员国。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19350857/19344895" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19344895_404,00.jpg" alt="China Xi Jinping & Wladimir Putin in Shanghai" title="有专家认为，从长远来看，比起合作伙伴来，中俄之间更像两个竞争者。"></a>
-<p>有专家认为，从长远来看，比起合作伙伴来，中俄之间更像两个竞争者。</p>
-</div>
-<p>没领"结婚证"二者难相处</p>
-<p>
-不过作者Elke Windisch话锋一转："不过，上合组织与欧安组织（OSZE）一样有着先天缺陷。虽然地区安全同等重要。与OSZE一样，上合组织也缺少有效的实施工具。"文章采访了俄罗斯人民友谊大学国际政治系的Juri Tawrowski，他认为，只有结成联盟才能运作正常，他形容上合组织成员之间"非法同居"，主要的大国俄罗斯和中国之间并没有"扯证"-- 即没有签订同盟条约："他们的利益部分重叠，从长远来看，比起合作伙伴来，他们更像两个竞争者。"</p>
-<p>
-标题为"'伟大的欧亚联盟'依旧遥远"（"Großes Eurasien"ist noch in weiter Ferne）的文章写道："西方担忧，上合组织有可能成为可与北约和石油输出国组织欧佩克抗衡的机构，但是这种情况迄今都没有出现。"然而Tawrowski等一些专家认为情况可能出现转变："因为美国不仅会向俄罗斯，也向中国施加压力。在东南亚地区增加军事存在和华盛顿在该地区的导弹防御计划仅仅是冰山一角。这种发展趋势早晚将迫使上合组织增设军事结构。为此，上海合作组织需更改章程，俄中军事合作的形式也将改变。"<br><br></p>
-<p>
-摘编自其他媒体的内容，不代表德国之声的立场或观点</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
