@@ -17,6 +17,72 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDit?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">魏则西事件后 网信办加强付费搜索管理</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，中国网络监管部门表示，搜索引擎必须加强对付费搜索信息的管理，对付费搜索信息予以明显标识。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E8%B0%83%E6%9F%A5%E7%BB%84%E4%BB%A4%E7%99%BE%E5%BA%A6%E6%95%B4%E6%94%B9-%E5%AE%89%E6%8A%9A%E6%B0%91%E6%84%8F%E4%B9%8B%E4%B8%BE/a-19245630" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"魏则西事件"调查组令百度整改 安抚民意之举？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>围绕百度搜索在“魏则西事件”中存在的问题，中国官方联合调查组进驻百度并于9日公布调查结果。有人认为这种速度大改网信办的形象，也有人指出此举更多的是为安抚民意。 (09.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%9B%BD%E5%BD%93%E5%B1%80%E6%94%B6%E7%B4%A7%E5%8C%BB%E9%99%A2%E7%9B%91%E7%AE%A1/a-19238297" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">魏则西事件：中国当局收紧医院监管</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国家卫计委日前召开会议，禁止医疗机构出租或变相出租科室以及发布虚假医疗广告。此前，罹患癌症的大学生魏则西接受无效的肿瘤生物免疫治疗后去世，引起社会广泛关注。涉事医院的生物诊疗中心被指属于被民营医疗机构"莆田系医院"外包之列。 (05.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E8%83%8C%E5%90%8E%E5%9D%91%E5%A4%9A%E5%A4%A7/a-19233740" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"魏则西事件"背后坑多大？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>21岁大学生魏则西通过百度搜索落入医疗陷阱的事件继续发酵。涉事医院周三突然宣布停诊的同时，中央军委已介入调查。民营医疗"莆田系"和军队医院的"合作"内幕不断被深挖，引发舆论炮轰。 (04.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%98%AF%E8%B0%81%E5%AE%B3%E6%AD%BB%E4%BA%86%E9%AD%8F%E5%88%99%E8%A5%BF/a-19231890" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">是谁害死了魏则西？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“魏则西事件”引发的舆论争议愈演愈烈，政府联合调查组进驻百度的同时，该搜索引擎运营商的股价应声下跌。网民在抨击百度、揭底“莆田系”的同时，也对政府的监管部门提出质疑。 (03.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>国家互联网信息办公室25日发布的这份《互联网信息搜索服务管理规定》指出，提供付费搜索信息服务应当依法查验客户有关资质，明确付费搜索信息页面比例上限，醒目区分自然搜索结果与付费搜索信息，对付费搜索信息逐条加注显著标识。</p>
+<p>
+魏则西事件引发了有关搜索引擎付费广告的争议。大学生魏则西在罹患肿瘤之后，通过百度搜索找到了被所谓"莆田系"承包的医院科室接受治疗，今年4月病重不治身亡。在去世之前，魏则西在网上表达了对这家医院和百度的愤怒。这一事件曝光之后，引起了舆论的极大关注，百度也成为众矢之的。</p>
+<p>
+据新华社报道，在当局勒令整改之后，百度将1.26亿条医疗信息和2518个医疗机构从其搜索结果中删除。该公司还许诺设置10亿元人民币的赔偿基金，用于给收到诱导性广告内容的用户赔偿损失。而且百度也将不再仅仅凭借广告商的出价高低来进行搜索内容排序。</p>
+<p>
+据"人民网"报道，百度于今年5月底宣布初步完成整改。整改之后，严格限制商业推广数量，所有页面均低于30%，即每页不超过4条推广广告。</p>
+<p>
+周六，百度方面对网信办的《规定》发出回应，表示"将切实依照网信办相关法律法规加强自身管理，同时欢迎广大网民随时监督举报"。</p>
+<p>
+这一消息在微博上引起网民讨论，一位名为"Crabime"的用户对百度称将商业推广数量限制在30%以下的做法提出质疑："30%？去看看Google多少吧，但至少比以前整页广告要好。"另一位"醉愛梦中人"写道："现在还是一大波医疗推广，搜个近视手术，首页15个搜索信息，其中上下各两条推广，祝百度成为千年万年企业永不倒闭。"还有几位网友呼吁"让谷歌进来"，并表示"谷歌回来就没你们什么事了"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDbs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一百万欧能在中国买啥房？</a>
 </h2>
 <p>
@@ -943,48 +1009,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JCOu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中俄蒙打造经济走廊 普京再批中蒙大坝项目</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家主席习近平于6月23日至24日在乌兹别克斯坦首都塔什干与俄罗斯总统普京、蒙古国总统额勒贝格道尔吉举行三国元首会晤，之后签署建立中俄蒙三国经济走廊的协议。</p>
-<p>
-国家媒体的报道称，早在2014年中俄蒙三国元首会晤时，习近平就提出建立三国经济走廊建议的倡议，中国企业在两国的投资达150亿美元。</p>
-<p>
-报道还说，习近平在三国元首会晤时表示，三方要落实好钢要内容，推进交通运输、口岸建设、产能、投资、经贸、人文、生态环保等领域的合作。</p>
-<p>
-习近平又称，"三方要积极探讨开展三国跨境经济合作区建设，加强产业对接，推进三国毗邻地区次区域合作，带动三国毗邻地区共同发展。"</p>
-<p>
-协议签署后，普京与额勒贝格道尔吉均表示，俄方与蒙方致力于按照三方发成的共识，共同落实交通运输、基础建设等领域的合作。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19352240/19351159" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19351159_401,00.jpg" alt="Usbekistan SCO-Gipfel in Taschkent - Putin, Jinping & Elbegdorj" title="习近平说，三国共发展"></a>
-<p>习近平说，三国共发展</p>
-</div> <p>
-<b>普京再批援助蒙项目</b></p>
-<p>
-但普京也表示，俄罗斯强烈反对关于中方投巨资在蒙古国建立多座水电站的项目，指该项目将破坏俄罗斯贝尔加湖的生态环境。</p>
-<p>
-周四普京在三国领导人会晤时表示，中方在蒙古国色楞格河投资兴建多座水电站将危及贝尔加湖的生态环境，该河是世界上最深的湖畔。普京建议,俄罗斯可向蒙古国多输送电力，以满足该国的电力需求。</p>
-<p>
-据报道，去年底，中蒙曾发表联合声明，宣布将联合发展大型工业项目，其中包括在蒙古国境内的色楞格河及其支流上建造3座大型水电站。蒙古国还计划在贝尔加湖盆地再建10个大坝，以减少对俄罗斯的能源依赖。中国向该项目提供超过10亿美元的贷款，它也是中国"一带一路"框架下对蒙古国的投资之一。</p>
-<p>
-由于80%的色楞格河河水会在下游流入贝加尔湖，因此修建水电站项目也遭到环保团体的批评。甚至有环保人士警告说，该计划或可能导致贝加尔湖干涸。</p>
-<p>
-早前俄罗斯媒体报道称，在俄蒙最近举行的一次特别会晤中，双方已达成协议，水电站项目立即停止，在所有评估做出决议前不进行项目实施。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
