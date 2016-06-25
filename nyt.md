@@ -68,7 +68,7 @@
 </h2>
 <p>1936年，洪敦丰拿着假身份来到美国。这一直是个令人感到羞耻的家庭秘密。但他凭借辛苦的工作，供子女读完大学。现在，他的故事成为美国华人博物馆的永久展览项目。                Suzanne DeChillo/The New York Times                洪敦丰和妻子洪玉媛、女儿多萝西在重新开放的美国华人博物馆。                这位男士现年88岁，看起来有些虚弱，但不失体面。他拄着手杖微笑着，身后的博物馆墙面上正在播放他1936年移民来美国的故事。他名为洪敦丰（Tun Funn Hom，音），当年是以“纸生仔”(paper son)的身份进入美...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/tornado-yancheng-china/" target="nyt-mirror">强龙卷风袭击江苏盐城，至少98人死亡</a>
 </h2>
