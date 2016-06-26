@@ -206,7 +206,7 @@ Wirecard一名发言人周日对路透社说："我们不会对谣言作出任�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDt0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：走出强权制造的恐惧</a>
 </h2>
