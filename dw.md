@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDt0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：走出强权制造的恐惧</a>
 </h2>
@@ -513,7 +513,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBD7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚洲地区童工数量高得惊人</a>
 </h2>
@@ -547,7 +547,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JA4a?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“一言不合就晚点”——德意志守时神话破灭</a>
 </h2>
