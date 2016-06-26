@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDwZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国脱欧引工党内斗 影子内阁相继辞职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国公投的结果出炉后，截至周日已有超过数百万人在国会下议院网站联署，要求进行第二次公投。这项呼吁"重新公投"的网上请愿行动在周六下午已经收集到超过120万人签名。截至周日中午，联署人数突破300万人，平均每分钟就有3000人参加网上联署。</p>
+<p>
+这份请愿书呼吁，"在涉及是否留在欧盟的公投中，应该要求参与投票率至少达到75%，支持或反对的人数都应该达到60%以上"，所以应该重新进行公投。在周四进行的公投中，投票率达到72%，其中52%投票赞成退出欧盟。</p>
+<p>
+根据规定，只要网上请愿书签名人数达到10万以上，议会就有义务"考虑对此进行辩论"。不过包括刚刚辞职的英国首相卡梅伦在内的政要人物都表示，重新进行公投是不可能的。</p>
+<p>
+<b>工党影子内阁接连请辞</b></p>
+<p>
+在支持留欧的人士做最后努力的同时，英国在野党工党因为公投结果而发生震荡。工党主席科尔宾 （Jeremy Corbyn）被指责未全力为留欧派阵营拉票，受到党内人士的严厉批评。面对不信任动议的科尔宾已先发制人开除了该党的影子外相本恩（Hilary Benn），此举造成工党影子内阁成员接二连三请辞，意图对科尔宾"逼宫"。</p>
+<p>
+本恩比前表示，他已经对科尔宾失去信心，并对其带领工党在大选中取得胜利的能力提出质疑。本恩称："科尔宾为人良好、正直，但不适合担任领袖。这是问题所在。"</p>
+<p>
+法新社指出，尽管工党的多数议员及领导层呼吁留欧，仍有三分之一的工党选民在周四的历史性公投中选择脱离欧盟。批评者认为，数十年来不断对欧盟提出质疑观点的科尔宾，原可以付出更多努力改变选民想法。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19358171/19356596" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19356596_401,00.jpg" alt="Symbolbild Referendum Stimmzettel" title="英国脱欧公投引发英国两大党内部震荡"></a>
+<p>英国脱欧公投引发英国两大党内部震荡</p>
+</div> 
+<p>
+本恩被开除后，工党的影子内阁阁员接连请辞，包括影子卫生大臣亚历山大（Heidi Alexander） 、影子青年政策大臣皮耶罗（Gloria de Piero）、影子运输大臣格林伍德（ Lilian Greenwood）及影子教育大臣鲍威尔（Lucy Powell）都已宣布辞职。与科尔宾交好的工党的影子财政大臣马克唐纳（John McDonnell）则呼吁同僚保持团结。</p>
+<p>
+据英国媒体BBC报道，半数的工党影子内阁成员有意请辞以逼迫科尔宾下台。</p>
+<p>
+多名工党重要成员已发表声明，质疑科尔宾带领工党赢得下届议会大选的能力。在英国首相卡梅伦周五宣布将于10月下台后，英国预计在未来数月内将举行新一轮大选。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDt0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：走出强权制造的恐惧</a>
 </h2>
 <p>
@@ -341,7 +383,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDro?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧：默克尔呼吁与英国维持伙伴关系</a>
 </h2>
@@ -569,7 +611,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDit?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">魏则西事件后 网信办加强付费搜索管理</a>
 </h2>
@@ -1143,91 +1185,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9zR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴拿马运河2.0：耗资巨大 历时九年</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴拿马翘首以待"中远海运巴拿马轮"（Cosco Shipping Panama）的到来。在总统瓦雷拉（Juan Carlos Varela）、包括台湾总统蔡英文在内的巴拿马友邦及周边友好国家元首以及众多嘉宾及好奇民众的注视之下，这艘特地为此改名的货轮在周日（6月25日）将穿越巴拿马运河柯克里船闸，标志扩建之后的运河正式启用。德新社报道称，拓宽之后的巴拿马运河将开始国际海上贸易的新时代。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E8%BF%90%E6%B2%B3%E5%BC%80%E9%80%9A100%E5%91%A8%E5%B9%B4/a-17854224" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴拿马运河开通100周年</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>这是拉美的一个成功的故事。巴拿马运河开通100年后，从最初华盛顿的一个军事项目成为巴拿马经济崛起的象征。如今，穿越巴拿马运河的中国货轮数量全球第一。
-(14.08.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E8%BF%90%E6%B2%B3%E6%8B%93%E5%AE%BD%E6%98%AF%E5%90%A6%E5%88%92%E7%AE%97/a-4417822" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴拿马运河拓宽是否划算？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴拿马运河又开工了。这条连接大西洋同太平洋并横穿巴拿马的通道，将被拓宽。该工程耗资40亿欧元。工程早在两年前就已开始，今年7月，扩宽工程最重要的修建新水闸的承办项目将公布招标的结果。处在经济危机时刻，全球化过程当中的巴拿马体会最深：出口减少，运输随之减少。于是，人们不禁要问，拓宽运河还算不算一本万利的买卖？按计划，该工程将在2014年完工。 (23.06.2009)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E8%AE%BF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E5%B7%B4%E6%8B%89%E5%9C%AD/a-19283625" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文将出访巴拿马、巴拉圭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统蔡英文下月将出访巴拿马和巴拉圭，作为上任以来首次外访。有猜测认为，北京或会采取行动，进一步压缩台北的外交空间。与此同时，大陆国台办主任张志军会见台湾工商代表时表示：“搞‘台独’只有死路一条。” (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>今后，容量最高达14000个集装箱的货轮也可以穿行巴拿马运河。在扩建工程之前，这里只能通行最高装载4400个集装箱的货轮。海运界甚至因此命名了一个特别的船型-"超巴拿马极限型" （Postpanamax），专门用来描述那些过于庞大、无法通过巴拿马运河的船只。</p>
-<p>
-此外，例如运载液化气的油轮今后也能在这条中美洲峡道中穿行无阻，省时省钱，而不用再绕道在海运界令人闻之色变的南美洲最南端合恩角（Cape Horn）。</p>
-<p>
-<b>19座巴黎埃菲尔铁塔</b></p>
-<p>
-"多年以来，船只越来越大已经是一个趋势，因为这样营运成本更低"，巴拿马运河管理处副主任贝尼特斯（Manuel Benítez）。"我们必须对此拿出对策，否则某个时候可能船运公司对我们就再也不感兴趣了。"</p>
-<p>
-为了在今后的全球经济中继续扮演重要角色，巴拿马人在丛林中"开天辟地"：总共挖掘了1亿5000万吨的泥土和碎石。在大西洋和太平洋入海口分别建造新的船闸，动用1200万吨水泥，以及19万2000吨钢材（相当于19座巴黎埃菲尔铁塔）。在过去九年里，共有大约4万名工人参与工程建设。</p>
-<p>
-这一庞大工程耗资至少52.5亿美元。运河管理方至今还在与建筑财团GUPC就16亿美元的尾款争执不休。如果最终建筑公司方面获胜，那运河拓宽项目的成本比目前的水平还要高出许多。</p>
-<p>
-在运河两端都建造的新的辅助通道以及规模更大的船闸。此外还用挖泥船将航道的深度和宽度都进一步扩大。今后小型船只将在旧航道上运行，而大型船只则会走新的航道。</p>
-<p>
-拓宽工程启动之前，每天途径巴拿马运河的船只数量为35到40艘，今后的数量也将保持在这一水平，不过途径船只的总吨位将有所上升。</p>
-<p>
-"扩建工程完成之后，全球96%的船只又可以在这里通行。我们预计每年货物吞吐量将从目前的3亿吨上升到6亿吨。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19342973/16166467" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16166467_401,00.jpg" alt="Panamakanal Erweiterung" title="巴拿马运河扩建历时九年，耗资至少52亿美元"></a>
-<p>巴拿马运河扩建历时九年，耗资至少52亿美元</p>
-</div> 
-<p>
-<b>一个世纪仅停运三次</b></p>
-<p>
-在太平洋一侧的柯克里区，从三个船闸控制室向外望去，运河口的各项设施一览无余。运河管理方的胡里奥（Abdiel Julio）表示："所有事情都可以在这里通过鼠标操控"。每个指挥室都有427米长，55米宽，35米深。意大利生产的运河船闸开闭一次需要大约5分钟。水泵需要3个小时才能将船闸内的水位提升28米，从而与运河内的加通湖（Gatún）持平。</p>
-<p>
-“出于安全考虑，所有系统都有冗余备份，包括船闸门、发动机、电气系统等"，胡里奥表示，"这样我们便能确保发生技术故障时依然可以维持运作。"在巴拿马运河的历史上，彻底停运的事情确实几乎从未发生过：过去一百年里，一共只有三次。</p>
-<p>
-尽管如此，在过去一段时间里，巴拿马运河却因为缺水而不得不"限流"。 在老运河里，船只过闸后，船闸里的水会流回大海，而新的船闸设备中则包括九个储水池，每个池的蓄水量都相当于18个奥运会标准游泳池。这样今后大约60%的水都可以回收利用。</p>
-<p>
-巴拿马运河扩建工程对于整个周边地区的海上经济都产生重要影响。许多城市都扩建港口，以便今后"超巴拿马极限型"货轮也能在当地停靠。哥伦比亚城市卡塔赫纳（Cartagena）为此投资8亿美元，秘鲁的卡亚俄港（Callao）投资7亿美元，智利的圣安东尼奥（San Antonio）也投入了4亿4000万美元。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
