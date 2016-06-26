@@ -198,7 +198,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDro?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧：默克尔呼吁与英国维持伙伴关系</a>
 </h2>
@@ -426,7 +426,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDit?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">魏则西事件后 网信办加强付费搜索管理</a>
 </h2>
