@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDwY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买买买！库卡收购谈判即将完成</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E5%85%AC%E5%B8%83%E6%8A%A5%E4%BB%B7-%E6%AF%8F%E8%82%A1115%E6%AC%A7%E5%85%83%E6%94%B6%E8%B4%AD%E5%BA%93%E5%8D%A1/a-19335859" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的公布报价 每股115欧元收购库卡</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%BA%93%E5%8D%A1%E7%8E%B0%E5%9C%A8%E6%98%AF%E5%B0%86%E6%9D%A5%E4%B9%9F%E6%98%AF%E4%B8%80%E5%AE%B6%E5%BE%B7%E5%9B%BD%E4%BC%81%E4%B8%9A/a-19307691" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁："库卡现在是、将来也是一家德国企业"</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E6%AC%B2%E6%8B%BF%E4%B8%8B%E5%BA%93%E5%8D%A1-%E5%8F%8D%E5%AF%B9%E8%80%85%E6%9D%A5%E5%A4%B4%E4%B8%8D%E5%B0%8F/a-19294571" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的欲拿下库卡 反对者来头不小</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E6%80%BB%E8%A3%81%E5%AF%B9%E7%BE%8E%E7%9A%84%E5%A2%9E%E6%8C%81%E8%A1%A8%E7%A4%BA%E4%B9%90%E8%A7%82/a-19286527" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡总裁对美的增持表示乐观</h2>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网)这名内部人士指出，通常收购方给出的这类保证期限为3~5年，而库卡总裁罗伊特（Till Reuter）显然在谈判中争取到了更好的条件。按照目前的谈判进展，库卡在被美的收购后，依然将拥有独立的地位。该内部人士还透露，上述信息都已在库卡公司周六(6月25日)召开的监事会会议上进行了讨论；现在谈判工作仅剩一些细节问题需要厘清，最终协议在近期就可签署。</p>
+<p>
+此前，《法兰克福汇报》周日版已经报道了库卡在收购谈判中获得了长期保证的消息。该报还称，收购完成后，库卡公司依然会在证券交易所上市。美的、库卡两家企业暂时都没有对此消息进行任何官方表态。</p>
+<p>
+德国政府则担心，库卡公司拥有"工业4.0"战略的关键技术，有可能随着收购而被中国企业获取。而据路透社从德国政府内部获得的消息，美的已经同意收购后的持股比例不超过49%。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19358170/19358178" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358178_401,00.jpg" alt="China Alipay Logo in Shanghai"></a>
+
+</div> <p>
+另据《星期日图片报》消息，阿里巴巴旗下的支付宝有意收购德国金融与电子支付服务商Wirecard的25%股份，并有可能在今后进一步增加持股比例。不过，《图片报》的报道中并没有说明任何消息来源。</p>
+<p>
+Wirecard一名发言人周日对路透社说："我们不会对谣言作出任何表态。但是可以确认的是，我司正和多个伙伴进行战略会谈。"路透社还从知情人士处获悉，支付宝运营商蚂蚁金服目前并没有和Wirecard就投资事宜展开谈判。</p>
+<p>
+几天前，Wirecard总裁布劳恩(Markus Braun)在公司股东大会上确认，投资者对Wirecard的兴趣正在上升。他说："我们的业务模式一定引起了战略性重要投资人的加倍关注，Wirecard对相关会谈持开放态度。"不过，布劳恩同时也表示，公司扩大业务并不需要锚定投资者。</p>
+<p>
+《图片报》称，目前，支付宝与Wirecard已经开展了数个合作项目。就在最近，中国游客可以在慕尼黑机场使用相应的手机支付服务。该报还指出，由于近期Wirecard受到对冲基金的反复攻击、公司股价面临巨大压力，因此管理层迫切希望能有一个大股东收购股份。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDwZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国脱欧引工党内斗 影子内阁相继辞职</a>
 </h2>
 <p>
@@ -1164,28 +1227,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDRK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧之后：奥巴马强调德美紧密合作</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英国公投决定退出欧盟后，美国总统奥巴马就此事与德国总理默克尔通了电话。奥巴马在斯坦福大学的一次演讲时透露了这一消息。奥巴马与默克尔在电话中达成共识，他说，"美国同欧洲盟友在未来几周和数月将就此事展开紧密合作。"奥巴马强调，确保全球金融体系的稳定是必要之举。</p>
-<p>
-之后白宫方面补充说，奥巴马与默克尔确信，德国和欧盟是美国不可或缺的伙伴。截至发稿前，德国政府未就此次通话置评。</p>
-<p>
-<b>波及全球化迹象</b></p>
-<p>
-奥巴马在斯坦福大学的演讲中还表示，英国公投退欧决定已给全球化进程带来持续的变化和挑战。同时美国总统还表达了期望，相信英国退出欧盟将以一种有序的方式完成。奥巴马在同英国首相卡梅伦打电话时表示，英美两国的经济和金融团队应保持紧密合作。奥巴马强调，英国仍是美国的紧密伙伴之一。</p>
-<p>
-奥巴马曾在英国举行全民公决之前拒绝讨论英国退欧的应急计划，声称此举没有必要。奥巴马在周五（6月24日）发表的一份书面声中称，尊重英国的退欧决定。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
