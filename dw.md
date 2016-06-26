@@ -17,6 +17,149 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDt0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：走出强权制造的恐惧</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）台湾媒体《报道者》发表中国人权律师高智晟女儿耿格专访《我的维权律师爸爸，与最黑暗的青春期》，其中耿格透露在中国上学时每天有7名警察如影随形；为了更便于监控并减少她与同学接触的机会，校方将耿格所在的大楼腾空，警察把所有的门，包括女厕门拆掉，不给她任何私密空间的可能；校方积极地配合警察，禁止全班与耿格说话，而午休时间，警察会将她带到操场上殴打并羞辱。</p>
+<p>
+和母亲及弟弟历经艰险逃离中国到美国后，耿格也长期未能摆脱精神折磨，经历多次自残、割腕自杀、吞食安眠药等，但是在阅读父亲出版的新书之后，她更加理解了父亲的选择，认为"他做这些事情的背后是有一个更大的意义在，所以疼痛过后还是觉得，他很伟大"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A2%81%E6%8C%AF%E8%8B%B1%E8%87%B4%E5%87%BD%E4%B8%AD%E5%A4%AE-%E6%9E%97%E8%8D%A3%E5%9F%BA%E5%8E%BB%E5%8C%97%E4%BA%AC%E4%B9%9F%E6%B2%A1%E7%94%A8/a-19344404" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">梁振英致函中央 林荣基:“去北京也没用”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>鉴于铜锣湾书店店长林荣基近日的相关爆料，香港特首梁振英表示已经向中央去函，了解情况。但林荣基本人在参与访谈节目时则表示，即便特首亲自前往北京跟进，也不会有用。 (21.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E7%BB%A7%E7%BB%AD%E7%88%86%E6%96%99-%E6%A2%81%E6%8C%AF%E8%8B%B1%E9%A6%96%E6%AC%A1%E8%A1%A8%E6%80%81/a-19341983" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林荣基继续“爆料” 梁振英首次表态</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>被中方扣留八个月后，香港铜锣湾书店店长林荣基回到香港，并对外界讲述个人经历。稍后接受国际媒体采访时，林荣基透露更多消息。同时，也有港媒刊登林在大陆女友访谈，指责他“不顾别人死活”。而特首梁振英周一首次就该起事件表态。 (20.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E4%BA%8B%E4%BB%B6%E5%BB%B6%E7%83%A7-%E6%9D%8E%E6%B3%A2%E5%90%A6%E8%AE%A4%E5%9C%A8%E6%B8%AF%E8%A2%AB%E6%8B%98/a-19337834" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林荣基事件延烧 李波否认“在港被拘”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>“铜锣湾书店事件”五名当事人之一的林荣基周四举办记者会，透露过去八个月内被大陆调查人员扣留经过。尤其指称事件另一当事人李波是在香港被大陆方面拘捕。这一“重磅爆料”在香港社会引发强烈震荡，中国大陆官方和媒体也分别作出回应。 (17.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B8%93%E7%A8%BF%E6%9E%97%E8%8D%A3%E5%9F%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E4%BA%B2%E5%8E%86%E8%AE%B0/a-19337175" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港专稿：林荣基记者会亲历记</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>铜锣湾书店店长林荣基失踪近八个月后，突然宣布召开记者会，并披露过去半年经历，除了受压被迫撒谎，他亦形容自己为“孤立无援”。 本网记者从新闻发布会现场发回报道。 (16.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>林荣基希望还能开同样的书店</b></p>
+<p>
+香港《立场新闻》发表林荣基专访，林荣基详细讲述自己被内地"专案组"拘押的经历。他说，出事前，跟大部分香港人一样，将自由视为理所当然。但经过在内地的八个月，这次回港，他却像换了一副眼镜，香港的人、事、物跟以往不再一样。"这里的人的素质、氛围都不同，个个有自由有尊严，上面不是这样"。他透露，大陆当局剥夺个人自由的方式，不单在于囚禁其肉身，更体现于思想上的扭曲--透过种种精神折磨，软硬兼施，短时间内将一个人驯化成"顺民"，让他打从心底接受自己失去自由的事实。</p>
+<p>
+林荣基自认思想曾经左倾，直至六四打破了他对中共的幻想。"六四期间，他除明白共产党如何残暴，更见证了身边同事嘴脸怎样善变"。经此事变，原来的"铜锣湾书店"消失了。展望将来，他仍然希望有天重开书店，并继续卖内地当局眼中的"禁书"。</p>
+<p>
+<b>反抗强权首先要战胜恐惧</b></p>
+<p>
+香港《苹果日报》发表资深传媒人蔡咏梅文章《林荣基是勇者也是智者》，指出李波绑架事件发生后，很多人因恐惧，一些书店不敢卖敏感书籍，出版、印刷、发行也自我审查。制造造恐惧是所有极权专制政权的一种手段。"反抗强权，首先要战胜强权加于我们心中的恐惧"。</p>
+<p>
+蔡咏梅说，因为恐惧而对强权委曲求全，其实并不能软化强权，反而使得强权更肆无忌惮。比如有受害者家属，在亲人被中共投入大牢后因为恐惧，低调应对，或私下找人沟通，但如此并未能救出亲人，而更惨的是，因为家属低调，未能引起国际舆论的注意，中共没有舆论压力，反而判得更重。</p>
+<p>
+蔡咏梅认为，林荣基抗命拒回大陆后主动召开记者会，实际是一个高招。有人以为他更危险，其实更安全。以后中共当局要对付他，付出的代价将相当大，等于再搞一宗李波绑架事件，甚至代价可能比李波绑架案更大。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19357950/18762193" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18762193_401,00.jpg" alt="Taiwan chinesische Touristen" title="大陆观光客减少是否会对台湾旅游业构成打击？"></a>
+<p>大陆观光客减少是否会对台湾旅游业构成打击？</p>
+</div> <p>
+<b>中共减少观光人数能打压台湾吗？</b></p>
+<p>
+台湾《自由时报》发表社论《中国"修理"，台湾"转骨"》，指出中国把观光人数的放松与收紧，当作是对台战术的一环，绝不是政治归政治，观光归观光。</p>
+<p>
+社论指出，五月来台观光客统计，"中客"人数虽减少，但其他国旅客却有增加，整体观光人数并未减少。这说明了人类的行为是动态的，"中国政府能不能拿中国观光客来修理台湾，端视我们的决心与行动"。"中客"有其贡献，但是个中存在台湾观光品质被拉低的隐忧，不论是业者与消费者皆了然于胸。"这个矛盾的情结，因为中国政策性修理，意外的被打开，刚好让台湾可以在这个关键时刻加速转型，朝质化来努力"。</p>
+<p>
+[摘编自其它媒体，不代表德国之声观点]</p>
+
+
+<div class="col3">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserL video" data-media-id="19270234">
+<div class="mediaItem" data-media-id="19270234">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160520_002_taiwan_01v_sd"><input type="hidden" name="file_duration" value="113"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="台湾：竞争与依赖"><input type="hidden" name="media_id" value="19270234"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160520_002_taiwan_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">01:53</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>台湾：竞争与依赖</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div> 
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JDsr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">湖南发生客运起火事故 至少35人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国媒体报道，一辆载有56人的客运大巴周日（6月26日）上午10时20分左右在湖南省宜章县境内起火，事故至少造成35人死亡，21人被送往医院救治。央视播放的视频显示，大量黑色浓烟从着火的客运中冒出，起火的大客车被烧至只剩下骨架。新华社报道指出，目前火势已被扑灭，初步怀疑起火原因是因大客车撞伤护栏造成油箱漏油，客运司机已被警方控制。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19357941/19357691" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19357691_401,00.jpg" alt="China Busunglück in Yizhang" title="中国湖南宜章境内周日发生大客车起火事故"></a>
+<p>中国湖南宜章境内周日发生大客车起火事故</p>
+</div> 
+<p>
+《新京报》引述湖南省宣传部门消息称，该辆车牌号为湘D94396的大巴车由衡阳开往广东方向，在下坡路段碰撞高速公路中间隔离带长达100多米，再撞向右方的东溪大桥护栏后，油箱漏油起火。湖南交通频道官方微博引述目击者称，从事发至大巴起火燃烧速度非常快，全程车门皆处于关闭状态。</p>
+<p>
+湖南交通频道报道，发生事故的大巴属于耒阳市骏达旅游客运有限公司，由耒阳市出发前往莽山旅游。</p>
+<p>
+中国交通事故发生频繁。根据世界卫生组织统计，中国每年交通事故死亡人数超过25万人。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDgF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">想当百万富翁？可去亚洲圆梦</a>
 </h2>
 <p>
@@ -1089,108 +1232,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDND?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚投行正式通过首批融资案 没有中国项目</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对于有些人来说，总部位于北京的亚投行, 与世界银行以及1966年在菲律宾成立的亚洲开发银行处于对立关系。但该行在周五（6月24日）当天召开的理事会上表示，成立以来的首批融资项目位于巴基斯坦、印度尼西亚、塔吉克斯坦和孟加拉国。相关项目由亚投行和世界银行、亚洲开发行等其它国际金融机构协调融资。</p>
-<p>
-法新社报道称，有关融资项目包括为孟加拉国电网提供1.65亿美元的资金，也包括出资2.165亿美元改善印度尼西亚的贫民窟，用1亿美元完成巴基斯坦一条4车道高速公路的建设以及为塔吉克斯坦的道路建设升级提供2750万美元。</p>
-<p>
-在
-<a href="http://dw.com/zh/%E4%BA%9A%E6%8A%95%E8%A1%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E4%B8%9A-%E6%8B%9F%E5%B9%B4%E5%86%85%E6%89%B9%E5%87%86%E9%A6%96%E6%89%B9%E8%B4%B7%E6%AC%BE/a-18985716">亚投行投入运营</a>的第一年中，该行计划通过大约12亿美金的融资额，并在今年年底之前审核另外一批项目。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19355979/18985113" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18985113_404,00.jpg" alt="China AIIB Entwicklungsbank Jin Liqun" title="亚投行行长金立群预计该行成员不久后将近百（资料图片）"></a>
-<p>亚投行行长金立群预计该行成员不久后将近百（资料图片）</p>
-</div>
-<p> <b>亚投行不断扩张</b></p>
-<p>
-两年前，当北京方面倡议成立的亚投行得到了21个意向创始成员国的支持时，激怒了不少世界银行的支持者。批评人士担心，亚投行可能降低世界银行以及其它多边开发融资机构在社会保障、环保以及经济可持续发展性方面维持的标准。</p>
-<p>
-到目前为止，美国和日本，即世界第一大和第三大经济体拒绝加入亚投行。</p>
-<p>
-2015年12月，
-<a href="http://dw.com/zh/%E4%BA%9A%E6%8A%95%E8%A1%8C%E6%AD%A3%E5%BC%8F%E5%BC%80%E4%B8%9A-%E6%8B%9F%E5%B9%B4%E5%86%85%E6%89%B9%E5%87%86%E9%A6%96%E6%89%B9%E8%B4%B7%E6%AC%BE/a-18985716">亚投行正式成立。</a>并拥有57个创始成员国。其中包括
-<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%BA%9A%E6%8A%95%E8%A1%8C%E6%89%A7%E8%A1%8C%E5%89%AF%E8%A1%8C%E9%95%BF%E5%B0%86%E7%94%B1%E5%BE%B7%E5%9B%BD%E4%BA%BA%E6%8B%85%E4%BB%BB/a-19015356">德国、</a>英国、印度、韩国和印尼。该行正式任命的5位副行长也来自这几个国家。中国官方英文媒体《中国日报》援引亚投行行长金立群报道称，目前又有约30个国家表达了加入亚投行的意愿，并将在年内做出最终决定。虽然金立群没有公开这些国家的名字，但报道称很有可能是来自中东和非洲的国家。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JCuI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蔡英文外交处女航启动</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E6%96%B0%E6%80%BB%E7%BB%9F%E8%94%A1%E8%8B%B1%E6%96%87/a-18984158">蔡英文总统</a>今天启程
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E8%AE%BF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E5%B7%B4%E6%8B%89%E5%9C%AD/a-19283625">访问巴拿马与巴拉圭，</a>来回过境美国迈阿密、洛杉磯。蔡英文此行主要目的是出席巴拿马运河拓宽工程竣工仪式，届时也将与巴拿马、宏都拉斯等邦交国元首进行双边会晤、和巴拿马签署"有关移民事务与防制人口贩运合作协定"，并接受巴京市长呈赠市钥。在巴拉圭期间，蔡英文将拜会巴拉圭总统及国会议长，并接受赠勋及签署联合声明。在国会发表演说，并出席相关活动。</p>
-<p>
-台湾外交部為这次出访取名為"英翔专案"，但蔡英文强调，这不是她个人的飞翔，而是台湾人民集体意志的飞翔。行前谈话中她表示此行有3个任务：提高台湾的国际能见度、为台湾侨胞、台商以及驻当地的外交人员打气、加强和拉丁美洲各国的经贸合作。</p>
-<p>
-<b>不玩"过境外交"</b></p>
-<p>
-淡江大学美洲研究所教授陈一新在接受德国之声访问时称，"过境外交"也是蔡英文总统出访的一项重头戏，因为蔡英文可以藉此和美国国会议员、政治人物见面或是电话联络，加强和美国的关系。"过境外交"一直是台湾外交的重要一环。陈水扁总统时代，甚至多次传出以"出访为辅，过境为主"的说法。但这次的蔡英文团队在出访前就强调，不会大玩"过境外交"，而会保持低调。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,1980439_4,00.jpg" alt="Ein Container-Schiff passiert den Panama Kanal" title="蔡英文此行主要目的是出席巴拿马运河拓宽工程竣工仪式(资料图片)"><p>蔡英文此行主要目的是出席巴拿马运河拓宽工程竣工仪式(资料图片)</p>
-</div>
-<p>陈一新指出，蔡英文的另一个重要任务是：稳固巴拿马和巴拉圭的邦交，因为这两国已经多次传出想和中华民国断交的消息。另外，蔡英文也想藉此展现新政府推动外交的决心和作为。</p>
-<p>
-<b>"踏实外交"</b></p>
-<p>
-蔡英文行前提到："踏实外交"就是新政府的外交新思维，而所谓"踏实"，就是脚踏实地，一步一脚印，勤劳、努力、务实，往目标稳健前进。陈一新相信，蔡英文不会延续台湾早年常见的"支票簿外交"，而会实质加强和巴拿马以及巴拉圭的经贸关系，来游说这两国不要和台湾断交。至于这样的努力是否可以抵挡住中国大陆的强大的政治和经济资源，就另当别论。</p>
-<p>
-淡江大学国际事务与战略研究所翁明贤教授对德国之声记者说，台湾和巴拿马签有自由贸易协定，双方只要在此基础上加强经贸关系，增加投资，就应该可以稳住双边关系。台湾甚至可以输出成功的民主经验到巴拿马，提供该国更多发展的空间。民主、自由是重要的价值，如果巴拿马有这样的发展，美国应该会乐见其成。至于巴拉圭，翁明贤则称，台湾可以提供该国农业、卫生、医疗等协助。</p>
-<p>
-<b>"踏实外交"</b><b>vs. </b><b>"活路外交"</b></p>
-<p>
-2008年到2016年马英九政府时代推行所谓的"活路外交"，又称"外交休兵"。这个外交政策与之前的"务实外交"类似，但更强调与大陆的友善关系，尽量避免触及"一个中国原则"。"外交休兵"往往被绿营人士戏称是"外交休克"。翁明贤称，在"外交休兵"的过程中，台湾不主动争取更多的邦交国，只和原有的邦交国交往，避免刺激大陆，也不突显台湾主权独立的事实。这其实是一种消极被动的外交行为。</p>
-<p>
-翁明贤又称，大陆近年来推展的经济外交和政治外交，让许多国家知道，大陆的主要目的是掠夺资源，并且平衡美国在该地的影响力。而蔡英文的"踏实外交"重点是：台湾不会争什么东西，只想加强和友邦的关系；至于和台湾没有邦交的国家，如果愿意和台湾来往，台湾也乐于伸出友谊的手，不会要求对方一定要先和台湾建交。所以"踏实外交"是一种积极的外交作为。翁明贤称："存在就是事实。积极参与，才是台湾外交的活路之道"。</p>
-<p>
-陈一新却认为，蔡英文在选前批评马英九的"外交休兵"是"外交休克"，外交上处处看大陆脸色。但蔡英文执政后，恐怕还是得看大陆脸色，因为大陆的外交资源远比台湾雄厚。陈一新称，民进党其实也不想让台湾的22个邦交国全被大陆拿走，不然台湾卫服部长林奏延去日内瓦参加世卫组织大会时，就不需要"低调"至此，连一次"台湾"都不敢说出口。可见民进党也想维持在国际上的生存空间。不然何必如此低调，干脆大吵一架，然后退出世卫组织大会；由此可见，民进党虽然爱说狠话、气话，但心里不是这么想的。</p>
-<p>
-<b>大陆态度</b></p>
-<p>
-有关蔡英文总统出访巴拿马及巴拉圭一事，大陆国台办之前对此重申"一个中国"原则，强调反对任何在国际上製造"两个中国"、"一中一台"的台独分裂活动。台湾媒体认为，大陆将会密切关注美方如何接待蔡英文，以及蔡英文在海外的一言一行有没有违反大陆所谓的"一中原则"。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19354186/18692793" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18692793_404,00.jpg" alt="Symbolbild USA China Beziehungen Hacking" title="陈一新:“蔡英文此行有两个婆婆，一个是美国，一个是大陆。”"></a>
-<p>陈一新:“蔡英文此行有两个婆婆，一个是美国，一个是大陆。”</p>
-</div>
-<p>陈一新称，大陆应不会打压蔡英文次此的外交之旅。到今年年底前，大陆还继续对蔡英文"听其言、观其行"；所以这段时间内，还会展现善意。除了双巴之行，大陆也不会阻扰蔡英文的美国过境访问。大陆的善意可能持续到9月份召开的国际民航组织大会，以及10、11月份的APEC会议。之后，如果蔡英文在"九二共识"上没有更正面的回应，大陆就可能出手打压蔡英文政府。</p>
-<p>
-<b>"雪崩式断交"？</b></p>
-<p>
-台湾今年一月份大选之前，许多专家预言，如果
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E6%97%B6%E4%BB%A3%E6%AD%A3%E5%BC%8F%E5%B1%95%E5%BC%80/a-19274601">蔡英文当选</a>，台湾可能迎来"雪崩式断交"。翁明贤称："如果有一天大陆真的拿下台湾所有邦交国，只会造成美、中关系的紧张，到时，该伤脑筋的先是美国，而不是中华民国。大陆如果继续挖台湾的墙角，只会造成两岸关系的紧张，不利于两岸关系的和平、稳定发展。大陆应该会从这些角度来审视这个议题。"</p>
-<p>
-陈一新则呼吁蔡英文政府：正视"九二共识"，并和大陆建立沟通管道，才可以彻底解决问题。陈一新说："如果台湾的邦交国全给断掉，恐怕连国境美国都不容易"。陈一新称，蔡英文此行有两个婆婆，一个是美国，一个是大陆。美国婆婆比较好相处，只要符合规定，基本上会帮台湾的忙。北京婆婆暂时释出善意，一旦翻脸就可能很凶狠。"大陆脸色虽然不好看，还是得看着，还是要小心因应大陆的压力。 "</p>
-<p>
-蔡英文预计7月2日下午返抵台北，结束9天8夜的行程。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
