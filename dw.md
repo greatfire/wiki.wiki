@@ -17,6 +17,189 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JDgF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">想当百万富翁？可去亚洲圆梦</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）跻身百万富翁的行列，在欧洲最大咨询公司凯捷（Capgemini）推出的《全球财富报告》上榜上有名，年收入超过百万美元才能拥有这个资格--更贴切的说，有超过一百万美元投资资产的富人才会被凯捷咨询公司列为富豪。用专业词汇来说，他们是"高净值人群"(High Net Worth Individuals)。</p>
+<p>
+德国有近120万人属于这个群体，这比上一年的数字多了5.1%。这份今天公布的报告显示，全球逾1500万百万富豪的总资产额达到58.7万亿美元，他们财富增长了4%。凯捷咨询认为这是适度的增长。在过去的近20年中，全球富豪的资产净值出现增长，现在的数字是1996年的约四倍。</p>
+<p>
+这是多年来在世界财富报告中亚太地区富豪资产首次位居榜首：放眼全球，去年亚太地区的富豪不仅人数最多，且拥有最多的财富。该地区百万富翁的资产几近飙涨10%，大大高于北美2.3%的涨率。《华尔街日报》指出，这与亚太地区繁荣的房地产市场不无关系。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="有史以来的十大富婆" data-id="19022126" data-date="20160203" data-datetime="201602031514">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18924260_303,00.jpg" alt="Charlene de Carvalho-Heineken niederländische Geschäftsfrau" title="啤酒女王">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>啤酒女王</h2>
+<p>《时代周刊》（Time）评比的全世界有史以来最富有的女性排行，是根据有数据可查的女性所拥有资产的数额占该女性所处时代的全球国内生产总值（GDP）的比例评出的。比如排在第10位的是荷兰喜力啤酒酿造集团的继承人Charlene de Carvalho-Heineken，她2016年的资产预计为127亿美元，占2016年全球GDP总量估值的0.017%。（2015年全球GDP突破74万亿美元）</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17766623_303,00.jpg" alt="Anne Cox Chambers Archiv 2009 Paris" title="媒体巨头">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>媒体巨头</h2>
+<p>Anne Cox Chambers是考克斯企业公司（Cox Enterprises）的继承人，这是美国大型通信、媒体和科技服务公司。Anne Cox Chambers1919年生人，目前资产被估为153亿美元，占全球GDP总量的0.021%，排在有史以来最富有女性排行榜第9位。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18924257_303,00.jpg" alt="Susanne Klatten BMW Großaktionärin" title="宝马掌门女">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>宝马掌门女</h2>
+<p>排在第8位的是德国女性首富、宝马集团继承人Susanne Klatten， 资产被估为174亿美元，占全球GDP总量的0.024%。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022196_303,00.jpg" alt="China, Yang Huiyan und Frau" title="80后中国女首富">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>80后中国女首富</h2>
+<p>1981年出生在广东顺德的杨惠妍（右）是香港上市公司碧桂园大股东和董事会主席的二女儿，她本人10几岁就开始涉足商界和参与家族产业，是公司70%股份持有人。2007年，杨惠妍的资产约为162亿美元，占当年全球GDP总量的0.025%。《时代周刊》把她排在全世界有史以来最富有女性排行榜第7位。2008年、2009年全球经济和金融危机，杨惠妍属于受到重创的商人之一。去年她的净资产被估在52亿美元左右。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18214682_303,00.jpg" alt="Liliane Bettencourt Archivbild 2011 Paris" title="美妆巨头">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>美妆巨头</h2>
+<p>法国女首富、美妆巨头欧莱雅集团继承人Liliane Bettencourt是该集团第二代继承人。她的父亲是欧莱雅集团的创立人。1922年出生的Liliane Bettencourt也是法国的风云人物，并因遗产纠纷、家族矛盾、贿政指责等频频登上法庭或接受调查。目前她的资产被估在40亿美元左右，但她资产最高时曾是目前的5倍还多，占当年全球GDP总量的0.055%，因此排在有史以来最富有女性排行榜第6位。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022193_303,00.jpg" alt="Isabella von Kastilien " title="伊莎贝拉一世">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>伊莎贝拉一世</h2>
+<p>西班牙卡斯蒂利亚国女王伊莎贝拉一世（1451-1504年）及其丈夫费迪南二世（1452-1516年）完成了收复失地运动，为日后西班牙统一奠定了基础。伊萨贝拉在位统治期间坐拥145万个金币（当时的货币），价值相当于当时全球GDP总量的1%，排在有史以来最富有女性排行榜第5。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" border="0" src="http://dw.com/image/0,,15228580_7,00.jpg" alt="Cleopatra Relief" title="埃及艳后">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>埃及艳后</h2>
+<p>排在第4位的是埃及托勒密王朝最后一位女王克莉奥帕特拉七世（Cleopatra VII， 公元前69-前30年）。根据可查询的历史记载，她才貌出众、聪明机智也擅长手段。伴随她的还有许多传闻逸事。让大众记住这个名字的要归功于泰勒主演的好莱坞大片《埃及艳后》。如果说到财产，克莉奥帕特拉七世在位期间，全埃及上交给女王的财产如果折合现在的美元，高达958亿，相当于当时全球GDP总量的2.6%。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022174_303,00.jpg" alt="Katharina II." title="叶卡捷琳娜二世">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>叶卡捷琳娜二世</h2>
+<p>俄罗斯帝国女皇（1729年-1796年）也被称为凯萨琳大帝（Catherine the Great），1762年至1796年在位，拥有的财富合成今天的美元要超过1.5万亿，相当于当年全球GDP总量的5%还多，当之无愧有史以来最富有女性排行季军。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" border="0" src="http://dw.com/image/0,,4501962_7,00.jpg" alt="Hatschepsut" title="埃及女法老">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>埃及女法老</h2>
+<p>哈特谢普苏特（Hatshepsut）古埃及语是“最高贵的女士”的意思，她是第十八王朝法老（约公元前1479年至公元前1458年在位）。哈特谢普斯特掌政期间开始了埃及与邻国的商贸，使国家变得十分繁华富有。如果将她在位时拥有的财富折合成今天的美元，高达2万亿，占当时全球GDP总量的五分之一，也让她成为有史以来最富有女性排行的亚军。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022155_303,00.jpg" alt="Wu Zetian" title="武则天">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>有史以来的十大富婆</h4>
+<h2>武则天</h2>
+<p>武则天（公元624年-705年）是武周时期女皇帝，也是中国历史上唯一一个正统的女皇帝，同时是即位年龄最大（67岁）、寿命最长的皇帝之一。关于武则天的历史记载以及传说杜撰不计其数。而作为一朝之君，武则天一人坐拥全国的财产，依照中国当年的经济实力，这笔财产相当于全球GDP总量的22.7%，武则天也成为有史以来最富有的女性，不是之一！</p>
+<p class="author">
+作者: 谢菲
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+纵观全球，南美地区的百万富豪资产缩水不小，这是因为尤其受到了巴西危机的影响。去年这个新兴工业国家百万富豪人数少了8%，资产数额降了约6%。</p>
+<p>
+过去二十年全球各地百万富豪控制的私人资产增高了4倍，凯捷公司认为，按照"目前适度增长"来看，到2025年之前，他们控制的资产额可能上升到1百万亿美元。从这个角度来看，该公司认为财务顾问这个职业颇有前途。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JDro?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧：默克尔呼吁与英国维持伙伴关系</a>
 </h2>
 <p>
@@ -91,7 +274,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法兰克福-哈恩机场的中国买家究竟是谁？</a>
 </h2>
@@ -1001,54 +1184,6 @@ rechts
 陈一新则呼吁蔡英文政府：正视"九二共识"，并和大陆建立沟通管道，才可以彻底解决问题。陈一新说："如果台湾的邦交国全给断掉，恐怕连国境美国都不容易"。陈一新称，蔡英文此行有两个婆婆，一个是美国，一个是大陆。美国婆婆比较好相处，只要符合规定，基本上会帮台湾的忙。北京婆婆暂时释出善意，一旦翻脸就可能很凶狠。"大陆脸色虽然不好看，还是得看着，还是要小心因应大陆的压力。 "</p>
 <p>
 蔡英文预计7月2日下午返抵台北，结束9天8夜的行程。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JCfq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">黑森州影院枪击案犯背景进一步曝光</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据包括德新社在内的媒体消息，案犯是一名来自曼海姆（Mannheim）的19岁年轻人。本周四，他在菲尔恩海姆的一家影院内
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%BB%91%E6%A3%AE%E5%B7%9E%E5%B0%8F%E5%9F%8E%E5%BD%B1%E9%99%A2%E6%8C%81%E6%9E%AA%E6%A1%88%E7%8A%AF%E8%A2%AB%E5%87%BB%E6%AF%99/a-19350893">挟持了多名人质，</a>其中包括多名儿童。</p>
-<p>
-黑森州内政部长博伊特（Peter Beuth）曾在事发不久后表示，警方于周四（6月23日）下午14点45分收到第一个求救电话。来电称有一名头戴面具的男子手持长枪闯入当地一家影院。据称他曾4次开火，情绪看上去相当混乱。后来检察机关掌握的信息显示，案犯手中武器并无法发射实弹，只具有威慑作用。另外，他声称随身携带了手榴弹，最后警方发现这些手榴弹都是仿造品。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19353290/19351140" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19351140_404,00.jpg" alt="Deutschland Viernheim Kino Geiselnahme" title="警方全面封锁了事发现场"></a>
-<p>警方全面封锁了事发现场</p>
-</div>
-<p>德新社报道称，案犯当时挟持了18个人质，其中包括儿童。随后乘直升飞机赶赴现场的特警将躲在影院中的案犯击毙。整个援救过程没有导致人质受伤。</p>
-<p>
-<b>无政治或恐怖主义背景</b></p>
-<p>
-本周五，仍不清楚这名案犯究竟有怎样的作案动机。当地检察机关的一位发言人表示："我们还没有掌握与此有关的证据"。同时她表示，没有迹象显示案犯的作案动机有政治或恐怖主义背景。</p>
-<p>
-事发的电影院位于当地的一家大型购物中心附近。有4名影院工作人员以及14名观众一度被扣为人质。</p>
-<p>
-犯罪学专家班能贝尔格（Britta Bannenberg）向德新社表示，这可能是一场蓄谋已久的袭击行动。袭击者可能数月、甚至数年以来都在考虑此事。也许之前也已经对此有所暗示。犯罪心理学家艾格（Rudolf Egg）则认为，有很多迹象表明袭击者想要挑衅后自杀。"在他用一种恐怖袭击的方式展示力量和暴力的同时，就应该想到可能被警察击毙的后果。他甚至有可能故意想要得到这一后果。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19353290/19351082" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19351082_404,00.jpg" alt="Deutschland Viernheim Kino Geiselnahme" title="事发的电影院附近是一家大型购物中心"></a>
-<p>事发的电影院附近是一家大型购物中心</p>
-</div>
-<p><b> 警察开枪也必须接受刑事调查</b></p>
-<p>
-目前，德国检察机关没有进一步透露与袭击者身份有关的信息。也不清楚这位19岁的年轻人是否还在上学抑或是已经就业、为什么选择了菲尔恩海姆地区。安全问题专家声称，他是一名精神混乱的个别案犯。检察机关对此没有置评。目前也不清楚他之前是否已经接受精神病治疗或是否有犯罪前科。</p>
-<p>
-当地，警方声称案犯在挟持了人质后曾四次开枪，随后被警方当场击毙。检察机关表示尚不清楚具体开枪的数目。在德国，不论是何原因，如果警察在执行任务的过程中开枪，就必须接受刑事侦查部门的调查。照此规定，开枪击毙袭击者的警察目前也正处于接受调查的过程中。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
