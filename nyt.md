@@ -122,7 +122,7 @@
 </h2>
 <p>由于以色列拉比不认可美国的非正统派犹太教分支，一名皈依的美国女性在以色列结婚时受阻。事件引发人们关于伊万卡·特朗普的犹太人身份能否在以色列全境获得认可的怀疑。                Ruth Fremson/The New York Times                曼哈顿正统派犹太会堂Kehilath Jeshurun的拉比哈斯克尔·卢克斯坦，摄于2009年。                耶路撒冷——长期以来，以色列大拉比的批评者一直抱怨很多改信犹太教的美国人很难在以色列获准结婚。现在，有一个牵涉名人的此类案例，可能会破解大拉比制度下长期以来关于哪些外国拉比可以获准主持皈依...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/israel-rabbinate-jewish-conversion/" target="nyt-mirror">在美国皈依犹太教的特朗普女儿，算犹太人吗？</a>
 </h2>
