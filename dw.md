@@ -206,7 +206,7 @@ Wirecard一名发言人周日对路透社说："我们不会对谣言作出任�
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDt0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：走出强权制造的恐惧</a>
 </h2>
@@ -608,7 +608,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JBHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法兰克福-哈恩机场的中国买家究竟是谁？</a>
 </h2>
