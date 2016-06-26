@@ -158,7 +158,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDgF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">想当百万富翁？可去亚洲圆梦</a>
 </h2>
