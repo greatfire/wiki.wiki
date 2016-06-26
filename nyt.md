@@ -92,7 +92,7 @@
 </h2>
 <p>人们普遍的观念是，女性不愿帮助其他女性。但从统计角度看，这并非事实。“蜂后”型的女人的确有，但女性对女性不会比男性对男性更刻薄。                Sophia Foster-Dimino                                在2014年的冬季奥运会上，挪威越野滑雪运动员特蕾泽·约豪格(Therese Johaug)在竭力赢得自己的首枚个人奥运金牌。之前她刚刚夺得了世界锦标赛10公里越野的冠军，此时是在参加奥运会的30公里比赛。经过一个多小时的激烈竞逐，约豪格获得了银牌。她到达终点线的时间比金牌得主，也就是她的训练搭档玛丽特·比约根(Marit Bjorg...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取���人类成微信敏感话题</a>
 </h2>
