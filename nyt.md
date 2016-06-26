@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 2天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/brexit-financial-economic-impact-leave/" target="nyt-mirror">史无前例：英国退欧���动全球市场</a>
+</h2>
+<p>面对世界格局的再次剧变，全球市场对英国退欧作出避险反应：英镑跳水，各国股市震荡。反移民思潮和分离主义运动料将更加高涨，60年欧洲一体化面临危机。                Eugene Hoshiko/Associated Press                周五，在东京一家证券公司的屏幕上显示的汇率。                • 英国退出欧盟的决定震动全球市场，释放出巨大的不确定性。• 英镑贬值至1985年以来的最低点。• 投资人逃离风险资产，转向美元和日元。• 反复遭受打击的欧盟还能撑多久？没人真正知道接下来会怎样。但人们的集体猜想指向一个乌云密布的未来。英国周四公投脱欧，...</p>
+<p>
+	<small> ============== 2天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-running-tracks-poison-toxic/" target="nyt-mirror">中国官员承诺拆除学校“毒跑道”</a>
 </h2>
 <p>在中国最近的一起公共卫生丑闻中，教育部承诺将在暑假期间检查全国学校的塑胶跑道，拆除不合格产品。橡胶行业专家指出，很多跑道生产商使用劣质材料压低成本。                How Hwee Young/European Pressphoto Agency                北京一所小学的操场。教育部称跑道将受到检查，若发现使用了有毒材料，将被拆除。                北京——中国官员已承诺换下学校用工业废料做的跑道，据报道，这些跑道已让数千名儿童患病。这是在这个遭受从空气污染到土壤污染等各种环境问题困扰的国家发生的最近一起公共卫生丑闻。教育部周三晚间表示，将在暑...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">美国总统年龄观察</a>
-</h2>
-<p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160623/c23age/" target="nyt-mirror">对美国总统来说，年龄意味着什么</a>
 </h2>
 <p>年龄决定着我们是谁，影响着我们对于生活的决定，对美国总统来说更是如此。一些有趣的年龄观察，或许可以帮助我们更好地了解那些他们。                                                                                                                                                                                                                                             ...</p>
 <p>
