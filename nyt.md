@@ -50,7 +50,7 @@
 </h2>
 <p>因为车祸去世的外交官吴建民一直代表着中国外交的最佳典范，退休后他更是直言不讳地批评过激的民族主义，倡导开放的对外政策，引发中国外交鹰派和鸽派的争论。                Imaginechina, via Associated Press                资深外交官吴建民生前曾发出警告，要当心民族主义的抬头。摄于2008年。                北京——1959年，作为一名抱负远大的外交官，吴建民开始了在中国外交部的工作，直到后来成为驻巴黎和日内瓦的大使，他一直代表着中国外交的最佳典范：坚定而又通情达理，亲切但不虚情假意。退休后，他开始直言不讳地倡导中国保持对...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/having-won-some-brexit-campaigners-begin-backpedaling/" target="nyt-mirror">公投获胜后，英国退欧派政客纷纷变卦</a>
 </h2>
