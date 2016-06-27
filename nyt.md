@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/having-won-some-brexit-campaigners-begin-backpedaling/" target="nyt-mirror">公投获胜后，英国退欧派政客纷纷变卦</a>
+</h2>
+<p>英国反欧盟政客曾打出增加公共财政投入和限制移民潮等口号。公投刚刚结束，他们已开始改口：财政投入可能不会如先前承诺的那么多，移民也不会迅速减少。                Christopher Furlong/Getty Images                上月，伦敦前市长鲍里斯·约翰逊和退欧阵营的一辆巴士在约克郡。                伦敦——摆脱欧盟的束缚后，英国经济会蓬勃发展，其安全程度也会有所提升。英国将“拿回”移民问题的“控制权”，减少移民涌入量。此外，它每周都可以往医疗保健领域多投入3.5亿英镑（约合4.7亿美元），而不必再把那些钱交给布鲁塞尔。英国于上周四就...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160627/tony-blair-brexits-stunning-coup/" target="nyt-mirror">英国退欧的政治悲剧</a>
 </h2>
 <p>民粹主义领袖们利用了反移民、反全球化的思潮，成功发起了一次针对政治中派的反叛，俨然成了普通老百姓的代言人。                Ben Stansall/Agence France-Presse — Getty Images                周五上午，唐宁街10号。                英国选民在周四的公投中做出的退出欧盟的决定，将对英国、对欧洲、对全世界产生巨大的影响。这一天，英国民众成了政府，他们以52%支持、48%反对的结果决定退出欧盟。担任英国首相时，我深信英国的未来在于欧洲。我推动通过立法，赋予苏格兰大量自治权，以便让其留在联合王国内。我促成了《耶稣...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/brexit-financial-economic-impact-leave/" target="nyt-mirror">史无前例：英国退欧���动全球市场</a>
 </h2>
 <p>面对世界格局的再次剧变，全球市场对英国退欧作出避险反应：英镑跳水，各国股市震荡。反移民思潮和分离主义运动料将更加高涨，60年欧洲一体化面临危机。                Eugene Hoshiko/Associated Press                周五，在东京一家证券公司的屏幕上显示的汇率。                • 英国退出欧盟的决定震动全球市场，释放出巨大的不确定性。• 英镑贬值至1985年以来的最低点。• 投资人逃离风险资产，转向美元和日元。• 反复遭受打击的欧盟还能撑多久？没人真正知道接下来会怎样。但人们的集体猜想指向一个乌云密布的未来。英国周四公投脱欧，...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-running-tracks-poison-toxic/" target="nyt-mirror">中国官员承诺拆���学校“毒跑道”</a>
-</h2>
-<p>在中国最近的一起公共卫生丑闻中，教育部承诺将在暑假期间检查全国学校的塑胶跑道，拆除不合格产品。橡胶行业专家指出，很多跑道生产商使用劣质材料压低成本。                How Hwee Young/European Pressphoto Agency                北京一所小学的操场。教育部称跑道将受到检查，若发现使用了有毒材料，将被拆除。                北京——中国官员已承诺换下学校用工业废料做的跑道，据报道，这些跑道已让数千名儿童患病。这是在这个遭受从空气污染到土壤污染等各种环境问题困扰的国家发生的最近一起公共卫生丑闻。教育部周三晚间表示，将在暑...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
