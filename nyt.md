@@ -38,7 +38,13 @@
 </h2>
 <p>因为车祸去世的外交官吴建民一直代表着中国外交的最佳典范，退休后他更是直言不讳地批评过激的民族主义，倡导开放的对外政策，引发中国外交鹰派和鸽派的争论。                Imaginechina, via Associated Press                资深外交官吴建民生前曾发出警告，要当心民族主义的抬头。摄于2008年。                北京——1959年，作为一名抱负远大的外交官，吴建民开始了在中国外交部的工作，直到后来成为驻巴黎和日内瓦的大使，他一直代表着中国外交的最佳典范：坚定而又通情达理，亲切但不虚情假意。退休后，他开始直言不讳地倡导中国保持对...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160627/political-activist-detained-in-china-is-to-stand-trial-lawyer-says/" target="nyt-mirror">陈云飞涉“寻衅滋事”将受审，曾祭拜六四死难者</a>
+</h2>
+<p>陈云飞是资深政治活动人士和艺术家，2015年因祭拜六四遇难者被羁押。当局指控他“寻衅滋事”，利用Twitter诽谤中国政治制度。其律师称，该案本周四开庭。                    Xiao Xuehui                    2009年，中国政治活动家和艺术家陈云飞在四川成都。                    北京——一名资深政治活动人士和艺术家，在祭拜1989年天安门广场暴力镇压行动的一名遇害者的墓地后，已经在中国被羁押了一年多的时间。他的律师透露，审判定于本周四进行。这名活动人士名叫陈云飞，现年48岁，采用行为艺术来批评共产党，是中国其他一些知识分子的亲...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/study-links-6-5-million-deaths-each-year-to-air-pollution/" target="nyt-mirror">报告称大气污染每年致650万人死亡</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160624/sheryl-sandberg-on-the-myth-of-the-catty-woman/" target="nyt-mirror">女人为难女人是个伪命题</a>
 </h2>
 <p>人们普遍的观念是，女性不愿帮助其他女性。但从统计角度看，这并非事实。“蜂后”型的女人的确有，但女性对女性不会比男性对男性更刻薄。                Sophia Foster-Dimino                                在2014年的冬季奥运会上，挪威越野滑雪运动员特蕾泽·约豪格(Therese Johaug)在竭力赢得自己的首枚个人奥运金牌。之前她刚刚夺得了世界锦标赛10公里越野的冠军，此时是在参加奥运会的30公里比赛。经过一个多小时的激烈竞逐，约豪格获得了银牌。她到达终点线的时间比金牌得主，也就是她的训练搭档玛丽特·比约根(Marit Bjorg...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取���人类成微信敏感话题</a>
-</h2>
-<p>中国不可公开讨论之事又多了几样：带衬垫的文胸致癌、地球即将进入六日黑暗期、机器人取代人类劳动力。共产党官方意见的忠诚卫士似乎把注意力转到了更为世俗的事情上。                    Illustration by Cari Vander Yacht                     点击可查看动图。                    在今天的中国，不可公开讨论之事的清单上又多了几样：带衬垫的文胸致癌。地球即将进入六日黑暗期。机器人很快就要在所有产业大行其道，取代所有人类劳动力。多伦多大学(University of Toronto)“公民实验室”(Citizen Lab...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
