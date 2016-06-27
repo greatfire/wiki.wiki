@@ -17,6 +17,66 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JEDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案呼之欲出  杨洁篪受命访问越南</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国负责外交事务的国务委员杨洁篪访问越南的时机，正值国际仲裁法庭即将公布裁决，而中国正在努力加强国际攻势的背景下。一般认为，如果海牙仲裁法庭的裁决不利于中国对南海主权的声索，该地区的紧张关系将进一步升级。杨洁篪的此次行程（6月26日至28日）被看作是“公关闪电战”的举措之一。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%97%AE%E7%BE%8E%E5%9B%BD%E8%8B%A5%E4%B8%8E%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%94%8B%E5%B8%AE%E5%BF%99%E5%90%97/a-19346583" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾问美国：若与中国交锋，帮忙吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>即将上任的菲律宾新总统杜特尔特周二表示，他近日问过美国驻菲大使，当菲律宾与中国陷入领土冲突时，华盛顿是否会出手相助。 (21.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88%E4%B8%AD%E5%9B%BD%E5%81%9A%E5%A5%BD%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7%E7%9A%84%E5%87%86%E5%A4%87/a-19330671" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案：“中国做好付出代价的准备”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾向海牙国际法庭提出的南海仲裁案结果将于近日出炉。专家认为，中国拒绝接受仲裁结果将使自身蒙受损失。但北京似乎已准备好承受声誉受损的后果，自信不会因此在主权争端中趋于下风。 (15.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE-%E5%90%84%E5%9B%BD%E5%A6%82%E4%BD%95%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19326945" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议 各国如何选边站队</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾诉诸海牙国际仲裁庭的南海仲裁案，让一些与南海争议本无关联的国家陷入外交上的两难境地，许多国家采取尽量不开口表态的策略。 (13.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0%E6%98%8E%E6%8B%92%E7%BB%9D%E6%8E%A5%E5%8F%97%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/a-19313608" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国发声明拒绝接受南海仲裁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国外交部周三发表声明称，菲律宾自提起仲裁以来单方面关闭了中国通过谈判解决南海有关争议的大门，并重申中国坚持不接受、不参与仲裁，将通过双边谈判解决争议。 (08.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><br><br>
+在河内，杨洁篪与越南外长范平明共同主持中越双边合作指导委员会第九次会议。值得注意的是，杨洁篪的身份比外交部长更高。举行会晤之后，范平明说，“我们很高兴看到越中两国关系不断发展，尽管存在一些问题需要解决。”周一晚些时候，杨洁篪也将发表讲话赞扬中越关系。<br><br>
+中国媒体称，围绕2013年由菲律宾提交到国际仲裁法庭的南海仲裁案，目前至少有47个国家支持中国的立场。<br><br>
+在今年6月21日的外交部例行记者会上，有记者说《华尔街日报 》报道称，真正支持中国南海立场的国家只有8个。 外交部发言人华春莹答道：“越来越多的国家在清楚南海问题历史经纬及南海仲裁案实质后都对中方有关立场表示理解和支持，有些是公开的、书面的，有些是私下的、口头的，有些有报道，有些没有报道，但大家看见听见的已经有几十个国家了。”华春莹接着列举了柬埔寨的例子说，《华尔街日报》称5个反对中国立场的国家中包括柬埔寨，但该国首相洪森一天前在一次演讲中花了一个小时时间阐明金边支持中国的南海立场。<br><br>
+不过有专家认为，杨洁篪本次访问越南期间很难获得对方的同情，越南对中国并不信任，且最近以来加强了同菲律宾的关系。<br><br>
+虽然越南没有参与南海仲裁案，但一旦裁决对菲律宾有利，越南也会间接受益并加强其反对中国在南海修建人工岛屿的立场。不仅如此，河内也反对中国海警船在南海的巡逻，此举被看作对越南经济专属区的侵犯。<br><br>
+越南学者哈晃合说，杨洁篪的此番访问“没有不可告人的秘密”，这名政府高参说，在南中国海问题上没有妥协的空间。<br><br>
+菲律宾发起的南海仲裁案很可能在7月7日宣布裁决。美国方面已有人表达忧虑，称一旦裁决对中国不利，不知中国将会作出怎样的回应。中国对该案的立场是，既不接受国际仲裁法庭对南海事务的管辖权，也不参与该案，当然也将不会承认裁决的结果。不过，从裁决即将出台而中国展开密集外交的情势看，中国正试图通过外交手段降低仲裁结果可能带来的不利影响。<br><br>
+中国和美国均相互指责在南海加强军事化进程。南海是全球重要的贸易商道，每年价值超过5万亿的货物运经此地。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JEDz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为欧盟效力的英国人将何去何从？</a>
 </h2>
 <p>
@@ -1324,42 +1384,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDTa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京"动真格"？两岸沟通机制已停摆</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周五（6月24日），台湾内阁在其官网上发表一份声明，就柬埔寨将台湾电信诈骗嫌犯押往大陆一事提出抗议。</p>
-<p>
-次日（25日），中国国台办发言人安峰山在应媒体问询时首度证实两岸联系沟通机制已停摆。官媒新华社的报道称，安峰山表示，"５月２０日后，因台湾方面未能确认"九二共识"这一体现一个中国原则的共同政治基础，两岸联系沟通机制已经停摆。"</p>
-<p>
-安峰山还表示，依法打击电信诈骗犯罪活动，保护受害人的权益，天经地义，受到两岸广大民众的支持。</p>
-<p>
-美联社的报道认为，这似乎表示了北京"履行"此前的对台"威胁"，对蔡英文采取的报复行动，并对台湾的抗议做出的回应。</p>
-<p>
-报道称，这是蔡英文"520"上任以来，大陆国台办首次在公开场合明确表示，两岸沟通机制已陷入停摆。国台办在蔡英文就任总统后次日就发声明强调，只有确认坚持"九二共识"，陆委会与大陆国台办的联系沟通机制才得以延续。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356374/19269684" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19269684_401,00.jpg" alt="Taiwan Tsai Ing-wens Amtsantritt" title="台湾总统蔡英文在发表总统就职演说时未提“九二共识”"></a>
-<p>台湾总统蔡英文在发表总统就职演说时未提“九二共识”</p>
-</div> <p>
-<b>"对岸一定会有动作"</b></p>
-<p>
-台湾《联合晚报》的报道此前就预见，若蔡英文不承认"九二共识"，对岸一定会有动作，绝对不会像民进党想象的那么乐观。</p>
-<p>
-该报还称，台湾陆委会一名官员上月末提醒，不能以陈水扁时代思维想象现在的两岸关系。现在两岸的密切程度，若硬生生切开，对两岸都将有伤害，对台湾尤甚。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
