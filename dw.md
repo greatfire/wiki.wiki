@@ -980,7 +980,7 @@ Wirecard一名发言人周日对路透社说："我们不会对谣言作出任�
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDro?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧：默克尔呼吁与英国维持伙伴关系</a>
 </h2>
