@@ -17,6 +17,140 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JEDz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">为欧盟效力的英国人将何去何从？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周五英国退盟公投结果一宣布，欧盟委员会主席容克就向欧盟的工作人员们发出了一封邮件。邮件中说，欧盟中多数工作人员都可以在英国退出欧盟后继续留在布鲁塞尔工作。理由是，这些工作人员是为欧洲效力，而不是为英国服务。</p>
+<p>
+不过事情恐怕并没有那么简单。按照欧盟雇员的规定（第28a条），在欧盟机构工作的工作人员必须来自欧盟成员国。</p>
+<p>
+<b>欧盟委员会</b></p>
+<p>
+英国公投结果公布后，来自英国的欧盟委员会金融委员乔纳森·希尔勋爵（Lord Jonathan Hill）宣布辞职。他本是英国在欧盟机构中最高级别的雇员。</p>
+<p>
+除了希尔之外，在欧盟委员会工作的英籍工作人员人数达到近1200人。据估计，英国退出欧盟的协商谈判结束前，还会有一些高级别英国籍官员被调离。</p>
+<p>
+<b>欧洲理事会和各委员会</b></p>
+<p>
+在欧洲理事会和欧盟各委员会就职的英国人也多达数百人。在过渡期这些工作人员的身份问题还需要做出澄清和解释。也许他们可以根据终身合同在布鲁塞尔工作直到退休。</p>
+<p>
+<b>欧洲议会</b></p>
+<p>
+目前欧洲议会里总共有73名英国籍议员。他们的任期原本应该到2019年夏季到期。在英国退出欧盟前，这些议员在欧洲议会都仍然享有各自的议席以及表决权。但是英国将在2018年就退出欧盟，所以英国议员恐怕在欧洲议会重新举行大选前一年就已经离职了。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%BD%95%E8%A7%81%E8%AF%84%E8%AE%BA%E8%8B%B1%E8%84%B1%E6%AC%A7%E5%A2%9E%E5%8A%A0%E4%B8%96%E7%95%8C%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7/a-19358807" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强罕见评论：英脱欧增加世界不确定性</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国公投脱欧后，中国领导人就此发表公开评论，这一反常的举动反应出欧盟经济动荡的巨大影响。人民币继续面临贬值压力，中国总理强调，人民币不存在长期贬值的基础。 (27.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7%E5%BC%95%E5%B7%A5%E5%85%9A%E5%86%85%E6%96%97-%E5%BD%B1%E5%AD%90%E5%86%85%E9%98%81%E7%9B%B8%E7%BB%A7%E8%BE%9E%E8%81%8C/a-19358171" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国脱欧引工党内斗 影子内阁相继辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继英国首相卡梅伦宣布秋季辞职后，在野党工党也发生人事震荡，多名影子内阁成员相继请辞，该党党魁科尔宾面临党内“逼宫”。与此同时，要求“重新公投”的网上联署活动已获得300万人支持。 (26.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E6%AC%A7%E9%BB%98%E5%85%8B%E5%B0%94%E5%91%BC%E5%90%81%E4%B8%8E%E8%8B%B1%E5%9B%BD%E7%BB%B4%E6%8C%81%E4%BC%99%E4%BC%B4%E5%85%B3%E7%B3%BB/a-19357876" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国退欧：默克尔呼吁与英国维持伙伴关系</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟成员国催促英国尽快递交退欧申请，德国总理默克尔则认为，没有必要仓促与英国分道扬镳。中国财长表示，英国退欧影响巨大，但市场反应过度，应冷静后再做判断。 (26.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%8F%E6%A0%BC%E5%85%B0%E5%86%8D%E7%94%9F%E5%8E%BB%E6%84%8F-%E8%8B%B1%E7%BD%91%E6%B0%91%E8%AF%B7%E6%84%BF%E9%87%8D%E6%96%B0%E5%85%AC%E6%8A%95/a-19356862" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">苏格兰再生去意 英网民请愿重新公投</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一项呼吁就英国退欧与否重新进行公投的网上请愿书已经获得一百多万签名，不过这样的努力只怕也是无力回天。与此同时，为了留在欧盟阵营之内，苏格兰已经开始准备第二次独立公投。 (25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E7%BB%A7%E4%BB%BB%E8%80%85%E4%B9%8B%E6%88%98%E5%BC%80%E5%BC%A0-%E7%83%AD%E9%97%A8%E4%BA%BA%E9%80%89%E6%9C%89%E5%93%AA%E4%BA%9B/a-19356639" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦继任者之战开张 热门人选有哪些？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着卡梅伦宣布今秋辞职，继任人竞争战启动。一般分析，即使被视为最大热门的前伦敦市长约翰逊最终败阵，下届首相亦会是一名欧盟怀疑论者。
+(25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%88%9B%E5%A7%8B%E5%9B%BD%E8%A6%81%E6%B1%82%E8%8B%B1%E5%9B%BD%E7%AB%8B%E5%8D%B3%E5%90%AF%E5%8A%A8%E9%80%80%E7%9B%9F/a-19356288" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟“创始国”要求英国立即启动退盟</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着“英国退盟”，欧盟进入危机处理程序。欧盟的前身—欧洲经济共同体创始六国外长今天在柏林聚首，要求英国政府立即进入退盟程序。被视为欧盟轴心的德法两国的外长提出建设“灵活联盟”建议，并在柏林与其它欧盟“创始国”外长举行磋商。
+(25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%8A%95%E7%A5%A8%E6%98%93%E8%84%B1%E6%AC%A7%E9%9A%BE%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E5%90%8E%E7%9A%84%E4%B8%8B%E4%B8%80%E6%AD%A5/a-19352990" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">投票易，脱欧难——英国公投后的下一步</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>公投虽然结束，但英国目前仍是欧盟成员。退欧之路不仅漫长，也许还充满艰辛。投票之后，接下来会有哪些程序呢？ (25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E7%9C%8B%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E4%B8%8E%E9%80%80%E6%AC%A7/a-19352125" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国媒体看英国公投与退欧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国退欧公投结果揭晓后，中国主要官媒并没有将其作为重大新闻，而多从财经市场角度予以报道。但也有专家和评论员从退欧想到了改革、民主与全球化。 (24.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E6%AC%A7%E6%88%90%E5%AE%9A%E5%B1%80-%E5%8D%A1%E6%A2%85%E4%BC%A6%E5%8D%81%E6%9C%88%E8%BE%9E%E8%81%8C/a-19351611" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国“退欧”成定局 卡梅伦十月辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国多数选民投票赞成退出欧盟。但双方阵营得票差距非常小。国际金融市场已经作出初步反应，英镑和欧元汇率均告下跌。支持“留欧”的卡梅伦宣布将在三个月后辞去首相职务。 (24.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+对于那些工作经验丰富的英国人来说，在布鲁塞尔找到报酬优厚的新工作不成问题，但是对于那些年轻的助理和实习生来说，恐怕公投的结果彻底阻断了他们在欧盟机构的发展前途。</p>
+<p>
+<b>英国驻布鲁塞尔的外交官</b></p>
+<p>
+英国驻布鲁塞尔使馆已经表示需要招募新人。在就英国退出欧盟的谈判问题上，英国驻布鲁塞尔的外交代办处显然需要更多的人手。</p>
+<p>
+就目前来看，公投结果不会对在欧盟对外事务部工作的英国外交人员构成负面影响。这些人员的作用是在英国和欧盟之间协调沟通，他们的地位和土耳其以及美国等非欧盟成员国外交人员的地位一致。</p>
+<p>
+<b>议会说客</b></p>
+<p>
+大约140名英国籍欧洲议会金融界说客现在也需要为自己的前景担忧。英国50家最大的金融机构每年为在布鲁塞尔的游说工作花费3400万欧元。以后如果缺乏欧盟成员国的地位，他们的工作肯定会变得难得多。</p>
+<p>
+<b>欧洲法院</b></p>
+<p>
+卢森堡可被看作是继布鲁塞尔和斯特拉斯堡之后欧盟的"第三首都"。欧盟在卢森堡设置了多个下设机构，例如欧洲法院和欧洲审计院等等。在那里工作的当然也有英国人。英国籍法官迟早都得离开欧洲法院。但是翻译和其他司法人员可以继续留在那里工作。工会组织方面称，每个雇员的合同都是雇主机构方同单个人员签订的，而不是同英国签订的。</p>
+<p>
+<b>退出欧盟可以成为解雇理由吗？</b></p>
+<p>
+随着英国退出欧盟的谈判即将展开，在欧盟工作的英国雇员身上的压力也会越来越大。欧盟雇工规定第49条明确指出，当一名欧盟公务员的国籍不属于任何一个欧盟成员国时，他就必须放弃自己的职务。</p>
+<p>
+只要英国退出欧盟的退盟条约没有签订，这些英国人就还可以继续在欧盟工作。但是欧盟退出后，这些职位就将被欧盟其它成员国的人员接替了。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 28分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JE6p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强罕见评论：英脱欧增加世界不确定性</a>
 </h2>
 <p>
@@ -1226,47 +1360,6 @@ rechts
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDSC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">柏林-巴黎寻求新开端</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在英国全民公投决定退盟后，德法两国显示强烈愿望，共同为欧盟的进一步发展作出努力。联邦德国外长施泰因迈尔在今天（6月25日）一期的《星期日法兰克福汇报》上表示，此刻，欧洲需要知道行进方向，"法德两国对此负有特殊责任"。</p>
-<p>
-<b>建设"灵活联盟"</b></p>
-<p>
-《星期日法兰克福汇报》报道说，施泰因迈尔和法国外长艾罗（Jean-Marc Ayrault）周六在柏林向意大利、荷兰、卢森堡及比利时4国外长提出一份相关文件，进行磋商。这6个国家是欧盟前身-欧洲经济共同体的创始成员。报道称，德法两国外长在该文件中提出建设一个"灵活欧盟"建议。文件指出，欧盟欧盟成员不愿走使联盟日趋紧密的道路，因此，应为这一立场提供空间。</p>
-<p>
-<b>"倾听信息"</b></p>
-<p>
-施泰因迈尔外长此前在接受电视采访时作了某些解释。他指出，德法两国的这一动议是对这一问题的回答："我们在未来数天和数月内应传达何种信息"，因为，在有了英国全民公投这一结果后，"我们绝不能忽视这一公投传达出来的信息，继续跨出融合进程大步伐"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356288/19234495" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19234495_404,00.jpg" alt="Deutschland Steinmeier und Ayrault bei Syrien-Gespräch in Berlin" title="德国外长施泰因迈尔和法国外长艾罗"></a>
-<p>德国外长施泰因迈尔和法国外长艾罗</p>
-</div>
-<p>这位德国首席外交官提醒说，欧盟各国政府必须"倾听人民的声音"。他说，他相信，接下来有关欧盟前景的磋商将围绕这3大议题进行：恐怖主义时代的安全、欧洲政治庇护及移民政策、就业与经济增长。</p>
-<p>
-<b>巴黎希望有一个更有效力的欧盟</b></p>
-<p>
-法国外长艾罗在巴黎表示，法德两国应使欧盟更有效力。他指出，寻求使欧盟更有效运作的具体解决办法至关重要。他强调，问题不在于如何使成员国的主权更多转让给布鲁塞尔。他警告说，如果仅以此为努力方向，就会出现一切都受阻的风险。</p>
-<p>
-艾罗外长透露，过去数月内，他与施泰因迈尔在相关议题上费了大量心力，取得了具体结果，并将分别交由奥朗德总统和默克尔总理审议。</p>
-<p>
-下周一，奥朗德和默克尔将在柏林会晤，就英国退盟公投带来的影响举行磋商。</p>
-
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>

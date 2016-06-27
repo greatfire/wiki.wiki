@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/billionaire-lists-are-battling-to-feed-a-hunger-for-rankings/" target="nyt-mirror">北京纽约谁是财富之都？各家数据说法不一</a>
+</h2>
+<p>包括《福布斯》在内，至少六家公司在编制亿万富翁财富榜。但算法和数据的差异，使各家的榜单结果不同。例如亿万富翁是否中国最多，各家统计就有分歧。                Mandel Ngan/Agence France-Presse — Getty Images                各富豪榜一直将比尔·盖茨列为世界上最富有的人，具体数字在750亿到850亿美元之间。                                    Paul Vernon/Associated Press                    戴维·科赫的资产估值在400亿到550亿美元之间，...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160627/luxe-paris/" target="nyt-mirror">LUXE旅游指南：巴黎饕餮之夏</a>
 </h2>
 <p>温暖的气候，景色美不胜收，夏季的巴黎更因城中美食而变得更多姿多彩。美酒、美食、美景，下面就让LUXE城市指南告诉你哪些知名餐厅能为你的巴黎之夏带来更多惬意。                《LUXE》                                巴黎的夏日美不胜收，加上温暖的气候和数不尽的美食，生活好是惬意！这些城中知名餐馆需要提前很早预订，不过午餐往往价廉物美且较容易订到位。Cafe de l'Homme经过长达五年的重新装修，巴黎知名的人类博物馆(Musee de l'Homme)终于再度敞开她新古典主义的大门，而里面极受欢迎的Café de l'Homme也重新开业了。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/24britain/" target="nyt-mirror">英国公投决定退出欧盟</a>
 </h2>
 <p>这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。                Francois Lenoir/Reuters                民调显示英国人此前在欧盟公投上存在分歧，                英国公投决定退出欧盟。这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。虽然周四投票前，民调并未显示哪一方有足够优势获胜，但这一结果多少还是令许多英国、欧洲及跨大西洋盟国为之震惊。相关文章:关于英国退欧公投，你应该知道的12个问题退欧留欧，英国普通家庭呈现代际差异联合的欧洲，充满波折的公投历史奥巴马：世界需...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160624/30chinese/" target="nyt-mirror">华裔移民的故事：从暗处来到聚光灯下</a>
-</h2>
-<p>1936年，洪敦丰拿着假身份来到美国。这一直是个令人感到羞耻的家庭秘密。但他凭借辛苦的工作，供子女读完大学。现在，他的故事成为美国华人博物馆的永久展览项目。                Suzanne DeChillo/The New York Times                洪敦丰和妻子洪玉媛、女儿多萝西在重新开放的美国华人博物馆。                这位男士现年88岁，看起来有些虚弱，但不失体面。他拄着手杖微笑着，身后的博物馆墙面上正在播放他1936年移民来美国的故事。他名为洪敦丰（Tun Funn Hom，音），当年是以“纸生仔”(paper son)的身份进入美...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
