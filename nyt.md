@@ -94,6 +94,12 @@
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-running-tracks-poison-toxic/" target="nyt-mirror">中国官员承诺拆除学校“毒跑道���</a>
+</h2>
+<p>在中国最近的一起公共卫生丑闻中，教育部承诺将在暑假期间检查全国学校的塑胶跑道，拆除不合格产品。橡胶行业专家指出，很多跑道生产商使用劣质材料压低成本。                How Hwee Young/European Pressphoto Agency                北京一所小学的操场。教育部称跑道将受到检查，若发现使用了有毒材料，将被拆除。                北京——中国官员已承诺换下学校用工业废料做的跑道，据报道，这些跑道已让数千名儿童患病。这是在这个遭受从空气污染到土壤污染等各种环境问题困扰的国家发生的最近一起公共卫生丑闻。教育部周三晚间表示，将在暑...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江���北部遭冰雹龙卷风袭击，数十人伤亡</a>
 </h2>
 <p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上10点，已造成78人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。根据当地民政部门的数字，截至晚上10点，已造成78人死亡，近200人重伤。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160624/china-censors-wechat-rumors-including-the-one-about-robots-taking-over/" target="nyt-mirror">文胸致癌、机器人取���人类成微信敏感话题</a>
 </h2>
 <p>中国不可公开讨论之事又多了几样：带衬垫的文胸致癌、地球即将进入六日黑暗期、机器人取代人类劳动力。共产党官方意见的忠诚卫士似乎把注意力转到了更为世俗的事情上。                    Illustration by Cari Vander Yacht                     点击可查看动图。                    在今天的中国，不可公开讨论之事的清单上又多了几样：带衬垫的文胸致癌。地球即将进入六日黑暗期。机器人很快就要在所有产业大行其道，取代所有人类劳动力。多伦多大学(University of Toronto)“公民实验室”(Citizen Lab...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160624/supreme-court-affirmative-action-university-of-texas/" target="nyt-mirror">法院裁定：族裔可继续成为美大学招生考虑因素</a>
-</h2>
-<p>最高法院驳回了得克萨斯大学奥斯汀分校一个具有种族意识的招生计划所遭受的挑战，这代表着平权的重大胜利，大学可继续把族裔作为招生的考虑因素，以确保学生的多元化。                J. Scott Applewhite/Associated Press                去年12月，阿比盖尔·费希尔（右）与“公平代表计划”主管爱德华·布鲁姆在华盛顿最高法院进行口头辩论后离开。她称得克萨大学奥斯汀分校因为她的种族而没有录取她。                华盛顿——本周四，得克萨斯大学奥斯汀分校(University of Texas at Austin)一个具有种族意识的...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
