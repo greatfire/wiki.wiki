@@ -101,7 +101,7 @@
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDwY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买买买！库卡收购谈判即将完成</a>
 </h2>
@@ -164,7 +164,7 @@ Wirecard一名发言人周日对路透社说："我们不会对谣言作出任�
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JDwZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国脱欧引工党内斗 影子内阁相继辞职</a>
 </h2>
