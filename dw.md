@@ -17,6 +17,131 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JEgZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德法意：退盟公事公办 没有先期协商</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国总理默克尔、法国总统奥朗德和意大利总理伦齐周一（6月27日）在柏林举行会晤后表示，欧盟应该以此为契机获得新的动力。</p>
+<p>
+默克尔表示，在周二至周三举行的欧盟峰会上，将提出相关的建议。三国领导人敦促英国尽快与欧盟展开退盟谈判，但同时表示，在进入正式程序前不会与伦敦达成任何协议。</p>
+<p>
+默克尔强调，在英国提出退出欧盟的申请之前，布鲁塞尔不会与伦敦进行任何正式或非正式的谈判，"我们当然希望不要有反复和拖延。"奥朗德则希望英国尽快提出相关申请，"在处理英国退盟、让欧洲获得新的动力的问题上，我们没有时间可以浪费"。</p>
+<p>
+意大利总理伦齐也呼吁欧洲国家现实团结："我们不能坐等事情发生"，他说，英国脱离欧盟令人伤心，但这也开启了新的机会。伦齐在前往柏林前即表示，欧盟现在最不需要的是对脱欧的程序先进行一年的讨论。欧盟议会内四个主要大党团也敦促尽快开始谈判。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19361023/19360514" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19360514_404,00.jpg" alt="England Parlamentssitzung Premierminister David Cameron" title="公投后卡梅伦首次在议会讲话"></a>
+<p>公投后卡梅伦首次在议会讲话</p>
+</div> 
+<p>
+此前，英国首相卡梅伦拒绝了立即就退欧展开谈判的要求。卡梅伦周一在议会下院发表公投后的第一次讲话时表示，在开始脱欧谈判之前，英国将首先决定未来同欧盟建立何种关系。欧盟及多个成员国政治家已经要求英国立即行动，不要拖延时间。本周二，欧盟将举行成员国领导人峰会。</p>
+<p>
+卡梅伦则表示，何时开始退欧谈判，只能由英国来决定。在退欧公投结果公布后，卡梅伦就立即宣布将与今年10月辞去首相一职。他表示，将由新任首相及其内阁来决定英国今后与欧盟应建立怎样的关系。一个专家委员会将在此期间负责向政府提供建议。</p>
+<p>
+卡梅伦还驳回了试图推翻公投效力的呼声。"我们必须接受这一选择，并尽最大努力落实这一决定，这一进程现在必须开始。"他说，虽然他本人并不愿看到这样的结果，但这一抉择不能被动摇。</p>
+<p>
+在上周四举行的公投中，52%的英国选民支持退出欧盟。之后许多不满这一结果的英国人呼吁举行第二次公投。从法律程序上看，公投的结果并不具有约束力。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JEgS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国与欧盟分手，中国或成赢家？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）如果英国需要和欧盟重新构建贸易协议，并且在退出欧盟后寻找投资者，那么中国则将会成为潜在的赢家。</p>
+<p>
+在英国退欧的公投之后，北京面临欧洲市场的出口疲软，同时又承受着在目前动荡的汇率市场稳住人民币币值的压力。但是经济学家和政治分析人士认为，如果英国和欧盟真的"分家"，双方都需要寻找资金实力雄厚、正在寻求海外扩张的中国企业进行合作，同时有可能也会加强与北京之间的政治合作关系。</p>
+<p>
+"中国从英国退欧中可以获得的一个好处就是与英国的经济合作会变得更加强大和紧密，甚至与欧盟也会如此"，清华大学中欧关系研究中心主任张利华分析道，"不管是英国还是欧盟，在目前这种情况下都需要加强与中国的合作。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19361016/19119356" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119356_404,00.jpg" alt="China Regierungs-PK Li Keqiang" title="李克强：希望看到团结的欧盟和稳定的英国"></a>
+<p>李克强：希望看到团结的欧盟和稳定的英国</p>
+</div>
+<p>中国领导人还是呼吁英国留在欧盟，并未提到如果英欧分离，中国可能面临哪些益处。周一，中国总理李克强表示，北京希望看到一个"团结、稳定的欧盟"和一个"稳定、繁荣"的英国，暗指英国公投之后，可能会激起其它一些欧盟成员国退出的想法，以及英国部分地区的独立运动。 </p>
+<p>
+在天津召开的世界经济论坛（WEF）会议上，李克强指出，全球经济的不确定性增加，各国必须携手应对挑战，增强信心，创造一个稳定的国际经济环境。</p>
+<p>
+欧盟是中国最大的贸易伙伴，而中国投资者也认为自己在欧洲比在美国更受欢迎，因为涉及安全方面的顾虑，美国否决了不少中国企业的收购案。</p>
+<p>
+<b>离开欧盟的英国与中国合作起来更方便？</b></p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%B4%A2%E6%94%BF%E5%A4%A7%E8%87%A3%E5%91%BC%E5%90%81%E5%B8%82%E5%9C%BA%E5%86%B7%E9%9D%99%E8%8E%AB%E6%85%8C/a-19359431" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国财政大臣呼吁市场冷静莫慌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国的退欧公投造成英镑大跌、金融市场受挫。英国财政大臣奥斯本周一强调，虽然未来不会一帆风顺，但英国做好应对准备。 (27.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%BD%95%E8%A7%81%E8%AF%84%E8%AE%BA%E8%8B%B1%E8%84%B1%E6%AC%A7%E5%A2%9E%E5%8A%A0%E4%B8%96%E7%95%8C%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7/a-19358807" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强罕见评论：英脱欧增加世界不确定性</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国公投脱欧后，中国领导人就此发表公开评论，这一反常的举动反应出欧盟经济动荡的巨大影响。人民币继续面临贬值压力，中国总理强调，人民币不存在长期贬值的基础。 (27.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E7%9C%8B%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E4%B8%8E%E9%80%80%E6%AC%A7/a-19352125" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国媒体看英国公投与退欧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国退欧公投结果揭晓后，中国主要官媒并没有将其作为重大新闻，而多从财经市场角度予以报道。但也有专家和评论员从退欧想到了改革、民主与全球化。 (24.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E7%A7%B0%E8%A5%BF%E6%96%B9%E5%BA%94%E4%BB%A5%E8%8B%B1%E4%B8%AD%E5%85%B3%E7%B3%BB%E4%B8%BA%E6%A6%9C%E6%A0%B7/a-18933598" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京称西方应以英中关系为榜样</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国外长王毅表示，北京乐见更多西方国家以中英关系为榜样，密切与中国的关系。
+(22.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>兴业银行（Industrial Bank）首席经济学家鲁政委表示，英国有中国在经济转型过程中所需要的技术，中国也能从英国的工业发展经验中取经。他建议北京"抓住机遇，推进中英自由贸易协定，加强双边合作"。</p>
+<p>
+中国人民大学国家发展与战略研究院执行院长刘元春认为，如果分别与英国和欧盟两边打交道的话，可能会有利于北京达成一些过去因为必须同时得到英国和欧盟批准而遭遇障碍的协议。他预计，对于中国来说，政治上的裨益要大于经济上的获利。</p>
+<p>
+尽管如此，如果英国真正离开欧盟，中国也面临着风险，因为在摆脱了英国之后，其它的欧盟成员国可能会在贸易争端中采取更为强硬的行动，比如在钢产品领域。</p>
+<p>
+欧盟和美国指责中国以不当的低价出口钢材，损伤了其它国家的竞争对手，威胁到成千上万的工作岗位。华盛顿对中国钢产品实施了最高达522%的反倾销关税，而欧盟则是在英国的坚持下才没有实施更高的惩罚性关税。</p>
+<p>
+从短期来看，欧盟经济的不确定性可能会抑制对中国产品的需求，但是贸易问题已经不再像十年前那样困扰中国。虽然是世界出口冠军，但是出口在经济总量中所占的比例已经从2007年的33%下降到22%。</p>
+<p>
+对于中国来说，人民币汇率所承受的压力反而是更为严肃的问题。经济学者分析认为，目前英镑以及欧元兑换美元的汇率都应声下跌，由于一些其它发展中国家的货币也都发生了贬值，所以中国人民银行将不得不做出决定，是让人民币币值跟着一起下跌，还是紧紧与美元挂钩。</p>
+<p>
+市场研究机构凯投宏观（Capital Economics）的一份报告指出，如果美元对人民币升值，可能会引发有关人民币贬值的恐慌气氛，加剧资本外流风险。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JEPX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"英国退盟"亦会伤及德国就业市场</a>
 </h2>
 <p>
@@ -1265,112 +1390,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDXr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦继任者之战开张 热门人选有哪些？</a>
-</h2>
-<p>
-<p>
-《德国之声中文网）从宣布在今年10月保守党大会之际辞去首相职务的一刻起，卡梅伦就已经是一只"跛脚鸭"。可能的候选人之间将展开激烈竞争。所有迹象显示，鉴于多数公民选择了"退盟"，保守派阵营将选举一名欧洲怀疑派人士担任党首和政府首脑。</p>
-<p>
-<b>挑战</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/19340828" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19340828_404,00.jpg" alt="Großbritannien Premierminister David Cameron NEU" title="谁会是我的继任？"></a>
-<p>谁会是我的继任？</p>
-</div>
-<p>作为卡梅伦可能的继任，其首要任务是整合分裂的国家和保守党，表现出一名能胜任与欧盟谈判退出事宜的候选人形象。对任何一位新首相而言，这都将是一个巨大挑战。在有了此次痛苦、导致极端化的公投之后，更是如此。围绕公投争议，党内同仁和朋友之间早已发生激烈的个人冲突。2013年，卡梅伦在党内欧洲怀疑派的压力下宣布3年后的6月23日就英国是否退出欧盟举行全民公投，意图平息内部争议。结果却是惨败，"损了夫人又折兵"-欧盟沦入迄今最大危机，他自己的政治生涯亦被葬送。</p>
-<p>
-即使新首相不来自党内右翼，日子也绝不会轻松，因为受到胜利的鼓舞的欧洲怀疑派们会要求在同欧盟的谈判中采取强硬立场，绝不轻易妥协。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/19351605" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19351605_404,00.jpg" alt="London Boris Johnson EU-Referendum Stimmabgabe" title="前伦敦市长约翰逊"></a>
-<p>前伦敦市长约翰逊</p>
-</div>
-<p>数十年来，英国保守党内一直存在欧盟反对派和支持派之间的路线之争。而这一冲突还会因此次全民公投十分接近的最终结果而继续，毕竟，48%的公民选择留在欧盟内。</p>
-<p>
-那么，可能的候选人都有哪些呢？在伦敦权力走廊内层出不穷的猜测中，鲍里斯·约翰逊（Boris Johnson）这一名字自然首先被提出。</p>
-<p>
-<b>前伦敦市长约翰逊</b></p>
-<p>
-同卡梅伦一样，这位颇具个人魅力的前伦敦市长是精英寄宿学校-伊顿公学和牛津大学毕业生。他被公认为是卡梅伦的热门继承者候选人。作为"退出"运动的智力型头脑，目下，他手上握有全部王牌。持续了４个月的公投宣传战为他提供了公开表现自己的充分机会。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/18083209" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18083209_404,00.jpg" alt="Großbritannien erhöhte Terrorgefahr Rede Theresa May 24.11.2014" title="内政大臣梅"></a>
-<p>内政大臣梅</p>
-</div>
-<p>"鲍里斯"出口成章、精力充沛、干练、风趣，也吸引了那些本来不看好保守党政治家的众多选民。喜欢他的英国人所在多有。不过，关于他的弱点，现在也有公开讨论。这些弱点中包括：某种肤浅、不擅深究复杂事物的细节。即使是很多粉丝也怀疑，他们的这位喜欢以不拘小节的丑角形象出现的"鲍里斯"是否具备担任首相所需的那份尊严。</p>
-<p>
-<b>司法大臣米夏埃尔·戈夫</b></p>
-<p>
-司法大臣米夏埃尔·戈夫（Michael Gove）是另一位潜在的候选人。虽然他过去曾表示，对最高的政府职位本无兴趣，但同时也说过，若约翰逊无心于此，他会出马。戈夫曾担任过教育部长，被公认为精明能干，不过，亦因公开场合下惯常表现出偏执态度而得罪不少人。就像不原谅约翰逊一样，党内温和派人士不会原谅他，因为，两人在"退盟"争论中与卡梅伦作对，从而成为卡梅伦辞职的原因之一。</p>
-<p>
-<b>内政大臣特雷西亚·梅</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356639/19062523" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19062523_404,00.jpg" alt="London Außenminister Philip Hammond Downing Street in London" title="外交大臣哈蒙德"></a>
-<p>外交大臣哈蒙德</p>
-</div>
-<p>现任内政大臣特雷西亚·梅（Theresa May）亦可能成为候选人。数月来，这位女政治家明智地选择了谨慎态度，避免尴尬：公开场合，表现出忠诚；在非正式场合则发出对欧洲怀疑派有高度同情的信号。梅执掌内政部以来，政绩显著，自她任职以来，英国未再发生大的恐怖袭击事件。她被认为能力超强，不过，同时也被视为冷漠、精于算计。</p>
-<p>
-<b>外交大臣哈蒙德</b></p>
-<p>
-迄今被认为相当苍白的现任外交大臣菲利普·哈蒙德（Philip Hammond）也有可能获得某种机会，替代在很长时间里被视为卡梅伦最大热门后继者的财政大臣奥斯本（George Osborne），进入候选人名单。哈蒙德早有欧洲怀疑者色彩，但数星期来，他相当克制，没有对留盟派发出尖锐攻击。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDWh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海基会董事长至今难产</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）海基会董事长人事，呈现三抢一局面，外传人选有前立法院长王金平、亲民党主席宋楚瑜、民进党前主席许信良等人，其中以目前担任国民党不分区"立委"的王金平呼声最高。<br><br><b>王金平意图保留立委身份</b><br><br>
-王金平日前松口透露，蔡英文总统曾派人征询过他的意愿，但海基会人事案目前还没决定，蔡总统有她的考量。以王金平向来的谨慎风格，代表此事已进展到一定程度，似乎只差临门一脚，也就是王金平能否以国民党不分区立委身分兼掌海基会。<br><br>
-然而按往例，国民党员若出任民进党当局的部会首长是要停权的，王金平是不分区立委，若被停权，就失去不分区立委资格，要由其他人递补。海基会虽是民间团体，但国民党立法院党团书记长林德福表示，若王金平接任海基会董事长，就一定要辞去立委一职。<br></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356567/17547576" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17547576_404,00.jpg" alt="Taiwan Wang Jin-pyng Parlament Rede 06.04.2014" title="前立法院长王金平因在处理两岸服贸协议及太阳花运动中的表现让对岸颇有微词"></a>
-<p>前立法院长王金平因在处理两岸服贸协议及"太阳花"运动中的表现让对岸颇有微词</p>
-</div>
-<p><br><b>宋楚瑜遭台湾独派社团反弹</b><br><br>
-除了王金平，先前也传出亲民党主席宋楚瑜有可能出任海基会董事长，不过，台湾独派社团反弹，批评宋楚瑜在大选前夕，不顾台湾民意派代表参加中国阅兵，而且至今仍然毫不掩饰''终极统一''立场。<br><br>
-亲民党立院党团总召李鸿钧则表示，合适的人选非常多，重点是蔡英文总统对两岸整体政策的方向，如果两岸没有交集，只是平行线的话，谁来做都一样。<br><br><b>大陆对台湾冷处理</b><br><br>
-另外，也有人力荐早在20年前就提出"大胆西进"的民进党前主席许信良，接掌海基会董事长。当初许信良的主张被民进党人士痛骂，但他非常坚持，看出未来市场在中国大陆。近年许信良经常往返两岸，对大陆事务非常熟悉。<br><br>
-对于目前浮出台面的海基会董事长人选，前民进党立委林浊水指出，王金平处理两岸服贸协议及"太阳花"运动让对岸颇有微词，王金平绝对是北京的黑名单。若由宋楚瑜来担任，他对两岸固然会有积极作为，但大陆若决定冷处理台湾的话，越是积极，就越容易被修理。由许信良来接掌，北京可能采取不理不睬的态度。林浊水认为，大陆若打定主意要和台湾冷对抗，那无论是派谁去处理都很难有突破。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356567/16885006" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16885006_404,00.jpg" alt="Xu Xinliang" title="民进党前主席许信良"></a>
-<p>民进党前主席许信良</p>
-</div>
-<p><br><b>国民党立场尴尬</b><br><br>
-以目前态势看来，王金平只要以国民党员身分出任海基会董事长，即使是停权，不兼任不分区立委，对国民党会有很大杀伤力。因为如果国民党支持王金平以党员身分去执行不承认九二共识的两岸交流任务，将会冲击到国民党两岸政策的正当性与未来性，尤其是在国民党失去政权一蹶不振的这时候，两岸政策是国民党未来能否从谷底翻身的关键。<br><br>
-然而，王金平人脉宽广，国民党副主席郝龙斌也只得绕着弯表示，蔡英文总统企图用海基会董事长人选搅乱一池春水，释出宋楚瑜、又抛出王金平，''二桃杀三士''，除了消费他们，看不出这些消息对两岸关系的帮助。他表示，新政府已上任1个多月，对台湾最重要的两岸关系一直无法稳定开展，原因无他，在于蔡总统不愿正视九二共识。<br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
