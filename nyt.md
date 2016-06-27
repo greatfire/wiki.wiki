@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/study-links-6-5-million-deaths-each-year-to-air-pollution/" target="nyt-mirror">报���称大气污染每年致650万人死亡</a>
+</h2>
+<p>国际能源署发布报告称，大气污染每年导致约650万人死亡。专家称，中国是主要的能源消耗国之一，对全球减排行动至关重要，必须关停煤电厂并建立更严格的机动车标准。                Kevin Frayer/Getty Images                北京周边的一处煤电厂。                                    Eric Piermont/Agence-France Presse -- Getty Images                    国际能源署署长法提赫·比罗尔。                    国际能源署（Interna...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/study-links-6-5-million-deaths-each-year-to-air-pollution/" target="nyt-mirror">报告称大气污染每年致650万人死亡</a>
 </h2>
 <p>国际能源署发布报告称，大气污染每年导致约650万人死亡。专家称，中国是主要的能源消耗国之一，对全球减排行动至关重要，必须关停煤电厂并建立更严格的机动车标准。                Kevin Frayer/Getty Images                北京周边的一处煤电厂。                                    Eric Piermont/Agence-France Presse -- Getty Images                    国际能源署署长法提赫·比罗尔。                    国际能源署（Interna...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160623/cc23tornado/" target="nyt-mirror">江苏北部遭���雹龙卷风袭击，数十人伤亡</a>
 </h2>
 <p>江苏省盐城部分地区出现冰雹和龙卷风等强对流天气，造成房屋倒塌、多条道路中断。截至晚上10点，已造成78人死亡，多人受伤，具体灾情正在进一步核实中。23日下午2时30分左右，江苏省盐城市阜宁县、射阳县部分地区出现强雷电、短时强降雨、冰雹、龙卷风等强对流天气，造成房屋倒塌、多条道路中断。根据当地民政部门的数字，截至晚上10点，已造成78人死亡，近200人重伤。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160624/24britain/" target="nyt-mirror">英国公投决定退出欧盟</a>
-</h2>
-<p>这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。                Francois Lenoir/Reuters                民调显示英国人此前在欧盟公投上存在分歧，                英国公投决定退出欧盟。这一历史性决定将重塑英国的世界地位，让欧洲大陆陷入不安，并震动整个西方政治世界。虽然周四投票前，民调并未显示哪一方有足够优势获胜，但这一结果多少还是令许多英国、欧洲及跨大西洋盟国为之震惊。相关文章:关于英国退欧公投，你应该知道的12个问题退欧留欧，英国普通家庭呈现代际差异联合的欧洲，充满波折的公投历史奥巴马：世界需...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
