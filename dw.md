@@ -17,6 +17,77 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JEpv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众或砸150亿 以求在美达成和解</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）对大众而言，周二（6月28日）是重要的一天。这一天是旧金山一家法院设定的由大众和美国有关部门提交庭外和解建议方案的截止日期。该方案的目的是一次性解决600余个集体索赔诉讼。倘若不能达成庭外和解，法院或将启动庭审。</p>
+<p>
+德国杜伊斯堡-埃森大学教授杜登霍夫（Ferdinand Dudenhöffer）向德国之声表示，由于诉讼案数量多，单个案件均可能耗时数年，能一次性解决是件好事。他表示，长痛不如短痛，大众可以重新恢复平静，着眼未来。</p>
+<p>
+<b>大众要付多少钱？</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19361603/16958571" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16958571_404,00.jpg" alt="Deutschland Auto Autoexperte Ferdinand Dudenhöffer" title="杜伊斯堡-埃森大学教授杜登霍夫"></a>
+<p>杜伊斯堡-埃森大学教授杜登霍夫</p>
+</div>
+<p>2015年9月，大众在美国环保部门的压力下承认，使用特殊的软件操纵2.0升柴油引擎的尾气测量值。 全世界有约1100万辆大众汽车受到影响。</p>
+<p>
+为解决"尾气门"丑闻，大众要支付多高的账单？多数观察家预计，至少高达100亿美元。而彭博社周一引述知情人士称，庭外和解的总金额将超过150亿美元。大众本身尚未就此表态。</p>
+<p>
+今年4月，大众已与美国有关部门达成基本一致。按照该方案，大众将回购近50万辆2.0升引擎的柴油车，对购车者支付赔偿，成立两项环境基金，以弥补对环境的损害及研发更环保的汽车。</p>
+<p>
+<b>方案未涵盖的诸多诉讼</b></p>
+<p>
+不过，大众提交庭外和解方案后，单个诉讼案件的起诉方将各自决定是接受，还是继续走法律程序。此外，美国有关部门是否会提出新的罚款，这一可能性也不能排除。庭外和解方案也没有涵盖那些购买大众股票后因"尾气门"而蒙受经济损失的投资者的索赔诉讼。</p>
+<p>
+同样未涵盖在内的还有：大众子公司奥迪已承认在约11万辆3.0升汽车中使用了非法软件。</p>
+<p>
+除美国外，大众在世界其它地区也面临着索赔诉讼。单单在欧洲，去年10月大众召回约850万辆汽车进行维修。不过，尽管在欧洲安装非法软件的大众车数量是美国的14倍，其赔偿金额却要低得多。原因是，欧洲对尾气的标准不如美国严格。欧盟内部市场专员卞恩科夫斯卡（Elzbieta Bienkowska）此前曾提出，大众应向欧洲的购车者自愿提供一笔赔偿。对此，杜登霍夫教授表示不认同，因欧美的法律依据不同。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19361603/19120553" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19120553_401,00.jpg" alt="Deutschland VW Abgas-Skandal Symbolbild " title="杜登霍夫认为，大众应当落实新发展方向，从柴油引擎转向更多的电力驱动"></a>
+<p>杜登霍夫认为，大众应当落实新发展方向，从柴油引擎转向更多的电力驱动</p>
+</div> <p>
+<b>"大众承受得起"</b></p>
+<p>
+大众2015年预留了约160亿美元，用于支付"尾气门"的后续费用。杜登霍夫教授预计，虽然这笔费用巨大，但大众能承受得起。杜登霍夫教授认为，为实现长期的盈利，大众应当落实所宣布的新发展方向，即从柴油引擎转向更多的电力驱动。</p>
+<p>
+"尾气门"何时尘埃落定，尚须等待。美国法院将在周四对庭外和解建议方案进行初步表态。下次听证日期是7月26日。</p>
+<p>
+<b><i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+<p>
+<b><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JEsW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧 默克尔呼吁向前看</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)德国总理默克尔说："现在大家应当向前看，得出正确的结论，然后再作出一切必要的决定。"默克尔还指出，任何能够将27个成员国的欧盟带离危机的建议都是受欢迎的，"而可能加强离心力的建议，则会为我们大家都带来难以预料的后果，这会进一步分裂欧洲。"德国总理表示，她将努力避免欧洲分裂，"我相信我们能成功。"</p>
+<p>
+同时，默克尔也强调了欧盟对英的谈判立场，称英国在退欧谈判中将不会得到特殊待遇。她说，德国将确保谈判不会按照"随心挑选"的方式进行；想要退出欧盟的人，就不能指望免除所有义务的同时还保留特权。默克尔说，想要获得欧盟共同市场的准入权，就必须接受民众自由迁徙的基本权利。</p>
+<p>
+默克尔还强调，即便在退出欧盟后，英国依然是北约内的重要伙伴，二战后德国与英国的良好关系依然将延续。"但是，这与德国以及欧盟在谈判中代表自身利益并不矛盾。"她还再次重申了在英国正式提交退出申请前，不会举行任何事先的谈判。</p>
+<p>
+<i>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JElG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强再谈英国脱欧 强调应防止恐慌</a>
 </h2>
 <p>
@@ -1298,144 +1369,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDit?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">魏则西事件后 网信办加强付费搜索管理</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，中国网络监管部门表示，搜索引擎必须加强对付费搜索信息的管理，对付费搜索信息予以明显标识。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E8%B0%83%E6%9F%A5%E7%BB%84%E4%BB%A4%E7%99%BE%E5%BA%A6%E6%95%B4%E6%94%B9-%E5%AE%89%E6%8A%9A%E6%B0%91%E6%84%8F%E4%B9%8B%E4%B8%BE/a-19245630" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"魏则西事件"调查组令百度整改 安抚民意之举？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>围绕百度搜索在“魏则西事件”中存在的问题，中国官方联合调查组进驻百度并于9日公布调查结果。有人认为这种速度大改网信办的形象，也有人指出此举更多的是为安抚民意。 (09.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E4%B8%AD%E5%9B%BD%E5%BD%93%E5%B1%80%E6%94%B6%E7%B4%A7%E5%8C%BB%E9%99%A2%E7%9B%91%E7%AE%A1/a-19238297" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">魏则西事件：中国当局收紧医院监管</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国家卫计委日前召开会议，禁止医疗机构出租或变相出租科室以及发布虚假医疗广告。此前，罹患癌症的大学生魏则西接受无效的肿瘤生物免疫治疗后去世，引起社会广泛关注。涉事医院的生物诊疗中心被指属于被民营医疗机构"莆田系医院"外包之列。 (05.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E8%83%8C%E5%90%8E%E5%9D%91%E5%A4%9A%E5%A4%A7/a-19233740" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"魏则西事件"背后坑多大？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>21岁大学生魏则西通过百度搜索落入医疗陷阱的事件继续发酵。涉事医院周三突然宣布停诊的同时，中央军委已介入调查。民营医疗"莆田系"和军队医院的"合作"内幕不断被深挖，引发舆论炮轰。 (04.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%98%AF%E8%B0%81%E5%AE%B3%E6%AD%BB%E4%BA%86%E9%AD%8F%E5%88%99%E8%A5%BF/a-19231890" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">是谁害死了魏则西？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“魏则西事件”引发的舆论争议愈演愈烈，政府联合调查组进驻百度的同时，该搜索引擎运营商的股价应声下跌。网民在抨击百度、揭底“莆田系”的同时，也对政府的监管部门提出质疑。 (03.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>国家互联网信息办公室25日发布的这份《互联网信息搜索服务管理规定》指出，提供付费搜索信息服务应当依法查验客户有关资质，明确付费搜索信息页面比例上限，醒目区分自然搜索结果与付费搜索信息，对付费搜索信息逐条加注显著标识。</p>
-<p>
-魏则西事件引发了有关搜索引擎付费广告的争议。大学生魏则西在罹患肿瘤之后，通过百度搜索找到了被所谓"莆田系"承包的医院科室接受治疗，今年4月病重不治身亡。在去世之前，魏则西在网上表达了对这家医院和百度的愤怒。这一事件曝光之后，引起了舆论的极大关注，百度也成为众矢之的。</p>
-<p>
-据新华社报道，在当局勒令整改之后，百度将1.26亿条医疗信息和2518个医疗机构从其搜索结果中删除。该公司还许诺设置10亿元人民币的赔偿基金，用于给收到诱导性广告内容的用户赔偿损失。而且百度也将不再仅仅凭借广告商的出价高低来进行搜索内容排序。</p>
-<p>
-据"人民网"报道，百度于今年5月底宣布初步完成整改。整改之后，严格限制商业推广数量，所有页面均低于30%，即每页不超过4条推广广告。</p>
-<p>
-周六，百度方面对网信办的《规定》发出回应，表示"将切实依照网信办相关法律法规加强自身管理，同时欢迎广大网民随时监督举报"。</p>
-<p>
-这一消息在微博上引起网民讨论，一位名为"Crabime"的用户对百度称将商业推广数量限制在30%以下的做法提出质疑："30%？去看看Google多少吧，但至少比以前整页广告要好。"另一位"醉愛梦中人"写道："现在还是一大波医疗推广，搜个近视手术，首页15个搜索信息，其中上下各两条推广，祝百度成为千年万年企业永不倒闭。"还有几位网友呼吁"让谷歌进来"，并表示"谷歌回来就没你们什么事了"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDbs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一百万欧能在中国买啥房？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《法兰克福汇报》的记者把目光投向中国一线城市的
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%A5%BC%E5%B8%82%E4%BB%8A%E5%B9%B4%E4%BB%A5%E6%9D%A5%E6%8C%81%E7%BB%AD%E8%B5%B0%E9%AB%98/a-19265102">天价房产</a>，这个实验的中心是，看看一百万欧元到底能在上海买到什么样的房子！作者Hendrik Ankenbrand写道，人们对中国房产泡沫破裂的担忧再次出现。如果中国房地产市场崩溃，全球都会受到影响。文章写道，近一年来北上广的房价大幅上涨："北京房价上涨了约20%，深圳房价涨幅近60%，我们的目的地上海现在的涨幅暂为25%。"</p>
-<p>
-作者接着具体举出例子：一位在上海生活的28岁男子聂云飞（音）。他在百度就职，月薪合3100欧，四年前他在距离外滩约13公里的地点买了一套面积45平房米的房子，而今，这笔约合47万欧元的投资是赚到了。他现在与妻子住在另一套70平米的房子里，这套是去年买的，当时的价格为350万元人民币，现在的市场价格是600万元，买房子的时候还没有空余的车库，现在他花了50万买下了一个车库："这个数字是他坐骑福特汽车的三倍价钱，他月薪的22倍。"</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,2432601_4,00.jpg" alt="Skyline von Shanghai" title="上海楼市价高"><p>上海楼市价高</p>
-</div>
-<p>试验开始，文章写道："100万欧元能够在港口城市汉堡买一套145平米，共有四室的公寓。在上海呢？我们不需要145平米的房子，这个预算在上海也买不到这个面积。有朋友建议，100万欧元是最低的预算，否则买不到一个像样的房子。"</p>
-<p>
-中介代理姓刘，她直接表示，这个数额的预算很难买到4室的房子，新盖的房子或者是浦西的房子也买不到，只能考虑浦东的房子，作者写道："30年前的浦东还没被开发，而今，这里的上海环球金融中心有着据称是中国最高的大楼。我们看的房子距离这里最少20公里，在交通高峰期这意味着两个小时的路程。"</p>
-<p>
-因为钱不够，所以他们买房需要向银行贷款，作者算了一笔账，百万欧元，合约750万人民币的一套房子，30%的首付之外，每个月得还银行贷款2.7万元，共30年，但是要出租这套房的租价仅为1万元人民币左右，听起来是一笔赔钱的买卖，但是中介刘小姐却信心满满的表示，恰恰相反"不要看租价，要看房子的增值！"<br></p>
-<p>
-题目为"让人灰心的中国找房记"（Die frustrierende Wohnungssuche in China）的这篇文章接着描述了看房的经过，一共三套房子，第一套黑乎乎的房子有三个房间，每间面积都很小，作者指出，他们出的价钱买不到好楼层，房子在最底层，厨房最多能容纳两个站立的成人，即便如此："一年前，这里一平米售价5万元，而今每平米已涨到7万。"</p>
-<p>
-第二套房子有着发霉的墙壁，光线不好且房子很破，并且也是一楼，厨房和客厅仅以薄薄的塑料拉门隔开："刘小姐告知我们这套房子有着我们要求的四间居室，但是她显然忘记告诉我们，走廊的天花板上有一个大洞。"作者觉得这套房子也难以让人接受。</p>
-<p>
-第三套大约80平米，共有三个房间。为了节省空间，阳台被改装成厨房。这也是一幢老房子，门口就是喧闹的四道车道。人们怀疑，把一百万投资到这里是否值得。中介刘小姐则作出承诺："两年内，7万元/ 平米的价格定会涨到10万元。"</p>
-<p>
-最后，作者与刘小姐回到了中介公司的办公室。他发现，一些年轻的工作人员拿着电话本不停的拨打电话，劝人们卖房子："在中国，接到房产中介电话已成了家常便饭。刘小姐帮我们算了一笔帐，她说，第三间公寓附近，有家公司以一平米4.9万元的价格买下一片地，房子盖好后主人打算以翻倍的价格卖出。所以，我们的房子价格也必定会大涨。"</p>
-<p>
-处理产能过剩问题的先行者</p>
-<p>
-"中国产能过剩问题十分严重。根据欧洲钢铁工业联盟(Eurofer) ，中国钢铁产能过剩至多达到4亿吨，约为欧盟钢铁总产量的两倍。"《新苏黎世报》周五（6月24日）发表的一篇文章开头这样写道。</p>
-
-<div class="col2 right">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18285723">
-<div class="mediaItem" data-media-id="18285723">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2015/bchi150227_002_markt_01v_sd"><input type="hidden" name="file_duration" value="95"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="全球最贵的房价和地产泡沫"><input type="hidden" name="media_id" value="18285723"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2015/bchi150227_002_markt_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:35</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>全球最贵的房价和地产泡沫</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>文章接着写道，中国政府提出举措应对产能过剩的问题 ，计划5年内钢铁去产能至1.5亿吨。作者Dominik Feldges对这个雄心勃勃的计划提出了质疑："在上个世纪70年代也经历过产能过剩的日本，用了大约17年才平衡了钢铁供需。"</p>
-<p>
-题目为"中国钢铁产业可向日本取经"（Lehren aus Japan für Chinas Stahlhersteller）的文章接着写道，有瑞士银行巨头瑞银集团（UBS）的分析人士认为，对中国政府来说，日本的经验是值得借鉴的："对中国来说，如何精简队伍，及时叫停没有效率的企业也是关键因素。这涉及到约50万名在钢铁业工作的员工，人们也需要向他们提供新的工作机会。日本在这方面的努力并非总能取得成功。比如建立一个有竞争能力的半导体和生物技术行业的计划以失败告终。在中国，多半会和日本一样进行兼并。大型集团有能力大规模进行投资，让生产现代化，发展更有价值的产品。对于已经处于困境的欧洲钢铁工业来讲，这一切都意味着，他们必须做好准备，面对更为艰苦的竞争。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
