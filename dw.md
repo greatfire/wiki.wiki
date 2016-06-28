@@ -17,6 +17,22 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFFe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔机场发生爆炸</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，当地时间6月28日晚，伊斯坦布尔的阿塔蒂尔克国际机场（Atatürk International Airport）发生两处爆炸。据美国有线电视新闻网CNN土耳其语频道周二报道称，爆炸发生地附近还有人听到了枪声。该电视台还报道称，土耳其当局怀疑，至少其中一起爆炸事件是由自杀式炸弹袭击造成。</p>
+<p>
+土耳其媒体报道称，受伤人数应该在40人左右。而德新社则援引土耳其的DHA通讯社报道称，在“恐怖袭击”现场已经发生了“不止一具尸体”。土耳其司法部长周二晚表示，有10人在爆炸中死亡。目前大规模救援工作正在紧张进行中。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFFe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">媒体：伊斯坦布尔机场发生爆炸</a>
 </h2>
 <p>
@@ -31,7 +47,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">实名注册：网信办出招管控App</a>
 </h2>
@@ -1017,92 +1033,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J9zR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国货轮首先通行“巴拿马运河2.0”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴拿马翘首以待"中远海运巴拿马轮"（Cosco Shipping Panama）的到来。在总统瓦雷拉（Juan Carlos Varela）、包括台湾总统蔡英文在内的巴拿马友邦及周边友好国家元首以及众多海运界嘉宾与好奇民众的注视之下，这艘特地为此改名的货轮在当地时间周日（6月26日）早晨7：50穿越巴拿马运河大西洋一侧的柯克里船闸，标志扩建之后的运河正式启用。货轮穿越全长约80公里的运河、抵达太平洋一侧大约需要8小时。</p>
-<p>
-值得注意的是，巴拿马政府此前曾邀请包括美国总统奥巴马、中国国家主席习近平等70多个国家领导人参加竣工仪式，但是实际出席的却只有十多个国家的领导人。美国方面仅派出了由副总统夫人吉尔·拜登(Dr. Jill Biden)领衔的代表团。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E8%BF%90%E6%B2%B3%E5%BC%80%E9%80%9A100%E5%91%A8%E5%B9%B4/a-17854224" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴拿马运河开通100周年</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>这是拉美的一个成功的故事。巴拿马运河开通100年后，从最初华盛顿的一个军事项目成为巴拿马经济崛起的象征。如今，穿越巴拿马运河的中国货轮数量全球第一。
-(14.08.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B7%B4%E6%8B%BF%E9%A9%AC%E8%BF%90%E6%B2%B3%E6%8B%93%E5%AE%BD%E6%98%AF%E5%90%A6%E5%88%92%E7%AE%97/a-4417822" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">巴拿马运河拓宽是否划算？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>巴拿马运河又开工了。这条连接大西洋同太平洋并横穿巴拿马的通道，将被拓宽。该工程耗资40亿欧元。工程早在两年前就已开始，今年7月，扩宽工程最重要的修建新水闸的承办项目将公布招标的结果。处在经济危机时刻，全球化过程当中的巴拿马体会最深：出口减少，运输随之减少。于是，人们不禁要问，拓宽运河还算不算一本万利的买卖？按计划，该工程将在2014年完工。 (23.06.2009)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%94%A1%E8%8B%B1%E6%96%87%E5%B0%86%E5%87%BA%E8%AE%BF%E5%B7%B4%E6%8B%BF%E9%A9%AC%E5%B7%B4%E6%8B%89%E5%9C%AD/a-19283625" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">蔡英文将出访巴拿马、巴拉圭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾总统蔡英文下月将出访巴拿马和巴拉圭，作为上任以来首次外访。有猜测认为，北京或会采取行动，进一步压缩台北的外交空间。与此同时，大陆国台办主任张志军会见台湾工商代表时表示：“搞‘台独’只有死路一条。” (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-德新社报道称，拓宽之后的巴拿马运河将开始国际海上贸易的新时代。今后，容量最高达14000个集装箱的货轮也可以穿行巴拿马运河。在扩建工程之前，这里只能通行最高装载4400个集装箱的货轮。海运界甚至因此命名了一个特别的船型-"超巴拿马极限型" （Postpanamax），专门用来描述那些过于庞大、无法通过巴拿马运河的船只。</p>
-<p>
-此外，例如运载液化气的巨型油轮今后也能在这条中美洲峡道中穿行无阻，省时省钱，而不用再绕道在海运界以海况恶劣而著称的南美洲最南端合恩角（Cape Horn）。</p>
-<p>
-<strong>19</strong><strong>座巴黎埃菲尔铁塔</strong></p>
-<p>
-"多年以来，船只越来越大已经是一个趋势，因为这样营运成本更低"，巴拿马运河管理处副主任贝尼特斯（Manuel Benítez）。"我们必须对此拿出对策，否则某个时候可能船运公司对我们就再也不感兴趣了。"</p>
-<p>
-为了在今后的全球经济中继续扮演重要角色，巴拿马人在丛林中"开天辟地"：总共挖掘了1亿5000万吨的泥土和碎石。在大西洋和太平洋入海口分别建造新的船闸，动用1200万吨水泥，以及19万2000吨钢材（相当于19座巴黎埃菲尔铁塔）。在过去九年里，共有大约4万名工人参与工程建设。</p>
-<p>
-这一庞大工程耗资至少52.5亿美元。运河管理方至今还在与建筑财团GUPC就16亿美元的尾款争执不休。如果最终建筑公司方面获胜，那运河拓宽项目的成本比目前的水平还要高出许多。</p>
-<p>
-在运河两端都建造了的新的辅助通道以及规模更大的船闸。此外还用挖泥船将航道的深度和宽度都进一步扩大。今后，旧航道上运行的是小型船只，而大型船只则走新的航道。</p>
-<p>
-拓宽工程启动之前，每天途径巴拿马运河的船只数量为35到40艘，今后的数量也将保持在这一水平，不过途径船只的总吨位将有所上升。</p>
-<p>
-"扩建工程完成之后，全球96%的船只又可以在这里通行。我们预计每年货物吞吐量将从目前的3亿吨上升到6亿吨。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19342973/16166467" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16166467_401,00.jpg" alt="Panamakanal Erweiterung" title="巴拿马运河扩建历时九年，耗资至少52亿美元"></a>
-<p>巴拿马运河扩建历时九年，耗资至少52亿美元</p>
-</div> <p>
-<strong>一个世纪仅停运三次</strong></p>
-<p>
-在太平洋一侧的柯克里区，从三个船闸控制室向外望去，运河口的各项设施一览无余。运河管理方的胡里奥（Abdiel Julio）表示："所有事情都可以在这里通过鼠标操控"。每个指挥室都有427米长，55米宽，35米深。意大利生产的运河船闸开闭一次需要大约5分钟。水泵需要3个小时才能将船闸内的水位提升28米，从而与运河内的加通湖（Gatún）持平。</p>
-<p>
-“出于安全考虑，所有系统都有冗余备份，包括船闸门、发动机、电气系统等"，胡里奥表示，"这样我们便能确保发生技术故障时依然可以维持运作。"在巴拿马运河的历史上，彻底停运的事情确实几乎从未发生过：过去一百年里，一共只有三次。</p>
-<p>
-尽管如此，在过去一段时间里，巴拿马运河却因为缺水而不得不"限流"。在老运河里，船只过闸后，船闸里的水会流回大海，而新的船闸设备中则包括九个储水池，每个池的蓄水量都相当于18个奥运会标准游泳池。这样今后大约60%的水都可以回收利用。</p>
-<p>
-巴拿马运河扩建工程对于整个周边地区的海上经济都产生重要影响。许多城市都扩建港口，以便今后"超巴拿马极限型"货轮也能在当地停靠。哥伦比亚城市卡塔赫纳（Cartagena）为此投资8亿美元，秘鲁的卡亚俄港（Callao）投资7亿美元，智利的圣安东尼奥（San Antonio）也投入了4亿4000万美元。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，</em><em>阅读文章更方便</em><em>！</em><em>给</em><em>yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息</em><em>！</em></p>
-<p>
-<em>阅读每日时事通讯</em><em>，</em><em>天下大事一览无余</em><em>！</em><em>给</em><em>xinwen@dingyue.info</em><em>发送一封空白电子邮件就能完成订阅</em><em>！</em></p>
 
 </p>
 <p>
