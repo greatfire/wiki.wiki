@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">实名注册：网信办出招管控App</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）继上周末出台加强对网络搜索引擎付费内容管理之后，中国国家互联网信息办公室周二又发布了《移动互联网应用程序信息服务管理规定》。据新浪网报道，该规定旨在加强对移动互联网应用程序信息服务的规范管理，促进行业健康有序发展，保护公民、法人和其他组织的合法权益。</p>
+<p>
+该规定涉及的主要是智能手机App应用程序提供者，必须依法履行"六项义务"，其中包括按照"后台实名、前台自愿"的原则，对注册用户进行真实身份信息认证；对发布违法违规信息内容的用户，会视情况采取从警告到关闭账号不同级别的处置措施；此外应用程序提供者要记录用户日志信息，并保存60天。</p>
+<p>
+网信办负责人在接受媒体采访时指出，推出这一规定的背景包括目前少数App被不法分子利用，"传播暴力恐怖、淫秽色情及谣言等违法违规信息"，有的还存在"窃取隐私、恶意扣费、诱骗欺诈等损害用户合法权益的行为"。</p>
+<p>
+除了对应用程序的注册用户信息加强管理之外，该文件也要求对应用程序提供者加强监管。包括依法保障用户在安装或使用过程中的知情权和选择权，未向用户明示并经用户同意，不得开启收集地理位置、读取通讯录、使用摄像头、启用录音等功能，不得开启与服务无关的功能，不得捆绑安装无关应用程序。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363158/18074762" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18074762_404,00.jpg" alt="China Zensur Messenger App" title="除了微信之外，中国智能手机用户使用的各种应用程序越来越多"></a>
+<p>除了微信之外，中国智能手机用户使用的各种应用程序越来越多</p>
+</div> <p>
+"搜狐科技"网页上的一篇报道指出，相关规定文件并未对于违规处罚措施进行明确表述，但是"视情采取警示、暂停发布、下架应用程序等措施"的处理办法就"足以让众多应用提供者惧怕"。作者还认为，规范的出台不仅不会影响应用程序提供者的正常运营，反而可以帮助他们抵御来自"低劣同款"的不正当竞争。</p>
+<p>
+网友对于这一规定的看法不一，有人质疑实名注册App的要求能否保护用户的个人信息安全，觉得把自己的信息交给App提供者并不放心。在新浪微博"头条新闻"发布的相关微博下，网友"斯皮尔博哥1988"评论道："合法的收集用户信息，以达到非法的目的，以后我安装个菜谱也会堂而皇之的获取我的手机号用户名，位置信息，电话簿，app开发者就可以时时知道我在哪，做了什么，我给谁打了电话。" "独墅湖小水怪"也认为，在信息泄露遍地泛滥的情况下，"收集越多的个人信息越是恐怖"。</p>
+<p>
+不过也有网友对于网信办的规定表示支持。"棵棵树树小姐"评论写道："个人看法不一吧，国家制定这项规定是为了防止少数APP从事色情暴力诈骗活动而实行实名制，而且提供了受骗投诉渠道。你正常活动就算实名认证也不用担心啊。事实上每年有很多人因为APP诈骗损失大量钱财，而且投诉无门，现在至少有了一个保障。"</p>
+<p>
+据新浪网报道，不完全统计数据显示，在中国国内应用商店上架的App超过400万款，且数量还在高速增长。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JFF1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦的最后一次峰会</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）卡梅伦周二（6月28日）下午到达布鲁塞尔后，神情严肃地面对媒体镜头。他表示，希望在退出欧盟之后，英国能继续保持与欧盟的紧密关系。"我希望这一进程能尽可能地具有建设性。"卡梅伦说，"英国不会背弃欧洲。"但这已不是他能左右的了，卡梅伦已宣布将于今年10月辞去首相一职。 </p>
+<p>
+在周二欧盟领导人聚集布鲁塞尔之前，多个欧盟国家领导人已对英国表明了不妥协的态度。包括德国总理默克尔在内的多国领导人均警告称，英国不会享受到特殊待遇，并呼吁伦敦尽快开启退盟谈判程序。</p>
+
+<p>
+德国总理默克尔在德国联邦议院的一次特别会议上强调了欧盟对英的谈判立场，称在退欧谈判中将不会给英国"搞特殊"。她说，德国将确保谈判中不会让英国"尽占好处"；想要退出欧盟的人，就不能指望免除所有义务的同时还保留特权。</p>
+<p>
+默克尔说，想要获得欧盟共同市场的准入权，就必须接受民众自由迁徙的基本权利；一个国家是否属于欧盟大家庭，必须要体现出明显的区别。此外只有在英国正式提出退盟意向之后，"离异分割的谈判"才会开始，而不是像伦敦某些政治家设想的那样在提出之前就能开始。</p>
+<p>
+<b>英国已经出局</b></p>
+<p>
+欧盟理事会主席图斯克已经宣布，计划于今年9月举行的下一次欧盟非正式峰会也将没有英国参加。而本周三在布鲁塞尔举行的欧盟国家领导人峰会就已经把英国排除在外，只有27个国家领导人参与。</p>
+<p>
+卡梅伦在布鲁塞尔面对的是昔日盟友的严厉批评。荷兰首相吕特称，英国已经"陷入崩溃"，其政治、经济、货币和宪法都已难以维系。卢森堡首相贝特尔则批评卡梅伦"出于国内政治的算计"让他的国家陷入目前的窘境。</p>
+<p>
+欧盟委员会主席容克也在一次欧洲议会的特别会议上敦促英国尽快表明态度："我希望英国澄清其立场。我们不能接受一种长期的不确定状态。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363159/19032196" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19032196_404,00.jpg" alt="Jeremy Corbyn" title="工党领袖科尔宾"></a>
+<p>工党领袖科尔宾</p>
+</div> 
+<p>
+<b>工党倒戈 党魁不为之所动</b></p>
+<p>
+退欧公投之后，英国保守党政府似乎已陷入举步维艰的停滞状态。与此同时，反对党工党内部的不满也在发酵。周二，工党领导人科尔宾在一次不信任表决中失利。工党议会党团以172票对40票的压倒性多数对科尔宾投出了不信任票。</p>
+<p>
+党团的这一表决并不具有强制力。而科尔宾本人也随即表示不会辞职:"我是由60%的党员和支持者民主选举产生的，为的是推行新的政策。我不会辞职而背叛他们。"</p>
+<p>
+科尔宾在公投后面对巨大压力。他的批判者认为，科尔宾在公投选战中没有为阻止退欧做出足够的努力。此外他也受到领导不力的批评。公投结果揭晓后，一股辞职浪潮席卷工党高层，迄今已有超过一半的影子内阁成员辞职。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JF7k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：Lady Gaga与中国政治霸凌</a>
 </h2>
 <p>
@@ -266,7 +346,7 @@ Lady Gaga在奥斯卡电影奖演出之前，登上舞台介绍节目的人是�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEwt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧盟现在需要优秀领航员</a>
 </h2>
@@ -1071,161 +1151,6 @@ Wirecard一名发言人周日对路透社说："我们不会对谣言作出任�
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDwZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国脱欧引工党内斗 影子内阁相继辞职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英国公投的结果出炉后，截至周日已有超过数百万人在国会下议院网站联署，要求进行第二次公投。这项呼吁"重新公投"的网上请愿行动在周六下午已经收集到超过120万人签名。截至周日中午，联署人数突破300万人，平均每分钟就有3000人参加网上联署。</p>
-<p>
-这份请愿书呼吁，"在涉及是否留在欧盟的公投中，应该要求参与投票率至少达到75%，支持或反对的人数都应该达到60%以上"，所以应该重新进行公投。在周四进行的公投中，投票率达到72%，其中52%投票赞成退出欧盟。</p>
-<p>
-根据规定，只要网上请愿书签名人数达到10万以上，议会就有义务"考虑对此进行辩论"。不过包括刚刚辞职的英国首相卡梅伦在内的政要人物都表示，重新进行公投是不可能的。</p>
-<p>
-<b>工党影子内阁接连请辞</b></p>
-<p>
-在支持留欧的人士做最后努力的同时，英国在野党工党因为公投结果而发生震荡。工党主席科尔宾 （Jeremy Corbyn）被指责未全力为留欧派阵营拉票，受到党内人士的严厉批评。面对不信任动议的科尔宾已先发制人开除了该党的影子外相本恩（Hilary Benn），此举造成工党影子内阁成员接二连三请辞，意图对科尔宾"逼宫"。</p>
-<p>
-本恩比前表示，他已经对科尔宾失去信心，并对其带领工党在大选中取得胜利的能力提出质疑。本恩称："科尔宾为人良好、正直，但不适合担任领袖。这是问题所在。"</p>
-<p>
-法新社指出，尽管工党的多数议员及领导层呼吁留欧，仍有三分之一的工党选民在周四的历史性公投中选择脱离欧盟。批评者认为，数十年来不断对欧盟提出质疑观点的科尔宾，原可以付出更多努力改变选民想法。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19358171/19356596" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19356596_401,00.jpg" alt="Symbolbild Referendum Stimmzettel" title="英国脱欧公投引发英国两大党内部震荡"></a>
-<p>英国脱欧公投引发英国两大党内部震荡</p>
-</div> 
-<p>
-本恩被开除后，工党的影子内阁阁员接连请辞，包括影子卫生大臣亚历山大（Heidi Alexander） 、影子青年政策大臣皮耶罗（Gloria de Piero）、影子运输大臣格林伍德（ Lilian Greenwood）及影子教育大臣鲍威尔（Lucy Powell）都已宣布辞职。与科尔宾交好的工党的影子财政大臣马克唐纳（John McDonnell）则呼吁同僚保持团结。</p>
-<p>
-据英国媒体BBC报道，半数的工党影子内阁成员有意请辞以逼迫科尔宾下台。</p>
-<p>
-多名工党重要成员已发表声明，质疑科尔宾带领工党赢得下届议会大选的能力。在英国首相卡梅伦周五宣布将于10月下台后，英国预计在未来数月内将举行新一轮大选。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDt0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：走出强权制造的恐惧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）台湾媒体《报道者》发表中国人权律师高智晟女儿耿格专访《我的维权律师爸爸，与最黑暗的青春期》，其中耿格透露在中国上学时每天有7名警察如影随形；为了更便于监控并减少她与同学接触的机会，校方将耿格所在的大楼腾空，警察把所有的门，包括女厕门拆掉，不给她任何私密空间的可能；校方积极地配合警察，禁止全班与耿格说话，而午休时间，警察会将她带到操场上殴打并羞辱。</p>
-<p>
-和母亲及弟弟历经艰险逃离中国到美国后，耿格也长期未能摆脱精神折磨，经历多次自残、割腕自杀、吞食安眠药等，但是在阅读父亲出版的新书之后，她更加理解了父亲的选择，认为"他做这些事情的背后是有一个更大的意义在，所以疼痛过后还是觉得，他很伟大"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A2%81%E6%8C%AF%E8%8B%B1%E8%87%B4%E5%87%BD%E4%B8%AD%E5%A4%AE-%E6%9E%97%E8%8D%A3%E5%9F%BA%E5%8E%BB%E5%8C%97%E4%BA%AC%E4%B9%9F%E6%B2%A1%E7%94%A8/a-19344404" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">梁振英致函中央 林荣基:“去北京也没用”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>鉴于铜锣湾书店店长林荣基近日的相关爆料，香港特首梁振英表示已经向中央去函，了解情况。但林荣基本人在参与访谈节目时则表示，即便特首亲自前往北京跟进，也不会有用。 (21.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E7%BB%A7%E7%BB%AD%E7%88%86%E6%96%99-%E6%A2%81%E6%8C%AF%E8%8B%B1%E9%A6%96%E6%AC%A1%E8%A1%A8%E6%80%81/a-19341983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林荣基继续“爆料” 梁振英首次表态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>被中方扣留八个月后，香港铜锣湾书店店长林荣基回到香港，并对外界讲述个人经历。稍后接受国际媒体采访时，林荣基透露更多消息。同时，也有港媒刊登林在大陆女友访谈，指责他“不顾别人死活”。而特首梁振英周一首次就该起事件表态。 (20.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E4%BA%8B%E4%BB%B6%E5%BB%B6%E7%83%A7-%E6%9D%8E%E6%B3%A2%E5%90%A6%E8%AE%A4%E5%9C%A8%E6%B8%AF%E8%A2%AB%E6%8B%98/a-19337834" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林荣基事件延烧 李波否认“在港被拘”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“铜锣湾书店事件”五名当事人之一的林荣基周四举办记者会，透露过去八个月内被大陆调查人员扣留经过。尤其指称事件另一当事人李波是在香港被大陆方面拘捕。这一“重磅爆料”在香港社会引发强烈震荡，中国大陆官方和媒体也分别作出回应。 (17.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B8%93%E7%A8%BF%E6%9E%97%E8%8D%A3%E5%9F%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E4%BA%B2%E5%8E%86%E8%AE%B0/a-19337175" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港专稿：林荣基记者会亲历记</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>铜锣湾书店店长林荣基失踪近八个月后，突然宣布召开记者会，并披露过去半年经历，除了受压被迫撒谎，他亦形容自己为“孤立无援”。 本网记者从新闻发布会现场发回报道。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>林荣基希望还能开同样的书店</b></p>
-<p>
-香港《立场新闻》发表林荣基专访，林荣基详细讲述自己被内地"专案组"拘押的经历。他说，出事前，跟大部分香港人一样，将自由视为理所当然。但经过在内地的八个月，这次回港，他却像换了一副眼镜，香港的人、事、物跟以往不再一样。"这里的人的素质、氛围都不同，个个有自由有尊严，上面不是这样"。他透露，大陆当局剥夺个人自由的方式，不单在于囚禁其肉身，更体现于思想上的扭曲--透过种种精神折磨，软硬兼施，短时间内将一个人驯化成"顺民"，让他打从心底接受自己失去自由的事实。</p>
-<p>
-林荣基自认思想曾经左倾，直至六四打破了他对中共的幻想。"六四期间，他除明白共产党如何残暴，更见证了身边同事嘴脸怎样善变"。经此事变，原来的"铜锣湾书店"消失了。展望将来，他仍然希望有天重开书店，并继续卖内地当局眼中的"禁书"。</p>
-<p>
-<b>反抗强权首先要战胜恐惧</b></p>
-<p>
-香港《苹果日报》发表资深传媒人蔡咏梅文章《林荣基是勇者也是智者》，指出李波绑架事件发生后，很多人因恐惧，一些书店不敢卖敏感书籍，出版、印刷、发行也自我审查。制造造恐惧是所有极权专制政权的一种手段。"反抗强权，首先要战胜强权加于我们心中的恐惧"。</p>
-<p>
-蔡咏梅说，因为恐惧而对强权委曲求全，其实并不能软化强权，反而使得强权更肆无忌惮。比如有受害者家属，在亲人被中共投入大牢后因为恐惧，低调应对，或私下找人沟通，但如此并未能救出亲人，而更惨的是，因为家属低调，未能引起国际舆论的注意，中共没有舆论压力，反而判得更重。</p>
-<p>
-蔡咏梅认为，林荣基抗命拒回大陆后主动召开记者会，实际是一个高招。有人以为他更危险，其实更安全。以后中共当局要对付他，付出的代价将相当大，等于再搞一宗李波绑架事件，甚至代价可能比李波绑架案更大。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19357950/18762193" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18762193_401,00.jpg" alt="Taiwan chinesische Touristen" title="大陆观光客减少是否会对台湾旅游业构成打击？"></a>
-<p>大陆观光客减少是否会对台湾旅游业构成打击？</p>
-</div> <p>
-<b>中共减少观光人数能打压台湾吗？</b></p>
-<p>
-台湾《自由时报》发表社论《中国"修理"，台湾"转骨"》，指出中国把观光人数的放松与收紧，当作是对台战术的一环，绝不是政治归政治，观光归观光。</p>
-<p>
-社论指出，五月来台观光客统计，"中客"人数虽减少，但其他国旅客却有增加，整体观光人数并未减少。这说明了人类的行为是动态的，"中国政府能不能拿中国观光客来修理台湾，端视我们的决心与行动"。"中客"有其贡献，但是个中存在台湾观光品质被拉低的隐忧，不论是业者与消费者皆了然于胸。"这个矛盾的情结，因为中国政策性修理，意外的被打开，刚好让台湾可以在这个关键时刻加速转型，朝质化来努力"。</p>
-<p>
-[摘编自其它媒体，不代表德国之声观点]</p>
-
-
-<div class="col3">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserL video" data-media-id="19270234">
-<div class="mediaItem" data-media-id="19270234">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160520_002_taiwan_01v_sd"><input type="hidden" name="file_duration" value="113"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="台湾：竞争与依赖"><input type="hidden" name="media_id" value="19270234"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160520_002_taiwan_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:53</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>台湾：竞争与依赖</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div> 
 </p>
 <p>
 	<small> ============== 2天前</small>
