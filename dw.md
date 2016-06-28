@@ -51,7 +51,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEgS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国与欧盟分手，中国或成赢家？</a>
 </h2>
@@ -1392,7 +1392,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
