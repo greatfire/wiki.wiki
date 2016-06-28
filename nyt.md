@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160628/china-chongqing-bang-bang/" target="nyt-mirror">山城重庆最后的“棒棒军”</a>
+</h2>
+<p>这些挑着重物走山道的搬运工曾是重庆的象征。在山城依赖人力搬运的年代，“棒棒军”一度达到30万。如今，新的运输方式正在取代他们，年轻一代也不再选择这份辛苦工作。                    Adam Dean for The New York Times                                                            Adam Dean for The New York Times                    一名搬运工。据估计，他们的规模已经从90年代的多达30万人，减少到了现在重庆城区不超过1万人。          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧将如何拖累全球经济</a>
 </h2>
 <p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160627/bill-cunningham-legendary-times-fashion-photographer-dies-at-87/" target="nyt-mirror">比尔·坎宁安：从他的街拍里看到整个纽约</a>
 </h2>
 <p>从铂金包到格子衬衫，比尔·坎宁安记录了纽约不断变化的时尚潮流。在追求完美的时尚圈中，他友好、谦和。他甘当一个局外人，去捕捉纽约街头那些古怪但充满个性的身影。                First Thought Films/Zeitgeist Films                《纽约时报》街拍摄影师比尔·坎宁安上周六于纽约离世，享年87岁。他在时报开设的摄影专栏定格了许多时尚风潮，包括范妮包、 柏金包、格子衬衫、荧光单车短裤等。                街拍摄影师比尔·坎宁安(Bill Cunningham)为《纽约时报》拍摄的摄影小品记录了各种时尚——从腰包到柏金包(Bir...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/overwhelmed-by-brexit-here-are-the-basics/" target="nyt-mirror">6个问题快速盘点英国退欧公投</a>
-</h2>
-<p>英国人为何选择脱离欧盟？他们的决定将对英国、欧洲，乃至世界带来怎样的影响？各国领导人对公投结果作出了怎样的反应？点击这里快速了解。                Spencer Platt/Getty Images                周五上午，纽约证券交易所的交易人员。英国投票决定脱欧的消息传出后，道琼斯工业指数收盘时暴跌超过600点。                这是一篇指南文章，帮助读者理解英国脱离欧盟的公投结果，即“Brexit”。在未来多年里，这一决定将带来诸多全球影响。更多相关报道请点击这里。 究竟发生了什么？超过1740万英国人投票选择切断与总部位于布鲁塞尔的欧盟的关...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
