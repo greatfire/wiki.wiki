@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160628/himalayan-viagra-climate-change/" target="nyt-mirror">“喜马拉雅伟哥”日渐稀缺，气候变化惹的祸？</a>
+</h2>
+<p>虫草是一种寄生真菌，被用作壮阳药已有千年历史。在中国沿海城市，虫草售价极其昂贵，发展成了价值数十亿美元的产业。但需求上涨的同时，虫草的供应量近年却剧烈下滑。                Kevin Frayer/Getty Images                今年5月，采摘者在青藏高原上一边爬行一边采集。虫草适宜高海拔、低气温的地区。                                    Kevin Frayer/Getty Images                    今年5月，青藏高原上的女性藏人牧民在清洗虫草。在那里，售卖虫草成了一项主要的收入来源。   ...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/volkswagen-settlement-diesel-scandal/" target="nyt-mirror">大众支付147亿美元，“作弊门”在美达成和解</a>
 </h2>
 <p>大众汽车同意为其柴油机排放作弊丑闻支付147亿美元和解金。这将是美国历史上最大规模的消费者集体诉讼和解方案之一。其中100亿美元将用于回购问题车及赔偿车主。                Alexander Koerner/Getty Images                大众首席执行官马蒂亚斯·穆勒和监事会主席汉斯·迪特·珀奇。                大众汽车(Volkswagen)同意为其柴油机排放作弊丑闻支付近150亿美元和解金。这将是有史以来美国最大规模的消费者集体诉讼和解方案之一。两名知情人士透露，和解方案的总金额为147亿美元，涉及联邦政府及代表约47.5万大众车主的...</p>
@@ -38,13 +44,13 @@
 </h2>
 <p>作者回湖南老家，意外发现一些墙上残存着40年前的文革标语，这勾起他的童年回忆。当年的他无法理解，为什么一位老人会因看线装书被脱光衣服游街，以及更可怕的凌辱。                Li Zhensheng/Contact Press Images                                今年4月初，中国传统的“清明节”期间，我从北京回到湖南双峰县的故乡，在为先人扫墓之余，我特意绕道走了一趟多年前儿时上学的小路，意外地发现那里的一些墙上还残存着40年前文革时期的标语，也正是这些标语，把我的思绪带回了40年前那些令人恐惧的日子。我对儿时清晰而又系统的记忆，始自刚刚踏入...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160628/china-lu-yuyu-detain/" target="nyt-mirror">记录中国群体事件的自媒体人卢昱宇被捕</a>
 </h2>
 <p>据朋友确认，维权信息平台“非新闻”创办人卢昱宇及其女友已被警方逮捕，罪名是“寻衅滋事”。多年来，卢昱宇收集中国城市农村的群体事件，在网络上发布。北京——一位过去几年来一直在记录中国各地劳工抗议活动的人士已自6月中旬起被当局拘留，他的朋友周一说。这位维权人士叫卢昱宇，家住西南地区的大理市，6月16日，他在那里被警方拘留，与他经常在网上有联系的作家许晖在电话中说。 大理是云南省的一个受欢迎的山区旅游胜地，近年来吸引了越来越多的逃离繁忙、污染严重的城市中心的中国人。许晖也住在大理，他说，他已经去过两次关押卢昱宇的拘留所，但都未获许见到他。许晖及另一位朋友魏晓斌（音）说，当局指责卢昱宇和他的女友李婷玉...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160627/china-led-development-bank-starts-with-509-million-in-loans-for-4-projects/" target="nyt-mirror">亚投行宣布首批贷款项目，强调国���性</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160627/political-activist-detained-in-china-is-to-stand-trial-lawyer-says/" target="nyt-mirror">陈云飞涉“寻衅滋事”将受审，曾祭拜六四死难者</a>
 </h2>
 <p>陈云飞是资深政治活动人士和艺术家，2015年因祭拜六四遇难者被羁押。当局指控他“寻衅滋事”，利用Twitter诽谤中国政治制度。其律师称，该案本周四开庭。                    Xiao Xuehui                    2009年，中国政治活动家和艺术家陈云飞在四川成都。                    北京——一名资深政治活动人士和艺术家，在祭拜1989年天安门广场暴力镇压行动的一名遇害者的墓地后，已经在中国被羁押了一年多的时间。他的律师透露，审判定于本周四进行。这名活动人士名叫陈云飞，现年48岁，采用行为艺术来批评共产党，是中国其他一些知识分子的亲...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/study-links-6-5-million-deaths-each-year-to-air-pollution/" target="nyt-mirror">报���称大气污染每年致650万人死亡</a>
-</h2>
-<p>国际能源署发布报告称，大气污染每年导致约650万人死亡。专家称，中国是主要的能源消耗国之一，对全球减排行动至关重要，必须关停煤电厂并建立更严格的机动车标准。                Kevin Frayer/Getty Images                北京周边的一处煤电厂。                                    Eric Piermont/Agence-France Presse -- Getty Images                    国际能源署署长法提赫·比罗尔。                    国际能源署（Interna...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
