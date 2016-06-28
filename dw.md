@@ -17,6 +17,95 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JElG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强再谈英国脱欧 强调应防止恐慌</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周二，天津"夏季达沃斯论坛"继续召开。李克强在会上再次发言，强调应当保持国际资本市场的稳定。他说："的确，世界金融市场因为英国公投脱欧的结果，已经在产生波动，但是我在昨天演讲中说了，我们希望大家还是要携起手来，提振信心，防止恐慌情绪的漫延。"</p>
+<p>
+此前一天，李克强也在该论坛上作出过相似的表态，认为英国公投脱欧对金融市场的影响已经显现，世界不确定性进一步增加，并表示中方"希望看到一个团结稳定的欧盟和一个稳定繁荣的英国"。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E4%B8%8E%E6%AC%A7%E7%9B%9F%E5%88%86%E6%89%8B%E4%B8%AD%E5%9B%BD%E6%88%96%E6%88%90%E8%B5%A2%E5%AE%B6/a-19361016" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国与欧盟分手，中国或成赢家？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>虽然英国退欧公投引发了全球金融市场的动荡，中国也未能独善其身，但是不少学者认为，英国离开欧盟也许会给中国带来更多的机遇。 (27.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%B4%A2%E6%94%BF%E5%A4%A7%E8%87%A3%E5%91%BC%E5%90%81%E5%B8%82%E5%9C%BA%E5%86%B7%E9%9D%99%E8%8E%AB%E6%85%8C/a-19359431" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国财政大臣呼吁市场冷静莫慌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国的退欧公投造成英镑大跌、金融市场受挫。英国财政大臣奥斯本周一强调，虽然未来不会一帆风顺，但英国做好应对准备。 (27.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%BD%95%E8%A7%81%E8%AF%84%E8%AE%BA%E8%8B%B1%E8%84%B1%E6%AC%A7%E5%A2%9E%E5%8A%A0%E4%B8%96%E7%95%8C%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7/a-19358807" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强罕见评论：英脱欧增加世界不确定性</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国公投脱欧后，中国领导人就此发表公开评论，这一反常的举动反应出欧盟经济动荡的巨大影响。人民币继续面临贬值压力，中国总理强调，人民币不存在长期贬值的基础。 (27.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E7%9C%8B%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E4%B8%8E%E9%80%80%E6%AC%A7/a-19352125" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国媒体看英国公投与退欧</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国退欧公投结果揭晓后，中国主要官媒并没有将其作为重大新闻，而多从财经市场角度予以报道。但也有专家和评论员从退欧想到了改革、民主与全球化。 (24.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F-%E7%BB%8F%E6%B5%8E%E7%95%8C%E5%93%80%E9%B8%BF%E4%B8%80%E7%89%87/a-19352298" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国"退盟" 经济界哀鸿一片</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国经济界对“（Brexit）英国退出欧盟”失望之至。数十万德国人在英伦三岛的德国公司就业。德方担心，随着英国退盟，双边经贸将受重创。要求欧盟采取断然措施的呼声高涨。
+(24.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在周二的讲话中，李克强还指出，中国的资本市场"在某些领域发生短期波动，这是难以避免的，但是我们要防止出现'井喷式'或'断崖式'变化"。李克强是在会晤企业家代表时作出上述表态的。他同时承认，中国的资本市场总体上还不够发达，尚需推动金融改革；并强调"中国会尽自己的努力来维护自身金融和资本市场的稳定"。</p>
+<p>
+中国籍的国际基金组织副总裁朱民也在夏季达沃斯论坛上估计，正常情况下今后三年英国的GDP将累计降低1.4个百分点；如果市场出现紧张的情绪，投资和贸易大幅度下降，"最严重的情况下，脱欧将使英国GDP损失5.6%个百分点。"朱民还指出，英国脱欧会导致全球政治不确定性上升；且由于当前世界经济复苏较慢，未来几年，全球经济增长将产生下行压力。</p>
+<p>
+<b>中国股市继续下滑</b></p>
+<p>
+周二，受英国脱欧事件的影响，中国内地以及香港的股市继续呈现轻微下滑趋势。沪深300指数当天上午小幅下挫0.2%，而上证综指则维持在2894.50点。香港恒生指数下滑0.9%，恒生中国企业指数(HSCEI)则下跌1.3%。</p>
+<p>
+路透社分析指出，相对香港而言，中国内地的股市出现的波动较小，其中部分原因是中国经济主管部门严格的资本管制措施；但是，如果欧洲经济降温，也会波及中国的出口行业。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19361314/19199858" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19199858_401,00.jpg" alt="Chinesiche Stahlfabrik"></a>
+
+</div> <p>
+<b>李克强："稳增长"其实是为了"保就业"</b></p>
+<p>
+除了英国脱欧，周二的夏季达沃斯论坛上还提及了有关中国经济的其他话题。李克强表示，中国当局近年来一直在努力寻找"保持经济稳定增长和调整结构之间的平衡"。他还透露，强调"稳增长"，实际目的是为了"保就业"。他还表示，煤钢等传统重工业需要消除过剩产能，而新经济、新业态支撑就业的能力已经能够使煤钢业的工人"转岗而不下岗"。</p>
+<p>
+而针对外界关注的中国市场准入问题，李克强则说，中国经济转型需要改革创新，需要外国企业的参与。他强调，中国"会为外资的进入进一步地放宽准入条件，来营造公平竞争的环境；中国仍然是世界上潜力最大的投资市场，也应该成为世界上最具吸引力的投资热土。"中国总理还表示，不论外资在中国遇到怎样的困难，"几年下来算总账，我可以确认，绝大多数公司在中国是会得到比较高回报的。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JEgZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德法意：退盟公事公办 没有先期协商</a>
 </h2>
 <p>
@@ -1343,52 +1432,6 @@ rechts
 题目为"中国钢铁产业可向日本取经"（Lehren aus Japan für Chinas Stahlhersteller）的文章接着写道，有瑞士银行巨头瑞银集团（UBS）的分析人士认为，对中国政府来说，日本的经验是值得借鉴的："对中国来说，如何精简队伍，及时叫停没有效率的企业也是关键因素。这涉及到约50万名在钢铁业工作的员工，人们也需要向他们提供新的工作机会。日本在这方面的努力并非总能取得成功。比如建立一个有竞争能力的半导体和生物技术行业的计划以失败告终。在中国，多半会和日本一样进行兼并。大型集团有能力大规模进行投资，让生产现代化，发展更有价值的产品。对于已经处于困境的欧洲钢铁工业来讲，这一切都意味着，他们必须做好准备，面对更为艰苦的竞争。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDYw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">普京访华： 一边拥抱、一边担心？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）普京于周六抵达北京，开始对中国的访问，这也是其2000年以后第12次出访中国。普京在与中国国务院总理李克强举行会晤期间表示，立足于符合俄中双方共同的经济利益。俄罗斯希望，能与中国的投资者在石油、天然气和军事领域合作。</p>
-<p>
-普京在人民大会堂与李克强举行会晤期间还表示，"两国的关系的确是一个无所不包，全面的战略伙伴关系"。</p>
-<p>
-普京说，两国在国际舞台携手合作的同时，也愿推进双方在文化、教育及其他领域的合作，但不管是哪种方式的合作都以两国牢靠的经济合作为基础。</p>
-<p>
-访华期间，普京还将会见中国国家主席习近平，他说，"这两国国家的人民都有一个强烈愿望，那就是增强两国关系的发展。"</p>
-<p>
-在展开访问前，普京在接受中国媒体采访时说，习近平"是很好的朋友、非常可靠的伙伴"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19356706/19351164" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19351164_401,00.jpg" alt="Usbekistan SCO-Gipfel in Taschkent - Putin, Jinping & Elbegdorj" title="普京和习近平在塔什干举行的中俄蒙三国元首会晤中"></a>
-<p>普京和习近平在塔什干举行的中俄蒙三国元首会晤中</p>
-</div> <p>
-<strong>重新着眼中国</strong></p>
-<p>
-2014年针对俄罗斯吞并克里米亚半岛，美国和欧盟对俄罗斯实行了制裁，莫斯科在被八国集团除名后，重新推动加强同中国的关系。</p>
-<p>
-2014年5月，普京访问北京达成多项合作协议，其中签署一份长达30年，总额高达4000亿美元的天然气合作协议。普京希望借此举向西方国家表明，俄罗斯仍有可行的其他选择。</p>
-<p>
-去年12月，俄罗斯政府批准西伯利亚-乌拉尔石油化学和天然气公司（Sibur）将20%的股份出售给中国战略伙伴中石化。</p>
-<p>
-中国还承诺向俄罗斯提供数十亿美元的贷款，以帮助莫斯科－喀山高速铁路项目。</p>
-<p>
-俄中两国间还有多项雄心勃勃的合作计划，但由于俄罗斯经济的不确定性，其中大部分计划还尚无定数。卢布大幅贬值、全球油价走低和西方制裁是影响俄罗斯经济的关键因素。</p>
-<p>
-尽管俄罗斯愿意推进同中国的关系，但另一方面克里姆林宫也担心，中国潜在的扩张前景，尤其在2005年中俄达成边境划界协议后。</p>
-<p>
-不过，李克强在同普京会晤后也提到两国关系面临的新契机，国家媒体引述李克强的话称，今年适逢《中俄睦邻友好合作条约》签署15周年和中俄战略协作伙伴关系建立20周年，两国将举行众多庆祝活动。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>

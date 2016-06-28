@@ -32,7 +32,7 @@
 </h2>
 <p>虫草是一种寄生真菌，被用作壮阳药已有千年历史。在中国沿海城市，虫草售价极其昂贵，发展成了价值数十亿美元的产业。但需求上涨的同时，虫草的供应量近年却剧烈下滑。                Kevin Frayer/Getty Images                今年5月，采摘者在青藏高原上一边爬行一边采集。虫草适宜高海拔、低气温的地区。                                    Kevin Frayer/Getty Images                    今年5月，青藏高原上的女性藏人牧民在清洗虫草。在那里，售卖虫草成了一项主要的收入来源。   ...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/volkswagen-settlement-diesel-scandal/" target="nyt-mirror">大众支付147亿美元，“作弊门”在美达成和解</a>
 </h2>
@@ -51,6 +51,12 @@
 <p>据朋友确认，维权信息平台“非新闻”创办人卢昱宇及其女友已被警方逮捕，罪名是“寻衅滋事”。多年来，卢昱宇收集中国城市农村的群体事件，在网络上发布。北京——一位过去几年来一直在记录中国各地劳工抗议活动的人士已自6月中旬起被当局拘留，他的朋友周一说。这位维权人士叫卢昱宇，家住西南地区的大理市，6月16日，他在那里被警方拘留，与他经常在网上有联系的作家许晖在电话中说。 大理是云南省的一个受欢迎的山区旅游胜地，近年来吸引了越来越多的逃离繁忙、污染严重的城市中心的中国人。许晖也住在大理，他说，他已经去过两次关押卢昱宇的拘留所，但都未获许见到他。许晖及另一位朋友魏晓斌（音）说，当局指责卢昱宇和他的女友李婷玉...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/boris-johnson-brexit/" target="nyt-mirror">退欧的英国仍想留在欧洲单一市场</a>
+</h2>
+<p>公投结果带来巨大的政治混乱和金融动荡。尽管欧盟领导人施压，英国却不急于启动退出程序；卡梅伦和脱欧领袖约翰逊均表示，希望英国能留在欧洲单一市场。                Odd Andersen/Agence France-Presse — Getty Images                                                    Ben Stansall/Agence France-Presse — Getty Images                    本周一，鲍里斯·约翰逊离开在伦敦的家。                          ...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160627/china-led-development-bank-starts-with-509-million-in-loans-for-4-projects/" target="nyt-mirror">亚投行宣布首批贷款项目，强调国���性</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160602/nepal-india-buddha-kapilavastu/" target="nyt-mirror">佛陀故乡在哪里？印度尼泊尔争执不���</a>
 </h2>
 <p>2500年后，释迦摩尼的童年故乡仍然是个谜。印度和尼泊尔都拿出考古证据，称佛陀故乡在自己境内。伴随软实力竞争，佛教重新受到重视，但大批信徒究竟该去哪里朝拜？                Unesco                尼泊尔的梯罗拉柯提正在进行考古发掘。这里一直是印度与尼泊尔就佛教历史问题的争议的一部分。                                    Agence France-Presse — Getty Images                    2014年，印度总理纳伦德拉·莫迪访问印度的菩提伽耶，据信佛陀就是在这里成道。          ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160627/political-activist-detained-in-china-is-to-stand-trial-lawyer-says/" target="nyt-mirror">陈云飞涉“寻衅滋事”将受审，曾祭拜六四死难者</a>
-</h2>
-<p>陈云飞是资深政治活动人士和艺术家，2015年因祭拜六四遇难者被羁押。当局指控他“寻衅滋事”，利用Twitter诽谤中国政治制度。其律师称，该案本周四开庭。                    Xiao Xuehui                    2009年，中国政治活动家和艺术家陈云飞在四川成都。                    北京——一名资深政治活动人士和艺术家，在祭拜1989年天安门广场暴力镇压行动的一名遇害者的墓地后，已经在中国被羁押了一年多的时间。他的律师透露，审判定于本周四进行。这名活动人士名叫陈云飞，现年48岁，采用行为艺术来批评共产党，是中国其他一些知识分子的亲...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
