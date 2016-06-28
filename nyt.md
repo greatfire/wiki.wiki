@@ -128,7 +128,7 @@
 </h2>
 <p>从铂金包到格子衬衫，比尔·坎宁安记录了纽约不断变化的时尚潮流。在追求完美的时尚圈中，他友好、谦和。他甘当一个局外人，去捕捉纽约街头那些古怪但充满个性的身影。                First Thought Films/Zeitgeist Films                《纽约时报》街拍摄影师比尔·坎宁安上周六于纽约离世，享年87岁。他在时报开设的摄影专栏定格了许多时尚风潮，包括范妮包、 柏金包、格子衬衫、荧光单车短裤等。                街拍摄影师比尔·坎宁安(Bill Cunningham)为《纽约时报》拍摄的摄影小品记录了各种时尚——从腰包到柏金包(Bir...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/overwhelmed-by-brexit-here-are-the-basics/" target="nyt-mirror">6个问题快速盘点英国退欧公投</a>
 </h2>
