@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/volkswagen-settlement-diesel-scandal/" target="nyt-mirror">大众支付147亿美元，“作弊门”在美达成和解</a>
+</h2>
+<p>大众汽车同意为其柴油机排放作弊丑闻支付147亿美元和解金。这将是美国历史上最大规模的消费者集体诉讼和解方案之一。其中100亿美元将用于回购问题车及赔偿车主。                Alexander Koerner/Getty Images                大众首席执行官马蒂亚斯·穆勒和监事会主席汉斯·迪特·珀奇。                大众汽车(Volkswagen)同意为其柴油机排放作弊丑闻支付近150亿美元和解金。这将是有史以来美国最大规模的消费者集体诉讼和解方案之一。两名知情人士透露，和解方案的总金额为147亿美元，涉及联邦政府及代表约47.5万大众车主的...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160628/cultural-revolution-mao-china-chenjieren/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（上）</a>
 </h2>
 <p>作者回湖南老家，意外发现一些墙上残存着40年前的文革标语，这勾起他的童年回忆。当年的他无法理解，为什么一位老人会因看线装书被脱光衣服游街，以及更可怕的凌辱。                Li Zhensheng/Contact Press Images                                今年4月初，中国传统的“清明节”期间，我从北京回到湖南双峰县的故乡，在为先人扫墓之余，我特意绕道走了一趟多年前儿时上学的小路，意外地发现那里的一些墙上还残存着40年前文革时期的标语，也正是这些标语，把我的思绪带回了40年前那些令人恐惧的日子。我对儿时清晰而又系统的记忆，始自刚刚踏入...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/study-links-6-5-million-deaths-each-year-to-air-pollution/" target="nyt-mirror">报���称大气污染每年致650万人死亡</a>
-</h2>
-<p>国际能源署发布报告称，大气污染每年导致约650万人死亡。专家称，中国是主要的能源消耗国之一，对全球减排行动至关重要，必须关停煤电厂并建立更严格的机动车标准。                Kevin Frayer/Getty Images                北京周边的一处煤电厂。                                    Eric Piermont/Agence-France Presse -- Getty Images                    国际能源署署长法提赫·比罗尔。                    国际能源署（Interna...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/study-links-6-5-million-deaths-each-year-to-air-pollution/" target="nyt-mirror">报告称大气污染每年致650万人死亡</a>
 </h2>
 <p>国际能源署发布报告称，大气污染每年导致约650万人死亡。专家称，中国是主要的能源消耗国之一，对全球减排行动至关重要，必须关停煤电厂并建立更严格的机动车标准。                Kevin Frayer/Getty Images                北京周边的一处煤电厂。                                    Eric Piermont/Agence-France Presse -- Getty Images                    国际能源署署长法提赫·比罗尔。                    国际能源署（Interna...</p>
 <p>
