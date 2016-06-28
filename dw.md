@@ -50,7 +50,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFF1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦的最后一次峰会</a>
 </h2>
@@ -95,7 +95,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JF7k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：Lady Gaga与中国政治霸凌</a>
 </h2>
@@ -184,7 +184,7 @@ Lady Gaga在奥斯卡电影奖演出之前，登上舞台介绍节目的人是�
 <i> [</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JF4R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：旧潮未消新潮又起</a>
 </h2>
