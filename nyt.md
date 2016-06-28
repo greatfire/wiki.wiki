@@ -32,7 +32,7 @@
 </h2>
 <p>大众汽车同意为其柴油机排放作弊丑闻支付147亿美元和解金。这将是美国历史上最大规模的消费者集体诉讼和解方案之一。其中100亿美元将用于回购问题车及赔偿车主。                Alexander Koerner/Getty Images                大众首席执行官马蒂亚斯·穆勒和监事会主席汉斯·迪特·珀奇。                大众汽车(Volkswagen)同意为其柴油机排放作弊丑闻支付近150亿美元和解金。这将是有史以来美国最大规模的消费者集体诉讼和解方案之一。两名知情人士透露，和解方案的总金额为147亿美元，涉及联邦政府及代表约47.5万大众车主的...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160628/cultural-revolution-mao-china-chenjieren/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（上）</a>
 </h2>
