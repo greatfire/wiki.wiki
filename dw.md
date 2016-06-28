@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JF6e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：亦敌亦友的欧中与“罗曼死”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）随着经济实力对比的变化，中国与欧洲也在重新定位相互之间的关系。《商报》（Handelsblatt）驻京记者Stephan Scheuer观察发现，北京的自信心越来越强，而欧盟也以前所未有的力度要求获得在中国市场获得更多的机会。</p>
+<p>
+标题为《有时是伙伴，有时是对手》（Mal Partner, mal Rivale）的这篇文章发表在该报6月27日经济与政治版面，文章开篇就提到了中国主导成立的亚洲基础设施投资银行（AIIB），并指出这家刚刚运营了6个月、目前仅有大约50名职员在工作的银行，是中国国家主席习近平"在外交领域取得的最大成功之一"。在上周末召开的第一届年会上，亚投行审批通过了第一批四个融资项目，包括在巴基斯坦和印尼的工程。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19362640/19015462" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19015462_404,00.jpg" alt="Äthiopien Joachim von Amsberg in in Addis Ababa" title="亚投行副行长冯·安伯格"></a>
+<p>亚投行副行长冯·安伯格</p>
+</div>
+<p>德国与中国在亚投行成立初期就进行了一番博弈，最终在柏林的坚持下，北京把该行第一副行长的职位留给了德国人冯·安伯格（Joachim von Amsberg）。作者接着分析道："欧洲人与亚投行打交道的方式，折射出与这个世界第二大国民经济体之间的关系之错综复杂。尽管告别了飞速增长期，中国的巨大市场仍然有着强烈的吸引力。欧洲人希望在那里有所作为，但也对北京越来越持怀疑态度。"--其中的主要原因就是，与中国本土企业相比，外国企业有着很大的劣势，甚至在某些行业完全被排除在外。</p>
+<p>
+而欧盟之所以最近面对北京的声调变得更为强硬，主要是为了给欧洲企业在华争取平等待遇。文章写道："既然欧洲已经向中国企业开放，那么中国也必须进一步开放。据从外交人士圈传出的消息，中国企业收购德国机器人制造商库卡的案例使得相关的辩论更为激烈。目前布鲁塞尔正在进行磋商，哪些经济领域应该被列为具有重要战略意义的领域，可以采取紧急措施防止相关行业的公司被外资并购。"</p>
+<p>
+而北京为中国经济未来发展设定的方向也是不容忽视的："毕竟中国中央政府在其战略文件《中国制造2025》中也明确提出，中国制造业不仅要赶超发达国家，而且今后中国市场的需求也应该主要由本国企业提供的产品来予以满足。"告别飞速增长，告别出口导向的增长模式，中国希望转型为主要由内需拉动的经济发展模式，而未来与欧洲企业之间的竞争也是不可避免的。</p>
+<p>
+<b>Lady Gaga</b><b>是谁？</b></p>
+<p>
+"Lady Gaga和达赖喇嘛只是代表流行乐和宗教精神？你想得太简单了。这两位巨星之间的一次聊天却卷起了政治风波。"--德国"明镜在线"（Spiegel.de）周二发表的一篇文章开头这样写道。这个"政治风波"目前成为网络热议的话题，"中国愤怒了，并且据说还把Gaga视为国家公敌"。</p>
+<p>
+30岁的美国流行歌手Lady Gaga日前见到了达赖喇嘛，并且进行了一次似乎并没有什么杀伤力的谈话。"这是一次关于哲学、感性和资本主义社会道德的轻松对话"，"明镜在线"的文章写道。但是这一次会面却引起了中国方面的强烈批评。中国外交部发言人洪磊在谈到此事时，称"达赖喇嘛在国际上搞活动，无非是要宣扬藏独主张，希望国际上的人士，对他的面目和本质有清醒认知"。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Me: will <a href="https://twitter.com/ladygaga">@ladygaga</a> meeting with <a href="https://twitter.com/DalaiLama">@DalaiLama</a> lead to a bad romance with China?<br><br>China Foreign Ministry spokesman: who?</p>— Benjamin Haas 本雅明 (@haasbenjamin) <a href="https://twitter.com/haasbenjamin/status/747334770187591680">2016年6月27日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+据英国《卫报》援引中国媒体人士报道，中国的网站和媒体单位都收到了指令，不许播放Lady Gaga的歌曲也不能刊登其照片。"明镜在线"的文章还讲述道，虽然Lady Gaga还从未在中国大陆开过演唱会，但是她的一些代表作如《无动于衷》（Pokerface）和《罗曼死》（Bad Romance）都颇受中国年轻人的喜爱。"不过显然这名美国女歌手在中国政府圈内还不太知名：在法新社驻京记者提问，和达赖喇嘛见面是否会使Lady Gaga和中国政府之间出现'罗曼死'（意指双方不和，编者注），外交部发言人反问了一句：谁？"</p>
+<p>
+<i> [</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JF4R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民危机：旧潮未消新潮又起</a>
 </h2>
 <p>
@@ -1166,189 +1209,6 @@ Wirecard一名发言人周日对路透社说："我们不会对谣言作出任�
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JDgF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">想当百万富翁？可去亚洲圆梦</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）跻身百万富翁的行列，在欧洲最大咨询公司凯捷（Capgemini）推出的《全球财富报告》上榜上有名，年收入超过百万美元才能拥有这个资格--更贴切的说，有超过一百万美元投资资产的富人才会被凯捷咨询公司列为富豪。用专业词汇来说，他们是"高净值人群"(High Net Worth Individuals)。</p>
-<p>
-德国有近120万人属于这个群体，这比上一年的数字多了5.1%。这份今天公布的报告显示，全球逾1500万百万富豪的总资产额达到58.7万亿美元，他们财富增长了4%。凯捷咨询认为这是适度的增长。在过去的近20年中，全球富豪的资产净值出现增长，现在的数字是1996年的约四倍。</p>
-<p>
-这是多年来在世界财富报告中亚太地区富豪资产首次位居榜首：放眼全球，去年亚太地区的富豪不仅人数最多，且拥有最多的财富。该地区百万富翁的资产几近飙涨10%，大大高于北美2.3%的涨率。《华尔街日报》指出，这与亚太地区繁荣的房地产市场不无关系。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="有史以来的十大富婆" data-id="19022126" data-date="20160203" data-datetime="201602031514">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18924260_303,00.jpg" alt="Charlene de Carvalho-Heineken niederländische Geschäftsfrau" title="啤酒女王">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>啤酒女王</h2>
-<p>《时代周刊》（Time）评比的全世界有史以来最富有的女性排行，是根据有数据可查的女性所拥有资产的数额占该女性所处时代的全球国内生产总值（GDP）的比例评出的。比如排在第10位的是荷兰喜力啤酒酿造集团的继承人Charlene de Carvalho-Heineken，她2016年的资产预计为127亿美元，占2016年全球GDP总量估值的0.017%。（2015年全球GDP突破74万亿美元）</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17766623_303,00.jpg" alt="Anne Cox Chambers Archiv 2009 Paris" title="媒体巨头">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>媒体巨头</h2>
-<p>Anne Cox Chambers是考克斯企业公司（Cox Enterprises）的继承人，这是美国大型通信、媒体和科技服务公司。Anne Cox Chambers1919年生人，目前资产被估为153亿美元，占全球GDP总量的0.021%，排在有史以来最富有女性排行榜第9位。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18924257_303,00.jpg" alt="Susanne Klatten BMW Großaktionärin" title="宝马掌门女">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>宝马掌门女</h2>
-<p>排在第8位的是德国女性首富、宝马集团继承人Susanne Klatten， 资产被估为174亿美元，占全球GDP总量的0.024%。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022196_303,00.jpg" alt="China, Yang Huiyan und Frau" title="80后中国女首富">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>80后中国女首富</h2>
-<p>1981年出生在广东顺德的杨惠妍（右）是香港上市公司碧桂园大股东和董事会主席的二女儿，她本人10几岁就开始涉足商界和参与家族产业，是公司70%股份持有人。2007年，杨惠妍的资产约为162亿美元，占当年全球GDP总量的0.025%。《时代周刊》把她排在全世界有史以来最富有女性排行榜第7位。2008年、2009年全球经济和金融危机，杨惠妍属于受到重创的商人之一。去年她的净资产被估在52亿美元左右。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18214682_303,00.jpg" alt="Liliane Bettencourt Archivbild 2011 Paris" title="美妆巨头">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>美妆巨头</h2>
-<p>法国女首富、美妆巨头欧莱雅集团继承人Liliane Bettencourt是该集团第二代继承人。她的父亲是欧莱雅集团的创立人。1922年出生的Liliane Bettencourt也是法国的风云人物，并因遗产纠纷、家族矛盾、贿政指责等频频登上法庭或接受调查。目前她的资产被估在40亿美元左右，但她资产最高时曾是目前的5倍还多，占当年全球GDP总量的0.055%，因此排在有史以来最富有女性排行榜第6位。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022193_303,00.jpg" alt="Isabella von Kastilien " title="伊莎贝拉一世">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>伊莎贝拉一世</h2>
-<p>西班牙卡斯蒂利亚国女王伊莎贝拉一世（1451-1504年）及其丈夫费迪南二世（1452-1516年）完成了收复失地运动，为日后西班牙统一奠定了基础。伊萨贝拉在位统治期间坐拥145万个金币（当时的货币），价值相当于当时全球GDP总量的1%，排在有史以来最富有女性排行榜第5。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" border="0" src="http://dw.com/image/0,,15228580_7,00.jpg" alt="Cleopatra Relief" title="埃及艳后">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>埃及艳后</h2>
-<p>排在第4位的是埃及托勒密王朝最后一位女王克莉奥帕特拉七世（Cleopatra VII， 公元前69-前30年）。根据可查询的历史记载，她才貌出众、聪明机智也擅长手段。伴随她的还有许多传闻逸事。让大众记住这个名字的要归功于泰勒主演的好莱坞大片《埃及艳后》。如果说到财产，克莉奥帕特拉七世在位期间，全埃及上交给女王的财产如果折合现在的美元，高达958亿，相当于当时全球GDP总量的2.6%。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022174_303,00.jpg" alt="Katharina II." title="叶卡捷琳娜二世">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>叶卡捷琳娜二世</h2>
-<p>俄罗斯帝国女皇（1729年-1796年）也被称为凯萨琳大帝（Catherine the Great），1762年至1796年在位，拥有的财富合成今天的美元要超过1.5万亿，相当于当年全球GDP总量的5%还多，当之无愧有史以来最富有女性排行季军。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" border="0" src="http://dw.com/image/0,,4501962_7,00.jpg" alt="Hatschepsut" title="埃及女法老">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>埃及女法老</h2>
-<p>哈特谢普苏特（Hatshepsut）古埃及语是“最高贵的女士”的意思，她是第十八王朝法老（约公元前1479年至公元前1458年在位）。哈特谢普斯特掌政期间开始了埃及与邻国的商贸，使国家变得十分繁华富有。如果将她在位时拥有的财富折合成今天的美元，高达2万亿，占当时全球GDP总量的五分之一，也让她成为有史以来最富有女性排行的亚军。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19022155_303,00.jpg" alt="Wu Zetian" title="武则天">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>有史以来的十大富婆</h4>
-<h2>武则天</h2>
-<p>武则天（公元624年-705年）是武周时期女皇帝，也是中国历史上唯一一个正统的女皇帝，同时是即位年龄最大（67岁）、寿命最长的皇帝之一。关于武则天的历史记载以及传说杜撰不计其数。而作为一朝之君，武则天一人坐拥全国的财产，依照中国当年的经济实力，这笔财产相当于全球GDP总量的22.7%，武则天也成为有史以来最富有的女性，不是之一！</p>
-<p class="author">
-作者: 谢菲
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-纵观全球，南美地区的百万富豪资产缩水不小，这是因为尤其受到了巴西危机的影响。去年这个新兴工业国家百万富豪人数少了8%，资产数额降了约6%。</p>
-<p>
-过去二十年全球各地百万富豪控制的私人资产增高了4倍，凯捷公司认为，按照"目前适度增长"来看，到2025年之前，他们控制的资产额可能上升到1百万亿美元。从这个角度来看，该公司认为财务顾问这个职业颇有前途。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
 
 </p>
 <p>
