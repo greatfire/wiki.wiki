@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧将如何拖累全球经济</a>
+</h2>
+<p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-bregret-european-union-the-interpreter/" target="nyt-mirror">退欧公投结束，后悔药的4种吃法</a>
 </h2>
 <p>脱离欧盟的决定在英国引发严重混乱，甚至有人后悔。根据英国和欧盟法律，英国要想仍留在欧盟，还有几条路可走，但每条路都有相应的风险和缺陷。                Odd Andersen/Agence France-Presse — Getty Images                周日，伦敦中部的一个纪念品小摊。严格意义上说，英国脱离欧盟公投的结果是没有法律约束力的。                华盛顿――自从英国投票脱离欧盟，也就是所谓“Brexit”公投以来，已经造成了严重的混乱，公众的关注日益集中到一个极端的选择上来：他们能摆脱公投结果吗？戴维·卡梅隆(David Came...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/overwhelmed-by-brexit-here-are-the-basics/" target="nyt-mirror">6个问题快速盘点英国退欧公投</a>
 </h2>
 <p>英国人为何选择脱离欧盟？他们的决定将对英国、欧洲，乃至世界带来怎样的影响？各国领导人对公投结果作出了怎样的反应？点击这里快速了解。                Spencer Platt/Getty Images                周五上午，纽约证券交易所的交易人员。英国投票决定脱欧的消息传出后，道琼斯工业指数收盘时暴跌超过600点。                这是一篇指南文章，帮助读者理解英国脱离欧盟的公投结果，即“Brexit”。在未来多年里，这一决定将带来诸多全球影响。更多相关报道请点击这里。 究竟发生了什么？超过1740万英国人投票选择切断与总部位于布鲁塞尔的欧盟的关...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160627/court-orders-historian-to-apologize/" target="nyt-mirror">质疑“狼牙山五壮士”的历史学者被判侵权</a>
-</h2>
-<p>北京法院一审判决洪振快对“狼牙山五壮士”故事的质疑构成名誉侵权，要求他对“五壮士”后人赔礼道歉。法院认为，“五壮士”故事已成中华民族“集体记忆”，不容置疑。新华社报道，质疑“狼牙山五壮士”故事真实性的历史学者洪振快在一起名誉侵害诉讼中一审败诉。北京法院要求他向“五壮士”的后人“赔礼道歉”，并认为这段故事已经构成“中华民族共同记忆”，对它的质疑损害了“中华民族的精神价值”。新华社称：北京西城区法院“审理认为，‘狼牙山五壮士’及其精神，已经获得全民族的广泛认同，是中华民族共同记忆的一部分，是中华民族精神的内核之一，也是社会主义核心价值观的重要内容”，认为被告发表的两篇文章“无充分证据”，“多处作出...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
