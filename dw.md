@@ -476,7 +476,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEgZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德法意：退盟公事公办 没有先期协商</a>
 </h2>
