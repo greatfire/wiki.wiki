@@ -189,7 +189,7 @@ Lady Gaga在奥斯卡电影奖演出之前，登上舞台介绍节目的人是�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JF6e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：亦敌亦友的欧中与“罗曼死”</a>
 </h2>
