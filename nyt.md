@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-bregret-european-union-the-interpreter/" target="nyt-mirror">退欧公投结束，后悔药的4种吃法</a>
+</h2>
+<p>脱离欧盟的决定在英国引发严重混乱，甚至有人后悔。根据英国和欧盟法律，英国要想仍留在欧盟，还有几条路可走，但每条路都有相应的风险和缺陷。                Odd Andersen/Agence France-Presse — Getty Images                周日，伦敦中部的一个纪念品小摊。严格意义上说，英国脱离欧盟公投的结果是没有法律约束力的。                华盛顿――自从英国投票脱离欧盟，也就是所谓“Brexit”公投以来，已经造成了严重的混乱，公众的关注日益集中到一个极端的选择上来：他们能摆脱公投结果吗？戴维·卡梅隆(David Came...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160628/cultural-revolution-mao-china-chenjieren/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（上）</a>
 </h2>
 <p>作者回湖南老家，意外发现一些墙上残存着40年前的文革标语，这勾起他的童年回忆。当年的他无法理解，为什么一位老人会因看线装书被脱光衣服游街，以及更可怕的凌辱。                Li Zhensheng/Contact Press Images                                今年4月初，中国传统的“清明节”期间，我从北京回到湖南双峰县的故乡，在为先人扫墓之余，我特意绕道走了一趟多年前儿时上学的小路，意外地发现那里的一些墙上还残存着40年前文革时期的标语，也正是这些标语，把我的思绪带回了40年前那些令人恐惧的日子。我对儿时清晰而又系统的记忆，始自刚刚踏入...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160627/court-orders-historian-to-apologize/" target="nyt-mirror">质疑“狼牙山五壮士”的历史学者被判侵权</a>
 </h2>
 <p>北京法院一审判决洪振快对“狼牙山五壮士”故事的质疑构成名誉侵权，要求他对“五壮士”后人赔礼道歉。法院认为，“五壮士”故事已成中华民族“集体记忆”，不容置疑。新华社报道，质疑“狼牙山五壮士”故事真实性的历史学者洪振快在一起名誉侵害诉讼中一审败诉。北京法院要求他向“五壮士”的后人“赔礼道歉”，并认为这段故事已经构成“中华民族共同记忆”，对它的质疑损害了“中华民族的精神价值”。新华社称：北京西城区法院“审理认为，‘狼牙山五壮士’及其精神，已经获得全民族的广泛认同，是中华民族共同记忆的一部分，是中华民族精神的内核之一，也是社会主义核心价值观的重要内容”，认为被告发表的两篇文章“无充分证据”，“多处作出...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/billionaire-lists-are-battling-to-feed-a-hunger-for-rankings/" target="nyt-mirror">北京纽约谁是财富之都？各家数据说法不一</a>
-</h2>
-<p>包括《福布斯》在内，至少六家公司在编制亿万富翁财富榜。但算法和数据的差异，使各家的榜单结果不同。例如亿万富翁是否中国最多，各家统计就有分歧。                Mandel Ngan/Agence France-Presse — Getty Images                各富豪榜一直将比尔·盖茨列为世界上最富有的人，具体数字在750亿到850亿美元之间。                                    Paul Vernon/Associated Press                    戴维·科赫的资产估值在400亿到550亿美元之间，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
