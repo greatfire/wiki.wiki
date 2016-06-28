@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富人占有欲</a>
+</h2>
+<p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160627/tony-blair-brexits-stunning-coup/" target="nyt-mirror">布莱尔：英国退欧的政治悲剧</a>
 </h2>
 <p>民粹主义领袖们利用了反移民、反全球化的思潮，成功发起了一次针对政治中派的反叛，俨然成了普通老百姓的代言人。                Ben Stansall/Agence France-Presse — Getty Images                周五上午，唐宁街10号。                英国选民在周四的公投中做出的退出欧盟的决定，将对英国、对欧洲、对全世界产生巨大的影响。这一天，英国民众成了政府，他们以52%支持、48%反对的结果决定退出欧盟。担任英国首相时，我深信英国的未来在于欧洲。我推动通过立法，赋予苏格兰大量自治权，以便让其留在联合王国内。我促成了《耶稣...</p>
@@ -134,17 +140,11 @@
 </h2>
 <p>包括《福布斯》在内，至少六家公司在编制亿万富翁财富榜。但算法和数据的差异，使各家的榜单结果不同。例如亿万富翁是否中国最多，各家统计就有分歧。                Mandel Ngan/Agence France-Presse — Getty Images                各富豪榜一直将比尔·盖茨列为世界上最富有的人，具体数字在750亿到850亿美元之间。                                    Paul Vernon/Associated Press                    戴维·科赫的资产估值在400亿到550亿美元之间，...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20160627/luxe-paris/" target="nyt-mirror">LUXE旅游指南：巴黎饕餮之夏</a>
 </h2>
 <p>温暖的气候，景色美不胜收，夏季的巴黎更因城中美食而变得更多姿多彩。美酒、美食、美景，下面就让LUXE城市指南告诉你哪些知名餐厅能为你的巴黎之夏带来更多惬意。                《LUXE》                                巴黎的夏日美不胜收，加上温暖的气候和数不尽的美食，生活好是惬意！这些城中知名餐馆需要提前很早预订，不过午餐往往价廉物美且较容易订到位。Cafe de l'Homme经过长达五年的重新装修，巴黎知名的人类博物馆(Musee de l'Homme)终于再度敞开她新古典主义的大门，而里面极受欢迎的Café de l'Homme也重新开业了。...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160509/t09chinamiao/" target="nyt-mirror">寻一抹青黛：苗族染布工���的返朴归真之旅</a>
-</h2>
-<p>苗族青年寒山用15年的时间徒步远行，为了远离他所厌倦的现代物质主义，回归自然。如今，寒山在明月村染布为生，采集蓝草，染出苗人特色的亮蓝。我曾经看到过一张照片，是一个双手是蓝色的男人。那双手的主人是一个叫寒山的染布工匠，苗族人。充满好奇的我请求和他见一面。寒山让我去四川西部、青藏高原边缘的一座古庙里找他。“简单来说，染布对我们意味着生命，”他在那座寺庙的院子里说。当时，我们正对着一轮圆月品茶。我请他解释一下这句话。他用第三人称讲述了自己的故事。他说起了自己在贵州山区的苗寨里长大的经历和苗族人的染布传统。尽管中国西南地区的其他少数民族也会使用天然染料，但苗族人的染料因为能染出色泽明亮的蓝色而赫赫有...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
