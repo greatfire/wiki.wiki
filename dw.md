@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JEsW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议会激辩英国退欧</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)德国总理默克尔说："现在大家应当向前看，得出正确的结论，然后再作出一切必要的决定。"默克尔还指出，任何能够将27个成员国的欧盟带离危机的建议都是受欢迎的，"而可能加强离心力的建议，则会为我们大家都带来难以预料的后果，这会进一步分裂欧洲。"德国总理表示，她将努力避免欧洲分裂，"我相信我们能成功。"她还表示，欧盟足够强大，能够应对英国退出。</p>
+<p>
+同时，默克尔也强调了欧盟对英的谈判立场，称英国在退欧谈判中将不会得到特殊待遇。她说，德国将确保谈判不会按照"挑三拣四"的方式进行；想要退出欧盟的人，就不能指望免除所有义务的同时还保留特权。默克尔说，想要获得欧盟共同市场的准入权，就必须接受民众自由迁徙的基本权利；一个国家是否属于欧盟大家庭，必须要体现出明显的区别。</p>
+<p>
+同一天，民粹主义的英国独立党欧洲议员法拉奇(Nigel Farage)在议会演讲时表示，如果在退欧后，英国能够继续同欧洲开展零关税贸易，那英国就将是欧盟的“最好朋友”。这名坚持反欧洲立场的欧洲议员的发言，立刻引起了欧洲议会内其他议员的嘘声。法拉奇于是针锋相对地表示，“如果你们非要跟自己过不去，拒绝一个合理的贸易协定之提议，那后果只会更糟糕。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19361764/19352980" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19352980_401,00.jpg" alt="Brexit Nigel Farage" title="欧洲议员法拉奇"></a>
+<p>欧洲议员法拉奇</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BC%80%E5%BC%93%E5%8F%AF%E8%BF%98%E6%9C%89%E5%9B%9E%E5%A4%B4%E7%AE%AD/a-19361554" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">开弓可还有回头箭？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国退出欧盟的公投虽然是结束了，但是退欧这件事真算是尘埃落定了吗？英国还有没有机会留在欧盟？其实，“留欧”的潜在后门还真有几扇。 (28.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%86%8D%E8%B0%88%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7-%E5%BC%BA%E8%B0%83%E5%BA%94%E9%98%B2%E6%AD%A2%E6%81%90%E6%85%8C/a-19361314" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强再谈英国脱欧 强调应防止恐慌</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周二继续举行的“夏季达沃斯经济论坛”上，李克强再次就英国脱欧事件进行表态，希望各界能够阻止恐慌情绪的蔓延。同时，他还强调，北京会为外资的进入进一步地放宽准入条件，中国“仍然是世界上潜力最大的投资市场”。 (28.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E6%B3%95%E6%84%8F%E9%80%80%E7%9B%9F%E5%85%AC%E4%BA%8B%E5%85%AC%E5%8A%9E-%E6%B2%A1%E6%9C%89%E5%85%88%E6%9C%9F%E5%8D%8F%E5%95%86/a-19361023" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德法意：退盟公事公办 没有先期协商</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧盟仍处于英国退欧公投引发的震荡之中。德、法、意三个欧盟创建国领导人周一在柏林举行非正式会晤后，敦促英国尽快表明态度。 (27.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在德国议会的讲话中，默克尔还强调，即便在退出欧盟后，英国依然是北约内的重要伙伴，二战后德国与英国的良好关系依然将延续。"但是，这与德国以及欧盟在谈判中代表自身利益并不矛盾。"她还再次重申了在英国正式提交退出申请前，不会举行任何事先的正式或非正式谈判。</p>
+<p>
+德国议会里的反对党则认为，联邦政府应当为英国公投的结果承担责任。左翼党党团主席巴尔驰(Dietmar Bartsch)表示，德国的情况和英国相似，欧盟被当作了替罪羊。他认为，此次公投的结果体现了民众对欧盟的深刻不满情绪，而这与欧盟“存在根本性的民主与透明缺陷有关”。</p>
+<p>
+绿党党团主席戈琳-埃卡特(Katrin Göring-Eckardt)则认为，德国不应当主宰欧盟。她说：“德国的强大，应该体现在德国的欧洲化，而不是欧洲的德国化。”戈琳-埃卡特还对德国政府提出的“核心欧洲”概念表示了反对，认为这是由德法等大国对其他国家发号施令的做法；“我们现在是一个拥有27个成员国的欧盟。”戈琳-埃卡特认为，欧盟不能再这么若无其事地继续下去了。</p>
+<p>
+同属执政联盟的社民党则支持默克尔的对英强硬立场。党团主席奥珀曼(Thomas Oppermann)指出，不能给予退出行为、民族主义、仇视欧洲立场以奖励，他呼吁默克尔在参加周二晚些时候的欧盟峰会时强调这一点。</p>
+<p>
+<i>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JEpv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众将“出血”147亿 以求在美达成和解</a>
 </h2>
 <p>
@@ -118,7 +185,7 @@ rechts
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEpv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大众或砸150亿 以求在美达成和解</a>
 </h2>
@@ -1316,60 +1383,6 @@ rechts
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JBHC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法兰克福-哈恩机场的中国买家究竟是谁？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上海益谦公司（Shanghai Yiqian Trading Company）没有设立官方网页，这在中国企业而言相当不寻常。在互联网上甚至遍寻不着其相关讯息。不过这家公司曾进行过商业登记，虽然没有留下电话号码或电子邮件信息，却登记了一个在上海闸北区的通讯地址。</p>
-<p>
-过去闸北区主要是由工厂及仓库组成。如今闸北区已经发展成房租尚在合理范围内的住宅区。法兰克福-哈恩机场的新股东企业便设立在一栋位于平型关路的21层商业大厦中。至少从登记资料上看来是如此。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19347918/19348010" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348010_401,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="上海益谦公司办公室位于平型关路的21层商业大厦"></a>
-<p>上海益谦公司办公室位于平型关路的21层商业大厦</p>
-</div> <p>
-走进大厦里，找不到任何"上海益谦公司"2年半来在此活动的蛛丝马迹。从大厦入口、大堂到位于17楼的办公室门口，不见这家公司的任何招牌。</p>
-<p>
-1716办公室只有一个大房间。大约6名员工在狭窄的空间里对着陈旧的电脑工作。这间办公室看上去稍显简陋，看不出这家公司究竟从事哪些商业活动。</p>
-<p>
-墙上没有公司标志、广告或任何装饰。地上放着几个大纸箱，里头装着生活日用品。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19347918/19348008" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348008_401,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="办公楼中找不到上海益谦公司的标示"></a>
-<p>办公楼中找不到上海益谦公司的标示</p>
-</div> <p>
-办公室里一名年轻女职员向记者证实，这里确实是上海益谦公司，不过她不愿也不能透露有关公司运营模式或所有人的信息。她只表示，她的老板目前人在国外，暂时无法联络上，她愿意代为转达记者的问题，待其上司下周回国后再与我们联络。</p>
-<p>
-此外，外界对于上海国青投资管理公司（Shanghai Guo Qing Investment Company）也是所知无几。该公司的法定代理人Zhu Qing是上海益谦公司的大股东。就连熟知中国经济界情况、专为德国投资者评估中国企业的德国专家，也对这家投资公司闻所未闻。</p>
-<p>
-在互联网上同样搜寻不着上海国青投资管理公司的信息。这一切都极为反常。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19347918/19347613" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347613_401,00.jpg" alt="Frankfurt Hahn Flughafen Yu Tao Chou und Kyle Wang" title="上海益谦公司的代表Kyle Wang(左）及公司发言人Yu Tao Chou"></a>
-<p>上海益谦公司的代表Kyle Wang(左）及公司发言人Yu Tao Chou</p>
-</div> <p>
-国际会计师事务所毕马威（KPMG）的上海办公室在莱茵兰-普法尔茨州政府的委托下，负责调查上述两家上海公司。评估结果认为这两家公司皆具可信度。如今美因茨的州议会议员将审视这份评估报告，而且肯定会严格检查毕马威公司将其评估为可信的原因。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
