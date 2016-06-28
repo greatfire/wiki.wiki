@@ -394,7 +394,7 @@ Lady Gaga在奥斯卡电影奖演出之前，登上舞台介绍节目的人是�
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEwt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：欧盟现在需要优秀领航员</a>
 </h2>
@@ -498,7 +498,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEsW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧 默克尔呼吁向前看</a>
 </h2>
