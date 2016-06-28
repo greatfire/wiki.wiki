@@ -32,7 +32,7 @@
 </h2>
 <p>虫草是一种寄生真菌，被用作壮阳药已有千年历史。在中国沿海城市，虫草售价极其昂贵，发展成了价值数十亿美元的产业。但需求上涨的同时，虫草的供应量近年却剧烈下滑。                Kevin Frayer/Getty Images                今年5月，采摘者在青藏高原上一边爬行一边采集。虫草适宜高海拔、低气温的地区。                                    Kevin Frayer/Getty Images                    今年5月，青藏高原上的女性藏人牧民在清洗虫草。在那里，售卖虫草成了一项主要的收入来源。   ...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/volkswagen-settlement-diesel-scandal/" target="nyt-mirror">大众支付147亿美元，“作弊门”在美达成和解</a>
 </h2>
