@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160630/706-youth-space/" target="nyt-mirror">北京青年玩儿自治：现实困境下的706</a>
+</h2>
+<p>“青年空间”的概念从北京五道口辐射至全国各地。在经历一系列波折后，706的运转逐渐稳定。对住客来说，相较于 “小城房”，他们更愿意选择706的一张“大城床”。                Courtesy of 706                706青年空间的运营团队。                                    Courtesy of 706                    706举办的一次沙龙活动。                                        Courtesy of 706                    70...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-internet-lu-wei/" target="nyt-mirror">互联网掌门人鲁炜去职</a>
 </h2>
 <p>中央网信办主任将由“政治明星”徐麟接任。鲁炜继续留任中宣部副部长。官方报道未提及未来任何新的任命，鲁炜将获升迁还是失势，一时只能猜测。                Pool photo by Ted S. Warren                左起：中国互联网的看门人鲁炜，中国国家主席习近平，Facebook首席执行官马克·扎克伯格。三人去年在微软位于华盛顿雷德蒙德的总部中会面。                北京——官方媒体周三报道说，中国互联网的直言不讳的掌门人将离任，他领导了中国政府日益强化网络监视和审查的全球努力。鲁炜最有名的一顶帽子是中国互联网沙皇，他的离任出乎分析人士的意料...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/brexit/" target="nyt-mirror">欧盟强硬表态：退出了就别想占便宜</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160628/china-chongqing-bang-bang/" target="nyt-mirror">山城重庆最后的“棒棒军”</a>
 </h2>
 <p>这些挑着重物走山道的搬运工曾是重庆的象征。在山城依赖人力搬运的年代，“棒棒军”一度达到30万。如今，新的运输方式正在取代他们，年轻一代也不再选择这份辛苦工作。                    Adam Dean for The New York Times                                                            Adam Dean for The New York Times                    一名搬运工。据估计，他们的规模已经从90年代的多达30万人，减少到了现在重庆城区不超过1万人。          ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧将如何拖累全球经济</a>
-</h2>
-<p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
