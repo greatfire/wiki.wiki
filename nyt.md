@@ -44,7 +44,13 @@
 </h2>
 <p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hillary-clinton-benghazi/" target="nyt-mirror">班加西事件国会调查：希拉里无过错</a>
+</h2>
+<p>历时两年多、耗资数百万的众议院班加西事件调查结束，并未发现新的证据显示希拉里·克林顿有过失或违法行为。批评者称这项调查是党派斗争。                Andrew Harnik/Associated Press                6月28日，民主党总统候选人希拉里·克林顿发表演说。                华盛顿——历史上耗时最长、费用最高、党派色彩最严重的国会调查之一结束了。众议院班加西事件委员会(House Select Committee on Benghazi)本周二发表了结论报告。在造成四名美国人死亡的2012年利比亚袭击案中，委员会没有发现新的证据显示...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160629/t29marieyat/" target="nyt-mirror">重新定义内衣，让女性舒适做自己</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160627/tony-blair-brexits-stunning-coup/" target="nyt-mirror">布莱尔：英国退欧的政治悲剧</a>
 </h2>
 <p>民粹主义领袖们利用了反移民、反全球化的思潮，成功发起了一次针对政治中派的反叛，俨然成了普通老百姓的代言人。                Ben Stansall/Agence France-Presse — Getty Images                周五上午，唐宁街10号。                英国选民在周四的公投中做出的退出欧盟的决定，将对英国、对欧洲、对全世界产生巨大的影响。这一天，英国民众成了政府，他们以52%支持、48%反对的结果决定退出欧盟。担任英国首相时，我深信英国的未来在于欧洲。我推动通过立法，赋予苏格兰大量自治权，以便让其留在联合王国内。我促成了《耶稣...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/edward-snowden-criticizes-big-brother-measure-in-russia/" target="nyt-mirror">斯诺登批评俄罗斯“新老大哥法”</a>
-</h2>
-<p>这项新法律规定手机和互联网服务供应商必须储存六个月内的通信数据，并帮助安全机构破译加密讯息；还称不举报恐怖活动、在社交媒体上为恐怖主义辩护都构成犯罪。                The Guardian, via Reuters                前NSA雇员爱德华·J·斯诺登。                莫斯科——在俄罗斯避难的美国人爱德华·J·斯诺登(Edward J. Snowden)曾曝光过美国全球监控行动的大量机密数据。近日他批评俄罗斯草拟的一项法律是对言论自由的攻击，此外，他想到挪威领取一个言论自由奖项的希望也破灭了。在2013年，美国以违反了《反间谍法》(Es...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
