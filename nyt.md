@@ -122,7 +122,7 @@
 </h2>
 <p>这些挑着重物走山道的搬运工曾是重庆的象征。在山城依赖人力搬运的年代，“棒棒军”一度达到30万。如今，新的运输方式正在取代他们，年轻一代也不再选择这份辛苦工作。                    Adam Dean for The New York Times                                                            Adam Dean for The New York Times                    一名搬运工。据估计，他们的规模已经从90年代的多达30万人，减少到了现在重庆城区不超过1万人。          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧将如何拖累全球经济</a>
 </h2>
