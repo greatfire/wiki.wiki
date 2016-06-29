@@ -44,7 +44,7 @@
 </h2>
 <p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/chinese-textbook-calls-women-who-have-premarital-sex-degenerates/" target="nyt-mirror">中国性教育课本称女性婚前性行为“下贱”</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>公投结果带来巨大的政治混乱和金融动荡。尽管欧盟领导人施压，英国却不急于启动退出程序；卡梅伦和脱欧领袖约翰逊均表示，希望英国能留在欧洲单一市场。                Odd Andersen/Agence France-Presse — Getty Images                                                    Ben Stansall/Agence France-Presse — Getty Images                    本周一，鲍里斯·约翰逊离开在伦敦的家。                          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160627/china-led-development-bank-starts-with-509-million-in-loans-for-4-projects/" target="nyt-mirror">亚投行宣布首批贷款项目，强调国���性</a>
 </h2>
