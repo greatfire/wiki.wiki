@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFK5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尘埃落地需时日 欧盟迎接“新纪元”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在周二的欧盟特别峰会结束后，欧盟理事会主席图斯克表示，欧盟国家和政府领导人"对尘埃落地需要一些时间表示理解"。但他同时表示，欧盟国家和政府领导人仍然希望英国尽快递交退盟声明。</p>
+<p>
+峰会当天的总结中只有一句话提到退盟公投："英国首相向欧盟理事会通报了英国公投的结果。"</p>
+<p>
+欧盟委员会主席容克表示，他不能理解那些呼吁退盟，之后却完全无法告知欧盟他们准备怎么做的人。他希望那些赞成英国脱欧的人已经有了一个方案。</p>
+<p>
+容克还谈到，卡梅伦在晚宴上说，他认为来自欧盟的移民问题对英国脱欧公投结果负有责任。但容克表示，他却认为并非如此。在他看来，卡梅伦自己应该对现在的公投结果负责："如果一个人年复一年地指责欧盟这不对、那不对，那么最后就不要惊讶选民相信了这样的说法。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363473/19362307" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19362307_404,00.jpg" alt="Brüssel Brexit Gipfel David Cameron und Jean-Claude Juncker " title="卡梅伦和欧委会主席容克"></a>
+<p>卡梅伦和欧委会主席容克</p>
+</div> 
+<p>
+<b>默克尔：英国退欧不可逆转</b></p>
+<p>
+德国总理默克尔表示，她认为英国脱欧现在已没有逆转的可能性，对每个人来说，认识现实才是好的选择。在被问及她是否对卡梅伦感到生气时，默克尔说："怨恨或者生气不属于政治行动的范畴。"她还说，和即将卸任的英国首相的谈话是在"严肃、同志般的气氛"中进行的。</p>
+<p>
+卡梅伦本人在其最后一次峰会晚宴上表示，希望英国今后也和欧盟保持最近紧密的经济联系，但他看来，要做到这一点关键是欧盟要对自由迁徙权进行改革。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363473/19362300" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19362300_404,00.jpg" alt="Brüssel Brexit Gipfel Premierminister David Cameron"></a>
+
+</div> 
+<p>
+<b>新纪元</b></p>
+<p>
+周三的欧盟特别峰会已经没有卡梅伦的一席之地。欧盟已经宣布将在9月举行新的特别峰会，届时也不会有英国人参加。</p>
+<p>
+欧洲央行行长德拉吉已对英国退盟的经济后果发出警告。据外交圈传来的消息，德拉吉警告说，欧元区的增长今后三年里将比预期下降0.3%到0.5%。 英国经济增长放缓降对欧元区产生影响。法国总统奥朗德在峰会上表示，如果英国人继续希望欧盟敞开大门，那就必须接受四项自由选择，不可能只享受货物、服务和资金流动自由，而对人员流动自由关闭大门。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFJo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土最大机场恐袭事件造成惨重伤亡</a>
 </h2>
 <p>
@@ -872,66 +919,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JEDD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案呼之欲出  杨洁篪受命访问越南</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国负责外交事务的国务委员杨洁篪访问越南的时机，正值国际仲裁法庭即将公布裁决，而中国正在努力加强国际攻势的背景下。一般认为，如果海牙仲裁法庭的裁决不利于中国对南海主权的声索，该地区的紧张关系将进一步升级。杨洁篪的此次行程（6月26日至28日）被看作是“公关闪电战”的举措之一。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E9%97%AE%E7%BE%8E%E5%9B%BD%E8%8B%A5%E4%B8%8E%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%94%8B%E5%B8%AE%E5%BF%99%E5%90%97/a-19346583" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾问美国：若与中国交锋，帮忙吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>即将上任的菲律宾新总统杜特尔特周二表示，他近日问过美国驻菲大使，当菲律宾与中国陷入领土冲突时，华盛顿是否会出手相助。 (21.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88%E4%B8%AD%E5%9B%BD%E5%81%9A%E5%A5%BD%E4%BB%98%E5%87%BA%E4%BB%A3%E4%BB%B7%E7%9A%84%E5%87%86%E5%A4%87/a-19330671" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案：“中国做好付出代价的准备”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾向海牙国际法庭提出的南海仲裁案结果将于近日出炉。专家认为，中国拒绝接受仲裁结果将使自身蒙受损失。但北京似乎已准备好承受声誉受损的后果，自信不会因此在主权争端中趋于下风。 (15.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BA%89%E8%AE%AE-%E5%90%84%E5%9B%BD%E5%A6%82%E4%BD%95%E9%80%89%E8%BE%B9%E7%AB%99%E9%98%9F/a-19326945" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海争议 各国如何选边站队</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾诉诸海牙国际仲裁庭的南海仲裁案，让一些与南海争议本无关联的国家陷入外交上的两难境地，许多国家采取尽量不开口表态的策略。 (13.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0%E6%98%8E%E6%8B%92%E7%BB%9D%E6%8E%A5%E5%8F%97%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/a-19313608" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国发声明拒绝接受南海仲裁</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外交部周三发表声明称，菲律宾自提起仲裁以来单方面关闭了中国通过谈判解决南海有关争议的大门，并重申中国坚持不接受、不参与仲裁，将通过双边谈判解决争议。 (08.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><br><br>
-在河内，杨洁篪与越南外长范平明共同主持中越双边合作指导委员会第九次会议。值得注意的是，杨洁篪的身份比外交部长更高。举行会晤之后，范平明说，“我们很高兴看到越中两国关系不断发展，尽管存在一些问题需要解决。”周一晚些时候，杨洁篪也将发表讲话赞扬中越关系。<br><br>
-中国媒体称，围绕2013年由菲律宾提交到国际仲裁法庭的南海仲裁案，目前至少有47个国家支持中国的立场。<br><br>
-在今年6月21日的外交部例行记者会上，有记者说《华尔街日报 》报道称，真正支持中国南海立场的国家只有8个。 外交部发言人华春莹答道：“越来越多的国家在清楚南海问题历史经纬及南海仲裁案实质后都对中方有关立场表示理解和支持，有些是公开的、书面的，有些是私下的、口头的，有些有报道，有些没有报道，但大家看见听见的已经有几十个国家了。”华春莹接着列举了柬埔寨的例子说，《华尔街日报》称5个反对中国立场的国家中包括柬埔寨，但该国首相洪森一天前在一次演讲中花了一个小时时间阐明金边支持中国的南海立场。<br><br>
-不过有专家认为，杨洁篪本次访问越南期间很难获得对方的同情，越南对中国并不信任，且最近以来加强了同菲律宾的关系。<br><br>
-虽然越南没有参与南海仲裁案，但一旦裁决对菲律宾有利，越南也会间接受益并加强其反对中国在南海修建人工岛屿的立场。不仅如此，河内也反对中国海警船在南海的巡逻，此举被看作对越南经济专属区的侵犯。<br><br>
-越南学者哈晃合说，杨洁篪的此番访问“没有不可告人的秘密”，这名政府高参说，在南中国海问题上没有妥协的空间。<br><br>
-菲律宾发起的南海仲裁案很可能在7月7日宣布裁决。美国方面已有人表达忧虑，称一旦裁决对中国不利，不知中国将会作出怎样的回应。中国对该案的立场是，既不接受国际仲裁法庭对南海事务的管辖权，也不参与该案，当然也将不会承认裁决的结果。不过，从裁决即将出台而中国展开密集外交的情势看，中国正试图通过外交手段降低仲裁结果可能带来的不利影响。<br><br>
-中国和美国均相互指责在南海加强军事化进程。南海是全球重要的贸易商道，每年价值超过5万亿的货物运经此地。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
