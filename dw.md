@@ -54,7 +54,7 @@
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFuk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企收购购法兰克福哈恩机场交易或生变</a>
 </h2>
@@ -900,7 +900,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFJE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国投资萎缩 蒙古国经济何日重振？</a>
 </h2>
@@ -936,7 +936,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFK5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尘埃落地需时日 欧盟迎接“新纪元”</a>
 </h2>
