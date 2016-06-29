@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFXT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国队迎来最大克星 有望破除不胜魔咒？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧洲杯八分之一的决赛中，意大利以2：0完胜卫冕冠军西班牙，挺进八强。和西班牙人一起陷入悲伤的还有一批德国球迷。因为德国队在周六的四分之一决赛中即将迎来克星（Angstgegner）意大利。</p>
+<p>
+在世界杯和欧洲杯赛事中，德国国家队从来没有战胜过意大利。即使在这两项大赛之外，德国队也曾被意大利人多次击溃。因此将蓝衣军团称作德国队的最大克星，一点也不为过。</p>
+<p>
+德国国内态度目前明显呈现两极分化。悲观派认为，德国此次征战欧洲杯将止步于四分之一决赛。德国《时代周报》直接以"再见，德国！Ciao Deutschland!"为标题发文指出，意大利欢庆战胜西班牙胜利时的气势，仿佛2006年的精神再现。</p>
+<p>
+确实，2006年世界杯半决赛中，德国队想在主场捧起冠军杯的梦想被意大利队无情地打破，对许多球迷而言，如今回想起当时0：2带来的失望与震惊，仍有一丝心酸。2012年欧洲杯，意大利在半决赛中再次淘汰意大利，好似在德国人未愈合的伤口上撒了一撮盐。</p>
+<p>
+当然，对于周六再次碰头意大利，德国也有不少人持乐观态度，认为一雪前耻的时候终于到了。德国之声体育评论员Olivia Gerstenberger写道，时机已非常成熟，意大利队放马过来吧！"想要在世界杯或欧洲杯夺冠的球队，也要不畏强敌。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19364303/17221868" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17221868_401,00.jpg" alt="Fußball WM Deutschland gegen Italien" title="2006年德国队在多特蒙德败北，当时的主帅拥抱安慰队长巴拉克"></a>
+<p>2006年德国队在多特蒙德败北，当时的主帅拥抱安慰队长巴拉克</p>
+</div> <p>
+<b>主帅的信心和担心</b></p>
+<p>
+德国队主帅勒夫周二（6月28日）也明确表示："（败北意大利的往事）如一杯冷掉的咖啡。德国队没有'恐意症'。现在的德国队非同以往。我觉得他们比2008年、2010年和2012年时更强。""他们接受了高水平的训练。我们准确地选择了队员。我觉得这支球队很棒。"</p>
+<p>
+同时，勒夫也谨慎地表示，对阵意大利将是一场十分艰难的比赛。"他们的防守能力过人。我们球队迄今在欧洲杯比赛中展现的实力还不足以赢得比赛。"</p>
+<p>
+<b>获胜理由</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19364303/19358369" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19358369_404,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei Trainer Löw" title="勒夫充满信心，但也小心谨慎"></a>
+<p>勒夫充满信心，但也小心谨慎</p>
+</div>
+<p>回顾欧洲杯到目前为止的比赛，德国队尚未被破门，而意大利队已在与爱尔兰的比赛中输球。德国队球员现在各个精神抖擞、蓄势待发，而意大利队的德罗西依旧受伤、莫塔则因累积黄牌停赛，在欧洲杯之前，两员大将马尔基西奥和佩林已因伤势无缘比赛，现在的意大利陷入中场缺人的窘境。意大利队知道德国队对其充满敬意，在完胜西班牙后，可能会更加轻敌。以上都是乐观派分析的德国队将赢得周六比赛的理由。至于德国队是否真能破除不胜意大利的魔咒，周六见分晓！</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFJo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔遭遇半年来第三次血腥恐袭</a>
 </h2>
 <p>
@@ -75,7 +123,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFUf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案：嫌犯继父调任警校管理层</a>
 </h2>
@@ -844,73 +892,6 @@ Lady Gaga在奥斯卡电影奖演出之前，登上舞台介绍节目的人是�
 声明指出，类似的协议、政策不会阻挡难民潮，只是把问题的发生地转移了。蛇头的经营模式并不受到打击，但是难民忍受的苦难却会增加。因为这些难民需要选择更加危险的逃亡路线。所以人权组织要求欧盟国家拿出持久可行的帮助难民前往欧洲的思路与战略。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JEsW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国议会激辩英国退欧</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)德国总理默克尔说："现在大家应当向前看，得出正确的结论，然后再作出一切必要的决定。"默克尔还指出，任何能够将27个成员国的欧盟带离危机的建议都是受欢迎的，"而可能加强离心力的建议，则会为我们大家都带来难以预料的后果，这会进一步分裂欧洲。"德国总理表示，她将努力避免欧洲分裂，"我相信我们能成功。"她还表示，欧盟足够强大，能够应对英国退出。</p>
-<p>
-同时，默克尔也强调了欧盟对英的谈判立场，称英国在退欧谈判中将不会得到特殊待遇。她说，德国将确保谈判不会按照"挑三拣四"的方式进行；想要退出欧盟的人，就不能指望免除所有义务的同时还保留特权。默克尔说，想要获得欧盟共同市场的准入权，就必须接受民众自由迁徙的基本权利；一个国家是否属于欧盟大家庭，必须要体现出明显的区别。</p>
-<p>
-同一天，民粹主义的英国独立党欧洲议员法拉奇(Nigel Farage)在议会演讲时表示，如果在退欧后，英国能够继续同欧洲开展零关税贸易，那英国就将是欧盟的“最好朋友”。这名坚持反欧洲立场的欧洲议员的发言，立刻引起了欧洲议会内其他议员的嘘声。法拉奇于是针锋相对地表示，“如果你们非要跟自己过不去，拒绝一个合理的贸易协定之提议，那后果只会更糟糕。”</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19361764/19352980" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19352980_401,00.jpg" alt="Brexit Nigel Farage" title="欧洲议员法拉奇"></a>
-<p>欧洲议员法拉奇</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BC%80%E5%BC%93%E5%8F%AF%E8%BF%98%E6%9C%89%E5%9B%9E%E5%A4%B4%E7%AE%AD/a-19361554" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">开弓可还有回头箭？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国退出欧盟的公投虽然是结束了，但是退欧这件事真算是尘埃落定了吗？英国还有没有机会留在欧盟？其实，“留欧”的潜在后门还真有几扇。 (28.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%86%8D%E8%B0%88%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7-%E5%BC%BA%E8%B0%83%E5%BA%94%E9%98%B2%E6%AD%A2%E6%81%90%E6%85%8C/a-19361314" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强再谈英国脱欧 强调应防止恐慌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周二继续举行的“夏季达沃斯经济论坛”上，李克强再次就英国脱欧事件进行表态，希望各界能够阻止恐慌情绪的蔓延。同时，他还强调，北京会为外资的进入进一步地放宽准入条件，中国“仍然是世界上潜力最大的投资市场”。 (28.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E6%B3%95%E6%84%8F%E9%80%80%E7%9B%9F%E5%85%AC%E4%BA%8B%E5%85%AC%E5%8A%9E-%E6%B2%A1%E6%9C%89%E5%85%88%E6%9C%9F%E5%8D%8F%E5%95%86/a-19361023" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德法意：退盟公事公办 没有先期协商</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧盟仍处于英国退欧公投引发的震荡之中。德、法、意三个欧盟创建国领导人周一在柏林举行非正式会晤后，敦促英国尽快表明态度。 (27.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在德国议会的讲话中，默克尔还强调，即便在退出欧盟后，英国依然是北约内的重要伙伴，二战后德国与英国的良好关系依然将延续。"但是，这与德国以及欧盟在谈判中代表自身利益并不矛盾。"她还再次重申了在英国正式提交退出申请前，不会举行任何事先的正式或非正式谈判。</p>
-<p>
-德国议会里的反对党则认为，联邦政府应当为英国公投的结果承担责任。左翼党党团主席巴尔驰(Dietmar Bartsch)表示，德国的情况和英国相似，欧盟被当作了替罪羊。他认为，此次公投的结果体现了民众对欧盟的深刻不满情绪，而这与欧盟“存在根本性的民主与透明缺陷有关”。</p>
-<p>
-绿党党团主席戈琳-埃卡特(Katrin Göring-Eckardt)则认为，德国不应当主宰欧盟。她说：“德国的强大，应该体现在德国的欧洲化，而不是欧洲的德国化。”戈琳-埃卡特还对德国政府提出的“核心欧洲”概念表示了反对，认为这是由德法等大国对其他国家发号施令的做法；“我们现在是一个拥有27个成员国的欧盟。”戈琳-埃卡特认为，欧盟不能再这么若无其事地继续下去了。</p>
-<p>
-同属执政联盟的社民党则支持默克尔的对英强硬立场。党团主席奥珀曼(Thomas Oppermann)指出，不能给予退出行为、民族主义、仇视欧洲立场以奖励，他呼吁默克尔在参加周二晚些时候的欧盟峰会时强调这一点。</p>
-<p>
-<i>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
