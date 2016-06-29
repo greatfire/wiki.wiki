@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/ikea-recall-tip-over-furniture/" target="nyt-mirror">宜家召回“夺命抽屉柜”，曾致至少6名幼儿死亡</a>
+</h2>
+<p>宜家将在美加召回3000多万件抽屉柜和梳妆台，消费者可获退款或者加固服务。美国消费品安全委员会称，召回的柜子如果没有在墙面上固定，容易倾倒压伤儿童甚至致死。                Carlos Hamann/Agence France-Presse — Getty Images                消费者产品安全委员会官员在新闻发布会上演示了一款斗柜的倾倒隐患，这种宜家生产的斗柜很受欢迎。                根据与联邦监管机构达成的一项协议，宜家(Ikea)于周二宣布将在美国召回2900万件抽屉柜和梳妆台。此前已有至少六名幼儿在家具倾倒事故中被压死。作为世界上最大...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160629/chappatte-the-brexit-hangover/" target="nyt-mirror">“宿醉”过后的退欧残局（漫画）</a>
 </h2>
 <p>英镑暴跌、政客反悔，退欧公投后英国民众陷入困惑和恐慌，甚至请愿要求重新投票。这场“宿醉”般的公投留下的烂摊子要如何收场？                                                英国人在寻求解决办法应对残局。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。点击查看更多作品。欢迎访问其个人网站或在Twitter关注他。相关文章:纽约时报中文网 国际纵览...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160627/china-led-development-bank-starts-with-509-million-in-loans-for-4-projects/" target="nyt-mirror">亚投行宣布首批贷款项目，强调国���性</a>
-</h2>
-<p>首批四个贷款项目总值5.09亿美元，投向印尼等四国，涉及电力、交通和居住改善等领域。行长金立群强调，亚投行诞生带有中国标记，但其成长方式和运营是国际性的。                Jason Lee/Reuters                周六，亚投行行长金立群出席于北京召开的该行首届理事会年会。                北京——周六，中国牵头的一个国际开发银行宣布了它的首批四个贷款项目，承诺将提供5.09亿美元贷款，用于在孟加拉国乡村地区普及电力供应，提高印度尼西亚贫民窟的生活条件，以及改善巴基斯坦和塔克吉斯坦的道路状况。在亚洲基础设施投资银行（简称亚投行）首届理事会年会上...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160627/china-led-development-bank-starts-with-509-million-in-loans-for-4-projects/" target="nyt-mirror">亚投行宣布首批贷款���目，强调国际性</a>
 </h2>
 <p>首批四个贷款项目总值5.09亿美元，投向印尼等四国，涉及电力、交通和居住改善等领域。行长金立群强调，亚投行诞生带有中国标记，但其成长方式和运营是国际性的。                Jason Lee/Reuters                周六，亚投行行长金立群出席于北京召开的该行首届理事会年会。                北京——周六，中国牵头的一个国际开发银行宣布了它的首批四个贷款项目，承诺将提供5.09亿美元贷款，用于在孟加拉国乡村地区普及电力供应，提高印度尼西亚贫民窟的生活条件，以及改善巴基斯坦和塔克吉斯坦的道路状况。在亚洲基础设施投资银行（简称亚投行）首届理事会年会上...</p>
 <p>
