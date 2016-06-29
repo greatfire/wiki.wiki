@@ -38,13 +38,19 @@
 </h2>
 <p>文革时候的中国贫穷，物质匮乏，1976年更是农村基层最疯狂的时候。在毛泽东的追悼会上，村民们发现毛像四周的黑纱是上乘的丝绸面料之后，居然忘记悲痛抢了起来。                Li Zhensheng/Contact Press Images                                阅读《70后的文革——那些恐怖的童年记忆（上）》 “打倒毛主席”文革时期，各种标语口号在中国四处流行，最常见的格式就是“打倒×××”，不过谁也没料到，当年晚春的一个下午，一条类似的标语，惊动了无数人。那天傍晚，我和三五位同学放学后，走在回家的山路上，突然，一位高年级的同学指着一块石头...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/china-hong-zhenkuai-five-heroes/" target="nyt-mirror">洪振快律师称“狼牙山五壮士”案是政治审判</a>
 </h2>
 <p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/cartoons-keep-order-at-japanese-construction-sites/" target="nyt-mirror">在日本，施工现场也要“卡哇伊”</a>
+</h2>
+<p>日本人把道路施工现场的安全设施和交通锥设计成可爱的卡通人物形象，希望Hello Kitty、猴子，甚至地藏菩萨的造型会减轻人们对交通路障的反感。                Ko Sasaki for The New York Times                本月，东京新宿区一条大街上，以Hello Kitty形象示人的施工围挡。                东京市中心一个夜生活和购物区里的火车站外边有一个工地，戴安全帽、穿荧光背心的工人看上去颇为寻常。不太寻常的是，用以防止行人跌进马路上一个坑洞的围挡物上，悬挂着两个以粉白两色Hello Kitty形象示人的警示牌。这些Hell...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160629/germs-in-the-subway-are-harmless/" target="nyt-mirror">放心，地铁扶手没有那么脏</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富���占有欲</a>
-</h2>
-<p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富人占有欲</a>
 </h2>
 <p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
 <p>
