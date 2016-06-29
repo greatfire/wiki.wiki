@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160629/t29wyg/" target="nyt-mirror">150万美元可以在美国买什么房？</a>
+</h2>
+<p>150万美元左右可在新墨西哥州买到一栋西班牙风格的别墅，在加州买到两间卧室、紧邻国家森林的平层住宅，以及在宾夕法尼亚州买到毗邻名校的五卧住宅。                Robert Reck for The New York Times                这栋位于新墨西哥州阿尔伯克基市的别墅含有一个三卧主楼和一个两卧客楼，其市场价值是150万美元。这栋住宅离街有一定距离，配有一个铁门和大前院。                位于新墨西哥州阿尔伯克基市的西班牙风格别墅。包含一栋三卧主楼和一栋两卧客楼，还配有前庭后院以及喷泉。装修风格奢华大气，所处地理位置极佳，距离市中心仅4英里...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/cartoons-keep-order-at-japanese-construction-sites/" target="nyt-mirror">在日本，施工现场也要“卡哇伊”</a>
 </h2>
 <p>日本人把道路施工现场的安全设施和交通锥设计成可爱的卡通人物形象，希望Hello Kitty、猴子，甚至地藏菩萨的造型会减轻人们对交通路障的反感。                Ko Sasaki for The New York Times                本月，东京新宿区一条大街上，以Hello Kitty形象示人的施工围挡。                东京市中心一个夜生活和购物区里的火车站外边有一个工地，戴安全帽、穿荧光背心的工人看上去颇为寻常。不太寻常的是，用以防止行人跌进马路上一个坑洞的围挡物上，悬挂着两个以粉白两色Hello Kitty形象示人的警示牌。这些Hell...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/in-immigration-fight-asians-work-to-be-heard/" target="nyt-mirror">为移民争权利，美国亚裔努力打破沉默</a>
 </h2>
 <p>在呼吁移民法改革的集会中，美国亚裔是少数群体之中的少数。文化和语言障碍让他们自扫门前雪，不愿多出头。亚裔团体尝试改变现状，大胆发出自己的声音。                Sam Hodgson for The New York Times                周五，抗议者聚集在富利广场外，就最高法院就奥巴马总统的移民政策做出的裁决表达他们的失望。                                    Sam Hodgson for The New York Times                    26岁的罗尚民（中）在皇后区的法拉盛长大。他是周五在曼哈顿...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富���占有欲</a>
-</h2>
-<p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
