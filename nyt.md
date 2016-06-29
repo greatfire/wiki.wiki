@@ -122,13 +122,13 @@
 </h2>
 <p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧���如何拖累全球经济</a>
 </h2>
 <p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-bregret-european-union-the-interpreter/" target="nyt-mirror">退欧公投结束，后悔药的4种吃法</a>
 </h2>
