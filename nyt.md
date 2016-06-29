@@ -32,13 +32,13 @@
 </h2>
 <p>文革时候的中国贫穷，物质匮乏，1976年更是农村基层最疯狂的时候。在毛泽东的追悼会上，村民们发现毛像四周的黑纱是上乘的丝绸面料之后，居然忘记悲痛抢了起来。                Li Zhensheng/Contact Press Images                                阅读《70后的文革——那些恐怖的童年记忆（上）》 “打倒毛主席”文革时期，各种标语口号在中国四处流行，最常见的格式就是“打倒×××”，不过谁也没料到，当年晚春的一个下午，一条类似的标语，惊动了无数人。那天傍晚，我和三五位同学放学后，走在回家的山路上，突然，一位高年级的同学指着一块石头...</p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/china-hong-zhenkuai-five-heroes/" target="nyt-mirror">洪振快律师称“狼牙山五壮士”案是政治审判</a>
 </h2>
 <p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160628/himalayan-viagra-climate-change/" target="nyt-mirror">“喜马拉雅伟哥”日渐稀缺，气候变化惹的祸？</a>
 </h2>
