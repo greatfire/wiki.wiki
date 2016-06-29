@@ -140,13 +140,13 @@
 </h2>
 <p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富人占有欲</a>
 </h2>
 <p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
