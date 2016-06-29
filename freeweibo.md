@@ -24,7 +24,7 @@
 </h2>
 <p>SPAM //@谢文:以为野蛮粗暴可以成事，没想反而坏事 //@LifeTime:王毅已领赏，为何要在乎国家利益？ //@新疆张涛://@只配叫猪_:妖猴~~~//@小小猫咪去钓鱼2:罪人<br><br>RE: 窜稀一时爽，大事泡了汤。王毅真孙子，装逼卖癫狂。<br><img src="http://ww2.sinaimg.cn/large/006ucg4Sjw1f5b5z1lf4uj30ci0m8wgn.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3991500234920047" target="freeweibo-mirror">SPAM 以为野蛮粗暴可以成事，没想反而坏事 //@Life…</a>
 </h2>
@@ -42,13 +42,13 @@
 </h2>
 <p>//@胤懿: //@不让上网就上你: //@梧桐之城: //@淡墨秋山A:毛粉说这是政治智慧！//@何时见天日://@小民278485171: //@女汉子春天来了: 有些人常常把批评政府的人骂为卖国贼。老毛把中国的土地妄赠他人算不算卖国贼?这个大卖国贼那些所谓的爱国者却不骂了。</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3991479413841294" target="freeweibo-mirror">SPAM 发现一个超牛的号!!!看电影的童鞋可以关注 @看电…</a>
 </h2>
 <p>SPAM 发现一个超牛的号!!!看电影的童鞋可以关注 @看电影有瘾</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3991476537422508" target="freeweibo-mirror">//@不让上网就上你: //@梧桐之城: //@淡墨秋山A:…</a>
 </h2>
