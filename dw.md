@@ -63,7 +63,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFb1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士移民女孩拒上游泳课被拒入籍</a>
 </h2>
@@ -443,7 +443,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFQv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“IS”声称发动袭击 马来西亚警方表示怀疑</a>
 </h2>
@@ -807,7 +807,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFK5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尘埃落地需时日 欧盟迎接“新纪元”</a>
 </h2>
