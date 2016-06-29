@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆的幸运饼干，其实发源于日本？</a>
+</h2>
+<p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hope-hicks-donald-trump/" target="nyt-mirror">霍普·希克斯：和特朗普心意相通的女人</a>
 </h2>
 <p>作为特朗普竞选的新闻秘书，27岁的霍普·希克斯直到去年才首次涉足政治。在混乱的选举中沉着镇定的她是特朗普的密友，也是特朗普与美国媒体大军之间唯一的联络员。                Damon Winter/The New York Times                今年五月，霍普·希克斯在特朗普大厦的一场新闻发布会上。同她的老板一样，希克斯也是一名政治新人。                                                        曾经是一名模特的希克斯，出现在一本针对年轻读者的小说封面上。                           ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧���如何拖累全球经济</a>
 </h2>
 <p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-bregret-european-union-the-interpreter/" target="nyt-mirror">退欧公投结束，后悔药的4种吃法</a>
-</h2>
-<p>脱离欧盟的决定在英国引发严重混乱，甚至有人后悔。根据英国和欧盟法律，英国要想仍留在欧盟，还有几条路可走，但每条路都有相应的风险和缺陷。                Odd Andersen/Agence France-Presse — Getty Images                周日，伦敦中部的一个纪念品小摊。严格意义上说，英国脱离欧盟公投的结果是没有法律约束力的。                华盛顿――自从英国投票脱离欧盟，也就是所谓“Brexit”公投以来，已经造成了严重的混乱，公众的关注日益集中到一个极端的选择上来：他们能摆脱公投结果吗？戴维·卡梅隆(David Came...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
