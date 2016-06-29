@@ -54,7 +54,7 @@
 </h2>
 <p>[思考] //@历史的尘埃39://@嘛嗰哆嘞: //@千山微语胡说:老金！<br><br>RE: 微博好友@@性情中人_jzq_  被通缉，长期被国保骚扰，这次干的应该是国宝，26号他还在微博上转我贴呢？请大家关注！[怒][围观][话筒]<br><img src="http://ww1.sinaimg.cn/large/006eK7vlgw1f5c8uqem9ej30hs0vkjwn.jpg"></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3991788546695179" target="freeweibo-mirror">必须严惩打人者！[怒] //@卍心潮澎湃卐: //@一个有点…</a>
 </h2>
@@ -120,7 +120,7 @@
 </h2>
 <p>【知名导演强闯机场监控管制区，协会首先需要自责和引以为耻】窃以为，协会应该派律师顾问前往，而不是向全社会发协会声明。声明撇下这个不说，而冲着警方执法发表各种质疑，这就能维护导演尊严了？法治何在？自律何在？ 中国电影导演人难道就这种“圈子凌驾法治”的素质？<br><img src="http://ww2.sinaimg.cn/large/5d7227b8gw1f5c56xgglmj20c80hawf9.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3991730707476897" target="freeweibo-mirror">【导演协会比律师协会强万倍】一个导演因旅行被机场公安羁押，中…</a>
 </h2>
