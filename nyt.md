@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hope-hicks-donald-trump/" target="nyt-mirror">霍普·希克斯：和特朗普心意相通的女人</a>
+</h2>
+<p>作为特朗普竞选的新闻秘书，27岁的霍普·希克斯直到去年才首次涉足政治。在混乱的选举中沉着镇定的她是特朗普的密友，也是特朗普与美国媒体大军之间唯一的联络员。                Damon Winter/The New York Times                今年五月，霍普·希克斯在特朗普大厦的一场新闻发布会上。同她的老板一样，希克斯也是一名政治新人。                                                        曾经是一名模特的希克斯，出现在一本针对年轻读者的小说封面上。                           ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160629/nasa-jupiter-juno/" target="nyt-mirror">5年18亿英里，朱诺号下周飞抵木星</a>
 </h2>
 <p>美国宇航局的探测器“朱诺号”经过漫长的飞行，即将进入木星轨道，探测太阳系最大的行星。“朱诺”的飞行任务也可能为研究地球起源提供线索。                    NASA                    朱诺号探测器在6月21捕获的木星及其若干卫星的影像。木星是画面右侧的黄色星球。                                        Patrick H. Corkery/Lockheed Martin                    2010年，处于组装和测试阶段的朱诺号。                                     ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-bregret-european-union-the-interpreter/" target="nyt-mirror">退欧公投结束，后悔药的4种吃法</a>
 </h2>
 <p>脱离欧盟的决定在英国引发严重混乱，甚至有人后悔。根据英国和欧盟法律，英国要想仍留在欧盟，还有几条路可走，但每条路都有相应的风险和缺陷。                Odd Andersen/Agence France-Presse — Getty Images                周日，伦敦中部的一个纪念品小摊。严格意义上说，英国脱离欧盟公投的结果是没有法律约束力的。                华盛顿――自从英国投票脱离欧盟，也就是所谓“Brexit”公投以来，已经造成了严重的混乱，公众的关注日益集中到一个极端的选择上来：他们能摆脱公投结果吗？戴维·卡梅隆(David Came...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160628/cultural-revolution-mao-china-chenjieren/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（上）</a>
-</h2>
-<p>作者回湖南老家，意外发现一些墙上残存着40年前的文革标语，这勾起他的童年回忆。当年的他无法理解，为什么一位老人会因看线装书被脱光衣服游街，以及更可怕的凌辱。                Li Zhensheng/Contact Press Images                                今年4月初，中国传统的“清明节”期间，我从北京回到湖南双峰县的故乡，在为先人扫墓之余，我特意绕道走了一趟多年前儿时上学的小路，意外地发现那里的一些墙上还残存着40年前文革时期的标语，也正是这些标语，把我的思绪带回了40年前那些令人恐惧的日子。我对儿时清晰而又系统的记忆，始自刚刚踏入...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
