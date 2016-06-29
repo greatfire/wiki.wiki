@@ -32,7 +32,7 @@
 </h2>
 <p>欧盟领导人希望英国退欧的过程尽可能顺利而迅速，同时要让英国承担痛苦，以免其他国家效仿。德国总理默克尔公开警告英国，退出后不可能继续享有成员国特权。                Andrew Testa for The New York Times                周二，支持欧盟的示威者聚集在伦敦特拉法加广场。                布鲁塞尔——欧盟领导人对英国退欧公投的结果感到震惊，本周二他们在布鲁塞尔召开会议，向英国和其他试图步其后尘的国家传递出了直白的讯息：离开将要承担沉重的代价。欧盟目前仍有28个成员，这些国家的领导人一致同意欧盟需要进行重大变革。周二开始的峰会为...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/cultural-revolution-mao-china-chenjieren2/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（下）</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160628/himalayan-viagra-climate-change/" target="nyt-mirror">“喜马拉雅伟哥”日渐稀缺，气候变化惹的祸？</a>
 </h2>
