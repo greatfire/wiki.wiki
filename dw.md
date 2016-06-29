@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFSE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦成千上万金融业饭碗堪虞</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）不论在伦敦的国际大银行是否已经为把就业机会转移至大陆采取了措施，或者，暂时还是采取观望态度，随着"英国退盟"，伦敦金融城和新兴金融区"Canary Wharf（金丝雀码头）"惯于成功和分享高额红利的银行家们，将面对越来越凛冽的逆风。中期而言，英国金融业有可能失去多达10万个就业机会。</p>
+<p>
+<b>失去一大优惠资源</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19363978/15944825" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15944825_404,00.jpg" alt="USA Wirtschaft Fehlspekulation verursacht Milliardenverlust bei JP Morgan Logo" title="随着英国退盟，伦敦之于国际金融界的优越地位将受严重打击"></a>
+<p>随着英国退盟，伦敦之于国际金融界的优越地位将受严重打击</p>
+</div>
+<p>迄今，伦敦之所以吸引金融企业，最大原因享有"Passporting（资格通行）"。该通行证是英国人经艰韧谈判从欧盟那里得到的一项优惠条件。这一"欧盟金融市场护照"为英国独占，尤其施惠于瑞士和美国银行，使它们能够以伦敦为跳板，向全欧盟销售其金融产品。有了这一通行证后，本不属于欧盟或欧元区的这些国家的银行只须依循相对宽松的英国金融市场规定，而无须遵守欧洲大陆上常常更严的法律。尤其是从美国人的角度看，"资格通行证"的另一个好处是，高盛或摩根斯坦利等投资银行可以将伦敦当作"欧盟桥头堡"，绕开德国或法国严格得多的雇员保护规定。</p>
+<p>
+当然，谁都不会相信，很快就会有成千上万就业机会从伦敦流向法兰克福、巴黎或都柏林。但是，在完全退盟后，对美国金融业或瑞士大银行来说，伦敦作为欧盟桥头堡的意义将减小。此外，随着英国退出，欧盟财政政策总体上会更集中于欧元。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19363978/19356701" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19356701_404,00.jpg" alt="EU Finanzkommissar Jonathan Hill" title="已辞职的英籍欧盟金融委员希尔"></a>
+<p>已辞职的英籍欧盟金融委员希尔</p>
+</div> <p>
+新近辞职的英籍欧盟金融委员希尔（Jonathan Hill）在接受《金融时报》采访时便指出，法德两国关于管理金融市场的更为严格的设想未来会占居上风。他相信，在失去了英国的抵抗后，伦敦金融业的日子将不会太舒服，计划中的欧洲共同金融市场现在起也将更偏重欧元区的利益。</p>
+<p>
+<b>法兰克福获益？</b></p>
+<p>
+欧洲央行多年来已试图将全球利率期货交易置于监控之下。国际清算银行（BIZ）估测，总额383万亿欧元的相关交易的一半经由伦敦交易所的一家子公司进行。</p>
+<p>
+即使只考虑到德国交易所和伦敦交易所的合并计划，德国金融中心-美因河畔法兰克福也有可能因这一交易基地转移而获益。美因河畔法兰克福利益联合会首席执行官费特（Hubertus Väth）相信，数千就业机会将移向法兰克福。他透露，数月来，已接到众多国际企业的相关"具体询问"。费特指出，仅作保守估计，未来5年内，伦敦金融业1.5-2％的就业机会将转至法兰克福，这意味着至少是1万人。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19363978/19363117" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19363117_404,00.jpg" alt="Großbritanien Brexit-Gegner demonstrieren gegen EU-Austritt des Landes" title="许多英国年轻人忧虑职业前景"></a>
+<p>许多英国年轻人忧虑职业前景</p>
+</div> <p>
+德意志银行行长克赖恩（John Cryan）指出，若德意志银行考虑部分转移其目前在伦敦的约8000个就业岗位，法兰克福将是首选地。</p>
+<p>
+当然，不太可能所有银行都会作同样打算。爱尔兰首都都柏林数月来就已在美国金融康采恩那里大力宣传，突出自己作为使用英语的重要金融基地的优势。瑞士信贷半年前将对冲基金部门转移至了都柏林，并为压缩成本，将数千岗位移向了波兰的弗罗茨瓦夫（Breslau）。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFRd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">社会进步指数:东欧亮点 中国尚可</a>
 </h2>
 <p>
@@ -83,7 +136,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍兵役制？</a>
 </h2>
@@ -869,23 +922,6 @@ rechts
 <p>
 <b><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JEsW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧 默克尔呼吁向前看</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)德国总理默克尔说："现在大家应当向前看，得出正确的结论，然后再作出一切必要的决定。"默克尔还指出，任何能够将27个成员国的欧盟带离危机的建议都是受欢迎的，"而可能加强离心力的建议，则会为我们大家都带来难以预料的后果，这会进一步分裂欧洲。"德国总理表示，她将努力避免欧洲分裂，"我相信我们能成功。"</p>
-<p>
-同时，默克尔也强调了欧盟对英的谈判立场，称英国在退欧谈判中将不会得到特殊待遇。她说，德国将确保谈判不会按照"随心挑选"的方式进行；想要退出欧盟的人，就不能指望免除所有义务的同时还保留特权。默克尔说，想要获得欧盟共同市场的准入权，就必须接受民众自由迁徙的基本权利。</p>
-<p>
-默克尔还强调，即便在退出欧盟后，英国依然是北约内的重要伙伴，二战后德国与英国的良好关系依然将延续。"但是，这与德国以及欧盟在谈判中代表自身利益并不矛盾。"她还再次重申了在英国正式提交退出申请前，不会举行任何事先的谈判。</p>
-<p>
-<i>用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>

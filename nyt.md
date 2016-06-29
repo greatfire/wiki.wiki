@@ -140,7 +140,7 @@
 </h2>
 <p>在呼吁移民法改革的集会中，美国亚裔是少数群体之中的少数。文化和语言障碍让他们自扫门前雪，不愿多出头。亚裔团体尝试改变现状，大胆发出自己的声音。                Sam Hodgson for The New York Times                周五，抗议者聚集在富利广场外，就最高法院就奥巴马总统的移民政策做出的裁决表达他们的失望。                                    Sam Hodgson for The New York Times                    26岁的罗尚民（中）在皇后区的法拉盛长大。他是周五在曼哈顿...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富���占有欲</a>
 </h2>
