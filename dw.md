@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFuk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企收购购法兰克福哈恩机场交易或生变</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社周三报道，莱茵兰-普法尔茨（Rheinland-Pfalz）州政府目前在审核，是否应中止将哈恩机场出售给一家名不见经传的中国公司的计划。</p>
+<p>
+交易圈内人士对德新社证实了此前莱法州首府美因茨出版的《汇报》（Allgemeinen Zeitung）的报道。报道称，州政府推迟了于今年7月做出出售哈恩机场决定的计划，同时计划与另外两家有意收购该机场的投资方进行谈判。</p>
+<p>
+将债务累累的哈恩机场出售给上海益谦贸易公司（SYT）的收购合同已于今年6月签字，交易金额约为1000万欧元。但这一交易还必须得到莱法州议会的批准。在合同签约的消息公布后，一些媒体披露收购方益谦公司在中国完全无人知晓，其所有人的信息也无法获知。德广联记者曾试图在上海寻找该公司的业务轨迹及其负责人，却一无所获。</p>
+<p>
+莱法州州长德莱尔（Malu Dreyer）在合约签字后数天曾表示："据我了解，代表我们进行谈判的方面已经获取了所有可能获取的信用安全方面的信息。"国际会计师事务所毕马威（KPMG）的上海办公室受莱茵兰-普法尔茨州政府的委托，负责调查上述两家上海公司。评估结果认为这两家公司皆具可信度。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19365746/19347600" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347600_401,00.jpg" alt="Frankfurt Hahn Flughafen Roger Lewentz und Yu Tao Chou" title="莱法州内政部长Roger Lewentz和上海益谦贸易公司首席代表Yu Tao Chou（左）6月6日在新闻发布会上"></a>
+<p>莱法州内政部长Roger Lewentz和上海益谦贸易公司首席代表Yu Tao Chou（左）6月6日在新闻发布会上</p>
+</div> 
+<p>
+哈恩机场的股份82%属于莱法州，其余18%属于毗邻的黑森州。哈恩机场位于德国西南部，远离大城市，原是一座军用机场，在冷战结束后一直没有找到可行的运营模式。上个世纪末，莱法州政府接管了机场的经营权。作为其最大股权持有者，莱法州政府不得不一再为之投入资金，弥补亏损。</p>
+<p>
+该机场目前的主要使用方是爱尔兰廉价航空公司瑞安航空（Ryanair）。但数年来瑞安航空不断减少在哈恩机场的起降航班，转而飞往法兰克福、科隆等大城市机场。去年哈恩机场的客流量仅为270万人次，而在10年前，客流量还曾达到过近400万。</p>
+<p>
+除益谦贸易公司外，还有两家来自中国的投资方为收购哈恩机场提出了报价。一个是海南航空的母公司--海航集团，为此海航与其他投资方组成了财团。据《法兰克福汇报》报道，海航愿以1欧元的象征性价格收购哈恩机场，但此后将为机场改造基础设施投入5000万欧元。</p>
+<p>
+另一个竞争者是国有的河南民航发展投资有限公司(HNCA)。该公司早在2013年就收购了卢森堡货运航空公司Cargolux，并有意将哈恩机场改建成另一个航空货运中转中心。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFtT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸沟通机制中断 台湾反应不一</a>
 </h2>
 <p>
@@ -660,7 +695,62 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复义务兵役制？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在恐怖袭击以及其他威胁不断增大的背景下，一项民意调查显示，三分之一的德国人认为有必要恢复德国的义务兵役制。德新社委托调查机构YouGov于今年6月24日至27日对2054人进行了问讯调查。受访者中，36%的人表示赞同恢复义务兵役制，49%的人表示反对，15%的人没有表达意见。在德国西部，支持恢复兵役制的比例是37%，高于东部的32%。该调查还显示，受访者年纪越大、受教育程度越低，支持恢复义务兵役制的比例就越高。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%94%B9%E5%96%84%E5%BE%85%E9%81%87-%E5%90%B8%E5%BC%95%E6%96%B0%E5%85%B5/a-18028419" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">改善待遇 吸引新兵</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>取消兵役制给德国的联邦国防军带来不少麻烦。联邦国防军现在很难征召到高素质的兵源。联邦国防部长冯·德·莱恩提出的改革草案能够解决这一问题呢？ (29.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%9B%E9%98%9F%E5%8A%A8%E6%89%8B%E6%94%B9%E9%9D%A9-%E4%BC%97%E5%A4%9A%E5%85%B5%E8%90%A5%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-15486027" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国军队动手改革 众多兵营前途未卜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦国防军的改革内容包括减少军人数量，这也将直接影响到德国境内400座兵营的前途。特别是在一些小地方设立的兵营恐怕难逃被关的命运。 (25.10.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B9%89%E5%8A%A1%E5%85%B5%E5%BD%B9%E5%88%B6-%E5%BF%97%E6%84%BF%E5%85%B5%E8%BF%9B%E5%85%A5%E5%85%B5%E8%90%A5/a-15210272" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国取消义务兵役制 志愿兵进入兵营</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (04.07.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+德国国防部长冯德莱恩对德新社表示，目前还没有看到重新恢复兵役制的理由。她认为，5年前取消了兵役制是一项很好、而且很重要的决定。她说，每年大批年轻男子来到军队受训，只是因为他们非这样做不可， 这一做法早已不适应联邦国防军的要求。</p>
+<p>
+2011年7月1日，德国义务兵役制在实施55年之后被取消。当时德国联邦政府称，因为国际局势发生了根本的变化，德国在安全与军事政策上不再需要义务兵役制。不过，在德国的宪法《基本法》里，服兵役的义务仍保留了其原有的地位，也就是说，如果需要，德国联邦议院可以通过修改法律的形式重新引入兵役制，程序相对简单。</p>
+<p>
+是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
+
+<p>
+<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+<p>
+<b><i>阅读每日时事通讯，天下大事一览无余！给</i></b><b><i>xinwen@dingyue.info</i></b><b><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
+
+</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍义务兵役制？</a>
 </h2>
@@ -713,7 +803,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFQq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投后仇外事件激增</a>
 </h2>
@@ -958,86 +1048,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">实名注册：网信办出招管控App</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）继上周末出台加强对网络搜索引擎付费内容管理之后，中国国家互联网信息办公室周二又发布了《移动互联网应用程序信息服务管理规定》。据新浪网报道，该规定旨在加强对移动互联网应用程序信息服务的规范管理，促进行业健康有序发展，保护公民、法人和其他组织的合法权益。</p>
-<p>
-该规定涉及的主要是智能手机App应用程序提供者，必须依法履行"六项义务"，其中包括按照"后台实名、前台自愿"的原则，对注册用户进行真实身份信息认证；对发布违法违规信息内容的用户，会视情况采取从警告到关闭账号不同级别的处置措施；此外应用程序提供者要记录用户日志信息，并保存60天。</p>
-<p>
-网信办负责人在接受媒体采访时指出，推出这一规定的背景包括目前少数App被不法分子利用，"传播暴力恐怖、淫秽色情及谣言等违法违规信息"，有的还存在"窃取隐私、恶意扣费、诱骗欺诈等损害用户合法权益的行为"。</p>
-<p>
-除了对应用程序的注册用户信息加强管理之外，该文件也要求对应用程序提供者加强监管。包括依法保障用户在安装或使用过程中的知情权和选择权，未向用户明示并经用户同意，不得开启收集地理位置、读取通讯录、使用摄像头、启用录音等功能，不得开启与服务无关的功能，不得捆绑安装无关应用程序。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363158/18074762" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18074762_404,00.jpg" alt="China Zensur Messenger App" title="除了微信之外，中国智能手机用户使用的各种应用程序越来越多"></a>
-<p>除了微信之外，中国智能手机用户使用的各种应用程序越来越多</p>
-</div> <p>
-"搜狐科技"网页上的一篇报道指出，相关规定文件并未对于违规处罚措施进行明确表述，但是"视情采取警示、暂停发布、下架应用程序等措施"的处理办法就"足以让众多应用提供者惧怕"。作者还认为，规范的出台不仅不会影响应用程序提供者的正常运营，反而可以帮助他们抵御来自"低劣同款"的不正当竞争。</p>
-<p>
-网友对于这一规定的看法不一，有人质疑实名注册App的要求能否保护用户的个人信息安全，觉得把自己的信息交给App提供者并不放心。在新浪微博"头条新闻"发布的相关微博下，网友"斯皮尔博哥1988"评论道："合法的收集用户信息，以达到非法的目的，以后我安装个菜谱也会堂而皇之的获取我的手机号用户名，位置信息，电话簿，app开发者就可以时时知道我在哪，做了什么，我给谁打了电话。" "独墅湖小水怪"也认为，在信息泄露遍地泛滥的情况下，"收集越多的个人信息越是恐怖"。</p>
-<p>
-不过也有网友对于网信办的规定表示支持。"棵棵树树小姐"评论写道："个人看法不一吧，国家制定这项规定是为了防止少数APP从事色情暴力诈骗活动而实行实名制，而且提供了受骗投诉渠道。你正常活动就算实名认证也不用担心啊。事实上每年有很多人因为APP诈骗损失大量钱财，而且投诉无门，现在至少有了一个保障。"</p>
-<p>
-据新浪网报道，不完全统计数据显示，在中国国内应用商店上架的App超过400万款，且数量还在高速增长。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFF1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦的最后一次峰会</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）卡梅伦周二（6月28日）下午到达布鲁塞尔后，神情严肃地面对媒体镜头。他表示，希望在退出欧盟之后，英国能继续保持与欧盟的紧密关系。"我希望这一进程能尽可能地具有建设性。"卡梅伦说，"英国不会背弃欧洲。"但这已不是他能左右的了，卡梅伦已宣布将于今年10月辞去首相一职。 </p>
-<p>
-在周二欧盟领导人聚集布鲁塞尔之前，多个欧盟国家领导人已对英国表明了不妥协的态度。包括德国总理默克尔在内的多国领导人均警告称，英国不会享受到特殊待遇，并呼吁伦敦尽快开启退盟谈判程序。</p>
-
-<p>
-德国总理默克尔在德国联邦议院的一次特别会议上强调了欧盟对英的谈判立场，称在退欧谈判中将不会给英国"搞特殊"。她说，德国将确保谈判中不会让英国"尽占好处"；想要退出欧盟的人，就不能指望免除所有义务的同时还保留特权。</p>
-<p>
-默克尔说，想要获得欧盟共同市场的准入权，就必须接受民众自由迁徙的基本权利；一个国家是否属于欧盟大家庭，必须要体现出明显的区别。此外只有在英国正式提出退盟意向之后，"离异分割的谈判"才会开始，而不是像伦敦某些政治家设想的那样在提出之前就能开始。</p>
-<p>
-<b>英国已经出局</b></p>
-<p>
-欧盟理事会主席图斯克已经宣布，计划于今年9月举行的下一次欧盟非正式峰会也将没有英国参加。而本周三在布鲁塞尔举行的欧盟国家领导人峰会就已经把英国排除在外，只有27个国家领导人参与。</p>
-<p>
-卡梅伦在布鲁塞尔面对的是昔日盟友的严厉批评。荷兰首相吕特称，英国已经"陷入崩溃"，其政治、经济、货币和宪法都已难以维系。卢森堡首相贝特尔则批评卡梅伦"出于国内政治的算计"让他的国家陷入目前的窘境。</p>
-<p>
-欧盟委员会主席容克也在一次欧洲议会的特别会议上敦促英国尽快表明态度："我希望英国澄清其立场。我们不能接受一种长期的不确定状态。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363159/19032196" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19032196_404,00.jpg" alt="Jeremy Corbyn" title="工党领袖科尔宾"></a>
-<p>工党领袖科尔宾</p>
-</div> 
-<p>
-<b>工党倒戈 党魁不为之所动</b></p>
-<p>
-退欧公投之后，英国保守党政府似乎已陷入举步维艰的停滞状态。与此同时，反对党工党内部的不满也在发酵。周二，工党领导人科尔宾在一次不信任表决中失利。工党议会党团以172票对40票的压倒性多数对科尔宾投出了不信任票。</p>
-<p>
-党团的这一表决并不具有强制力。而科尔宾本人也随即表示不会辞职:"我是由60%的党员和支持者民主选举产生的，为的是推行新的政策。我不会辞职而背叛他们。"</p>
-<p>
-科尔宾在公投后面对巨大压力。他的批判者认为，科尔宾在公投选战中没有为阻止退欧做出足够的努力。此外他也受到领导不力的批评。公投结果揭晓后，一股辞职浪潮席卷工党高层，迄今已有超过一半的影子内阁成员辞职。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
