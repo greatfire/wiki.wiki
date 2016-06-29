@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160629/t29marieyat/" target="nyt-mirror">重新定义内衣，让女性舒适做自己</a>
+</h2>
+<p>伦敦的女性内衣品牌Marieyat展现了女性内衣的另一种可能性。设计师大胆颠覆传统女性内衣，用极度舒适的面料和不完美的设计风格打造女性的新性感。                Maxime Imbert                                内衣穿坏之后却别具美感，受此启发，毕业于英国中央圣马丁艺术与设计学院的香港设计师Marie Yeung创立了女性内衣品牌Marieyat。她的设计颠覆了以性感为单一标准的传统女性内衣。在Marieyat的产品线中，几乎所有内衣都以柔软的螺纹棉为原料，力求兼顾性感与舒适。Marie的设计中，还注重通过不完美的细节展现残破事物中蕴含的独...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/ikea-recall-tip-over-furniture/" target="nyt-mirror">宜家召回“夺命抽屉柜”，曾致至少6名幼儿死亡</a>
 </h2>
 <p>宜家将在美加召回3000多万件抽屉柜和梳妆台，消费者可获退款或者加固服务。美国消费品安全委员会称，召回的柜子如果没有在墙面上固定，容易倾倒压伤儿童甚至致死。                Carlos Hamann/Agence France-Presse — Getty Images                消费者产品安全委员会官员在新闻发布会上演示了一款斗柜的倾倒隐患，这种宜家生产的斗柜很受欢迎。                根据与联邦监管机构达成的一项协议，宜家(Ikea)于周二宣布将在美国召回2900万件抽屉柜和梳妆台。此前已有至少六名幼儿在家具倾倒事故中被压死。作为世界上最大...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/edward-snowden-criticizes-big-brother-measure-in-russia/" target="nyt-mirror">斯诺登批评俄罗斯“新老大哥法”</a>
 </h2>
 <p>这项新法律规定手机和互联网服务供应商必须储存六个月内的通信数据，并帮助安全机构破译加密讯息；还称不举报恐怖活动、在社交媒体上为恐怖主义辩护都构成犯罪。                The Guardian, via Reuters                前NSA雇员爱德华·J·斯诺登。                莫斯科——在俄罗斯避难的美国人爱德华·J·斯诺登(Edward J. Snowden)曾曝光过美国全球监控行动的大量机密数据。近日他批评俄罗斯草拟的一项法律是对言论自由的攻击，此外，他想到挪威领取一个言论自由奖项的希望也破灭了。在2013年，美国以违反了《反间谍法》(Es...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/boris-johnson-brexit/" target="nyt-mirror">退欧的英国仍想留在欧洲单一市场</a>
-</h2>
-<p>公投结果带来巨大的政治混乱和金融动荡。尽管欧盟领导人施压，英国却不急于启动退出程序；卡梅伦和脱欧领袖约翰逊均表示，希望英国能留在欧洲单一市场。                Odd Andersen/Agence France-Presse — Getty Images                                                    Ben Stansall/Agence France-Presse — Getty Images                    本周一，鲍里斯·约翰逊离开在伦敦的家。                          ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
