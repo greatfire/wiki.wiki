@@ -140,7 +140,7 @@
 </h2>
 <p>民粹主义领袖们利用了反移民、反全球化的思潮，成功发起了一次针对政治中派的反叛，俨然成了普通老百姓的代言人。                Ben Stansall/Agence France-Presse — Getty Images                周五上午，唐宁街10号。                英国选民在周四的公投中做出的退出欧盟的决定，将对英国、对欧洲、对全世界产生巨大的影响。这一天，英国民众成了政府，他们以52%支持、48%反对的结果决定退出欧盟。担任英国首相时，我深信英国的未来在于欧洲。我推动通过立法，赋予苏格兰大量自治权，以便让其留在联合王国内。我促成了《耶稣...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/edward-snowden-criticizes-big-brother-measure-in-russia/" target="nyt-mirror">斯诺登批评俄罗斯“新老大哥法”</a>
 </h2>
