@@ -17,6 +17,117 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍兵役制？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在恐怖袭击以及其他威胁不断增大的背景下，一项民意调查显示，三分之一的德国人认为有必要恢复德国的普遍兵役制。德新社委托调查机构YouGov于今年6月24日至27日对2054人进行了问讯调查。受访者中，36%的人表示赞同恢复兵役制，49%的人表示反对，15%的人没有表达意见。在德国西部，支持恢复兵役制的比例是37%，高于东部的32%。该调查还显示，受访者年纪越大、受教育程度越低，支持恢复义务兵役制的比例就越高。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%94%B9%E5%96%84%E5%BE%85%E9%81%87-%E5%90%B8%E5%BC%95%E6%96%B0%E5%85%B5/a-18028419" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">改善待遇 吸引新兵</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>取消兵役制给德国的联邦国防军带来不少麻烦。联邦国防军现在很难征召到高素质的兵源。联邦国防部长冯·德·莱恩提出的改革草案能够解决这一问题呢？ (29.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%9B%E9%98%9F%E5%8A%A8%E6%89%8B%E6%94%B9%E9%9D%A9-%E4%BC%97%E5%A4%9A%E5%85%B5%E8%90%A5%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-15486027" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国军队动手改革 众多兵营前途未卜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦国防军的改革内容包括减少军人数量，这也将直接影响到德国境内400座兵营的前途。特别是在一些小地方设立的兵营恐怕难逃被关的命运。 (25.10.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B9%89%E5%8A%A1%E5%85%B5%E5%BD%B9%E5%88%B6-%E5%BF%97%E6%84%BF%E5%85%B5%E8%BF%9B%E5%85%A5%E5%85%B5%E8%90%A5/a-15210272" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国取消义务兵役制 志愿兵进入兵营</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (04.07.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+德国国防部长冯德莱恩对德新社表示，目前还没有看到重新恢复兵役制的理由。她认为，5年前取消了兵役制是一项很好、而且很重要的决定。她说，每年大批年轻男子来到军队受训，只是因为他们非这样做不可， 这一做法早已不适应联邦国防军的要求。</p>
+<p>
+2011年7月1日，德国普遍兵役制在实施55年之后被取消。当时德国联邦政府称，因为国际局势发生了根本的变化，德国在安全与军事政策上不再需要普遍兵役制。不过，在德国的宪法《基本法》里，服兵役的义务仍保留了其原有的地位，也就是说，如果需要，德国联邦议院可以通过修改法律的形式重新引入普遍兵役制，程序相对简单。</p>
+<p>
+是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
+<p>
+<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+<p>
+<b><i>阅读每日时事通讯，天下大事一览无余！给</i></b><b><i>xinwen@dingyue.info</i></b><b><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JFQq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投后仇外事件激增</a>
+</h2>
+<p>
+<p>
+（德国中文网）周日早晨，位于伦敦西部哈默示密斯区的波兰社会与文化协会（POSK）的员工经历了一场不愉快的惊喜：该协会的入口被喷上带有种族歧视的字眼。这并不是单一案例。在剑桥郡亨丁顿区的圣彼得学校外，出现了写着"离开欧盟"以及"不要波兰寄生虫"的传单。一名11岁的波兰学生对记者表示，这令他感到"非常沮丧"。类似的传单还被塞进附近居民的门缝里。</p>
+<p>
+在英国南部生活三年的保加利亚人佩特洛夫（Ana Petrov）表示："身为东欧人，我感到担忧。我在这里建立了家园，但如今我担心在公共场合用保加利亚语通电话时，会不会有人对我咆哮要我滚出去？或者遇到更糟的情况？"</p>
+<p>
+根据警方的初步统计，自上周英国脱欧公投以来，仇恨犯罪的比例急速增加。与四周前相比，上周四和周日间的犯罪通报率上升了57%。除了警方接到的报案外，社交媒体上受到言语攻击的案例也激增。</p>
+<p>
+虽然多数的仇恨行为是针对欧盟公民，但英国的非白人公民也受到波及。BBC的巴基斯坦裔记者Sima Kotecha在报道各界对退欧公投的反应时，被人称作"巴基佬"（Paki）。英国第四频道记者Ciaran Jenkins在英国北部报道公投情况时，仅仅在五分钟内就听到有三人高喊"把他们送回去"。</p>
+<p>
+英国智库种族关系研究所的负责人菲科特（Liz Fekete）表示："这些攻击行为多数是针对欧洲移民，但不全然如此。"他指出："我们观察到，穆斯林女性以及许多儿童是被攻击的主要对象。社会及社区的凝聚力受到了严重伤害，必须付出许多努力才能进行修复。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363892/19361615" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19361615_401,00.jpg" alt="Großbritannien fremdenfeindliche Übergriffe nach Brexit - Polnisches Zentrum Hammersmith" title="波兰社会与文化协会遭人喷漆"></a>
+<p>波兰社会与文化协会遭人喷漆</p>
+</div> <p>
+<b>早已存在的分歧</b></p>
+<p>
+不少人认为，这是针对移民的各种负面宣传活动理所当然的结果。过去几周，英国独立党（UKIP）公布了一张印着难民并写上"断裂点"（Breaking Point）的海报。而英国各地的广告牌上还呼吁路过的人们："阻止德国继续推进：选择脱欧。"</p>
+<p>
+这种鼓动分裂的言辞继续在一些地方发酵。本周一，英国小报《太阳报》的头条是"脱欧阵营获胜的原因：街头充斥波兰商家，孩子不说英语……如今英国国旗再次飘扬。"</p>
+<p>
+分析家指出，英国退欧的辩论只是放大了仇外情节，促使反移民气氛上升，但这些问题存在已久。New Humanist杂志编辑特里林（Daniel Trilling）表示："我认为事情很清楚，公投的宣传活动激起种族歧视，不过人们也必须认清，种族歧视早就存在于英国社会。"</p>
+<p>
+"同样的，极右翼组织不断试图而且也会继续腐蚀社会风气。这些人一般并不主导辩论。那些选择留欧的人不能将种族歧视单纯归咎于'敌方阵营'。而脱欧阵营则集中宣传一系列具种族主义的荒诞传言--土耳其申请入盟将带来的影响、大批难民从中东涌入、留欧派也反移民。正是卡梅伦政府通过了如今的移民议案，卡梅伦本人在访问法国加来时形容移民们'蜂拥而入'。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363892/19341258" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19341258_401,00.jpg" alt="England London Brexit Frau mit Union Jack - Vote Leave" title="英国上周四公投决定脱欧"></a>
+<p>英国上周四公投决定脱欧</p>
+</div> <p>
+<b>团结的英国？</b></p>
+<p>
+本周一，英国首相卡梅伦及工党党魁科尔宾（Jeremy Corbyn）皆在议会中谴责仇外事件。伦敦市长萨迪克·汗（Sadiq Khan）誓言对仇外行为采取"零容忍"的态度。但很显然的，人们必须付出极大的努力，方能在造成英国社会分裂的鸿沟上搭建起桥梁。</p>
+<p>
+反种族主义组织"希望而非仇恨"（Hope Not Hate）负责人洛勒斯（Nick Lowles）表示："现在是时候让所有人加倍努力促进团结而非分裂，仔细思考我们想要塑造怎样的社会，并且理解，无论上周四出现什么结果，我们都必须生活在一起。"</p>
+<p>
+呼吁留欧的英国女议员考克斯（Jo Cox）在公投前夕遭到极右翼分子刺杀。这名嫌犯在法庭上被问及姓名时，重复回答"叛国者必死，让英国自由"（Death to traitors, freedom for Britain）。如今的疑问是，如此深的伤口该如何被抚平。</p>
+<p>
+种族关系研究所的菲科特指出，这些宣传活动将种族主义塑造为可敬的想法。"我们需要警方采取有效措施。负责处理仇恨犯罪的警察系统已经到位，必须尽可能善用此系统。与此同时，政治家们也必须反对种族主义。他们缺乏尊重的言辞将创造出种族主义的温床。退欧阵营的政治家显然肩负着更多的责任，应该清楚表明立场，谴责仇外思想。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFJE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国投资萎缩 蒙古国经济何日重振？</a>
 </h2>
 <p>
@@ -779,139 +890,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JEgS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国与欧盟分手，中国或成赢家？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）如果英国需要和欧盟重新构建贸易协议，并且在退出欧盟后寻找投资者，那么中国则将会成为潜在的赢家。</p>
-<p>
-在英国退欧的公投之后，北京面临欧洲市场的出口疲软，同时又承受着在目前动荡的汇率市场稳住人民币币值的压力。但是经济学家和政治分析人士认为，如果英国和欧盟真的"分家"，双方都需要寻找资金实力雄厚、正在寻求海外扩张的中国企业进行合作，同时有可能也会加强与北京之间的政治合作关系。</p>
-<p>
-"中国从英国退欧中可以获得的一个好处就是与英国的经济合作会变得更加强大和紧密，甚至与欧盟也会如此"，清华大学中欧关系研究中心主任张利华分析道，"不管是英国还是欧盟，在目前这种情况下都需要加强与中国的合作。"</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19361016/19119356" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19119356_404,00.jpg" alt="China Regierungs-PK Li Keqiang" title="李克强：希望看到团结的欧盟和稳定的英国"></a>
-<p>李克强：希望看到团结的欧盟和稳定的英国</p>
-</div>
-<p>中国领导人还是呼吁英国留在欧盟，并未提到如果英欧分离，中国可能面临哪些益处。周一，中国总理李克强表示，北京希望看到一个"团结、稳定的欧盟"和一个"稳定、繁荣"的英国，暗指英国公投之后，可能会激起其它一些欧盟成员国退出的想法，以及英国部分地区的独立运动。 </p>
-<p>
-在天津召开的世界经济论坛（WEF）会议上，李克强指出，全球经济的不确定性增加，各国必须携手应对挑战，增强信心，创造一个稳定的国际经济环境。</p>
-<p>
-欧盟是中国最大的贸易伙伴，而中国投资者也认为自己在欧洲比在美国更受欢迎，因为涉及安全方面的顾虑，美国否决了不少中国企业的收购案。</p>
-<p>
-<b>离开欧盟的英国与中国合作起来更方便？</b></p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%B4%A2%E6%94%BF%E5%A4%A7%E8%87%A3%E5%91%BC%E5%90%81%E5%B8%82%E5%9C%BA%E5%86%B7%E9%9D%99%E8%8E%AB%E6%85%8C/a-19359431" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国财政大臣呼吁市场冷静莫慌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国的退欧公投造成英镑大跌、金融市场受挫。英国财政大臣奥斯本周一强调，虽然未来不会一帆风顺，但英国做好应对准备。 (27.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%BD%95%E8%A7%81%E8%AF%84%E8%AE%BA%E8%8B%B1%E8%84%B1%E6%AC%A7%E5%A2%9E%E5%8A%A0%E4%B8%96%E7%95%8C%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7/a-19358807" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强罕见评论：英脱欧增加世界不确定性</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国公投脱欧后，中国领导人就此发表公开评论，这一反常的举动反应出欧盟经济动荡的巨大影响。人民币继续面临贬值压力，中国总理强调，人民币不存在长期贬值的基础。 (27.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E7%9C%8B%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E4%B8%8E%E9%80%80%E6%AC%A7/a-19352125" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国媒体看英国公投与退欧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国退欧公投结果揭晓后，中国主要官媒并没有将其作为重大新闻，而多从财经市场角度予以报道。但也有专家和评论员从退欧想到了改革、民主与全球化。 (24.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E7%A7%B0%E8%A5%BF%E6%96%B9%E5%BA%94%E4%BB%A5%E8%8B%B1%E4%B8%AD%E5%85%B3%E7%B3%BB%E4%B8%BA%E6%A6%9C%E6%A0%B7/a-18933598" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京称西方应以英中关系为榜样</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国外长王毅表示，北京乐见更多西方国家以中英关系为榜样，密切与中国的关系。
-(22.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>兴业银行（Industrial Bank）首席经济学家鲁政委表示，英国有中国在经济转型过程中所需要的技术，中国也能从英国的工业发展经验中取经。他建议北京"抓住机遇，推进中英自由贸易协定，加强双边合作"。</p>
-<p>
-中国人民大学国家发展与战略研究院执行院长刘元春认为，如果分别与英国和欧盟两边打交道的话，可能会有利于北京达成一些过去因为必须同时得到英国和欧盟批准而遭遇障碍的协议。他预计，对于中国来说，政治上的裨益要大于经济上的获利。</p>
-<p>
-尽管如此，如果英国真正离开欧盟，中国也面临着风险，因为在摆脱了英国之后，其它的欧盟成员国可能会在贸易争端中采取更为强硬的行动，比如在钢产品领域。</p>
-<p>
-欧盟和美国指责中国以不当的低价出口钢材，损伤了其它国家的竞争对手，威胁到成千上万的工作岗位。华盛顿对中国钢产品实施了最高达522%的反倾销关税，而欧盟则是在英国的坚持下才没有实施更高的惩罚性关税。</p>
-<p>
-从短期来看，欧盟经济的不确定性可能会抑制对中国产品的需求，但是贸易问题已经不再像十年前那样困扰中国。虽然是世界出口冠军，但是出口在经济总量中所占的比例已经从2007年的33%下降到22%。</p>
-<p>
-对于中国来说，人民币汇率所承受的压力反而是更为严肃的问题。经济学者分析认为，目前英镑以及欧元兑换美元的汇率都应声下跌，由于一些其它发展中国家的货币也都发生了贬值，所以中国人民银行将不得不做出决定，是让人民币币值跟着一起下跌，还是紧紧与美元挂钩。</p>
-<p>
-市场研究机构凯投宏观（Capital Economics）的一份报告指出，如果美元对人民币升值，可能会引发有关人民币贬值的恐慌气氛，加剧资本外流风险。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JEPX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"英国退盟"亦会伤及德国就业市场</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国各大银行经济学家们相信，一旦英国退出欧盟，德国就业市场不会不受影响。在德新社的一项问卷调查中，经济学家们指出，恰恰是仰赖英国的德国出口制造业原计划的新增就业岗位未来有可能取消，从而使持续多年的就业增势戛然而止。专家们警告说，最糟情况下，德国国内失业率有可能升高。</p>
-<p>
-德国中央合作银行（DZ-Bank）首席经济学家霍尔施泰因（Michael Holstein）指出，对于德国经济景气，英国脱盟是"一个明显的消极信号"。他分析说，英国退盟对德国劳动市场的影响到底会有多大，取决于两点，一是，它是否会导致英国出现经济危机；二是，德国经济因此受拖累的程度会有多大。他指出，德国中央合作银行迄今设想的"温和退盟情景"以德国经济增长轻微受损为前提，不至于对德国就业市场产生严重影响。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19359967/19358826" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19358826_404,00.jpg" alt="Symbolbild zur Nachricht Brexit trifft auch deutschen Arbeitsmarkt" title="德国人担心，英国退盟也会导致德国就业率下降"></a>
-<p>德国人担心，英国退盟也会导致德国就业率下降</p>
-</div> <p>
-全球最大金融服务企业之一的德国保险业巨头安联（Allianz）首席经济学家施奈德（Rolf Schneider）也认为，"英国退盟"将产生"抑制景气作用"，而德国经济受影响的程度会有多大，取决于"金融市场的动荡程度"。他预测，未来两年，英国退盟将使德国经济增长共减少一个百分点，而这也将反映在德国就业市场上，并导致失业率上升。</p>
-<p>
-<b>"不作过度解读"</b></p>
-<p>
-商业银行首席经济学家图赫特费尔德（Eckart Tuchtfeld）的预测则要乐观些。他确信，从原则上看，德国经济有能力消解英国退盟的负面影响。他对德新社表示，自然，由于两国经济密切交织，英国退盟不会不给德国经济造成后果，但他建议，不要太把英国退盟当回事，也无需过度担心给就业市场带来影响。他预期，英国退盟充其量只会导致失去少量就业位子，首当其冲的是以出口为导向的企业。他指出，随着退盟，英国未来当然会减少从德国的进口。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19359967/19358042" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19358042_404,00.jpg" alt="Deutschland Brexit-Impressionen aus Berlin" title="英国退盟造成的经济影响难以估计"></a>
-<p>英国退盟造成的经济影响难以估计</p>
-</div>
-<p>巴伐利亚州银行主管德国事务的经济学家基帕尔（Stefan Kipar）认为，经济和就业市场中期上才会受到影响。他指出，德国经济主要受国内市场推动，因此，英国退盟不会现在就发生影响。不过，他提醒说，无论如何都得想到，未来，许多德国企业会取消原计划的新增就业岗位。但总体上，他认为，德国就业市场受到的影响将是有限的。</p>
-<p>
-<b>就业市场目前仍稳定</b></p>
-<p>
-就六月份而言，就业市场专家们依然相信，德国就业市场将保持稳定。他们预期，6月份的失业人口会是261万，比上月减少5．5万，比去年同期减少约10万。巴伐利亚州银行经济学家基帕尔确信，基本面无大变化，就业扩大趋势暂时还将继续，而季节变化为其主因。六月得益于年度春季景气上升态势的后续效应。</p>
-<p>
-本周四（6月30日），德国联邦劳动总局将公布最新失业数字。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
