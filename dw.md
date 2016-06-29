@@ -172,7 +172,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFFe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔机场发生爆炸</a>
 </h2>
@@ -204,7 +204,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFF0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">实名注册：网信办出招管控App</a>
 </h2>
@@ -781,7 +781,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEgS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国与欧盟分手，中国或成赢家？</a>
 </h2>
