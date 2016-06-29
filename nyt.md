@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-internet-lu-wei/" target="nyt-mirror">互联网掌门人鲁炜去职</a>
+</h2>
+<p>中央网信办主任将由“政治明星”徐麟接任。鲁炜继续留任中宣部副部长。官方报道未提及未来任何新的任命，鲁炜将获升迁还是失势，一时只能猜测。                Pool photo by Ted S. Warren                左起：中国互联网的看门人鲁炜，中国国家主席习近平，Facebook首席执行官马克·扎克伯格。三人去年在微软位于华盛顿雷德蒙德的总部中会面。                北京——官方媒体周三报道说，中国互联网的直言不讳的掌门人将离任，他领导了中国政府日益强化网络监视和审查的全球努力。鲁炜最有名的一顶帽子是中国互联网沙皇，他的离任出乎分析人士的意料...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/brexit/" target="nyt-mirror">欧盟强硬表态：退出了就别想占便宜</a>
 </h2>
 <p>欧盟领导人希望英国退欧的过程尽可能顺利而迅速，同时要让英国承担痛苦，以免其他国家效仿。德国总理默克尔公开警告英国，退出后不可能继续享有成员国特权。                Andrew Testa for The New York Times                周二，支持欧盟的示威者聚集在伦敦特拉法加广场。                布鲁塞尔——欧盟领导人对英国退欧公投的结果感到震惊，本周二他们在布鲁塞尔召开会议，向英国和其他试图步其后尘的国家传递出了直白的讯息：离开将要承担沉重的代价。欧盟目前仍有28个成员，这些国家的领导人一致同意欧盟需要进行重大变革。周二开始的峰会为...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧将如何拖累全球经济</a>
-</h2>
-<p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/brexit-is-strengthening-the-forces-that-already-haunt-the-global-economy/" target="nyt-mirror">英国退欧���如何拖累全球经济</a>
 </h2>
 <p>低通胀、增长乏力、美元升值等破坏性力量很可能因英国作出退欧决定而被强化，形成自我增强、恶性循环的态势，给全球经济蒙上了更深的阴影。                Joshua Bright for The New York Times                许多地方受到了英国脱欧的影响，纽约证交所只是其一。                                    Source: Bloomberg                                        有时候会有糟糕的事情发生，引发巨大的金融市场震荡和持久的经济波动。“9·11”恐怖袭击是一例，20...</p>
 <p>
