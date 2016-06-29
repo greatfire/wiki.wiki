@@ -32,7 +32,7 @@
 </h2>
 <p>欧盟领导人希望英国退欧的过程尽可能顺利而迅速，同时要让英国承担痛苦，以免其他国家效仿。德国总理默克尔公开警告英国，退出后不可能继续享有成员国特权。                Andrew Testa for The New York Times                周二，支持欧盟的示威者聚集在伦敦特拉法加广场。                布鲁塞尔——欧盟领导人对英国退欧公投的结果感到震惊，本周二他们在布鲁塞尔召开会议，向英国和其他试图步其后尘的国家传递出了直白的讯息：离开将要承担沉重的代价。欧盟目前仍有28个成员，这些国家的领导人一致同意欧盟需要进行重大变革。周二开始的峰会为...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/cultural-revolution-mao-china-chenjieren2/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（下）</a>
 </h2>
@@ -45,6 +45,12 @@
 <p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160629/germs-in-the-subway-are-harmless/" target="nyt-mirror">放心，地铁扶手没有那么脏</a>
+</h2>
+<p>哈佛学者的抽样检测发现，地铁扶手表面存在的微生物通常只是无害的人体皮肤细菌和口腔细菌，一般不会致病，与握手时接触到的细菌没什么两样。                Robert Stolarik for The New York Times                                你或许认为地铁车厢的扶杆上沾满了细菌，因此碰都不碰一下，但事实上它们并没有危险到那个地步。在马萨诸塞湾交通局(Massachusetts Bay Transportation Authority)的配合下，哈佛大学的研究人员提取了波士顿地铁座椅、墙壁、扶杆、拉环和售票机的拭子标本，而后进行DNA...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hillary-clinton-benghazi/" target="nyt-mirror">班加西事件国会调查：希拉里无过错</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160627/tony-blair-brexits-stunning-coup/" target="nyt-mirror">布莱尔：英国退欧的政治悲剧</a>
-</h2>
-<p>民粹主义领袖们利用了反移民、反全球化的思潮，成功发起了一次针对政治中派的反叛，俨然成了普通老百姓的代言人。                Ben Stansall/Agence France-Presse — Getty Images                周五上午，唐宁街10号。                英国选民在周四的公投中做出的退出欧盟的决定，将对英国、对欧洲、对全世界产生巨大的影响。这一天，英国民众成了政府，他们以52%支持、48%反对的结果决定退出欧盟。担任英国首相时，我深信英国的未来在于欧洲。我推动通过立法，赋予苏格兰大量自治权，以便让其留在联合王国内。我促成了《耶稣...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
