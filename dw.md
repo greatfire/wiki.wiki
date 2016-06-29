@@ -17,7 +17,128 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFRd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">社会进步指数:东欧亮点 中国尚可</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 这一指数每年由非政府组织"社会进步促进会"(Social Progress Imperative)发布。该组织负责人格林(Michael Green)对路透社表示，鉴于东欧国家社会进步取得的长足进展，从长期来看，该地区出国求职、谋求更好生活的移民数量有可能会大幅减少。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E5%90%8E%E4%BB%87%E5%A4%96%E4%BA%8B%E4%BB%B6%E6%BF%80%E5%A2%9E/a-19363892" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国公投后仇外事件激增</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国脱欧公投结束后，英国境内针对欧洲公民的仇恨犯罪率骤然提升。专家警告，公投结果可能引发深层分裂。 (29.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B0%98%E5%9F%83%E8%90%BD%E5%9C%B0%E9%9C%80%E6%97%B6%E6%97%A5-%E6%AC%A7%E7%9B%9F%E8%BF%8E%E6%8E%A5%E6%96%B0%E7%BA%AA%E5%85%83/a-19363473" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尘埃落地需时日 欧盟迎接“新纪元”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>卡梅伦应该对欧盟峰会感到满意了，虽然他只能参加周二的晚宴，而无法参加本周三的会谈。欧盟将给英国一定的时间，也就是到9月才正式宣布退盟。而这正是卡梅伦的愿望。德国总理默克尔表示，对她来说，英国退欧已经不可逆转。 (29.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%A6%81%E9%80%80%E6%AC%A7-%E7%A9%B6%E7%AB%9F%E6%98%AF%E4%B8%BA%E5%95%A5/a-19347984" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国要退欧 究竟是为啥？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>支持退出欧盟的英国人，到底是怎么想的呢？ (22.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+格林也注意到眼下围绕英国退欧而展开的纷争。他说："有观点认为，来自东欧地区的移民潮会继续维持在现有水平，甚至还会进一步加剧；但是，随着生活水平的上升，社会进步程度的提高，当地居民前往其他国家工作所获得的好处会下降。这意味着，长期来看，选择留在国内的民众会增加。"</p>
+<p>
+上周五，英国退欧公投结果揭晓后，岛内出现了不少排外、仇外现象，不少波兰裔、穆斯林团体领袖已经就此表达了忧虑。分析人士认为，英国境内的移民问题也是促成退欧的一大因素。自从2004年欧盟东扩以来，英国境内的欧盟国家移民数量快速上升。目前，英国国内生活着大约300万其他欧盟国家的公民。</p>
+<p>
+格林进一步指出，上世纪60年代，南欧国家也曾经有大量穷困民众移民前往富裕国家；但是随着南欧地区的经济改善，来自南欧的移民数量有所减少。</p>
+<p>
+本年度的社会进步指数排行榜总共列出了全球133个国家，其中，芬兰位列第一，加拿大、丹麦位居第二、第三；排名末尾的则是中非共和国。中国以62.1分排名第84位，大约与印度尼西亚、斯里兰卡、纳米比亚处于同一水平，非常接近全部133个国家的平均分(63分)。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">Check out the new Index <a href="https://t.co/3fYGuv4YdM">https://t.co/3fYGuv4YdM</a> then join the launch online <a href="https://t.co/oKycYY7mMz">https://t.co/oKycYY7mMz</a> <a href="https://t.co/xGzlRFDRBA">pic.twitter.com/xGzlRFDRBA</a></p>— Social Progress (@socprogress) <a href="https://twitter.com/socprogress/status/748031509592956928">2016年6月29日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+本年度社会进步指数中，东欧国家的表现尤为引人注目。斯洛文尼亚(排名第20)、捷克(22)、爱沙尼亚(23)、波兰(30)、斯洛伐克(31)、克罗地亚(33)、立陶宛(34)、匈牙利(35)、拉脱维亚(36)等国与美国(19)、德国(15)、法国(18)、意大利(24)基本属于同一梯队。而东欧国家的经济发展程度则远比传统富裕国家逊色，斯洛文尼亚的人均GDP仅为美国的44%(世界银行2013年数据)。</p>
+<p>
+格林认为，东欧国家之所以在社会进步方面取得显著进展，是因为它们加入了欧盟、接纳了市场经济。</p>
+<p>
+格林还指出，即便在富裕国家，有些全球性的问题也相对难以解决，其中包括个人权利、个人自由、个人选择、社会包容、高等教育权利等方面。格林强调，一个国家的人均GDP高低并不完全决定社会进步程度。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍兵役制？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在恐怖袭击以及其他威胁不断增大的背景下，一项民意调查显示，三分之一的德国人认为有必要恢复德国的普遍兵役制。德新社委托调查机构YouGov于今年6月24日至27日对2054人进行了问讯调查。受访者中，36%的人表示赞同恢复兵役制，49%的人表示反对，15%的人没有表达意见。在德国西部，支持恢复兵役制的比例是37%，高于东部的32%。该调查还显示，受访者年纪越大、受教育程度越低，支持恢复义务兵役制的比例就越高。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%94%B9%E5%96%84%E5%BE%85%E9%81%87-%E5%90%B8%E5%BC%95%E6%96%B0%E5%85%B5/a-18028419" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">改善待遇 吸引新兵</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>取消兵役制给德国的联邦国防军带来不少麻烦。联邦国防军现在很难征召到高素质的兵源。联邦国防部长冯·德·莱恩提出的改革草案能够解决这一问题呢？ (29.10.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%9B%E9%98%9F%E5%8A%A8%E6%89%8B%E6%94%B9%E9%9D%A9-%E4%BC%97%E5%A4%9A%E5%85%B5%E8%90%A5%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-15486027" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国军队动手改革 众多兵营前途未卜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦国防军的改革内容包括减少军人数量，这也将直接影响到德国境内400座兵营的前途。特别是在一些小地方设立的兵营恐怕难逃被关的命运。 (25.10.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B9%89%E5%8A%A1%E5%85%B5%E5%BD%B9%E5%88%B6-%E5%BF%97%E6%84%BF%E5%85%B5%E8%BF%9B%E5%85%A5%E5%85%B5%E8%90%A5/a-15210272" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国取消义务兵役制 志愿兵进入兵营</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p> (04.07.2011)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+德国国防部长冯德莱恩对德新社表示，目前还没有看到重新恢复兵役制的理由。她认为，5年前取消了兵役制是一项很好、而且很重要的决定。她说，每年大批年轻男子来到军队受训，只是因为他们非这样做不可， 这一做法早已不适应联邦国防军的要求。</p>
+<p>
+2011年7月1日，德国普遍兵役制在实施55年之后被取消。当时德国联邦政府称，因为国际局势发生了根本的变化，德国在安全与军事政策上不再需要普遍兵役制。不过，在德国的宪法《基本法》里，服兵役的义务仍保留了其原有的地位，也就是说，如果需要，德国联邦议院可以通过修改法律的形式重新引入普遍兵役制，程序相对简单。</p>
+<p>
+是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
+<p>
+<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
+<p>
+<b><i>阅读每日时事通讯，天下大事一览无余！给</i></b><b><i>xinwen@dingyue.info</i></b><b><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍义务兵役制？</a>
 </h2>
 <p>
 <p>
@@ -209,7 +330,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFJo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土最大机场恐袭事件造成惨重伤亡</a>
 </h2>
@@ -768,131 +889,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JElG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">李克强再谈英国脱欧 强调应防止恐慌</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本周二，天津"夏季达沃斯论坛"继续召开。李克强在会上再次发言，强调应当保持国际资本市场的稳定。他说："的确，世界金融市场因为英国公投脱欧的结果，已经在产生波动，但是我在昨天演讲中说了，我们希望大家还是要携起手来，提振信心，防止恐慌情绪的漫延。"</p>
-<p>
-此前一天，李克强也在该论坛上作出过相似的表态，认为英国公投脱欧对金融市场的影响已经显现，世界不确定性进一步增加，并表示中方"希望看到一个团结稳定的欧盟和一个稳定繁荣的英国"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E4%B8%8E%E6%AC%A7%E7%9B%9F%E5%88%86%E6%89%8B%E4%B8%AD%E5%9B%BD%E6%88%96%E6%88%90%E8%B5%A2%E5%AE%B6/a-19361016" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国与欧盟分手，中国或成赢家？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>虽然英国退欧公投引发了全球金融市场的动荡，中国也未能独善其身，但是不少学者认为，英国离开欧盟也许会给中国带来更多的机遇。 (27.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%B4%A2%E6%94%BF%E5%A4%A7%E8%87%A3%E5%91%BC%E5%90%81%E5%B8%82%E5%9C%BA%E5%86%B7%E9%9D%99%E8%8E%AB%E6%85%8C/a-19359431" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国财政大臣呼吁市场冷静莫慌</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国的退欧公投造成英镑大跌、金融市场受挫。英国财政大臣奥斯本周一强调，虽然未来不会一帆风顺，但英国做好应对准备。 (27.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9D%8E%E5%85%8B%E5%BC%BA%E7%BD%95%E8%A7%81%E8%AF%84%E8%AE%BA%E8%8B%B1%E8%84%B1%E6%AC%A7%E5%A2%9E%E5%8A%A0%E4%B8%96%E7%95%8C%E4%B8%8D%E7%A1%AE%E5%AE%9A%E6%80%A7/a-19358807" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">李克强罕见评论：英脱欧增加世界不确定性</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国公投脱欧后，中国领导人就此发表公开评论，这一反常的举动反应出欧盟经济动荡的巨大影响。人民币继续面临贬值压力，中国总理强调，人民币不存在长期贬值的基础。 (27.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E7%9C%8B%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E4%B8%8E%E9%80%80%E6%AC%A7/a-19352125" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国媒体看英国公投与退欧</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国退欧公投结果揭晓后，中国主要官媒并没有将其作为重大新闻，而多从财经市场角度予以报道。但也有专家和评论员从退欧想到了改革、民主与全球化。 (24.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F-%E7%BB%8F%E6%B5%8E%E7%95%8C%E5%93%80%E9%B8%BF%E4%B8%80%E7%89%87/a-19352298" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国"退盟" 经济界哀鸿一片</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国经济界对“（Brexit）英国退出欧盟”失望之至。数十万德国人在英伦三岛的德国公司就业。德方担心，随着英国退盟，双边经贸将受重创。要求欧盟采取断然措施的呼声高涨。
-(24.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-在周二的讲话中，李克强还指出，中国的资本市场"在某些领域发生短期波动，这是难以避免的，但是我们要防止出现'井喷式'或'断崖式'变化"。李克强是在会晤企业家代表时作出上述表态的。他同时承认，中国的资本市场总体上还不够发达，尚需推动金融改革；并强调"中国会尽自己的努力来维护自身金融和资本市场的稳定"。</p>
-<p>
-中国籍的国际基金组织副总裁朱民也在夏季达沃斯论坛上估计，正常情况下今后三年英国的GDP将累计降低1.4个百分点；如果市场出现紧张的情绪，投资和贸易大幅度下降，"最严重的情况下，脱欧将使英国GDP损失5.6%个百分点。"朱民还指出，英国脱欧会导致全球政治不确定性上升；且由于当前世界经济复苏较慢，未来几年，全球经济增长将产生下行压力。</p>
-<p>
-<b>中国股市继续下滑</b></p>
-<p>
-周二，受英国脱欧事件的影响，中国内地以及香港的股市继续呈现轻微下滑趋势。沪深300指数当天上午小幅下挫0.2%，而上证综指则维持在2894.50点。香港恒生指数下滑0.9%，恒生中国企业指数(HSCEI)则下跌1.3%。</p>
-<p>
-路透社分析指出，相对香港而言，中国内地的股市出现的波动较小，其中部分原因是中国经济主管部门严格的资本管制措施；但是，如果欧洲经济降温，也会波及中国的出口行业。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19361314/19199858" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19199858_401,00.jpg" alt="Chinesiche Stahlfabrik"></a>
-
-</div> <p>
-<b>李克强："稳增长"其实是为了"保就业"</b></p>
-<p>
-除了英国脱欧，周二的夏季达沃斯论坛上还提及了有关中国经济的其他话题。李克强表示，中国当局近年来一直在努力寻找"保持经济稳定增长和调整结构之间的平衡"。他还透露，强调"稳增长"，实际目的是为了"保就业"。他还表示，煤钢等传统重工业需要消除过剩产能，而新经济、新业态支撑就业的能力已经能够使煤钢业的工人"转岗而不下岗"。</p>
-<p>
-而针对外界关注的中国市场准入问题，李克强则说，中国经济转型需要改革创新，需要外国企业的参与。他强调，中国"会为外资的进入进一步地放宽准入条件，来营造公平竞争的环境；中国仍然是世界上潜力最大的投资市场，也应该成为世界上最具吸引力的投资热土。"中国总理还表示，不论外资在中国遇到怎样的困难，"几年下来算总账，我可以确认，绝大多数公司在中国是会得到比较高回报的。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JEgZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德法意：退盟公事公办 没有先期协商</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国总理默克尔、法国总统奥朗德和意大利总理伦齐周一（6月27日）在柏林举行会晤后表示，欧盟应该以此为契机获得新的动力。</p>
-<p>
-默克尔表示，在周二至周三举行的欧盟峰会上，将提出相关的建议。三国领导人敦促英国尽快与欧盟展开退盟谈判，但同时表示，在进入正式程序前不会与伦敦达成任何协议。</p>
-<p>
-默克尔强调，在英国提出退出欧盟的申请之前，布鲁塞尔不会与伦敦进行任何正式或非正式的谈判，"我们当然希望不要有反复和拖延。"奥朗德则希望英国尽快提出相关申请，"在处理英国退盟、让欧洲获得新的动力的问题上，我们没有时间可以浪费"。</p>
-<p>
-意大利总理伦齐也呼吁欧洲国家现实团结："我们不能坐等事情发生"，他说，英国脱离欧盟令人伤心，但这也开启了新的机会。伦齐在前往柏林前即表示，欧盟现在最不需要的是对脱欧的程序先进行一年的讨论。欧盟议会内四个主要大党团也敦促尽快开始谈判。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19361023/19360514" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19360514_404,00.jpg" alt="England Parlamentssitzung Premierminister David Cameron" title="公投后卡梅伦首次在议会讲话"></a>
-<p>公投后卡梅伦首次在议会讲话</p>
-</div> 
-<p>
-此前，英国首相卡梅伦拒绝了立即就退欧展开谈判的要求。卡梅伦周一在议会下院发表公投后的第一次讲话时表示，在开始脱欧谈判之前，英国将首先决定未来同欧盟建立何种关系。欧盟及多个成员国政治家已经要求英国立即行动，不要拖延时间。本周二，欧盟将举行成员国领导人峰会。</p>
-<p>
-卡梅伦则表示，何时开始退欧谈判，只能由英国来决定。在退欧公投结果公布后，卡梅伦就立即宣布将与今年10月辞去首相一职。他表示，将由新任首相及其内阁来决定英国今后与欧盟应建立怎样的关系。一个专家委员会将在此期间负责向政府提供建议。</p>
-<p>
-卡梅伦还驳回了试图推翻公投效力的呼声。"我们必须接受这一选择，并尽最大努力落实这一决定，这一进程现在必须开始。"他说，虽然他本人并不愿看到这样的结果，但这一抉择不能被动摇。</p>
-<p>
-在上周四举行的公投中，52%的英国选民支持退出欧盟。之后许多不满这一结果的英国人呼吁举行第二次公投。从法律程序上看，公投的结果并不具有约束力。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
