@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JFb1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瑞士移民女孩拒上游泳课被拒入籍</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）去年发生在瑞士巴塞尔市的这一事件现在被曝光：两名分别为12岁和14岁的移民姐妹申请加入瑞士国籍，但是当地有关部门拒绝了其入籍申请。原因是来自穆斯林家庭的姐妹俩出于宗教原因拒绝参加学校的游泳课和夏令营活动。</p>
+<p>
+巴塞尔市移民入籍审批委员会主席威勒（Stefan Wehrle）表示：想在巴塞尔加入瑞士国籍的青少年，必须遵守义务教育制。当地主管部门就此事向姐妹俩所在学校进行调查后表示，游泳课和夏令营是<b>学校义务教育制</b>的一部分。威勒强调："违反义务教育制，等于破坏法律秩序，因此不能入籍"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19364523/19086486" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19086486_404,00.jpg" alt="Schweizer Reisepass" title="要获得瑞士护照须满足具体条件"></a>
+<p>要获得瑞士护照须满足具体条件</p>
+</div> 
+<p>
+<b>首个拒批案例</b></p>
+<p>
+巴塞尔入籍审批部门的这一决定开创了一个先例。对于主管入籍事务的当地政府部门来说，就因学生在校拒上游泳课便拒绝批准其入籍申请，这还是第一次。此次拒批也为未来如何处理类似情况做出了示范。在威勒看来，事情很清楚：今后遇到类似情况还将做出相同的决定。</p>
+<p>
+巴塞尔市入籍事务委员会主席威勒坚信，入籍审批机构的决定没有任何法律漏洞。他表示，"对此我们十分有把握。"联邦法院已经裁决，游泳课是义务教育制的一部分。拒上游泳课表明当事者没有很好融入社会。</p>
+<p>
+<b>"罚错了人"</b></p>
+<p>
+移民法专家库尔特（Stefanie Kurt）认为，巴塞尔审批入籍事务机构依据联邦法院2008年做出的一项裁决做出拒批决定是可行的。她表示："依据法院的这一裁决，拒上学校的部分课程完全可以定义为没有融入社会。"</p>
+<p>
+不过这位法学专家还指出，拒批入籍申请罚错了人。她说：应该惩罚的是"对孩子进行宗教教育的父母"。她同时强调，青少年儿童及早入籍对其尽快融入社会有好处。</p>
+<p>
+<b>拒绝与教师握手</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19364523/18321288" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18321288_404,00.jpg" alt="Symbolbild Bildung Migranten Schule Lernen Lesen Schulbuch" title="瑞士主管机构认为学生拒上游泳课等于破坏义务教育制"></a>
+<p>瑞士主管机构认为学生拒上游泳课等于破坏义务教育制</p>
+</div>
+<p>还值得关注的是，该事件的两名涉事女孩在校也拒绝与老师握手。而此前发生在瑞士特维尔镇的两名穆斯林学生出于宗教原因拒绝与教师握手事件，一度成为全世界媒体的头条新闻。</p>
+<p>
+如果两名女学生仅仅拒绝与老师握手，但是参加游泳课和夏令营活动，其入籍申请将不会被拒。因为与教师握手不在义务教育制的范畴之内。威勒说；"如果其他所有前提都无问题，我们就必须仔细斟酌，是否仅凭拒绝握手就可拒批其入籍申请。"</p>
+
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JFZ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：意呆梨？不服来战！</a>
 </h2>
 <p>
@@ -671,7 +723,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFJE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国投资萎缩 蒙古国经济何日重振？</a>
 </h2>
@@ -984,49 +1036,6 @@ Lady Gaga在奥斯卡电影奖演出之前，登上舞台介绍节目的人是�
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JF6e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：亦敌亦友的欧中与“罗曼死”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）随着经济实力对比的变化，中国与欧洲也在重新定位相互之间的关系。《商报》（Handelsblatt）驻京记者Stephan Scheuer观察发现，北京的自信心越来越强，而欧盟也以前所未有的力度要求获得在中国市场获得更多的机会。</p>
-<p>
-标题为《有时是伙伴，有时是对手》（Mal Partner, mal Rivale）的这篇文章发表在该报6月27日经济与政治版面，文章开篇就提到了中国主导成立的亚洲基础设施投资银行（AIIB），并指出这家刚刚运营了6个月、目前仅有大约50名职员在工作的银行，是中国国家主席习近平"在外交领域取得的最大成功之一"。在上周末召开的第一届年会上，亚投行审批通过了第一批四个融资项目，包括在巴基斯坦和印尼的工程。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19362640/19015462" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19015462_404,00.jpg" alt="Äthiopien Joachim von Amsberg in in Addis Ababa" title="亚投行副行长冯·安伯格"></a>
-<p>亚投行副行长冯·安伯格</p>
-</div>
-<p>德国与中国在亚投行成立初期就进行了一番博弈，最终在柏林的坚持下，北京把该行第一副行长的职位留给了德国人冯·安伯格（Joachim von Amsberg）。作者接着分析道："欧洲人与亚投行打交道的方式，折射出与这个世界第二大国民经济体之间的关系之错综复杂。尽管告别了飞速增长期，中国的巨大市场仍然有着强烈的吸引力。欧洲人希望在那里有所作为，但也对北京越来越持怀疑态度。"--其中的主要原因就是，与中国本土企业相比，外国企业有着很大的劣势，甚至在某些行业完全被排除在外。</p>
-<p>
-而欧盟之所以最近面对北京的声调变得更为强硬，主要是为了给欧洲企业在华争取平等待遇。文章写道："既然欧洲已经向中国企业开放，那么中国也必须进一步开放。据从外交人士圈传出的消息，中国企业收购德国机器人制造商库卡的案例使得相关的辩论更为激烈。目前布鲁塞尔正在进行磋商，哪些经济领域应该被列为具有重要战略意义的领域，可以采取紧急措施防止相关行业的公司被外资并购。"</p>
-<p>
-而北京为中国经济未来发展设定的方向也是不容忽视的："毕竟中国中央政府在其战略文件《中国制造2025》中也明确提出，中国制造业不仅要赶超发达国家，而且今后中国市场的需求也应该主要由本国企业提供的产品来予以满足。"告别飞速增长，告别出口导向的增长模式，中国希望转型为主要由内需拉动的经济发展模式，而未来与欧洲企业之间的竞争也是不可避免的。</p>
-<p>
-<b>Lady Gaga</b><b>是谁？</b></p>
-<p>
-"Lady Gaga和达赖喇嘛只是代表流行乐和宗教精神？你想得太简单了。这两位巨星之间的一次聊天却卷起了政治风波。"--德国"明镜在线"（Spiegel.de）周二发表的一篇文章开头这样写道。这个"政治风波"目前成为网络热议的话题，"中国愤怒了，并且据说还把Gaga视为国家公敌"。</p>
-<p>
-30岁的美国流行歌手Lady Gaga日前见到了达赖喇嘛，并且进行了一次似乎并没有什么杀伤力的谈话。"这是一次关于哲学、感性和资本主义社会道德的轻松对话"，"明镜在线"的文章写道。但是这一次会面却引起了中国方面的强烈批评。中国外交部发言人洪磊在谈到此事时，称"达赖喇嘛在国际上搞活动，无非是要宣扬藏独主张，希望国际上的人士，对他的面目和本质有清醒认知"。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Me: will <a href="https://twitter.com/ladygaga">@ladygaga</a> meeting with <a href="https://twitter.com/DalaiLama">@DalaiLama</a> lead to a bad romance with China?<br><br>China Foreign Ministry spokesman: who?</p>— Benjamin Haas 本雅明 (@haasbenjamin) <a href="https://twitter.com/haasbenjamin/status/747334770187591680">2016年6月27日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-据英国《卫报》援引中国媒体人士报道，中国的网站和媒体单位都收到了指令，不许播放Lady Gaga的歌曲也不能刊登其照片。"明镜在线"的文章还讲述道，虽然Lady Gaga还从未在中国大陆开过演唱会，但是她的一些代表作如《无动于衷》（Pokerface）和《罗曼死》（Bad Romance）都颇受中国年轻人的喜爱。"不过显然这名美国女歌手在中国政府圈内还不太知名：在法新社驻京记者提问，和达赖喇嘛见面是否会使Lady Gaga和中国政府之间出现'罗曼死'（意指双方不和，编者注），外交部发言人反问了一句：谁？"</p>
-<p>
-<i> [</i><i>摘编自其它媒体，不代表德国之声观点]</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
