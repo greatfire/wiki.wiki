@@ -128,7 +128,7 @@
 </h2>
 <p>脱离欧盟的决定在英国引发严重混乱，甚至有人后悔。根据英国和欧盟法律，英国要想仍留在欧盟，还有几条路可走，但每条路都有相应的风险和缺陷。                Odd Andersen/Agence France-Presse — Getty Images                周日，伦敦中部的一个纪念品小摊。严格意义上说，英国脱离欧盟公投的结果是没有法律约束力的。                华盛顿――自从英国投票脱离欧盟，也就是所谓“Brexit”公投以来，已经造成了严重的混乱，公众的关注日益集中到一个极端的选择上来：他们能摆脱公投结果吗？戴维·卡梅隆(David Came...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160628/cultural-revolution-mao-china-chenjieren/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（上）</a>
 </h2>
