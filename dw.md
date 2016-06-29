@@ -54,7 +54,7 @@
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFuk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企收购购法兰克福哈恩机场交易或生变</a>
 </h2>
@@ -412,7 +412,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFJo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔遭遇半年来第三次血腥恐袭</a>
 </h2>
