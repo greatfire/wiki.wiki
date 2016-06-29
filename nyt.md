@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富���占有欲</a>
+</h2>
+<p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160628/worlds-largest-uncut-diamond-heads-to-auction-a-break-with-tradition/" target="nyt-mirror">网球大小的钻石原石公开拍卖，满足富人占有欲</a>
 </h2>
 <p>苏富比将于周三公开拍卖一块世界最大的钻石原石，背离了珠宝商秘密报价的传统交易模式，为了迎合那1%的超级富豪占有稀罕物品、彰显财富的心理。                Justin Lane/European Pressphoto Agency                在南非发现的1109克拉白钻Lesedi La Rona正在一场拍卖会预展上展出。通常这样的宝石会以密封竞价的形式出售。这颗钻石有望拍出7000万美元的价格。                                    Donald Bowers/Getty Images for Sotheby's       ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160627/having-won-some-brexit-campaigners-begin-backpedaling/" target="nyt-mirror">公投获胜后，英国退欧派政客纷纷变卦</a>
 </h2>
 <p>英国反欧盟政客曾打出增加公共财政投入和限制移民潮等口号。公投刚刚结束，他们已开始改口：财政投入可能不会如先前承诺的那么多，移民也不会迅速减少。                Christopher Furlong/Getty Images                上月，伦敦前市长鲍里斯·约翰逊和退欧阵营的一辆巴士在约克郡。                伦敦——摆脱欧盟的束缚后，英国经济会蓬勃发展，其安全程度也会有所提升。英国将“拿回”移民问题的“控制权”，减少移民涌入量。此外，它每周都可以往医疗保健领域多投入3.5亿英镑（约合4.7亿美元），而不必再把那些钱交给布鲁塞尔。英国于上周四就...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160627/tony-blair-brexits-stunning-coup/" target="nyt-mirror">英国退欧的政治悲剧</a>
-</h2>
-<p>民粹主义领袖们利用了反移民、反全球化的思潮，成功发起了一次针对政治中派的反叛，俨然成了普通老百姓的代言人。                Ben Stansall/Agence France-Presse — Getty Images                周五上午，唐宁街10号。                英国选民在周四的公投中做出的退出欧盟的决定，将对英国、对欧洲、对全世界产生巨大的影响。这一天，英国民众成了政府，他们以52%支持、48%反对的结果决定退出欧盟。担任英国首相时，我深信英国的未来在于欧洲。我推动通过立法，赋予苏格兰大量自治权，以便让其留在联合王国内。我促成了《耶稣...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
