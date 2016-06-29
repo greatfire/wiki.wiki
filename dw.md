@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFQq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投后仇外事件激增</a>
 </h2>
@@ -126,7 +126,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFJE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">外国投资萎缩 蒙古国经济何日重振？</a>
 </h2>
