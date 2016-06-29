@@ -58,7 +58,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info" style="color: rgb(0, 135, 235); text-decoration: none;"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFSE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦成千上万金融业饭碗堪虞</a>
 </h2>
@@ -232,7 +232,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍义务兵役制？</a>
 </h2>
@@ -285,7 +285,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFQq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国公投后仇外事件激增</a>
 </h2>
