@@ -103,7 +103,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“菲律宾特朗普”正式宣誓就职</a>
 </h2>
@@ -211,6 +211,37 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前伦敦市长宣布弃选 时尚内政大臣角逐首相</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）“脱欧”推手前伦敦市长鲍里斯•约翰逊（Boris Johnson）被视为接替卡梅伦担任首相的热门人选之一。然而，本周四，他却宣布不参加竞选。约翰逊表示，在和同事进行讨论并对议会的情况进行分析后，他决定不参加首相角逐。</p>
+<p>
+59岁的内政大臣特蕾莎·梅（Theresa May)则在为《泰晤士报》撰写的客座文章中，布将竞选保守党党魁。她和卡梅伦一样支持留欧，但在公投宣传战中扮演了较为低调、寻求和解的角色。特蕾莎·梅写道："在上周公投之后，我们的国家需要一个强大的、经受过考验的领导来带领我们度过一个经济和政治上不稳定的时期，为我们离开欧盟谈判出最好的条件。"她还说，在她的领导下，政府将启动"大刀阔斧的社会改革"，"让英国成为一个为每个人服务的国家"。<br>
+针对前伦敦市长鲍里斯•约翰逊，特蕾莎·梅还写道，“一些人必须知道，政府不是一场游戏，而是对人民生活产生真正影响的严肃的事。"<br>
+担任内政大臣时间最长的人<br>
+特蕾莎·梅1956年10月1日出生在英国萨塞克斯郡伊斯特本市，曾就读英国牛津大学。1997年首次当选英国议会议员，2002年7月成为英国保守党首位女主席。2010年5月，卡梅伦出任首相后，特蕾莎·梅被任命为内政大臣和妇女与平等事务大臣。2012年她辞去妇女与平等事务大臣一职。2014年7月，卡梅伦重组内阁后，特蕾莎·梅继续留任内政大臣至今，成为英国近50年来担任内政大臣一职时间最长的人。<br>
+特蕾莎·梅着装考究时尚、酷爱高跟鞋，在移民问题上属于强硬派，常被人拿来和铁娘子撒切尔夫人做比较。曾有民调显示，卡梅伦内阁中，特蕾莎·梅是最受欢迎的内阁成员。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367983/19361383" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19361383_404,00.jpg" alt="Großbritannien EU-Referendum - Boris Johnson" title="蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一"></a>
+<p>蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一</p>
+</div>
+<p><br>
+党内支持率领先</p>
+<p>
+特蕾莎·梅最大的竞争对手本来被认为是前伦敦市长鲍里斯•约翰逊。据YouGov民调机构为《泰晤士报》所作的一项调查，如果特蕾莎·梅和鲍里斯成为最终的两名首相候选人，前者在保守党中的支持率为55%，后者只有38%。前国防部长福克斯（Lianm Fox）先前表示，他将于本周四正式宣布参加保守党党魁的角逐。</p>
+<p>
+6月23日的英国公投以脱欧派的胜利降下帷幕后，首相卡梅伦宣布将于9月初离任。保守党表示，该党党魁以及英国首相的人选更替应在今年9月2日前完成。<br><br>
+使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！<br>
+阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
 	<small> ============== 5小时前</small>
@@ -977,74 +1008,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFRd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">社会进步指数:东欧亮点 中国尚可</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 这一指数每年由非政府组织"社会进步促进会"(Social Progress Imperative)发布。该组织负责人格林(Michael Green)对路透社表示，鉴于东欧国家社会进步取得的长足进展，从长期来看，该地区出国求职、谋求更好生活的移民数量有可能会大幅减少。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E5%85%AC%E6%8A%95%E5%90%8E%E4%BB%87%E5%A4%96%E4%BA%8B%E4%BB%B6%E6%BF%80%E5%A2%9E/a-19363892" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国公投后仇外事件激增</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国脱欧公投结束后，英国境内针对欧洲公民的仇恨犯罪率骤然提升。专家警告，公投结果可能引发深层分裂。 (29.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B0%98%E5%9F%83%E8%90%BD%E5%9C%B0%E9%9C%80%E6%97%B6%E6%97%A5-%E6%AC%A7%E7%9B%9F%E8%BF%8E%E6%8E%A5%E6%96%B0%E7%BA%AA%E5%85%83/a-19363473" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尘埃落地需时日 欧盟迎接“新纪元”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>卡梅伦应该对欧盟峰会感到满意了，虽然他只能参加周二的晚宴，而无法参加本周三的会谈。欧盟将给英国一定的时间，也就是到9月才正式宣布退盟。而这正是卡梅伦的愿望。德国总理默克尔表示，对她来说，英国退欧已经不可逆转。 (29.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%A6%81%E9%80%80%E6%AC%A7-%E7%A9%B6%E7%AB%9F%E6%98%AF%E4%B8%BA%E5%95%A5/a-19347984" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国要退欧 究竟是为啥？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>支持退出欧盟的英国人，到底是怎么想的呢？ (22.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-格林也注意到眼下围绕英国退欧而展开的纷争。他说："有观点认为，来自东欧地区的移民潮会继续维持在现有水平，甚至还会进一步加剧；但是，随着生活水平的上升，社会进步程度的提高，当地居民前往其他国家工作所获得的好处会下降。这意味着，长期来看，选择留在国内的民众会增加。"</p>
-<p>
-上周五，英国退欧公投结果揭晓后，岛内出现了不少排外、仇外现象，不少波兰裔、穆斯林团体领袖已经就此表达了忧虑。分析人士认为，英国境内的移民问题也是促成退欧的一大因素。自从2004年欧盟东扩以来，英国境内的欧盟国家移民数量快速上升。目前，英国国内生活着大约300万其他欧盟国家的公民。</p>
-<p>
-格林进一步指出，上世纪60年代，南欧国家也曾经有大量穷困民众移民前往富裕国家；但是随着南欧地区的经济改善，来自南欧的移民数量有所减少。</p>
-<p>
-本年度的社会进步指数排行榜总共列出了全球133个国家，其中，芬兰位列第一，加拿大、丹麦位居第二、第三；排名末尾的则是中非共和国。中国以62.1分排名第84位，大约与印度尼西亚、斯里兰卡、纳米比亚处于同一水平，非常接近全部133个国家的平均分(63分)。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">Check out the new Index <a href="https://t.co/3fYGuv4YdM">https://t.co/3fYGuv4YdM</a> then join the launch online <a href="https://t.co/oKycYY7mMz">https://t.co/oKycYY7mMz</a> <a href="https://t.co/xGzlRFDRBA">pic.twitter.com/xGzlRFDRBA</a></p>— Social Progress (@socprogress) <a href="https://twitter.com/socprogress/status/748031509592956928">2016年6月29日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-本年度社会进步指数中，东欧国家的表现尤为引人注目。斯洛文尼亚(排名第20)、捷克(22)、爱沙尼亚(23)、波兰(30)、斯洛伐克(31)、克罗地亚(33)、立陶宛(34)、匈牙利(35)、拉脱维亚(36)等国与美国(19)、德国(15)、法国(18)、意大利(24)基本属于同一梯队。而东欧国家的经济发展程度则远比传统富裕国家逊色，斯洛文尼亚的人均GDP仅为美国的44%(世界银行2013年数据)。</p>
-<p>
-格林认为，东欧国家之所以在社会进步方面取得显著进展，是因为它们加入了欧盟、接纳了市场经济。</p>
-<p>
-格林还指出，即便在富裕国家，有些全球性的问题也相对难以解决，其中包括个人权利、个人自由、个人选择、社会包容、高等教育权利等方面。格林强调，一个国家的人均GDP高低并不完全决定社会进步程度。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
