@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JGdZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">击败执政党 蒙古国人民党夺回权力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）蒙古国人民党曾在2008年至2012年间执政，执政时期，蒙古局势稳定。尤其在2010年至2012年期间，煤矿、铜矿、稀土矿产丰富的蒙古国吸引了大量外国投资者。据中国方面数据，2011年，蒙古的GDP同比增长17.3%，吸引外商直接投资为46亿美元，创下历史最高水平。</p>
+<p>
+然而，情况在2012年发生逆转。当年5月，蒙古政府颁布一项法律，对外商进入采矿、银行等行业进行诸多行限制，影响了外资进入。民主党2012年6月选举获胜上台后，虽于2013年9月颁布了新的《投资法》，但此举未能止住外商投资大幅减少的势头。全球稀土价格的下滑，中国对煤炭和铜的需求量下降，也沉重打击了蒙古经济。因此，自2012年以来，该国吸引的外资不断下降，经济发展陷入困境，贫穷人口增加。</p>
+<p>
+<b>民主党受到选民惩罚</b></p>
+<p>
+本周三的议会选举是对民主党的一次"惩戒"。该党在国家大呼拉尔中的议席从37个锐减至9席。蒙古国总理其米德·赛汗比勒格(Chimediin Saikhanbileg)和议会主席赞达呼·恩赫包勒德（Zandaakhuu Enkhbold）都被"踢"出议会。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19368525/19367872" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19367872_404,00.jpg" alt="Mongolei Parlamentswahlen Badmaanyambuugiin Bat-Erdene Sieger" title="人民党候选人在选举中获得总共76个议席中的65席"></a>
+<p>人民党候选人在选举中获得总共76个议席中的65席</p>
+</div> <p>
+经济学人智库的分析师约翰·马瑞特（John Marrett)评论说，"蒙古人民党的压倒性胜利显示出公众明显将经济困境怪罪于现在执政的民主党。"</p>
+<p>
+经过修改的蒙古选举法阻止独立候选人和小党展开竞选。本次选举中，人民革命党获得了一席，独立候选人、通俗民歌歌手Samand Javkhlan也获得一席。</p>
+<p>
+<b>提振经济是当务之急</b></p>
+<p>
+幅员辽阔的蒙古国只有300万人口。国际货币基金组织预测，蒙古国今年的经济增长将为0.4%，而在民主党掌权前的2011年，该国的经济增长率达到17.5%。自2012年以来，蒙古国发行了大量主权借贷。今年3月，信用评级机构穆迪将该国的评级展望降至负面，原因包括借贷增加、财政不平衡加剧以及矿山收益滑坡等等。</p>
+<p>
+蒙古国一半以上的人口在30岁以下，在快速变化的后苏联时期长大。周三，在人民党总部外，一群年轻人庆祝人民党的胜利。一位名叫贝基（Begi)的选民说："我等待这一天已经很久了。我不相信民主党，因为他们把我们的国家搞垮了。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19368525/19363281" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19363281_404,00.jpg" alt="Mongolei Parlamentswahlen Plakatte" title="经济成为本次蒙古议会选战首要议题"></a>
+<p>经济成为本次蒙古议会选战首要议题</p>
+</div> <p>
+按照蒙古国法律，议会中的大党负责组建新政府并任命总理和议会发言人。本次议会选举是该国1990年实现和平民主转型后的第7次。</p>
+<p>
+<b>对华经济将扮演何种角色？</b></p>
+<p>
+蒙古国位于中、俄两个大国之间。2014年8月，中国国家主席习近平对蒙古进行了国事访问，将中蒙关系提升为全面战略伙伴关系。新华网2014年的报道中称，蒙古国90%出口是输往中国，此外，中国也是蒙古国最大投资国，在蒙登记的外企中，中资近一半。</p>
+<p>
+然而，随着中国经济增长放缓，国际原材料价格下降。蒙古方面对中国拉动该国经济增长的期望显然没有实现。</p>
+<p>
+就在习近平访问蒙古国后不久，俄罗斯总统普京也对蒙古国进行了访问。双方签署从军事技术合作到免除两国签证制度等15个协议。分析认为，此次访问更多是为平衡中国对蒙古国的影响力，对蒙古国经济的促进并未起到明显作用。<br></p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGdM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度公司推迟“4美元手机”上市</a>
 </h2>
 <p>
@@ -992,59 +1045,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍兵役制？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在恐怖袭击以及其他威胁不断增大的背景下，一项民意调查显示，三分之一的德国人认为有必要恢复德国的普遍兵役制。德新社委托调查机构YouGov于今年6月24日至27日对2054人进行了问讯调查。受访者中，36%的人表示赞同恢复兵役制，49%的人表示反对，15%的人没有表达意见。在德国西部，支持恢复兵役制的比例是37%，高于东部的32%。该调查还显示，受访者年纪越大、受教育程度越低，支持恢复义务兵役制的比例就越高。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%B9%E5%96%84%E5%BE%85%E9%81%87-%E5%90%B8%E5%BC%95%E6%96%B0%E5%85%B5/a-18028419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">改善待遇 吸引新兵</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>取消兵役制给德国的联邦国防军带来不少麻烦。联邦国防军现在很难征召到高素质的兵源。联邦国防部长冯·德·莱恩提出的改革草案能够解决这一问题呢？ (29.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%9B%E9%98%9F%E5%8A%A8%E6%89%8B%E6%94%B9%E9%9D%A9-%E4%BC%97%E5%A4%9A%E5%85%B5%E8%90%A5%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-15486027" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国军队动手改革 众多兵营前途未卜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦国防军的改革内容包括减少军人数量，这也将直接影响到德国境内400座兵营的前途。特别是在一些小地方设立的兵营恐怕难逃被关的命运。 (25.10.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B9%89%E5%8A%A1%E5%85%B5%E5%BD%B9%E5%88%B6-%E5%BF%97%E6%84%BF%E5%85%B5%E8%BF%9B%E5%85%A5%E5%85%B5%E8%90%A5/a-15210272" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国取消义务兵役制 志愿兵进入兵营</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (04.07.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-德国国防部长冯德莱恩对德新社表示，目前还没有看到重新恢复兵役制的理由。她认为，5年前取消了兵役制是一项很好、而且很重要的决定。她说，每年大批年轻男子来到军队受训，只是因为他们非这样做不可， 这一做法早已不适应联邦国防军的要求。</p>
-<p>
-2011年7月1日，德国普遍兵役制在实施55年之后被取消。当时德国联邦政府称，因为国际局势发生了根本的变化，德国在安全与军事政策上不再需要普遍兵役制。不过，在德国的宪法《基本法》里，服兵役的义务仍保留了其原有的地位，也就是说，如果需要，德国联邦议院可以通过修改法律的形式重新引入普遍兵役制，程序相对简单。</p>
-<p>
-是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
-<p>
-<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-<p>
-<b><i>阅读每日时事通讯，天下大事一览无余！给</i></b><b><i>xinwen@dingyue.info</i></b><b><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
