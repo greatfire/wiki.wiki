@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">披萨让中国���吃下了“臭”奶酪</a>
+</h2>
+<p>由于乳制品不是中国的主流饮食，所以奶酪在这里并不好卖。消费者觉得奶酪是“奇怪的臭东西”，也不知道该怎么吃。然而对于披萨等美式快餐的爱好，让奶酪在中国销量大增。                Illustration by Tamara Shopsin / Love_Life / Boarding1Now / iStock.com                                中国可能是世界上最难卖奶酪的地方，但刘洋还是尝试了——而西方快餐可能是他的救星。几十年来，中国主流饮食中并没有乳制品这一项——没有黄油、没有牛奶、没有奶酪，统统都没有。据说90%的中国人都有乳糖不耐症。所以...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">在中国，披萨救了难卖的奶酪</a>
 </h2>
 <p>由于乳制品不是中国的主流饮食，所以奶酪在这里并不好卖。消费者觉得奶酪是“奇怪的臭东西”，也不知道该怎么吃。然而对于披萨等美式快餐的爱好，让奶酪在中国销量大增。                Illustration by Tamara Shopsin / Love_Life / Boarding1Now / iStock.com                                中国可能是世界上最难卖奶酪的地方，但刘洋还是尝试了——而西方快餐可能是他的救星。几十年来，中国主流饮食中并没有乳制品这一项——没有黄油、没有牛奶、没有奶酪，统统都没有。据说90%的中国人都有乳糖不耐症。所以...</p>
@@ -122,7 +128,7 @@
 </h2>
 <p>在宾夕法尼亚的演讲中，特朗普扬言要让美国退出TPP和北美自由贸易协定，并对中国商品征收惩罚性关税。他的反贸易言论迎合了白人蓝领男性选民。宾夕法尼亚州莫内森——唐纳德·J·特朗普(Donald J. Trump)周二誓言撕毁国际贸易协定，并对中国的经济行为发起持续的攻击。他和希拉里·克林顿(Hillary Clinton)之间的竞争，由此被塑造成了在强硬的民族主义和“崇拜全球化的领导层”的政策之间的选择。在宾夕法尼亚州西部发表演说时，特朗普回到了经济方面的一系列核心的不满，试图扭转其竞选中已持续数周的不利局面。这些不满从一开始就给他的竞选注入活力。他扬言要让美国退出北美自由贸易协定（North ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/cultural-revolution-mao-china-chenjieren2/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（下）</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160629/t29wyg/" target="nyt-mirror">150万美元可以在美国买什么房？</a>
 </h2>
 <p>150万美元左右可在新墨西哥州买到一栋西班牙风格的别墅，在加州买到两间卧室、紧邻国家森林的平层住宅，以及在宾夕法尼亚州买到毗邻名校的五卧住宅。                Robert Reck for The New York Times                这栋位于新墨西哥州阿尔伯克基市的别墅含有一个三卧主楼和一个两卧客楼，其市场价值是150万美元。这栋住宅离街有一定距离，配有一个铁门和大前院。                位于新墨西哥州阿尔伯克基市的西班牙风格别墅。包含一栋三卧主楼和一栋两卧客楼，还配有前庭后院以及喷泉。装修风格奢华大气，所处地理位置极佳，距离市中心仅4英里...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/cartoons-keep-order-at-japanese-construction-sites/" target="nyt-mirror">在日本，施工现场也要“卡哇伊”</a>
-</h2>
-<p>日本人把道路施工现场的安全设施和交通锥设计成可爱的卡通人物形象，希望Hello Kitty、猴子，甚至地藏菩萨的造型会减轻人们对交通路障的反感。                Ko Sasaki for The New York Times                本月，东京新宿区一条大街上，以Hello Kitty形象示人的施工围挡。                东京市中心一个夜生活和购物区里的火车站外边有一个工地，戴安全帽、穿荧光背心的工人看上去颇为寻常。不太寻常的是，用以防止行人跌进马路上一个坑洞的围挡物上，悬挂着两个以粉白两色Hello Kitty形象示人的警示牌。这些Hell...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
