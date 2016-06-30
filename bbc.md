@@ -63,7 +63,7 @@
 </h2>
 <p>五角大楼目前将事件归因于飞行技术使用不当，并表示会循恰当的外交和军事途径与中国沟通。</p>
 <p>
-	<small> ============== 22天前</small>
+	<small> ============== 23天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_us_ali_obama" target="bbc-mirror">拳王阿里逝世：总统奥巴马将缺席追思会</a>
 </h2>
