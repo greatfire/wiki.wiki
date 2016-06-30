@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160701/vietnam-formosa-ha-tinh-steel/" target="nyt-mirror">台湾工厂污水毒死海鱼，越南为生态灾难索赔</a>
+</h2>
+<p>越南政府证实，台湾一家钢铁厂排放的有毒化学品造成越南沿海鱼类大批死亡，村民误食死鱼后病倒。越南政府向肇事工厂索赔5亿美元。越南人谴责政府事发后隐瞒信息。                Kham/Reuters                越南政府办公厅主任梅进勇（右）称，越南将就台塑河静钢铁公司的化学品泄漏寻求5亿美元的赔偿。                曼谷——越南政府打破了其对4月份大批鱼类死亡事件的沉默，于周四表示，此次沿海地区灾难的原因是一家台湾拥有的钢铁厂向海洋排放化学品造成的，排放的化学品中包括氰化物。越南政府办公厅主任梅晋勇表示，政府正在向台塑河静钢铁公司索赔5亿美元的赔偿，...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160630/falun-gong-queens-federal-lawsuit/" target="nyt-mirror">法轮功是邪教吗？纽约华人为此上法庭</a>
 </h2>
 <p>法轮功组织在纽约起诉一个华人反邪教联盟，称遭受该联盟持续的暴力侵害。被告律师称他的当事人有言论自由，并要求传“教主”李洪志出庭作证。                Hiroko Masuike/The New York Times                皇后区法拉盛或许是美国法轮功信徒最多的地方。图为法轮功成员在那里设立的一个摊位。                                    Hiroko Masuike/The New York Times                    推广以真理、宽容和同情为基础的法轮功道德哲学的小册子。             ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美���中餐馆的幸运饼干，其实发源于日本？</a>
-</h2>
-<p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆的幸运饼干，其实发源于日本？</a>
 </h2>
 <p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
 <p>
