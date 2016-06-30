@@ -134,7 +134,7 @@
 </h2>
 <p>历时两年多、耗资数百万的众议院班加西事件调查结束，并未发现新的证据显示希拉里·克林顿有过失或违法行为。批评者称这项调查是党派斗争。                Andrew Harnik/Associated Press                6月28日，民主党总统候选人希拉里·克林顿发表演说。                华盛顿——历史上耗时最长、费用最高、党派色彩最严重的国会调查之一结束了。众议院班加西事件委员会(House Select Committee on Benghazi)本周二发表了结论报告。在造成四名美国人死亡的2012年利比亚袭击案中，委员会没有发现新的证据显示...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160629/t29marieyat/" target="nyt-mirror">重新定义内衣，让女性舒适做自己</a>
 </h2>
