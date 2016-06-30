@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160630/falun-gong-queens-federal-lawsuit/" target="nyt-mirror">法轮功是邪教吗？纽约华人为此上法庭</a>
+</h2>
+<p>法轮功组织在纽约起诉一个华人反邪教联盟，称遭受该联盟持续的暴力侵害。被告律师称他的当事人有言论自由，并要求传“教主”李洪志出庭作证。                Hiroko Masuike/The New York Times                皇后区法拉盛或许是美国法轮功信徒最多的地方。图为法轮功成员在那里设立的一个摊位。                                    Hiroko Masuike/The New York Times                    推广以真理、宽容和同情为基础的法轮功道德哲学的小册子。             ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160630/north-korea-new-agency/" target="nyt-mirror">金正恩再添新头衔，强化个人专制</a>
 </h2>
 <p>朝鲜最高人民会议于周三修宪，成立国务委员会，由金正恩任委员长。该机构取代了此前的朝鲜最高统治机构国防委员会。会议还将金正恩的“并行”路线列为核心国策。                    Wong Maye-E/Associated Press                    周二，朝鲜领导人金正恩被任命为新成立的国务委员会委员长。                    韩国首尔——朝鲜领导人金正恩(Kim Jong-un)将自己置于一个新的执政机关的领导人之位。在朝鲜例行公事的立法机构朝鲜最高人民会议于周三举行的会议上，该机构得以成立。最高人民会议修改了朝鲜的宪法，以便成立被其官方媒...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hope-hicks-donald-trump/" target="nyt-mirror">霍普·希克斯：和特朗普心意相通的女人</a>
 </h2>
 <p>作为特朗普竞选的新闻秘书，27岁的霍普·希克斯直到去年才首次涉足政治。在混乱的选举中沉着镇定的她是特朗普的密友，也是特朗普与美国媒体大军之间唯一的联络员。                Damon Winter/The New York Times                今年五月，霍普·希克斯在特朗普大厦的一场新闻发布会上。同她的老板一样，希克斯也是一名政治新人。                                                        曾经是一名模特的希克斯，出现在一本针对年轻读者的小说封面上。                           ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160629/nasa-jupiter-juno/" target="nyt-mirror">5年18亿英里，朱诺号下周飞抵木星</a>
-</h2>
-<p>美国宇航局的探测器“朱诺号”经过漫长的飞行，即将进入木星轨道，探测太阳系最大的行星。“朱诺”的飞行任务也可能为研究地球起源提供线索。                    NASA                    朱诺号探测器在6月21捕获的木星及其若干卫星的影像。木星是画面右侧的黄色星球。                                        Patrick H. Corkery/Lockheed Martin                    2010年，处于组装和测试阶段的朱诺号。                                     ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
