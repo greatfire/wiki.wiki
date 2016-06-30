@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JGdM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度公司推迟“4美元手机”上市</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据印度英文报纸Deccan Chronicle报道，"4美元手机"的制造商Ringing Bells证实，该手机的供货日期将改为7月6日。该公司已多次推迟供货。本周一，Ringing Bells曾宣布，于6月30日销售名为"自由251"（Freedom 251）的此款智能手机。首批供货量为20万台手机。</p>
+<p>
+Ringing Bells公司的负责人Mohit Goel表示，尽管4美元（约合3.28欧元）的售价，最初会给制造商带来每台手机140-150卢比（约合2美元）的损失，但随着销售量的急剧增加，希望最终会弥补损失。</p>
+<p>
+早在今年2月，"自由251"就曾有过一次上市经历，结果在开售当日早晨，Ringing Bells公司的网站便因点击量过大而瘫痪。Ringing Bells随即宣布停止接收订单。印度媒体报道称，该公司后来取消了共约3万份订单，并宣布推迟供货。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19368512/19068332" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19068332_401,00.jpg" alt="Indien Vorstellung Smartphone Freedom 251" title="今年2月，“自由251”就曾向公众亮相"></a>
+<p>今年2月，“自由251”就曾向公众亮相</p>
+</div> <p>
+<strong>获印度政府扶持 </strong></p>
+<p>
+据报道，印度目前最便宜的一款有可比性的智能手机售价约合50欧元--如果是在德国，单单手机外壳的生产成本就需要3欧元。尽管对德国人而言，3欧元只不过是口袋里的零钱，但在印度，居民年均收入还不到1300欧元，平均每个月108欧元。</p>
+<p>
+德国发行量最大的电脑杂志Computerbild报道认为，"自由251"的技术指标还真没那么糟糕：4寸触屏、1.3GHz处理器、1G内存、8G存储容量、安卓5.1系统。前后摄像头分别为30万和320万像素。</p>
+<p>
+Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造"和"数字印度"项目扶持本土数字经济行业。不过，政府的补贴究竟有多高，该公司没有透露。</p>
+<p>
+印度是亚洲增长速度最快的智能手机市场，2015年的销量超过1亿台。多数印度人购买的智能手机价格低于200美元。</p>
+<p>
+2008年印度政府曾宣布将推出10美元手提电脑，但最终上市价格超过100美元。一家本土企业Datawind在政府补贴扶持下，曾推出售价20美元的安卓系统平板电脑，但却未能占据显著的市场份额。</p>
+<p>
+<em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“菲律宾特朗普”正式宣誓就职</a>
 </h2>
 <p>
@@ -1005,61 +1040,6 @@ rechts
 2011年7月1日，德国普遍兵役制在实施55年之后被取消。当时德国联邦政府称，因为国际局势发生了根本的变化，德国在安全与军事政策上不再需要普遍兵役制。不过，在德国的宪法《基本法》里，服兵役的义务仍保留了其原有的地位，也就是说，如果需要，德国联邦议院可以通过修改法律的形式重新引入普遍兵役制，程序相对简单。</p>
 <p>
 是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
-<p>
-<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-<p>
-<b><i>阅读每日时事通讯，天下大事一览无余！给</i></b><b><i>xinwen@dingyue.info</i></b><b><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复义务兵役制？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在恐怖袭击以及其他威胁不断增大的背景下，一项民意调查显示，三分之一的德国人认为有必要恢复德国的义务兵役制。德新社委托调查机构YouGov于今年6月24日至27日对2054人进行了问讯调查。受访者中，36%的人表示赞同恢复义务兵役制，49%的人表示反对，15%的人没有表达意见。在德国西部，支持恢复兵役制的比例是37%，高于东部的32%。该调查还显示，受访者年纪越大、受教育程度越低，支持恢复义务兵役制的比例就越高。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%B9%E5%96%84%E5%BE%85%E9%81%87-%E5%90%B8%E5%BC%95%E6%96%B0%E5%85%B5/a-18028419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">改善待遇 吸引新兵</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>取消兵役制给德国的联邦国防军带来不少麻烦。联邦国防军现在很难征召到高素质的兵源。联邦国防部长冯·德·莱恩提出的改革草案能够解决这一问题呢？ (29.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%9B%E9%98%9F%E5%8A%A8%E6%89%8B%E6%94%B9%E9%9D%A9-%E4%BC%97%E5%A4%9A%E5%85%B5%E8%90%A5%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-15486027" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国军队动手改革 众多兵营前途未卜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦国防军的改革内容包括减少军人数量，这也将直接影响到德国境内400座兵营的前途。特别是在一些小地方设立的兵营恐怕难逃被关的命运。 (25.10.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B9%89%E5%8A%A1%E5%85%B5%E5%BD%B9%E5%88%B6-%E5%BF%97%E6%84%BF%E5%85%B5%E8%BF%9B%E5%85%A5%E5%85%B5%E8%90%A5/a-15210272" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国取消义务兵役制 志愿兵进入兵营</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (04.07.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-德国国防部长冯德莱恩对德新社表示，目前还没有看到重新恢复兵役制的理由。她认为，5年前取消了兵役制是一项很好、而且很重要的决定。她说，每年大批年轻男子来到军队受训，只是因为他们非这样做不可， 这一做法早已不适应联邦国防军的要求。</p>
-<p>
-2011年7月1日，德国义务兵役制在实施55年之后被取消。当时德国联邦政府称，因为国际局势发生了根本的变化，德国在安全与军事政策上不再需要义务兵役制。不过，在德国的宪法《基本法》里，服兵役的义务仍保留了其原有的地位，也就是说，如果需要，德国联邦议院可以通过修改法律的形式重新引入兵役制，程序相对简单。</p>
-<p>
-是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
-
 <p>
 <b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 <p>
