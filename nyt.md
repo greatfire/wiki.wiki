@@ -44,13 +44,19 @@
 </h2>
 <p>“青年空间”的概念从北京五道口辐射至全国各地。在经历一系列波折后，706的运转逐渐稳定。对住客来说，相较于 “小城房”，他们更愿意选择706的一张“大城床”。                Courtesy of 706                706青年空间的运营团队。                                    Courtesy of 706                    706举办的一次沙龙活动。                                        Courtesy of 706                    70...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-internet-lu-wei/" target="nyt-mirror">互联网掌门人鲁炜去职</a>
 </h2>
 <p>中央网信办主任将由“政治明星”徐麟接任。鲁炜继续留任中宣部副部长。官方报道未提及未来任何新的任命，鲁炜将获升迁还是失势，一时只能猜测。                Pool photo by Ted S. Warren                左起：中国互联网的看门人鲁炜，中国国家主席习近平，Facebook首席执行官马克·扎克伯格。三人去年在微软位于华盛顿雷德蒙德的总部中会面。                北京——官方媒体周三报道说，中国互联网的直言不讳的掌门人将离任，他领导了中国政府日益强化网络监视和审查的全球努力。鲁炜最有名的一顶帽子是中国互联网沙皇，他的离任出乎分析人士的意料...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/hillary-clinton-donald-trump-trade-china/" target="nyt-mirror">关于对华贸易，特朗普和希拉里争着放狠话</a>
+</h2>
+<p>受经济民粹主义的推动和地缘政治压力，美国两党的总统候选人都威胁对中国实施更严厉的贸易政策。分析人士猜测，新任美国总统可能真会兑现其中一些承诺。                Dinuka Liyanawatte/Reuters                一艘集装箱船停靠在斯里兰卡的一座中方投资的港口。中国及亚洲地区数以百万计的工作岗位，都取决于美国是否愿意从中国进口商品。                                    Hilary Swift for The New York Times                    周二，稳获共和党总统提名的唐纳德·J·特...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">披萨让中国人吃下了“臭”奶酪</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/cartoons-keep-order-at-japanese-construction-sites/" target="nyt-mirror">在日本，施工现场也要“卡哇伊”</a>
 </h2>
 <p>日本人把道路施工现场的安全设施和交通锥设计成可爱的卡通人物形象，希望Hello Kitty、猴子，甚至地藏菩萨的造型会减轻人们对交通路障的反感。                Ko Sasaki for The New York Times                本月，东京新宿区一条大街上，以Hello Kitty形象示人的施工围挡。                东京市中心一个夜生活和购物区里的火车站外边有一个工地，戴安全帽、穿荧光背心的工人看上去颇为寻常。不太寻常的是，用以防止行人跌进马路上一个坑洞的围挡物上，悬挂着两个以粉白两色Hello Kitty形象示人的警示牌。这些Hell...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160629/germs-in-the-subway-are-harmless/" target="nyt-mirror">放心，地铁扶手没有那么脏</a>
-</h2>
-<p>哈佛学者的抽样检测发现，地铁扶手表面存在的微生物通常只是无害的人体皮肤细菌和口腔细菌，一般不会致病，与握手时接触到的细菌没什么两样。                Robert Stolarik for The New York Times                                你或许认为地铁车厢的扶杆上沾满了细菌，因此碰都不碰一下，但事实上它们并没有危险到那个地步。在马萨诸塞湾交通局(Massachusetts Bay Transportation Authority)的配合下，哈佛大学的研究人员提取了波士顿地铁座椅、墙壁、扶杆、拉环和售票机的拭子标本，而后进行DNA...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
