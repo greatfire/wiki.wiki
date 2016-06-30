@@ -50,7 +50,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“菲律宾特朗普”正式宣誓就职</a>
 </h2>
