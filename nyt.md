@@ -128,13 +128,13 @@
 </h2>
 <p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆的幸运饼干，其实发源于日本？</a>
 </h2>
 <p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hope-hicks-donald-trump/" target="nyt-mirror">霍普·希克斯：和特朗普心意相通的女人</a>
 </h2>
