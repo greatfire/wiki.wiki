@@ -289,7 +289,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前伦敦市长宣布弃选 “时尚大臣”角逐首相</a>
 </h2>
@@ -320,7 +320,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时尚大臣特蕾莎·梅宣布角逐首相</a>
 </h2>
@@ -360,7 +360,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前伦敦市长宣布弃选 时尚内政大臣角逐首相</a>
 </h2>
@@ -391,7 +391,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 安全措施有漏洞？</a>
 </h2>
