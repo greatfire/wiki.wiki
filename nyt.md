@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭警方羁押后住院</a>
+</h2>
+<p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160630/706-youth-space/" target="nyt-mirror">北京青年玩儿自治：现实困境下的706</a>
 </h2>
 <p>“青年空间”的概念从北京五道口辐射至全国各地。在经历一系列波折后，706的运转逐渐稳定。对住客来说，相较于 “小城房”，他们更愿意选择706的一张“大城床”。                Courtesy of 706                706青年空间的运营团队。                                    Courtesy of 706                    706举办的一次沙龙活动。                                        Courtesy of 706                    70...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160628/volkswagen-settlement-diesel-scandal/" target="nyt-mirror">大众支付147亿美元，“作弊门”在美达成和解</a>
 </h2>
 <p>大众汽车同意为其柴油机排放作弊丑闻支付147亿美元和解金。这将是美国历史上最大规模的消费者集体诉讼和解方案之一。其中100亿美元将用于回购问题车及赔偿车主。                Alexander Koerner/Getty Images                大众首席执行官马蒂亚斯·穆勒和监事会主席汉斯·迪特·珀奇。                大众汽车(Volkswagen)同意为其柴油机排放作弊丑闻支付近150亿美元和解金。这将是有史以来美国最大规模的消费者集体诉讼和解方案之一。两名知情人士透露，和解方案的总金额为147亿美元，涉及联邦政府及代表约47.5万大众车主的...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160628/china-chongqing-bang-bang/" target="nyt-mirror">山城重庆最后的“棒棒军”</a>
-</h2>
-<p>这些挑着重物走山道的搬运工曾是重庆的象征。在山城依赖人力搬运的年代，“棒棒军”一度达到30万。如今，新的运输方式正在取代他们，年轻一代也不再选择这份辛苦工作。                    Adam Dean for The New York Times                                                            Adam Dean for The New York Times                    一名搬运工。据估计，他们的规模已经从90年代的多达30万人，减少到了现在重庆城区不超过1万人。          ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
