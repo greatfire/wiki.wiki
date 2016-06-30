@@ -17,6 +17,27 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JH06?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭线索指向“伊斯兰国”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其官员称，在伊斯坦布尔机场制造爆炸袭击的3名"人肉炸弹"均是外国人，他们分别来自俄罗斯、乌兹别克斯坦和吉尔吉斯斯坦。这一线索更加让怀疑的目标指向极端武装"伊斯兰国"。</p>
+<p>
+周四，土耳其警方的特别行动组同时在伊斯坦布尔的16处地点进行了搜查，并逮捕了13名嫌疑人。当日，又有一名在爆炸中受重伤者在医院去世。至此爆炸袭击造成的死亡人数已上升至43人，另有近250人受伤。</p>
+<p>
+遭袭击的伊斯坦布尔阿塔蒂尔克机场是欧洲第三大机场。土耳其政府则并不承认其安全工作有疏漏。总理耶伊尔德勒姆(Binali Yildirim)说，不论是出发大厅还是到达大厅，都没有安全缺陷。</p>
+<p>
+亲政府的土耳其《新晨曦报》（Yeni Safak）报道，当局怀疑来自车臣的查塔耶夫（Achmed Tschatajew）可能是此次袭击的幕后策划。查塔耶夫被认为是"伊斯兰国"培训来自俄语地区武装分子的负责人，并被联合国列入一份制裁名单。他在俄罗斯还遭到通缉。路透社就此询问了土耳其有关部门，但后者未予以证实。</p>
+<p>
+根据土耳其官方公布的信息，在伊斯坦布尔的搜查行动中被捕的13人中有3名外国人。据土耳其安纳多卢通讯社报道，周四在港口城市伊兹米尔（Izmir），警方也在4个不同城区展开搜查，并逮捕了9名嫌疑人。据称这些人同叙利亚的"伊斯兰国"有关联，当局指控他们为"伊斯兰国"提供资金、招募成员，并给予后勤支持。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGyd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：北京"叫板"空客和波音？</a>
 </h2>
 <p>
@@ -83,7 +104,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGl7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航出事飞机坠毁前舱内有浓烟</a>
 </h2>
@@ -357,7 +378,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前伦敦市长宣布弃选 “时尚大臣”角逐首相</a>
 </h2>
@@ -388,7 +409,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时尚大臣特蕾莎·梅宣布角逐首相</a>
 </h2>
@@ -428,7 +449,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前伦敦市长宣布弃选 时尚内政大臣角逐首相</a>
 </h2>
@@ -459,7 +480,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGUs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 安全措施有漏洞？</a>
 </h2>
@@ -799,181 +820,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFZ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：意呆梨？不服来战！</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)"最好别是意大利！"在意大利与西班牙的1/8决赛前，许多德国人都曾这般盼望过，他们更希望德国队能够遭遇西班牙。意大利实在是一个难缠、无法预测、叫人讨厌的对手，德国队还从来没有在大赛中赢过意大利，这便是所谓"恐意症"的由来。</p>
-<p>
-且慢！意大利？恐意症？</p>
-<p>
-两年前的世界杯，德国队半决赛胖揍了东道主巴西，决赛中又挑落了阿根廷，捧起了世界杯。而在今年的法国欧洲杯上，德国队至今保持着一球未失的记录。德国队有着一个世界级的门神，还有一条能够冲到前场去进球的后防线。德国队有着本届杯赛最好的中后卫，主教练则有着点石成金的金手指：他派遣德拉克斯勒(Julian Draxler)以及基米希(Joshua Kimmich)出战左右边路，令人眼前一亮。勒夫还吸取了小组赛阶段的教训，在1/8决赛中调整了后防线，改善了进攻线。托马斯·穆勒还没进球呢，德国队就3:0战胜了斯洛伐克，这堪称本届杯赛最佳比赛之一。而德国队则依然保持着镇静。唯一引起喧嚣的只是勒夫的"裤裆门"。总而言之，德国队全体球员状态上佳。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19364402/19176926" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19176926_404,00.jpg" alt="Gerstenberger Olivia Kommentarbild App" title="德国之声记者Olivia Gerstenberger"></a>
-<p>德国之声记者Olivia Gerstenberger</p>
-</div> <p>
-<b>惨痛的失败</b></p>
-<p>
-在得知意大利于1/8决赛中2:0斩落卫冕冠军西班牙后，主教练勒夫在第一时间表示："本届赛事最好的两支球队即将相遇。"意大利主帅孔蒂(Antonio Conte)也有相似的表态。就应该这样！恕我直言，德国可不再需要北爱尔兰、斯洛伐克、乌克兰这样的对手。作为世界杯冠军，德国队如果想要再捧起欧洲杯，就需要战胜那些"强队"。要是德国队一路碰到的都是些弱旅，最终进入了决赛，又会听到人们怎样的评论呢？所以，就要意大利！然后在半决赛中再对垒本届赛事大热门法国。赢得了这些比赛的球队，才能够心安理得地座上欧洲冠军之宝座。</p>
-<p>
-我们当然还记得当年的画面。四年前的半决赛，巴洛特利梅开二度；2006年的本土世界杯，半决赛上皮尔洛给格罗索送出的致命一传。那是惨痛的失败，但伤痛已经过去。皮尔洛早已退役，巴洛特利也已不在意大利阵中。何况现在也还不过是1/4决赛而已。而且，在今年3月的热身赛中，德国队4:1取胜意大利，说明意大利也并非不可逾越。历史数据一边倒，又怎样呢？勒夫说："现在我们有机会扭转局势。"</p>
-<p>
-勒夫说得对！</p>
-<p>
-现在是时候了！</p>
-<p>
-德国队已经准备好了！</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="德国跻身八强 备战意大利" data-id="19358889" data-date="20160627" data-datetime="201606271117">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358342_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei 1 Tor Boateng schießt" title="梦幻开场">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>梦幻开场</h2>
-<p>比赛刚进行了7分钟，德国球队便得以欢呼雀跃：后卫博阿滕从20米开外猛力抽射，进了！
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358339_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei 1. Tor Boateng feiert" title="兴奋难抑">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>兴奋难抑</h2>
-<p>这是博阿滕加入国家队多年来的首粒进球。他知道，该感谢谁：这位后防线主将直接跑向米勒—沃尔法特（Müller-Wohlfahrt）为首的队医组，和专家们紧紧拥抱。多天前，博阿滕小腿肚受伤，米勒•沃尔法特队医组妙手回春，使他及时解除伤痛，得以上场效力。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358345_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei Özil verschießt Elfmeter" title="厄齐尔罚点球惜乎未中">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>厄齐尔罚点球惜乎未中</h2>
-<p>6分钟后，德国队核心球员厄齐尔获得本可让赛事“定乾坤”的绝佳机会：点球。斯洛伐克队球员冲撞德国队前锋戈麦斯（Mario Gomez），波兰主裁马齐尼亚克（Szymon Marciniak）作出正确决定—判罚点球。厄齐尔当仁不让，操刀主罚，将皮球踢向对方球门右角，可惜力量不够大，速度也不够迅疾，球被斯洛伐克门将扑出……
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358363_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei Reaktion Özil Elfmeter" title="锲而不舍">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>锲而不舍</h2>
-<p>厄齐尔并未气馁，立即将点球失利一事抛诸脑后。比赛进行至25分钟，戈麦斯妙传高球，厄齐尔起脚怒射，可惜从左边擦门而过。这自然让他唏嘘再三。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358380_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei Neuer in Aktion" title="诺伊尔精力高度集中">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>诺伊尔精力高度集中</h2>
-<p>上半场接近尾声，统计显示，德国队射门次数是斯洛伐克队的12倍：12比1，占绝对优势。不过，被视为弱方的斯洛伐克队依然随时构成危险：41分钟时，比卡里克（Peter Pekarik）一记妙传，尤拉伊（ Juraj）与德国队新星基米西（Kimmich）争顶得手，皮球直接飞向德国队球门，被门将诺伊尔（Manuel Neuer）飞身扑出。这位世界冠军再度显示了超强实力。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358420_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei 2:0 Tor Gomez " title="边路新星">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>边路新星</h2>
-<p>本场比赛，边锋德拉克斯勒（Julian Draxler）替代格策（Mario Götze）上阵。他似乎从一开始便决心向各方证明，他是更好的左边锋。43分钟时，他在左路带球连续晃过对方数名后卫，将球传出，为前锋戈麦斯作了最佳铺垫，戈麦斯只需将球轻松拨入对方球门。这样，上半时结束时，德国队已两球领先。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358466_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei 3:0 Tor Draxler " title="锦上添花">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>锦上添花</h2>
-<p>之后，德拉克斯勒自己又射入一球。63分钟时，后卫胡莫尔斯（Mats Hummels）助攻成功，德拉克斯勒门前临空劲射，皮球飞入网窝。这位锋线新星在整个比赛过程中的表现无可挑剔，大有长期占据主力地位之势。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19358487_303,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Deutschland vs. Slowakei Spielszene Podolski" title="替补队员获上场机会">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>德国跻身八强 备战意大利</h4>
-<h2>替补队员获上场机会</h2>
-<p>三比零领先的绝对优势地位让主帅勒夫有机会作些试验：波多尔斯基（Lukas Podolski ）、赫韦德斯（Benedikt Höwedes）和施魏因施泰格（Bastian Schweinsteiger）被换上场。鉴于在接下来的四分之一决赛中与意大利队相遇，让这些队员上场“热身”也大有好处。。
-</p>
-<p class="author">
-作者: Joscha Weber
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
