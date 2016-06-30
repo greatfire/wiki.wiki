@@ -140,7 +140,7 @@
 </h2>
 <p>伦敦的女性内衣品牌Marieyat展现了女性内衣的另一种可能性。设计师大胆颠覆传统女性内衣，用极度舒适的面料和不完美的设计风格打造女性的新性感。                Maxime Imbert                                内衣穿坏之后却别具美感，受此启发，毕业于英国中央圣马丁艺术与设计学院的香港设计师Marie Yeung创立了女性内衣品牌Marieyat。她的设计颠覆了以性感为单一标准的传统女性内衣。在Marieyat的产品线中，几乎所有内衣都以柔软的螺纹棉为原料，力求兼顾性感与舒适。Marie的设计中，还注重通过不完美的细节展现残破事物中蕴含的独...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/ikea-recall-tip-over-furniture/" target="nyt-mirror">宜家召回“夺命抽屉柜”，曾致至少6名幼儿死亡</a>
 </h2>
