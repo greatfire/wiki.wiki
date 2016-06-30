@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160630/north-korea-new-agency/" target="nyt-mirror">金正恩再添新头衔，强化个人专制</a>
+</h2>
+<p>朝鲜最高人民会议于周三修宪，成立国务委员会，由金正恩任委员长。该机构取代了此前的朝鲜最高统治机构国防委员会。会议还将金正恩的“并行”路线列为核心国策。                    Wong Maye-E/Associated Press                    周二，朝鲜领导人金正恩被任命为新成立的国务委员会委员长。                    韩国首尔——朝鲜领导人金正恩(Kim Jong-un)将自己置于一个新的执政机关的领导人之位。在朝鲜例行公事的立法机构朝鲜最高人民会议于周三举行的会议上，该机构得以成立。最高人民会议修改了朝鲜的宪法，以便成立被其官方媒...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭警方羁押后住院</a>
 </h2>
 <p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160628/himalayan-viagra-climate-change/" target="nyt-mirror">“喜马拉雅伟哥”日渐稀缺，气候���化惹的祸？</a>
-</h2>
-<p>虫草是一种寄生真菌，被用作壮阳药已有千年历史。在中国沿海城市，虫草售价极其昂贵，发展成了价值数十亿美元的产业。但需求上涨的同时，虫草的供应量近年却剧烈下滑。                Kevin Frayer/Getty Images                今年5月，采摘者在青藏高原上一边爬行一边采集。虫草适宜高海拔、低气温的地区。                                    Kevin Frayer/Getty Images                    今年5月，青藏高原上的女性藏人牧民在清洗虫草。在那里，售卖虫草成了一项主要的收入来源。   ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160628/himalayan-viagra-climate-change/" target="nyt-mirror">“喜马拉雅伟哥”日渐稀缺，气候变化惹的祸？</a>
 </h2>
 <p>虫草是一种寄生真菌，被用作壮阳药已有千年历史。在中国沿海城市，虫草售价极其昂贵，发展成了价值数十亿美元的产业。但需求上涨的同时，虫草的供应量近年却剧烈下滑。                Kevin Frayer/Getty Images                今年5月，采摘者在青藏高原上一边爬行一边采集。虫草适宜高海拔、低气温的地区。                                    Kevin Frayer/Getty Images                    今年5月，青藏高原上的女性藏人牧民在清洗虫草。在那里，售卖虫草成了一项主要的收入来源。   ...</p>
 <p>
