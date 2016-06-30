@@ -118,6 +118,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美���中餐馆的幸运饼干，其实发源于日本？</a>
+</h2>
+<p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆的幸运饼干，其实发源于日本？</a>
 </h2>
 <p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160629/donald-trump-trade-speech/" target="nyt-mirror">特朗普发表反贸易演讲，扬言惩罚中国</a>
 </h2>
 <p>在宾夕法尼亚的演讲中，特朗普扬言要让美国退出TPP和北美自由贸易协定，并对中国商品征收惩罚性关税。他的反贸易言论迎合了白人蓝领男性选民。宾夕法尼亚州莫内森——唐纳德·J·特朗普(Donald J. Trump)周二誓言撕毁国际贸易协定，并对中国的经济行为发起持续的攻击。他和希拉里·克林顿(Hillary Clinton)之间的竞争，由此被塑造成了在强硬的民族主义和“崇拜全球化的领导层”的政策之间的选择。在宾夕法尼亚州西部发表演说时，特朗普回到了经济方面的一系列核心的不满，试图扭转其竞选中已持续数周的不利局面。这些不满从一开始就给他的竞选注入活力。他扬言要让美国退出北美自由贸易协定（North ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/cultural-revolution-mao-china-chenjieren2/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（下）</a>
-</h2>
-<p>文革时候的中国贫穷，物质匮乏，1976年更是农村基层最疯狂的时候。在毛泽东的追悼会上，村民们发现毛像四周的黑纱是上乘的丝绸面料之后，居然忘记悲痛抢了起来。                Li Zhensheng/Contact Press Images                                阅读《70后的文革——那些恐怖的童年记忆（上）》 “打倒毛主席”文革时期，各种标语口号在中国四处流行，最常见的格式就是“打倒×××”，不过谁也没料到，当年晚春的一个下午，一条类似的标语，惊动了无数人。那天傍晚，我和三五位同学放学后，走在回家的山路上，突然，一位高年级的同学指着一块石头...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
