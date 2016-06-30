@@ -32,7 +32,7 @@
 </h2>
 <p>朝鲜最高人民会议于周三修宪，成立国务委员会，由金正恩任委员长。该机构取代了此前的朝鲜最高统治机构国防委员会。会议还将金正恩的“并行”路线列为核心国策。                    Wong Maye-E/Associated Press                    周二，朝鲜领导人金正恩被任命为新成立的国务委员会委员长。                    韩国首尔——朝鲜领导人金正恩(Kim Jong-un)将自己置于一个新的执政机关的领导人之位。在朝鲜例行公事的立法机构朝鲜最高人民会议于周三举行的会议上，该机构得以成立。最高人民会议修改了朝鲜的宪法，以便成立被其官方媒...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭警方羁押后住院</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>英镑暴跌、政客反悔，退欧公投后英国民众陷入困惑和恐慌，甚至请愿要求重新投票。这场“宿醉”般的公投留下的烂摊子要如何收场？                                                英国人在寻求解决办法应对残局。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。点击查看更多作品。欢迎访问其个人网站或在Twitter关注他。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/chinese-textbook-calls-women-who-have-premarital-sex-degenerates/" target="nyt-mirror">中国性教育课本称女性婚前性行为“下贱”</a>
 </h2>
