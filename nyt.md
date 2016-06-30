@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hope-hicks-donald-trump/" target="nyt-mirror">特朗普最信任的美女新闻官</a>
+</h2>
+<p>作为特朗普竞选的新闻秘书，27岁的霍普·希克斯直到去年才首次涉足政治。在混乱的选举中沉着镇定的她是特朗普的密友，也是特朗普与美国媒体大军之间唯一的联络员。                Damon Winter/The New York Times                今年五月，霍普·希克斯在特朗普大厦的一场新闻发布会上。同她的老板一样，希克斯也是一名政治新人。                                                        曾经是一名模特的希克斯，出现在一本针对年轻读者的小说封面上。                           ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/brexit-hong-kong-china/" target="nyt-mirror">一个退欧的英国，还会对香港事务发声吗？</a>
 </h2>
 <p>英国退欧可能给香港经济带来负面影响，进一步政治孤立的可能性则引发伦敦减少干预香港事务的担忧。批评人士称英国并未坚定捍卫联合声明、维护香港自由。                Dylan Martinez/Reuters                1997年7月1日，在香港结束英国殖民统治，回归中国的仪式上，解放军战士升起中国国旗。                北京——“政治自杀的问题在于，你会活着后悔，”英国殖民时期最后一任香港总督彭定康撰写了一篇关于英国公投退出欧盟的文章，称这句格言出自温斯顿·丘吉尔(Winston Churchill)。继续这个话题：就像任何自杀一样，“英国脱欧”也...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160629/chappatte-the-brexit-hangover/" target="nyt-mirror">“宿醉”过后的退欧残局（漫画）</a>
 </h2>
 <p>英镑暴跌、政客反悔，退欧公投后英国民众陷入困惑和恐慌，甚至请愿要求重新投票。这场“宿醉”般的公投留下的烂摊子要如何收场？                                                英国人在寻求解决办法应对残局。帕特里克·恰帕特是《国际纽约时报》评论版漫画师。点击查看更多作品。欢迎访问其个人网站或在Twitter关注他。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/chinese-textbook-calls-women-who-have-premarital-sex-degenerates/" target="nyt-mirror">中国性教育课本称女性婚前性行为“下贱”</a>
-</h2>
-<p>这本高中性教育课本强调婚前性行为“对女孩的身心危害尤为巨大”，在网络上引发强烈抗议。中国性教育严重缺失，即使有基础性教育，传达给女性的信息也通常是禁欲。                Kevin Frayer/Getty Images                本月，北京某公园里的一对情侣。中国学校里的性教育与现实脱节。                北京——女孩发生婚前性行为是下贱。为爱献出身体的女孩会让“征服”她的男孩减少对她的爱。婚前性行为“对女孩的心身危害尤其巨大”。这些论调出自一本获得中国某省级教育部门批准的性教育课本。它们在社交媒体上引发了强烈的抗议。愤怒之下，一名老师将这本名...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
