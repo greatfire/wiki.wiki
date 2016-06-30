@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160630/david-cameron-eu-referendum/" target="nyt-mirror">英国退出之后，如何抢救欧盟</a>
+</h2>
+<p>欧盟召开第一次没有英国首相出席的首脑会议，讨论如何重启欧盟。与会者同意必须有效应对反欧情绪，但应该实行哪些改革，却没有满意的答案。                Stephane De Sakutin/Agence France-Presse — Getty Images                周三，德国总理安格拉·默克尔抵达布鲁塞尔，参加欧盟首脑会议。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    周二，法国总统...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160630/706-youth-space/" target="nyt-mirror">北京青年玩儿自治：现实困境下的706</a>
 </h2>
 <p>“青年空间”的概念从北京五道口辐射至全国各地。在经历一系列波折后，706的运转逐渐稳定。对住客来说，相较于 “小城房”，他们更愿意选择706的一张“大城床”。                Courtesy of 706                706青年空间的运营团队。                                    Courtesy of 706                    706举办的一次沙龙活动。                                        Courtesy of 706                    70...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/china-hong-zhenkuai-five-heroes/" target="nyt-mirror">洪振快律师称“狼牙山五壮士”案是政治审判</a>
 </h2>
 <p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/real-estate/20160629/t29wyg/" target="nyt-mirror">150万美元可以在美国买什么房？</a>
-</h2>
-<p>150万美元左右可在新墨西哥州买到一栋西班牙风格的别墅，在加州买到两间卧室、紧邻国家森林的平层住宅，以及在宾夕法尼亚州买到毗邻名校的五卧住宅。                Robert Reck for The New York Times                这栋位于新墨西哥州阿尔伯克基市的别墅含有一个三卧主楼和一个两卧客楼，其市场价值是150万美元。这栋住宅离街有一定距离，配有一个铁门和大前院。                位于新墨西哥州阿尔伯克基市的西班牙风格别墅。包含一栋三卧主楼和一栋两卧客楼，还配有前庭后院以及喷泉。装修风格奢华大气，所处地理位置极佳，距离市中心仅4英里...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
