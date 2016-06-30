@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JGYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“菲律宾特朗普”正式宣誓就职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）71岁的杜特尔特在总统选战中向选民承诺，将扩大打击犯罪的幅度和深度。他在当选前曾在达沃市担任市长一职长达22年之久。80年代杜特尔特担任达沃市市长以来，当地被处决的刑事犯罪分子人数多达1700人。在选战中，他一再强调，针对菲律宾国内腐败现象、治安问题严重，应使用铁腕手段，严厉处置。他宣称，如果当选，他将致力于在6个月内在全国根绝毒品、刑事犯罪和腐败现象，为此，将不惜建立"死亡执法队"。</p>
+<p>
+杜特尔特在就职典礼上发表讲话时称，他将对犯罪行为发起"毫不留情的"、"持续的"打击，并警告官员们他对腐败行为绝不姑息。反对派和人权人士都对菲律宾未来的人权状况感到担心。因为杜特尔特曾表示将在菲律宾恢复死刑，而且允许警察有针对性地击毙犯罪分子。前任总统阿基诺三世再三表示，杜特尔特担任菲律宾总统可能会把这个国家重新带回独裁时期。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19368236/19259887" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19259887_401,00.jpg" alt="Philippinen Präsidentschaftswahl Wahlplakat Rodrigo Duterte"></a>
+
+</div> <p>
+<b>未谈及南中国海问题</b></p>
+<p>
+据中国媒体报道，中国驻菲律宾大使赵鉴华也出席了杜特尔特的就职仪式。杜特尔特在就职演讲中没有提到南中国海问题。</p>
+<p>
+据观察者网报道，杜特尔特27日在达沃市发表最后一次讲话时曾说："至于西菲律宾海（即中国南海），我们会住口。我们做出任何公开声明之前，都要先等待海牙仲裁庭裁决。所以我们先别插手，必须先跟政府所有人，包括军方在内一起商量。"</p>
+<p>
+昨天（6月29日），菲律宾南海仲裁案仲裁庭书记处对外表示，仲裁庭将于7月12日公布实体问题裁决。仲裁庭建立在菲律宾单方面请求基础上，中国方面多次声明，不接受也不承认仲裁庭管辖和裁决。</p>
+<p>
+观察者网引述《菲律宾商报》的消息称，杜特尔特此前已对中国驻菲律宾大使赵鉴华表示，中国将是他上任后第一个要访问的国家，显示出他对菲中关系的重视。5月16日，中国驻菲律宾大使赵鉴华曾在达沃市会见杜特尔特。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“时尚大臣”特蕾莎·梅宣布角逐首相</a>
 </h2>
 <p>
@@ -1028,59 +1060,6 @@ rechts
 <p>
 是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
 
-<p>
-<b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
-<p>
-<b><i>阅读每日时事通讯，天下大事一览无余！给</i></b><b><i>xinwen@dingyue.info</i></b><b><i>发送一封空白电子邮件就能完成订阅！</i></b></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFQh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">反恐斗争需要恢复普遍义务兵役制？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在恐怖袭击以及其他威胁不断增大的背景下，一项民意调查显示，三分之一的德国人认为有必要恢复德国的普遍兵役制。德新社委托调查机构YouGov于今年6月24日至27日对2054人进行了问讯调查。受访者中，36%的人表示赞同恢复兵役制，49%的人表示反对，15%的人没有表达意见。在德国西部，支持恢复兵役制的比例是37%，高于东部的32%。该调查还显示，受访者年纪越大、受教育程度越低，支持恢复义务兵役制的比例就越高。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%B9%E5%96%84%E5%BE%85%E9%81%87-%E5%90%B8%E5%BC%95%E6%96%B0%E5%85%B5/a-18028419" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">改善待遇 吸引新兵</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>取消兵役制给德国的联邦国防军带来不少麻烦。联邦国防军现在很难征召到高素质的兵源。联邦国防部长冯·德·莱恩提出的改革草案能够解决这一问题呢？ (29.10.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%86%9B%E9%98%9F%E5%8A%A8%E6%89%8B%E6%94%B9%E9%9D%A9-%E4%BC%97%E5%A4%9A%E5%85%B5%E8%90%A5%E5%89%8D%E9%80%94%E6%9C%AA%E5%8D%9C/a-15486027" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国军队动手改革 众多兵营前途未卜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦国防军的改革内容包括减少军人数量，这也将直接影响到德国境内400座兵营的前途。特别是在一些小地方设立的兵营恐怕难逃被关的命运。 (25.10.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%8F%96%E6%B6%88%E4%B9%89%E5%8A%A1%E5%85%B5%E5%BD%B9%E5%88%B6-%E5%BF%97%E6%84%BF%E5%85%B5%E8%BF%9B%E5%85%A5%E5%85%B5%E8%90%A5/a-15210272" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国取消义务兵役制 志愿兵进入兵营</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p> (04.07.2011)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-德国国防部长冯德莱恩对德新社表示，目前还没有看到重新恢复兵役制的理由。她认为，5年前取消了兵役制是一项很好、而且很重要的决定。她说，每年大批年轻男子来到军队受训，只是因为他们非这样做不可， 这一做法早已不适应联邦国防军的要求。</p>
-<p>
-2011年7月1日，德国普遍兵役制在实施55年之后被取消。当时德国联邦政府称，因为国际局势发生了根本的变化，德国在安全与军事政策上不再需要普遍兵役制。不过，在德国的宪法《基本法》里，服兵役的义务仍保留了其原有的地位，也就是说，如果需要，德国联邦议院可以通过修改法律的形式重新引入普遍兵役制，程序相对简单。</p>
-<p>
-是否真的要走到这一步，冯德莱恩认为就目前的情形看完全没有必要。她说，"一支现代化的军队需要素质良好的人才，他们自愿服役，积极性很高，并愿意承担日益繁重与复杂的任务。"不过她承认，这件事落实起来有较大的难度，"在争取最佳大脑的竞争中，作为雇主的德国国防军必须在自由的劳工市场上，在人们的心目中，赢得魅力。"</p>
 <p>
 <b><i>使用我们的</i></b><b><i>App</i></b><b><i>，阅读文章更方便！给</i></b><b><i>yingyong@dingyue.info</i></b><b><i>发送一封空白电子邮件就能得到软件和相关信息！</i></b></p>
 <p>
