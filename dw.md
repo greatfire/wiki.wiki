@@ -159,7 +159,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGdZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">击败执政党 蒙古国人民党夺回权力</a>
 </h2>
