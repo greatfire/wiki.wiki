@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币的危机（上）：中国操盘手</a>
+</h2>
+<p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160630/david-cameron-eu-referendum/" target="nyt-mirror">英国退出之后，如何抢救欧盟</a>
 </h2>
 <p>欧盟召开第一次没有英国首相出席的首脑会议，讨论如何重启欧盟。与会者同意必须有效应对反欧情绪，但应该实行哪些改革，却没有满意的答案。                Stephane De Sakutin/Agence France-Presse — Getty Images                周三，德国总理安格拉·默克尔抵达布鲁塞尔，参加欧盟首脑会议。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    周二，法国总统...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/cultural-revolution-mao-china-chenjieren2/" target="nyt-mirror">70后的文革——那些恐怖的童年记忆（下）</a>
 </h2>
 <p>文革时候的中国贫穷，物质匮乏，1976年更是农村基层最疯狂的时候。在毛泽东的追悼会上，村民们发现毛像四周的黑纱是上乘的丝绸面料之后，居然忘记悲痛抢了起来。                Li Zhensheng/Contact Press Images                                阅读《70后的文革——那些恐怖的童年记忆（上）》 “打倒毛主席”文革时期，各种标语口号在中国四处流行，最常见的格式就是“打倒×××”，不过谁也没料到，当年晚春的一个下午，一条类似的标语，惊动了无数人。那天傍晚，我和三五位同学放学后，走在回家的山路上，突然，一位高年级的同学指着一块石头...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160629/china-hong-zhenkuai-five-heroes/" target="nyt-mirror">洪振快律师称“狼牙山五壮士”案是政治审判</a>
-</h2>
-<p>质疑“狼牙山五壮士”官方版本的历史学者洪振快不承认名誉侵权，将对一审判决提出上诉。他的律师说，审理有明显缺陷，是对言论和学术自由的否定。                Pool photo by Rolex Dela Pena                去年9月，中国军队在北京举行纪念二战胜利70周年的阅兵中行进。阅兵包括一个纪念“狼牙山五壮士”的方队。                                    Provided by Hong Zhenkuai                    洪振快，作为历史学家，他挑战官方对于“狼牙山五壮士”的说法。         ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
