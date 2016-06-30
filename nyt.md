@@ -140,7 +140,7 @@
 </h2>
 <p>日本人把道路施工现场的安全设施和交通锥设计成可爱的卡通人物形象，希望Hello Kitty、猴子，甚至地藏菩萨的造型会减轻人们对交通路障的反感。                Ko Sasaki for The New York Times                本月，东京新宿区一条大街上，以Hello Kitty形象示人的施工围挡。                东京市中心一个夜生活和购物区里的火车站外边有一个工地，戴安全帽、穿荧光背心的工人看上去颇为寻常。不太寻常的是，用以防止行人跌进马路上一个坑洞的围挡物上，悬挂着两个以粉白两色Hello Kitty形象示人的警示牌。这些Hell...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160629/germs-in-the-subway-are-harmless/" target="nyt-mirror">放心，地铁扶手没有那么脏</a>
 </h2>
