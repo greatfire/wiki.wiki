@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JGl7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航出事飞机坠毁前舱内有浓烟</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在埃及航空公司坠机地中海事件发生一个月之后，对黑匣子数据的整理和分析后得以证实，当时机舱内烟雾警报已鸣响。这一情况同该机自动通讯系统（Acars）记录的洗手间内以及机上电子设备出现浓烟的内容相符。这是由埃及领衔的坠机调查委员会周三在开罗公布的内容。但至于飞机坠毁的原因究竟是什么，目前还难以给出答案。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%83%E8%88%AA%E5%A4%B1%E4%BA%8B%E5%AE%A2%E6%9C%BA%E9%BB%91%E5%8C%A3%E5%AD%90%E6%88%96%E5%B7%B2%E6%89%BE%E5%88%B0/a-19298384" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃航失事客机黑匣子或已找到</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>埃及民航部本周三表示，已测到疑似坠毁的埃航MS804客机黑匣子的信号，这对找出失事原因至关重要。 (01.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9F%83%E5%8F%8A%E5%AE%A2%E6%9C%BA%E5%9D%A0%E6%AF%81%E5%89%8D%E7%96%91%E6%9C%89%E7%81%AB%E8%AD%A6/a-19274294" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃及客机坠毁前疑有火警</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周四凌晨失事坠毁的埃及航空MS804航班，其部分残骸目前已经被发现，但是黑匣子目前还没有影踪。而卫星照片则发现了长达2公里的疑似油迹。一名航空专家对德国之声透露，飞机坠毁前，系统曾向地面发送了火警信息。 (20.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E7%9A%84%E5%8F%AF%E8%83%BD%E6%80%A7%E8%BE%83%E5%A4%A7/a-19269363" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“恐怖袭击的可能性较大”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一架埃及航空MS804客机周四凌晨在从巴黎飞往开罗的途中坠毁，目前对客机残骸的搜寻还在继续。埃及方面称，飞机因恐怖袭击坠毁的可能性比技术故障要大。 (19.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+调查委员会还公布，出事飞机前舱部分事发时温度很高，而且发现了烟雾灰尘迹象。这个黑匣子记录了这架空客A320飞机从巴黎起飞直至飞行高度达到11250米之后的过程。到目前为止，出事飞机的全部飞行记录都得到恢复。另一个黑匣子是声音记录，对它的修理过程还在继续。</p>
+<p>
+此前，埃及方面宣布，飞机坠入地中海之前，曾有两次急速改变方向。</p>
+<p>
+今年5月19日，埃及航空公司的这架飞机载有包括机组人员在内的共66人从巴黎飞往开罗，在地中海上空坠毁。机上人员全部遇难。6月中旬两个黑匣子被打捞上来，但破损程度很严重。后经法国专家对飞行黑匣子进行修理之后做出了分析。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！<br>
+阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGjz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟：英国别想“随意点菜”</a>
 </h2>
 <p>
@@ -168,7 +219,7 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <em>使用我们的App</em><em>，阅读文章更方便！给yingyong@dingyue.info</em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGYu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“菲律宾特朗普”正式宣誓就职</a>
 </h2>
@@ -963,51 +1014,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyo</a></em><a href="mailto:yingyong@dingyue.info"><em>ng@dingyue.info</em></a><em>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFUf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德绍命案：嫌犯继父调任警校管理层</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中德意志电台周四（6月28日）的报道称，涉嫌杀害李洋洁凶手的继父Jörg S.将被调任至阿舍尔斯莱（Aschersleben ）的警察专科学校任职。报道引述德绍市所在的萨克森-安哈尔特州内政部一名发言人的话称，"目前正在准备跟调任有关的工作，而且很快就会完成。"</p>
-<p>
-报道称，这是一所培训警察学员和为现任警员提供进修的学校。但男嫌犯的继父Jörg S.并不负责培训学生，而是进入学校管理层工作。</p>
-<p>
-男嫌犯的继父和母亲曾因为在遇害中国女生李洋洁追悼会的第二天为新开张酒吧举行庆祝仪式遭停职。萨安州内政部长施塔尔克内希特（Holger Stahlknecht）6月初宣布，立即停止男嫌犯的继父Jörg S.德绍警察分局局长的职务，禁止其继续领导该局的工作。理由是，"Jörg S.的做法不符合道德标准，及作为警界领导层应起到的模范作用。"</p>
-<p>
-6月18日，德绍东部警察总局下达禁令，禁止男嫌犯的母亲以副业形式担任酒吧老板。</p>
-<p>
-一个月前，在德绍留学的中国女生李洋洁遇害，涉嫌凶手是一对20岁的德国情侣。据警方的尸体报告显示，李洋洁曾遭性侵。而男嫌犯父母的警务身份是否在该案中起到"作用"，至今仍受到争议。警方仍在对案件搜证调查的过程中。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19364129/19257191" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19257191_401,00.jpg" alt="Deutschland Frauenleiche in Dessau gefunden Spurensuche" title="5月13日德绍警方在犯罪现场展开调查"></a>
-<p>5月13日德绍警方在犯罪现场展开调查</p>
-</div> <p>
-<b>市长：担心城市名声</b></p>
-<p>
-上周，德绍市长皮特·库拉斯（Peter Kuras）在接受德国中德意志电台的采访时表示，李洋洁命案在德绍引起的震动很大，事实上当地民众至今还未摆脱命案的阴影。库拉斯表示，"对这一暴行感到震惊"。</p>
-<p>
-当被记者问及是否担心德绍的名声，尤其是在中国，这座城市现在被认为是一座恐怖之城时，库拉斯说，"对该事件的大规模报道已经伤害到这座城市。即使再有多少城市形象公关公司也无法弥补了……"</p>
-<p>
-库拉斯认为，一些草率的报道，也让外界对德绍产生了一些情绪，甚至激怒了当地人。但他并不反对对案件的进展进行真实的报道。</p>
-<p>
-<b>律师："两嫌犯或面临最高15年或终身监禁"</b></p>
-<p>
-新闻媒体的报道是一方面，有关案情存在的众多疑点引发的争议又是另一回事。李洋洁父母聘请的柏林律师斯文·培茨纳（Sven Peitzner）近日在接受中德意志报的采访时表示，李洋洁父亲本身也是警察，遇害者父母对调查人员提出很多智慧且有理有据的问题，希望能够得到解答。</p>
-<p>
-有凶案辩护经验的律师培茨纳还表示，这两个嫌犯有高度可疑，但是也在调查初级阶段，还不能做出评判。至于嫌犯的父母，作为警务工作者是否对案件进行干预？他表示，"我们必须进行深入调查，其中暴露出一个或多个疑点。在获得的材料中，也有一些蹊跷之处。"</p>
-<p>
-在问及如果两名嫌犯最终被定罪，将面临怎样的刑罚时，培茨纳表示，两名嫌犯是青少年。法院必须首先审查青少年司法是否适用于这两人。如果适用，并且这两名嫌犯最终被定罪，那么两人将面临最高10的刑期，情节严重者最高可达15年。如果适用于成人刑法，两人可能面临终身监禁。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
