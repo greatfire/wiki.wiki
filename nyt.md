@@ -134,7 +134,7 @@
 </h2>
 <p>150万美元左右可在新墨西哥州买到一栋西班牙风格的别墅，在加州买到两间卧室、紧邻国家森林的平层住宅，以及在宾夕法尼亚州买到毗邻名校的五卧住宅。                Robert Reck for The New York Times                这栋位于新墨西哥州阿尔伯克基市的别墅含有一个三卧主楼和一个两卧客楼，其市场价值是150万美元。这栋住宅离街有一定距离，配有一个铁门和大前院。                位于新墨西哥州阿尔伯克基市的西班牙风格别墅。包含一栋三卧主楼和一栋两卧客楼，还配有前庭后院以及喷泉。装修风格奢华大气，所处地理位置极佳，距离市中心仅4英里...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/cartoons-keep-order-at-japanese-construction-sites/" target="nyt-mirror">在日本，施工现场也要“卡哇伊”</a>
 </h2>
