@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时尚大臣特蕾莎·梅宣布角逐首相</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）59岁的内政大臣特蕾莎·梅（Theresa May)和卡梅伦一样支持留欧，但在公投宣传战中扮演了较为低调、寻求和解的角色。</p>
+<p>
+在为《泰晤士报》撰写的客座文章中，特蕾莎·梅宣布将竞选保守党党魁。她写道："在上周公投之后，我们的国家需要一个强大的、经受过考验的领导来带领我们度过一个经济和政治上不稳定的时期，为我们离开欧盟谈判出最好的条件。"她说，在她的领导下，政府将启动"大刀阔斧的社会改革"，"让英国成为一个为每个人服务的国家"。</p>
+<p>
+特蕾莎·梅还针对"脱欧"推手前伦敦市长鲍里斯•约翰逊(Boris Johnson)"一些人必须知道，政府不是一场游戏，而是对人民生活产生真正影响的严肃的事。"</p>
+<p>
+今天上午，特蕾莎·梅将在摄像机前发表声明。</p>
+<p>
+<b>担任内政大臣时间最长的人</b></p>
+<p>
+特蕾莎·梅1956年10月1日出生在英国萨塞克斯郡伊斯特本市，曾就读英国牛津大学。1997年首次当选英国议会议员，2002年7月成为英国保守党首位女主席。2010年5月，卡梅伦出任首相后，特蕾莎·梅被任命为内政大臣和妇女与平等事务大臣。2012年她辞去妇女与平等事务大臣一职。2014年7月，卡梅伦重组内阁后，特蕾莎·梅继续留任内政大臣至今，成为英国近50年来担任内政大臣一职时间最长的人。</p>
+<p>
+特蕾莎·梅着装考究时尚、酷爱高跟鞋，在移民问题上属于强硬派，常被人拿来和铁娘子撒切尔夫人做比较。曾有民调显示，卡梅伦内阁中，特蕾莎·梅是最受欢迎的内阁成员。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367983/19361383" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19361383_404,00.jpg" alt="Großbritannien EU-Referendum - Boris Johnson" title="蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一"></a>
+<p>蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一</p>
+</div> 
+<p>
+<b>党内支持率领先</b></p>
+<p>
+特蕾莎·梅最大的竞争对手将是前伦敦市长鲍里斯•约翰逊。他预计本周四宣布参加竞选。而前国防部长福克斯（Lianm Fox）也表示，他将于今天正式宣布参加保守党党魁的角逐。据YouGov民调机构为《泰晤士报》所作的一项调查，如果特蕾莎·梅和鲍里斯成为最终的两名首相候选人，前者在保守党中的支持率为55%，后者只有38%。</p>
+<p>
+6月23日的英国公投以脱欧派的胜利降下帷幕后，首相卡梅伦宣布将于9月初离任。保守党表示，该党党魁以及英国首相的人选更替应在今年9月2日前完成。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGUs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 安全措施有漏洞？</a>
 </h2>
 <p>
@@ -77,7 +117,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGQT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾海峡的“冰川时代”</a>
 </h2>
@@ -1068,53 +1108,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFK5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尘埃落地需时日 欧盟迎接“新纪元”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在周二的欧盟特别峰会结束后，欧盟理事会主席图斯克表示，欧盟国家和政府领导人"对尘埃落地需要一些时间表示理解"。但他同时表示，欧盟国家和政府领导人仍然希望英国尽快递交退盟声明。</p>
-<p>
-峰会当天的总结中只有一句话提到退盟公投："英国首相向欧盟理事会通报了英国公投的结果。"</p>
-<p>
-欧盟委员会主席容克表示，他不能理解那些呼吁退盟，之后却完全无法告知欧盟他们准备怎么做的人。他希望那些赞成英国脱欧的人已经有了一个方案。</p>
-<p>
-容克还谈到，卡梅伦在晚宴上说，他认为来自欧盟的移民问题对英国脱欧公投结果负有责任。但容克表示，他却认为并非如此。在他看来，卡梅伦自己应该对现在的公投结果负责："如果一个人年复一年地指责欧盟这不对、那不对，那么最后就不要惊讶选民相信了这样的说法。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363473/19362307" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19362307_404,00.jpg" alt="Brüssel Brexit Gipfel David Cameron und Jean-Claude Juncker " title="卡梅伦和欧委会主席容克"></a>
-<p>卡梅伦和欧委会主席容克</p>
-</div> 
-<p>
-<b>默克尔：英国退欧不可逆转</b></p>
-<p>
-德国总理默克尔表示，她认为英国脱欧现在已没有逆转的可能性，对每个人来说，认识现实才是好的选择。在被问及她是否对卡梅伦感到生气时，默克尔说："怨恨或者生气不属于政治行动的范畴。"她还说，和即将卸任的英国首相的谈话是在"严肃、同志般的气氛"中进行的。</p>
-<p>
-卡梅伦本人在其最后一次峰会晚宴上表示，希望英国今后也和欧盟保持最近紧密的经济联系，但他看来，要做到这一点关键是欧盟要对自由迁徙权进行改革。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363473/19362300" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19362300_404,00.jpg" alt="Brüssel Brexit Gipfel Premierminister David Cameron"></a>
-
-</div> 
-<p>
-<b>新纪元</b></p>
-<p>
-周三的欧盟特别峰会已经没有卡梅伦的一席之地。欧盟已经宣布将在9月举行新的特别峰会，届时也不会有英国人参加。</p>
-<p>
-欧洲央行行长德拉吉已对英国退盟的经济后果发出警告。据外交圈传来的消息，德拉吉警告说，欧元区的增长今后三年里将比预期下降0.3%到0.5%。 英国经济增长放缓降对欧元区产生影响。法国总统奥朗德在峰会上表示，如果英国人继续希望欧盟敞开大门，那就必须接受四项自由选择，不可能只享受货物、服务和资金流动自由，而对人员流动自由关闭大门。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
