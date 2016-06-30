@@ -32,7 +32,7 @@
 </h2>
 <p>朝鲜最高人民会议于周三修宪，成立国务委员会，由金正恩任委员长。该机构取代了此前的朝鲜最高统治机构国防委员会。会议还将金正恩的“并行”路线列为核心国策。                    Wong Maye-E/Associated Press                    周二，朝鲜领导人金正恩被任命为新成立的国务委员会委员长。                    韩国首尔——朝鲜领导人金正恩(Kim Jong-un)将自己置于一个新的执政机关的领导人之位。在朝鲜例行公事的立法机构朝鲜最高人民会议于周三举行的会议上，该机构得以成立。最高人民会议修改了朝鲜的宪法，以便成立被其官方媒...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭警方羁押后住院</a>
 </h2>
@@ -128,7 +128,7 @@
 </h2>
 <p>美国宇航局的探测器“朱诺号”经过漫长的飞行，即将进入木星轨道，探测太阳系最大的行星。“朱诺”的飞行任务也可能为研究地球起源提供线索。                    NASA                    朱诺号探测器在6月21捕获的木星及其若干卫星的影像。木星是画面右侧的黄色星球。                                        Patrick H. Corkery/Lockheed Martin                    2010年，处于组装和测试阶段的朱诺号。                                     ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160629/donald-trump-trade-speech/" target="nyt-mirror">特朗普发表反贸易演讲，扬言惩罚中国</a>
 </h2>
