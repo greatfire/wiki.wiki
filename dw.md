@@ -87,7 +87,7 @@
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGQ7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案裁决日期敲定 中国重申不接受立场</a>
 </h2>
@@ -126,7 +126,7 @@
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFuk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中企收购购法兰克福哈恩机场交易或生变</a>
 </h2>
@@ -161,7 +161,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JFtT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两岸沟通机制中断 台湾反应不一</a>
 </h2>
