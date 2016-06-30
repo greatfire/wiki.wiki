@@ -17,6 +17,68 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JGUs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 安全措施有漏洞？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)土耳其政府圈内消息称，袭击者总共有3人，其中1人最先混入机场国际出发大厅，并且在安检处引爆自杀式炸弹，导致候机楼陷入一片混乱。此时，第二名袭击者趁乱进入航站楼，在出发大厅的二楼又引爆了一枚炸弹。第三名袭击者则是在航站楼外进行了自杀式爆炸袭击，据猜测，他的袭击目标可能是正在四散奔逃的人群。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E9%81%AD%E9%81%87%E5%8D%8A%E5%B9%B4%E6%9D%A5%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%80%E8%85%A5%E6%81%90%E8%A2%AD/a-19363456" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔遭遇半年来第三次血腥恐袭</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其最大机场—伊斯坦布尔阿塔图尔克国际机场自杀式恐袭事件已导致41人丧生，其中包括一名中国人。目前，没有组织或个人声称对袭击事件负责。安卡拉指控“伊斯兰国”制造了此次血腥事件，呼吁国际社会采取一致行动。
+(29.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E6%9C%BA%E5%9C%BA%E5%8F%91%E7%94%9F%E8%87%AA%E6%9D%80%E5%BC%8F%E7%82%B8%E5%BC%B9%E8%A2%AD%E5%87%BB/a-19363198" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔机场发生自杀式炸弹袭击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其伊斯坦布尔机场周二晚发生两起爆炸袭击造成严重伤亡，当局称两名袭击者引爆了身上的炸弹。 (28.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此前，曾有政府内部人士透露，3名袭击者并没有通过安检措施进入航站楼内部。但是据现场目击者以及社交网站上流传的视频显示，至少有一名袭击者进入了航站楼内部。</p>
+<p>
+在周二晚间(6月28日)发生的伊斯坦布尔机场爆炸案中，迄今已经造成了42人死亡、239人丧生。与此同时，土耳其政府则并不承认其安全工作有疏漏。总理耶伊尔德勒姆(Binali Yildirim)说，不论是出发大厅还是到达大厅，都没有安全缺陷。他还透露，初步线索显示，袭击可能是由极端恐怖组织"伊斯兰国"发动的。</p>
+<p>
+这也是今年初以来发生在伊斯坦布尔的第四起严重恐怖袭击。虽然面临多次指控，"伊斯兰国"至今却没有承认对土耳其的任何一起袭击案负责。一连串的恐怖事件已经给土耳其的旅游业造成了巨大困扰，今年5月该国的入境游客数量比去年同期下滑了34.7%。通常，夏季是欧洲游客前往土耳其的旅游旺季。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367986/19191860" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19191860_404,00.jpg" alt="Deutschland Berlin Gökay Sofuoglu Türkische Gemeinde Deutschland" title="在德土耳其人联合会主席索夫奥戈卢"></a>
+<p>在德土耳其人联合会主席索夫奥戈卢</p>
+</div> <p>
+<b>在德土耳其裔：切勿双重标准</b></p>
+<p>
+德国国内的土耳其裔团体则呼吁欧洲展现更多的团结。在德土耳其人联合会主席索夫奥戈卢（Gökay Sofuoglu）周四在接受《莱茵邮报》采访时说："只要恐怖袭击不是发生在欧洲人自己的家门口，欧洲就不把恐怖主义看作头等大事。这个错误太常见了。"他指出，各国应当停止互相指责，而应当在反恐斗争中齐心协力，否则，"伊斯兰国"等恐怖组织会进一步发展壮大。</p>
+<p>
+本周三晚上，柏林市中心的勃兰登堡门打出了土耳其国旗色灯光。柏林市长穆勒(Michael Müller)穆勒表示，这是为了向柏林的友好城市伊斯坦布尔展示团结。</p>
+<p>
+德国执政党基民盟议员勒特根(Norbert Röttgen)此间则再次呼吁，土耳其应当松动其充满争议的反恐法案。担任德国议会外交委员会主席的勒特根指出，反恐法案不能成为立法打击反对派的遮羞布。他还说，土耳其的安全形势令人担忧，恐怖袭击愈发频繁；这说明恐怖势力与土耳其军警的冲突正在不断激化。</p>
+<p>
+另据德国《图片报》获得的内部消息，欧盟委员会正在考虑改变其对土耳其的强硬立场。此前，欧盟方面一直坚持，土耳其必须先放松其反恐法案，才能获得免签待遇。《图片报》称，本周四，欧盟委员会副主席提莫曼斯（Frans Timmermans）将与土耳其外长恰武什奥卢(Mevlüt Cavusoglu)会晤，就可能的妥协方案进行磋商。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGQT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：台湾海峡的“冰川时代”</a>
 </h2>
 <p>
@@ -1053,64 +1115,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JFJo?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土最大机场恐袭事件造成惨重伤亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）多名男性自杀式袭击者当地时间周二（6月28日）晚间在伊斯兰布尔阿塔图尔克（Atatürk）国际机场制造血腥袭击事件，造成重大人员伤亡。当局代表和目击者称，在攻击者不断接近候机大楼、警方对之开火后，袭击者点爆了身上的炸药。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363456/19363310" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19363310_404,00.jpg" alt="Türkei Explosionen und Schüsse am Flughafen in Istanbul " title="爆炸发生后，人们纷纷逃离候机大楼"></a>
-<p>爆炸发生后，人们纷纷逃离候机大楼</p>
-</div>
-<p>伊斯坦布尔市长沙欣（Vasip Sahin）称，共有3名袭击者；土耳其总理耶尔德勒姆（Binali Yildirim）在袭击事件发生后访问现场时表示，有36人丧生；司法部长波兹达格（Bekir Bozdag）此前称，有147人受伤。外界目前尚不知道遇难者的身份。</p>
-<p>
-首批线索显示，恐怖组织"伊斯兰国"是袭击主犯。</p>
-<p>
-袭击事件发生后，阿塔图尔克国际机场关闭，来自全球各地的航班转飞其它机场。包括德国、美国在内，许多国家航空管理当局取消了飞往伊斯坦布尔所有机场的航班。</p>
-<p>
-阿塔图尔克机场位于伊斯坦布尔欧洲部分，为土耳其最大机场，是通向世界各地的重要中转站。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363456/19363392" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19363392_404,00.jpg" alt="Türkei Premierminister Binali Yildirim" title="土耳其总理耶尔德勒姆"></a>
-<p>土耳其总理耶尔德勒姆</p>
-</div> 
-<p>
-震惊</p>
-<p>
-伊斯坦布尔机场恐袭事件引起国际社会强烈震惊。联邦德国总理默克尔发表声明，对遇难者及其家属表示同情。正在布鲁塞尔参加欧盟特别峰会的默克尔称，这是恐怖主义的又一次阴险行为，让她深为震惊。德国外交部称，目前没有迹象显示遇难者中有德国公民。联合国秘书长潘基文最强烈谴责伊斯坦布尔国际机场恐袭行为，要求尽快抓获幕后策划者，绳之以法。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19363456/19363199" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19363199_404,00.jpg" alt="Türkei Explosionen und Schüsse am Flughafen in Istanbul " title="阿塔图尔克国际机场是土耳其最大航空枢纽"></a>
-<p>阿塔图尔克国际机场是土耳其最大航空枢纽</p>
-</div> 
-<p>
-土耳其总统埃尔多安在强烈谴责袭击事件时，呼吁国际社会采取坚定态度，共同行动，应对恐怖主义威胁。埃尔多安称，他希望，伊斯坦布尔机场恐袭事件能在全世界，尤其是在西方国家那里，成为共同打击恐怖主义组织道路上的一个里程碑，一个转折点。埃尔多安表示，此次袭击行为所针对的不仅是7900万土耳其人，而且也是地球上的所有公民。</p>
-<p>
-谁在幕后策划？</p>
-<p>
-今年以来，土耳其国内已发生数次自杀式袭击事件。西方安全机构猜测，昨天的袭击事件可能是遭禁的土耳其库尔德工人党（PKK）的分支"ＴＡＫ（库尔德自由之鹰）"所为，也可能是恐怖主义民兵组织"伊斯兰国"。</p>
-<p>
-3星期前，6月7日，"库尔德自由之鹰"在伊斯坦布尔市中心从事袭击，导致11人丧生，是今年以来在伊斯坦布尔的第三次血腥袭击事件。该组织随后还对外国人发出警告，要求他们不要来土耳其旅游。今年一月，在伊斯坦布尔市中心发生的"伊斯兰国"发动的自杀式袭击事件中，有12名德国游客丧生。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
