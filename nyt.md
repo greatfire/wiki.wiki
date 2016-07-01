@@ -50,7 +50,7 @@
 </h2>
 <p>70多年前，80多个犹太人被纳粹逼迫焚烧、掩埋同胞的尸体。为了逃离大屠杀，他们用了76天，在这座乱葬坑下用双手和汤匙挖出了一条逃亡隧道，最终仅12人成功逃生。                Ezra Wolfinger for NOVA                被逼迫进行工作的犹太劳工从立陶宛维尔纽斯附近的乱葬坑挖出一条隧道，通往附近的森林。                一组考古学家与地图绘制者表示，他们在立陶宛发现了一处被人遗忘的隧道，它是70多年前由80多个犹太人为了从纳粹大屠杀逃生，几乎徒手挖出来的。这处名叫波纳尔(Ponar)的立陶宛遗址分布着大量墓穴与乱葬坑，纳粹大屠杀期间，...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160701/bitcoin-china-part2/" target="nyt-mirror">比特币战争（下）：从投机到掌控大型矿池</a>
 </h2>
@@ -75,6 +75,12 @@
 <p>越南政府证实，台湾一家钢铁厂排放的有毒化学品造成越南沿海鱼类大批死亡，村民误食死鱼后病倒。越南政府向肇事工厂索赔5亿美元。越南人谴责政府事发后隐瞒信息。                Kham/Reuters                越南政府办公厅主任梅进勇（右）称，越南将就台塑河静钢铁公司的化学品泄漏寻求5亿美元的赔偿。                曼谷——越南政府打破了其对4月份大批鱼类死亡事件的沉默，于周四表示，此次沿海地区灾难的原因是一家台湾拥有的钢铁厂向海洋排放化学品造成的，排放的化学品中包括氰化物。越南政府办公厅主任梅晋勇表示，政府正在向台塑河静钢铁公司索赔5亿美元的赔偿，...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/stop-bashing-gmo-foods-more-than-100-nobel-laureates-say/" target="nyt-mirror">百名诺奖得主联署，呼吁绿色和平停止反转基因</a>
+</h2>
+<p>这109名科学家大部分是物理学、化学或医学领域的获奖者，他们发表公开信支持转基因生物和粮食，是满足全球人口需求的安全的办法；批评绿色和平发出大量错误信息。                Jagadeesh Nv/European Pressphoto Agency                一位农民在孟山都公司位于印度班加罗尔中心的花椰菜地劳作。                上百名诺贝尔奖获得者向绿色和平组织(Greenpeac)发出了一个讯息：不要再抨击转基因生物。这109名诺贝尔奖获得者在发布于网上的一封信中表示，转基因生物和粮食是满足不断膨胀的全球人口需求的一种安全的办法。这封信本...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160630/falun-gong-queens-federal-lawsuit/" target="nyt-mirror">法轮功是邪教吗？纽约华人为此上法庭</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/hillary-clinton-donald-trump-trade-china/" target="nyt-mirror">关于对华贸易，特朗普和希拉里争着放狠话</a>
 </h2>
 <p>受经济民粹主义的推动和地缘政治压力，美国两党的总统候选人都威胁对中国实施更严厉的贸易政策。分析人士猜测，新任美国总统可能真会兑现其中一些承诺。                Dinuka Liyanawatte/Reuters                一艘集装箱船停靠在斯里兰卡的一座中方投资的港口。中国及亚洲地区数以百万计的工作岗位，都取决于美国是否愿意从中国进口商品。                                    Hilary Swift for The New York Times                    周二，稳获共和党总统提名的唐纳德·J·特...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">披萨让中国人吃下了“臭”奶酪</a>
-</h2>
-<p>由于乳制品不是中国的主流饮食，所以奶酪在这里并不好卖。消费者觉得奶酪是“奇怪的臭东西”，也不知道该怎么吃。然而对于披萨等美式快餐的爱好，让奶酪在中国销量大增。                Illustration by Tamara Shopsin / Love_Life / Boarding1Now / iStock.com                                中国可能是世界上最难卖奶酪的地方，但刘洋还是尝试了——而西方快餐可能是他的救星。几十年来，中国主流饮食中并没有乳制品这一项——没有黄油、没有牛奶、没有奶酪，统统都没有。据说90%的中国人都有乳糖不耐症。所以...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
