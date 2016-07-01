@@ -56,7 +56,7 @@
 </h2>
 <p>对新资产的渴望和赌博心态让中国人迅速投身比特币交易市场，严重的投机引发了政府干预。随后，中国企业将兴趣转移到挖掘比特币上。如今他们掌控着最有影响力的矿池。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Sim Chi Yin for The New York Times                    比特大陆的创始人吴忌寒。在中国，比特大陆...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币战争（上）：中国操盘手</a>
 </h2>
