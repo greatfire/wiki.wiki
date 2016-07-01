@@ -17,6 +17,42 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHcW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港七一不太平！中联办外多名男子遭拘</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"本土民主前线"、"香港民族党"、"青年新政策"等多个香港本土派团体发出号召，7月1日晚间前往中联办门口举行集会抗议。据港媒透露，截至当地时间周五晚9时，警方共拘捕了3名男子。</p>
+<p>
+警方怀疑其中至少1名身穿黑衣的男子带有攻击性武器。香港《南华早报》报道，该名男子被警员押上警车，但警方没有透露该男子携带的是何武器，有消息称，男子疑藏有刀具。被拘捕者年龄在18至23岁间。</p>
+<p>
+还有消息称，晚上7点集会开始前，中联办附近可以看到数百名警员。警方派出大量警力戒备。</p>
+<p>
+警方截查示威区内的抗议者及附近居民的身份证，询问其个人信息，及检查随身物品。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19372304/19337313" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19337313_401,00.jpg" alt="Hongkong Pressekonferenz Lam Wing-kee " title="林荣基曾说，有港民支持就不担心人身安全。"></a>
+<p>林荣基曾说，有港民支持就不担心人身安全。</p>
+</div> <p>
+集会发起人之一青年新政的召集人梁颂恒对香港《头条日报》表示，此次集会的目的是声援铜锣湾书店店长林荣基，而本港唯一对口单位是中联办，所以在中联办外举行集会。</p>
+<p>
+梁颂恒批评，"警方的反应过于敏感，令我们无法将意见直接反馈中联办"。</p>
+<p>
+有到场记者称，截至晚上9点，有5名示威者手持英龙狮旗在示威区挥扬后离去。也有目击者称，听到有人高喊"香港独立"的口号。还有10名左右的港民。</p>
+<p>
+香港民族党和本土民主前线在社交网站表示，由于集会地点持续有大量警力，令集会难以进行，正与各方商讨下一步动作。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHcW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港七一不消停！中联办外多名男子遭拘</a>
 </h2>
 <p>
@@ -51,7 +87,7 @@
 
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHbh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约对手-“华约组织”何以消亡</a>
 </h2>
@@ -127,7 +163,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHVd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决奥地利大选“不算数”</a>
 </h2>
@@ -461,7 +497,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHEr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港书商林荣基缺席七一游行</a>
 </h2>
@@ -884,59 +920,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGdZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">击败执政党 蒙古国人民党夺回权力</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）蒙古国人民党曾在2008年至2012年间执政，执政时期，蒙古局势稳定。尤其在2010年至2012年期间，煤矿、铜矿、稀土矿产丰富的蒙古国吸引了大量外国投资者。据中国方面数据，2011年，蒙古的GDP同比增长17.3%，吸引外商直接投资为46亿美元，创下历史最高水平。</p>
-<p>
-然而，情况在2012年发生逆转。当年5月，蒙古政府颁布一项法律，对外商进入采矿、银行等行业进行诸多行限制，影响了外资进入。民主党2012年6月选举获胜上台后，虽于2013年9月颁布了新的《投资法》，但此举未能止住外商投资大幅减少的势头。全球稀土价格的下滑，中国对煤炭和铜的需求量下降，也沉重打击了蒙古经济。因此，自2012年以来，该国吸引的外资不断下降，经济发展陷入困境，贫穷人口增加。</p>
-<p>
-<b>民主党受到选民惩罚</b></p>
-<p>
-本周三的议会选举是对民主党的一次"惩戒"。该党在国家大呼拉尔中的议席从37个锐减至9席。蒙古国总理其米德·赛汗比勒格(Chimediin Saikhanbileg)和议会主席赞达呼·恩赫包勒德（Zandaakhuu Enkhbold）都被"踢"出议会。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19368525/19367872" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19367872_404,00.jpg" alt="Mongolei Parlamentswahlen Badmaanyambuugiin Bat-Erdene Sieger" title="人民党候选人在选举中获得总共76个议席中的65席"></a>
-<p>人民党候选人在选举中获得总共76个议席中的65席</p>
-</div> <p>
-经济学人智库的分析师约翰·马瑞特（John Marrett)评论说，"蒙古人民党的压倒性胜利显示出公众明显将经济困境怪罪于现在执政的民主党。"</p>
-<p>
-经过修改的蒙古选举法阻止独立候选人和小党展开竞选。本次选举中，人民革命党获得了一席，独立候选人、通俗民歌歌手Samand Javkhlan也获得一席。</p>
-<p>
-<b>提振经济是当务之急</b></p>
-<p>
-幅员辽阔的蒙古国只有300万人口。国际货币基金组织预测，蒙古国今年的经济增长将为0.4%，而在民主党掌权前的2011年，该国的经济增长率达到17.5%。自2012年以来，蒙古国发行了大量主权借贷。今年3月，信用评级机构穆迪将该国的评级展望降至负面，原因包括借贷增加、财政不平衡加剧以及矿山收益滑坡等等。</p>
-<p>
-蒙古国一半以上的人口在30岁以下，在快速变化的后苏联时期长大。周三，在人民党总部外，一群年轻人庆祝人民党的胜利。一位名叫贝基（Begi)的选民说："我等待这一天已经很久了。我不相信民主党，因为他们把我们的国家搞垮了。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19368525/19363281" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19363281_404,00.jpg" alt="Mongolei Parlamentswahlen Plakatte" title="经济成为本次蒙古议会选战首要议题"></a>
-<p>经济成为本次蒙古议会选战首要议题</p>
-</div> <p>
-按照蒙古国法律，议会中的大党负责组建新政府并任命总理和议会发言人。本次议会选举是该国1990年实现和平民主转型后的第7次。</p>
-<p>
-<b>对华经济将扮演何种角色？</b></p>
-<p>
-蒙古国位于中、俄两个大国之间。2014年8月，中国国家主席习近平对蒙古进行了国事访问，将中蒙关系提升为全面战略伙伴关系。新华网2014年的报道中称，蒙古国90%出口是输往中国，此外，中国也是蒙古国最大投资国，在蒙登记的外企中，中资近一半。</p>
-<p>
-然而，随着中国经济增长放缓，国际原材料价格下降。蒙古方面对中国拉动该国经济增长的期望显然没有实现。</p>
-<p>
-就在习近平访问蒙古国后不久，俄罗斯总统普京也对蒙古国进行了访问。双方签署从军事技术合作到免除两国签证制度等15个协议。分析认为，此次访问更多是为平衡中国对蒙古国的影响力，对蒙古国经济的促进并未起到明显作用。<br></p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
