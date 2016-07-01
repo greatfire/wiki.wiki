@@ -56,7 +56,7 @@
 </h2>
 <p>对新资产的渴望和赌博心态让中国人迅速投身比特币交易市场，严重的投机引发了政府干预。随后，中国企业将兴趣转移到挖掘比特币上。如今他们掌控着最有影响力的矿池。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Sim Chi Yin for The New York Times                    比特大陆的创始人吴忌寒。在中国，比特大陆...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币战争（上）：中国操盘手</a>
 </h2>
@@ -68,7 +68,7 @@
 </h2>
 <p>尸检结果显示，雷洋死于窒息，推翻了此前警方关于他死于心脏病的说法。检方还指出，警方拘留雷洋后有不当行为，还曾阻碍其死因调查。两名警察涉嫌玩忽职守罪被捕。北京——北京的检察部门周四说，两名警察因涉嫌玩忽职守罪已被逮捕，他们的行为导致一名29岁的男子在被拘留期间死亡。这是官方对警察采取的一次不同寻常的行动。北京市人民检察院公布了雷洋的尸检鉴定意见，结果显示，这名男子的死因是窒息死亡，而警方于5月7日将雷洋拘留后有不当行为。检察部门还表示，在社交媒体对雷洋的死亡表示强烈抗议之后，警方曾对其死因调查进行阻碍。当时，警方称，雷洋在回派出所的警车上心脏病发作，被送往医院后，他被宣布死亡。检察院在其微博帐号...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160701/vietnam-formosa-ha-tinh-steel/" target="nyt-mirror">台湾工厂污水毒死海鱼，越南为生态灾难索赔</a>
 </h2>
@@ -136,15 +136,15 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160630/706-youth-space/" target="nyt-mirror">北京青年玩儿自治：现实困境下的706</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160630/david-cameron-eu-referendum/" target="nyt-mirror">英国���出之后，如何抢救欧盟</a>
 </h2>
-<p>“青年空间”的概念从北京五道口辐射至全国各地。在经历一系列波折后，706的运转逐渐稳定。对住客来说，相较于 “小城房”，他们更愿意选择706的一张“大城床”。                Courtesy of 706                706青年空间的运营团队。                                    Courtesy of 706                    706举办的一次沙龙活动。                                        Courtesy of 706                    70...</p>
+<p>欧盟召开第一次没有英国首相出席的首脑会议，讨论如何重启欧盟。与会者同意必须有效应对反欧情绪，但应该实行哪些改革，却没有满意的答案。                Stephane De Sakutin/Agence France-Presse — Getty Images                周三，德国总理安格拉·默克尔抵达布鲁塞尔，参加欧盟首脑会议。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    周二，法国总统...</p>
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-internet-lu-wei/" target="nyt-mirror">互联网掌门人鲁炜去职</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160630/706-youth-space/" target="nyt-mirror">北京青年玩儿自治：现实困境下的706</a>
 </h2>
-<p>中央网信办主任将由“政治明星”徐麟接任。鲁炜继续留任中宣部副部长。官方报道未提及未来任何新的任命，鲁炜将获升迁还是失势，一时只能猜测。                Pool photo by Ted S. Warren                左起：中国互联网的看门人鲁炜，中国国家主席习近平，Facebook首席执行官马克·扎克伯格。三人去年在微软位于华盛顿雷德蒙德的总部中会面。                北京——官方媒体周三报道说，中国互联网的直言不讳的掌门人将离任，他领导了中国政府日益强化网络监视和审查的全球努力。鲁炜最有名的一顶帽子是中国互联网沙皇，他的离任出乎分析人士的意料...</p>
+<p>“青年空间”的概念从北京五道口辐射至全国各地。在经历一系列波折后，706的运转逐渐稳定。对住客来说，相较于 “小城房”，他们更愿意选择706的一张“大城床”。                Courtesy of 706                706青年空间的运营团队。                                    Courtesy of 706                    706举办的一次沙龙活动。                                        Courtesy of 706                    70...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
