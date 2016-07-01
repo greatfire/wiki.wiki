@@ -17,6 +17,95 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场的中国买家难道是个骗子？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)上海市浦东新区曹路镇民雷路319号，这是"上海国青投资管理公司"（Shanghai Guo Qing Investment Company）的注册地址。公司法人代表Zhu Qing同时也是上海益谦公司的大股东。早前表示即将收购德国法兰克福-哈恩机场的国青公司自称是"中国国内建筑行业的领军企业"。</p>
+<p>
+但是，所谓的"上海国青投资管理公司"在互联网上根本无法找到，建筑行业内部也未曾有人听说过这家企业。德广联驻上海记者因此决定前往公司的注册地址一探究竟。</p>
+<p>
+从上海市中心出发，驱车行驶了一个半小时之后，记者终于抵达了目的地。令人惊讶的是，眼前呈现的是一间德国大陆集团(又译德国马牌)的轮胎门店，坐落在一片工业区当中。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370664" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370664_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。"></a>
+<p>民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。</p>
+</div> <p>
+<b>诈骗公司？</b></p>
+<p>
+轮胎商店的一名员工向记者问道："你们也是受骗上当的投资者？"这时，记者才确信，这个门牌号里确实登记有一家投资公司。</p>
+<p>
+这名员工介绍说，那家投资公司和他们有着相同的地址，"因此来找那家公司的人总是先来问我们。"</p>
+<p>
+轮胎商店的其他几名员工也表示，那些来找国青公司的人，都是来讨个说法的，"有些人都给这家公司投了钱。今年来的人已经少一些了；去年年底的时候，几乎每天都会来人，每天都来两三拨。来的人都很恼怒，投的钱都打了水漂。他们是在网上做的投资，但到这里却找不到人。后来都去找警察了。" </p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370668" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370668_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。"></a>
+<p>房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。</p>
+</div> <p>
+<b>无影无踪</b></p>
+<p>
+记者仍然不甘心，想要碰碰运气。从房屋的一处边门进入，可以上到二楼，国青公司应该就在这里。但是记者在屋内屋外都找不到任何国青公司的标志，也没有门铃。即便敲门，房间内也没有任何动静。</p>
+<p>
+一名住在这幢楼里的居民对记者表示，他曾经看到过那间房间内的模样，里面除了隔墙什么都没有。没有家具，没有文件，就是一间空办公室。他说，自从他2014年搬到这里起，就经常见到有人来此找国青公司。</p>
+<p>
+根据中国工商部门的文件，"上海国青投资管理公司"是2015年11月才成立的；但是就记者在民雷路319号所见，这家诈骗公司的历史肯定还要更久远些。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%BA%A4%E6%98%93%E6%88%96%E7%94%9F%E5%8F%98/a-19365746" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企收购法兰克福哈恩机场交易或生变</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国一家无名企业收购法兰克福哈恩机场的交易可能出现变数。机场的主要股权方德国莱法州政府表示，将推迟做出最终决定的时限。而另外两家竟购的中国企业实力和名气显然要大得多。 (29.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法兰克福-哈恩机场的中国买家究竟是谁？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>收购法兰克福-哈恩机场股份的上海益谦公司既没有网站，也没有企业商标。ARD电台记者实地走访了该公司总部，发现里头陈设简单，完全看不出其经营内容。 (26.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：中国商人购买法兰克福-哈恩机场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>位于德国莱法州的法兰克福-哈恩机场是否将改变其不景气的命运？ 一位中国投资商显然对此充满信心。据德新社报道，上海一家贸易公司购买了法兰克福-哈恩机场。
+(06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>公司到底在哪？</b></p>
+<p>
+登记在民雷路319号的企业，和宣称要收购法兰克福-哈恩机场的企业究竟是不是同一家？如果不是，那为什么这家企业又能够在民雷路319号注册？他们在这里可是连一间办公室都没有。这家神秘企业究竟在哪里？</p>
+<p>
+根据中国工商部门的文件，以及德国莱法州政府提供的信息，上海国青投资管理公司的企业地址就是民雷路319号。但是就记者在现场所见，该地址根本就没有这家企业，此前的地址信息都是错的。</p>
+<p>
+没有标牌、没有门铃，甚至没有办公室。德广联驻上海记者在实地走访后发现，之前宣称买下了法兰克福-哈恩机场的中国投资公司，兴许就压根不存在。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHEJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台海军误射飞弹 恰逢中共庆祝建党95周年</a>
 </h2>
 <p>
@@ -102,7 +191,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHDi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟行情看跌   标普下调其信用等级</a>
 </h2>
@@ -169,7 +258,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JH8C?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">PMI临界点徘徊        中国经济下行压力加大</a>
 </h2>
@@ -755,68 +844,6 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 6月23日的英国公投以脱欧派的胜利降下帷幕后，首相卡梅伦宣布将于9月初离任。保守党表示，该党党魁以及英国首相的人选更替应在今年9月2日前完成。<br><br>
 使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！<br>
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGUs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭 安全措施有漏洞？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)土耳其政府圈内消息称，袭击者总共有3人，其中1人最先混入机场国际出发大厅，并且在安检处引爆自杀式炸弹，导致候机楼陷入一片混乱。此时，第二名袭击者趁乱进入航站楼，在出发大厅的二楼又引爆了一枚炸弹。第三名袭击者则是在航站楼外进行了自杀式爆炸袭击，据猜测，他的袭击目标可能是正在四散奔逃的人群。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E9%81%AD%E9%81%87%E5%8D%8A%E5%B9%B4%E6%9D%A5%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%A1%80%E8%85%A5%E6%81%90%E8%A2%AD/a-19363456" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔遭遇半年来第三次血腥恐袭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其最大机场—伊斯坦布尔阿塔图尔克国际机场自杀式恐袭事件已导致41人丧生，其中包括一名中国人。目前，没有组织或个人声称对袭击事件负责。安卡拉指控“伊斯兰国”制造了此次血腥事件，呼吁国际社会采取一致行动。
-(29.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%B8%83%E5%B0%94%E6%9C%BA%E5%9C%BA%E5%8F%91%E7%94%9F%E8%87%AA%E6%9D%80%E5%BC%8F%E7%82%B8%E5%BC%B9%E8%A2%AD%E5%87%BB/a-19363198" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">伊斯坦布尔机场发生自杀式炸弹袭击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其伊斯坦布尔机场周二晚发生两起爆炸袭击造成严重伤亡，当局称两名袭击者引爆了身上的炸弹。 (28.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此前，曾有政府内部人士透露，3名袭击者并没有通过安检措施进入航站楼内部。但是据现场目击者以及社交网站上流传的视频显示，至少有一名袭击者进入了航站楼内部。</p>
-<p>
-在周二晚间(6月28日)发生的伊斯坦布尔机场爆炸案中，迄今已经造成了42人死亡、239人丧生。与此同时，土耳其政府则并不承认其安全工作有疏漏。总理耶伊尔德勒姆(Binali Yildirim)说，不论是出发大厅还是到达大厅，都没有安全缺陷。他还透露，初步线索显示，袭击可能是由极端恐怖组织"伊斯兰国"发动的。</p>
-<p>
-这也是今年初以来发生在伊斯坦布尔的第四起严重恐怖袭击。虽然面临多次指控，"伊斯兰国"至今却没有承认对土耳其的任何一起袭击案负责。一连串的恐怖事件已经给土耳其的旅游业造成了巨大困扰，今年5月该国的入境游客数量比去年同期下滑了34.7%。通常，夏季是欧洲游客前往土耳其的旅游旺季。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367986/19191860" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19191860_404,00.jpg" alt="Deutschland Berlin Gökay Sofuoglu Türkische Gemeinde Deutschland" title="在德土耳其人联合会主席索夫奥戈卢"></a>
-<p>在德土耳其人联合会主席索夫奥戈卢</p>
-</div> <p>
-<b>在德土耳其裔：切勿双重标准</b></p>
-<p>
-德国国内的土耳其裔团体则呼吁欧洲展现更多的团结。在德土耳其人联合会主席索夫奥戈卢（Gökay Sofuoglu）周四在接受《莱茵邮报》采访时说："只要恐怖袭击不是发生在欧洲人自己的家门口，欧洲就不把恐怖主义看作头等大事。这个错误太常见了。"他指出，各国应当停止互相指责，而应当在反恐斗争中齐心协力，否则，"伊斯兰国"等恐怖组织会进一步发展壮大。</p>
-<p>
-本周三晚上，柏林市中心的勃兰登堡门打出了土耳其国旗色灯光。柏林市长穆勒(Michael Müller)穆勒表示，这是为了向柏林的友好城市伊斯坦布尔展示团结。</p>
-<p>
-德国执政党基民盟议员勒特根(Norbert Röttgen)此间则再次呼吁，土耳其应当松动其充满争议的反恐法案。担任德国议会外交委员会主席的勒特根指出，反恐法案不能成为立法打击反对派的遮羞布。他还说，土耳其的安全形势令人担忧，恐怖袭击愈发频繁；这说明恐怖势力与土耳其军警的冲突正在不断激化。</p>
-<p>
-另据德国《图片报》获得的内部消息，欧盟委员会正在考虑改变其对土耳其的强硬立场。此前，欧盟方面一直坚持，土耳其必须先放松其反恐法案，才能获得免签待遇。《图片报》称，本周四，欧盟委员会副主席提莫曼斯（Frans Timmermans）将与土耳其外长恰武什奥卢(Mevlüt Cavusoglu)会晤，就可能的妥协方案进行磋商。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
