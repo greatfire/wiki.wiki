@@ -32,7 +32,7 @@
 </h2>
 <p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/china-lei-yang-police-arrested/" target="nyt-mirror">雷洋尸检结果公布，两名警察涉玩忽职守被捕</a>
 </h2>
