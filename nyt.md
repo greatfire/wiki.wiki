@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160701/boris-johnson-the-years-of-a-clown/" target="nyt-mirror">退欧派小丑最后的表演</a>
+</h2>
+<p>在毁了老校友卡梅伦的政治生涯、摧垮了英国经济，还可能导致英国分裂之后，鲍里斯·约翰逊宣布他不会留下来收拾残局。                Chip Somodevilla/Getty Images                鲍里斯·约翰逊在伦敦一座火车站里从一个站台跑去另一个站台。                伦敦——一辈子装成小丑，到头来别人就会相信你是小丑。4月的时候，英国投票选择离开欧盟看上去还是很遥远的事，两家报纸进行了一次民调，询问读者最愿意跟哪个政治人物一起吃个饭。当时刚刚宣布支持英国脱欧的鲍里斯·约翰逊(Boris Johnson)优势明显：38%的受访者选了他，工党领...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160701/c01lens-aiweiwei/" target="nyt-mirror">“纽约客”艾未未和曼哈顿街头的80年代</a>
 </h2>
 <p>20世纪八九十年代，艾未未活跃在纽约街头，是个地地道道的“纽约客”。在街头以作画为生的同时，他的黑白照片定格了中外艺术家的日常生活，和一个躁动不安的纽约。                Ai Weiwei, courtesy of Three Shadows Photography Art Center and Chambers Fine Art                1986年，东三街的公寓。王颖和谭盾。                现年58岁的艾未未是当今中国在世界范围内知名度最高的行为艺术家。而将时钟拨回到20世纪八九十年代，艾未未活跃在纽约的街头，是个地地道道的“纽约客”。时...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币的危机（上）：中国操盘手</a>
 </h2>
 <p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160630/david-cameron-eu-referendum/" target="nyt-mirror">英国退出之后，如何抢救欧盟</a>
-</h2>
-<p>欧盟召开第一次没有英国首相出席的首脑会议，讨论如何重启欧盟。与会者同意必须有效应对反欧情绪，但应该实行哪些改革，却没有满意的答案。                Stephane De Sakutin/Agence France-Presse — Getty Images                周三，德国总理安格拉·默克尔抵达布鲁塞尔，参加欧盟首脑会议。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    周二，法国总统...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
