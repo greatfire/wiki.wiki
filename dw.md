@@ -64,7 +64,7 @@ rechts
 阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JH45?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">山西一二把手同期调离 罕见洗牌引猜测</a>
 </h2>
@@ -106,7 +106,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JH06?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊斯坦布尔恐袭线索指向“伊斯兰国”</a>
 </h2>
