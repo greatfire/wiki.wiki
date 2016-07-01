@@ -100,6 +100,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭���方羁押后住院</a>
+</h2>
+<p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才���遭警方羁押后住院</a>
 </h2>
 <p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">披萨让中国人吃下了“臭”奶酪</a>
-</h2>
-<p>由于乳制品不是中国的主流饮食，所以奶酪在这里并不好卖。消费者觉得奶酪是“奇怪的臭东西”，也不知道该怎么吃。然而对于披萨等美式快餐的爱好，让奶酪在中国销量大增。                Illustration by Tamara Shopsin / Love_Life / Boarding1Now / iStock.com                                中国可能是世界上最难卖奶酪的地方，但刘洋还是尝试了——而西方快餐可能是他的救星。几十年来，中国主流饮食中并没有乳制品这一项——没有黄油、没有牛奶、没有奶酪，统统都没有。据说90%的中国人都有乳糖不耐症。所以...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">披萨让中国���吃下了“臭”奶酪</a>
 </h2>
 <p>由于乳制品不是中国的主流饮食，所以奶酪在这里并不好卖。消费者觉得奶酪是“奇怪的臭东西”，也不知道该怎么吃。然而对于披萨等美式快餐的爱好，让奶酪在中国销量大增。                Illustration by Tamara Shopsin / Love_Life / Boarding1Now / iStock.com                                中国可能是世界上最难卖奶酪的地方，但刘洋还是尝试了——而西方快餐可能是他的救星。几十年来，中国主流饮食中并没有乳制品这一项——没有黄油、没有牛奶、没有奶酪，统统都没有。据说90%的中国人都有乳糖不耐症。所以...</p>
 <p>
