@@ -32,7 +32,7 @@
 </h2>
 <p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/britain-conservative-party/" target="nyt-mirror">退欧领袖约翰逊“不玩了”，谁来接替卡梅伦？</a>
 </h2>
