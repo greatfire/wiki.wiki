@@ -32,7 +32,7 @@
 </h2>
 <p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/britain-conservative-party/" target="nyt-mirror">退欧领袖约翰逊“不玩了”，谁来接替卡梅伦？</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>70多年前，80多个犹太人被纳粹逼迫焚烧、掩埋同胞的尸体。为了逃离大屠杀，他们用了76天，在这座乱葬坑下用双手和汤匙挖出了一条逃亡隧道，最终仅12人成功逃生。                Ezra Wolfinger for NOVA                被逼迫进行工作的犹太劳工从立陶宛维尔纽斯附近的乱葬坑挖出一条隧道，通往附近的森林。                一组考古学家与地图绘制者表示，他们在立陶宛发现了一处被人遗忘的隧道，它是70多年前由80多个犹太人为了从纳粹大屠杀逃生，几乎徒手挖出来的。这处名叫波纳尔(Ponar)的立陶宛遗址分布着大量墓穴与乱葬坑，纳粹大屠杀期间，...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160701/bitcoin-china-part2/" target="nyt-mirror">比特币战争（下）：从投机到掌控大型矿池</a>
 </h2>
