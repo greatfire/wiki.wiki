@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/holocaust-ponar-tunnel-lithuania/" target="nyt-mirror">他们用双手和勺子挖出隧道，逃脱纳粹大屠杀</a>
+</h2>
+<p>70多年前，80多个犹太人被纳粹逼迫焚烧、掩埋同胞的尸体。为了逃离大屠杀，他们用了76天，在这座乱葬坑下用双手和汤匙挖出了一条逃亡隧道，最终仅12人成功逃生。                Ezra Wolfinger for NOVA                被逼迫进行工作的犹太劳工从立陶宛维尔纽斯附近的乱葬坑挖出一条隧道，通往附近的森林。                一组考古学家与地图绘制者表示，他们在立陶宛发现了一处被人遗忘的隧道，它是70多年前由80多个犹太人为了从纳粹大屠杀逃生，几乎徒手挖出来的。这处名叫波纳尔(Ponar)的立陶宛遗址分布着大量墓穴与乱葬坑，纳粹大屠杀期间，...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160701/bitcoin-china-part2/" target="nyt-mirror">比特币战争（下）：从投机到掌控大型矿池</a>
 </h2>
 <p>对新资产的渴望和赌博心态让中国人迅速投身比特币交易市场，严重的投机引发了政府干预。随后，中国企业将兴趣转移到挖掘比特币上。如今他们掌控着最有影响力的矿池。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Sim Chi Yin for The New York Times                    比特大陆的创始人吴忌寒。在中国，比特大陆...</p>
@@ -38,7 +44,7 @@
 </h2>
 <p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/china-lei-yang-police-arrested/" target="nyt-mirror">雷洋尸检结果公布，两名警察涉玩忽职守被捕</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20151106/c06db-bitcoin/" target="nyt-mirror">比特币再次大涨，中国需求激增</a>
 </h2>
 <p>虚拟货币比特币价值近期翻了一番，出现2014年初以来的最大涨幅。部分原因是来自中国的投资热情高涨，股市下跌和庞氏骗局刺激了比特币的投机行为。                Laura Morton for The New York Times                旧金山的Coinbase是美国最大的比特币交易所，米哈·瑞贝米克是那里的工程师。传统银行一直在密切关注着这种虚拟货币。                经过一段较长时期的平静之后，虚拟货币比特币(Bitcoin)的价格再次出现飙升。有迹象表明，中国和华尔街对它产生了新的兴趣，从而催生了一波新的投机狂潮。最近几周，比特币的价格一...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hope-hicks-donald-trump/" target="nyt-mirror">特朗普最信任的美女新闻官</a>
-</h2>
-<p>作为特朗普竞选的新闻秘书，27岁的霍普·希克斯直到去年才首次涉足政治。在混乱的选举中沉着镇定的她是特朗普的密友，也是特朗普与美国媒体大军之间唯一的联络员。                Damon Winter/The New York Times                今年五月，霍普·希克斯在特朗普大厦的一场新闻发布会上。同她的老板一样，希克斯也是一名政治新人。                                                        曾经是一名模特的希克斯，出现在一本针对年轻读者的小说封面上。                           ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
