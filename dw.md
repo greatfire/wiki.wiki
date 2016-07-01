@@ -37,7 +37,7 @@
 [摘编自其它媒体，不代表德国之声观点]<br><br></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHcW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港七一不太平！中联办外多名男子遭拘</a>
 </h2>
