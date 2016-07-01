@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHn0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉国首都发生武装分子劫持人质事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间周六深夜，8到9名武装分子冲进达卡使馆区的一家西班牙餐厅"Holey Artisan Bakery"，并劫持了顾客和员工作人质。在与警方的交火中3名警察受伤。据当地媒体报道，其中1人在送往医院的途中抢救无效死亡。</p>
+<p>
+<b>警方准备强攻</b></p>
+<p>
+孟加拉国警察部队负责人Benzir Ahmed透露，人质中也包括多名外国人。截至目前，警方已同劫持者进行谈判，试图让人质获救。应该很快就展开下一步强攻。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19372954/19372865" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19372865_401,00.jpg" alt="Bangladesch Anschlag Schießerei in Dhaka" title="警方封锁现场"></a>
+<p>警方封锁现场</p>
+</div> <p>
+警方还透露，目前袭击者在餐厅劫持了约20名人质。警察和安全部队已封锁餐厅及其附近地区。这家餐厅靠近卡塔尔使馆，是一间受外国人欢迎的西班牙餐厅。</p>
+<p>
+一些员工成功从餐厅逃出。其中一人对当地电视台表示，攻击者在展开袭击时高喊"真主伟大"。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHkt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：哈恩机场成德国女州长一块心病</a>
 </h2>
 <p>
@@ -826,57 +856,6 @@ rechts
 马克斯普朗克学院人口学研究所的朔尔茨（Rembrandt Scholz)认为，德国社会对生儿育女的态度不太友善，其结果是许多妇女只能满足于有一个孩子。40年多年来，德国每年的死亡人数一直高于出生人数。人口学家认为，为了填补出生和死亡人数之间的差距，德国每年至少需要30万移民才能维持现有人口数量。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGl7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">埃航出事飞机坠毁前舱内有浓烟</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在埃及航空公司坠机地中海事件发生一个月之后，对黑匣子数据的整理和分析后得以证实，当时机舱内烟雾警报已鸣响。这一情况同该机自动通讯系统（Acars）记录的洗手间内以及机上电子设备出现浓烟的内容相符。这是由埃及领衔的坠机调查委员会周三在开罗公布的内容。但至于飞机坠毁的原因究竟是什么，目前还难以给出答案。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%83%E8%88%AA%E5%A4%B1%E4%BA%8B%E5%AE%A2%E6%9C%BA%E9%BB%91%E5%8C%A3%E5%AD%90%E6%88%96%E5%B7%B2%E6%89%BE%E5%88%B0/a-19298384" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃航失事客机黑匣子或已找到</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>埃及民航部本周三表示，已测到疑似坠毁的埃航MS804客机黑匣子的信号，这对找出失事原因至关重要。 (01.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9F%83%E5%8F%8A%E5%AE%A2%E6%9C%BA%E5%9D%A0%E6%AF%81%E5%89%8D%E7%96%91%E6%9C%89%E7%81%AB%E8%AD%A6/a-19274294" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">埃及客机坠毁前疑有火警</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周四凌晨失事坠毁的埃及航空MS804航班，其部分残骸目前已经被发现，但是黑匣子目前还没有影踪。而卫星照片则发现了长达2公里的疑似油迹。一名航空专家对德国之声透露，飞机坠毁前，系统曾向地面发送了火警信息。 (20.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%81%90%E6%80%96%E8%A2%AD%E5%87%BB%E7%9A%84%E5%8F%AF%E8%83%BD%E6%80%A7%E8%BE%83%E5%A4%A7/a-19269363" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“恐怖袭击的可能性较大”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>一架埃及航空MS804客机周四凌晨在从巴黎飞往开罗的途中坠毁，目前对客机残骸的搜寻还在继续。埃及方面称，飞机因恐怖袭击坠毁的可能性比技术故障要大。 (19.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-调查委员会还公布，出事飞机前舱部分事发时温度很高，而且发现了烟雾灰尘迹象。这个黑匣子记录了这架空客A320飞机从巴黎起飞直至飞行高度达到11250米之后的过程。到目前为止，出事飞机的全部飞行记录都得到恢复。另一个黑匣子是声音记录，对它的修理过程还在继续。</p>
-<p>
-此前，埃及方面宣布，飞机坠入地中海之前，曾有两次急速改变方向。</p>
-<p>
-今年5月19日，埃及航空公司的这架飞机载有包括机组人员在内的共66人从巴黎飞往开罗，在地中海上空坠毁。机上人员全部遇难。6月中旬两个黑匣子被打捞上来，但破损程度很严重。后经法国专家对飞行黑匣子进行修理之后做出了分析。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
