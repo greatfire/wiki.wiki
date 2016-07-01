@@ -32,7 +32,7 @@
 </h2>
 <p>海牙国际法庭周三称，将于7月12日对南海问题作出裁决。中国外交部发布声明，称将拒绝接受该仲裁庭做出的任何裁决。该裁决将决定中国对南海争议水域的主权是否合法。                Francis R. Malasig/European Pressphoto Agency                今年6月在菲律宾，民众在马尼拉以南城市马卡蒂的中国领事馆前抗议北京在南海提出的领海主张。                北京——周三，位于海牙的常设仲裁法院(Permanent Court of Arbitration)表示它将于7月12日宣布对中国和菲律宾就南海问题产生的一桩有争议的案子...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/holocaust-ponar-tunnel-lithuania/" target="nyt-mirror">他们用双手和勺子挖出隧道，逃脱纳粹大屠杀</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>对新资产的渴望和赌博心态让中国人迅速投身比特币交易市场，严重的投机引发了政府干预。随后，中国企业将兴趣转移到挖掘比特币上。如今他们掌控着最有影响力的矿池。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Sim Chi Yin for The New York Times                    比特大陆的创始人吴忌寒。在中国，比特大陆...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币战争（上）：中国操盘手</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>尸检结果显示，雷洋死于窒息，推翻了此前警方关于他死于心脏病的说法。检方还指出，警方拘留雷洋后有不当行为，还曾阻碍其死因调查。两名警察涉嫌玩忽职守罪被捕。北京——北京的检察部门周四说，两名警察因涉嫌玩忽职守罪已被逮捕，他们的行为导致一名29岁的男子在被拘留期间死亡。这是官方对警察采取的一次不同寻常的行动。北京市人民检察院公布了雷洋的尸检鉴定意见，结果显示，这名男子的死因是窒息死亡，而警方于5月7日将雷洋拘留后有不当行为。检察部门还表示，在社交媒体对雷洋的死亡表示强烈抗议之后，警方曾对其死因调查进行阻碍。当时，警方称，雷洋在回派出所的警车上心脏病发作，被送往医院后，他被宣布死亡。检察院在其微博帐号...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160701/vietnam-formosa-ha-tinh-steel/" target="nyt-mirror">台湾工厂污水毒死海鱼，越南为生态灾难索赔</a>
 </h2>
