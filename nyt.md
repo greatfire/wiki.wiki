@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160701/new-york-city-overcrowded-sidewalks/" target="nyt-mirror">纽约的烦恼：人行道大拥堵</a>
+</h2>
+<p>在人口850万的纽约城，人行道越来越拥挤不堪。行色匆匆的上班族和成千上万的游客汇成汹涌的人流。焦躁情绪酿成摩擦，不耐烦的行人走上汽车道。                Victor J. Blue for The New York Times                在曼哈顿下城，本月的一个晚高峰期间，行人涌入第七大道。地方社区委员会去年做的一个调查显示，在最受居民关注的问题中，拥挤的人行道位居榜首。                                    Victor J. Blue for The New York Times                    为了...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160701/boris-johnson-the-years-of-a-clown/" target="nyt-mirror">退欧派小丑最后的表演</a>
 </h2>
 <p>在毁了老校友卡梅伦的政治生涯、摧垮了英国经济，还可能导致英国分裂之后，鲍里斯·约翰逊宣布他不会留下来收拾残局。                Chip Somodevilla/Getty Images                鲍里斯·约翰逊在伦敦一座火车站里从一个站台跑去另一个站台。                伦敦——一辈子装成小丑，到头来别人就会相信你是小丑。4月的时候，英国投票选择离开欧盟看上去还是很遥远的事，两家报纸进行了一次民调，询问读者最愿意跟哪个政治人物一起吃个饭。当时刚刚宣布支持英国脱欧的鲍里斯·约翰逊(Boris Johnson)优势明显：38%的受访者选了他，工党领...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才���遭警方羁押后住院</a>
 </h2>
 <p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币的危机（上）：中国操盘手</a>
-</h2>
-<p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>

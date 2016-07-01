@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHIy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">退欧公投 德国能搞吗？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）自从英国人投票赞成退出欧盟以来，其它欧盟国家也有越来越多的公民要求就退盟举行公投。一次民调结果表明，6000名受访的欧洲人中，45%的人希望对自己的国家是否继续留在欧盟举行公投。<br><br>
+德国右翼政党选项党就宣布，如果他们能够在2017年大选中成功进入联邦议院，将致力于在德国举行退盟公投。勃兰登堡州选项党议员威泽（Franz Wiese）表示，“如果选项党明年进入联邦议院，退盟公投将是最重要的议事日程之一。”<br><br>
+德国左翼党同样主张欧盟有个新的开端，要求就“欧洲未来”展开讨论并举行公投。不过左翼党主席瓦根克奈希特（Sahra Wagenknecht）主张德国人就欧洲问题，例如就一些欧洲协定举行公投，而不是立刻就是否退盟进行全民表决。瓦根克奈希特对《世界报》表示，“我认为，让公民有机会就诸如TTIP协议或者其他的一些欧洲协定进行表决很重要。”</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19371092/19351761" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19351761_404,00.jpg" alt="London EU Referendum Brexit Symbolbild" title="英国人对退盟的态度与德国人截然不同"></a>
+<p>英国人对退盟的态度与德国人截然不同</p>
+</div>
+<p><br><br><strong>国家层面的直接民主</strong><br><br>
+德国联邦宪法规定，不允许在全联邦范围内举行具有约束力的公投。海德堡宪法问题专家厉平斯基（Uwe Lipinski）向德国之声表示，只有修改了宪法，德国才有可能就退盟举行公投。他强调，第一步必须是在联邦范围内实行“直接民主”之后，政府或议会才能组织这样的公投。<br><br>
+德国的16个联邦州对举行公投有着各自不同的规定。而在全联邦范围内，只有在两个非常特殊的情况下才能举行公投。一个是颁布新宪法，或者是重新划分联邦州，两者都需要公民表决做出决定。<br><br>
+1949年至1959年担任德国联邦总统的特奥多尔·霍伊斯（Theodor Heuss）曾在1948年将直接民主称为对“每一位煽动者的奖励”。当时二战结束不久。宪法问题专家厉平斯基认为在二战结束70多年后的今天，到了考虑修改宪法的时候。他认为瑞士和德国各联邦州的公民自决权是积极的例子。<br><br></p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19371092/15672381" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15672381_404,00.jpg" alt="Symbolbild Verfassung Grundgesetz Deutschland" title="德国基本法不允许举行有约束力的全民公投"></a>
+<p>德国基本法不允许举行有约束力的全民公投</p>
+</div>
+<p>民间组织“更多民主”（Mehr Demokratie）长期以来一直要求德国能够举行国家层面的公投。该组织在其网站上抱怨政府的政策让公民只能面对既成事实。上层作出决定，议会只是“点头通过”而已。<br><br><strong>亲欧盟的德国人</strong><br><br>
+在英国举行公投几天前进行的一次民调结果显示，德国人对退盟的考虑与英国人截然不同。根据民调结果，79%的德国人反对退盟。支持退盟者只有17%，而且这些人中选项党的支持者占60%。<br><br>
+2012年欧元危机令欧洲遭受重创时，联邦财政部长朔依布勒（Wolfgang Schäuble）曾表示，估计德国人不久就必须就一部新宪法举行公投。他认为现有基本法的局限性很快就会有所体现，德国将有越来越多的事情依赖欧盟决定。而海德堡宪法问题专家厉平斯基认为，德国现在就已经处于这种状况。</p>
+<p>
+<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br><br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHJV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场：收购疑云 益谦公司自称"很努力"</a>
 </h2>
 <p>
@@ -45,7 +82,7 @@ Wang Kyle还表示，公司往往为一个工程就投入数十万员工。但�
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场的中国买家难道是个骗子？</a>
 </h2>
@@ -861,37 +898,6 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前伦敦市长宣布弃选 “时尚大臣”角逐首相</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）“脱欧”推手前伦敦市长鲍里斯•约翰逊（Boris Johnson）被视为接替卡梅伦担任首相的热门人选之一。然而，本周四，他却宣布不参加竞选。约翰逊表示，在和同事进行讨论并对议会的情况进行分析后，他决定不参加首相角逐。</p>
-<p>
-59岁的内政大臣特蕾莎·梅（Theresa May)则在为《泰晤士报》撰写的客座文章中，布将竞选保守党党魁。她和卡梅伦一样支持留欧，但在公投宣传战中扮演了较为低调、寻求和解的角色。特蕾莎·梅写道："在上周公投之后，我们的国家需要一个强大的、经受过考验的领导来带领我们度过一个经济和政治上不稳定的时期，为我们离开欧盟谈判出最好的条件。"她还说，在她的领导下，政府将启动"大刀阔斧的社会改革"，"让英国成为一个为每个人服务的国家"。<br>
-针对前伦敦市长鲍里斯•约翰逊，特蕾莎·梅还写道，“一些人必须知道，政府不是一场游戏，而是对人民生活产生真正影响的严肃的事。"<br>
-担任内政大臣时间最长的人<br>
-特蕾莎·梅1956年10月1日出生在英国萨塞克斯郡伊斯特本市，曾就读英国牛津大学。1997年首次当选英国议会议员，2002年7月成为英国保守党首位女主席。2010年5月，卡梅伦出任首相后，特蕾莎·梅被任命为内政大臣和妇女与平等事务大臣。2012年她辞去妇女与平等事务大臣一职。2014年7月，卡梅伦重组内阁后，特蕾莎·梅继续留任内政大臣至今，成为英国近50年来担任内政大臣一职时间最长的人。<br>
-特蕾莎·梅着装考究时尚、酷爱高跟鞋，在移民问题上属于强硬派，常被人拿来和铁娘子撒切尔夫人做比较。曾有民调显示，卡梅伦内阁中，特蕾莎·梅是最受欢迎的内阁成员。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367983/19367952" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19367952_404,00.jpg" alt="Großbritannien Theresa May" title="内政大臣特蕾莎·梅"></a>
-<p>内政大臣特蕾莎·梅</p>
-</div>
-<p><br>
-党内支持率领先</p>
-<p>
-特蕾莎·梅最大的竞争对手本来被认为是前伦敦市长鲍里斯•约翰逊。据YouGov民调机构为《泰晤士报》所作的一项调查，如果特蕾莎·梅和鲍里斯成为最终的两名首相候选人，前者在保守党中的支持率为55%，后者只有38%。前国防部长福克斯（Lianm Fox）先前表示，他将于本周四正式宣布参加保守党党魁的角逐。</p>
-<p>
-6月23日的英国公投以脱欧派的胜利降下帷幕后，首相卡梅伦宣布将于9月初离任。保守党表示，该党党魁以及英国首相的人选更替应在今年9月2日前完成。<br><br>
-使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
