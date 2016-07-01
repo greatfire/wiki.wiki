@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/jupiter-nasa-juno-hubble/" target="nyt-mirror">做好准备，近看木星极光！</a>
+</h2>
+<p>历时近五年抵达木星的“朱诺号”将近距离收集这个行星的信息。地球上的多部天文望远镜也做好了配合观测的准备。科学家翘首以待，等待目睹包括极光在内的木星奇观。                J. Nichols/NASA and European Space Agency                5月拍摄到的一幅木星北极的极光紫外图像，叠映在哈勃太空望远镜2014年拍摄的一幅图上。                                    Leigh Fletcher/European Southern Observatory                    将多张木星红外照...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/brexit-britain-europe-companies/" target="nyt-mirror">退欧公投后，欧洲城市争夺伦敦商业地位</a>
 </h2>
 <p>英国人刚刚投票决定脱离欧盟，欧洲各国已经行动起来，动员伦敦的银行和科技企业向它们的城市搬迁。参加这场竞争的不仅有巴黎、法兰克福，还有立陶宛首都维尔纽斯。                Frank Rumpenhorst/European Pressphoto Agency                一些城市早就针对英国投票脱欧做好了准备，身为欧洲主要金融中心的法兰克福就是其中之一。                在英国投票脱欧不久后，事情就开始了。一位来自立陶宛的欧盟议员写信给汇丰银行(HSBC)的首席执行官，向该银行示好。一个把德国法兰克福作为诱人的投资目的地进行推广的网站宣告上线。一家...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭警方羁押后住院</a>
-</h2>
-<p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭���方羁押后住院</a>
 </h2>
 <p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
 <p>
