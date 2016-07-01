@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160701/self-driving-tesla-fatal-crash-investigation/" target="nyt-mirror">特斯拉致命车祸：自动驾驶真的安全吗</a>
+</h2>
+<p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/britain-conservative-party/" target="nyt-mirror">退欧领袖约翰逊“不玩了”，谁来接替卡梅伦？</a>
 </h2>
 <p>前伦敦市长一度最被看好，但退欧派盟友戈夫突然“背叛”宣布参与角逐，迫使他出局。有议员担心约翰逊可能与欧盟达成软化协议。另一名候选人内政大臣特丽莎·梅势头向好。                Matt Dunham/Associated Press                迈克尔·戈夫寻求接替卡梅伦的英国首相职位。他说约翰逊“面对将来的任务缺乏领导力，无法建立团队”。                伦敦——本周四弥漫着权谋和背叛的味道，关于英国下任首相的一些预言被推翻。本来最被看好的鲍里斯·约翰逊(Boris Johnson)表示，在脱欧派盟友迈克尔·戈夫(Michael Gove)突然宣...</p>
@@ -56,7 +62,7 @@
 </h2>
 <p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/china-lei-yang-police-arrested/" target="nyt-mirror">雷洋尸检结果公布，两名警察涉玩忽职守被捕</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">披萨让中国���吃下了“臭”奶酪</a>
-</h2>
-<p>由于乳制品不是中国的主流饮食，所以奶酪在这里并不好卖。消费者觉得奶酪是“奇怪的臭东西”，也不知道该怎么吃。然而对于披萨等美式快餐的爱好，让奶酪在中国销量大增。                Illustration by Tamara Shopsin / Love_Life / Boarding1Now / iStock.com                                中国可能是世界上最难卖奶酪的地方，但刘洋还是尝试了——而西方快餐可能是他的救星。几十年来，中国主流饮食中并没有乳制品这一项——没有黄油、没有牛奶、没有奶酪，统统都没有。据说90%的中国人都有乳糖不耐症。所以...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160630/in-china-cheese-is-strange-but-pizza-is-hot/" target="nyt-mirror">在中国，披萨救了难卖的奶酪</a>
 </h2>
 <p>由于乳制品不是中国的主流饮食，所以奶酪在这里并不好卖。消费者觉得奶酪是“奇怪的臭东西”，也不知道该怎么吃。然而对于披萨等美式快餐的爱好，让奶酪在中国销量大增。                Illustration by Tamara Shopsin / Love_Life / Boarding1Now / iStock.com                                中国可能是世界上最难卖奶酪的地方，但刘洋还是尝试了——而西方快餐可能是他的救星。几十年来，中国主流饮食中并没有乳制品这一项——没有黄油、没有牛奶、没有奶酪，统统都没有。据说90%的中国人都有乳糖不耐症。所以...</p>
 <p>
