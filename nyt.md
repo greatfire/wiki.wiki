@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160701/bitcoin-china-part2/" target="nyt-mirror">比特币战争（下）：从投机到掌控大型矿池</a>
+</h2>
+<p>对新资产的渴望和赌博心态让中国人迅速投身比特币交易市场，严重的投机引发了政府干预。随后，中国企业将兴趣转移到挖掘比特币上。如今他们掌控着最有影响力的矿池。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Sim Chi Yin for The New York Times                    比特大陆的创始人吴忌寒。在中国，比特大陆...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币战争（上）：中国操盘手</a>
 </h2>
 <p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160629/hope-hicks-donald-trump/" target="nyt-mirror">特朗普最信任的美女新闻官</a>
 </h2>
 <p>作为特朗普竞选的新闻秘书，27岁的霍普·希克斯直到去年才首次涉足政治。在混乱的选举中沉着镇定的她是特朗普的密友，也是特朗普与美国媒体大军之间唯一的联络员。                Damon Winter/The New York Times                今年五月，霍普·希克斯在特朗普大厦的一场新闻发布会上。同她的老板一样，希克斯也是一名政治新人。                                                        曾经是一名模特的希克斯，出现在一本针对年轻读者的小说封面上。                           ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/brexit-hong-kong-china/" target="nyt-mirror">一个退欧的英国，还会对香港事务发声吗？</a>
-</h2>
-<p>英国退欧可能给香港经济带来负面影响，进一步政治孤立的可能性则引发伦敦减少干预香港事务的担忧。批评人士称英国并未坚定捍卫联合声明、维护香港自由。                Dylan Martinez/Reuters                1997年7月1日，在香港结束英国殖民统治，回归中国的仪式上，解放军战士升起中国国旗。                北京——“政治自杀的问题在于，你会活着后悔，”英国殖民时期最后一任香港总督彭定康撰写了一篇关于英国公投退出欧盟的文章，称这句格言出自温斯顿·丘吉尔(Winston Churchill)。继续这个话题：就像任何自杀一样，“英国脱欧”也...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
