@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160701/c01lens-aiweiwei/" target="nyt-mirror">“纽约客”艾未未和曼哈顿街头的80年代</a>
+</h2>
+<p>20世纪八九十年代，艾未未活跃在纽约街头，是个地地道道的“纽约客”。在街头以作画为生的同时，他的黑白照片定格了中外艺术家的日常生活，和一个躁动不安的纽约。                Ai Weiwei, courtesy of Three Shadows Photography Art Center and Chambers Fine Art                1986年，东三街的公寓。王颖和谭盾。                现年58岁的艾未未是当今中国在世界范围内知名度最高的行为艺术家。而将时钟拨回到20世纪八九十年代，艾未未活跃在纽约的街头，是个地地道道的“纽约客”。时...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆，幸运饼干的身世之谜</a>
 </h2>
 <p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160630/david-cameron-eu-referendum/" target="nyt-mirror">英国退出之后，如何抢救欧盟</a>
-</h2>
-<p>欧盟召开第一次没有英国首相出席的首脑会议，讨论如何重启欧盟。与会者同意必须有效应对反欧情绪，但应该实行哪些改革，却没有满意的答案。                Stephane De Sakutin/Agence France-Presse — Getty Images                周三，德国总理安格拉·默克尔抵达布鲁塞尔，参加欧盟首脑会议。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    周二，法国总统...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160630/david-cameron-eu-referendum/" target="nyt-mirror">英国���出之后，如何抢救欧盟</a>
 </h2>
 <p>欧盟召开第一次没有英国首相出席的首脑会议，讨论如何重启欧盟。与会者同意必须有效应对反欧情绪，但应该实行哪些改革，却没有满意的答案。                Stephane De Sakutin/Agence France-Presse — Getty Images                周三，德国总理安格拉·默克尔抵达布鲁塞尔，参加欧盟首脑会议。                                    Stephane De Sakutin/Agence France-Presse — Getty Images                    周二，法国总统...</p>
 <p>
