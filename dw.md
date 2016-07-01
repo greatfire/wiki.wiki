@@ -139,7 +139,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHbh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约对手-“华约组织”何以消亡</a>
 </h2>
@@ -215,7 +215,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHVd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决奥地利大选“不算数”</a>
 </h2>
@@ -403,7 +403,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场：中国买家难道是个骗子？</a>
 </h2>
@@ -492,7 +492,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHEJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台海军误射飞弹 恰逢中共庆祝建党95周年</a>
 </h2>
