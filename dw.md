@@ -17,7 +17,126 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHJV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场：收购疑云 益谦公司自称"很努力"</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)在采访中，Wang Kyle表示，收购工作"已经完成了70%~80%"。在今年6月初的新闻发布会上，莱法州政府对外界表示，上海益谦贸易公司(SYT)将收购财务状况困难的法兰克福-哈恩机场，而公司负责人Wang Kyle当时也在发布会现场。</p>
+<p>
+Wang Kyle还对《法兰克福汇报》表示，"我们正在为完成交易而努力工作"，并对媒体的大量负面报道表示不安。他还说，他的团队有时甚至都想放弃这次交易，但是"州长女士以及她的员工说服了我们，他们真的非常友善。"</p>
+<p>
+这名负责人在采访中还试图对益谦贸易公司扑朔迷离的企业背景进行解释。Wang Kyle认为，他们完全被外界误解了；不知名的投资公司其实数不甚数，而益谦贸易公司的董事长则是一个新加坡人。但是，Wang Kyle却不愿意透露董事长的姓名，同时却强调公司在建筑业有着举足轻重的地位。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19371125/19347615" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19347615_404,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="益谦贸易公司一行在法兰克福-哈恩机场考察"></a>
+<p>益谦贸易公司一行在法兰克福-哈恩机场考察</p>
+</div> <p>
+Wang Kyle还表示，公司往往为一个工程就投入数十万员工。但是《法兰克福汇报》认为，这一说法非常可疑。同样可疑的还有Wang Kyle提到的"同一家著名德国企业即将签署的价值数十亿的合同"。这家公司他很可能是指蒂森克虏伯。</p>
+<p>
+《法兰克福汇报》也试图从驻上海的德国企业圈内打听一些消息，但是也没能获得有关这家神秘投资公司的信息。此前，德广联驻沪记者按照莱法州政府的资料以及中国工商部门的备案信息，实地前往
+<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918">上海益谦贸易公司</a>以及
+<a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E9%9A%BE%E9%81%93%E6%98%AF%E4%B8%AA%E9%AA%97%E5%AD%90/a-19369259">上海国青投资管理公司</a>探访(后者法人代表是前者大股东)，却发现这两家企业极为可疑。而Wang Kyle在《法兰克福汇报》汇报中，并没能打消人们的疑虑。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场的中国买家难道是个骗子？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)上海市浦东新区曹路镇民雷路319号，这是"上海国青投资管理公司"（Shanghai Guo Qing Investment Company）的注册地址。公司法人代表Zhu Qing同时也是上海益谦公司的大股东。早前表示即将收购德国法兰克福-哈恩机场的国青公司自称是"中国国内建筑行业的领军企业"。</p>
+<p>
+但是，所谓的"上海国青投资管理公司"在互联网上根本无法找到，建筑行业内部也未曾有人听说过这家企业。德广联驻上海记者因此决定前往公司的注册地址一探究竟。</p>
+<p>
+从上海市中心出发，驱车行驶了一个半小时之后，记者终于抵达了目的地。令人惊讶的是，眼前呈现的是一间德国大陆集团(又译德国马牌)的轮胎门店，坐落在一片工业区当中。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370664" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370664_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。"></a>
+<p>民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。</p>
+</div> <p>
+<b>诈骗公司？</b></p>
+<p>
+轮胎商店的一名员工向记者问道："你们也是受骗上当的投资者？"这时，记者才确信，这个门牌号里确实登记有一家投资公司。</p>
+<p>
+这名员工介绍说，那家投资公司和他们有着相同的地址，"因此来找那家公司的人总是先来问我们。"</p>
+<p>
+轮胎商店的其他几名员工也表示，那些来找国青公司的人，都是来讨个说法的，"有些人都给这家公司投了钱。今年来的人已经少一些了；去年年底的时候，几乎每天都会来人，每天都来两三拨。来的人都很恼怒，投的钱都打了水漂。他们是在网上做的投资，但到这里却找不到人。后来都去找警察了。" </p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370668" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370668_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。"></a>
+<p>房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。</p>
+</div> <p>
+<b>无影无踪</b></p>
+<p>
+记者仍然不甘心，想要碰碰运气。从房屋的一处边门进入，可以上到二楼，国青公司应该就在这里。但是记者在屋内屋外都找不到任何国青公司的标志，也没有门铃。即便敲门，房间内也没有任何动静。</p>
+<p>
+一名住在这幢楼里的居民对记者表示，他曾经看到过那间房间内的模样，里面除了隔墙什么都没有。没有家具，没有文件，就是一间空办公室。他说，自从他2014年搬到这里起，就经常见到有人来此找国青公司。</p>
+<p>
+根据中国工商部门的文件，"上海国青投资管理公司"是2015年11月才成立的；但是就记者在民雷路319号所见，这家诈骗公司的历史肯定还要更久远些。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%BA%A4%E6%98%93%E6%88%96%E7%94%9F%E5%8F%98/a-19365746" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企收购法兰克福哈恩机场交易或生变</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国一家无名企业收购法兰克福哈恩机场的交易可能出现变数。机场的主要股权方德国莱法州政府表示，将推迟做出最终决定的时限。而另外两家竟购的中国企业实力和名气显然要大得多。 (29.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法兰克福-哈恩机场的中国买家究竟是谁？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>收购法兰克福-哈恩机场股份的上海益谦公司既没有网站，也没有企业商标。ARD电台记者实地走访了该公司总部，发现里头陈设简单，完全看不出其经营内容。 (26.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：中国商人购买法兰克福-哈恩机场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>位于德国莱法州的法兰克福-哈恩机场是否将改变其不景气的命运？ 一位中国投资商显然对此充满信心。据德新社报道，上海一家贸易公司购买了法兰克福-哈恩机场。
+(06.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>公司到底在哪？</b></p>
+<p>
+登记在民雷路319号的企业，和宣称要收购法兰克福-哈恩机场的企业究竟是不是同一家？如果不是，那为什么这家企业又能够在民雷路319号注册？他们在这里可是连一间办公室都没有。这家神秘企业究竟在哪里？</p>
+<p>
+根据中国工商部门的文件，以及德国莱法州政府提供的信息，上海国青投资管理公司的企业地址就是民雷路319号。但是就记者在现场所见，该地址根本就没有这家企业，此前的地址信息都是错的。</p>
+<p>
+没有标牌、没有门铃，甚至没有办公室。德广联驻上海记者在实地走访后发现，之前宣称买下了法兰克福-哈恩机场的中国投资公司，兴许就压根不存在。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场：中国买家难道是个骗子？</a>
 </h2>
 <p>
 <p>
@@ -764,77 +883,6 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367983/19367952" rel="nofollow" style="cursor: pointer;">
 <img width="340" height="191" border="0" src="http://dw.com/image/0,,19367952_404,00.jpg" alt="Großbritannien Theresa May" title="内政大臣特蕾莎·梅"></a>
 <p>内政大臣特蕾莎·梅</p>
-</div>
-<p><br>
-党内支持率领先</p>
-<p>
-特蕾莎·梅最大的竞争对手本来被认为是前伦敦市长鲍里斯•约翰逊。据YouGov民调机构为《泰晤士报》所作的一项调查，如果特蕾莎·梅和鲍里斯成为最终的两名首相候选人，前者在保守党中的支持率为55%，后者只有38%。前国防部长福克斯（Lianm Fox）先前表示，他将于本周四正式宣布参加保守党党魁的角逐。</p>
-<p>
-6月23日的英国公投以脱欧派的胜利降下帷幕后，首相卡梅伦宣布将于9月初离任。保守党表示，该党党魁以及英国首相的人选更替应在今年9月2日前完成。<br><br>
-使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给<a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a>发送一封空白电子邮件就能完成订阅！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">时尚大臣特蕾莎·梅宣布角逐首相</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）59岁的内政大臣特蕾莎·梅（Theresa May)和卡梅伦一样支持留欧，但在公投宣传战中扮演了较为低调、寻求和解的角色。</p>
-<p>
-在为《泰晤士报》撰写的客座文章中，特蕾莎·梅宣布将竞选保守党党魁。她写道："在上周公投之后，我们的国家需要一个强大的、经受过考验的领导来带领我们度过一个经济和政治上不稳定的时期，为我们离开欧盟谈判出最好的条件。"她说，在她的领导下，政府将启动"大刀阔斧的社会改革"，"让英国成为一个为每个人服务的国家"。</p>
-<p>
-特蕾莎·梅还针对"脱欧"推手前伦敦市长鲍里斯•约翰逊(Boris Johnson)"一些人必须知道，政府不是一场游戏，而是对人民生活产生真正影响的严肃的事。"</p>
-<p>
-今天上午，特蕾莎·梅将在摄像机前发表声明。</p>
-<p>
-<b>担任内政大臣时间最长的人</b></p>
-<p>
-特蕾莎·梅1956年10月1日出生在英国萨塞克斯郡伊斯特本市，曾就读英国牛津大学。1997年首次当选英国议会议员，2002年7月成为英国保守党首位女主席。2010年5月，卡梅伦出任首相后，特蕾莎·梅被任命为内政大臣和妇女与平等事务大臣。2012年她辞去妇女与平等事务大臣一职。2014年7月，卡梅伦重组内阁后，特蕾莎·梅继续留任内政大臣至今，成为英国近50年来担任内政大臣一职时间最长的人。</p>
-<p>
-特蕾莎·梅着装考究时尚、酷爱高跟鞋，在移民问题上属于强硬派，常被人拿来和铁娘子撒切尔夫人做比较。曾有民调显示，卡梅伦内阁中，特蕾莎·梅是最受欢迎的内阁成员。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367983/19361383" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19361383_404,00.jpg" alt="Großbritannien EU-Referendum - Boris Johnson" title="蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一"></a>
-<p>蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一</p>
-</div> 
-<p>
-<b>党内支持率领先</b></p>
-<p>
-特蕾莎·梅最大的竞争对手将是前伦敦市长鲍里斯•约翰逊。他预计本周四宣布参加竞选。而前国防部长福克斯（Lianm Fox）也表示，他将于今天正式宣布参加保守党党魁的角逐。据YouGov民调机构为《泰晤士报》所作的一项调查，如果特蕾莎·梅和鲍里斯成为最终的两名首相候选人，前者在保守党中的支持率为55%，后者只有38%。</p>
-<p>
-6月23日的英国公投以脱欧派的胜利降下帷幕后，首相卡梅伦宣布将于9月初离任。保守党表示，该党党魁以及英国首相的人选更替应在今年9月2日前完成。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前伦敦市长宣布弃选 时尚内政大臣角逐首相</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）“脱欧”推手前伦敦市长鲍里斯•约翰逊（Boris Johnson）被视为接替卡梅伦担任首相的热门人选之一。然而，本周四，他却宣布不参加竞选。约翰逊表示，在和同事进行讨论并对议会的情况进行分析后，他决定不参加首相角逐。</p>
-<p>
-59岁的内政大臣特蕾莎·梅（Theresa May)则在为《泰晤士报》撰写的客座文章中，布将竞选保守党党魁。她和卡梅伦一样支持留欧，但在公投宣传战中扮演了较为低调、寻求和解的角色。特蕾莎·梅写道："在上周公投之后，我们的国家需要一个强大的、经受过考验的领导来带领我们度过一个经济和政治上不稳定的时期，为我们离开欧盟谈判出最好的条件。"她还说，在她的领导下，政府将启动"大刀阔斧的社会改革"，"让英国成为一个为每个人服务的国家"。<br>
-针对前伦敦市长鲍里斯•约翰逊，特蕾莎·梅还写道，“一些人必须知道，政府不是一场游戏，而是对人民生活产生真正影响的严肃的事。"<br>
-担任内政大臣时间最长的人<br>
-特蕾莎·梅1956年10月1日出生在英国萨塞克斯郡伊斯特本市，曾就读英国牛津大学。1997年首次当选英国议会议员，2002年7月成为英国保守党首位女主席。2010年5月，卡梅伦出任首相后，特蕾莎·梅被任命为内政大臣和妇女与平等事务大臣。2012年她辞去妇女与平等事务大臣一职。2014年7月，卡梅伦重组内阁后，特蕾莎·梅继续留任内政大臣至今，成为英国近50年来担任内政大臣一职时间最长的人。<br>
-特蕾莎·梅着装考究时尚、酷爱高跟鞋，在移民问题上属于强硬派，常被人拿来和铁娘子撒切尔夫人做比较。曾有民调显示，卡梅伦内阁中，特蕾莎·梅是最受欢迎的内阁成员。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367983/19361383" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19361383_404,00.jpg" alt="Großbritannien EU-Referendum - Boris Johnson" title="蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一"></a>
-<p>蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一</p>
 </div>
 <p><br>
 党内支持率领先</p>
