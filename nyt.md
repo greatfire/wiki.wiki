@@ -76,6 +76,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆，幸运饼干的身世之谜</a>
+</h2>
+<p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/stop-bashing-gmo-foods-more-than-100-nobel-laureates-say/" target="nyt-mirror">百名诺奖得主联署，呼吁绿色和平停止反转基因</a>
 </h2>
 <p>这109名科学家大部分是物理学、化学或医学领域的获奖者，他们发表公开信支持转基因生物和粮食，是满足全球人口需求的安全的办法；批评绿色和平发出大量错误信息。                Jagadeesh Nv/European Pressphoto Agency                一位农民在孟山都公司位于印度班加罗尔中心的花椰菜地劳作。                上百名诺贝尔奖获得者向绿色和平组织(Greenpeac)发出了一个讯息：不要再抨击转基因生物。这109名诺贝尔奖获得者在发布于网上的一封信中表示，转基因生物和粮食是满足不断膨胀的全球人口需求的一种安全的办法。这封信本...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-internet-lu-wei/" target="nyt-mirror">互联网掌门人鲁炜去职</a>
 </h2>
 <p>中央网信办主任将由“政治明星”徐麟接任。鲁炜继续留任中宣部副部长。官方报道未提及未来任何新的任命，鲁炜将获升迁还是失势，一时只能猜测。                Pool photo by Ted S. Warren                左起：中国互联网的看门人鲁炜，中国国家主席习近平，Facebook首席执行官马克·扎克伯格。三人去年在微软位于华盛顿雷德蒙德的总部中会面。                北京——官方媒体周三报道说，中国互联网的直言不讳的掌门人将离任，他领导了中国政府日益强化网络监视和审查的全球努力。鲁炜最有名的一顶帽子是中国互联网沙皇，他的离任出乎分析人士的意料...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/hillary-clinton-donald-trump-trade-china/" target="nyt-mirror">关于对华贸易，特朗普和希拉里争着放狠话</a>
-</h2>
-<p>受经济民粹主义的推动和地缘政治压力，美国两党的总统候选人都威胁对中国实施更严厉的贸易政策。分析人士猜测，新任美国总统可能真会兑现其中一些承诺。                Dinuka Liyanawatte/Reuters                一艘集装箱船停靠在斯里兰卡的一座中方投资的港口。中国及亚洲地区数以百万计的工作岗位，都取决于美国是否愿意从中国进口商品。                                    Hilary Swift for The New York Times                    周二，稳获共和党总统提名的唐纳德·J·特...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
