@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHVd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决奥地利大选“不算数”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）奥地利宪法法院的这一判决引起了广泛的关注，现在终于一锤定音：必须重新进行第二轮投票。该国宪法法院院长霍卿格（Gerhart Holzinger）在解释判决的理由时指出："这一判决不会让任何人成为赢家或输家。"判决的目的只是加强人们对法治国家以及民主制度的信任。</p>
+<p>
+奥地利右翼党派自由党（FPÖ）的总统侯选人霍费尔（Norbert Hofer）之前以微弱的差距在第二轮选举中告败。随后该党以投票期间部分选区出现异常情况为由，递交诉状要求重新投票。今年5月22日，奥地利的独立侯选人--前绿党主席
+<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%BD%93%E9%80%89%E6%80%BB%E7%BB%9F%E8%8C%83%E5%BE%B7%E8%B4%9D%E4%BC%A6%E5%85%B6%E4%BA%BA/a-19279399">范德贝伦</a>（Alexander van der Bellen）在第二轮投票中仅以31000票的微弱优势（50.3%），
+<a href="http://dw.com/zh/%E7%BB%BF%E5%85%9A%E6%94%BF%E6%B2%BB%E5%AE%B6%E8%8C%83%E5%BE%B7%E8%B4%9D%E4%BC%A6%E5%BD%93%E9%80%89%E5%A5%A5%E5%9C%B0%E5%88%A9%E6%80%BB%E7%BB%9F/a-19278755">打败</a>了霍费尔（Norbert Hofer 49.7%）。其中起到决定性作用的是大约74万封邮寄选票。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19371877/19276344" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19276344_401,00.jpg" alt="Österreich Präsidenten-Wahl 2016 Norbert Hofer Alexander Van der Bellen" title="霍费尔（Norbert Hofer右）和范德贝伦（Alexander van der Bellen）的投票必须重新举行"></a>
+<p>霍费尔（Norbert Hofer右）和范德贝伦（Alexander van der Bellen）的投票必须重新举行</p>
+</div> <p>
+<strong>150页的诉状</strong></p>
+<p>
+自由党随后递交了一份150页的诉讼书。指出在统计邮寄选票的时候出现了错误。多名大选投票的负责人在调查期间也承认了这一点。据称，由于时间紧张的关系，有人提前打开了邮寄选票的信封，让一些没有计票权的人参与了计票工作。</p>
+<p>
+奥地利的新
+<a href="http://dw.com/zh/%E5%A5%A5%E5%9C%B0%E5%88%A9%E5%92%8C%E5%BE%B7%E5%9B%BD%E8%81%94%E9%82%A6%E6%80%BB%E7%BB%9F%E8%B0%81%E7%9A%84%E6%9D%83%E5%8A%9B%E5%A4%A7/a-19278113">总统</a>原本应该于下周宣誓就任。现在，由三人组成的全国委员会主席团必须临时行使总统的执政权。霍费尔也是该主席团的成员之一。到目前为止已经执政12年的奥地利总统菲舍尔（Heinz Fischer，社民党籍）必须按照宪法的规定退任。该国计划将于今年秋天重新举行下届总统的第二轮选举。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHIy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">退欧公投 德国能搞吗？</a>
 </h2>
 <p>
@@ -860,44 +892,6 @@ Ringing Bells公司宣称与印度政府共同合作。新德里以"印度制造
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGUp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“时尚大臣”特蕾莎·梅宣布角逐首相</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）59岁的内政大臣特蕾莎·梅（Theresa May)和卡梅伦一样支持留欧，但在公投宣传战中扮演了较为低调、寻求和解的角色。</p>
-<p>
-在为《泰晤士报》撰写的客座文章中，特蕾莎·梅宣布将竞选保守党党魁。她写道："在上周公投之后，我们的国家需要一个强大的、经受过考验的领导来带领我们度过一个经济和政治上不稳定的时期，为我们离开欧盟谈判出最好的条件。"她说，在她的领导下，政府将启动"大刀阔斧的社会改革"，"让英国成为一个为每个人服务的国家"。</p>
-<p>
-特蕾莎·梅还针对"脱欧"推手前伦敦市长鲍里斯•约翰逊(Boris Johnson)"一些人必须知道，政府不是一场游戏，而是对人民生活产生真正影响的严肃的事。"</p>
-<p>
-今天上午，特蕾莎·梅将在摄像机前发表声明。</p>
-<p>
-<b>担任内政大臣时间最长的人</b></p>
-<p>
-特蕾莎·梅1956年10月1日出生在英国萨塞克斯郡伊斯特本市，曾就读英国牛津大学。1997年首次当选英国议会议员，2002年7月成为英国保守党首位女主席。2010年5月，卡梅伦出任首相后，特蕾莎·梅被任命为内政大臣和妇女与平等事务大臣。2012年她辞去妇女与平等事务大臣一职。2014年7月，卡梅伦重组内阁后，特蕾莎·梅继续留任内政大臣至今，成为英国近50年来担任内政大臣一职时间最长的人。</p>
-<p>
-特蕾莎·梅着装考究时尚、酷爱高跟鞋，在移民问题上属于强硬派，常被人拿来和铁娘子撒切尔夫人做比较。曾有民调显示，卡梅伦内阁中，特蕾莎·梅是最受欢迎的内阁成员。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19367983/19361383" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19361383_404,00.jpg" alt="Großbritannien EU-Referendum - Boris Johnson" title="蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一"></a>
-<p>蓬乱的头发是前伦敦市长鲍里斯•约翰逊的标志之一</p>
-</div> <p>
-<b>党内支持率领先</b></p>
-<p>
-特蕾莎·梅最大的竞争对手将是前伦敦市长鲍里斯•约翰逊。他预计本周四宣布参加竞选。而前国防部长福克斯（Lianm Fox）也表示，他将于今天正式宣布参加保守党党魁的角逐。据YouGov民调机构为《泰晤士报》所作的一项调查，如果特蕾莎·梅和鲍里斯成为最终的两名首相候选人，前者在保守党中的支持率为55%，后者只有38%。</p>
-<p>
-6月23日的英国公投以脱欧派的胜利降下帷幕后，首相卡梅伦宣布将于9月初离任。保守党表示，该党党魁以及英国首相的人选更替应在今年9月2日前完成。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
