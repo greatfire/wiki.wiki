@@ -32,13 +32,13 @@
 </h2>
 <p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/britain-conservative-party/" target="nyt-mirror">退欧领袖约翰逊“不玩了”，谁来接替卡梅伦？</a>
 </h2>
 <p>前伦敦市长一度最被看好，但退欧派盟友戈夫突然“背叛”宣布参与角逐，迫使他出局。有议员担心约翰逊可能与欧盟达成软化协议。另一名候选人内政大臣特丽莎·梅势头向好。                Matt Dunham/Associated Press                迈克尔·戈夫寻求接替卡梅伦的英国首相职位。他说约翰逊“面对将来的任务缺乏领导力，无法建立团队”。                伦敦——本周四弥漫着权谋和背叛的味道，关于英国下任首相的一些预言被推翻。本来最被看好的鲍里斯·约翰逊(Boris Johnson)表示，在脱欧派盟友迈克尔·戈夫(Michael Gove)突然宣...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/south-china-sea-philippines-hague/" target="nyt-mirror">南海仲裁案本月裁决，中国重申不接受</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>尸检结果显示，雷洋死于窒息，推翻了此前警方关于他死于心脏病的说法。检方还指出，警方拘留雷洋后有不当行为，还曾阻碍其死因调查。两名警察涉嫌玩忽职守罪被捕。北京——北京的检察部门周四说，两名警察因涉嫌玩忽职守罪已被逮捕，他们的行为导致一名29岁的男子在被拘留期间死亡。这是官方对警察采取的一次不同寻常的行动。北京市人民检察院公布了雷洋的尸检鉴定意见，结果显示，这名男子的死因是窒息死亡，而警方于5月7日将雷洋拘留后有不当行为。检察部门还表示，在社交媒体对雷洋的死亡表示强烈抗议之后，警方曾对其死因调查进行阻碍。当时，警方称，雷洋在回派出所的警车上心脏病发作，被送往医院后，他被宣布死亡。检察院在其微博帐号...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/brexit-britain-europe-companies/" target="nyt-mirror">退欧公投后，欧洲城市争夺伦敦商业地位</a>
+</h2>
+<p>英国人刚刚投票决定脱离欧盟，欧洲各国已经行动起来，动员伦敦的银行和科技企业向它们的城市搬迁。参加这场竞争的不仅有巴黎、法兰克福，还有立陶宛首都维尔纽斯。                Frank Rumpenhorst/European Pressphoto Agency                一些城市早就针对英国投票脱欧做好了准备，身为欧洲主要金融中心的法兰克福就是其中之一。                在英国投票脱欧不久后，事情就开始了。一位来自立陶宛的欧盟议员写信给汇丰银行(HSBC)的首席执行官，向该银行示好。一个把德国法兰克福作为诱人的投资目的地进行推广的网站宣告上线。一家...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160701/vietnam-formosa-ha-tinh-steel/" target="nyt-mirror">台湾工厂污水毒死海鱼，越南为生态灾难索赔</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才旦遭���方羁押后住院</a>
-</h2>
-<p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160630/china-tibet-pema-tseden-tharlo/" target="nyt-mirror">藏族导演万玛才���遭警方羁押后住院</a>
 </h2>
 <p>万玛才旦在西宁机场因扰乱公共秩序被拘。其合作者称警方使用武力强行将他带走，拘留期间他出现身体不适，需要住院治疗。警方是否存在暴力执法和过度执法引发关注。                Martial Trezzini/European Pressphoto Agency                导演万玛才旦2009年在瑞士的一个电影节上。                香港——本周三，中国电影导演协会对一位知名藏族导演的健康状况表示了关切。被中国西北地区的警方羁押后，这名导演本周住进了医院。万玛才旦导演的作品包括电影《塔洛》。上周六，他准备飞往北京时，在西宁机场被警方拘押。中国电影导演协...</p>
 <p>
