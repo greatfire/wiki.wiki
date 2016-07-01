@@ -32,13 +32,13 @@
 </h2>
 <p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/britain-conservative-party/" target="nyt-mirror">退欧领袖约翰逊“不玩了”，谁来接替卡梅伦？</a>
 </h2>
 <p>前伦敦市长一度最被看好，但退欧派盟友戈夫突然“背叛”宣布参与角逐，迫使他出局。有议员担心约翰逊可能与欧盟达成软化协议。另一名候选人内政大臣特丽莎·梅势头向好。                Matt Dunham/Associated Press                迈克尔·戈夫寻求接替卡梅伦的英国首相职位。他说约翰逊“面对将来的任务缺乏领导力，无法建立团队”。                伦敦——本周四弥漫着权谋和背叛的味道，关于英国下任首相的一些预言被推翻。本来最被看好的鲍里斯·约翰逊(Boris Johnson)表示，在脱欧派盟友迈克尔·戈夫(Michael Gove)突然宣...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/south-china-sea-philippines-hague/" target="nyt-mirror">南海仲裁案本月裁决，中国重申不接受</a>
 </h2>
