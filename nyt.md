@@ -32,7 +32,7 @@
 </h2>
 <p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/china-lei-yang-police-arrested/" target="nyt-mirror">雷洋尸检结果公布，两名警察涉玩忽职守被捕</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>越南政府证实，台湾一家钢铁厂排放的有毒化学品造成越南沿海鱼类大批死亡，村民误食死鱼后病倒。越南政府向肇事工厂索赔5亿美元。越南人谴责政府事发后隐瞒信息。                Kham/Reuters                越南政府办公厅主任梅进勇（右）称，越南将就台塑河静钢铁公司的化学品泄漏寻求5亿美元的赔偿。                曼谷——越南政府打破了其对4月份大批鱼类死亡事件的沉默，于周四表示，此次沿海地区灾难的原因是一家台湾拥有的钢铁厂向海洋排放化学品造成的，排放的化学品中包括氰化物。越南政府办公厅主任梅晋勇表示，政府正在向台塑河静钢铁公司索赔5亿美元的赔偿，...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160630/falun-gong-queens-federal-lawsuit/" target="nyt-mirror">法轮功是邪教吗？纽约华人为此上法庭</a>
 </h2>
