@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHrD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台北快讯：掀开''潘朵拉的盒子'' 劳资对立升高</a>
 </h2>
@@ -97,7 +97,7 @@
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟警方强攻解救人质 伤亡数目不断上升</a>
 </h2>
@@ -145,7 +145,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHn0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉国首都发生武装分子劫持人质事件</a>
 </h2>
