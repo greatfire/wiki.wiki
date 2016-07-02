@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JI3j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦万人示威抗议公投结果</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）根据德新社报道，周六（7月2日），伦敦街头上万人举行示威，抗议英国"退盟"公投结果。大部分为年轻人的示威者高举欧盟旗帜游行穿越伦敦市中心，一路高喊"我热爱欧盟"等口号。英国BBC电台甚至估计参加游行的示威者高达4万人。</p>
+<p>
+示威组织者要求英国议会废黜上周的公投结果。他们表示，欧盟是英国的未来。与此同时，英国保守党与工党都在继续商议新内阁人选。英国女王伊丽莎白二世呼吁公民在困难时刻保持镇静，三思而行。</p>
+<p>
+<b>要求举行二次公投</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373991/19373731" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19373731_404,00.jpg" alt="Großbritannien Proteste gegen Brexit in London" title="伦敦万人示威要求议会取缔公投结果"></a>
+<p>伦敦万人示威要求议会取缔公投结果</p>
+</div>
+<p>目前，大约有400万英国人签署了一份互联网请愿书，要求举行第二次公投。英国下院负责公投事务的一个委员会对所有签字的有效程度表示怀疑。英国政治家们在伦敦强调，英国没有回头路可走。因为1700万英国人中，大约52%的人投票赞成退盟，这一表决结果必须得到落实。</p>
+<p>
+英国女王在爱丁堡苏格兰新选议会开幕仪式上强调了英国人当下保持"沉着冷静"的必要性，但是女王对公投结果只字未提。她说，越是在局势快速发展的时期，越要为"冷静的思考，并且要给反思留有足够的空间。"</p>
+<p>
+英国保守党仍在讨论首相卡梅伦（David Cameron）的继任人选问题。这位主张英国继续留在欧盟的首相在公投遭遇失败之后宣布，将在三个月后将辞去首相职务。英国女内政大臣特蕾莎·梅（Theresa May ）依旧是热门人选。</p>
+<p>
+目前，英国反对派工党领导人科尔宾（ Jeremy Corbyn）面临着辞职的压力。有英国媒体报道，工党高层成员正在斟酌，如何让科尔宾体面的卸任。虽然工党议员对其举行了不信任投票，但是他仍拒不离任。科尔宾的理由是：60%的基层党员9月份投票选举他出任工党主席，他不能让大家失望。批评人士担心，科尔宾担任工党主席有可能导致工党输掉未来的选举。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373991/19373711" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19373711_404,00.jpg" alt="Großbritannien Proteste gegen Brexit in London" title="示威者高喊“我们热爱欧盟”"></a>
+<p>示威者高喊“我们热爱欧盟”</p>
+</div> <p>
+<b>退盟声明日期未定 </b></p>
+<p>
+几名卡梅伦继任热门人选都表示，希望英国推迟发表退盟声明的日期。以对欧元持怀疑态度著称的英国女内政大臣特雷萨·梅和司法大臣戈夫（Michael Gove）都说，他们并不期待英国今年就按照欧盟条约第50章启动退盟机制。在启动退盟机制之前，英国政府必须正式提交退盟申请。而何时提交退盟申请，还需拭目以待。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉警方结束强攻  多名外国人质丧生</a>
 </h2>
 <p>
@@ -948,36 +993,6 @@ rechts
 <p>
 <br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br><br>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHJV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场：收购疑云 益谦公司自称"很努力"</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)在采访中，Wang Kyle表示，收购工作"已经完成了70%~80%"。在今年6月初的新闻发布会上，莱法州政府对外界表示，上海益谦贸易公司(SYT)将收购财务状况困难的法兰克福-哈恩机场，而公司负责人Wang Kyle当时也在发布会现场。</p>
-<p>
-Wang Kyle还对《法兰克福汇报》表示，"我们正在为完成交易而努力工作"，并对媒体的大量负面报道表示不安。他还说，他的团队有时甚至都想放弃这次交易，但是"州长女士以及她的员工说服了我们，他们真的非常友善。"</p>
-<p>
-这名负责人在采访中还试图对益谦贸易公司扑朔迷离的企业背景进行解释。Wang Kyle认为，他们完全被外界误解了；不知名的投资公司其实数不甚数，而益谦贸易公司的董事长则是一个新加坡人。但是，Wang Kyle却不愿意透露董事长的姓名，同时却强调公司在建筑业有着举足轻重的地位。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19371125/19347615" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19347615_404,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="益谦贸易公司一行在法兰克福-哈恩机场考察"></a>
-<p>益谦贸易公司一行在法兰克福-哈恩机场考察</p>
-</div> <p>
-Wang Kyle还表示，公司往往为一个工程就投入数十万员工。但是《法兰克福汇报》认为，这一说法非常可疑。同样可疑的还有Wang Kyle提到的"同一家著名德国企业即将签署的价值数十亿的合同"。这家公司他很可能是指蒂森克虏伯。</p>
-<p>
-《法兰克福汇报》也试图从驻上海的德国企业圈内打听一些消息，但是也没能获得有关这家神秘投资公司的信息。此前，德广联驻沪记者按照莱法州政府的资料以及中国工商部门的备案信息，实地前往
-<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918">上海益谦贸易公司</a>以及
-<a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E9%9A%BE%E9%81%93%E6%98%AF%E4%B8%AA%E9%AA%97%E5%AD%90/a-19369259">上海国青投资管理公司</a>探访(后者法人代表是前者大股东)，却发现这两家企业极为可疑。而Wang Kyle在《法兰克福汇报》汇报中，并没能打消人们的疑虑。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
