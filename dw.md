@@ -107,7 +107,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHrD?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台北快讯：掀开''潘朵拉的盒子'' 劳资对立升高</a>
 </h2>
