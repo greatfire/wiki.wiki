@@ -17,6 +17,160 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：素由"星"生？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国《时代在线》一篇文章关注到中国政府提倡民众
+<a href="http://dw.com/zh/%E6%97%A5%E7%9B%8A%E6%89%A9%E5%A4%A7%E7%9A%84%E7%BA%AF%E7%B4%A0%E9%A3%9F%E4%B8%BB%E4%B9%89%E4%B8%80%E6%97%8F/a-17579275">少吃肉类</a>的呼吁。作者先写道，在中国，素食并不普遍，不吃肉的人往往会招致一些诧异的目光。不过，素菜其实在这个国家有着悠久的历史，一些庙宇附近的饭店菜谱上显示着鱼香肉丝、宫保鸡丁等等菜肴，但这些都是素肉菜肴，是用豆腐等食材做成的。文章写道："中国素食人群占总人口的1%还不到。与之相比，德国素食者比例是这个数字的十倍。大多数中国人觉得肉食是生活水平的一个象征。近几十年来，中国对猪牛羊鸡肉的需求激增。1982年每个中国人平均每年消耗13公斤肉类，现今这个数字上升到约63公斤。中国人的肉类消耗量约占全球肉类总消耗量的三分之一。专家估计，到2030年，中国人年均肉食消耗量或会升至93公斤。"</p>
+<p>
+北京政府不想看到这个局面，目标是将每个人的肉食量降至每年最多27公斤。这相当于每天75克，作者Felix Lee写道："中国卫生部对民众的健康感到担忧。现在许多中国人都饱受糖尿病的困扰。过去30年，患糖尿病的成人患者激增10倍。据统计，现在全球3个糖尿病人就有一个来自中国。"专业杂志指出，肥胖是导致糖尿病的主要原因之一。减少肉类的摄入或会产生一定的影响。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col2">
+<div class="imgTeaserM slideshow noDim" data-title="你喜欢的男神、女神原来只吃素" data-id="18820806" data-date="20151102" data-datetime="201511021220">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18013621_302,00.jpg" alt="Bildergalerie amerikanische Präsidenten" title="美国前总统克林顿">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>你喜欢的男神、女神原来只吃素</h4>
+<h2>美国前总统克林顿</h2>
+<p>现年69岁的美国前总统比尔·克林顿（Bill Clinton）在2004年接受心脏搭桥手术后宣布，自己已变成一位纯素食主义者。至此，他提倡健康饮食，不吃肉蛋奶。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18273759_302,00.jpg" alt="USA 87. Oscarverleihung 2015 (Bildergalerie) Roter Teppich" title="好莱坞女星杰西卡·查斯坦 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>你喜欢的男神、女神原来只吃素</h4>
+<h2>好莱坞女星杰西卡·查斯坦 </h2>
+<p>77年出生的好莱坞著名女演员杰西卡·查斯坦（Jessica Chastain）也是一名素食主义者。这或许缘于母亲是一名信奉素食主义的厨师。杰西卡同时也是爱护动物主义者，她还收养了一只三条腿的狗。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18184905_302,00.jpg" alt="Golden Globes Jared Leto " title="大帅哥杰瑞德·莱托">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>你喜欢的男神、女神原来只吃素</h4>
+<h2>大帅哥杰瑞德·莱托</h2>
+<p>曾拿下第86届奥迪卡最佳男配角的男神杰瑞德·莱托（Jared Leto）提倡吃素。不仅如此，这位70后的美国男演员还以不吸烟不喝酒的好好先生形象，倡议身边的人过“健康生活”，不熬夜也是其中之一。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18763560_302,00.png" alt="10.2015 popXport Ranking Folge 1 Platz 2 NEU Nena" title="德国不老“玉女”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>你喜欢的男神、女神原来只吃素</h4>
+<h2>德国不老“玉女”</h2>
+<p>55岁的德国流行女歌手妮娜（Nena）不仅率先迈开吃素的步伐，甚至更前进了一步——只吃生的素食。新鲜瓜果和蔬菜是她每天三餐的主食。难道每天只吃“冷餐”就是这位德国“玉女”不老的秘诀？</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18820830_302,00.jpg" alt="Taiwan Schauspielerin Barbie Hsu" title="台湾综艺女神“大S”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>你喜欢的男神、女神原来只吃素</h4>
+<h2>台湾综艺女神“大S”</h2>
+<p>怀孕前，台湾综艺节目主持人、演员大S徐熙媛宣称自己是素食主义者。2003年，因宠物狗生病差点死掉而让她成为不吃肉的素食者。也因此大S能始终保持不破百的体重记录。但专家也提醒，素食会引起人体内动物性蛋白质来源偏少，应注意营养均衡。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18820843_302,00.jpg" alt="Kampagne für veganes Leben Earth Day" title="珍惜地球 保护动物">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>你喜欢的男神、女神原来只吃素</h4>
+<h2>珍惜地球 保护动物</h2>
+<p>今年美国华裔模特Kelly Chin为公益参加“裸身”彩绘地球活动。该活动旨在提倡素食主义，保护环境。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" border="0" src="http://dw.com/image/0,,1581853_7,00.jpg" alt="Gemüse" title="关于素食主义">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>你喜欢的男神、女神原来只吃素</h4>
+<h2>关于素食主义</h2>
+<p>每年的11月1日被定义为“世界纯素日”。据维基百科介绍，这个日子是由英国完全素食协会的会长路易斯·渥丽斯（Louise Wallis）在1994年创立的。素食主义是一种终身戒食肉、家禽、鱼等动物产品的行为规范，有时也戒食或不戒食奶制品和蛋类。保护动物是遵循素食主义的主要原因之一。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>不过文章接着写出，为了达到让民众少吃肉类的目标，中国政府搬来大牌来帮忙："政府计划做更多的宣传，考虑在学校和公司食堂推出素食日也是媒体讨论的话题之一。另外，中国卫生部也在好莱坞找到了大牌'盟友'，请出施瓦辛格和大导演卡梅隆做出公益广告，鼓励人们少吃肉。两人曾合作拍摄了电影《终结者》。"</p>
+<p>
+题目为"肉类在中国：'终结者'爱豆腐"（Fleischkonsum in China:Der Terminator steht auf Tofu）的文章最后指出，中国政府不会过于干涉肉类消费："肉类产业不仅是中国国内的一大产业，一些中国企业也在美国和澳大利亚有投资，在那里购买了大型牧场。早在2013年双汇集团就收购了美国最大猪肉生产商史密斯菲尔德食品公司(Smithfield Foods)。"</p>
+<p>
+中国美的爱库卡 德国政界很担忧</p>
+<p>
+库卡董事会和监事会建议股东接受中国的报价。《南德意志报》发表的一篇相关文章指出："这家德国机器人制造商的董事会和监事会在一份联合声明中建议股东接受美的的报价。这家中国工公司提出了每股115美元的收购价格，总计收购价约45亿美元。这份到2023年到期的投资合同保证，在这一年之前，库卡在德国的生产基地、工作岗位都将保留。"库卡总裁劳伊特（Till Reuter）对收购条件感到满意。</p>
+<p>
+题目为"欢迎中国人"（Die Chinesen sind willkommen）的文章接着指出，收购还未尘埃落定："劳伊特还需要说服一些群体。比如德国政坛或是反垄断机构。"</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19373706/19221599" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19221599_404,00.jpg" alt="Deutschland Wolfsburg Produktion VW Golf VII "></a>
+
+</div>
+<p>一些政治人物担忧，库卡公司拥有"工业4.0"战略的关键技术，有可能随着收购而被中国企业获取。德国总理默克尔已与西门子总裁凯瑟尔（Joe Kaeser）就库卡进行了沟通。</p>
+<p>
+库卡总裁劳伊特（Till Reuter）表示，过去几个星期他与许多政界人士进行了沟通："事实是，到如今只有来自美的的收购报价。</p>
+<p>
+作者Elisabeth Dostert指出，美的对库卡集团的要约期将于7月15日结束，收购期限可延长两个礼拜，即至8月3日，股东们可以卖出手中股份。如果当局批准收购， 几个月后间将展开移转处理。这笔收购还将需要美国外国投资委员会（CFIUS）的批准，该部门将检查美国国家安全是否存在危险。这方面只涉及库卡航空航天部门，仅涉及销售额的1%。劳伊特认为整个收购不会因此受到影响。至2017年3月末，收购将全部完成。<br></p>
+<p>
+[摘编自其它媒体，不代表德国之声观点]</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHxw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国球迷助威都喊唱些啥？</a>
 </h2>
 <p>
@@ -101,7 +255,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHvO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中德不约而同呼吁：少吃肉 救地球</a>
 </h2>
@@ -481,7 +635,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHn0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉国首都发生武装分子劫持人质事件</a>
 </h2>
@@ -783,95 +937,6 @@ Wang Kyle还表示，公司往往为一个工程就投入数十万员工。但�
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场的中国买家难道是个骗子？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)上海市浦东新区曹路镇民雷路319号，这是"上海国青投资管理公司"（Shanghai Guo Qing Investment Company）的注册地址。公司法人代表Zhu Qing同时也是上海益谦公司的大股东。早前表示即将收购德国法兰克福-哈恩机场的国青公司自称是"中国国内建筑行业的领军企业"。</p>
-<p>
-但是，所谓的"上海国青投资管理公司"在互联网上根本无法找到，建筑行业内部也未曾有人听说过这家企业。德广联驻上海记者因此决定前往公司的注册地址一探究竟。</p>
-<p>
-从上海市中心出发，驱车行驶了一个半小时之后，记者终于抵达了目的地。令人惊讶的是，眼前呈现的是一间德国大陆集团(又译德国马牌)的轮胎门店，坐落在一片工业区当中。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370664" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370664_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。"></a>
-<p>民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。</p>
-</div> <p>
-<b>诈骗公司？</b></p>
-<p>
-轮胎商店的一名员工向记者问道："你们也是受骗上当的投资者？"这时，记者才确信，这个门牌号里确实登记有一家投资公司。</p>
-<p>
-这名员工介绍说，那家投资公司和他们有着相同的地址，"因此来找那家公司的人总是先来问我们。"</p>
-<p>
-轮胎商店的其他几名员工也表示，那些来找国青公司的人，都是来讨个说法的，"有些人都给这家公司投了钱。今年来的人已经少一些了；去年年底的时候，几乎每天都会来人，每天都来两三拨。来的人都很恼怒，投的钱都打了水漂。他们是在网上做的投资，但到这里却找不到人。后来都去找警察了。" </p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370668" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370668_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。"></a>
-<p>房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。</p>
-</div> <p>
-<b>无影无踪</b></p>
-<p>
-记者仍然不甘心，想要碰碰运气。从房屋的一处边门进入，可以上到二楼，国青公司应该就在这里。但是记者在屋内屋外都找不到任何国青公司的标志，也没有门铃。即便敲门，房间内也没有任何动静。</p>
-<p>
-一名住在这幢楼里的居民对记者表示，他曾经看到过那间房间内的模样，里面除了隔墙什么都没有。没有家具，没有文件，就是一间空办公室。他说，自从他2014年搬到这里起，就经常见到有人来此找国青公司。</p>
-<p>
-根据中国工商部门的文件，"上海国青投资管理公司"是2015年11月才成立的；但是就记者在民雷路319号所见，这家诈骗公司的历史肯定还要更久远些。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%BA%A4%E6%98%93%E6%88%96%E7%94%9F%E5%8F%98/a-19365746" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企收购法兰克福哈恩机场交易或生变</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国一家无名企业收购法兰克福哈恩机场的交易可能出现变数。机场的主要股权方德国莱法州政府表示，将推迟做出最终决定的时限。而另外两家竟购的中国企业实力和名气显然要大得多。 (29.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法兰克福-哈恩机场的中国买家究竟是谁？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>收购法兰克福-哈恩机场股份的上海益谦公司既没有网站，也没有企业商标。ARD电台记者实地走访了该公司总部，发现里头陈设简单，完全看不出其经营内容。 (26.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：中国商人购买法兰克福-哈恩机场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>位于德国莱法州的法兰克福-哈恩机场是否将改变其不景气的命运？ 一位中国投资商显然对此充满信心。据德新社报道，上海一家贸易公司购买了法兰克福-哈恩机场。
-(06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>公司到底在哪？</b></p>
-<p>
-登记在民雷路319号的企业，和宣称要收购法兰克福-哈恩机场的企业究竟是不是同一家？如果不是，那为什么这家企业又能够在民雷路319号注册？他们在这里可是连一间办公室都没有。这家神秘企业究竟在哪里？</p>
-<p>
-根据中国工商部门的文件，以及德国莱法州政府提供的信息，上海国青投资管理公司的企业地址就是民雷路319号。但是就记者在现场所见，该地址根本就没有这家企业，此前的地址信息都是错的。</p>
-<p>
-没有标牌、没有门铃，甚至没有办公室。德广联驻上海记者在实地走访后发现，之前宣称买下了法兰克福-哈恩机场的中国投资公司，兴许就压根不存在。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场：中国买家难道是个骗子？</a>
 </h2>
 <p>
 <p>
