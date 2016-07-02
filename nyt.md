@@ -98,7 +98,7 @@
 </h2>
 <p>英国人刚刚投票决定脱离欧盟，欧洲各国已经行动起来，动员伦敦的银行和科技企业向它们的城市搬迁。参加这场竞争的不仅有巴黎、法兰克福，还有立陶宛首都维尔纽斯。                Frank Rumpenhorst/European Pressphoto Agency                一些城市早就针对英国投票脱欧做好了准备，身为欧洲主要金融中心的法兰克福就是其中之一。                在英国投票脱欧不久后，事情就开始了。一位来自立陶宛的欧盟议员写信给汇丰银行(HSBC)的首席执行官，向该银行示好。一个把德国法兰克福作为诱人的投资目的地进行推广的网站宣告上线。一家...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160701/vietnam-formosa-ha-tinh-steel/" target="nyt-mirror">台湾工厂污水毒死海鱼，越南为生态灾难索赔</a>
 </h2>
