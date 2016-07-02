@@ -71,7 +71,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台检方调查误射军官 陆党媒戏称台军“草包”</a>
 </h2>
@@ -225,7 +225,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JEVM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退盟：旅游业难逃冲击</a>
 </h2>
@@ -307,7 +307,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟警方强攻解救人质 伤亡数目不断上升</a>
 </h2>
