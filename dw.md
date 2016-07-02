@@ -17,6 +17,52 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉警方结束强攻  多名外国人质丧生</a>
+</h2>
+<p>
+<div>
+（德国之声中文网）孟加拉国首都达卡使馆区的一家餐厅发生
+<a href="http://dw.com/zh/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E9%A6%96%E9%83%BD%E5%8F%91%E7%94%9F%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%8A%AB%E6%8C%81%E4%BA%BA%E8%B4%A8%E4%BA%8B%E4%BB%B6/a-19372954">人质遭劫持事件</a>，人质中包括外国人。美联社报道称，警方在与劫持者谈判无果后于当地时间周六晨间进行了强攻，击毙了至少6名袭击者，并解救了13名人质。</div>
+<div>
+目前，警方已经结束了整个为时12小时的援救行动。路透社援引警方消息报道称，劫持者最后杀害了20名外国人质。孟加拉军方人士向德新社表示，此次暴力事件共导致28人丧生。安全力量在强攻进入餐馆后，击毙了7名劫持者中的6人，并俘虏了1人。另外，有两名警员在强攻中丧生。</div>
+<div>
+意大利国家队的集体哀悼</div>
+<div>
+美联社报道称，本周五（7月1日），袭击者手持武器冲进了达卡使馆区的一家名为"Holey Artisan Bakery"的西班牙餐厅，大约35人被劫持为人质，其中包括约20名外国人。据意大利外交部消息，有9名意大利公民在此次暴力事件中丧生。意大利国家足球队队员将于本周六晚间戴黑色袖标迎战德国队，以此表达对孟加拉国暴力袭击事件死者的哀悼。</div>
+<div>
+路透社援引日本内阁官房长官菅义伟（Yoshihide Suga）周六表示，有7名被害人质是日本公民，他补充说，5名男子和两名女性不幸遇难。美国国务院周六表示一名美国公民遇难。该部门在一份声明中证实，一名美国公民被杀害，但没有给出更多细节。</div>
+<div>
+最初，警方试图和劫持者进行谈判，随后决定展开强攻。负责领导快速反应部队强攻行动的指挥官马树德（Tuhin Mohammad Masud）于强攻展开三小时后向美联社表示："我们射杀了至少6名恐怖分子，并清空了主楼。他补充说，有人质受伤，但没有提供与此有关的细节。当地媒体报道称，周六晨间有一名阿根廷人和两名孟加拉人从餐馆获救，但无法掌握与其身体状况有关的细节信息。</div>
+<div>
+法新社指出，一名幸存人质的父亲透露，挟持者将本国人质和外国人质分开。外国人质被带向楼上，孟加拉人被绑在一张桌子周围。</div>
+<div>
+"伊斯兰国"宣称负责</div>
+<div>
+观察圣战分子活动的SITE情报组织声称，恐怖组织"伊斯兰国"已经表示为袭击负责。SITE组织之前援引一家熟悉伊斯兰组织的新闻通讯社发布消息称，整个暴力事件导致24人被杀，40人受伤，其中包括外国人。一名从餐厅中成功逃出的员工曾向当地电视台表示，攻击者在展开袭击时高喊"真主伟大"。</div>
+<div>
+亲"伊斯兰国"媒体阿玛奇通讯社（Amaq News Agency）公开了人质尸体的照片，但目前无法确认这些照片的真实性。</div>
+<div>
+在枪械开火和爆炸声中，当地电视台现场报道了从早晨7：40开始的援救行动。参加行动的包括手持冲锋枪的军方人士以及至少7辆装甲车和救护车。</div>
+<div>
+德国外长施泰因迈尔（Frank-Walter Steinmeier）对袭击发出最严厉谴责，他在柏林表示，袭击似乎“专门针对外国人，”并谴责袭击者企图破坏人与人之间的“和平共处”。</div>
+<div>
+意大利总理伦齐（Matteo Renzi ）谴责挟持人质事件是“极端伊斯兰分子”制造的又一起悲剧。</div>
+<div>
+世俗派和穆斯林冲突的标志性事件</div>
+<div>
+冲入餐厅的特警向当地新闻电视台Channel 24透露，在餐厅中发现了5具尸体 。警方透露，受袭的餐厅靠近卡塔尔使馆，是一间受外国人欢迎的西班牙餐厅。</div>
+<div>
+路透社报道称，这次由“伊斯兰国”声称发起的袭击是孟加拉国过去18个月来，武装激进分子针对无宗教世俗派人士大举发起暴力攻击的标志性事件之一。穆斯林在该国占主导地位。荣获
+<a href="http://dw.com/zh/%E5%8F%88%E6%98%AF%E4%B8%80%E5%B9%B4%E6%98%A5%E6%9D%A5%E5%88%B0-bobs%E5%A4%A7%E5%A5%96%E8%90%BD%E8%B0%81%E5%AE%B6/a-19229378">2016年德国之声Bobs新媒体大赛公民新闻奖</a>的孟加拉纪录片“刀锋”，就体现了对政府持批评态度的博主和作家在这个以穆斯林为主的国家里，需要面对怎样的危险。在过去几年中，数名世俗派博主和作家遭到极端伊斯兰组织的攻击，仅2015年一年就有4人受袭丧生。世俗派人士认为，孟加拉政府的大多数官员也是穆斯林信徒，他们对袭击者的不作为和辩护等于间接参与了规划谋杀异教博主和作家的过程。</div>
+<div>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</div>
+<div>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</div>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：素由"星"生？</a>
 </h2>
 <p>
@@ -928,95 +974,6 @@ Wang Kyle还表示，公司往往为一个工程就投入数十万员工。但�
 《法兰克福汇报》也试图从驻上海的德国企业圈内打听一些消息，但是也没能获得有关这家神秘投资公司的信息。此前，德广联驻沪记者按照莱法州政府的资料以及中国工商部门的备案信息，实地前往
 <a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918">上海益谦贸易公司</a>以及
 <a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E9%9A%BE%E9%81%93%E6%98%AF%E4%B8%AA%E9%AA%97%E5%AD%90/a-19369259">上海国青投资管理公司</a>探访(后者法人代表是前者大股东)，却发现这两家企业极为可疑。而Wang Kyle在《法兰克福汇报》汇报中，并没能打消人们的疑虑。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGpP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场的中国买家难道是个骗子？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)上海市浦东新区曹路镇民雷路319号，这是"上海国青投资管理公司"（Shanghai Guo Qing Investment Company）的注册地址。公司法人代表Zhu Qing同时也是上海益谦公司的大股东。早前表示即将收购德国法兰克福-哈恩机场的国青公司自称是"中国国内建筑行业的领军企业"。</p>
-<p>
-但是，所谓的"上海国青投资管理公司"在互联网上根本无法找到，建筑行业内部也未曾有人听说过这家企业。德广联驻上海记者因此决定前往公司的注册地址一探究竟。</p>
-<p>
-从上海市中心出发，驱车行驶了一个半小时之后，记者终于抵达了目的地。令人惊讶的是，眼前呈现的是一间德国大陆集团(又译德国马牌)的轮胎门店，坐落在一片工业区当中。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370664" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370664_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。"></a>
-<p>民雷路319号就是传说中的投资公司所在地，但记者在现场却见到了轮胎商店。</p>
-</div> <p>
-<b>诈骗公司？</b></p>
-<p>
-轮胎商店的一名员工向记者问道："你们也是受骗上当的投资者？"这时，记者才确信，这个门牌号里确实登记有一家投资公司。</p>
-<p>
-这名员工介绍说，那家投资公司和他们有着相同的地址，"因此来找那家公司的人总是先来问我们。"</p>
-<p>
-轮胎商店的其他几名员工也表示，那些来找国青公司的人，都是来讨个说法的，"有些人都给这家公司投了钱。今年来的人已经少一些了；去年年底的时候，几乎每天都会来人，每天都来两三拨。来的人都很恼怒，投的钱都打了水漂。他们是在网上做的投资，但到这里却找不到人。后来都去找警察了。" </p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19369259/19370668" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370668_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。"></a>
-<p>房屋内部摆放着轮胎等杂物，并没有投资公司的影踪。</p>
-</div> <p>
-<b>无影无踪</b></p>
-<p>
-记者仍然不甘心，想要碰碰运气。从房屋的一处边门进入，可以上到二楼，国青公司应该就在这里。但是记者在屋内屋外都找不到任何国青公司的标志，也没有门铃。即便敲门，房间内也没有任何动静。</p>
-<p>
-一名住在这幢楼里的居民对记者表示，他曾经看到过那间房间内的模样，里面除了隔墙什么都没有。没有家具，没有文件，就是一间空办公室。他说，自从他2014年搬到这里起，就经常见到有人来此找国青公司。</p>
-<p>
-根据中国工商部门的文件，"上海国青投资管理公司"是2015年11月才成立的；但是就记者在民雷路319号所见，这家诈骗公司的历史肯定还要更久远些。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%BA%A4%E6%98%93%E6%88%96%E7%94%9F%E5%8F%98/a-19365746" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中企收购法兰克福哈恩机场交易或生变</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国一家无名企业收购法兰克福哈恩机场的交易可能出现变数。机场的主要股权方德国莱法州政府表示，将推迟做出最终决定的时限。而另外两家竟购的中国企业实力和名气显然要大得多。 (29.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法兰克福-哈恩机场的中国买家究竟是谁？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>收购法兰克福-哈恩机场股份的上海益谦公司既没有网站，也没有企业商标。ARD电台记者实地走访了该公司总部，发现里头陈设简单，完全看不出其经营内容。 (26.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德媒：中国商人购买法兰克福-哈恩机场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>位于德国莱法州的法兰克福-哈恩机场是否将改变其不景气的命运？ 一位中国投资商显然对此充满信心。据德新社报道，上海一家贸易公司购买了法兰克福-哈恩机场。
-(06.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>公司到底在哪？</b></p>
-<p>
-登记在民雷路319号的企业，和宣称要收购法兰克福-哈恩机场的企业究竟是不是同一家？如果不是，那为什么这家企业又能够在民雷路319号注册？他们在这里可是连一间办公室都没有。这家神秘企业究竟在哪里？</p>
-<p>
-根据中国工商部门的文件，以及德国莱法州政府提供的信息，上海国青投资管理公司的企业地址就是民雷路319号。但是就记者在现场所见，该地址根本就没有这家企业，此前的地址信息都是错的。</p>
-<p>
-没有标牌、没有门铃，甚至没有办公室。德广联驻上海记者在实地走访后发现，之前宣称买下了法兰克福-哈恩机场的中国投资公司，兴许就压根不存在。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
