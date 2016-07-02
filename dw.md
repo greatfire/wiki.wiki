@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHxw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国球迷助威都喊唱些啥？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国甲级、乙级联赛的知名俱乐部大部分都有自己的队歌，或是根据地区比较流行和家喻户晓的歌曲改编的小曲作为在现场看球时为本队助威的歌曲。有的根本算不上是歌曲，而只是一小段旋律、或是反复重复某一句歌词。</p>
+<p>
+比如说，"<b>Auf gehts</b><b>...schieß ein Tor, schieß ein Tor,schieß ein Toooor</b>"，意思是"xx队，进个球，进个球，进个球啊！"这句小曲可以根据需要用给地方联赛球队或者国家队助威。</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/62lCxn-3xwk?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
+德甲夺冠纪录保持者拜仁慕尼黑的球迷流行唱，"<b>Steh auf, wenn Du ein Bayer bist!</b>""你是拜仁粉，你就站起来！"。其他德国足球联赛俱乐部也有类似的小曲。</p>
+<p>
+还有"<b>Deutschland vor, noch ein Tor</b>", 是让"德国队往前攻，再进一球！"</p>
+<p>
+类似的几乎人人都能跟着哼唱的还有"<b>Einer geht noch, einer geht noch rein</b>"，一般是在已经进球的情况下，鼓励让球队再进一球。</p>
+<p>
+德语决赛这个词是<strong>Finale</strong>，将这个词拉长音反复唱再加上<strong>oh oh</strong>，也是德国球迷助威的方式，鼓励球队闯关进入决赛。</p>
+<div class="col2 right"><iframe width="460" height="259" src="http://www.youtube.com/embed/uP65VgyQAqQ?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
+德国足协杯DFB决赛从1985年起锁定在柏林，所以"<b>Berlin, Berlin, wir fahren nach Berlin!</b>""柏林，柏林，我们去柏林！"也是德国球迷鼓励球队进入DFB决赛的口号。这一口号也可以套用在其他赛事，比如今年在法国举行的欧洲杯的决赛在巴黎，德国球迷希望德国队能够捧杯，所以高喊"巴黎，巴黎，我们去巴黎！"</p>
+<p>
+球迷除了为自己的球队呐喊助威外，在观众席的另一大"任务"，莫过于压倒对方球队和球迷的气势。足球流氓及任何形式的暴力都是绝不能姑息的，不过德国球迷也有一些挺可爱的"口头攻击"，比如向对方球队或球迷高喊，"<b>Ihr könnt nach Hause gehen, Ihr könnt nach Hause gehen, Ihr könnt, Ihr könnt nach Hause gehen</b>","你们可以回老家了，你们可以走人了！"</p>
+<p>
+如果遇到裁判误判或是在球迷眼中有不公正决定，德国球迷流行进行（但愿是）口头"威胁"："<b>Schiri, wir wissen, wo Dein Auto steht</b>"， 是警告裁判"我们可知道你的车停在哪了！"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉警方结束强攻 击毙绝大部分袭击者</a>
 </h2>
 <p>
@@ -72,7 +101,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHvO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中德不约而同呼吁：少吃肉 救地球</a>
 </h2>
@@ -940,36 +969,6 @@ rechts
 《自由时报》引述日本共同社的报道称，台海两岸关系目前正因为台湾政党轮替后处于尴尬状态，此时"发生误射飞弹事件，有可能引发中国反弹"。</p>
 <p>
 中国大陆倒是有网民戏谑地将台湾这次飞弹误射事件称为"向党的生日献礼"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHEr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港书商林荣基缺席七一游行</a>
-</h2>
-<p>
-<p>
-（德国之声中文网） 游行的组织者对媒体透露了上述消息。立法会议员、支联会主席何俊仁表示，林荣基曾经提到过最近两日遭陌生人跟踪。何俊仁说："他对自己的人身安全越发担心，因此决定退出七一大游行。"他还表示，此事已经知会香港警方。</p>
-<p>
-而在6月18日参加抗议北京强权的游行时，林荣基还曾敦促居民站出来反对言论自由的压制，并强调"并不担心自己的人身安全，因为他得到了港民的支持。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19370837/19337313" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19337313_404,00.jpg" alt="Hongkong Pressekonferenz Lam Wing-kee " title="林荣基曾说，有港民支持就不担心人身安全。"></a>
-<p>林荣基曾说，有港民支持就不担心人身安全。</p>
-</div> <p>
-今年的七一大游行，估计有10万人参加。游行队伍大约在当地时间下午1点从维多利亚公园出发，终点则是香港特区政府所在地。《南华早报》称，游行路线沿途布置了约1700名警力。今年示威者的主要诉求是呼吁民望颇低的特首梁振英下台、北京当局允许香港实现完全的民主。</p>
-<p>
-组织者之一、香港民间人权阵线的孔令瑜对法新社表示，香港民众对现在的特区政府感到恼怒，对当前的事态发展感到非常失望。而警方则在游行开始前表示，将坚决、有效地打击非法行为。警方发言人还明确指出，"港独"支持者并没有就计划中的一场集会活动进行登记。</p>
-<p>
-林荣基的缺席，将进一步加剧香港社会对北京压制其公民权利的担心。不少香港民众还担心，特区政府将无力保护其公民免受内地执法部门的侵害。</p>
-<p>
-慈善维权工作者梁霆俊对美联社表示，林荣基一案正体现出了参加七一大游行的重要性，"林荣基等人先后'被失踪'，这对每一个香港人都是警讯。如果你持批判观点、开始批评那些你认为不对的东西，那些事情很快就会轮到你。"</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
