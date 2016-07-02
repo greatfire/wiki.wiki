@@ -17,6 +17,54 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟警方强攻解救人质 伤亡数目不断上升</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）孟加拉国首都达卡使馆区的一家餐厅发生
+<a href="http://dw.com/zh/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E9%A6%96%E9%83%BD%E5%8F%91%E7%94%9F%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%8A%AB%E6%8C%81%E4%BA%BA%E8%B4%A8%E4%BA%8B%E4%BB%B6/a-19372954">人质遭劫持事件，</a>人质中包括外国人。美联社报道称，警方在与劫持者谈判无果后于当地时间周六晨间进行了强攻，击毙了至少6名袭击者，并解救了13名人质。整个对峙的过程持续了10个小时之久。</p>
+<p>
+美联社报道称，本周五（7月1日），袭击者手持武器冲进了达卡使馆区的一家名为"Holey Artisan Bakery"的西班牙餐厅，大约35人被劫持为人质，其中包括约20名外国人。警方于当天晚上抵达事发地点时曾声称，袭击者在餐厅劫持了约20名人质。</p>
+<p>
+最初，警方试图和劫持者进行谈判，随后决定展开强攻。负责领导快速反应部队强攻行动的指挥官马树德（Tuhin Mohammad Masud）于强攻展开三小时后向美联社表示："我们射杀了至少6名恐怖分子，并清空了主楼，但行动仍在继续。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373207/19373091" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19373091_401,00.jpg" alt="Bangladesch Anschlag Schießerei in Dhaka" title="一名受伤的警员被救出"></a>
+<p>一名受伤的警员被救出</p>
+</div> <p>
+他补充说，有人质受伤，但没有提供与此有关的细节。马树德表示，获救的人质包括一名受伤的日本人和两名斯里兰卡人。而且，警方还抓获了数名武装袭击者。</p>
+<p>
+<b>"伊斯兰国"宣称负责</b></p>
+<p>
+观察圣战分子活动的SITE情报组织声称，恐怖组织"伊斯兰国"已经表示为袭击负责。SITE组织援引一家熟悉伊斯兰组织的新闻通讯社发布消息称，有24人被杀，40人受伤。其中包括外国人。但目前这些数字无法得到独立方的证实。一名从餐厅中成功逃出的员工曾向当地电视台表示，攻击者在展开袭击时高喊"真主伟大"。</p>
+<p>
+亲"伊斯兰国"媒体阿玛奇通讯社（Amaq News Agency）公开了人质尸体的照片，但目前无法确认这些照片的真实性。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373207/19373166" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19373166_401,00.jpg" alt="Bangladesch IS-Anschlag in Dhaka" title="孟加拉军方参与了强攻"></a>
+<p>孟加拉军方参与了强攻</p>
+</div> <p>
+在枪械开火和爆炸声中，当地电视台现场报道了从早晨7：40开始的援救行动。参加行动的包括手持冲锋枪的军方人士以及至少7辆装甲车和救护车。</p>
+<p>
+当地媒体报道称，周六晨间有一名阿根廷人和两名孟加拉人从餐馆获救，但无法掌握与其身体状况有关的细节信息。</p>
+<p>
+冲入餐厅的特警向当地新闻电视台Channel 24透露，在餐厅中发现了5具尸体 。目前并不清楚他们是袭击者还是人质。警方透露，受袭的餐厅靠近卡塔尔使馆，是一间受外国人欢迎的西班牙餐厅。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JHn0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉国首都发生武装分子劫持人质事件</a>
 </h2>
 <p>
@@ -828,34 +876,6 @@ rechts
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JGor?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">出生率创15年最高 德国社会更爱孩子了？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2015年，德国迎来了约73.8万名新生儿，为15年来最高。此外，大约40万对新人去年登记结婚，也创下2000年来的纪录。国家家庭研究学院的于尔根·多尔布里茨（Jürgen Dorbritz) 认为，这是一个转折，女性比三、四年前生的孩子更多。2011年，平均每个育龄妇女有1.39个孩子，2014年是1.48个。估计2015年，这个数字比2014年还略有上升。</p>
-<p>
-不过，德国去年的死亡人数约92.5万人，比前年上升6.5%。也就是说，如果不是因为外来移民，德国的人口还是在萎缩。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19369225/19250317" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19250317_404,00.jpg" alt="Sachsen Mamalauf Fitness nach Schwangerschaft" title="德国社会对生儿育女的态度不太友善，许多妇女只能满足于有一个孩子"></a>
-<p>德国社会对生儿育女的态度不太友善，许多妇女只能满足于有一个孩子</p>
-</div> <p>
-<b>"德国应该更多为家庭着想"</b></p>
-<p>
-想要小孩是德国去年结婚人数的增加的重要原因。班贝格大学社会学家哈阿尔特·罗斯特（Harald Rost)说："德国人在为人父母的问题上仍然有很高的条件。"他说，许多人在长时间的学业和培训结束后希望先进入职场，找一个足够大的公寓。但人的生育力却在30岁后逐渐减退，有些人本来想要2、3个孩子，最后往往只生了一两个孩子。</p>
-<p>
-他还指出，把家庭和职业统一起来也仍然很困难。幼儿托管的问题虽然得到一些解决，但是对倒班的人很困难，假期托管也成问题。"德国该变得更为家庭着想一些"，他说。</p>
-<p>
-马克斯普朗克学院人口学研究所的朔尔茨（Rembrandt Scholz)认为，德国社会对生儿育女的态度不太友善，其结果是许多妇女只能满足于有一个孩子。40年多年来，德国每年的死亡人数一直高于出生人数。人口学家认为，为了填补出生和死亡人数之间的差距，德国每年至少需要30万移民才能维持现有人口数量。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
