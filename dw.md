@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JIED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴格达发生两起爆炸袭击案造成大量人员伤亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）伊拉克警方表示，第一起袭击事件发生在巴格达城中心卡拉达区的商业区。一家餐厅附近停靠的一辆装有爆炸物质的冷藏运输车突然发生爆炸，附近大量商铺在爆炸中受损。</p>
+<p>
+据报道，斋月即将结束，很多人外出购物，因此商业区的人流量也尤其得大。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19374641/19374445" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19374445_401,00.jpg" alt="Irak Bagdad Anschlag in Karrada "></a>
+
+</div> <p>
+另一起爆炸案发生在巴格达城东北部一片人流密集的集市。</p>
+<p>
+极端组织"伊斯兰国"宣称对两起爆炸案负责。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19374641/19374446" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19374446_401,00.jpg" alt="Irak Bagdad Anschlag in Karrada "></a>
+
+</div> <p>
+上个月，伊拉克政府对外表示，伊拉克政府军成功收复了被"伊斯兰国"占据的费卢杰市。费卢杰位距离首都巴格达50公里。"伊斯兰国"一再发动针对什叶派信徒的袭击。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JICm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">去年德国军工出口大幅增长</a>
 </h2>
 <p>
@@ -975,42 +1010,6 @@ rechts
 文章指出，“原因显而易见。如果不大兴土木修桥造路，就不需要那么多钢铁和水泥了。企业的产能过剩。如果在自由市场经济中许多相关企业早就破产。但这也将导致数百万工人丢掉工作。北京的掌权者始终害怕的是，这不仅是中国经济政策面临的问题，也始终是中国的内政和社会政策面临的问题。”<br><br>
 文章认为，尤其是企业巨额贷款无法偿还的问题，最终将促使国有银行的破产。就算对于文章作者引用的一位《人民日报》采访的不愿意透露姓名的专家来说，现在北京寄希望于用印钱来解决债务问题的想法也只是一种“幻想”。<br><br>
 [摘编自其它媒体，不代表德国之声观点]<br><br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHcW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">香港七一不太平！中联办外多名男子遭拘</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"本土民主前线"、"香港民族党"、"青年新政策"等多个香港本土派团体发出号召，7月1日晚间前往中联办门口举行集会抗议。据港媒透露，截至当地时间周五晚9时，警方共拘捕了3名男子。</p>
-<p>
-警方怀疑其中至少1名身穿黑衣的男子带有攻击性武器。香港《南华早报》报道，该名男子被警员押上警车，但警方没有透露该男子携带的是何武器，有消息称，男子疑藏有刀具。被拘捕者年龄在18至23岁间。</p>
-<p>
-还有消息称，晚上7点集会开始前，中联办附近可以看到数百名警员。警方派出大量警力戒备。</p>
-<p>
-警方截查示威区内的抗议者及附近居民的身份证，询问其个人信息，及检查随身物品。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19372304/19337313" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19337313_401,00.jpg" alt="Hongkong Pressekonferenz Lam Wing-kee " title="林荣基曾说，有港民支持就不担心人身安全。"></a>
-<p>林荣基曾说，有港民支持就不担心人身安全。</p>
-</div> <p>
-集会发起人之一青年新政的召集人梁颂恒对香港《头条日报》表示，此次集会的目的是声援铜锣湾书店店长林荣基，而本港唯一对口单位是中联办，所以在中联办外举行集会。</p>
-<p>
-梁颂恒批评，"警方的反应过于敏感，令我们无法将意见直接反馈中联办"。</p>
-<p>
-有到场记者称，截至晚上9点，有5名示威者手持英龙狮旗在示威区挥扬后离去。也有目击者称，听到有人高喊"香港独立"的口号。还有10名左右的港民。</p>
-<p>
-香港民族党和本土民主前线在社交网站表示，由于集会地点持续有大量警力，令集会难以进行，正与各方商讨下一步动作。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
