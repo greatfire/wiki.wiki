@@ -82,7 +82,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉警方结束强攻  多名外国人质丧生</a>
 </h2>
@@ -872,7 +872,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHbh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约对手-“华约组织”何以消亡</a>
 </h2>
@@ -948,7 +948,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHVd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法院判决奥地利大选“不算数”</a>
 </h2>
