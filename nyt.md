@@ -68,13 +68,13 @@
 </h2>
 <p>对新资产的渴望和赌博心态让中国人迅速投身比特币交易市场，严重的投机引发了政府干预。随后，中国企业将兴趣转移到挖掘比特币上。如今他们掌控着最有影响力的矿池。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Sim Chi Yin for The New York Times                    比特大陆的创始人吴忌寒。在中国，比特大陆...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/taiwan-china-missile/" target="nyt-mirror">台湾军舰误射导弹，大陆官员要说法</a>
 </h2>
 <p>台湾军舰周五误射反舰导弹，致一死三伤。虽然导弹并未飞越台湾海峡中线，但时值“七一”，且两岸关系趋冷。国台办官员说此事影响严重，要求台湾给出负责的解释。                Sam Yeh/Agence France-Presse — Getty Images                2007年，台北阅兵上的“雄风三型”导弹模型。                一艘台湾军舰在演习中误射导弹击中渔船，导致渔船的船长身亡，三名水手受伤。台湾海军官员证实，他们的金江号军舰在接受简约时发射了一枚雄风三型反舰导弹，导弹射程可达185英里。台湾海军参谋长梅家树说，导弹朝着中国大陆方向飞去，但...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币战争（上）：中国操盘手</a>
 </h2>
