@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴格达炸弹袭击，斋月尾声恐袭不断</a>
+</h2>
+<p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Khalid Mohammed/Associated Press                周日，巴格达卡拉达地区的一个汽车爆炸现场，遇难者的遗体被抬了出来。                                    Sabah Arar/Agence France-Presse — Getty Images                    周日造成，人们帮忙从一个爆炸现场撤出遇难者遗体。      ...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160703/t00dreams/" target="nyt-mirror">梦境与幻觉或许可以预示死亡降至？</a>
 </h2>
 <p>人在走到生命尽头时，用做梦宣泄情感的需求变得越发迫切。美国的一些科学家正在试图破解这些神秘的经验，了解它们在“善终”过程中对患者及其家属的作用和意义。                Brendan Bannon for The New York Times                克尔博士握着患者丽贝卡·诺瓦克(Rebecca Nowak)的手。他说，有时候我们会给垂危的患者使用镇静剂，“这是把他们与自己的死亡过程割裂开来。”                                    Brendan Bannon for The New York Times         ...</p>
@@ -61,6 +67,12 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/canada-syrian-refugees/" target="nyt-mirror">加拿大志愿者向叙利亚难民敞开怀抱</a>
 </h2>
 <p>在政府的支持下，加拿大民众被赋予一项罕有的权力与责任：结成小群体，以个人身份重新安置叙利亚难民家庭。官方确认的赞助者已达数千人。这样的做法与欧洲形成反差。                                                                    Damon Winter/The New York Times                    艺术家苏珊·斯图尔特是艾曼·穆罕默德一家的赞助者之一。                                        Damon Winter/The New York Times      ...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160701/boris-johnson-the-years-of-a-clown/" target="nyt-mirror">退欧派小丑最后的表���</a>
+</h2>
+<p>在毁了老校友卡梅伦的政治生涯、摧垮了英国经济，还可能导致英国分裂之后，鲍里斯·约翰逊宣布他不会留下来收拾残局。                Chip Somodevilla/Getty Images                鲍里斯·约翰逊在伦敦一座火车站里从一个站台跑去另一个站台。                伦敦——一辈子装成小丑，到头来别人就会相信你是小丑。4月的时候，英国投票选择离开欧盟看上去还是很遥远的事，两家报纸进行了一次民调，询问读者最愿意跟哪个政治人物一起吃个饭。当时刚刚宣布支持英国脱欧的鲍里斯·约翰逊(Boris Johnson)优势明显：38%的受访者选了他，工党领...</p>
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
@@ -135,18 +147,6 @@
 <p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/stop-bashing-gmo-foods-more-than-100-nobel-laureates-say/" target="nyt-mirror">百名诺奖得主联署，呼吁绿色和平停止反转基因</a>
-</h2>
-<p>这109名科学家大部分是物理学、化学或医学领域的获奖者，他们发表公开信支持转基因生物和粮食，是满足全球人口需求的安全的办法；批评绿色和平发出大量错误信息。                Jagadeesh Nv/European Pressphoto Agency                一位农民在孟山都公司位于印度班加罗尔中心的花椰菜地劳作。                上百名诺贝尔奖获得者向绿色和平组织(Greenpeac)发出了一个讯息：不要再抨击转基因生物。这109名诺贝尔奖获得者在发布于网上的一封信中表示，转基因生物和粮食是满足不断膨胀的全球人口需求的一种安全的办法。这封信本...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160630/falun-gong-queens-federal-lawsuit/" target="nyt-mirror">法轮功是邪教吗？纽约华人为此上法庭</a>
-</h2>
-<p>法轮功组织在纽约起诉一个华人反邪教联盟，称遭受该联盟持续的暴力侵害。被告律师称他的当事人有言论自由，并要求传“教主”李洪志出庭作证。                Hiroko Masuike/The New York Times                皇后区法拉盛或许是美国法轮功信徒最多的地方。图为法轮功成员在那里设立的一个摊位。                                    Hiroko Masuike/The New York Times                    推广以真理、宽容和同情为基础的法轮功道德哲学的小册子。             ...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
