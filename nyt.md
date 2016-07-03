@@ -116,7 +116,7 @@
 </h2>
 <p>在人口850万的纽约城，人行道越来越拥挤不堪。行色匆匆的上班族和成千上万的游客汇成汹涌的人流。焦躁情绪酿成摩擦，不耐烦的行人走上汽车道。                Victor J. Blue for The New York Times                在曼哈顿下城，本月的一个晚高峰期间，行人涌入第七大道。地方社区委员会去年做的一个调查显示，在最受居民关注的问题中，拥挤的人行道位居榜首。                                    Victor J. Blue for The New York Times                    为了...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160701/boris-johnson-the-years-of-a-clown/" target="nyt-mirror">退欧派小丑最后的表演</a>
 </h2>
