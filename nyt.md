@@ -98,7 +98,7 @@
 </h2>
 <p>历时近五年抵达木星的“朱诺号”将近距离收集这个行星的信息。地球上的多部天文望远镜也做好了配合观测的准备。科学家翘首以待，等待目睹包括极光在内的木星奇观。                J. Nichols/NASA and European Space Agency                5月拍摄到的一幅木星北极的极光紫外图像，叠映在哈勃太空望远镜2014年拍摄的一幅图上。                                    Leigh Fletcher/European Southern Observatory                    将多张木星红外照...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/brexit-britain-europe-companies/" target="nyt-mirror">退欧公投后，欧洲城市争夺伦敦商业地位</a>
 </h2>
