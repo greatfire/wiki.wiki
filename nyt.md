@@ -134,7 +134,7 @@
 </h2>
 <p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/stop-bashing-gmo-foods-more-than-100-nobel-laureates-say/" target="nyt-mirror">百名诺奖得主联署，呼吁绿色和平停止反转基因</a>
 </h2>
