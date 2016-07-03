@@ -50,7 +50,7 @@
 </h2>
 <p>海牙国际法庭周三称，将于7月12日对南海问题作出裁决。中国外交部发布声明，称将拒绝接受该仲裁庭做出的任何裁决。该裁决将决定中国对南海争议水域的主权是否合法。                Francis R. Malasig/European Pressphoto Agency                今年6月在菲律宾，民众在马尼拉以南城市马卡蒂的中国领事馆前抗议北京在南海提出的领海主张。                北京——周三，位于海牙的常设仲裁法院(Permanent Court of Arbitration)表示它将于7月12日宣布对中国和菲律宾就南海问题产生的一桩有争议的案子...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/holocaust-ponar-tunnel-lithuania/" target="nyt-mirror">他们用双手和勺子挖出隧道，逃脱纳粹大屠杀</a>
 </h2>
@@ -146,7 +146,7 @@
 </h2>
 <p>法轮功组织在纽约起诉一个华人反邪教联盟，称遭受该联盟持续的暴力侵害。被告律师称他的当事人有言论自由，并要求传“教主”李洪志出庭作证。                Hiroko Masuike/The New York Times                皇后区法拉盛或许是美国法轮功信徒最多的地方。图为法轮功成员在那里设立的一个摊位。                                    Hiroko Masuike/The New York Times                    推广以真理、宽容和同情为基础的法轮功道德哲学的小册子。             ...</p>
 <p>
-	<small> ============== 3天前</small>
+	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
