@@ -37,7 +37,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JI3j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦万人示威抗议公投结果</a>
 </h2>
@@ -128,7 +128,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：素由"星"生？</a>
 </h2>
