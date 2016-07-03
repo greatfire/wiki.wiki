@@ -32,7 +32,7 @@
 </h2>
 <p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Khalid Mohammed/Associated Press                周日，巴格达卡拉达地区的一个汽车爆炸现场，遇难者的遗体被抬了出来。                                    Sabah Arar/Agence France-Presse — Getty Images                    周日造成，人们帮忙从一个爆炸现场撤出遇难者遗体。      ...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160703/t00dreams/" target="nyt-mirror">梦境与幻觉或许可以预示死亡降至？</a>
 </h2>
@@ -55,6 +55,12 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/south-china-sea-philippines-hague/" target="nyt-mirror">南海仲裁案本月裁决，中国重申不接受</a>
 </h2>
 <p>海牙国际法庭周三称，将于7月12日对南海问题作出裁决。中国外交部发布声明，称将拒绝接受该仲裁庭做出的任何裁决。该裁决将决定中国对南海争议水域的主权是否合法。                Francis R. Malasig/European Pressphoto Agency                今年6月在菲律宾，民众在马尼拉以南城市马卡蒂的中国领事馆前抗议北京在南海提出的领海主张。                北京——周三，位于海牙的常设仲裁法院(Permanent Court of Arbitration)表示它将于7月12日宣布对中国和菲律宾就南海问题产生的一桩有争议的案子...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/south-china-sea-philippines-hague/" target="nyt-mirror">南海仲裁案本月裁决，���国重申不接受</a>
+</h2>
+<p>海牙国际法庭将于7月12日对南海问题作出裁决。中国外交部称将拒绝接受该仲裁庭做出的任何裁决。菲律宾认为，中国对南海大部分水域的主权主张不合法。                Francis R. Malasig/European Pressphoto Agency                今年6月在菲律宾，民众在马尼拉以南城市马卡蒂的中国领事馆前抗议北京在南海提出的领海主张。                北京——周三，位于海牙的常设仲裁法院(Permanent Court of Arbitration)表示它将于7月12日宣布对中国和菲律宾就南海问题产生的一桩有争议的案子做出裁决。这个...</p>
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160701/c01lens-aiweiwei/" target="nyt-mirror">“纽约客”艾未未和曼哈顿街头的80年代</a>
 </h2>
 <p>20世纪八九十年代，艾未未活跃在纽约街头，是个地地道道的“纽约客”。在街头以作画为生的同时，他的黑白照片定格了中外艺术家的日常生活，和一个躁动不安的纽约。                Ai Weiwei, courtesy of Three Shadows Photography Art Center and Chambers Fine Art                1986年，东三街的公寓。王颖和谭盾。                现年58岁的艾未未是当今中国在世界范围内知名度最高的行为艺术家。而将时钟拨回到20世纪八九十年代，艾未未活跃在纽约的街头，是个地地道道的“纽约客”。时...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆，幸运饼干的身世之谜</a>
-</h2>
-<p>全世界每年要生产大约30亿个幸运饼干。因一般出自海外的中餐馆，它们常被认为是中式点心。但日本研究员通过追溯烘培屋和历史资料，发现日本可能才是真正的发源地。                Ko Sasaki for The New York Times                                                    National Diet Library                                                            Ko Sasaki for The New York Times          ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
