@@ -128,7 +128,7 @@
 </h2>
 <p>20世纪八九十年代，艾未未活跃在纽约街头，是个地地道道的“纽约客”。在街头以作画为生的同时，他的黑白照片定格了中外艺术家的日常生活，和一个躁动不安的纽约。                Ai Weiwei, courtesy of Three Shadows Photography Art Center and Chambers Fine Art                1986年，东三街的公寓。王颖和谭盾。                现年58岁的艾未未是当今中国在世界范围内知名度最高的行为艺术家。而将时钟拨回到20世纪八九十年代，艾未未活跃在纽约的街头，是个地地道道的“纽约客”。时...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160629/solving-a-mistery-inside-a-cookie/" target="nyt-mirror">风靡美国中餐馆，幸运饼干的身世之谜</a>
 </h2>
