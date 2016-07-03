@@ -62,7 +62,7 @@
 </h2>
 <p>在政府的支持下，加拿大民众被赋予一项罕有的权力与责任：结成小群体，以个人身份重新安置叙利亚难民家庭。官方确认的赞助者已达数千人。这样的做法与欧洲形成反差。                                                                    Damon Winter/The New York Times                    艺术家苏珊·斯图尔特是艾曼·穆罕默德一家的赞助者之一。                                        Damon Winter/The New York Times      ...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160701/bitcoin-china-part2/" target="nyt-mirror">比特币战争（下）：从投机到掌控大型矿池</a>
 </h2>
