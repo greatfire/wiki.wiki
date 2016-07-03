@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160703/t00dreams/" target="nyt-mirror">梦境与幻觉或许可以预示死亡降至？</a>
+</h2>
+<p>人在走到生命尽头时，用做梦宣泄情感的需求变得越发迫切。美国的一些科学家正在试图破解这些神秘的经验，了解它们在“善终”过程中对患者及其家属的作用和意义。                Brendan Bannon for The New York Times                克尔博士握着患者丽贝卡·诺瓦克(Rebecca Nowak)的手。他说，有时候我们会给垂危的患者使用镇静剂，“这是把他们与自己的死亡过程割裂开来。”                                    Brendan Bannon for The New York Times         ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160701/self-driving-tesla-fatal-crash-investigation/" target="nyt-mirror">特斯拉致命车祸：自动驾驶真的安全吗</a>
 </h2>
 <p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160630/falun-gong-queens-federal-lawsuit/" target="nyt-mirror">法轮功是邪教吗？纽约华人为此上法庭</a>
 </h2>
 <p>法轮功组织在纽约起诉一个华人反邪教联盟，称遭受该联盟持续的暴力侵害。被告律师称他的当事人有言论自由，并要求传“教主”李洪志出庭作证。                Hiroko Masuike/The New York Times                皇后区法拉盛或许是美国法轮功信徒最多的地方。图为法轮功成员在那里设立的一个摊位。                                    Hiroko Masuike/The New York Times                    推广以真理、宽容和同情为基础的法轮功道德哲学的小册子。             ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160630/north-korea-new-agency/" target="nyt-mirror">金正恩再添新头衔，强化个人专制</a>
-</h2>
-<p>朝鲜最高人民会议于周三修宪，成立国务委员会，由金正恩任委员长。该机构取代了此前的朝鲜最高统治机构国防委员会。会议还将金正恩的“并行”路线列为核心国策。                    Wong Maye-E/Associated Press                    周二，朝鲜领导人金正恩被任命为新成立的国务委员会委员长。                    韩国首尔——朝鲜领导人金正恩(Kim Jong-un)将自己置于一个新的执政机关的领导人之位。在朝鲜例行公事的立法机构朝鲜最高人民会议于周三举行的会议上，该机构得以成立。最高人民会议修改了朝鲜的宪法，以便成立被其官方媒...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
