@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JIJJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡大股东向美的出售25.1%的股份</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社报道，两天前，股东们在经过细致广泛的审核之后达成一致，弗伊特集团持有库卡公司25.1%的股份售给美的集团。</p>
+<p>
+弗伊特集团做出的这一宣布令IG Metall工会大失所望。IG Metall工会奥格斯堡地区负责人李沛克（Michael Leppek）此前曾强调，希望库卡集团的两大股东弗伊特集团和弗莱德汉姆•洛集团（Friedhelm Loh Group）能够分别保留各自的股份。</p>
+<p>
+当时李沛克说："这是为了维护德国经济发展的持续性、杜绝追求眼前利益现象发出的重要信号。"</p>
+<p>
+弗伊特集团总裁李恩哈特（Hubert Lienhard）说："我坚信，在这桩股权交易中，弗伊特集团是受益方之一。"</p>
+<p>
+本周二（6月28日），库卡集团理事会同监事会一道向公司股东做出向中国家电巨头美的出售其股份的建议。库卡公司计划本年度至少将完成30亿欧元的经营额，而在2020年前经营额要达到40亿至45亿欧元。库卡总裁劳伊特以及该公司理事会成员莫恩周三（Peter Mohnen）均表示，美的在库卡的增持股份将有助于推动公司完成经营目标。负责财政的莫恩说，公司盈利可能增长10%。</p>
+<p>
+两位公司高管都保证说，对企业12300名职工而言，没有发生变化，工作都能保障，工厂不会关门，而位于奥格斯堡的库卡总部更是如此，工作人数还将增加。</p>
+<p>
+直至目前，美的已持有库卡13.5%的股份。美的本次的报价为每股115欧元，收购期限截止到7月中旬。到目前为止，还没有任何一家德国企业的收购报价超过美的集团。</p>
+<p>
+目前尚未对售出股权做出决定的股东最迟可以在7月21日至8月3日之间决定，是否接受美的提出的收购价。美的集团收购库卡股份的交易最终还需要经过相关法律的审批，股权交易最终大约要到明年3月底才能完成。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JIHR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国将在国际仲裁做出前举行军事演习</a>
 </h2>
 <p>
@@ -99,7 +126,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1J994?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案Q&A</a>
 </h2>
@@ -185,7 +212,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JGZw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">买机场的中国人让德国人另眼相看</a>
 </h2>
@@ -990,36 +1017,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHn0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉国首都发生武装分子劫持人质事件</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间周六深夜，8到9名武装分子冲进达卡使馆区的一家西班牙餐厅"Holey Artisan Bakery"，并劫持了顾客和员工作人质。在与警方的交火中3名警察受伤。据当地媒体报道，其中1人在送往医院的途中抢救无效死亡。</p>
-<p>
-<b>警方准备强攻</b></p>
-<p>
-孟加拉国警察部队负责人Benzir Ahmed透露，人质中也包括多名外国人。截至目前，警方已同劫持者进行谈判，试图让人质获救。应该很快就展开下一步强攻。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19372954/19372865" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19372865_401,00.jpg" alt="Bangladesch Anschlag Schießerei in Dhaka" title="警方封锁现场"></a>
-<p>警方封锁现场</p>
-</div> <p>
-警方还透露，目前袭击者在餐厅劫持了约20名人质。警察和安全部队已封锁餐厅及其附近地区。这家餐厅靠近卡塔尔使馆，是一间受外国人欢迎的西班牙餐厅。</p>
-<p>
-一些员工成功从餐厅逃出。其中一人对当地电视台表示，攻击者在展开袭击时高喊"真主伟大"。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
