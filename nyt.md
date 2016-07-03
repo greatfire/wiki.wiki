@@ -140,7 +140,7 @@
 </h2>
 <p>这109名科学家大部分是物理学、化学或医学领域的获奖者，他们发表公开信支持转基因生物和粮食，是满足全球人口需求的安全的办法；批评绿色和平发出大量错误信息。                Jagadeesh Nv/European Pressphoto Agency                一位农民在孟山都公司位于印度班加罗尔中心的花椰菜地劳作。                上百名诺贝尔奖获得者向绿色和平组织(Greenpeac)发出了一个讯息：不要再抨击转基因生物。这109名诺贝尔奖获得者在发布于网上的一封信中表示，转基因生物和粮食是满足不断膨胀的全球人口需求的一种安全的办法。这封信本...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160630/falun-gong-queens-federal-lawsuit/" target="nyt-mirror">法轮功是邪教吗？纽约华人为此上法庭</a>
 </h2>
