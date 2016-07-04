@@ -50,13 +50,19 @@
 </h2>
 <p>今年迄今为止，美国东海岸从纽约到佛罗里达已出现近1000具宽吻海豚的尸体。大批海豚非正常死亡，引起了科学家的担忧。                Dorothy Edwards/The Virginian-Pilot, via Associated Press                今年夏天，弗吉尼亚水族馆”搁浅反应小组”的克里斯塔尔·罗德里克（左）、莉兹·谢尔弗和一具海豚尸体。                                    L. Todd Spencer/The Virginian-Pilot, via Associated Press            ...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴格达炸弹袭击，斋月尾声恐袭不断</a>
 </h2>
 <p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Khalid Mohammed/Associated Press                周日，巴格达卡拉达地区的一个汽车爆炸现场，遇难者的遗体被抬了出来。                                    Sabah Arar/Agence France-Presse — Getty Images                    周日造成，人们帮忙从一个爆炸现场撤出遇难者遗体。      ...</p>
 <p>
 	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/heng-on-presidential-candidates-targeting-china/" target="nyt-mirror">特朗普希拉里争着“打熊猫”（漫画）</a>
+</h2>
+<p>面对全球经济增长放缓，特朗普和希拉里都承诺加大对美国就业的保护力度，以争取选票。两人争相表示，将对中国采取更严厉的贸易贸易政策。                                                为了竞争选票，特朗普和希拉里都承诺做出更多的行动，在全球经济增长放缓的形势下，为美国就业做出更多的保护措施。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160703/t00dreams/" target="nyt-mirror">梦境与幻觉或许可以预示死亡降至？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/jupiter-nasa-juno-hubble/" target="nyt-mirror">做好准备，近看木星极光！</a>
 </h2>
 <p>历时近五年抵达木星的“朱诺号”将近距离收集这个行星的信息。地球上的多部天文望远镜也做好了配合观测的准备。科学家翘首以待，等待目睹包括极光在内的木星奇观。                J. Nichols/NASA and European Space Agency                5月拍摄到的一幅木星北极的极光紫外图像，叠映在哈勃太空望远镜2014年拍摄的一幅图上。                                    Leigh Fletcher/European Southern Observatory                    将多张木星红外照...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/brexit-britain-europe-companies/" target="nyt-mirror">退欧公投后，欧洲城市争夺伦敦商业地位</a>
-</h2>
-<p>英国人刚刚投票决定脱离欧盟，欧洲各国已经行动起来，动员伦敦的银行和科技企业向它们的城市搬迁。参加这场竞争的不仅有巴黎、法兰克福，还有立陶宛首都维尔纽斯。                Frank Rumpenhorst/European Pressphoto Agency                一些城市早就针对英国投票脱欧做好了准备，身为欧洲主要金融中心的法兰克福就是其中之一。                在英国投票脱欧不久后，事情就开始了。一位来自立陶宛的欧盟议员写信给汇丰银行(HSBC)的首席执行官，向该银行示好。一个把德国法兰克福作为诱人的投资目的地进行推广的网站宣告上线。一家...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
