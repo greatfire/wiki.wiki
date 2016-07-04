@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/china-lingjihua-verdict/" target="nyt-mirror">令计划一审被判处无期徒刑</a>
+</h2>
+<p>天津法院认定胡锦涛幕僚令计划受贿、非法获取国家机密、滥用职权罪名成立，判处无期徒刑。令计划表示接受全部指控，服从判决，不上诉。                Jason Lee/Reuters                                据新华社报道，前任国家主席胡锦涛高级幕僚令计划受贿、非法获取国家机密、滥用职权一案周一在天津一审宣判。天津第一中级法院认定令计划上述罪名成立，数罪并罚，判处无期徒刑，没收全部个人财产。新华社在报道中罗列了法庭传唤的多名证人，这些人证作为行贿者，当庭提供了令计划及其妻子谷丽萍和儿子令谷受贿、索贿的证词。关于“非法获取国家机密”的罪名，新华社说：...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/emirates-issues-travel-warning-after-man-in-robe-is-mistaken-for-isis-terrorist-in-ohio/" target="nyt-mirror">美国反恐草木皆兵：穿长袍戴头巾就有嫌疑？</a>
 </h2>
 <p>一名穿长袍、戴头巾的阿布扎比商人上周在美国俄亥俄州被酒店人员误认为是恐怖分子，警察拔枪对他进行搜身，导致他受轻伤。阿联酋已告诫国民，在出国时避免穿传统服装。                Avon Police Department, via YouTube                YouTube视频截图。一个阿联酋男子遭到俄亥俄州埃文警方错误拘押后获释。                周日，阿拉伯联合酋长国告诫其国民，在出国时需避免穿传统服装，这似乎是在对上周发生在俄亥俄州的事件做出回应。当时，酒店职员觉得一个穿长袍、戴头巾的阿布扎比商人可能是恐怖分子，结果警察把枪口对准了他。美国伊斯...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币战争（上）：中国操盘手</a>
 </h2>
 <p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/pea-plants-risk-assessment/" target="nyt-mirror">植物没有大脑，却懂得铤而走险</a>
-</h2>
-<p>实验发现，在营养条件恶劣的时候，植物根系会宁愿选择变化莫测的环境；营养充足时，则会选择安全。人和动物会在困境中铤而走险，原来植物也会做风险评估。                Hagai Shemesh                科学家把豌豆从根部一分为二，放进两个花盆，以便观察它们在决定如何生长的过程中，如何评估风险。                植物或许被低估了。它们不仅记得在何时被人触碰过，而且有研究表明，它们不必借助大脑或复杂的神经系统，就能进行复杂程度与人类的决策不相上下的风险决策。它们评判风险的效率甚至比我们还要高。这一研究成果已于周四发表在《当代生物》(Current Bi...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
