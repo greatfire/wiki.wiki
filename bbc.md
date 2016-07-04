@@ -111,7 +111,7 @@
 </h2>
 <p>世界知名大提琴家马友友希望通过音乐能够给人们带来和平，并视此为自己的使命。</p>
 <p>
-	<small> ============== 26天前</small>
+	<small> ============== 27天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_gaokao_1977_memory" target="bbc-mirror">回顾：1977年恢复全国高考 入学资格变迁</a>
 </h2>
