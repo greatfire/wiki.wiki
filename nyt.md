@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/how-jrr-tolkien-found-mordor-on-the-western-front/" target="nyt-mirror">“一战”大屠杀刺激托尔金写下《指环王》</a>
+</h2>
+<p>100年前的7月1日，索姆河战役爆发，那至今仍是英国战争史上死亡人数最多的一天。战壕中，托尔金根据这段经历创作出《指环王》。                Rebecca Bird                                1916年夏，一位年轻的牛津教师作为英国远征军少尉，乘船开赴法国。当时被称为“大战争”的“一战”正进行到一半，不过它的机械化大屠杀已经造成了欧洲史无前例的伤亡。“低级军官成批地阵亡，一分钟就死十几个，”J·R·R·托尔金(J. R. R. Tolkien)回忆，怀疑自己无法从战场上生还。他写道，“离开我的妻子，和死掉没什么两样。”24岁的托尔金来到战场时...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/fake-monks-begging-buddhist/" target="nyt-mirror">纽约假和尚卷土重来，专门瞄准外地游客</a>
 </h2>
 <p>两年前在纽约频繁出现的假和尚化缘现象回潮。他们向路人伸出佛珠或佛牌，路人一接便被要求捐钱。如果不给钱，或者给钱太少，东西就会被抢回去，还有可能遭到大声呵斥。                Michael Appleton for The New York Times                2014年，时报广场上一个和尚打扮的男子。                据当局透露，剃光头、穿长袍、打扮得像佛教僧侣的男子强行化缘的现象，正再度在纽约以及世界各地盛行起来。假和尚的活动在两年前达至峰值，而后渐渐减少。但是现在又卷土重来，从时报广场到高线(High Line)一带，都有这样的人在活动。...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160701/boris-johnson-the-years-of-a-clown/" target="nyt-mirror">退欧派小丑最后的表���</a>
 </h2>
 <p>在毁了老校友卡梅伦的政治生涯、摧垮了英国经济，还可能导致英国分裂之后，鲍里斯·约翰逊宣布他不会留下来收拾残局。                Chip Somodevilla/Getty Images                鲍里斯·约翰逊在伦敦一座火车站里从一个站台跑去另一个站台。                伦敦——一辈子装成小丑，到头来别人就会相信你是小丑。4月的时候，英国投票选择离开欧盟看上去还是很遥远的事，两家报纸进行了一次民调，询问读者最愿意跟哪个政治人物一起吃个饭。当时刚刚宣布支持英国脱欧的鲍里斯·约翰逊(Boris Johnson)优势明显：38%的受访者选了他，工党领...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160701/bitcoin-china-part2/" target="nyt-mirror">比特币战争（下）：从投机到掌控大型矿池</a>
-</h2>
-<p>对新资产的渴望和赌博心态让中国人迅速投身比特币交易市场，严重的投机引发了政府干预。随后，中国企业将兴趣转移到挖掘比特币上。如今他们掌控着最有影响力的矿池。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Sim Chi Yin for The New York Times                    比特大陆的创始人吴忌寒。在中国，比特大陆...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
