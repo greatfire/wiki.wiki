@@ -31,7 +31,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIZC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网信办：社交媒体消息不能直接刊发</a>
 </h2>
@@ -86,7 +86,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIYp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前中共中央办公厅主任令计划获无期徒刑</a>
 </h2>
@@ -163,7 +163,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIU6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府将派代表团上京"检讨"中港通报机制</a>
 </h2>
