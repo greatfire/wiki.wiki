@@ -32,7 +32,7 @@
 </h2>
 <p>陈云飞被指控犯有“寻衅滋事”罪，原定于上周受审，但其律师表示法院未经解释就推迟了庭审，也没有告知新的庭审日期。近百名陈的支持者上周来到法院外支持他。                    Xiao Xuehui                    陈云飞是一位政治活动人士和艺术家。他被指控“寻衅滋事”，在很多针对异见者的知名案例中，中国警方都使用了这个罪名。                    北京——中国一家法院推迟了对一名艺术家、自由派政治活动人士的异见指控审理，这让法院外他众多的支持者懊丧，他原定于上周在四川一个法庭受审，他的律师上周五公布了这一消息。现年48岁的艺术家陈云飞被指控犯...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150814/t14honeymoon/" target="nyt-mirror">穿越意大利的蜜月之旅</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>今年迄今为止，美国东海岸从纽约到佛罗里达已出现近1000具宽吻海豚的尸体。大批海豚非正常死亡，引起了科学家的担忧。                Dorothy Edwards/The Virginian-Pilot, via Associated Press                今年夏天，弗吉尼亚水族馆”搁浅反应小组”的克里斯塔尔·罗德里克（左）、莉兹·谢尔弗和一具海豚尸体。                                    L. Todd Spencer/The Virginian-Pilot, via Associated Press            ...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴格达炸弹袭击，斋月尾声恐袭不断</a>
 </h2>
