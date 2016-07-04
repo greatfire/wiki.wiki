@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/an-irish-german-chinese-perspective-on-brexit/" target="nyt-mirror">一个“泛欧洲人”眼中的英国退欧</a>
+</h2>
+<p>时报驻京记者狄雨霏有英格兰-爱尔兰、德国-瑞典血统，她回顾了欧洲历史变迁如何影响自己的家族。而作为一个“泛欧洲人”，她也记录了普通民众如何看待英国退欧。                Didi Kirsten Tatlow/The New York Times                本文作者的爱尔兰护照放在慕尼黑的草地上。                 “时报内情”(Times Insider)专栏为读者呈现《纽约时报》所发报道的幕后故事。在这篇文章中，有英格兰-爱尔兰、德国-瑞典血统的驻京记者狄雨霏(Didi Kirsten Tatlow)前往慕尼黑，打开的远不止是自己的行囊。顿悟...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/heng-on-presidential-candidates-targeting-china/" target="nyt-mirror">特朗普希拉里争着“打熊猫”（漫画）</a>
 </h2>
 <p>面对全球经济增长放缓，特朗普和希拉里都承诺加大对美国就业的保护力度，以争取选票。两人争相表示，将对中国采取更严厉的贸易贸易政策。                                                为了竞争选票，特朗普和希拉里都承诺做出更多的行动，在全球经济增长放缓的形势下，为美国就业做出更多的保护措施。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/china-lei-yang-police-arrested/" target="nyt-mirror">雷洋尸检结果公布，两名警察涉玩忽职守被捕</a>
 </h2>
 <p>尸检结果显示，雷洋死于窒息，推翻了此前警方关于他死于心脏病的说法。检方还指出，警方拘留雷洋后有不当行为，还曾阻碍其死因调查。两名警察涉嫌玩忽职守罪被捕。北京——北京的检察部门周四说，两名警察因涉嫌玩忽职守罪已被逮捕，他们的行为导致一名29岁的男子在被拘留期间死亡。这是官方对警察采取的一次不同寻常的行动。北京市人民检察院公布了雷洋的尸检鉴定意见，结果显示，这名男子的死因是窒息死亡，而警方于5月7日将雷洋拘留后有不当行为。检察部门还表示，在社交媒体对雷洋的死亡表示强烈抗议之后，警方曾对其死因调查进行阻碍。当时，警方称，雷洋在回派出所的警车上心脏病发作，被送往医院后，他被宣布死亡。检察院在其微博帐号...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/jupiter-nasa-juno-hubble/" target="nyt-mirror">做好准备，近看木星极光！</a>
-</h2>
-<p>历时近五年抵达木星的“朱诺号”将近距离收集这个行星的信息。地球上的多部天文望远镜也做好了配合观测的准备。科学家翘首以待，等待目睹包括极光在内的木星奇观。                J. Nichols/NASA and European Space Agency                5月拍摄到的一幅木星北极的极光紫外图像，叠映在哈勃太空望远镜2014年拍摄的一幅图上。                                    Leigh Fletcher/European Southern Observatory                    将多张木星红外照...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
