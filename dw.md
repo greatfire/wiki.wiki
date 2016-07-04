@@ -257,7 +257,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIbH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国独立党领袖法拉奇请辞党主席</a>
 </h2>
@@ -441,7 +441,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴格达爆炸袭击案造成大量人员伤亡</a>
 </h2>
