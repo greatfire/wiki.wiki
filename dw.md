@@ -52,7 +52,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《中国日报》喊话菲律宾： 搁置仲裁 开启谈判</a>
 </h2>
