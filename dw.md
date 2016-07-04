@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JItA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：唱不衰的中国经济</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 
+<a href="https://www.jungewelt.de/2016/07-04/085.php" rel="nofollow" target="external" class="icon external">德国《青年世界报》</a>关注了中国经济的产业结构转型。文章以"持久的转型"为题，认为中国经济在抵御了一次次危机的同时，眼下的深化转型也制造了一些新问题。</p>
+<p>
+文章首先指出，在过去两年间，尽管许多业内人士都唱衰中国经济，但是它却并没有乱了阵脚。</p>
+<p>
+"不过，这并不意味着中国经济目前就没有值得担忧之处。在加工行业，
+<a href="http://dw.com/zh/pmi%E4%B8%B4%E7%95%8C%E7%82%B9%E5%BE%98%E5%BE%8A-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%8B%E8%A1%8C%E5%8E%8B%E5%8A%9B%E5%8A%A0%E5%A4%A7/a-19370424">采购经理人指数跌到了50</a>，为今年1月以来最低值。该指数以50作为枯荣线，低于50意味着销售不畅、业绩衰退，高于50则预示着增长。其实，早在去年，中国经济的主要增长动力就已经是来自于服务业。2015年中国服务业经济增长率超过8%，而总体经济增长则'仅有'6.5%；国际货币基金组织预计今年中国经济增长率约为6.2%。上星期，中国总理李克强在天津夏季达沃斯经济论坛上表示，2016年第一季度中国经济比去年同期增长6.7%。考虑到中国GDP总量去年已经达到了9.13万亿欧元，因此，如今的年绝对增长值实际上已经超过了前些年两位数增长的时期。"</p>
+<p>
+作者随后引述李克强的观点，认为现有的增长率已经能够确保就业、促进民众收入增长。文章还指出，高科技产业正在迅猛增长，中国在研发领域的投入现在仅次于美国。</p>
+<p>
+"但是，持久的结构转型也导致了摩擦，这一进程中也有输家。许多国有企业堆积了大量债务，根本无法通过正常经营来偿还。现在，国资银行可能会以参股'问题企业'的形式来接手消化这些坏账。大约有1000亿欧元的账面价值会在今后3年间变更其拥有者。如果这些企业重新开始盈利，银行就能从账簿上消去这些不良贷款项目。届时，银行兴许还能把早先持有的股份在证券市场上一点一点地卖出。这其实相当于国有企业的部分私有化。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19377180/16651609" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16651609_401,00.jpg" alt="China VW Werk in Schanghai Archivbild" title="在华车企通常都必须当地生产、当地销售。(上海大众车间，2004年9月)"></a>
+<p>在华车企通常都必须当地生产、当地销售。(上海大众车间，2004年9月)</p>
+</div> <p>
+而
+<a href="http://www.stuttgarter-zeitung.de/inhalt.print.63142a60-fc17-425e-a449-63d031e53a46.presentation.print.v2.html" rel="nofollow" target="external" class="icon external">《斯图加特报》</a>则关注了中国市场准入机制的问题。文章指出，尽管在华业绩都还不错，但是欧洲的汽车、机械制造等行业依然感到在中国市场受到了不公正待遇。</p>
+<p>
+"在中国，现在只有少数几个行业规定外资必须以合资企业的方式进入中国市场。化工、汽车业都位列其中，这让欧洲人尤其恼火。在这些合资企业中，外国汽车厂商的持股比例不能超过50%。此外，每家外国汽车厂商只能在中国至多建立两家乘用车合资企业、两家商用车合资企业。欧盟驻华商会则很明确地要求中国方面'取消一切限制'。"</p>
+<p>
+"而驻华企业本身则相对低调。它们高度受益于快速增长的中国市场。至于中国合资伙伴有可能趁机获取专业技术，西方企业倒也接受了这一风险。中国方面严苛的政策限制还导致了德国车企在华销售的汽车几乎都必须在当地生产。根据德国汽车行业协会(VDA)的数据，2015年德国汽车业总共向中国出口了20.4万辆汽车，甚至还小于向西班牙或法国的出口量。"</p>
+<p>
+<i>摘编自其它媒体的内容，不代表德国之声的观点或立场</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JIjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《中国日报》喊话菲律宾： 搁置仲裁 开启谈判</a>
 </h2>
 <p>
@@ -788,160 +825,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</div>
 <div>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</div>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHz8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：素由"星"生？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《时代在线》一篇文章关注到中国政府提倡民众
-<a href="http://dw.com/zh/%E6%97%A5%E7%9B%8A%E6%89%A9%E5%A4%A7%E7%9A%84%E7%BA%AF%E7%B4%A0%E9%A3%9F%E4%B8%BB%E4%B9%89%E4%B8%80%E6%97%8F/a-17579275">少吃肉类</a>的呼吁。作者先写道，在中国，素食并不普遍，不吃肉的人往往会招致一些诧异的目光。不过，素菜其实在这个国家有着悠久的历史，一些庙宇附近的饭店菜谱上显示着鱼香肉丝、宫保鸡丁等等菜肴，但这些都是素肉菜肴，是用豆腐等食材做成的。文章写道："中国素食人群占总人口的1%还不到。与之相比，德国素食者比例是这个数字的十倍。大多数中国人觉得肉食是生活水平的一个象征。近几十年来，中国对猪牛羊鸡肉的需求激增。1982年每个中国人平均每年消耗13公斤肉类，现今这个数字上升到约63公斤。中国人的肉类消耗量约占全球肉类总消耗量的三分之一。专家估计，到2030年，中国人年均肉食消耗量或会升至93公斤。"</p>
-<p>
-北京政府不想看到这个局面，目标是将每个人的肉食量降至每年最多27公斤。这相当于每天75克，作者Felix Lee写道："中国卫生部对民众的健康感到担忧。现在许多中国人都饱受糖尿病的困扰。过去30年，患糖尿病的成人患者激增10倍。据统计，现在全球3个糖尿病人就有一个来自中国。"专业杂志指出，肥胖是导致糖尿病的主要原因之一。减少肉类的摄入或会产生一定的影响。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2">
-<div class="imgTeaserM slideshow noDim" data-title="你喜欢的男神、女神原来只吃素" data-id="18820806" data-date="20151102" data-datetime="201511021220">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18013621_302,00.jpg" alt="Bildergalerie amerikanische Präsidenten" title="美国前总统克林顿">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>你喜欢的男神、女神原来只吃素</h4>
-<h2>美国前总统克林顿</h2>
-<p>现年69岁的美国前总统比尔·克林顿（Bill Clinton）在2004年接受心脏搭桥手术后宣布，自己已变成一位纯素食主义者。至此，他提倡健康饮食，不吃肉蛋奶。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18273759_302,00.jpg" alt="USA 87. Oscarverleihung 2015 (Bildergalerie) Roter Teppich" title="好莱坞女星杰西卡·查斯坦 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>你喜欢的男神、女神原来只吃素</h4>
-<h2>好莱坞女星杰西卡·查斯坦 </h2>
-<p>77年出生的好莱坞著名女演员杰西卡·查斯坦（Jessica Chastain）也是一名素食主义者。这或许缘于母亲是一名信奉素食主义的厨师。杰西卡同时也是爱护动物主义者，她还收养了一只三条腿的狗。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18184905_302,00.jpg" alt="Golden Globes Jared Leto " title="大帅哥杰瑞德·莱托">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>你喜欢的男神、女神原来只吃素</h4>
-<h2>大帅哥杰瑞德·莱托</h2>
-<p>曾拿下第86届奥迪卡最佳男配角的男神杰瑞德·莱托（Jared Leto）提倡吃素。不仅如此，这位70后的美国男演员还以不吸烟不喝酒的好好先生形象，倡议身边的人过“健康生活”，不熬夜也是其中之一。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18763560_302,00.png" alt="10.2015 popXport Ranking Folge 1 Platz 2 NEU Nena" title="德国不老“玉女”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>你喜欢的男神、女神原来只吃素</h4>
-<h2>德国不老“玉女”</h2>
-<p>55岁的德国流行女歌手妮娜（Nena）不仅率先迈开吃素的步伐，甚至更前进了一步——只吃生的素食。新鲜瓜果和蔬菜是她每天三餐的主食。难道每天只吃“冷餐”就是这位德国“玉女”不老的秘诀？</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18820830_302,00.jpg" alt="Taiwan Schauspielerin Barbie Hsu" title="台湾综艺女神“大S”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>你喜欢的男神、女神原来只吃素</h4>
-<h2>台湾综艺女神“大S”</h2>
-<p>怀孕前，台湾综艺节目主持人、演员大S徐熙媛宣称自己是素食主义者。2003年，因宠物狗生病差点死掉而让她成为不吃肉的素食者。也因此大S能始终保持不破百的体重记录。但专家也提醒，素食会引起人体内动物性蛋白质来源偏少，应注意营养均衡。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18820843_302,00.jpg" alt="Kampagne für veganes Leben Earth Day" title="珍惜地球 保护动物">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>你喜欢的男神、女神原来只吃素</h4>
-<h2>珍惜地球 保护动物</h2>
-<p>今年美国华裔模特Kelly Chin为公益参加“裸身”彩绘地球活动。该活动旨在提倡素食主义，保护环境。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" border="0" src="http://dw.com/image/0,,1581853_7,00.jpg" alt="Gemüse" title="关于素食主义">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>你喜欢的男神、女神原来只吃素</h4>
-<h2>关于素食主义</h2>
-<p>每年的11月1日被定义为“世界纯素日”。据维基百科介绍，这个日子是由英国完全素食协会的会长路易斯·渥丽斯（Louise Wallis）在1994年创立的。素食主义是一种终身戒食肉、家禽、鱼等动物产品的行为规范，有时也戒食或不戒食奶制品和蛋类。保护动物是遵循素食主义的主要原因之一。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>不过文章接着写出，为了达到让民众少吃肉类的目标，中国政府搬来大牌来帮忙："政府计划做更多的宣传，考虑在学校和公司食堂推出素食日也是媒体讨论的话题之一。另外，中国卫生部也在好莱坞找到了大牌'盟友'，请出施瓦辛格和大导演卡梅隆做出公益广告，鼓励人们少吃肉。两人曾合作拍摄了电影《终结者》。"</p>
-<p>
-题目为"肉类在中国：'终结者'爱豆腐"（Fleischkonsum in China:Der Terminator steht auf Tofu）的文章最后指出，中国政府不会过于干涉肉类消费："肉类产业不仅是中国国内的一大产业，一些中国企业也在美国和澳大利亚有投资，在那里购买了大型牧场。早在2013年双汇集团就收购了美国最大猪肉生产商史密斯菲尔德食品公司(Smithfield Foods)。"</p>
-<p>
-中国美的爱库卡 德国政界很担忧</p>
-<p>
-库卡董事会和监事会建议股东接受中国的报价。《南德意志报》发表的一篇相关文章指出："这家德国机器人制造商的董事会和监事会在一份联合声明中建议股东接受美的的报价。这家中国工公司提出了每股115美元的收购价格，总计收购价约45亿美元。这份到2023年到期的投资合同保证，在这一年之前，库卡在德国的生产基地、工作岗位都将保留。"库卡总裁劳伊特（Till Reuter）对收购条件感到满意。</p>
-<p>
-题目为"欢迎中国人"（Die Chinesen sind willkommen）的文章接着指出，收购还未尘埃落定："劳伊特还需要说服一些群体。比如德国政坛或是反垄断机构。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19373706/19221599" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19221599_404,00.jpg" alt="Deutschland Wolfsburg Produktion VW Golf VII "></a>
-
-</div>
-<p>一些政治人物担忧，库卡公司拥有"工业4.0"战略的关键技术，有可能随着收购而被中国企业获取。德国总理默克尔已与西门子总裁凯瑟尔（Joe Kaeser）就库卡进行了沟通。</p>
-<p>
-库卡总裁劳伊特（Till Reuter）表示，过去几个星期他与许多政界人士进行了沟通："事实是，到如今只有来自美的的收购报价。</p>
-<p>
-作者Elisabeth Dostert指出，美的对库卡集团的要约期将于7月15日结束，收购期限可延长两个礼拜，即至8月3日，股东们可以卖出手中股份。如果当局批准收购， 几个月后间将展开移转处理。这笔收购还将需要美国外国投资委员会（CFIUS）的批准，该部门将检查美国国家安全是否存在危险。这方面只涉及库卡航空航天部门，仅涉及销售额的1%。劳伊特认为整个收购不会因此受到影响。至2017年3月末，收购将全部完成。<br></p>
-<p>
-[摘编自其它媒体，不代表德国之声观点]</p>
 
 </p>
 <p>
