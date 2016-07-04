@@ -50,7 +50,13 @@
 </h2>
 <p>今年迄今为止，美国东海岸从纽约到佛罗里达已出现近1000具宽吻海豚的尸体。大批海豚非正常死亡，引起了科学家的担忧。                Dorothy Edwards/The Virginian-Pilot, via Associated Press                今年夏天，弗吉尼亚水族馆”搁浅反应小组”的克里斯塔尔·罗德里克（左）、莉兹·谢尔弗和一具海豚尸体。                                    L. Todd Spencer/The Virginian-Pilot, via Associated Press            ...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/welcome-to-america-now-go-change-your-pants/" target="nyt-mirror">想成为美国人？先换掉你的牛仔裤</a>
+</h2>
+<p>在布鲁克林这家法院等待宣誓效忠，成为美国公民的移民，如果穿的是蓝色牛仔裤，会被工作人员要求更换。但这并不是官方政策。                Lauren Tamaki                                一群移民正在缓缓走进布鲁克林这座有橡木板墙的法院，这是一群温顺的人。我们必须在早上8点30之前到达这里，发誓效忠美国，然后成为美国公民。我们给人的整体感觉是没睡醒，同时又明显在担心中间出现什么纰漏。我们的着装介于商务装和周日盛装之间，大多数人都听从了自己收到的传票上的指示，穿着与“此事的庄重性质”相称的“得体”服装。大约一个小时后，每个人都已就坐，我也对一个肯...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴格达炸弹袭击，斋月尾声恐袭不断</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/canada-syrian-refugees/" target="nyt-mirror">加拿大志愿者向叙利亚难民敞开怀抱</a>
 </h2>
 <p>在政府的支持下，加拿大民众被赋予一项罕有的权力与责任：结成小群体，以个人身份重新安置叙利亚难民家庭。官方确认的赞助者已达数千人。这样的做法与欧洲形成反差。                                                                    Damon Winter/The New York Times                    艺术家苏珊·斯图尔特是艾曼·穆罕默德一家的赞助者之一。                                        Damon Winter/The New York Times      ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160701/boris-johnson-the-years-of-a-clown/" target="nyt-mirror">退欧派小丑最后的表���</a>
-</h2>
-<p>在毁了老校友卡梅伦的政治生涯、摧垮了英国经济，还可能导致英国分裂之后，鲍里斯·约翰逊宣布他不会留下来收拾残局。                Chip Somodevilla/Getty Images                鲍里斯·约翰逊在伦敦一座火车站里从一个站台跑去另一个站台。                伦敦——一辈子装成小丑，到头来别人就会相信你是小丑。4月的时候，英国投票选择离开欧盟看上去还是很遥远的事，两家报纸进行了一次民调，询问读者最愿意跟哪个政治人物一起吃个饭。当时刚刚宣布支持英国脱欧的鲍里斯·约翰逊(Boris Johnson)优势明显：38%的受访者选了他，工党领...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
