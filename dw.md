@@ -17,6 +17,96 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JIjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《中国日报》喊话菲律宾： 搁置仲裁 开启谈判</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）《中国日报》周一报道称，如果菲律宾对国际仲裁法庭的判决采取冷处理的方式，北京愿意就南中国海事务重新开启与马尼拉的谈判。据悉，下周二（7月12日）国际仲裁法庭将宣布仲裁结果。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%B0%86%E5%9C%A8%E5%9B%BD%E9%99%85%E4%BB%B2%E8%A3%81%E5%81%9A%E5%87%BA%E5%89%8D%E4%B8%BE%E8%A1%8C%E5%86%9B%E4%BA%8B%E6%BC%94%E4%B9%A0/a-19374841" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国将在国际仲裁做出前举行军事演习</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国海事局对外通报，中国将在南海地区举行为期7天的军事演习。此前，海牙国际仲裁法庭已宣布，将于7月12日就菲律宾提出的南海主权争议诉讼案作出裁决。 (03.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88qa/a-19339726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案Q&A</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾提出哪些诉求？法律依据是什么？"九段线"是怎么回事儿？仲裁结果有什么作用？德国之声为您解答有关南海仲裁案的关键问题。 (03.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%9B%BD%E9%99%85%E4%BB%B2%E8%A3%81%E4%BC%9A%E7%BB%99%E8%A7%A3%E5%86%B3%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E5%A2%9E%E5%8A%A0%E9%9A%BE%E5%BA%A6/a-19215941" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：国际仲裁会给解决南海争端增加难度</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>香港媒体援引消息人士报道，中国将在其实际控制的南海斯卡伯勒浅滩修建基础设施。而该岛海域被菲律宾视为其专属经济区。波恩大学国际法专家塔尔蒙(Stefan Talmon)教授从国际法的角度解释了这一争端的现状。 (26.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+南海仲裁案由菲律宾于2015年10月送交到国际法庭。中国声称对南海大部分海域拥有主权。南海是一条尤为重要的海上商道，每年途径那里的货运价值高达5万亿美元。中国此前表态称，不承认也不接受国际仲裁法庭的判决，认为南海事务不属于仲裁法庭的管辖范围，主张通过双边谈判解决领土纠纷。</p>
+<p>
+菲律宾、越南、马来西亚、台湾和文莱均声称对南海享有部分主权，其声索区域同中国的有重叠。最近数周里，北京进行了旨在低调处理仲裁结果的宣传攻势。</p>
+<p>
+《中国日报》援引一名了解中菲关系的知情者写道，中国同菲律宾之间的谈判可以涵盖"在科研领域共同开发与合作的内容，但前提是，回到谈判桌之前，马尼拉新政府须搁置仲裁判决"。</p>
+<p>
+今年6月，中国外交部称，中菲双方曾于1995年达成一项协议，希望"以和平与友好的态度，通过建立在平等和相互尊重基础上的对话与磋商"，解决南海争端。此后，中菲之间就避免海事冲突举行过多轮会谈，但还没有就解决目前的南海主权争议举行过谈判。</p>
+<p>
+本次仲裁案中，菲律宾质疑中国的"九段线"领海划分，该线深入到东南亚国家的重要沿海区域，并将绝大部分南海海域划归在中国版图内，其中包括数百个有争议的导礁。武汉大学国际法研究所首席专家易显河（Sienho Yee）对路透社表示，"客观而言，国际仲裁法庭对此争议没有管辖权"，"双方曾就谈判达成一致，这才是解决纠纷的正道。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JIiq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英律师事务所称公投不具法律约束力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国密许康德雷亚律师事务所（Mishcon de Reya）在脱欧公投结果出炉的一周后向政府提出挑战，认为公投不具法律约束力，需经由议会审批才能启动脱欧程序。</p>
+<p>
+该事务所周日表示，英国政府必须先经过议会辩论及表决后，才能启动《里斯本条约》第50条展开脱欧程序。密许康德雷亚事务所代表"一批客户"与政府接触，表示如果政府在未经议会同意的情况下启动脱欧程序，该事务所将向法院提出诉讼。</p>
+<p>
+密许康德雷亚律师事务所周日在其网站上发表声明表示，多数民众在公投中支持脱欧是不争的事实，但公投并不具有法律约束力，只是旨在"获取英国公民的意见"，退出欧盟的法律程序应该由人民在议会中的代表做出决定。</p>
+<p>
+声明指出："若未遵守议会监督及授权的宪法程序，启动脱欧便是违法行为，将对退欧谈判以及未来同欧盟的政治、经济经关系造成负面影响，受到法律挑战。"</p>
+<p>
+该事务所合伙人罗诺奇（Kasra Nouroozi）在声明中表示，政府必须采取正确的宪法程序，允许议会履行其民主职责，将公投结果及其它因素纳入考量后作出最终决定。</p>
+<p>
+英国并没有成文宪法，但具备"不成文宪法"，其宪法根基是"议会至上"原则。法新社指出，这对英国脱欧的宪法程序带来进一步的疑问。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19376540/19373731" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19373731_404,00.jpg" alt="Großbritannien Proteste gegen Brexit in London" title="在伦敦示威反对退欧的英国民众"></a>
+<p>在伦敦示威反对退欧的英国民众</p>
+</div> <p>
+在英国6月23日公投支持脱离欧盟后，欧洲与英国陷入方寸大乱的局面，各方正致力寻找合适出路应对英国公投造成的不确定性。英国政界的留欧派和脱欧阵营对于如何进行以及何时展开脱欧谈判意见不一。而欧盟各国领导人则催促英国尽快启动《里斯本条约》第50条，认为英国的踌躇不定只会增加不确定性并对金融市场造成危害。</p>
+<p>
+法新社指出，任何法律挑战都可能使脱欧程序的启动产生变数。若有律师事务所将此案上禀法院将拖延英国脱欧的过程。与此同时，苏格兰已经透露，其议会可能采取必要手段阻挡英国脱欧，甚至举行第二次独立公投以留在欧盟。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JIel?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾误射“雄三”导弹 阴谋论甚嚣尘上</a>
 </h2>
 <p>
@@ -75,7 +165,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIbH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国独立党领袖法拉奇请辞党主席</a>
 </h2>
@@ -853,92 +943,6 @@ rechts
 <p>
 [摘编自其它媒体，不代表德国之声观点]</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHxw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国球迷助威都喊唱些啥？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国甲级、乙级联赛的知名俱乐部大部分都有自己的队歌，或是根据地区比较流行和家喻户晓的歌曲改编的小曲作为在现场看球时为本队助威的歌曲。有的根本算不上是歌曲，而只是一小段旋律、或是反复重复某一句歌词。</p>
-<p>
-比如说，"<b>Auf gehts</b><b>...schieß ein Tor, schieß ein Tor,schieß ein Toooor</b>"，意思是"xx队，进个球，进个球，进个球啊！"这句小曲可以根据需要用给地方联赛球队或者国家队助威。</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/62lCxn-3xwk?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
-德甲夺冠纪录保持者拜仁慕尼黑的球迷流行唱，"<b>Steh auf, wenn Du ein Bayer bist!</b>""你是拜仁粉，你就站起来！"。其他德国足球联赛俱乐部也有类似的小曲。</p>
-<p>
-还有"<b>Deutschland vor, noch ein Tor</b>", 是让"德国队往前攻，再进一球！"</p>
-<p>
-类似的几乎人人都能跟着哼唱的还有"<b>Einer geht noch, einer geht noch rein</b>"，一般是在已经进球的情况下，鼓励让球队再进一球。</p>
-<p>
-德语决赛这个词是<strong>Finale</strong>，将这个词拉长音反复唱再加上<strong>oh oh</strong>，也是德国球迷助威的方式，鼓励球队闯关进入决赛。</p>
-<div class="col2 right"><iframe width="460" height="259" src="http://www.youtube.com/embed/uP65VgyQAqQ?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
-德国足协杯DFB决赛从1985年起锁定在柏林，所以"<b>Berlin, Berlin, wir fahren nach Berlin!</b>""柏林，柏林，我们去柏林！"也是德国球迷鼓励球队进入DFB决赛的口号。这一口号也可以套用在其他赛事，比如今年在法国举行的欧洲杯的决赛在巴黎，德国球迷希望德国队能够捧杯，所以高喊"巴黎，巴黎，我们去巴黎！"</p>
-<p>
-球迷除了为自己的球队呐喊助威外，在观众席的另一大"任务"，莫过于压倒对方球队和球迷的气势。足球流氓及任何形式的暴力都是绝不能姑息的，不过德国球迷也有一些挺可爱的"口头攻击"，比如向对方球队或球迷高喊，"<b>Ihr könnt nach Hause gehen, Ihr könnt nach Hause gehen, Ihr könnt, Ihr könnt nach Hause gehen</b>","你们可以回老家了，你们可以走人了！"</p>
-<p>
-如果遇到裁判误判或是在球迷眼中有不公正决定，德国球迷流行进行（但愿是）口头"威胁"："<b>Schiri, wir wissen, wo Dein Auto steht</b>"， 是警告裁判"我们可知道你的车停在哪了！"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉警方结束强攻 击毙绝大部分袭击者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）孟加拉国首都达卡使馆区的一家餐厅发生
-<a href="http://dw.com/zh/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E9%A6%96%E9%83%BD%E5%8F%91%E7%94%9F%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%8A%AB%E6%8C%81%E4%BA%BA%E8%B4%A8%E4%BA%8B%E4%BB%B6/a-19372954">人质遭劫持事件，</a>人质中包括外国人。美联社报道称，警方在与劫持者谈判无果后于当地时间周六晨间进行了强攻，击毙了至少6名袭击者，并解救了13名人质。</p>
-<p>
-目前，警方已经结束了整个为时12小时的援救行动。路透社援引警方消息报道称，劫持者最后杀害了20名外国人质。孟加拉军方人士向德新社表示，此次暴力事件共导致28人丧生。安全力量在强攻进入餐馆后，击毙了7名劫持者中的6人，并俘虏了1人。另外，有两名警员在强攻中丧生。</p>
-<p>
-<strong>意大利国家队的集体哀悼</strong></p>
-<p>
-美联社报道称，本周五（7月1日），袭击者手持武器冲进了达卡使馆区的一家名为"Holey Artisan Bakery"的西班牙餐厅，大约35人被劫持为人质，其中包括约20名外国人。据意大利外交部的消息，事发时有11名意大利公民身处餐馆，其中10人在此次暴力事件中丧生。意大利国家足球队队员将于本周六晚间戴黑色袖标迎战德国队，以此表达对孟加拉国暴力袭击事件死者的哀悼。</p>
-<p>
-据日本对外援助机构的消息，当时总共有8名日本外派工作人员在餐馆用餐。其中一人被极端分子劫持为人质，目前尚不清楚另外7人的下落。该机构声称，这些人都是为孟加拉国的基础设施项目提供咨询服务的外派人员。</p>
-<p>
-最初，警方试图和劫持者进行谈判，随后决定展开强攻。负责领导快速反应部队强攻行动的指挥官马树德（Tuhin Mohammad Masud）于强攻展开三小时后向美联社表示："我们射杀了至少6名恐怖分子，并清空了主楼。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373207/19373091" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19373091_401,00.jpg" alt="Bangladesch Anschlag Schießerei in Dhaka" title="一名受伤的警员被救出"></a>
-<p>一名受伤的警员被救出</p>
-</div> <p>
-他补充说，有人质受伤，但没有提供与此有关的细节。马树德表示，获救的人质包括一名受伤的日本人和两名斯里兰卡人。当地媒体报道称，周六晨间有一名阿根廷人和两名孟加拉人从餐馆获救，但无法掌握与其身体状况有关的细节信息。</p>
-<p>
-<b>"伊斯兰国"宣称负责</b></p>
-<p>
-观察圣战分子活动的SITE情报组织声称，恐怖组织"伊斯兰国"已经表示为袭击负责。SITE组织之前援引一家熟悉伊斯兰组织的新闻通讯社发布消息称，整个暴力事件导致24人被杀，40人受伤，其中包括外国人。一名从餐厅中成功逃出的员工曾向当地电视台表示，攻击者在展开袭击时高喊"真主伟大"。</p>
-<p>
-亲"伊斯兰国"媒体阿玛奇通讯社（Amaq News Agency）公开了人质尸体的照片，但目前无法确认这些照片的真实性。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373207/19373166" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19373166_401,00.jpg" alt="Bangladesch IS-Anschlag in Dhaka" title="孟加拉军方参与了强攻"></a>
-<p>孟加拉军方参与了强攻</p>
-</div> <p>
-在枪械开火和爆炸声中，当地电视台现场报道了从早晨7：40开始的援救行动。参加行动的包括手持冲锋枪的军方人士以及至少7辆装甲车和救护车。</p>
-<p>
-<strong>世俗派和穆斯林冲突的标志性事件</strong></p>
-<p>
-冲入餐厅的特警向当地新闻电视台Channel 24透露，在餐厅中发现了5具尸体 。警方透露，受袭的餐厅靠近卡塔尔使馆，是一间受外国人欢迎的西班牙餐厅。</p>
-<p>
-路透社报道称，这次由“伊斯兰国”声称发起的袭击是孟加拉国过去18个月来，武装激进分子针对无宗教世俗派人士大举发起暴力攻击的标志性事件之一。穆斯林在该国占主导地位。荣获2016年
-<a href="http://dw.com/zh/%E5%8F%88%E6%98%AF%E4%B8%80%E5%B9%B4%E6%98%A5%E6%9D%A5%E5%88%B0-bobs%E5%A4%A7%E5%A5%96%E8%90%BD%E8%B0%81%E5%AE%B6/a-19229378">德国之声Bobs新媒体大赛公民新闻奖</a>的孟加拉纪录片“刀锋”，就体现了对政府持批评态度的博主和作家在这个以穆斯林为主的国家里，需要面对怎样的危险。在过去几年中，数名世俗派博主和作家遭到极端伊斯兰组织的攻击，仅2015年一年就有4人受袭丧生。世俗派人士认为，孟加拉政府的大多数官员也是穆斯林信徒，他们对袭击者的不作为和辩护等于间接参与了规划谋杀异教博主和作家的过程。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
