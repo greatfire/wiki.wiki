@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJ1R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特再发生一起自杀式炸弹袭击</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据沙特阿拉伯国家电视台报道，圣城麦地那的先知清真寺周一遭遇自杀式爆炸袭击。先知清真寺是伊斯兰教最为重要的圣地之一。</p>
+<p>
+在这一爆炸案发生前，沙特阿拉伯周一还另外发生了两起爆炸案。沙特东部城市卡提夫的一座清真寺门前发生了汽车炸弹爆炸。之后又发生了第二次爆炸。目击证人表示，他们在爆炸发生地看到遇难者的尸体。沙特官方判断卡提夫清真寺门前发生的爆炸案为自杀式袭击。</p>
+<p>
+卡提夫的居民以什叶派信徒为主。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19377693/19375715" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19375715_401,00.jpg" alt="Saudi-Arabien Selbstmordanschlag nahe US-Konsulat in Dschidda"></a>
+
+</div> <p>
+另外，本周一，美国驻沙特吉达（Dschidda）领事馆建筑物前发生一起人肉炸弹袭击事件，所幸未造成重大人员财产损失。</p>
+<p>
+沙特内政部在利雅得通报说，由于安全人员行为果断，自杀式袭击者未能接近领事馆，而只来得及在领事馆大楼对面的一家医院停车场点爆身上的炸药带。根据内政部的声明，袭击者本人炸死，两名安全人员受轻伤。</p>
+<p>
+官方媒体报道了这起"被挫败的炸弹袭击事件"，刊登了爆炸现场图片，图片上鲜血和受损汽车清晰可见。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JIzP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一走皆走 一留皆留</a>
 </h2>
 <p>
@@ -107,7 +137,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《中国日报》喊话菲律宾： 搁置仲裁 开启谈判</a>
 </h2>
@@ -789,51 +819,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JI3j?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦万人示威抗议公投结果</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）根据德新社报道，周六（7月2日），伦敦街头上万人举行示威，抗议英国"退盟"公投结果。大部分为年轻人的示威者高举欧盟旗帜游行穿越伦敦市中心，一路高喊"我热爱欧盟"等口号。英国BBC电台甚至估计参加游行的示威者高达4万人。</p>
-<p>
-示威组织者要求英国议会废黜上周的公投结果。他们表示，欧盟是英国的未来。与此同时，英国保守党与工党都在继续商议新内阁人选。英国女王伊丽莎白二世呼吁公民在困难时刻保持镇静，三思而行。</p>
-<p>
-<b>要求举行二次公投</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373991/19373731" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19373731_404,00.jpg" alt="Großbritannien Proteste gegen Brexit in London" title="伦敦万人示威要求议会取缔公投结果"></a>
-<p>伦敦万人示威要求议会取缔公投结果</p>
-</div>
-<p>目前，大约有400万英国人签署了一份互联网请愿书，要求举行第二次公投。英国下院负责公投事务的一个委员会对所有签字的有效程度表示怀疑。英国政治家们在伦敦强调，英国没有回头路可走。因为1700万英国人中，大约52%的人投票赞成退盟，这一表决结果必须得到落实。</p>
-<p>
-英国女王在爱丁堡苏格兰新选议会开幕仪式上强调了英国人当下保持"沉着冷静"的必要性，但是女王对公投结果只字未提。她说，越是在局势快速发展的时期，越要为"冷静的思考，并且要给反思留有足够的空间。"</p>
-<p>
-英国保守党仍在讨论首相卡梅伦（David Cameron）的继任人选问题。这位主张英国继续留在欧盟的首相在公投遭遇失败之后宣布，将在三个月后将辞去首相职务。英国女内政大臣特蕾莎·梅（Theresa May ）依旧是热门人选。</p>
-<p>
-目前，英国反对派工党领导人科尔宾（ Jeremy Corbyn）面临着辞职的压力。有英国媒体报道，工党高层成员正在斟酌，如何让科尔宾体面的卸任。虽然工党议员对其举行了不信任投票，但是他仍拒不离任。科尔宾的理由是：60%的基层党员9月份投票选举他出任工党主席，他不能让大家失望。批评人士担心，科尔宾担任工党主席有可能导致工党输掉未来的选举。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373991/19373711" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19373711_404,00.jpg" alt="Großbritannien Proteste gegen Brexit in London" title="示威者高喊“我们热爱欧盟”"></a>
-<p>示威者高喊“我们热爱欧盟”</p>
-</div> <p>
-<b>退盟声明日期未定 </b></p>
-<p>
-几名卡梅伦继任热门人选都表示，希望英国推迟发表退盟声明的日期。以对欧元持怀疑态度著称的英国女内政大臣特雷萨·梅和司法大臣戈夫（Michael Gove）都说，他们并不期待英国今年就按照欧盟条约第50章启动退盟机制。在启动退盟机制之前，英国政府必须正式提交退盟申请。而何时提交退盟申请，还需拭目以待。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
