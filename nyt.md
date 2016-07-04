@@ -32,7 +32,7 @@
 </h2>
 <p>组织者称有11万人参与游行，警方称人数峰值约为两万人。书商案在香港引发巨大关注，民众担忧言论自由及法制遭到侵害。林荣基此前公开发声讲述被拘经历。                    Isaac Lawrence/Agence France-Presse — Getty Images                    林荣基。他供职的书店曾销售和中共领导人有关的八卦书籍。                     香港——上周五，成千上万的抗议者走上香港街头，参加一年一度的游行，要求得到更多的民主，但是一个本应参加的领导者缺席了：他是一个直言不讳的书商，一位立法者表示，他出于对自己安全的担心...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/china-chen-yunfei/" target="nyt-mirror">异见人士陈云飞庭审被推迟</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Khalid Mohammed/Associated Press                周日，巴格达卡拉达地区的一个汽车爆炸现场，遇难者的遗体被抬了出来。                                    Sabah Arar/Agence France-Presse — Getty Images                    周日造成，人们帮忙从一个爆炸现场撤出遇难者遗体。      ...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/china-lingjihua-verdict/" target="nyt-mirror">快讯：令计划一审被判处无期徒刑</a>
+</h2>
+<p>天津法院认定胡锦涛幕僚令计划受贿、非法获取国家机密、滥用职权罪名成立，判处无期徒刑。令计划表示接受全部指控，服从判决，不上诉。                Jason Lee/Reuters                                据新华社报道，前任国家主席胡锦涛高级幕僚令计划受贿、非法获取国家机密、滥用职权一案周一在天津一审宣判。天津第一中级法院认定令计划上述罪名成立，数罪并罚，判处无期徒刑，没收全部个人财产。新华社在报道中罗列了法庭传唤的多名证人，这些人证作为行贿者，当庭提供了令计划及其妻子谷丽萍和儿子令谷受贿、索贿的证词。关于“非法获取国家机密”的罪名，新华社说：...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/china-lingjihua-verdict/" target="nyt-mirror">令计划一审被判处无期徒刑</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/taiwan-china-missile/" target="nyt-mirror">台湾军舰误射导弹，大陆官员要说法</a>
 </h2>
 <p>台湾军舰周五误射反舰导弹，致一死三伤。虽然导弹并未飞越台湾海峡中线，但时值“七一”，且两岸关系趋冷。国台办官员说此事影响严重，要求台湾给出负责的解释。                Sam Yeh/Agence France-Presse — Getty Images                2007年，台北阅兵上的“雄风三型”导弹模型。                一艘台湾军舰在演习中误射导弹击中渔船，导致渔船的船长身亡，三名水手受伤。台湾海军官员证实，他们的金江号军舰在接受简约时发射了一枚雄风三型反舰导弹，导弹射程可达185英里。台湾海军参谋长梅家树说，导弹朝着中国大陆方向飞去，但...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160630/china-bitcoin-investiment1/" target="nyt-mirror">比特币战争（上）：中国操盘手</a>
-</h2>
-<p>根据最初的设想，比特币不受任何单一政府或国家的控制。但如今网络内七成以上的交易正在通过四家中国公司进行，独立性和自由度受到破坏。美国公司远渡重洋前来交涉。                Gilles Sabrie for The New York Times                贵州一处院落的大门，里面安装着“开采”比特币的机器。中国已经成为了这种虚拟货币的最大市场。                                    Gilles Sabrie for The New York Times                    正在挖掘比特币和以太坊的矿场服务器。...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
