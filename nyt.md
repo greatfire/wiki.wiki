@@ -44,13 +44,19 @@
 </h2>
 <p>飞到威尼斯，乘火车去托斯卡纳，在那里租一辆菲亚特敞篷老爷车，再跳上小船去西西里。这是一场穿越全世界最浪漫国度的新婚怀旧之旅，如梦似幻。虽然奢侈，但才叫蜜月。                Sara Fox                穿行在阿玛尔菲海岸。                                    Sara Fox                    1981年生产的菲亚特124敞篷跑车是这次旅行的绝配之选。                                        Sara Fox                    卡布里岛附近的的Lov...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20131223/c23dolphins/" target="nyt-mirror">海豚大批死亡，海洋健康拉响警报</a>
 </h2>
 <p>今年迄今为止，美国东海岸从纽约到佛罗里达已出现近1000具宽吻海豚的尸体。大批海豚非正常死亡，引起了科学家的担忧。                Dorothy Edwards/The Virginian-Pilot, via Associated Press                今年夏天，弗吉尼亚水族馆”搁浅反应小组”的克里斯塔尔·罗德里克（左）、莉兹·谢尔弗和一具海豚尸体。                                    L. Todd Spencer/The Virginian-Pilot, via Associated Press            ...</p>
 <p>
 	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/china-chengdu-park-noise/" target="nyt-mirror">成都“世界最吵公园”安装噪声监测器显成效</a>
+</h2>
+<p>在中国，公园往往反映出一种有组织的集体娱乐的热情。成都人民公园多年来一直是合唱团和舞蹈队展开争夺的战场。为了让老年人喧闹的户外活动降低音量，公园装了噪声监测器。                Lam Yik Fei for The New York Times                最近，人民公园的刺耳噪音有所减弱。附近的居民经常抱怨业余乐队和舞者制造噪音。                                    Lam Yik Fei for The New York Times                    中国成都的人民公园因为常常会让人觉得刺耳的表演而闻名...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/welcome-to-america-now-go-change-your-pants/" target="nyt-mirror">想成为美国人？先换掉你的牛仔裤</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/holocaust-ponar-tunnel-lithuania/" target="nyt-mirror">他们用双手和勺子挖出隧道，逃脱纳粹大屠杀</a>
 </h2>
 <p>70多年前，80多个犹太人被纳粹逼迫焚烧、掩埋同胞的尸体。为了逃离大屠杀，他们用了76天，在这座乱葬坑下用双手和汤匙挖出了一条逃亡隧道，最终仅12人成功逃生。                Ezra Wolfinger for NOVA                被逼迫进行工作的犹太劳工从立陶宛维尔纽斯附近的乱葬坑挖出一条隧道，通往附近的森林。                一组考古学家与地图绘制者表示，他们在立陶宛发现了一处被人遗忘的隧道，它是70多年前由80多个犹太人为了从纳粹大屠杀逃生，几乎徒手挖出来的。这处名叫波纳尔(Ponar)的立陶宛遗址分布着大量墓穴与乱葬坑，纳粹大屠杀期间，...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/canada-syrian-refugees/" target="nyt-mirror">加拿大志愿者向叙利亚难民敞开怀抱</a>
-</h2>
-<p>在政府的支持下，加拿大民众被赋予一项罕有的权力与责任：结成小群体，以个人身份重新安置叙利亚难民家庭。官方确认的赞助者已达数千人。这样的做法与欧洲形成反差。                                                                    Damon Winter/The New York Times                    艺术家苏珊·斯图尔特是艾曼·穆罕默德一家的赞助者之一。                                        Damon Winter/The New York Times      ...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
