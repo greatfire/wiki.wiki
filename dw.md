@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JIzP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一走皆走 一留皆留</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，英国移民部长英国移民部长詹姆斯·布罗肯希尔（James Brokenshire）周一（7月4日）在下议院说："有人建议政府现在向欧盟其它成员国承诺，允许欧盟其它国家国民在英国退出欧盟后仍然能在英国继续居留。但是在没有获得对等的保障前做出这样的承诺是十分不明智的做法。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E7%8B%AC%E7%AB%8B%E5%85%9A%E9%A2%86%E8%A2%96%E6%B3%95%E6%8B%89%E5%A5%87%E8%AF%B7%E8%BE%9E%E5%85%9A%E4%B8%BB%E5%B8%AD/a-19376071" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国独立党领袖法拉奇请辞党主席</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国脱欧阵营领导人奈杰尔·法拉奇（Nigel Farage)宣布，辞去右翼民粹主义政党英国独立党（Ukip）党主席的职务。批评者指责，脱欧导火者的悄然撤离表明，主张退欧派的不负责任和盲目性。 (04.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E4%B8%87%E4%BA%BA%E7%A4%BA%E5%A8%81%E6%8A%97%E8%AE%AE%E5%85%AC%E6%8A%95%E7%BB%93%E6%9E%9C/a-19373991" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 伦敦万人示威抗议公投结果</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国“退盟”公投结果能否翻案？对此英国政治高层明确表示不可能。但是周六（7月2日），伦敦街头又有数以万计的人游行示威，反对英国退出欧盟。
+(02.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F%E6%97%85%E6%B8%B8%E4%B8%9A%E9%9A%BE%E9%80%83%E5%86%B2%E5%87%BB/a-19360328" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国退盟：旅游业难逃冲击</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>从长远的眼光来看，英国退欧将对旅游业带来冲击。无论是英国旅游业或受到英国人青睐的旅游胜地，都可能因此蒙受损失。 (02.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+英国退出欧盟的公投结束后，有关在欧盟生活的英国人以及在英国生活的欧盟成员国公民未来去留的问题也就随之成为一个政治议题。按照目前的规定，欧盟成员国公民可在欧盟范围内自由通行、居住、就业和读书。</p>
+<p>
+布罗肯希尔也表示，英国仍然继续欢迎欧盟公民。</p>
+<p>
+英国真正退出欧盟还需要数年时间。在野党一些政治家提出英国政府应该确保在英国生活的300万欧盟公民的居留权。</p>
+<p>
+工党议员斯图尔特（Gisela Stuart）表示不应该把在英国生活的欧盟成员国公民当作讨价还价的筹码。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JItA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：唱不衰的中国经济</a>
 </h2>
 <p>
@@ -202,7 +257,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIbH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国独立党领袖法拉奇请辞党主席</a>
 </h2>
@@ -779,52 +834,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHr5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">孟加拉警方结束强攻  多名外国人质丧生</a>
-</h2>
-<p>
-<div>
-（德国之声中文网）孟加拉国首都达卡使馆区的一家餐厅发生
-<a href="http://dw.com/zh/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E9%A6%96%E9%83%BD%E5%8F%91%E7%94%9F%E6%AD%A6%E8%A3%85%E5%88%86%E5%AD%90%E5%8A%AB%E6%8C%81%E4%BA%BA%E8%B4%A8%E4%BA%8B%E4%BB%B6/a-19372954">人质遭劫持事件</a>，人质中包括外国人。美联社报道称，警方在与劫持者谈判无果后于当地时间周六晨间进行了强攻，击毙了至少6名袭击者，并解救了13名人质。</div>
-<div>
-目前，警方已经结束了整个为时12小时的援救行动。路透社援引警方消息报道称，劫持者最后杀害了20名外国人质。孟加拉军方人士向德新社表示，此次暴力事件共导致28人丧生。安全力量在强攻进入餐馆后，击毙了7名劫持者中的6人，并俘虏了1人。另外，有两名警员在强攻中丧生。</div>
-<div>
-意大利国家队的集体哀悼</div>
-<div>
-美联社报道称，本周五（7月1日），袭击者手持武器冲进了达卡使馆区的一家名为"Holey Artisan Bakery"的西班牙餐厅，大约35人被劫持为人质，其中包括约20名外国人。据意大利外交部消息，有9名意大利公民在此次暴力事件中丧生。意大利国家足球队队员将于本周六晚间戴黑色袖标迎战德国队，以此表达对孟加拉国暴力袭击事件死者的哀悼。</div>
-<div>
-路透社援引日本内阁官房长官菅义伟（Yoshihide Suga）周六表示，有7名被害人质是日本公民，他补充说，5名男子和两名女性不幸遇难。美国国务院周六表示一名美国公民遇难。该部门在一份声明中证实，一名美国公民被杀害，但没有给出更多细节。</div>
-<div>
-最初，警方试图和劫持者进行谈判，随后决定展开强攻。负责领导快速反应部队强攻行动的指挥官马树德（Tuhin Mohammad Masud）于强攻展开三小时后向美联社表示："我们射杀了至少6名恐怖分子，并清空了主楼。他补充说，有人质受伤，但没有提供与此有关的细节。当地媒体报道称，周六晨间有一名阿根廷人和两名孟加拉人从餐馆获救，但无法掌握与其身体状况有关的细节信息。</div>
-<div>
-法新社指出，一名幸存人质的父亲透露，挟持者将本国人质和外国人质分开。外国人质被带向楼上，孟加拉人被绑在一张桌子周围。</div>
-<div>
-"伊斯兰国"宣称负责</div>
-<div>
-观察圣战分子活动的SITE情报组织声称，恐怖组织"伊斯兰国"已经表示为袭击负责。SITE组织之前援引一家熟悉伊斯兰组织的新闻通讯社发布消息称，整个暴力事件导致24人被杀，40人受伤，其中包括外国人。一名从餐厅中成功逃出的员工曾向当地电视台表示，攻击者在展开袭击时高喊"真主伟大"。</div>
-<div>
-亲"伊斯兰国"媒体阿玛奇通讯社（Amaq News Agency）公开了人质尸体的照片，但目前无法确认这些照片的真实性。</div>
-<div>
-在枪械开火和爆炸声中，当地电视台现场报道了从早晨7：40开始的援救行动。参加行动的包括手持冲锋枪的军方人士以及至少7辆装甲车和救护车。</div>
-<div>
-德国外长施泰因迈尔（Frank-Walter Steinmeier）对袭击发出最严厉谴责，他在柏林表示，袭击似乎“专门针对外国人，”并谴责袭击者企图破坏人与人之间的“和平共处”。</div>
-<div>
-意大利总理伦齐（Matteo Renzi ）谴责挟持人质事件是“极端伊斯兰分子”制造的又一起悲剧。</div>
-<div>
-世俗派和穆斯林冲突的标志性事件</div>
-<div>
-冲入餐厅的特警向当地新闻电视台Channel 24透露，在餐厅中发现了5具尸体 。警方透露，受袭的餐厅靠近卡塔尔使馆，是一间受外国人欢迎的西班牙餐厅。</div>
-<div>
-路透社报道称，这次由“伊斯兰国”声称发起的袭击是孟加拉国过去18个月来，武装激进分子针对无宗教世俗派人士大举发起暴力攻击的标志性事件之一。穆斯林在该国占主导地位。荣获
-<a href="http://dw.com/zh/%E5%8F%88%E6%98%AF%E4%B8%80%E5%B9%B4%E6%98%A5%E6%9D%A5%E5%88%B0-bobs%E5%A4%A7%E5%A5%96%E8%90%BD%E8%B0%81%E5%AE%B6/a-19229378">2016年德国之声Bobs新媒体大赛公民新闻奖</a>的孟加拉纪录片“刀锋”，就体现了对政府持批评态度的博主和作家在这个以穆斯林为主的国家里，需要面对怎样的危险。在过去几年中，数名世俗派博主和作家遭到极端伊斯兰组织的攻击，仅2015年一年就有4人受袭丧生。世俗派人士认为，孟加拉政府的大多数官员也是穆斯林信徒，他们对袭击者的不作为和辩护等于间接参与了规划谋杀异教博主和作家的过程。</div>
-<div>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</div>
-<div>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</div>
 
 </p>
 <p>
