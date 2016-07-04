@@ -38,7 +38,13 @@
 </h2>
 <p>陈云飞被指控犯有“寻衅滋事”罪，原定于上周受审，但其律师表示法院未经解释就推迟了庭审，也没有告知新的庭审日期。近百名陈的支持者上周来到法院外支持他。                    Xiao Xuehui                    陈云飞是一位政治活动人士和艺术家。他被指控“寻衅滋事”，在很多针对异见者的知名案例中，中国警方都使用了这个罪名。                    北京——中国一家法院推迟了对一名艺术家、自由派政治活动人士的异见指控审理，这让法院外他众多的支持者懊丧，他原定于上周在四川一个法庭受审，他的律师上周五公布了这一消息。现年48岁的艺术家陈云飞被指控犯...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/obama-after-dark-the-precious-hours-alone/" target="nyt-mirror">天黑后的奥巴马：那些珍贵的独处时光</a>
+</h2>
+<p>刚到白宫时，奥巴马八点前的晚上是和厨师或女儿一起度过的。如今，他会提早走进有一大堆文件等待他的办公室，工作到午夜。最长的夜晚总和演讲有关，七颗杏仁是唯一的零食。                Callie Shell/Aurora Photos                2009年3月的一个深夜，奥巴马在私人书房里阅读美国民众写给他的信件。                                    Drew Angerer/The New York Times                     “每个人都会划出时间集中思考，毫无疑问那段时间就是他的个人时间，”奥巴马的首位...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150814/t14honeymoon/" target="nyt-mirror">穿越意大利的蜜月之旅</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/south-china-sea-philippines-hague/" target="nyt-mirror">南海仲裁案本月裁决，���国重申不接受</a>
 </h2>
 <p>海牙国际法庭将于7月12日对南海问题作出裁决。中国外交部称将拒绝接受该仲裁庭做出的任何裁决。菲律宾认为，中国对南海大部分水域的主权主张不合法。                Francis R. Malasig/European Pressphoto Agency                今年6月在菲律宾，民众在马尼拉以南城市马卡蒂的中国领事馆前抗议北京在南海提出的领海主张。                北京——周三，位于海牙的常设仲裁法院(Permanent Court of Arbitration)表示它将于7月12日宣布对中国和菲律宾就南海问题产生的一桩有争议的案子做出裁决。这个...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/science/20160701/holocaust-ponar-tunnel-lithuania/" target="nyt-mirror">他们用双手和勺子挖出隧道，逃脱纳粹大屠杀</a>
-</h2>
-<p>70多年前，80多个犹太人被纳粹逼迫焚烧、掩埋同胞的尸体。为了逃离大屠杀，他们用了76天，在这座乱葬坑下用双手和汤匙挖出了一条逃亡隧道，最终仅12人成功逃生。                Ezra Wolfinger for NOVA                被逼迫进行工作的犹太劳工从立陶宛维尔纽斯附近的乱葬坑挖出一条隧道，通往附近的森林。                一组考古学家与地图绘制者表示，他们在立陶宛发现了一处被人遗忘的隧道，它是70多年前由80多个犹太人为了从纳粹大屠杀逃生，几乎徒手挖出来的。这处名叫波纳尔(Ponar)的立陶宛遗址分布着大量墓穴与乱葬坑，纳粹大屠杀期间，...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
