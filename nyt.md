@@ -32,7 +32,7 @@
 </h2>
 <p>组织者称有11万人参与游行，警方称人数峰值约为两万人。书商案在香港引发巨大关注，民众担忧言论自由及法制遭到侵害。林荣基此前公开发声讲述被拘经历。                    Isaac Lawrence/Agence France-Presse — Getty Images                    林荣基。他供职的书店曾销售和中共领导人有关的八卦书籍。                     香港——上周五，成千上万的抗议者走上香港街头，参加一年一度的游行，要求得到更多的民主，但是一个本应参加的领导者缺席了：他是一个直言不讳的书商，一位立法者表示，他出于对自己安全的担心...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/china-chen-yunfei/" target="nyt-mirror">异见人士陈云飞庭审被推迟</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>飞到威尼斯，乘火车去托斯卡纳，在那里租一辆菲亚特敞篷老爷车，再跳上小船去西西里。这是一场穿越全世界最浪漫国度的新婚怀旧之旅，如梦似幻。虽然奢侈，但才叫蜜月。                Sara Fox                穿行在阿玛尔菲海岸。                                    Sara Fox                    1981年生产的菲亚特124敞篷跑车是这次旅行的绝配之选。                                        Sara Fox                    卡布里岛附近的的Lov...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20131223/c23dolphins/" target="nyt-mirror">海豚大批死亡，海洋健康拉响警报</a>
 </h2>
