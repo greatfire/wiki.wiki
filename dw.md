@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JIZC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网信办：社交媒体消息不能直接刊发</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国家互联网信息办公室7月3日发布通知，禁止商业网站自采新闻，禁止新闻网站同商业网站违规合作，"洗白"后者并将其变成正规的信息来源。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E5%90%8E-%E7%BD%91%E4%BF%A1%E5%8A%9E%E5%8A%A0%E5%BC%BA%E4%BB%98%E8%B4%B9%E6%90%9C%E7%B4%A2%E7%AE%A1%E7%90%86/a-19357323" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">魏则西事件后 网信办加强付费搜索管理</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>网信办周六发布新规定，要求加强对搜索引擎付费内容的管理。不久前的大学生魏则西死亡事件使得百度成为众矢之的，该公司已经就新规定予以积极表态，不过还是引起不少网友的嘲讽。 (25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BD%91%E4%BF%A1%E5%8A%9E%E5%90%AF%E5%8A%A8%E8%B7%9F%E5%B8%96%E8%AF%84%E8%AE%BA%E4%B8%93%E9%A1%B9%E6%95%B4%E6%B2%BB/a-19346906" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">网信办启动“跟帖评论专项整治”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国的互联网监管机关——中央网信办、国家网信办最近的表态显示，中国当局将加强对互联网言论的管制，开展“跟帖评论专项整治”。消息一出，网上跟帖骂声一片。 (22.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+《关于进一步加强管理制止虚假新闻的通知》还明文写道，严禁"道听途说编造新闻或凭猜测想象歪曲事实"，严禁"盲目追求时效，未经核实将社交工具等网络平台上的内容直接作为新闻报道刊发"。</p>
+<p>
+该《通知》要求"各级网信办要切实履行网络内容管理职责，加强监督检查，严肃查处虚假、失实新闻信息。"</p>
+<p>
+《通知》列举的网络虚假新闻包括"东北村庄'礼崩乐坏'"、"长沙大巴被纵火"、"魏则西事件后续：国家信访局为近百名相似患者开通绿色通道"、"上海女孩春节逃离江西农村"、"城市媳妇回乡过年不能上桌吃饭怒掀桌子"等，这些报道曾一度在网络社交媒体上得到广泛传播。</p>
+<p>
+对此，《通知》透露已约谈了在登载虚假新闻事宜上情节较为严重的网站如新浪网、凤凰网、中华网、扬子晚报网、张家界在线、财经网、腾讯网、网易网、今日头条等，并对它们进行了处罚。</p>
+<p>
+<strong>网民评论选摘</strong></p>
+<p>
+网信办的《通知》发布后，新浪微博网名"华厦渊源"对此写道： 雷洋事件的造谣处理了再说！</p>
+<p>
+"慵懒的大野猫"：近些年标题党，虚假新闻太多了，还有些媒体发的新闻直接复制他人的新闻……误导别人 ！</p>
+<p>
+《新京报》在新浪微博发表通知后的跟贴里，"小宇不悲伤"写道 ： 雷洋案子最开始不就是在朋友圈么。等你们核实？？？这种事儿你们就俩字"谣言"。有用吗？？有时候就得百姓倒逼媒体。进而倒逼执法机构担当责任。</p>
+<p>
+另一个跟贴作者"醉舞盛唐柳絮飞"： 以后都等新华社通稿了！</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JIYp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">前中共中央办公厅主任令计划获无期徒刑</a>
 </h2>
 <p>
@@ -869,58 +924,6 @@ rechts
 	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JHut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台检方调查误射军官 陆党媒戏称台军“草包”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）7月1日晨间，台湾海军的金江舰从高雄海军基地向中国大陆方向
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B5%B7%E5%86%9B%E8%AF%AF%E5%B0%84%E9%A3%9E%E5%BC%B9-%E6%81%B0%E9%80%A2%E4%B8%AD%E5%85%B1%E5%BA%86%E7%A5%9D%E5%BB%BA%E5%85%9A95%E5%91%A8%E5%B9%B4/a-19370803">误射</a>了一枚"雄风三型"超音速反舰导弹。目前台湾国防部已经证实，这枚导弹穿透涉事海域的一艘台湾渔船，造成一名台湾籍船长身亡，另有三名船员受伤。</p>
-<p>
-据台湾中央社报道，台湾国防部发言人陈忠吉于事发当天召开记者会表示，首先针对误射导弹表达歉意，已立即指示立刻组成专案小组，查明真相，同时请搜救单位执行抢救任务。关于伤亡情况的信息，初步查证造成翔利升渔船船长不幸死亡。</p>
-<p>
-随后，台湾方面公布了遇难船长的尸检报告。据"苹果即时"报道，相关报告显示，船长除头部、左手重创外，身上还布满了"疑似高速、高动能冲击造成的金属碎块"。台湾检警昨晚已经带回金江舰的舰长等4名相关军士官讯问理清事发经过，并查扣舰上4组监视器画面，不过发生误射事件的战情室内没有监视器。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373443/19370874" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370874_401,00.jpg" alt="Taiwan Parade in Taipei - Rakete Hsiung Feng III" title="台湾此次误射的雄风三型超音速反舰导弹（资料图片）"></a>
-<p>台湾此次误射的"雄风三型"超音速反舰导弹（资料图片）</p>
-</div> <p>
-<b>国台办：此事"影响非常严重"</b></p>
-<p>
-中国国台办主任张志军表示，此事"影响非常严重"。台湾必须给出"负责任的说明"。据中央社报道，台湾陆委会之前表示，政府已向"相关方面"循程序通报雄三飞弹误射事件，也已请海峡交流基金会通报大陆海峡两岸关系协会，请海协会"转知相关部门"。在被问及陆委会是否已通报中国方面时，张志军表示"没有得到这个消息"。他是于事发当天出席"2016两岸大学生创客营"的开幕式上作出了上述表态。</p>
-<p>
-事发后，包括"中时电子报"在内的台湾媒体关注了中共党媒"环球时报"就台湾军方误射，发表的题为"雄风-3都能'误射'，台军是民兵吗"的社评。社评指出："这一'误射'未免太离谱了。稍有军事常识的人都知道，发射导弹有一系列程序，它跟士兵瞎比划步枪而'走火'一颗子弹的性质完全不同。导弹有复杂得多的瞄准设置，不全是手工操作，雄风-3这种级别的导弹点火发射还应有验证程序。如果说台军演习无法射导弹的科目，但到了离点火射出导弹只差一个小小'误操作'的距离，这样的军事演习在台湾海峡举行，也属'非常严重'之事态。"如果台海军确有在台湾海峡实射雄风-3导弹的演习科目，那就是"穷兵黩武"。</p>
-<p>
-环球时报在社评中批评称：蔡英文上台刚一个多月，台湾的军事战备就升级到可以轻易"误射"一枚台海军"杀手锏"级别导弹的程度，这"非常令人震动"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19373443/19363573" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19363573_401,00.jpg" alt="Paraguay Präsidentin von Taiwan, Tsai Ing-wen" title="环球时报：此次误射与蔡英文怀揣的两岸政治底牌有关"></a>
-<p>环球时报：此次误射与"蔡英文怀揣的两岸政治底牌有关"</p>
-</div> <p>
-<b>"连民兵都不如"的"草包"</b></p>
-<p>
-该评论认为，此次误射与"蔡英文怀揣的两岸政治底牌有关"。如果按照台湾军方的说法，这次仅仅是"误操作"所致，那么台军的专业性就几乎相当于"草包"级别了，"连民兵都不如。"评论指出："一枚先进、杀伤力巨大的反舰导弹都能给'误射'，这支军队还有什么样的'误操作'干不出来呢？这样的军队怎么配在西太平洋最敏感地区之一'看摊儿'，它简直就是一颗'不定时炸弹'。"</p>
-<p>
-对于国民党政策会执行长蔡正元来说，此次被雄风三型导弹击中的渔船"救了台湾"。事发后，蔡正元在其脸书帐号上表示："今早误射的雄风飞弹，从台湾看是打中渔船。从大陆看是被渔船挡住，否则被打中的是厦门。如果大陆反击系统自动启动，</p>
-<p>
-现在的高雄已毁于战火，陈菊也早已不在人世了。正确的说，渔船救了陈菊，救了高雄，也救了台湾。"这位同时被北京清华大学博士班录取的台湾政治人物问道："如果，如果今天是民进党党庆，蔡英文正在主持，如果大陆也误射飞弹，也打中海峡上的大陆渔船，你们猜，蔡英文会怎麽说，民进党徒会怎麽说，绿媒、绿嘴会怎麽说"？</p>
-<p>
-同时，已经有媒体公布了发射导弹的中士高嘉骏的照片。"苹果即时"报道称，检方在查扣舰上监视录像的画面中发现，中士高嘉骏确实于上午8时许进入战勤室，不久后导弹就往海外发射。台湾检方已经将舰长林伯泽、中尉兵器长许博为、射控士官长陈铭修、误击发飞弹的中士高嘉骏等4人带回，目前他们正面对连夜的隔离审讯。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JHut?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台检方彻夜调查误射军官 陆党媒戏称台军“草包”级别</a>
 </h2>
 <p>
 <p>
