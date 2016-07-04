@@ -32,7 +32,7 @@
 </h2>
 <p>组织者称有11万人参与游行，警方称人数峰值约为两万人。书商案在香港引发巨大关注，民众担忧言论自由及法制遭到侵害。林荣基此前公开发声讲述被拘经历。                    Isaac Lawrence/Agence France-Presse — Getty Images                    林荣基。他供职的书店曾销售和中共领导人有关的八卦书籍。                     香港——上周五，成千上万的抗议者走上香港街头，参加一年一度的游行，要求得到更多的民主，但是一个本应参加的领导者缺席了：他是一个直言不讳的书商，一位立法者表示，他出于对自己安全的担心...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/china-chen-yunfei/" target="nyt-mirror">异见人士陈云飞庭审被推迟</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Khalid Mohammed/Associated Press                周日，巴格达卡拉达地区的一个汽车爆炸现场，遇难者的遗体被抬了出来。                                    Sabah Arar/Agence France-Presse — Getty Images                    周日造成，人们帮忙从一个爆炸现场撤出遇难者遗体。      ...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/how-jrr-tolkien-found-mordor-on-the-western-front/" target="nyt-mirror">“一战”大屠杀刺激托尔金写下《指环王》</a>
 </h2>
