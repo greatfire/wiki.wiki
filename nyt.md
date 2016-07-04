@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160705/china-ling-jihua-sentence/" target="nyt-mirror">胡锦涛高级助手令计划逃过死劫，获罪无期</a>
+</h2>
+<p>在中国，针对高级干部的司法判决和量刑往往是党内高层做出的政治决定。毫无疑问，习近平已经批准了对令计划的判决，甚至这个判决有可能就是他亲自做出的。                Jason Lee/Reuters                2013年时的令计划。                北京——据官方媒体报道，中国当局以腐败罪判处令计划无期徒刑，他曾是前任国家主席兼党总书记的高级助手。新闻报道说，令计划周一被法庭判处犯有受贿、滥用职权、非法获取国家机密罪。他是因腐败入狱的中国最高级别官员之一。在令计划之前，另外两位有名的高级党政官员薄熙来和周永康也因腐败罪被判处无期徒刑。他们三人都被指...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/hong-kong-handover-protest/" target="nyt-mirror">担忧人身安全，香港书商林荣基缺席七一游行</a>
 </h2>
 <p>组织者称有11万人参与游行，警方称人数峰值约为两万人。书商案在香港引发巨大关注，民众担忧言论自由及法制遭到侵害。林荣基此前公开发声讲述被拘经历。                    Isaac Lawrence/Agence France-Presse — Getty Images                    林荣基。他供职的书店曾销售和中共领导人有关的八卦书籍。                     香港——上周五，成千上万的抗议者走上香港街头，参加一年一度的游行，要求得到更多的民主，但是一个本应参加的领导者缺席了：他是一个直言不讳的书商，一位立法者表示，他出于对自己安全的担心...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/britain-conservative-party/" target="nyt-mirror">退欧领袖约翰逊“不玩了”，谁来接替卡梅伦？</a>
 </h2>
 <p>前伦敦市长一度最被看好，但退欧派盟友戈夫突然“背叛”宣布参与角逐，迫使他出局。有议员担心约翰逊可能与欧盟达成软化协议。另一名候选人内政大臣特丽莎·梅势头向好。                Matt Dunham/Associated Press                迈克尔·戈夫寻求接替卡梅伦的英国首相职位。他说约翰逊“面对将来的任务缺乏领导力，无法建立团队”。                伦敦——本周四弥漫着权谋和背叛的味道，关于英国下任首相的一些预言被推翻。本来最被看好的鲍里斯·约翰逊(Boris Johnson)表示，在脱欧派盟友迈克尔·戈夫(Michael Gove)突然宣...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160701/south-china-sea-philippines-hague/" target="nyt-mirror">南海仲裁案本月裁决，中国重申不接受</a>
-</h2>
-<p>海牙国际法庭周三称，将于7月12日对南海问题作出裁决。中国外交部发布声明，称将拒绝接受该仲裁庭做出的任何裁决。该裁决将决定中国对南海争议水域的主权是否合法。                Francis R. Malasig/European Pressphoto Agency                今年6月在菲律宾，民众在马尼拉以南城市马卡蒂的中国领事馆前抗议北京在南海提出的领海主张。                北京——周三，位于海牙的常设仲裁法院(Permanent Court of Arbitration)表示它将于7月12日宣布对中国和菲律宾就南海问题产生的一桩有争议的案子...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
