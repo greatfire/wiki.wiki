@@ -17,6 +17,33 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJW6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莱法州政府派团调查上海益谦公司</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）《法兰克福汇报》在报道中说，由莱法州内政秘书施特希（Randolf Stich)本周一和毕马威（KPMG)国际会计师事务所的代表一起飞往上海了解法兰克福-哈恩机场买家的情况。政府发言人向该报表示，莱法州女州长德莱尔女士（Malu Dreyer）在这笔机场交易中和上海益谦贸易公司的代表或出资人有过任何联系。该报还写道，毕马威国际会计师事务所在致州内政部的一封信中写道，政府委托的核查任务是从公众渠道进行有限调查。对此，北大会计学教授保罗·吉利斯（Paul Gillis）表示，这只是级别非常低的调查，而毕马威透露曾在委托之外派人到上海益谦办公室了解情况的信息显示，莱法州不愿付出高昂费用进行全面核查。州内政部虽然称，中国投资者出具了中国银行有关其付款能力的证明，但保罗·吉利斯认为，在中国，银行证明造假的情况很常见，会计师因此通常需要再次到银行去确认，即便如此，也会出现腐败的银行管员提供假证明的情况。</p>
+<p>
+<b>毕马威曾评估益谦可能有支付问题</b></p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379594/19347615" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347615_401,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）"></a>
+<p>从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）</p>
+</div> 
+<p>
+据西南广播电视台的调查，毕马威曾向莱法州州政府指出，中方公司提供的名称和商业登记的名称不相符。德国《经济周刊》的一篇报道指，内政部一名发言人周一下午承认，在合同签署前两个月，毕马威对哈恩机场这位上海竞购者的评估是可能有支付问题。</p>
+<p>
+西南广播电视台在报道中说，目前人们不仅对中方买主上海益谦贸易公司的支付能力产生怀疑，也对该公司的信誉有了更多怀疑。该电台的记者在上海益谦公司的法定地址只看到一个根本没挂公司牌子的简陋的办公室。益谦公司的一名代表声称，该公司很快将从蒂森克虏伯得到一个大项目，但蒂森克虏伯称根本不知道这回事。</p>
+<p>
+据西南广播电视台的另一报道，代表益谦公司在收购哈恩机场合同上签字的是该公司的全权代表，一位名叫汉斯-维内尔·米勒（Hans-Werner Müller) 的宝石商人。"Report Mainz"报道说，此人曾和毕马威的代表在上海见过面。</p>
+<p>
+<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJV5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国警方停止寻找中国失踪游客</a>
 </h2>
 <p>
@@ -202,7 +229,7 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJKR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独家专访：林荣基讲述被跟踪过程</a>
 </h2>
@@ -642,7 +669,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJ1R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特再发生一起自杀式炸弹袭击</a>
 </h2>
@@ -927,61 +954,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIZC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">网信办：社交媒体消息不能直接刊发</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国家互联网信息办公室7月3日发布通知，禁止商业网站自采新闻，禁止新闻网站同商业网站违规合作，"洗白"后者并将其变成正规的信息来源。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%AD%8F%E5%88%99%E8%A5%BF%E4%BA%8B%E4%BB%B6%E5%90%8E-%E7%BD%91%E4%BF%A1%E5%8A%9E%E5%8A%A0%E5%BC%BA%E4%BB%98%E8%B4%B9%E6%90%9C%E7%B4%A2%E7%AE%A1%E7%90%86/a-19357323" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">魏则西事件后 网信办加强付费搜索管理</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>网信办周六发布新规定，要求加强对搜索引擎付费内容的管理。不久前的大学生魏则西死亡事件使得百度成为众矢之的，该公司已经就新规定予以积极表态，不过还是引起不少网友的嘲讽。 (25.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BD%91%E4%BF%A1%E5%8A%9E%E5%90%AF%E5%8A%A8%E8%B7%9F%E5%B8%96%E8%AF%84%E8%AE%BA%E4%B8%93%E9%A1%B9%E6%95%B4%E6%B2%BB/a-19346906" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">网信办启动“跟帖评论专项整治”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国的互联网监管机关——中央网信办、国家网信办最近的表态显示，中国当局将加强对互联网言论的管制，开展“跟帖评论专项整治”。消息一出，网上跟帖骂声一片。 (22.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-《关于进一步加强管理制止虚假新闻的通知》还明文写道，严禁"道听途说编造新闻或凭猜测想象歪曲事实"，严禁"盲目追求时效，未经核实将社交工具等网络平台上的内容直接作为新闻报道刊发"。</p>
-<p>
-该《通知》要求"各级网信办要切实履行网络内容管理职责，加强监督检查，严肃查处虚假、失实新闻信息。"</p>
-<p>
-《通知》列举的网络虚假新闻包括"东北村庄'礼崩乐坏'"、"长沙大巴被纵火"、"魏则西事件后续：国家信访局为近百名相似患者开通绿色通道"、"上海女孩春节逃离江西农村"、"城市媳妇回乡过年不能上桌吃饭怒掀桌子"等，这些报道曾一度在网络社交媒体上得到广泛传播。</p>
-<p>
-对此，《通知》透露已约谈了在登载虚假新闻事宜上情节较为严重的网站如新浪网、凤凰网、中华网、扬子晚报网、张家界在线、财经网、腾讯网、网易网、今日头条等，并对它们进行了处罚。</p>
-<p>
-<strong>网民评论选摘</strong></p>
-<p>
-网信办的《通知》发布后，新浪微博网名"华厦渊源"对此写道： 雷洋事件的造谣处理了再说！</p>
-<p>
-"慵懒的大野猫"：近些年标题党，虚假新闻太多了，还有些媒体发的新闻直接复制他人的新闻……误导别人 ！</p>
-<p>
-《新京报》在新浪微博发表通知后的跟贴里，"小宇不悲伤"写道 ： 雷洋案子最开始不就是在朋友圈么。等你们核实？？？这种事儿你们就俩字"谣言"。有用吗？？有时候就得百姓倒逼媒体。进而倒逼执法机构担当责任。</p>
-<p>
-另一个跟贴作者"醉舞盛唐柳絮飞"： 以后都等新华社通稿了！</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
