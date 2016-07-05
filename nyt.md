@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/dreams-callout/" target="nyt-mirror">告诉我们，你的梦想是什么？</a>
+</h2>
+<p>美国人的梦，是一份《独立宣言》的承诺，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎么看待美国梦？你的梦想又是什么？欢迎告诉我们。                Ian Brown..                自从他的朋友在2014年过度吸食海洛因之后，比利·普法夫一直在与失业和健康问题做斗争。                不同职业、不同肤色、不同背景的美国人面对摄影师的镜头，讲述了他们心中的美国梦。对他们来说，美国梦是什么？是一份《独立宣言》的承诺，是永远不放弃奋斗，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎样看待美国梦？你的心中又有怎样的梦想...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160705/germany-china-midea-kuka-technology-robotics/" target="nyt-mirror">美的收购德国机器人公司在德遭遇政治阻力</a>
 </h2>
 <p>美的斥资12亿欧元，购得机器人公司库卡约1/4股份，距离接管该公司更近一步。这可能成为最大一宗中国公司对德企收购案。中国收购德国工业技术的势头在德国引发不安。                Shizuo Kambayashi/Associated Press                德国库卡公司的机器人去年在东京机器人展会上。库卡制造的机器人已经帮助拥有约10万员工的美的减少了人员数量，美的正努力在更多的生产线上推进自动化。                香港——中国一家家电制造商已经达成了一项13亿美元的协议，距离接管一家德国机器人公司更进了一步。这个拟议中的交易引发了德国的担心，中国...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160705/china-ling-jihua-sentence/" target="nyt-mirror">胡锦涛高级助手令计划逃过死劫，获罪无期</a>
 </h2>
@@ -141,12 +147,6 @@
 <p>人在走到生命尽头时，用做梦宣泄情感的需求变得越发迫切。美国的一些科学家正在试图破解这些神秘的经验，了解它们在“善终”过程中对患者及其家属的作用和意义。                Brendan Bannon for The New York Times                克尔博士握着患者丽贝卡·诺瓦克(Rebecca Nowak)的手。他说，有时候我们会给垂危的患者使用镇静剂，“这是把他们与自己的死亡过程割裂开来。”                                    Brendan Bannon for The New York Times         ...</p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160701/self-driving-tesla-fatal-crash-investigation/" target="nyt-mirror">特斯拉致命车祸：自动驾驶真的安全吗</a>
-</h2>
-<p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
-<p>
-	<small> ============== 4天前</small>
 </p>
 <table>
     <tr>
