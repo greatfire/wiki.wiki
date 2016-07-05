@@ -17,6 +17,117 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJKO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国指责日机在东海高速逼近挑衅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国国防部周一在记者会上表示，6月17日，中国军队两架苏-30战斗机在"东海防空识别区"进行例行巡航时，日本两架F-15战斗机"高速逼近挑衅"，甚至开启火控雷达照射中国军机。</p>
+<p>
+中国国防部称，中方军机"果断应对，采取战术机动等措施，日机投放红外干扰弹后逃逸。"中方还强调："日机的挑衅行动极易引发空中意外事件，危害双方人员安全，破坏地区和平稳定。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BB%B2%E8%A3%81%E5%89%8D%E5%86%9B%E6%BC%94%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B2%A1%E6%84%8F%E8%A7%81-%E8%B6%8A%E5%8D%97%E5%85%88%E6%8A%97%E8%AE%AE/a-19377924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国仲裁前军演：菲律宾没意见 越南先抗议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南海仲裁结果宣布在即，中国开始在南海海域举行为期一周的军演。虽然官方强调是“例行性演练”，但依旧引起国际高度关注。越南更是提出强烈抗议，并要求立即停止演习。 (05.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%88%B0%E8%BF%9B%E5%85%A5%E6%97%A5%E6%9C%AC%E9%A2%86%E6%B5%B7/a-19330568" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本防卫省：中国军舰进入日本领海</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继一周前一艘中国军舰进入东海中日争议岛屿附近水域引起日本方面的紧张和抗议后，本周三日本防卫省称，一艘中国情报收集舰进入日本领海。这是十余年来首次有中国军舰进入日本领海。 (15.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%88%B0%E7%8E%B0%E8%BA%AB%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%97%A5%E6%9C%AC%E8%B7%B3%E8%84%9A/a-19318982" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访:中国军舰现身争议海域为何让日本跳脚？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国军舰出现在东海争议海域，引起日方严正关切及抗议。德国国际法专家塔尔蒙认为，中国此举是为了对美日提倡的航行自由权作出回应。 (09.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E5%8F%AC%E8%A7%81%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF-%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%88%B0%E5%87%BA%E6%B2%A1%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F/a-19317629" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日召见中国大使 抗议中国军舰出没争议海域 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有争议的东中国海和南中国海海域“摩擦”事件频发。美中战机再度发生“不安全”拦截行为的转天，日本政府指，中国一艘军舰驶近东海钓鱼岛（日本称尖阁诸岛）争议海域，传召中国驻日本大使以示抗议。 (09.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+中国国防部还要求日方"停止一切挑衅行为"，"尽早同中方相向而行，排除有关谈判障碍，为启动和运行中日防务部门海空联络机制创造条件"。</p>
+<p>
+日本防卫省一名发言人周二则否认日本军机曾对中方作出挑衅。而日本共同社也引述日本官方副长官荻生田光一称："完全不存在对中国军机采取挑衅行为的事实"。他指出，无论是否存在威胁，日方有时会预防性地使用红外干扰弹，但他"目前不掌握是否曾使用的相关情况"。荻生田光一强调，日本将继续由自卫队"严肃实施应对侵犯领空的举措"。</p>
+<p>
+这起中日军机近距离接触事件发生于中日争议岛屿钓鱼岛（日本称尖阁诸岛）海域。中国2013年宣布设立"东海防空识别区"，范围涵盖争议岛屿并与日本的防空识别区有部分重叠。</p>
+<p>
+共同网周二发布快讯引述日本防卫省称，该国的航空自卫队在今年第二季度为应对可能侵犯领空的中国飞机，紧急升空199次，超过第一季度的198次，创下最高季度记录。美联社则指出，去年相同季度中，日本自卫队紧急升空的次数仅为80次。日本已对中国频繁在该地区进行军事活动表达担忧。</p>
+<p>
+六月中旬，日本海上自卫队一架P-3C巡逻机发现中国海军的一艘情报收集舰于当天淩晨3点半左右进入鹿儿岛县口永良部岛以西的日本领海。日方已向中国表达关切称，此一事件以及近期中国的其它军事活动正造成紧张局势升级。</p>
+<p>
+六月初，日本官员因一艘中国海军护卫舰驶入尖阁诸岛海域的"毗连区"，召见中国驻日大使程永华表达严重关切并提出抗议。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JJJh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨省垃圾倾倒重演：上海垃圾偷倒苏州太湖</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）近日，一条名为《震惊！愤怒！上海约2万吨生活垃圾，偷倒苏州太湖西山岛！》的消息在微信朋友圈和微博上热传。据新华网、中新社等媒体本周一报道，苏州官方通报，7月1日，"省太湖强制隔离戒毒所内码头停靠用篷布盖好的8条船只，共装载约4000吨疑似生活垃圾（夹杂建筑垃圾），欲倾倒至戒毒所内废弃宕口堤岸上"，当地公安已介入调查，海事部门扣留了相关船只，运送垃圾的船主以及联系转运垃圾的中间人已被警方控制。</p>
+<p>
+中国官媒还在报道中说，垃圾船船主称，他们是6月25日早上从上海的苏州河段装载的垃圾，6月26日到达苏州，由于当天雨太大，没有来得及卸下垃圾。船主还说，这些垃圾会由一家在附近施工的建筑公司接收，用于在建工程铺设便道。</p>
+<p>
+苏州官方在通报称，当地已经联系环保部门对宕口堤岸垃圾以及周边水域进行抽样检测，水质经检验未发现异常，宕口垃圾检测工作尚在进行中。</p>
+<p>
+<b>当地媒体：戒毒所内的垃圾山重量超过两万吨</b></p>
+<p>
+网上照片显示，太湖一处堤岸上满是垃圾。《苏州日报》在名为#苏州热点#的微博帐号下刊登了该报记者的报道。报道中说，在位于金庭镇的江苏省太湖强制隔离戒毒所内一个货运小码头上，"把4000吨垃圾运来的8艘货船停靠在码头边"，码头西面几百米处有一条泥路通往一个湖湾，湖湾边有一块高出水面两三层楼的占地约2400平方米的空地，"表面上全部覆盖着各种各样的垃圾。上面停着一辆挖土机，据说是用来填埋垃圾的。"金庭镇镇长还告诉记者，据专家计算，这里的堆放的垃圾总重量超过两万吨。记者走访的附近居民表示，从6月12日起，每天至少有三艘船运来垃圾，之后有大卡车把垃圾拉到几百米外卸下后用挖土机在地上填平、填实。8艘被扣货船中的一名船主向记者表示，他的船是在苏州河上海段接到这批货的。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,5603397_4,00.jpg" alt="China Tai-See" title="太湖：“苏州的母亲湖”"><p>太湖：“苏州的母亲湖”</p>
+</div> 
+<p>
+<b>黑色利益链</b></p>
+<p>
+去年6月，媒体披露了上海垃圾被偷运到无锡的事件。数千吨生活垃圾被人从上海用船偷运到江苏省无锡市惠山区洛社镇掩埋，导致当地环境污染。事发后，徐国强等4名偷运垃圾嫌疑人被无锡市区检察院批捕。该案今年已两次开庭，判决预计将于本月做出。此外，无锡12名党政干部因涉及该案被问责处分。</p>
+<p>
+新华社一篇报道指出，近年来 ，垃圾违规外运已经形成一条黑色利益链，城市垃圾经层层转包倒手，每一层利润都很惊人。此次在苏州被扣的一艘货船船主说："运一船货约2000元，卸完货可以拿钱。我不知道是什么货，我只管运。"据悉，运垃圾的价格比运普通砂石的运费要高一倍多。"'中间人'可以从中获利至少30元／吨，为其寻找垃圾倾倒地点的人获利约5元／吨，另外卸载垃圾、填埋垃圾的人员也能分得一杯羹。"</p>
+<p>
+该报道认为，造成垃圾偷倒的原因包括政府将垃圾处理等公共服务外包，大中城市普遍面临垃圾处理选址难、垃圾处置能力严重匮乏的问题。此外，偷倒生活垃圾和建筑垃圾在司法认定上存在障碍，难以入刑入罪。</p>
+<p>
+<b>国际大都市连垃圾都不能处理吗？</b></p>
+<p>
+上海4000吨垃圾被偷倒苏州太湖的消息引发网上强烈反响。一名网民写道，"强烈谴责上海把生活垃圾偷倒苏州太湖国家旅游度假区！太湖是苏州的母亲湖，山清水秀，没有工厂，是苏州的一片净土。如果倒在你们的黄浦江，你们会怎么想？ "，也有网民反驳说："太湖是苏州河的上游，正常人谁会那么傻逼，住下游人的把垃圾往上游扔，给自己喝脏水？还不是某些对社会不负责任的人贪图方便乱扔垃圾吗，上升到上海人扔垃圾到苏州有意思么。"还有人调侃道："与上海民众无关，主要是上海政府的监管机制不行还有个别人的私心，所导致的结果，不过他们把垃圾送到江苏是相信江苏的能力能把这些垃圾处理好是吧，这是对我大江苏的肯定，每个地方都有毒瘤，同为华夏人相煎何太急……"。</p>
+<p>
+更多的网民对政府的角色发出质问："上海作为国际都市，经济发达城市，又是直辖市，难道连垃圾不能处理吗？，别扯什么外地人，本地人。这次无锡苏州倒霉，还会有下一次吗？ "，"为什么把垃圾从上海运出倾倒就可以赚钱？还不是因为垃圾处理能力有限？政府如果把资金投放再到位一点，多建几处垃圾处理厂？哪里还会把垃圾到在湖边？ "有网民甚至编出了新的上海滩主题曲："浪奔，浪涌，上海两万吨垃圾倒入太湖岛。无人管，无人查，一路滔滔垃圾倒入太湖岛。泪奔，泪涌，太湖的水恰似大自然的泪。向天诉，向地流，环保懒政湖水变污流。上海滩，再现滩，垃圾橫行称霸道，谁来管？谁来抓？亮剑执法，谁敢胡来！"</p>
+<p>
+据中青在线报道，上海市绿化和市容管理局本周二（7月5日）称，该局已成立专项工作组，全力配合苏州警方及相关管理部门调查。同时，派专人赴苏州现场调查取证，将依法依规严肃处理相关责任人。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJKR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独家专访：林荣基讲述被跟踪过程</a>
 </h2>
 <p>
@@ -122,7 +233,7 @@
 林荣基: 我相信台湾相对泰国安全, 而且我认为今次事件其实是一件小事, 我既不是老板, 我只是打工而己, 中共是否值得这样花巨大的气力去抓我回来, 我想这个应个不是太合逻辑。<br><br><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJDy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">C20开幕   北京为严格管控NGO辩护</a>
 </h2>
@@ -159,7 +270,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJAj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一对中国游客在德失踪</a>
 </h2>
@@ -358,7 +469,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJ7S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：虚假新闻与时事逃亡</a>
 </h2>
@@ -876,77 +987,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIU6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港府将派代表团上京"检讨"中港通报机制</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）香港特首梁振英星期一（7月4日）表示，还未就相关细节做最后决定，但代表团出成员包括香港资深的法律、安保、移民、海关及警界代表，他们将于周二前往北京，与内地官员举行为期一天的会议。双方将就现有的通报机制展开"全面和深入的检讨"。</p>
-<p>
-六月中旬，香港铜锣湾书店5人失踪事件之后，店长林荣基失踪近八个月返港后，并召开记者会披露自己被大陆警方强制带走，拘留数月，并被迫认罪的情况。该书店因出版和销售中国政治禁书受到北京当局的批评。</p>
-<p>
-由于林荣基是在罗湖过境大陆后被捕的，事后不少人关注港人在内地被捕后，大陆当局与港府的通报机制是否名存实忘。</p>
-<p>
-此前，梁振英曾向北京当局发出函件问询中央政府现有通报机制是否能够保障香港居民的合法权益，有关机制是否具备透明度。上月底内地公安部"积极回应"香港特区政府的有关建议，同意两地尽快就进一步完善相互通报机制进行磋商。</p>
-<p>
-1997年英国政府将对香港的主权交还中国。根据协议，一些在内地禁止出版和销售的书籍，在香港是允许的。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19375626/19337313" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19337313_401,00.jpg" alt="Hongkong Pressekonferenz Lam Wing-kee " title="林荣基6月16日召开记者会，吐露在内地被关押的经历"></a>
-<p>林荣基6月16日召开记者会，吐露在内地被关押的经历</p>
-</div> <p>
-继香港书商失踪后，香港数以千计的示威者走上街头抗议，北京不遵守协议内规定的"一国两制"50年不变的基本原则。</p>
-<p>
-上周末，香港多个本土派团体号召市民到中联办外抗议，声援铜锣湾书店店长林荣基。</p>
-<p>
-多家港媒引述香港"民主思路"召集人汤家骅对中港通报机制不足的批评，认为香港该与内地设立司法互助机制，经过公平、透平程序量清香港公民翻了何种罪行才需移交内地，令内地执法机关有法可依，更尊重香港法治。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴格达爆炸袭击案造成大量人员伤亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊拉克警方表示，第一起袭击事件发生在巴格达城中心卡拉达区的商业区。一家餐厅附近停靠的一辆装有爆炸物质的冷藏运输车突然发生爆炸，附近大量商铺在爆炸中受损。</p>
-<p>
-据报道，斋月即将结束，很多人外出购物，因此商业区的人流量也尤其得大。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19374641/19374445" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19374445_401,00.jpg" alt="Irak Bagdad Anschlag in Karrada "></a>
-
-</div> <p>
-另一起爆炸案发生在巴格达城东北部一片人流密集的集市。</p>
-<p>
-极端组织"伊斯兰国"宣称对两起爆炸案负责。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19374641/19374446" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19374446_401,00.jpg" alt="Irak Bagdad Anschlag in Karrada "></a>
-
-</div> <p>
-上个月，伊拉克政府对外表示，伊拉克政府军成功收复了被"伊斯兰国"占据的费卢杰市。费卢杰位距离首都巴格达50公里。"伊斯兰国"一再发动针对什叶派信徒的袭击。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
