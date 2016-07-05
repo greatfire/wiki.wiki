@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJAJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡两大股东齐抛售 美的收购案接近尾声</a>
+</h2>
+<p>
+<p>
+（德国之声中文网 ）中国家电生产商美的收购德国机器人巨头库卡的计划已接近实现。周一，库卡第二大股东、企业家F.罗赫（ Friedhelm Loh）宣布，他所持有的库卡10%的股份已全部出售给了美的。罗赫告诉《商报》，他于上周四做出这一出售决定，次日便将之付诸行动了。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E5%A4%A7%E8%82%A1%E4%B8%9C%E5%90%91%E7%BE%8E%E7%9A%84%E5%87%BA%E5%94%AE251%E7%9A%84%E8%82%A1%E4%BB%BD/a-19374957" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡大股东向美的出售25.1%的股份</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国企业收购德国机器人制造商库卡股份的交易取得进一步进展。库卡大股东弗伊特（Voith）家族集团周日宣布，将向中国家电企业美的集团出售其持有的25.1%的股份。 (03.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E7%90%86%E7%9B%91%E4%B8%A4%E4%BC%9A%E5%9D%87%E5%BB%BA%E8%AE%AE%E8%82%A1%E4%B8%9C%E5%90%91%E7%BE%8E%E7%9A%84%E5%87%BA%E5%94%AE%E8%82%A1%E7%A5%A8/a-19365273" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡理监两会均建议股东向美的出售股票</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美的收购库卡事宜又朝前迈进一步。库卡建议股东向美的出售股票，工会也打出绿灯放行。 (29.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E5%85%AC%E5%B8%83%E6%8A%A5%E4%BB%B7-%E6%AF%8F%E8%82%A1115%E6%AC%A7%E5%85%83%E6%94%B6%E8%B4%AD%E5%BA%93%E5%8D%A1/a-19335859" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的公布报价 每股115欧元收购库卡</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美的集团周四正式启动对库卡公司的收购要约，目标是持有其30%以上的股份。这一德国机器人制造商随即表示，将在两周之内作出回复。自从美的表现出收购意向开始，围绕库卡该不该被一家中国企业控制的争议就始终没有平息。 (16.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+此前，库卡的最大股东、科技公司弗伊特（Voith）也已全部抛售了25.1%的库卡股份。这样，美的加上原先就已持有的13.5%的股份，已达到库卡股份的48.5%占有率，离绝对多数控股只差一小步。目前库卡小股东出售股票的情形如何，媒体还没有透露。库卡之前曾宣布，此次收购的最低目标是完成30%的持有率，目前看，这一最低限早已突破。</p>
+<p>
+美的公开报价并收购库卡股份的期限持续到今年7月15日。美的对每股的报价为1.15欧元，弗伊特希望本次出售行动能带来12亿欧元的盈利，罗赫的盈利将是5亿欧元。后者对媒体强调，在整个决策的过程中，没有同弗伊特进行过协商，"协调行动没有丝毫意义，每个股东都必须出于自己利益的考虑做出决定。"</p>
+<p>
+<b>库卡总裁也出售一半股份</b></p>
+<p>
+库卡理事会上周表示，同美的达成的投资协议对公司非常有利，美的在库卡的投资义务将持续到2023年，即7年半时间，而这类收购的一般投资期限则为3至5年。上周双方签署合同后，库卡管理层即向股东做出出售股份的建议。6月底理事会对此表决时，10票赞成，2票弃权，这一基础上决定也就容易形成。库卡总裁劳伊特（Till Reuter）对媒体说，他本人也将出售所持有库卡股份的一半。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19378243/19212520" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19212520_404,00.jpg" alt="Deutschland Eröffnungsrundgang Hannover-Messe Merkel Obama" title="2016年汉诺威工业博览会上默克尔同奥巴马在库卡展位"></a>
+<p>2016年汉诺威工业博览会上默克尔同奥巴马在库卡展位</p>
+</div> <p>
+库卡出售案的反对者则担心，德国的国家利益会由此受到损害，毕竟库卡是工业4.0的领军人，未来科技的先行者。不过，直到目前还没有来自欧洲方面的投资要约。</p>
+<p>
+<b>工会对两大股东的抛售表失望</b></p>
+<p>
+在库卡的两大主要股份东先后撤离后，工会方表示失望。工会并非反对美的的收购，而是开放了绿灯，其原因之一是库卡在德国南部的工业基地将至少保住了7年多，在此期间不会出现大规模裁员的现象。但工会希望大股东不被中方的报价所诱惑，坚守目前的地位。五金工会在库卡总部所在地奥格斯堡的全权代表、库卡公司监事会副主席雷派克（ Michael Leppek）对德新社说，"我本希望大股东起着稳定的作用，我们会一同将库卡带向成功。"</p>
+<p>
+雷派克认为，库卡收购案将掀起一场重要的讨论，即政界能否干预、有怎样的干预可能？人们应该采取怎样的防护措施，以避免这样的收购案今后不再重演？</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJ95?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际：叙利亚反对派侵犯人权</a>
 </h2>
 <p>
@@ -779,41 +847,6 @@ rechts
 今年2月中旬，美国福克斯电视台曾报道说，中国在永兴岛部署了类似红旗-9导弹系统的载具。报道称，这一部署表明中国正在军事化南海岛礁，"提升了该地区的紧张局势"。</p>
 <p>
 6月底，中国驻美大使馆公使衔参赞刘为民表示，中方能够理解国际社会对中国在南海的填海造岛行为的关切，并强调中国"一直主张通过对话解决有关争端，而且中国也一直在与亚洲邻国以及美国展开对话与沟通。"刘为民还呼吁"不要让南海问题绑架或界定中美关系"，称"中国无意挑战美国在亚太地区的领导地位"。刘为民希望，中美双方通过共同努力"把南海这个热点问题变成一个合作的议题" 。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIED?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴格达发生两起爆炸袭击案造成大量人员伤亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）伊拉克警方表示，第一起袭击事件发生在巴格达城中心卡拉达区的商业区。一家餐厅附近停靠的一辆装有爆炸物质的冷藏运输车突然发生爆炸，附近大量商铺在爆炸中受损。</p>
-<p>
-据报道，斋月即将结束，很多人外出购物，因此商业区的人流量也尤其得大。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19374641/19374445" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19374445_401,00.jpg" alt="Irak Bagdad Anschlag in Karrada "></a>
-
-</div> <p>
-另一起爆炸案发生在巴格达城东北部一片人流密集的集市。</p>
-<p>
-极端组织"伊斯兰国"宣称对两起爆炸案负责。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19374641/19374446" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19374446_401,00.jpg" alt="Irak Bagdad Anschlag in Karrada "></a>
-
-</div> <p>
-上个月，伊拉克政府对外表示，伊拉克政府军成功收复了被"伊斯兰国"占据的费卢杰市。费卢杰位距离首都巴格达50公里。"伊斯兰国"一再发动针对什叶派信徒的袭击。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
