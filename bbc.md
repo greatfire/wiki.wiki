@@ -105,7 +105,7 @@
 </h2>
 <p>日本防卫大臣中谷元与泰国国防部长巴威·翁素万在曼谷就南海争议为主的议题举行了会谈。</p>
 <p>
-	<small> ============== 27天前</small>
+	<small> ============== 28天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/multimedia/2016/06/160607_vid_new_ma_yoyo_music_mission" target="bbc-mirror">视频：大提琴家马友友的音乐和平使命</a>
 </h2>
