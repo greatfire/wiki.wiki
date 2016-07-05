@@ -95,7 +95,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJjO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI局长建议不起诉希拉里·克林顿</a>
 </h2>
@@ -262,7 +262,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJKO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国指责日机在东海高速逼近挑衅</a>
 </h2>
@@ -480,7 +480,7 @@ rechts
 林荣基: 我相信台湾相对泰国安全, 而且我认为今次事件其实是一件小事, 我既不是老板, 我只是打工而己, 中共是否值得这样花巨大的气力去抓我回来, 我想这个应个不是太合逻辑。<br><br><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJDy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">C20开幕   北京为严格管控NGO辩护</a>
 </h2>
@@ -548,7 +548,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJAJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡两大股东齐抛售 美的收购案接近尾声</a>
 </h2>
