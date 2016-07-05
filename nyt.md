@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/china-internet-social-media/" target="nyt-mirror">网信办：社交媒体消息不能直接刊发</a>
+</h2>
+<p>国家网信办发通知，严禁新闻网站未经核实将社交工具等网络平台上的内容直接作为新闻报道刊发。评论认为，这是习近平政府进一步收紧新闻采编空间的表现。                Kevin Frayer/Getty Images                四川省的一位村民在阅读手机上的新闻。                 北京——下面这些中国新闻报道的题材有什么共同点？• 中国东北农村的道德标准沦丧。• 湖南省长沙市公交车纵火案。• 上海女子逃离男友南方老家年夜饭，因为吃的东西太差。有很大权力的国家互联网信息办公室对这些报道的判断是，它们都来自社交媒体上传播的虚假信息，网信办的任务是审查网上...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉奇“功成身退”</a>
 </h2>
 <p>法拉奇近20年来一直致力于推动英国离开欧盟，目标达成后，他宣布辞去独立党领袖职位。他被批评者有种族主义和仇外心理，但善于使用直率的政治话语吸引右翼保守派。                Peter Nicholls/Reuters                本周一，右翼民粹主义政党英国独立党领袖奈吉尔·法拉杰宣布辞去党内职务。他说自己让英国脱欧的政治抱负已经实现。                伦敦——他花了近20年的时间来推动英国离开欧盟，这个目标实现之后，现在他要功成身退了。奈吉尔·法拉奇(Nigel Farage)可能是强行推动英国脱欧公投的政界人士中最积极的一位，本周一他宣布辞去右...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴���达炸弹袭击，斋月尾声恐袭不断</a>
 </h2>
 <p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Hadi Mizban/Associated Press                                                    Sabah Arar/Agence France-Presse — Getty Images                    周日早间，人们帮忙从一个爆炸现场撤出遇难者遗体。                                        Kha...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/obama-after-dark-the-precious-hours-alone/" target="nyt-mirror">天黑后的奥巴马：那些珍贵的独处时光</a>
-</h2>
-<p>刚到白宫时，奥巴马八点前的晚上是和厨师或女儿一起度过的。如今，他会提早走进有一大堆文件等待他的办公室，工作到午夜。最长的夜晚总和演讲有关，七颗杏仁是唯一的零食。                Callie Shell/Aurora Photos                2009年3月的一个深夜，奥巴马在私人书房里阅读美国民众写给他的信件。                                    Drew Angerer/The New York Times                     “每个人都会划出时间集中思考，毫无疑问那段时间就是他的个人时间，”奥巴马的首位...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
