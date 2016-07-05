@@ -32,7 +32,7 @@
 </h2>
 <p>特朗普在Twitter上表示正在物色副总统的人选，艾奥瓦州的参议员约尼·厄恩斯特是其中之一。她曾参加过伊拉克战争，军方背景和女性身份可能帮助特朗普改善形象。                Jabin Botsford/The New York Times                2015年1月，艾奥瓦州参议员约尼·厄恩斯特代表共和党回应总统的国情咨文演讲。                 正在通过一系列会面来筛选潜在竞选搭档的唐纳德·J·特朗普(Donald J. Trump)周一在Twitter上表示，他将在新泽西州同艾奥瓦州共和党参议员约尼·厄恩斯特(Joni Ernst)会面。一名...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/dreams-callout/" target="nyt-mirror">告诉我们，你的梦想是什么？</a>
 </h2>
