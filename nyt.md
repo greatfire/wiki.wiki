@@ -32,7 +32,7 @@
 </h2>
 <p>法拉奇近20年来一直致力于推动英国离开欧盟，目标达成后，他宣布辞去独立党领袖职位。他被批评者有种族主义和仇外心理，但善于使用直率的政治话语吸引右翼保守派。                Peter Nicholls/Reuters                本周一，右翼民粹主义政党英国独立党领袖奈吉尔·法拉杰宣布辞去党内职务。他说自己让英国脱欧的政治抱负已经实现。                伦敦——他花了近20年的时间来推动英国离开欧盟，这个目标实现之后，现在他要功成身退了。奈吉尔·法拉奇(Nigel Farage)可能是强行推动英国脱欧公投的政界人士中最积极的一位，本周一他宣布辞去右...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉杰“功成身退”</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>刚到白宫时，奥巴马八点前的晚上是和厨师或女儿一起度过的。如今，他会提早走进有一大堆文件等待他的办公室，工作到午夜。最长的夜晚总和演讲有关，七颗杏仁是唯一的零食。                Callie Shell/Aurora Photos                2009年3月的一个深夜，奥巴马在私人书房里阅读美国民众写给他的信件。                                    Drew Angerer/The New York Times                     “每个人都会划出时间集中思考，毫无疑问那段时间就是他的个人时间，”奥巴马的首位...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150814/t14honeymoon/" target="nyt-mirror">穿越意大利的蜜月之旅</a>
 </h2>
