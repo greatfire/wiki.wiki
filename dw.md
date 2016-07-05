@@ -85,7 +85,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJJh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨省垃圾倾倒重演：上海垃圾偷倒苏州太湖</a>
 </h2>
@@ -126,7 +126,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJKR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独家专访：林荣基讲述被跟踪过程</a>
 </h2>
@@ -233,7 +233,7 @@
 林荣基: 我相信台湾相对泰国安全, 而且我认为今次事件其实是一件小事, 我既不是老板, 我只是打工而己, 中共是否值得这样花巨大的气力去抓我回来, 我想这个应个不是太合逻辑。<br><br><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJDy?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">C20开幕   北京为严格管控NGO辩护</a>
 </h2>
@@ -270,7 +270,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJAj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一对中国游客在德失踪</a>
 </h2>
