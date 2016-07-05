@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJlB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾总统：要对话，不要开战</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BB%B2%E8%A3%81%E5%89%8D%E5%86%9B%E6%BC%94%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B2%A1%E6%84%8F%E8%A7%81-%E8%B6%8A%E5%8D%97%E5%85%88%E6%8A%97%E8%AE%AE/a-19377924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国仲裁前军演：菲律宾没意见 越南先抗议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南海仲裁结果宣布在即，中国开始在南海海域举行为期一周的军演。虽然官方强调是“例行性演练”，但依旧引起国际高度关注。越南更是提出强烈抗议，并要求立即停止演习。 (05.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%97%A5%E6%8A%A5%E5%96%8A%E8%AF%9D%E8%8F%B2%E5%BE%8B%E5%AE%BE-%E6%90%81%E7%BD%AE%E4%BB%B2%E8%A3%81-%E5%BC%80%E5%90%AF%E8%B0%88%E5%88%A4/a-19376572" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《中国日报》喊话菲律宾： 搁置仲裁 开启谈判</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际仲裁法庭将于下周宣布南海一案的仲裁结果。这一背景下，北京通过媒体向马尼拉喊话，希望其搁置仲裁案结果，为开启双边谈判铺平道路。 (04.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E7%89%B9%E6%9C%97%E6%99%AE%E6%AD%A3%E5%BC%8F%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%8C/a-19368236" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“菲律宾特朗普”正式宣誓就职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾第16任总统杜特尔特周四正式宣誓就职。任期为6年。有“菲律宾特朗普”之称的杜特尔特在就职仪式上说：“任何政治家，无论他有多强大，如果缺少人民的支持与配合，都无法实现重要的目标。” (30.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88qa/a-19339726" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案Q&A</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾提出哪些诉求？法律依据是什么？"九段线"是怎么回事儿？仲裁结果有什么作用？德国之声为您解答有关南海仲裁案的关键问题。 (03.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+(德国之声中文网) 菲律宾新总统杜特尔特(Rodrigo Duterte)周二表示，南中国海仲裁案即便对菲律宾有利、对中国不利，菲律宾也准备和中国对话而非开战。他说，菲律宾方面乐观地认为，仲裁结果将对菲律宾有利，"但如果结果对菲律宾不利，我们也将接受并遵守。"</p>
+<p>
+杜特尔特同时也强调，在收到判决书后，马尼拉的进一步决定将立足于扩大菲律宾的利益。</p>
+<p>
+按照计划，海牙国际仲裁庭将在下周二(7月12日)就菲律宾提出的南海仲裁案作出判决。英文出版的《中国日报》周一指出，如果马尼拉届时能对判决结果进行"冷处理"，北京方面愿意同菲律宾开展谈判。</p>
+<p>
+就在上周，新上任的总统杜特尔特召开了第一次内阁会议。他在会上表示，不论判决结果如何，菲律宾都需要彻底地研究仲裁对菲律宾造成的影响。</p>
+<p>
+新任外交部长亚赛(Perfecto Yasay)则在会上透露，一些外国政府希望菲律宾能够在判决结果有利的情况下作出更为强硬的表态，"但是我反对这一建议。有许多微妙的细节我们还并不清楚。"他还强调，最关键的问题是"如果判决结果对菲律宾有利，会发生什么"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19380529/18491654" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18491654_404,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="2013年10月，美国海军“乔治·华盛顿”号航母正在南海水域。"></a>
+<p>2013年10月，美国海军“乔治·华盛顿”号航母正在南海水域。</p>
+</div> <p>
+<b>中国前外交官：仲裁结果不过废纸</b></p>
+<p>
+周二，曾任中国国务委员、外交部副部长的戴秉国在华盛顿出席中美智库南海问题对话会。戴秉国在发言中强硬地表示，南海仲裁案"完全是菲律宾强加给中国的，它建立在菲律宾一系列违法行为和非法诉求基础之上；实际上这背后隐藏着不良政治图谋，即有人有意挑事，刻意激化矛盾，怂恿对抗，唯恐南海不乱"。戴秉国强调，仲裁庭没有管辖权，因此中国不参与、不接受、不承认"所谓的裁决"。他还表示，仲裁结果"没什么了不起，不过是一张废纸"。</p>
+<p>
+戴秉国呼吁，仲裁庭停止审理菲律宾的仲裁案是"当务之急"，还说"如强行推出非法仲裁结果，任何人、任何国家均不得以任何方式执行非法仲裁结果，更不得强压中国执行裁决。尤其是要严格约束菲律宾不得采取任何挑衅活动，否则中方决不会坐视不管。"</p>
+<p>
+他还借此向美国喊话，要求华盛顿停止对南海问题的"强势介入"。戴秉国说："哪怕美国全部10个航母战斗群都开进南海，也吓不倒中国人。"</p>
+<p>
+但戴秉国同时也表示，南海和平稳定是中国的重大利益所在。"除非受到武力挑衅，中方不会动用武力。"他强调，中国坚持通过双边谈判协商和平解决南海问题的政策依然没有变化。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJjO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">FBI局长建议不起诉希拉里·克林顿</a>
 </h2>
 <p>
@@ -536,7 +616,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJ95?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际：叙利亚反对派侵犯人权</a>
 </h2>
@@ -907,41 +987,6 @@ rechts
 本次仲裁案中，菲律宾质疑中国的"九段线"领海划分，该线深入到东南亚国家的重要沿海区域，并将绝大部分南海海域划归在中国版图内，其中包括数百个有争议的导礁。武汉大学国际法研究所首席专家易显河（Sienho Yee）对路透社表示，"客观而言，国际仲裁法庭对此争议没有管辖权"，"双方曾就谈判达成一致，这才是解决纠纷的正道。"</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIiq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英律师事务所称公投不具法律约束力</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英国密许康德雷亚律师事务所（Mishcon de Reya）在脱欧公投结果出炉的一周后向政府提出挑战，认为公投不具法律约束力，需经由议会审批才能启动脱欧程序。</p>
-<p>
-该事务所周日表示，英国政府必须先经过议会辩论及表决后，才能启动《里斯本条约》第50条展开脱欧程序。密许康德雷亚事务所代表"一批客户"与政府接触，表示如果政府在未经议会同意的情况下启动脱欧程序，该事务所将向法院提出诉讼。</p>
-<p>
-密许康德雷亚律师事务所周日在其网站上发表声明表示，多数民众在公投中支持脱欧是不争的事实，但公投并不具有法律约束力，只是旨在"获取英国公民的意见"，退出欧盟的法律程序应该由人民在议会中的代表做出决定。</p>
-<p>
-声明指出："若未遵守议会监督及授权的宪法程序，启动脱欧便是违法行为，将对退欧谈判以及未来同欧盟的政治、经济经关系造成负面影响，受到法律挑战。"</p>
-<p>
-该事务所合伙人罗诺奇（Kasra Nouroozi）在声明中表示，政府必须采取正确的宪法程序，允许议会履行其民主职责，将公投结果及其它因素纳入考量后作出最终决定。</p>
-<p>
-英国并没有成文宪法，但具备"不成文宪法"，其宪法根基是"议会至上"原则。法新社指出，这对英国脱欧的宪法程序带来进一步的疑问。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19376540/19373731" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19373731_404,00.jpg" alt="Großbritannien Proteste gegen Brexit in London" title="在伦敦示威反对退欧的英国民众"></a>
-<p>在伦敦示威反对退欧的英国民众</p>
-</div> <p>
-在英国6月23日公投支持脱离欧盟后，欧洲与英国陷入方寸大乱的局面，各方正致力寻找合适出路应对英国公投造成的不确定性。英国政界的留欧派和脱欧阵营对于如何进行以及何时展开脱欧谈判意见不一。而欧盟各国领导人则催促英国尽快启动《里斯本条约》第50条，认为英国的踌躇不定只会增加不确定性并对金融市场造成危害。</p>
-<p>
-法新社指出，任何法律挑战都可能使脱欧程序的启动产生变数。若有律师事务所将此案上禀法院将拖延英国脱欧的过程。与此同时，苏格兰已经透露，其议会可能采取必要手段阻挡英国脱欧，甚至举行第二次独立公投以留在欧盟。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 
 </p>
 <p>
