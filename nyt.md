@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160705/trump-trade-and-workers/" target="nyt-mirror">特朗普为了美国劳工才攻击中国吗？</a>
+</h2>
+<p>特朗普就经济政策再次向中国开炮。他做出的每个事实性论断几乎都是错的。以强硬态度对待外国人并撕毁贸易协议，并不能让美国重回伟大。                    Fred R. Conrad/The New York Times                    保罗·克鲁格曼                     上周，唐纳德·特朗普(Donald Trump)就经济政策发表了演讲。他做出的每个事实性论断几乎都是错的，但我并不打算逐条加以批驳，而是想要讨论其基本要旨：这位候选人声称，他站在美国劳工一边。当然了，大家都这么说。但特朗普经济学已经超越了共和党通常的主张——即对企业和富人...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/branding-day-fading-elsewhere-is-still-a-ritual-in-colorado/" target="nyt-mirror">给牛犊打烙印，美国西部不褪色的传统</a>
 </h2>
 <p>虽然给牲畜打上烙印的过程被指太残忍，但在美国西部的一些牧场，牛仔们担心科技正在威胁他们安身立命的技能和对繁重工作近乎宗教般的投入，而坚持采用传统的烙印方式。                Nick Cote for The New York Times                本月，在科罗拉多州克罗利县比尔·格雷的牧场，人们正在用烧好的烙铁给一头小牛打烙印。                                    Nick Cote for The New York Times                    利昂·莱昂纳德（左），正在画烙印图案。要将图案印在牛身上，...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/welcome-to-america-now-go-change-your-pants/" target="nyt-mirror">想成为美国人？先换掉你的牛仔裤</a>
 </h2>
 <p>在布鲁克林这家法院等待宣誓效忠，成为美国公民的移民，如果穿的是蓝色牛仔裤，会被工作人员要求更换。但这并不是官方政策。                Lauren Tamaki                                一群移民正在缓缓走进布鲁克林这座有橡木板墙的法院，这是一群温顺的人。我们必须在早上8点30之前到达这里，发誓效忠美国，然后成为美国公民。我们给人的整体感觉是没睡醒，同时又明显在担心中间出现什么纰漏。我们的着装介于商务装和周日盛装之间，大多数人都听从了自己收到的传票上的指示，穿着与“此事的庄重性质”相称的“得体”服装。大约一个小时后，每个人都已就坐，我也对一个肯...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴格达炸弹袭击，斋月尾声恐袭不断</a>
-</h2>
-<p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Khalid Mohammed/Associated Press                周日，巴格达卡拉达地区的一个汽车爆炸现场，遇难者的遗体被抬了出来。                                    Sabah Arar/Agence France-Presse — Getty Images                    周日造成，人们帮忙从一个爆炸现场撤出遇难者遗体。      ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
