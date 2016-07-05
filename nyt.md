@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160705/germany-china-midea-kuka-technology-robotics/" target="nyt-mirror">美的收购德国机器人公司在德遭遇政治阻力</a>
+</h2>
+<p>美的斥资12亿欧元，购得机器人公司库卡约1/4股份，距离接管该公司更近一步。这可能成为最大一宗中国公司对德企收购案。中国收购德国工业技术的势头在德国引发不安。                Shizuo Kambayashi/Associated Press                德国库卡公司的机器人去年在东京机器人展会上。库卡制造的机器人已经帮助拥有约10万员工的美的减少了人员数量，美的正努力在更多的生产线上推进自动化。                香港——中国一家家电制造商已经达成了一项13亿美元的协议，距离接管一家德国机器人公司更进了一步。这个拟议中的交易引发了德国的担心，中国...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160705/china-ling-jihua-sentence/" target="nyt-mirror">胡锦涛高级助手令计划逃过死劫，获罪无期</a>
 </h2>
 <p>在中国，针对高级干部的司法判决和量刑往往是党内高层做出的政治决定。毫无疑问，习近平已经批准了对令计划的判决，甚至这个判决有可能就是他亲自做出的。                Jason Lee/Reuters                2013年时的令计划。                北京——据官方媒体报道，中国当局以腐败罪判处令计划无期徒刑，他曾是前任国家主席兼党总书记的高级助手。新闻报道说，令计划周一被法庭判处犯有受贿、滥用职权、非法获取国家机密罪。他是因腐败入狱的中国最高级别官员之一。在令计划之前，另外两位有名的高级党政官员薄熙来和周永康也因腐败罪被判处无期徒刑。他们三人都被指...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/hong-kong-handover-protest/" target="nyt-mirror">担忧人身安全，香港书商林荣基缺席七一游行</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160701/self-driving-tesla-fatal-crash-investigation/" target="nyt-mirror">特斯拉致命车祸：自动驾驶真的安全吗</a>
 </h2>
 <p>美国一辆特斯拉电动车在“自动驾驶”模式下发生车祸，导致驾驶者死亡。这被认为是涉及自动驾驶汽车的第一起致死事故。汽车自动化技术在生死关头是否可靠再起引发争议。                Jasper Juinen/Bloomberg                开启自动驾驶模式的特斯拉Model S。美国国家公路交通安全局发表声明称，已派出调查小组研究这种车在佛罗里达州威利斯顿发生的一起车祸。                美国国家公路交通安全局(National Highway Traffic Safety Adminstration)披露，一辆特斯拉Model S电动车在使用“自动驾驶...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160701/britain-conservative-party/" target="nyt-mirror">退欧领袖约翰逊“不玩了”，谁来接替卡梅伦？</a>
-</h2>
-<p>前伦敦市长一度最被看好，但退欧派盟友戈夫突然“背叛”宣布参与角逐，迫使他出局。有议员担心约翰逊可能与欧盟达成软化协议。另一名候选人内政大臣特丽莎·梅势头向好。                Matt Dunham/Associated Press                迈克尔·戈夫寻求接替卡梅伦的英国首相职位。他说约翰逊“面对将来的任务缺乏领导力，无法建立团队”。                伦敦——本周四弥漫着权谋和背叛的味道，关于英国下任首相的一些预言被推翻。本来最被看好的鲍里斯·约翰逊(Boris Johnson)表示，在脱欧派盟友迈克尔·戈夫(Michael Gove)突然宣...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
