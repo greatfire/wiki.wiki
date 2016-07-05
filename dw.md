@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJ09?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯央行已开始储备人民币</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 俄央行本周一(7月4日)透露了上述消息。一名发言人称，截至2015年底，人民币在央行外汇储备中占比0.1%。而在去年9月底，俄罗斯央行一揽子储备货币中还没有人民币的影踪。</p>
+<p>
+目前，只有少数国家的央行将人民币作为储备货币，其中绝大多数都是亚洲国家。</p>
+<p>
+自从2014年乌克兰危机爆发、俄罗斯遭受西方国家制裁以来，俄中关系不断升温。就在6月底，俄罗斯总统普京刚刚访问了中国。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19377613/18884887" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18884887_401,00.jpg" alt="IMF Scheine chinesisches Yuan"></a>
+
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/imf%E6%94%B9%E9%9D%A9%E4%B8%AD%E5%9B%BD%E5%BD%B1%E5%93%8D%E5%8A%9B%E5%B0%86%E5%A4%A7%E5%A2%9E/a-18929573" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">IMF改革：中国影响力将大增</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际货币基金组织终于要开始改革。早在5年前，这些改革计划就被作为一个划时代的行动获庆贺，但是直到现在才逐渐得到落实。改革将让中国为首的新兴国家获得更大影响力。
+(19.12.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE-%E4%BD%A0%E4%B8%8D%E5%BE%97%E4%B8%8D%E7%9F%A5%E7%9A%84%E5%85%AD%E4%BB%B6%E4%BA%8B/a-18884068" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关于人民币“入篮” 你不得不知的六件事</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际货币基金组织执行董事会周一讨论人民币加入特别提款权的相关事宜。不出所料，人民币正式成为第五种世界储备货币。对全球经济格局来说，会产生怎样的影响呢？ (30.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE%E7%9A%84%E5%A4%9A%E9%87%8D%E6%84%8F%E4%B9%89/a-18884138" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币“入篮”的多重意义</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周一，国际货币基金组织(IMF)执行董事会在华盛顿会议上做出决定，从明年起，将人民币纳入特别提款权(SDR)货币篮。人民币"入篮"有怎样的意义？对人民币国际化进程又有何种影响？ (30.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+俄央行一名女发言人指出，目前，由于人民币还没有被正式纳入国际货币基金组织特别提款权一揽子货币，因此人民币还没有取得俄罗斯的官方储备货币地位。不过，国际货币基金组织已经在去年11月决定在2016年10月吸纳人民币"入篮"；这也被视为中国经济实力上升的重要里程碑。</p>
+<p>
+根据去年年底的数字，俄央行的外汇储备中比重最大的是美元资产，占47.5%；欧元占37%，英镑占9.9%。此外，还有加拿大元、日元、澳元等外汇资产。</p>
+<p>
+为了尽可能减轻制裁等外部因素带来的不利影响，俄罗斯正努力使其央行储备多样化。除了外汇，俄罗斯央行还购入了一些黄金资产。而俄罗斯经济近期正在趋于稳定。去年，受国际油价下跌、西方制裁等多重因素的影响，俄罗斯经济衰退了3.7%。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJ7S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：虚假新闻与时事逃亡</a>
 </h2>
 <p>
@@ -62,7 +127,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJ6S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特又发生多起自杀式炸弹袭击事件</a>
 </h2>
@@ -735,92 +800,6 @@ rechts
 据报道，2015年德国军工出口增幅明显的主要原因是一些"特殊因素"。例如去年德国批准向英国出口4架空中加油机，总价值达到11亿欧元。事实上这几架飞机2008年就已经组装完毕了。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1J994?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案Q&A</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）</p>
-<p>
-<b>菲律宾提出哪些诉求？</b></p>
-<p>
-2013年1月22日，菲律宾向海牙国际常设仲裁法庭提交诉讼。简单来说，菲律宾希望澄清以下三个方面的事实：</p>
-<p>
-1. 中华人民共和国对南中国海，尤其是对所谓"九段线"的领土主张具有什么样的法律地位？</p>
-<p>
-2. 该海域各种地貌特征是属于岛屿、岩礁，还是仅属所谓的低潮高地，意即落潮时才会露出水面的地段？因为依照国际法规定，与岛屿相关联的领土主张和其它地貌特征如岩礁的是完全不一样的。</p>
-<p>
-3. 仲裁法庭应该裁定，菲律宾可以在其专属经济区内开展工作，中国不得予以任何干涉。</p>
-<p>
-菲律宾认为，菲律宾特意放弃要求法庭澄清受争议海域内岛屿、岛礁、岩礁的主权归属问题，而是仅要求法庭对《联合国海洋法公约》做出解释。</p>
-<p>
-该案件的标的是Q分布在南中国海42万多平方公里海域、受不同沿海国家控制的南沙群岛（国际上称斯普拉特利群岛）。</p>
-
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,18624502_4,00.png" alt="Die Spratly-Inseln im Südchinesischen Meer" title="南沙群岛（国际上称斯普拉特利群岛）"><p>南沙群岛（国际上称斯普拉特利群岛）</p>
-</div> 
-<p>
-<b>法律依据是什么？</b></p>
-<p>
-菲律宾以《联合国海洋法公约》为依据。该公约经过多年酝酿谈判，于1994年开始生效。菲律宾和中国以及其它165个国家均签署了该公约。</p>
-<p>
-该公约的所有缔约国均承诺以和平方式解决争端。解决机制之一就是提交法庭，而且是即便当事一方拒绝提交法庭时，另一方也可以单方面诉讼，不过此时是向仲裁法庭起诉。现在菲律宾对中国的案件即属此类。</p>
-<p>
-<b>该案属于仲裁法庭的司法管辖范围吗？</b></p>
-<p>
-2013年2月19日，中国驳回了菲律宾的诉讼计划，并对仲裁法庭的司法管辖权提出质疑。</p>
-<p>
-中国认为，菲律宾的诉讼请求最终涉及的是主权问题，或者说是海洋划界问题。换句话说，该案涉及的并非是对海洋法公约的解释问题，而是领土问题，但这就超出了仲裁法庭的管辖范围。</p>
-<p>
-尽管中国提出了异议，国际仲裁法庭还是于2015年10月29日宣布启动仲裁程序，但仅受理菲律宾所提的部分诉求，因为该庭仅负责审理有关《联合国海洋法公约》的解释或适用问题。</p>
-<p>
-中国迄今坚持自己的观点，不承认仲裁法庭的管辖权，不以任何方式参与。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19339726/17667870" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17667870_401,00.gif" alt="Infografik Maritime Zonen im Seerecht" title="《联合国海洋法公约》也对沿海国家在其沿岸水域的权利和义务做出了规定"></a>
-<p>《联合国海洋法公约》也对沿海国家在其沿岸水域的权利和义务做出了规定</p>
-</div> 
-<p>
-<b>"九段线"是怎么回事儿？</b></p>
-<p>
-"九段线"（有时也被称为"10段线"或"11段线"）是由中华民国（台湾）1947年首次正式公布的海洋划界，旨在强调中华民国对南中国海的领土主张。</p>
-<p>
-中华人民共和国采纳了"九段线"划法。中国目前正式主张的领土主权亦以该线为界。</p>
-<p>
-这条线有些问题，因为它至少在两个方面模糊不清：一是该线从未精确定义过，意即从未以经纬度坐标定义其位置；二是中国从未声明是对"九段线"以内的岛屿、岛礁、岩礁伸张主权、进而再依据《联合国海洋法公约》对相关水域伸张领海主权呢，还是对"九段线"以内的整个水域伸张领土主权。</p>
-<p>
-国际上的专家基本上一致认为，从国际法角度而言，"九段线"是不成立的。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19339726/15888528" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15888528_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China" title="南中国海的九段线"></a>
-<p>南中国海的"九段线"</p>
-</div> 
-<p>
-<b>仲裁结果有什么作用？</b></p>
-<p>
-根据《联合国海洋法公约》规定，仲裁法庭的裁决对争议双方都具约束力。依该公约附件七规定，裁决是最终的，不可抗辩的。纯从理论上来说，两国均须承认并遵守裁决。但实际上，海牙国际仲裁法庭并不具备执行裁决的可能性。</p>
-
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
