@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉杰“功成身退”</a>
+</h2>
+<p>法拉杰近20年来一直致力于推动英国离开欧盟，目标达成后，他宣布辞去独立党领袖职位。他被批评者有种族主义和仇外心理，但善于使用直率的政治话语吸引右翼保守派。                Peter Nicholls/Reuters                本周一，右翼民粹主义政党英国独立党领袖奈吉尔·法拉杰宣布辞去党内职务。他说自己让英国脱欧的政治抱负已经实现。                伦敦——他花了近20年的时间来推动英国离开欧盟，这个目标实现之后，现在他要功成身退了。奈吉尔·法拉杰(Nigel Farage)可能是强行推动英国脱欧公投的政界人士中最积极的一位，本周一他宣布辞去右...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/t05americandream/" target="nyt-mirror">美国人自己的“美国梦”是什么样？</a>
 </h2>
 <p>美国人心中的“美国梦”是什么？他们梦想摆脱毒品；成功变性；或是消除歧视；甚至只是希望能够安稳地度过每一天。这些故事鼓舞人心，又或是令人心碎，正如美国一样。                Ian Brown..                自从他的朋友在2014年过度吸食海洛因之后，比利·普法夫一直在与失业和健康问题做斗争。                                    Ian Brown                    莉萨·维阿是巴尔的摩市沙镇社区(Sandtown)新伯利恒浸信会的牧师。2015年，黑人青年弗雷迪·格雷在被警方羁押时死于该社区。       ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/emirates-issues-travel-warning-after-man-in-robe-is-mistaken-for-isis-terrorist-in-ohio/" target="nyt-mirror">美国反恐草木皆兵：穿长袍戴头巾就有嫌疑？</a>
 </h2>
 <p>一名穿长袍、戴头巾的阿布扎比商人上周在美国俄亥俄州被酒店人员误认为是恐怖分子，警察拔枪对他进行搜身，导致他受轻伤。阿联酋已告诫国民，在出国时避免穿传统服装。                Avon Police Department, via YouTube                YouTube视频截图。一个阿联酋男子遭到俄亥俄州埃文警方错误拘押后获释。                周日，阿拉伯联合酋长国告诫其国民，在出国时需避免穿传统服装，这似乎是在对上周发生在俄亥俄州的事件做出回应。当时，酒店职员觉得一个穿长袍、戴头巾的阿布扎比商人可能是恐怖分子，结果警察把枪口对准了他。美国伊斯...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/an-irish-german-chinese-perspective-on-brexit/" target="nyt-mirror">一个“泛欧洲人”眼中的英国退欧</a>
-</h2>
-<p>时报驻京记者狄雨霏有英格兰-爱尔兰、德国-瑞典血统，她回顾了欧洲历史变迁如何影响自己的家族。而作为一个“泛欧洲人”，她也记录了普通民众如何看待英国退欧。                Didi Kirsten Tatlow/The New York Times                本文作者的爱尔兰护照放在慕尼黑的草地上。                 “时报内情”(Times Insider)专栏为读者呈现《纽约时报》所发报道的幕后故事。在这篇文章中，有英格兰-爱尔兰、德国-瑞典血统的驻京记者狄雨霏(Didi Kirsten Tatlow)前往慕尼黑，打开的远不止是自己的行囊。顿悟...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
