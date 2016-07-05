@@ -70,7 +70,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJKO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国指责日机在东海高速逼近挑衅</a>
 </h2>
@@ -424,7 +424,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJ95?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">大赦国际：叙利亚反对派侵犯人权</a>
 </h2>
