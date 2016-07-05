@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/t05americandream/" target="nyt-mirror">美国人自己的“美国梦”是什么样？</a>
+</h2>
+<p>美国人心中的“美国梦”是什么？他们梦想摆脱毒品；成功变性；或是消除歧视；甚至只是希望能够安稳地度过每一天。这些故事鼓舞人心，又或是令人心碎，正如美国一样。                Ian Brown..                自从他的朋友在2014年过度吸食海洛因之后，比利·普法夫一直在与失业和健康问题做斗争。                                    Ian Brown                    莉萨·维阿是巴尔的摩市沙镇社区(Sandtown)新伯利恒浸信会的牧师。2015年，黑人青年弗雷迪·格雷在被警方羁押时死于该社区。       ...</p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/joni-ernst-trump-vp/" target="nyt-mirror">特朗普高调挑选竞选搭档，女议员引关注</a>
 </h2>
 <p>特朗普在Twitter上表示正在物色副总统的人选，艾奥瓦州的参议员约尼·厄恩斯特是其中之一。她曾参加过伊拉克战争，军方背景和女性身份可能帮助特朗普改善形象。                Jabin Botsford/The New York Times                2015年1月，艾奥瓦州参议员约尼·厄恩斯特代表共和党回应总统的国情咨文演讲。                 正在通过一系列会面来筛选潜在竞选搭档的唐纳德·J·特朗普(Donald J. Trump)周一在Twitter上表示，他将在新泽西州同艾奥瓦州共和党参议员约尼·厄恩斯特(Joni Ernst)会面。一名...</p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/dreams-callout/" target="nyt-mirror">告诉我们，你的梦想是什么？</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/an-irish-german-chinese-perspective-on-brexit/" target="nyt-mirror">一个“泛欧洲人”眼中的英国退欧</a>
 </h2>
 <p>时报驻京记者狄雨霏有英格兰-爱尔兰、德国-瑞典血统，她回顾了欧洲历史变迁如何影响自己的家族。而作为一个“泛欧洲人”，她也记录了普通民众如何看待英国退欧。                Didi Kirsten Tatlow/The New York Times                本文作者的爱尔兰护照放在慕尼黑的草地上。                 “时报内情”(Times Insider)专栏为读者呈现《纽约时报》所发报道的幕后故事。在这篇文章中，有英格兰-爱尔兰、德国-瑞典血统的驻京记者狄雨霏(Didi Kirsten Tatlow)前往慕尼黑，打开的远不止是自己的行囊。顿悟...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/heng-on-presidential-candidates-targeting-china/" target="nyt-mirror">特朗普希拉里争着“打熊猫”（漫画）</a>
-</h2>
-<p>面对全球经济增长放缓，特朗普和希拉里都承诺加大对美国就业的保护力度，以争取选票。两人争相表示，将对中国采取更严厉的贸易贸易政策。                                                为了竞争选票，特朗普和希拉里都承诺做出更多的行动，在全球经济增长放缓的形势下，为美国就业做出更多的保护措施。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
