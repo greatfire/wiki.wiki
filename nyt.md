@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160706/cc06kato-brexit/" target="nyt-mirror">日本人和中国人看待英国脱欧的异同</a>
+</h2>
+<p>日本出于全球贸易和世界格局的考虑，以及对英国的认同感，对英国退出欧盟深感担忧。但中国领导人却很可能乐见一个更加“分裂”、更加多元化的西方世界。                Eugene Hoshiko/Associated Press                英国退欧公投后，在东京一家证券公司的屏幕上显示的汇率。                6月23日，即英国举行公投，选择要不要脱离欧盟的那一天午后，我从北京飞回到了东京。从下午到晚上，在沿着街道播放的电视上、地铁候车道的报亭、与媒体、企业界的朋友聊天等场合，赤裸裸地感觉到，日本社会非同寻常地关注英国公投的结果，以及欧洲乃至世界局势从...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/china-internet-social-media/" target="nyt-mirror">网信办：社交媒体消息不能直接刊发</a>
 </h2>
 <p>国家网信办发通知，严禁新闻网站未经核实将社交工具等网络平台上的内容直接作为新闻报道刊发。评论认为，这是习近平政府进一步收紧新闻采编空间的表现。                Kevin Frayer/Getty Images                四川省的一位村民在阅读手机上的新闻。                 北京——下面这些中国新闻报道的题材有什么共同点？• 中国东北农村的道德标准沦丧。• 湖南省长沙市公交车纵火案。• 上海女子逃离男友南方老家年夜饭，因为吃的东西太差。有很大权力的国家互联网信息办公室对这些报道的判断是，它们都来自社交媒体上传播的虚假信息，网信办的任务是审查网上...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉奇“功成身退”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160704/china-chen-yunfei/" target="nyt-mirror">异见人士陈云飞庭审被推迟</a>
 </h2>
 <p>陈云飞被指控犯有“寻衅滋事”罪，原定于上周受审，但其律师表示法院未经解释就推迟了庭审，也没有告知新的庭审日期。近百名陈的支持者上周来到法院外支持他。                    Xiao Xuehui                    陈云飞是一位政治活动人士和艺术家。他被指控“寻衅滋事”，在很多针对异见者的知名案例中，中国警方都使用了这个罪名。                    北京——中国一家法院推迟了对一名艺术家、自由派政治活动人士的异见指控审理，这让法院外他众多的支持者懊丧，他原定于上周在四川一个法庭受审，他的律师上周五公布了这一消息。现年48岁的艺术家陈云飞被指控犯...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴���达炸弹袭击，斋月尾声恐袭不断</a>
-</h2>
-<p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Hadi Mizban/Associated Press                                                    Sabah Arar/Agence France-Presse — Getty Images                    周日早间，人们帮忙从一个爆炸现场撤出遇难者遗体。                                        Kha...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
