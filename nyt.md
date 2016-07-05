@@ -56,7 +56,7 @@
 </h2>
 <p>美国人的梦，是一份《独立宣言》的承诺，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎么看待美国梦？你的梦想又是什么？欢迎告诉我们。                Ian Brown..                自从他的朋友在2014年过度吸食海洛因之后，比利·普法夫一直在与失业和健康问题做斗争。                不同职业、不同肤色、不同背景的美国人面对摄影师的镜头，讲述了他们心中的美国梦。对他们来说，美国梦是什么？是一份《独立宣言》的承诺，是永远不放弃奋斗，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎样看待美国梦？你的心中又有怎样的梦想...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160705/germany-china-midea-kuka-technology-robotics/" target="nyt-mirror">美的收购德国机器人公司在德遭遇政治阻力</a>
 </h2>
@@ -140,7 +140,7 @@
 </h2>
 <p>今年迄今为止，美国东海岸从纽约到佛罗里达已出现近1000具宽吻海豚的尸体。大批海豚非正常死亡，引起了科学家的担忧。                Dorothy Edwards/The Virginian-Pilot, via Associated Press                今年夏天，弗吉尼亚水族馆”搁浅反应小组”的克里斯塔尔·罗德里克（左）、莉兹·谢尔弗和一具海豚尸体。                                    L. Todd Spencer/The Virginian-Pilot, via Associated Press            ...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/china-chengdu-park-noise/" target="nyt-mirror">成都“世界最吵公园”安装噪���监测器显成效</a>
 </h2>
