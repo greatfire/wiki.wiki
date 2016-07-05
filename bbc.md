@@ -57,7 +57,7 @@
 </h2>
 <p>中国外交部星期三（6月8日）就南海仲裁案发布声明，强调中国在领土和海洋划界问题上不接受任何强加于中国的争端解决方案，呼吁中国和菲律宾“通过双边谈判”解决在南海的有关争议。</p>
 <p>
-	<small> ============== 27天前</small>
+	<small> ============== 28天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_east_china_sea_usa_jet_safety" target="bbc-mirror">美国指中国战机东海上空“不安全”拦截美军侦察机</a>
 </h2>
