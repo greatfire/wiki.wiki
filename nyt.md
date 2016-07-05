@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160705/trump-trade-and-workers/" target="nyt-mirror">特朗普攻击中国是为了美国劳工？</a>
+</h2>
+<p>特朗普就经济政策再次向中国开炮。他做出的每个事实性论断几乎都是错的。以强硬态度对待外国人并撕毁贸易协议，并不能让美国重回伟大。                    Fred R. Conrad/The New York Times                    保罗·克鲁格曼                     上周，唐纳德·特朗普(Donald Trump)就经济政策发表了演讲。他做出的每个事实性论断几乎都是错的，但我并不打算逐条加以批驳，而是想要讨论其基本要旨：这位候选人声称，他站在美国劳工一边。当然了，大家都这么说。但特朗普经济学已经超越了共和党通常的主张——即对企业和富人...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/elie-wiesel-auschwitz-survivor-and-nobel-peace-prize-winner-dies-at-87/" target="nyt-mirror">从纳粹集中营走出来的诺奖得主威塞尔去世</a>
 </h2>
 <p>埃利·威塞尔是纳粹集中营的一名幸存者。获救后，他通过文学作品为“二战”中被屠杀的犹太人发声，并于1986年获得诺贝尔和平奖。威塞尔于上周六去世，享年87岁。                Neal Boenzi/The New York Times                                                    Bjoern Sigurdsoen/NTB, via Associated Press                    1986年在获得诺贝尔和平奖之后，埃利·威塞尔（中）和妻子玛丽昂，儿子什洛莫·埃利沙还有挪威诺贝尔委员会主席埃吉尔・阿尔维...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/obama-after-dark-the-precious-hours-alone/" target="nyt-mirror">天黑后的奥巴马：那些珍贵的独处时光</a>
 </h2>
 <p>刚到白宫时，奥巴马八点前的晚上是和厨师或女儿一起度过的。如今，他会提早走进有一大堆文件等待他的办公室，工作到午夜。最长的夜晚总和演讲有关，七颗杏仁是唯一的零食。                Callie Shell/Aurora Photos                2009年3月的一个深夜，奥巴马在私人书房里阅读美国民众写给他的信件。                                    Drew Angerer/The New York Times                     “每个人都会划出时间集中思考，毫无疑问那段时间就是他的个人时间，”奥巴马的首位...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150814/t14honeymoon/" target="nyt-mirror">穿越意大利的蜜月之旅</a>
-</h2>
-<p>飞到威尼斯，乘火车去托斯卡纳，在那里租一辆菲亚特敞篷老爷车，再跳上小船去西西里。这是一场穿越全世界最浪漫国度的新婚怀旧之旅，如梦似幻。虽然奢侈，但才叫蜜月。                Sara Fox                穿行在阿玛尔菲海岸。                                    Sara Fox                    1981年生产的菲亚特124敞篷跑车是这次旅行的绝配之选。                                        Sara Fox                    卡布里岛附近的的Lov...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
