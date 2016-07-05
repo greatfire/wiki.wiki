@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJO9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦继位战启幕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国保守派阵营周二（7月5日）开始遴选党首和内阁首相卡梅伦继位侯选人。5名政治家有意竞争。保守党议会党团总共可举行三轮投票，每一轮中得票最少的候选人失去继续竞争资格。</p>
+<p>
+本周四及7月12日分别举行第二轮和第三轮投票，15万名党员最后从得票数最多的两名候选人中确定继位者，9月9日公布胜选者大名。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19377801" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377801_404,00.jpg" alt="Großbritannien Innenministerin Theresa May & Premierminister David Cameron" title="内政大臣梅被认为是热门侯选人"></a>
+<p>内政大臣梅被认为是热门侯选人</p>
+</div> <p>
+最有希望的候选人被认为是现任内政大臣特里萨·梅（Theresa May）。全民公投前，她表态支持英国留在欧盟内，不过并未全力以赴。她执掌内政部大权已逾6年。如果成为英国下届首相，她将致力于在与布鲁塞尔达成的新贸易协定中限制欧盟公民移民英国。</p>
+<p>
+梅表示，英国人公投赞同退出联盟是反对现行迁徙自由规定的一个清晰信息。她同时强调，不存在英国退盟的"时间框架"。在岐见纷呈的党内，这位政治家以平衡派的形象出现。她的支持者中不乏大员，其中包括现任外交大臣哈蒙德（Philip Hammond）。哈蒙德在为《每日电讯报》撰写的一篇评论中赞扬梅注重务实，是英国与欧盟谈判达成最佳分手协议的最合适人选。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19378087" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19378087_404,00.jpg" alt="Großbritannien Andrea Leadsom in London" title="利德森可能是梅的最有力对手"></a>
+<p>利德森可能是梅的最有力对手</p>
+</div> <p>
+梅的最强大竞争对手是现任能源部国务秘书安德烈娅·利德森（Andrea Leadsom）。与梅正好相反，她希望英国尽速落实退盟。现年53岁的这位前银行家和基金高管属于"退盟"阵营中的高层代表。6月23日公投结束后，她呼吁庆祝英国重获"独立地位"。利德森得到退盟的代言人、前伦敦市长约翰逊的支持。约翰逊称，利德森精力充沛，做事果决，均是下任政府首脑所必备的素质。约翰逊本人上周出人意料地宣布不参与竞选下届首相职位。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19368218" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19368218_404,00.jpg" alt="Großbritannien Liam Fox " title="前国防大臣福克斯"></a>
+<p>前国防大臣福克斯</p>
+</div> <p>
+严重打击</p>
+<p>
+现年48岁的现任司法大臣米夏埃尔·戈夫（Michael Gove）参与竞选引起广泛惊讶。这位前记者在卡梅伦内阁中曾任教育大臣至2014年。2015年大选后，他转任司法大臣。戈夫是卡梅伦的密友和长年同路人。在退盟问题上，他转投退盟营垒，构成对党首卡梅伦的沉重一击。戈夫同退盟代言人约翰逊携手，被视为退盟阵营内更富理性、更显智慧的代表人物。随着他突然宣布有意角逐卡梅伦后任，约翰逊被迫放弃竞争打算。戈夫称，如果他当选，不会在明年到来之前启动退盟程序。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19356750" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19356750_404,00.jpg" alt="Brexit Boris Johnson" title="约翰逊出人意料，不竞争争首相职位"></a>
+<p>约翰逊出人意料，不竞争争首相职位</p>
+</div>
+<p>一般认为，43岁的劳动大臣斯蒂芬·克拉布（Stephen Crabb）不太有机会成为卡梅伦的后继者。这位留盟的赞同者今年３月才接替辞职的史密斯（Iain Duncan Smith）成为劳动大臣，此前，他是威尔士事务部大臣。克拉布是威尔士人。他与单身母亲一起在社会福利房里长大，对一个某些人批评为精英意识浓烈的保守党而言，他的生平非同寻常。同事们赞赏这位基督教徒可亲、可信，但对他是否有领导资质存有疑虑。</p>
+<p>
+前国防大臣、坚定的欧洲怀疑论者利亚姆·福克斯（Liam Fox）不被看好。现年５４岁的这位医生出身的政治家属于保守党内右翼营垒。２０１１年，因与一位隶属一游说组织的好友的不正当利益关系，他被迫辞职。１１年前，福克斯已经竞争过一次首相，输给了卡梅伦。</p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJKO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国指责日机在东海高速逼近挑衅</a>
 </h2>
 <p>
@@ -469,7 +524,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJ7S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：虚假新闻与时事逃亡</a>
 </h2>
@@ -939,47 +994,6 @@ rechts
 官媒在今天的报道中称，天津市第一中法经审理认为，令计划受贿数额特别巨大；非法获取大量国家秘密，犯罪情节严重；滥用职权，造成特别恶劣的社会影响，犯罪情节特别严重。但鉴于其案发后能如实供述自己的罪行，有认罪悔罪表现等法定、酌定从轻处罚情节，依法可从轻处罚。根据令计划犯罪的事实、性质、情节和对于社会的危害程度，法庭依法作出上述判决。</p>
 <p>
 官媒报道称，令计划在庭审最后陈述时说，接受全部指控，服从判决，庭审对他来说"刻骨铭心，在审判长依法公正的主持下，整个庭审庄重、严谨、理性、文明，体现了依法庭审和人文关怀的有机结合"，他"真诚感谢法院，感谢检察院，感谢两位律师"。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIUB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伊举行为期3天国哀  当局或出安保新举措</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）导致至少119人丧生、180人受伤的巴格达自杀式炸弹空袭事件发生翌日，伊拉克政府总理阿巴迪周一（7月4日）宣布为遇难者举行为期3天全国哀悼，并宣布一项安全新方案。阿巴迪此前访问了恐袭地点-卡拉达区，表示要"严惩"幕后策划者。伊拉克总理府通报说，作为对恐袭事件的反应，阿巴迪下令强化并改变首都治安措施。</p>
-<p>
-联合国伊拉克事务特使库比斯（Jan Kubis）谴责这是一起卑鄙、骇人听闻的袭击事件，呼吁伊拉克当局对幕后策划者绳之以法。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19375631/19374521" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19374521_404,00.jpg" alt="Irak Bagdad Anschlag in Karrada "></a>
-
-</div> 
-<p>
-一星期前，伊拉克政府军从"伊斯兰国"手中收复了费鲁杰，使该极端伊斯兰组织遭受重创。"伊斯兰国"扬言报复。巴格达恐袭事件发生后，由逊尼派组成的该极端圣战者组织发表声明，宣称对这起自杀式炸弹袭击行为负责，并称这是正在实施的武装行动的一部分，行为者是一名伊拉克人。"伊斯兰国"称，袭击的目标是什叶派穆斯林。逊尼派"伊斯兰国"称什叶派穆斯林是非教徒，曾在巴格达和伊拉克其它地区一再袭击什叶派穆斯林。</p>
-<p>
-自2014年6月伊斯兰国控制了巴格达以北和以西大片地区以来，巴格达炸弹袭击事件曾一度减少，原因是，伊斯兰国在伊拉克国内其它地区军事上受到越来越大压力。 一段时间来，伊斯兰国改变了战略，重又扩大对平民的袭击。今年5月，短短7天内，巴格达发生一系列自杀式炸弹袭击事件，导致至少150人丧生。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19375631/19374314" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19374314_404,00.jpg" alt="Irak Anschlag im Einkaufszentrum in Bagdad"></a>
-
-</div>
-<p>安全形势的恶化引发民众对当局的强烈不满。社交媒体上的一段视频显示，昨天，阿巴迪总理的车队在抵达自杀式恐袭事件发生现场时，有愤怒民众挥舞棍棒，抗议当局未能有效保障平民人身安全。</p>
-<p>
-阿巴迪总理在一份声明中表示，理解民众的愤怒情绪。他同时宣布，将改变一系列安全措施，其中包括改善各安全机构之间的信息交流与合作、使用新的人体探测器、严禁安检点执勤人员在工作时使用手机。</p>
-
-
 <p>
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
