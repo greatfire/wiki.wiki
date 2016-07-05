@@ -18,7 +18,7 @@
 </h2>
 <p>[怒]//@北京厨子新号:中华low 逼共和国。//@王小山: 这什么朋友啊。</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3993805251774889" target="freeweibo-mirror">//@方无码: 太惨了//@超重型社会主义路灯://@-my…</a>
 </h2>
