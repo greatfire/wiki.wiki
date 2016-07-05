@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJ6S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特又发生多起自杀式炸弹袭击事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）沙特内政部通报说，当地时间周一（7月4日）沙特国内发生至少3起恐袭事件，导致多人伤亡。其中，当天晚间在圣城麦地纳（Medina）发生的一起自杀式炸弹袭击事件导致4名警察丧生、另5人受伤，一名自杀式袭击者在麦地纳的默罕默德先知清真寺前点爆了身上的炸药带；几乎在同时，在卡迪夫（Katif）发生一起类似恐袭事件，导致3人死亡。此前，在毗邻穆斯林圣地麦加的红海海滨城市吉达（Dschidda）的美国领事馆前发生一起人肉炸弹攻击事件，导致多人受伤。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19378004/19377847" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377847_404,00.jpg" alt="Saudi-Arabien, Selbstmordanschlag in Medina" title="麦地纳发生恐袭事件（2016.7.4）"></a>
+<p>麦地纳发生恐袭事件（2016.7.4）</p>
+</div> 
+<p>
+近年来，沙特不断成为极端伊斯兰组织恐袭场所，但像昨天这样在短时间里连续发生恐袭事件，殊不寻常。这些袭击行为均发生在斋月结束之际，成百万教徒涌上街头或前往清真寺，庆祝开斋。迄今，尚无组织或个人宣布对袭击行为负责。</p>
+<p>
+麦地纳先知清真寺是伊斯兰教的最大圣地之一。该清真寺被认为是伊斯兰教创始人穆罕默德的灵寝，受穆斯林的顶礼膜拜。尽管发生恐袭，周一至周二夜间，仍有成千上万朝圣者继续涌往该清真寺祈祷。</p>
+<p>
+几乎就在同时，在什叶派居多数的沙特海湾城市卡迪夫的一座什叶派清真寺附近发生一起自杀式炸弹袭击事件，导致至少3人丧生。沙特内政部称，死者身份尚未澄清。沙特国内什叶派机构一再成为极端逊尼派的袭击目标。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19378004/19377850" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377850_404,00.jpg" alt="Saudi-Arabien, Selbstmordanschlag in Medina" title="沙特王室成员看望伤者（2016.7.4）"></a>
+<p>沙特王室成员看望伤者（2016.7.4）</p>
+</div> 
+<p>
+此前，在上周日至本周一夜间，在海滨城市吉达的美国领事馆驻地发生一起人肉炸弹袭击事件，两人受伤。沙特当局称，由于安全人员行动迅速，得以阻止袭击者进入美国领事馆，导致更大伤亡。有关方面目前已查清袭击者的身份，此人是一名巴基斯坦籍司机，已在吉达生活了12年。</p>
+<p>
+过去两年里，逊尼派王国沙特国内一再发生针对安全力量和什叶派少数族群的暴力行为。逊尼派圣战者民兵"伊斯兰国"声称对此负责。伊斯兰国领导人巴格达迪（Abu</p>
+<p>
+<strong>印尼也发生恐袭事件</strong></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19378004/19377865" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377865_404,00.jpg" alt="Indonesien Selbstmordanschlag in Jakarta" title="印尼梭罗发生恐袭事件（2016.7.5）"></a>
+<p>印尼梭罗发生恐袭事件（2016.7.5）</p>
+</div>
+<p>穆斯林开斋节之际，全球穆斯林人口最多的国家-印度尼西亚周二也发生恐袭事件，导致至少一名警察丧生。据印尼警方通报，当地时间周二早晨７时３０分左右，在梭罗市（Solo）的警察总部前发生一起自杀式炸弹袭击事件，导致一名警察死亡。当局相信，袭击行为是一个专事攻击警察和其它安全力量的军事网络组织所为。</p>
+<p>
+自２００２年印尼度假胜地巴厘岛发生"伊斯兰祈祷团（Jemaah Islamiyah）"制造的血腥炸弹袭击事件以来，印尼当局采取了一系列坚决措施，打击极端伊斯兰军事组织。随着其不断受到削弱，伊斯兰军事网络组织近来的恐袭规模缩小，但因在意识形态上受到"伊斯兰国"的鼓励，一些地方极端组织得以复燃。</p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJ1R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特再发生一起自杀式炸弹袭击</a>
 </h2>
 <p>
@@ -801,28 +851,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JI4I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"电邮门"再起波澜：希拉里被FBI问话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国民主党参选人希拉里·克林顿的
-<a href="http://dw.com/zh/%E5%B8%8C%E6%8B%89%E9%87%8C%E5%85%8B%E6%9E%97%E9%A1%BF%E7%9A%84%E9%97%AE%E9%A2%98%E5%9C%A8%E5%93%AA%E5%84%BF/a-19309701">"电邮门"</a>事件又出现新进展：根据法新社消息，美国联邦调查局FBI对她进行了长约三个半小时的问话。她的竞选发言人麦瑞尔（Nick Merrill）本周六表示，鉴于事件正在调查中，希拉里不会对问讯事件发表示任何意见，不过她很高兴有机会协助司法部门"完成调查"。</p>
-<p>
-克林顿在2009年至2013年担任美国国务卿期间使用一个私人电邮帐号处理公务邮件，并将电子邮件储存在私人电邮服务器上。极有可能代表民主党在今年11月角逐总统大位的前第一夫人由此触犯了相应的安全规定。</p>
-<p>
-今年7月，希拉里·克林顿将在民主党党代会上正式被提名成为总统候选人。现任总统奥巴马最近也明确表示了对她的支持。</p>
-<p>
-德新社指出，在选战中，"电邮门"无疑是希拉里·克林顿的一大"包袱"。尤其是基本确定代表共和党参选总统的
-<a href="http://dw.com/zh/%E5%85%8B%E6%9E%97%E9%A1%BF%E8%B5%A2%E5%BE%97%E6%9C%80%E5%90%8E%E5%88%9D%E9%80%89-%E5%A5%A5%E5%B7%B4%E9%A9%AC%E5%90%91%E7%89%B9%E6%9C%97%E6%99%AE%E5%BC%80%E7%82%AE/a-19330319">特朗普</a>一再提出这个话题。他甚至提出，希拉里为此应被送入监狱。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
