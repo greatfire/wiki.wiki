@@ -50,7 +50,7 @@
 </h2>
 <p>特朗普在Twitter上表示正在物色副总统的人选，艾奥瓦州的参议员约尼·厄恩斯特是其中之一。她曾参加过伊拉克战争，军方背景和女性身份可能帮助特朗普改善形象。                Jabin Botsford/The New York Times                2015年1月，艾奥瓦州参议员约尼·厄恩斯特代表共和党回应总统的国情咨文演讲。                 正在通过一系列会面来筛选潜在竞选搭档的唐纳德·J·特朗普(Donald J. Trump)周一在Twitter上表示，他将在新泽西州同艾奥瓦州共和党参议员约尼·厄恩斯特(Joni Ernst)会面。一名...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/dreams-callout/" target="nyt-mirror">告诉我们，你的梦想是什么？</a>
 </h2>
@@ -63,6 +63,12 @@
 <p>美的斥资12亿欧元，购得机器人公司库卡约1/4股份，距离接管该公司更近一步。这可能成为最大一宗中国公司对德企收购案。中国收购德国工业技术的势头在德国引发不安。                Shizuo Kambayashi/Associated Press                德国库卡公司的机器人去年在东京机器人展会上。库卡制造的机器人已经帮助拥有约10万员工的美的减少了人员数量，美的正努力在更多的生产线上推进自动化。                香港——中国一家家电制造商已经达成了一项13亿美元的协议，距离接管一家德国机器人公司更进了一步。这个拟议中的交易引发了德国的担心，中国...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/elie-wiesel-auschwitz-survivor-and-nobel-peace-prize-winner-dies-at-87/" target="nyt-mirror">从纳粹集中营走出来的诺奖得主威塞尔去世</a>
+</h2>
+<p>埃利·威塞尔是纳粹集中营的一名幸存者。获救后，他通过文学作品为“二战”中被屠杀的犹太人发声，并于1986年获得诺贝尔和平奖。威塞尔于上周六去世，享年87岁。                Neal Boenzi/The New York Times                                                    Bjoern Sigurdsoen/NTB, via Associated Press                    1986年在获得诺贝尔和平奖之后，埃利·威塞尔（中）和妻子玛丽昂，儿子什洛莫·埃利沙还有挪威诺贝尔委员会主席埃吉尔・阿尔维...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/review-bush-a-biography-as-scathing-indictment/" target="nyt-mirror">透过新书《布什》，审视美国当今政坛</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/travel/20150814/t14honeymoon/" target="nyt-mirror">穿越意大利的蜜月之旅</a>
 </h2>
 <p>飞到威尼斯，乘火车去托斯卡纳，在那里租一辆菲亚特敞篷老爷车，再跳上小船去西西里。这是一场穿越全世界最浪漫国度的新婚怀旧之旅，如梦似幻。虽然奢侈，但才叫蜜月。                Sara Fox                穿行在阿玛尔菲海岸。                                    Sara Fox                    1981年生产的菲亚特124敞篷跑车是这次旅行的绝配之选。                                        Sara Fox                    卡布里岛附近的的Lov...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20131223/c23dolphins/" target="nyt-mirror">海豚大批死亡，海洋健康拉响警报</a>
-</h2>
-<p>今年迄今为止，美国东海岸从纽约到佛罗里达已出现近1000具宽吻海豚的尸体。大批海豚非正常死亡，引起了科学家的担忧。                Dorothy Edwards/The Virginian-Pilot, via Associated Press                今年夏天，弗吉尼亚水族馆”搁浅反应小组”的克里斯塔尔·罗德里克（左）、莉兹·谢尔弗和一具海豚尸体。                                    L. Todd Spencer/The Virginian-Pilot, via Associated Press            ...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
