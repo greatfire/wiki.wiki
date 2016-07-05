@@ -38,7 +38,7 @@
 </h2>
 <p>法拉杰近20年来一直致力于推动英国离开欧盟，目标达成后，他宣布辞去独立党领袖职位。他被批评者有种族主义和仇外心理，但善于使用直率的政治话语吸引右翼保守派。                Peter Nicholls/Reuters                本周一，右翼民粹主义政党英国独立党领袖奈吉尔·法拉杰宣布辞去党内职务。他说自己让英国脱欧的政治抱负已经实现。                伦敦——他花了近20年的时间来推动英国离开欧盟，这个目标实现之后，现在他要功成身退了。奈吉尔·法拉杰(Nigel Farage)可能是强行推动英国脱欧公投的政界人士中最积极的一位，本周一他宣布辞去右...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/t05americandream/" target="nyt-mirror">美国人自己的“美国梦”是什么样？</a>
 </h2>
@@ -69,6 +69,12 @@
 <p>在中国，针对高级干部的司法判决和量刑往往是党内高层做出的政治决定。毫无疑问，习近平已经批准了对令计划的判决，甚至这个判决有可能就是他亲自做出的。                Jason Lee/Reuters                2013年时的令计划。                北京——据官方媒体报道，中国当局以腐败罪判处令计划无期徒刑，他曾是前任国家主席兼党总书记的高级助手。新闻报道说，令计划周一被法庭判处犯有受贿、滥用职权、非法获取国家机密罪。他是因腐败入狱的中国最高级别官员之一。在令计划之前，另外两位有名的高级党政官员薄熙来和周永康也因腐败罪被判处无期徒刑。他们三人都被指...</p>
 <p>
 	<small> ============== 10小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/branding-day-fading-elsewhere-is-still-a-ritual-in-colorado/" target="nyt-mirror">给牛犊打烙印，美国西部不褪色的传统</a>
+</h2>
+<p>虽然给牲畜打上烙印的过程被指太残忍，但在美国西部的一些牧场，牛仔们担心科技正在威胁他们安身立命的技能和对繁重工作近乎宗教般的投入，而坚持采用传统的烙印方式。                Nick Cote for The New York Times                本月，在科罗拉多州克罗利县比尔·格雷的牧场，人们正在用烧好的烙铁给一头小牛打烙印。                                    Nick Cote for The New York Times                    利昂·莱昂纳德（左），正在画烙印图案。要将图案印在牛身上，...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/jared-kushner-donald-trump/" target="nyt-mirror">特朗普的富二代女婿：与家族与信仰“为敌”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160704/baghdad-bombings/" target="nyt-mirror">巴格达炸弹袭击，斋月尾声恐袭不断</a>
 </h2>
 <p>伊拉克首都巴格达的一个商业中心周日凌晨发生炸弹袭击，死者超过140人，包括许多儿童。伊斯兰国宣称是其所为。这是近日来第三起大规模恐怖袭击事件。                Khalid Mohammed/Associated Press                周日，巴格达卡拉达地区的一个汽车爆炸现场，遇难者的遗体被抬了出来。                                    Sabah Arar/Agence France-Presse — Getty Images                    周日造成，人们帮忙从一个爆炸现场撤出遇难者遗体。      ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160704/how-jrr-tolkien-found-mordor-on-the-western-front/" target="nyt-mirror">“一战”大屠杀刺激托尔金写下《指环王》</a>
-</h2>
-<p>100年前的7月1日，索姆河战役爆发，那至今仍是英国战争史上死亡人数最多的一天。战壕中，托尔金根据这段经历创作出《指环王》。                Rebecca Bird                                1916年夏，一位年轻的牛津教师作为英国远征军少尉，乘船开赴法国。当时被称为“大战争”的“一战”正进行到一半，不过它的机械化大屠杀已经造成了欧洲史无前例的伤亡。“低级军官成批地阵亡，一分钟就死十几个，”J·R·R·托尔金(J. R. R. Tolkien)回忆，怀疑自己无法从战场上生还。他写道，“离开我的妻子，和死掉没什么两样。”24岁的托尔金来到战场时...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
