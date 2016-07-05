@@ -87,7 +87,7 @@
 </h2>
 <p>世界银行调低了对全球经济增长的预测，表示今年经济增长只有2.4%，远低于在一月份做出的2.9%的预测。</p>
 <p>
-	<small> ============== 27天前</small>
+	<small> ============== 28天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/business/2016/06/160607_us_fbi_banks" target="bbc-mirror">联邦调查局警告美银行防范黑客网银偷窃</a>
 </h2>
