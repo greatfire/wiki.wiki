@@ -64,6 +64,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/review-bush-a-biography-as-scathing-indictment/" target="nyt-mirror">透过新书《布什》，审视美国当今政坛</a>
+</h2>
+<p>当人们拼命想要理解特朗普的崛起意味着什么的时候，这本布什的新传记值得讨论。特朗普的名字虽未出现，但把他推向共和党提名的这股民粹主义反叛根源正是在布什执政时期。                Patricia Wall/The New York Times                                                    Rick Haye                    尚·爱德华·史密斯                    对于乔治·W·布什(George W. Bush)来说，这个夏天已经显得难以忍受。他为之奉献终身的党要和他断绝关系，准备提名一...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160705/the-power-of-why-and-what-if/" target="nyt-mirror">企业保持活力的秘诀：员工多问“为什么”</a>
 </h2>
 <p>通过研究Netflix、宝丽来、Airbnb等公司，作者发现在充满不确定的商业环境中，员工的提问可能带来更具开拓性的想法。但对高层来说，鼓励提问并不容易。                Abbey Lossing                                最近，我和一家企业的首席执行官进行了一次交谈，她对公司的好几名高级经理感到担忧。他们聪明，有经验，也有能力。那么问题是什么呢？“他们提出的问题不够多，”她说。几年前，这在商业界不会被当作一件坏事，那时的成功法则是：了解你的岗位，做好你的工作，如果出现问题，就解决它，不要问太多问题，麻烦我们。但我日渐发现商业领袖希望在他们身...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20131223/c23dolphins/" target="nyt-mirror">海豚大批死亡，海洋健康拉响警报</a>
 </h2>
 <p>今年迄今为止，美国东海岸从纽约到佛罗里达已出现近1000具宽吻海豚的尸体。大批海豚非正常死亡，引起了科学家的担忧。                Dorothy Edwards/The Virginian-Pilot, via Associated Press                今年夏天，弗吉尼亚水族馆”搁浅反应小组”的克里斯塔尔·罗德里克（左）、莉兹·谢尔弗和一具海豚尸体。                                    L. Todd Spencer/The Virginian-Pilot, via Associated Press            ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/china-chengdu-park-noise/" target="nyt-mirror">成都“世界最吵公园”安装噪���监测器显成效</a>
-</h2>
-<p>中国的公园往往反映出一种有组织的集体娱乐的热情。成都人民公园一直是合唱团和舞蹈队展开争夺的战场。为了让老年人喧闹的户外活动降低音量，公园装了噪声监测器。                Lam Yik Fei for The New York Times                最近，人民公园的刺耳噪音有所减弱。附近的居民经常抱怨业余乐队和舞者制造噪音。                                    Lam Yik Fei for The New York Times                    中国成都的人民公园因为常常会让人觉得刺耳的表演而闻名。多年来...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
