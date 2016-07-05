@@ -142,7 +142,7 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/china-chengdu-park-noise/" target="nyt-mirror">成都“世界最吵公园”安装噪声监测器显成���</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/china-chengdu-park-noise/" target="nyt-mirror">成都“世界最吵公园”安装噪���监测器显成效</a>
 </h2>
 <p>中国的公园往往反映出一种有组织的集体娱乐的热情。成都人民公园一直是合唱团和舞蹈队展开争夺的战场。为了让老年人喧闹的户外活动降低音量，公园装了噪声监测器。                Lam Yik Fei for The New York Times                最近，人民公园的刺耳噪音有所减弱。附近的居民经常抱怨业余乐队和舞者制造噪音。                                    Lam Yik Fei for The New York Times                    中国成都的人民公园因为常常会让人觉得刺耳的表演而闻名。多年来...</p>
 <p>
