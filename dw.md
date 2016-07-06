@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKCI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一夜成中国"网红"的质检平台</a>
 </h2>
@@ -322,7 +322,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JK3U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">环太平洋军演开幕 中国参加“低敏感”项目</a>
 </h2>
