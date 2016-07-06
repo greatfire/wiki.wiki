@@ -32,19 +32,19 @@
 </h2>
 <p>香港媒体称，中国大陆警方指林荣基违法假释条例，要求他必须返回宁波，否则将施以更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关系...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">大陆警方要求林荣基返回宁波，否则将严惩</a>
 </h2>
 <p>香港媒体称，中国大陆警方要求书商林荣基返回宁波，否则他将违反假释规定，面临更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席香港七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/hillary-clinton-fbi-email-comey/" target="nyt-mirror">FBI不建议就“邮件门”起诉希拉里</a>
 </h2>
 <p>FBI局长指责克林顿的行为“极其大意”，但表示未找到她故意传送机密信息或有不当处理的证据，这两点是提起刑事指控的条件。这为希拉里的竞选之路扫清了一大障碍。                Cliff Owen/Associated Press                FBI局长詹姆斯·B·科米周二在新闻发布会上。                                    Nancy Wiechec/Reuters                    美国司法部长洛蕾塔·林奇上周表示会接受FBI的建议。                    华盛顿——联邦调查局(FBI)局长詹...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/china-pigs-floods/" target="nyt-mirror">中国南方洪灾，上演“救猪总动员”</a>
 </h2>
@@ -62,13 +62,19 @@
 </h2>
 <p>日本出于全球贸易和世界格局的考虑，以及对英国的认同感，对英国退出欧盟深感担忧。但中国领导人却很可能乐见一个更加“分裂”、更加多元化的西方世界。                Eugene Hoshiko/Associated Press                英国退欧公投后，在东京一家证券公司的屏幕上显示的汇率。                6月23日，即英国举行公投，选择要不要脱离欧盟的那一天午后，我从北京飞回到了东京。从下午到晚上，在沿着街道播放的电视上、地铁候车道的报亭、与媒体、企业界的朋友聊天等场合，赤裸裸地感觉到，日本社会非同寻常地关注英国公投的结果，以及欧洲乃至世界局势从...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/china-internet-social-media/" target="nyt-mirror">网信办：社交媒体消息不能直接刊发</a>
 </h2>
 <p>国家网信办发通知，严禁新闻网站未经核实将社交工具等网络平台上的内容直接作为新闻报道刊发。评论认为，这是习近平政府进一步收紧新闻采编空间的表现。                Kevin Frayer/Getty Images                四川省的一位村民在阅读手机上的新闻。                 北京——下面这些中国新闻报道的题材有什么共同点？• 中国东北农村的道德标准沦丧。• 湖南省长沙市公交车纵火案。• 上海女子逃离男友南方老家年夜饭，因为吃的东西太差。有很大权力的国家互联网信息办公室对这些报道的判断是，它们都来自社交媒体上传播的虚假信息，网信办的任务是审查网上...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/oh-say-are-those-fireworks-over-dc-visions-from-the-past-yes-pbs-says/" target="nyt-mirror">美国电视台播独立日烟火秀“造假”</a>
+</h2>
+<p>独立日当晚华盛顿有雨，天气并不适宜燃放烟火，但在美国公共广播公司播出的画面中，万里无云，烟火分外耀眼。电视台承认拼接了往年的直播画面，愤怒的观众纷纷吐槽。                Jose Luis Magana/Associated Press                周一，在弗吉尼亚州阿灵顿可以看到，烟火在国家广场林肯纪念堂上方绽放。                在华盛顿，今年7月4日的夜晚并不特别适于燃放烟火，天空中飘着雨，雾气缭绕。如此一来，国家广场上的独立日烟火秀，对早早守在附近等着观赏的人而言，便不似以往那般精彩。但如果在周一把电视调到美国公共广播公司(PBS)的频道...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉奇“功成身退”</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160705/trump-trade-and-workers/" target="nyt-mirror">特朗普为了美国劳工才攻击中国吗？</a>
 </h2>
 <p>特朗普就经济政策再次向中国开炮。他做出的每个事实性论断几乎都是错的。以强硬态度对待外国人并撕毁贸易协议，并不能让美国重回伟大。                    Fred R. Conrad/The New York Times                    保罗·克鲁格曼                     上周，唐纳德·特朗普(Donald Trump)就经济政策发表了演讲。他做出的每个事实性论断几乎都是错的，但我并不打算逐条加以批驳，而是想要讨论其基本要旨：这位候选人声称，他站在美国劳工一边。当然了，大家都这么说。但特朗普经济学已经超越了共和党通常的主张——即对企业和富人...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/branding-day-fading-elsewhere-is-still-a-ritual-in-colorado/" target="nyt-mirror">给牛犊打烙印，美国西部不褪色的传统</a>
-</h2>
-<p>虽然给牲畜打上烙印的过程被指太残忍，但在美国西部的一些牧场，牛仔们担心科技正在威胁他们安身立命的技能和对繁重工作近乎宗教般的投入，而坚持采用传统的烙印方式。                Nick Cote for The New York Times                本月，在科罗拉多州克罗利县比尔·格雷的牧场，人们正在用烧好的烙铁给一头小牛打烙印。                                    Nick Cote for The New York Times                    利昂·莱昂纳德（左），正在画烙印图案。要将图案印在牛身上，...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
