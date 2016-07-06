@@ -123,13 +123,13 @@
 </h2>
 <p>朝鲜官方媒体说，由于现有核武器有助于提高处理对外关系的战略杠杆，朝鲜承诺发展更多核武器。</p>
 <p>
-	<small> ============== 28天前</small>
+	<small> ============== 29天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_euro2016_security" target="bbc-mirror">欧洲杯在即 英国外交部呼吁球迷警惕</a>
 </h2>
 <p>2016欧洲杯比赛本周五（6月10日）拉开序幕，英国外交部表示，前往巴黎观看欧洲杯足球赛的球迷应该对恐怖袭击保持警惕。</p>
 <p>
-	<small> ============== 28天前</small>
+	<small> ============== 29天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_ana_heyunshi_hongkong_china_market_lancome" target="bbc-mirror">观察：何韵诗事件与“吃中国饭砸中国锅”</a>
 </h2>
