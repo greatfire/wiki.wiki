@@ -118,6 +118,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/dreams-callout/" target="nyt-mirror">告诉我们，你的梦想是什���？</a>
+</h2>
+<p>美国人的梦，是一份《独立宣言》的承诺，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎么看待美国梦？你的梦想又是什么？欢迎告诉我们。                Ian Brown..                自从他的朋友在2014年过度吸食海洛因之后，比利·普法夫一直在与失业和健康问题做斗争。                不同职业、不同肤色、不同背景的美国人面对摄影师的镜头，讲述了他们心中的美国梦。对他们来说，美国梦是什么？是一份《独立宣言》的承诺，是永远不放弃奋斗，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎样看待美国梦？你的心中又有怎样的梦想...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/dreams-callout/" target="nyt-mirror">告诉我们，你的梦想是什么？</a>
 </h2>
 <p>美国人的梦，是一份《独立宣言》的承诺，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎么看待美国梦？你的梦想又是什么？欢迎告诉我们。                Ian Brown..                自从他的朋友在2014年过度吸食海洛因之后，比利·普法夫一直在与失业和健康问题做斗争。                不同职业、不同肤色、不同背景的美国人面对摄影师的镜头，讲述了他们心中的美国梦。对他们来说，美国梦是什么？是一份《独立宣言》的承诺，是永远不放弃奋斗，是世代耕耘的土地，是持枪权，是对和平与安全的渴望......你怎样看待美国梦？你的心中又有怎样的梦想...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/elie-wiesel-auschwitz-survivor-and-nobel-peace-prize-winner-dies-at-87/" target="nyt-mirror">从纳粹集中营走出来的诺奖得主威塞尔去世</a>
 </h2>
 <p>埃利·威塞尔是纳粹集中营的一名幸存者。获救后，他通过文学作品为“二战”中被屠杀的犹太人发声，并于1986年获得诺贝尔和平奖。威塞尔于上周六去世，享年87岁。                Neal Boenzi/The New York Times                                                    Bjoern Sigurdsoen/NTB, via Associated Press                    1986年在获得诺贝尔和平奖之后，埃利·威塞尔（中）和妻子玛丽昂，儿子什洛莫·埃利沙还有挪威诺贝尔委员会主席埃吉尔・阿尔维...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/review-bush-a-biography-as-scathing-indictment/" target="nyt-mirror">透过新书《布什》，审视美国当今政坛</a>
-</h2>
-<p>当人们拼命想要理解特朗普的崛起意味着什么的时候，这本布什的新传记值得讨论。特朗普的名字虽未出现，但把他推向共和党提名的这股民粹主义反叛根源正是在布什执政时期。                Patricia Wall/The New York Times                                                    Rick Haye                    尚·爱德华·史密斯                    对于乔治·W·布什(George W. Bush)来说，这个夏天已经显得难以忍受。他为之奉献终身的党要和他断绝关系，准备提名一...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
