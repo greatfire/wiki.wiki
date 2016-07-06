@@ -130,6 +130,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160706/chappatte-on-the-globalization-of-nationalism/" target="nyt-mirror">���族主义的全球化（漫画）</a>
+</h2>
+<p>几个重要国家的极端阵营纷纷崛起。推动“退欧”的英国独立党与法国国民阵线、特朗普、普京们站在了一起，民族主义走向“全球化”。                                                 英国独立党和志同道合的“邻居”站在一起。相关文章:纽约时报中文网 国际纵览...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160706/chappatte-on-the-globalization-of-nationalism/" target="nyt-mirror">民族主义的全球化（漫画）</a>
 </h2>
 <p>几个重要国家的极端阵营纷纷崛起。推动“退欧”的英国独立党与法国国民阵线、特朗普、普京们站在了一起，民族主义走向“全球化”。                                                 英国独立党和志同道合的“邻居”站在一起。相关文章:纽约时报中文网 国际纵览...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160706/china-ikea-dresser-recall/" target="nyt-mirror">宜家召回问题抽屉柜不涉中国再惹争议</a>
 </h2>
 <p>宜家的问题抽屉柜和梳妆台此前导致至少六名儿童死亡，公司宣布在北美召回三千多万件产品。召回范围不包括中国，引起中国网友的激烈回应。宜家回应称，产品符合中国的标准。                Mark Ralston/Agence France-Presse — Getty Images                                 北京——上周，瑞典家具生产商宜家(Ikea)宣布在美国和加拿大召回近3600万件抽屉柜和梳妆台。它们和至少六名儿童的死亡有关。此举促使中国消费者围绕中国不在召回范围之内，以及中国的安全标准相对来说不严格展开了激烈的讨论。 宜家的召回仅适用于北美。...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/oh-say-are-those-fireworks-over-dc-visions-from-the-past-yes-pbs-says/" target="nyt-mirror">美国电视台播独立日烟火秀“造假”</a>
-</h2>
-<p>独立日当晚华盛顿有雨，天气并不适宜燃放烟火，但在美国公共广播公司播出的画面中，万里无云，烟火分外耀眼。电视台承认拼接了往年的直播画面，愤怒的观众纷纷吐槽。                Jose Luis Magana/Associated Press                周一，在弗吉尼亚州阿灵顿可以看到，烟火在国家广场林肯纪念堂上方绽放。                在华盛顿，今年7月4日的夜晚并不特别适于燃放烟火，天空中飘着雨，雾气缭绕。如此一来，国家广场上的独立日烟火秀，对早早守在附近等着观赏的人而言，便不似以往那般精彩。但如果在周一把电视调到美国公共广播公司(PBS)的频道...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
