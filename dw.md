@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJv3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会败笔？各国议会获CETA表决权</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）说这是欧盟委员会的一大败笔并不为过。就在几天前，欧委会主席容克还在坚称，欧盟同加拿大计划签署的自由贸易协定（CETA）从法律的角度看，只牵扯欧盟，由此，各成员国议会没有发言权。不过，容克也补充道，就他个人而言，谁有发言权，都无所谓。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B1%89%E8%AF%BA%E5%A8%81%E7%88%86%E5%8F%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%B8%B8%E8%A1%8C-%E5%90%91ttip%E8%AF%B4%E4%B8%8D/a-19210339" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">汉诺威爆发大规模游行 向TTIP说"不"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>奥巴马到访德国前夕，数万民众走上汉诺威街头，抗议欧美酝酿中的跨大西洋贸易与投资伙伴协定（TTIP）。本周末默克尔行程紧张，与奥巴马周日在汉诺威参加工业展开幕仪式之前，她周六短暂到访土耳其，走访了靠近叙利亚边境的一处难民营。 (23.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E7%88%86%E5%8F%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A4%BA%E5%A8%81-%E5%90%91%E6%AC%A7%E7%BE%8E%E5%8A%A0%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E8%AF%B4%E4%B8%8D/a-18774677" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林爆发大规模示威 向欧美加自贸协定说“不”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>至少有15万名来自德国各地的民众走上柏林街头，抗议欧美酝酿中的跨大西洋贸易与投资伙伴协定（TTIP）。他们担心这一自贸协定将会削弱民主。但经济界代表却完全不这样认为。 (10.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+布鲁塞尔在CETA议会表决问题上改弦更张之后，默克尔总理刻意表现出轻松，"有关自由贸易的讨论又不是第一次"，交由各国议会表决，并非新事。</p>
+<p>
+有关CETA法律地位，即它究竟是纯粹欧盟条约还是一种混合的条约法律，人们各执一词。具备欧盟宪法意义的《里斯本条约》在2009年12月1日生效后，各成员国向欧盟上交了部分原属于国家的职能权限。比如重大的投资项目过去是各国的事务，《里斯本条约》签署后，它变成由欧盟管辖。</p>
+<p>
+在CETA问题上，各国希望这一协定是"混合"性质的，从而夺得话语权。从目前欧委会立场"软化"的迹象看，各国的政治反抗的确把CETA定性成了"混合"协定。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381141/19379887" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19379887_401,00.jpg" alt="Demo gegen CETA und TTIP in Brüssel " title="布鲁塞尔民众示威反对CETA"></a>
+<p>布鲁塞尔民众示威反对CETA</p>
+</div> <p>
+<b>CETA</b><b>通过程序漫长，前景惨淡</b></p>
+<p>
+接下来的表决程序将复杂且漫长。首先，欧盟理事会以及欧洲议会对此表决，只有在通过的情况下，才能进入各国议会表决的下一个程序。</p>
+<p>
+欧盟各国总共42个议会以及参议院都要参加表决程序，如果当中有一个议会或参议院没有通过，CETA便就此夭折。</p>
+<p>
+从目前已知的消息看，罗马尼亚和比利时的议会宣布反对CETA，荷兰可能举行公投，而公投的结果很可能是"拒绝"。</p>
+<p>
+德国在联合执政的社民党内部，反对CETA的呼声很高涨；绿党虽是反对党，但如果参院表决的话，没有绿党的同意，CETA很难过关。</p>
+<p>
+表决程序会持续多长？没有人知道。欧盟同韩国的类似协定，表决程序用了4年时间。</p>
+<p>
+<b>暂时生效部分</b><b>CETA</b><b>条款</b></p>
+<p>
+不过，即便在CETA表决期间，欧盟理事会可以让CETA暂时生效。今年10月欧盟同加拿大举行的峰会上可能会作出这样的决定。</p>
+<p>
+但在这一前提下暂时生效的CETA，并不包含全部条款。其中一些由欧盟管辖且毫无疑义的条款可以生效，比如CETA协议规定的双方取消至99%的关税等。但争议较大的投资以及海洋运输等条款暂不生效。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJpZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港保安局：內地刑事措施在港无法律效力</a>
 </h2>
 <p>
@@ -943,43 +1010,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JItA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：唱不衰的中国经济</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 
-<a href="https://www.jungewelt.de/2016/07-04/085.php" rel="nofollow" target="external" class="icon external">德国《青年世界报》</a>关注了中国经济的产业结构转型。文章以"持久的转型"为题，认为中国经济在抵御了一次次危机的同时，眼下的深化转型也制造了一些新问题。</p>
-<p>
-文章首先指出，在过去两年间，尽管许多业内人士都唱衰中国经济，但是它却并没有乱了阵脚。</p>
-<p>
-"不过，这并不意味着中国经济目前就没有值得担忧之处。在加工行业，
-<a href="http://dw.com/zh/pmi%E4%B8%B4%E7%95%8C%E7%82%B9%E5%BE%98%E5%BE%8A-%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E4%B8%8B%E8%A1%8C%E5%8E%8B%E5%8A%9B%E5%8A%A0%E5%A4%A7/a-19370424">采购经理人指数跌到了50</a>，为今年1月以来最低值。该指数以50作为枯荣线，低于50意味着销售不畅、业绩衰退，高于50则预示着增长。其实，早在去年，中国经济的主要增长动力就已经是来自于服务业。2015年中国服务业经济增长率超过8%，而总体经济增长则'仅有'6.5%；国际货币基金组织预计今年中国经济增长率约为6.2%。上星期，中国总理李克强在天津夏季达沃斯经济论坛上表示，2016年第一季度中国经济比去年同期增长6.7%。考虑到中国GDP总量去年已经达到了9.13万亿欧元，因此，如今的年绝对增长值实际上已经超过了前些年两位数增长的时期。"</p>
-<p>
-作者随后引述李克强的观点，认为现有的增长率已经能够确保就业、促进民众收入增长。文章还指出，高科技产业正在迅猛增长，中国在研发领域的投入现在仅次于美国。</p>
-<p>
-"但是，持久的结构转型也导致了摩擦，这一进程中也有输家。许多国有企业堆积了大量债务，根本无法通过正常经营来偿还。现在，国资银行可能会以参股'问题企业'的形式来接手消化这些坏账。大约有1000亿欧元的账面价值会在今后3年间变更其拥有者。如果这些企业重新开始盈利，银行就能从账簿上消去这些不良贷款项目。届时，银行兴许还能把早先持有的股份在证券市场上一点一点地卖出。这其实相当于国有企业的部分私有化。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19377180/16651609" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16651609_401,00.jpg" alt="China VW Werk in Schanghai Archivbild" title="在华车企通常都必须当地生产、当地销售。(上海大众车间，2004年9月)"></a>
-<p>在华车企通常都必须当地生产、当地销售。(上海大众车间，2004年9月)</p>
-</div> <p>
-而
-<a href="http://www.stuttgarter-zeitung.de/inhalt.print.63142a60-fc17-425e-a449-63d031e53a46.presentation.print.v2.html" rel="nofollow" target="external" class="icon external">《斯图加特报》</a>则关注了中国市场准入机制的问题。文章指出，尽管在华业绩都还不错，但是欧洲的汽车、机械制造等行业依然感到在中国市场受到了不公正待遇。</p>
-<p>
-"在中国，现在只有少数几个行业规定外资必须以合资企业的方式进入中国市场。化工、汽车业都位列其中，这让欧洲人尤其恼火。在这些合资企业中，外国汽车厂商的持股比例不能超过50%。此外，每家外国汽车厂商只能在中国至多建立两家乘用车合资企业、两家商用车合资企业。欧盟驻华商会则很明确地要求中国方面'取消一切限制'。"</p>
-<p>
-"而驻华企业本身则相对低调。它们高度受益于快速增长的中国市场。至于中国合资伙伴有可能趁机获取专业技术，西方企业倒也接受了这一风险。中国方面严苛的政策限制还导致了德国车企在华销售的汽车几乎都必须在当地生产。根据德国汽车行业协会(VDA)的数据，2015年德国汽车业总共向中国出口了20.4万辆汽车，甚至还小于向西班牙或法国的出口量。"</p>
-<p>
-<i>摘编自其它媒体的内容，不代表德国之声的观点或立场</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
