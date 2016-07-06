@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/qiuxiaolong/" target="nyt-mirror">裘小龙：文革给我带来写作自信</a>
+</h2>
+<p>裘小龙的父亲文革时隐瞒阶级敌人的身份住进医院，引来革命群众的警觉， 十几岁的他出手相救。日后成为美国侦探小说家的裘小龙第一次得知父亲的经历，并学会编故事。                Li Zhensheng/Contact Press Images                1968年9月5日，在哈尔滨的一个军队医院，病人们在毛主席肖像前进行“早请示”。                1949年前，我父亲在上海有一家小香精厂；解放后，按照毛泽东的阶级划分理论，他就成了资本家，他的厂子也给“公私合营”了。文革开始，他因此在已“国营“了的上海香精厂里接受群众的革命大批判。起初，我并不太清楚...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160707/bc-flash-britain-iraq-inquiry-nyt/" target="nyt-mirror">英伊战报告出炉，布莱尔愿担全责</a>
 </h2>
 <p>耗时多年的齐尔考特报告终于发表。报告称，英国出兵伊拉克是“基于有缺欠的情报和分析基础之上”，而前首相布莱尔对伊战负有不可推卸的责任。                Doug Mills/The New York Times                2003年1月，时任英国首相的托尼·布莱尔与美国前总统乔治·W·布什在白宫。                 伦敦——人们期待已久的伊拉克调查委员会报告终于出台，这个由约翰·齐尔考特领导的委员会得出结论称，布莱尔和英国政府低估了伊拉克战争的困难和后果，高估了布莱尔可能对美国总统乔治·W·布什的影响力。这个结论在很大程度上谴责了英国参与推翻萨达姆...</p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">中国警方要求林荣基返回大陆，否则将严惩</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160706/chappatte-on-the-globalization-of-nationalism/" target="nyt-mirror">���族主义的全球化（漫画）</a>
-</h2>
-<p>几个重要国家的极端阵营纷纷崛起。推动“退欧”的英国独立党与法国国民阵线、特朗普、普京们站在了一起，民族主义走向“全球化”。                                                 英国独立党和志同道合的“邻居”站在一起。相关文章:纽约时报中文网 国际纵览...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160706/chappatte-on-the-globalization-of-nationalism/" target="nyt-mirror">民族主义的全球化（漫画）</a>
 </h2>
 <p>几个重要国家的极端阵营纷纷崛起。推动“退欧”的英国独立党与法国国民阵线、特朗普、普京们站在了一起，民族主义走向“全球化”。                                                 英国独立党和志同道合的“邻居”站在一起。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
