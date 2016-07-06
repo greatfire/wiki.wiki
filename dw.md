@@ -56,7 +56,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 14分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JK3U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">环太平洋军演开幕 中国参加“低敏感”项目</a>
 </h2>
@@ -99,7 +99,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国的欧洲足球梦</a>
 </h2>
