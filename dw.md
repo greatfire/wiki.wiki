@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJpZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港保安局：內地刑事措施在港无法律效力</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国官媒《人民日报》周三（7月6日）援引宁波警方报道称，鉴于林荣基的行为已经违反了《中华人民共和国刑事诉讼法》关于取保候审的规定，警方已敦促林荣基返回内地接受调查。如其拒不返回，宁波警方将依法对其变更刑事强制措施。</p>
+<p>
+去年，包括林荣基在内的香港五名书商失踪，分别在内地被扣押多月，但内地方面并未通报香港。</p>
+<p>
+香港特区政府有关部门组成的代表团周二在北京与内地有关部门就进一步改进和完善相互通报机制进行磋商。周三，香港行政长官梁振英、律政司司长袁国强和保安局局长黎栋国，向媒体介绍会面情况。</p>
+<p>
+香港电台报道称，被问及公安部在会面中就宁波市公安局的警告有无提及具体措施，黎栋国回应，昨日会面倾谈中，对方并无提出有关要求。记者之后追问，对方并无提出，是否即是不需要处理林荣基的问题，黎栋国说，完全没有提过这方面的事情。他说，香港和内地并无引渡安排，特区政府所有执法，必需根据法律办事。黎栋国强调，内地所实施的刑事强制措施在香港并没有法律效力。</p>
+<p>
+<b>官媒：没有违反</b><b>"一国两制"</b></p>
+<p>
+深圳大学基本法研究中心教授宋小庄在《人民日报》周三的报道中解释："林荣基偷运非法出版物入境或者在中国内地投递非法出版物给他人，其破坏内地社会稳定的犯罪行为发生地和犯罪结果发生地都在中国内地，可见内地司法机构对林荣基案享有无可争辩的刑事管辖权，内地公安机关的做法并没有违反"一国两制"。</p>
+<p>
+中山大学粤港澳发展研究院研究员、副教授刘诚也向该报强调，"一国两制"的前提是"一国"，香港居民既是香港居民，也是中华人民共和国公民，若有违法犯罪，尤其是与国家安全有关的行为，"一国"是最根本底线。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19380801/19380799" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19380799_401,00.jpg" alt="China Hongkong freigelassener Buchhändler Lam Wing-kee " title="港警：若林荣基愿意，警方可提供人身保护"></a>
+<p>港警：若林荣基愿意，警方可提供人身保护</p>
+</div> <p>
+<b>"香港警方仍要继续调查"</b></p>
+<p>
+香港now新闻台6日指出，梁振英在记者会上介绍，双方同意将通报期限定为少于十四天，两地官员月底会展开第二轮商讨。据悉，周二磋商期间，内地部门播放了林荣基认罪和拘禁生活的片段。</p>
+<p>
+律政司司长袁国强就此表示，看过关于林荣基的片段后，香港警方仍要继续进行调查，包括片段中所表述的事情跟林荣基在港透露的详情，是否有出入或不符之处。</p>
+<p>
+<b>港警愿提供保护</b></p>
+<p>
+林荣基2日接受德国之声
+<a href="http://dw.com/zh/%E7%8B%AC%E5%AE%B6%E4%B8%93%E8%AE%BF%E6%9E%97%E8%8D%A3%E5%9F%BA%E8%AE%B2%E8%BF%B0%E8%A2%AB%E8%B7%9F%E8%B8%AA%E8%BF%87%E7%A8%8B/a-19378871">专访</a>时描述了其被4名人士近距离跟踪的情形。他说："我相信跟踪我的人是内地的公安。 因为香港的警方不会这样做的。他们(内地的执法部门)曾经跨境执法, 我担心他们会重覆运用这个手段。" "这对我构成很大的威胁, 担心个人的安全。"</p>
+<p>
+周三，香港代理警务处处长黄志雄表示，林荣基曾说被一辆车辆跟踪，但警方调查后发现，这是媒体租用的，现阶段林所提出的说法，跟警方的调查并不相符，但是若林荣基愿意，警方可提供人身保护。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJlB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾总统：要对话，不要开战</a>
 </h2>
 <p>
@@ -932,61 +979,6 @@ rechts
 "而驻华企业本身则相对低调。它们高度受益于快速增长的中国市场。至于中国合资伙伴有可能趁机获取专业技术，西方企业倒也接受了这一风险。中国方面严苛的政策限制还导致了德国车企在华销售的汽车几乎都必须在当地生产。根据德国汽车行业协会(VDA)的数据，2015年德国汽车业总共向中国出口了20.4万辆汽车，甚至还小于向西班牙或法国的出口量。"</p>
 <p>
 <i>摘编自其它媒体的内容，不代表德国之声的观点或立场</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIjM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《中国日报》喊话菲律宾： 搁置仲裁 开启谈判</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）《中国日报》周一报道称，如果菲律宾对国际仲裁法庭的判决采取冷处理的方式，北京愿意就南中国海事务重新开启与马尼拉的谈判。据悉，下周二（7月12日）国际仲裁法庭将宣布仲裁结果。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%B0%86%E5%9C%A8%E5%9B%BD%E9%99%85%E4%BB%B2%E8%A3%81%E5%81%9A%E5%87%BA%E5%89%8D%E4%B8%BE%E8%A1%8C%E5%86%9B%E4%BA%8B%E6%BC%94%E4%B9%A0/a-19374841" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国将在国际仲裁做出前举行军事演习</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国海事局对外通报，中国将在南海地区举行为期7天的军事演习。此前，海牙国际仲裁法庭已宣布，将于7月12日就菲律宾提出的南海主权争议诉讼案作出裁决。 (03.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88qa/a-19339726" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案Q&A</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾提出哪些诉求？法律依据是什么？"九段线"是怎么回事儿？仲裁结果有什么作用？德国之声为您解答有关南海仲裁案的关键问题。 (03.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%9B%BD%E9%99%85%E4%BB%B2%E8%A3%81%E4%BC%9A%E7%BB%99%E8%A7%A3%E5%86%B3%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF%E5%A2%9E%E5%8A%A0%E9%9A%BE%E5%BA%A6/a-19215941" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：国际仲裁会给解决南海争端增加难度</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>香港媒体援引消息人士报道，中国将在其实际控制的南海斯卡伯勒浅滩修建基础设施。而该岛海域被菲律宾视为其专属经济区。波恩大学国际法专家塔尔蒙(Stefan Talmon)教授从国际法的角度解释了这一争端的现状。 (26.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-南海仲裁案由菲律宾于2015年10月送交到国际法庭。中国声称对南海大部分海域拥有主权。南海是一条尤为重要的海上商道，每年途径那里的货运价值高达5万亿美元。中国此前表态称，不承认也不接受国际仲裁法庭的判决，认为南海事务不属于仲裁法庭的管辖范围，主张通过双边谈判解决领土纠纷。</p>
-<p>
-菲律宾、越南、马来西亚、台湾和文莱均声称对南海享有部分主权，其声索区域同中国的有重叠。最近数周里，北京进行了旨在低调处理仲裁结果的宣传攻势。</p>
-<p>
-《中国日报》援引一名了解中菲关系的知情者写道，中国同菲律宾之间的谈判可以涵盖"在科研领域共同开发与合作的内容，但前提是，回到谈判桌之前，马尼拉新政府须搁置仲裁判决"。</p>
-<p>
-今年6月，中国外交部称，中菲双方曾于1995年达成一项协议，希望"以和平与友好的态度，通过建立在平等和相互尊重基础上的对话与磋商"，解决南海争端。此后，中菲之间就避免海事冲突举行过多轮会谈，但还没有就解决目前的南海主权争议举行过谈判。</p>
-<p>
-本次仲裁案中，菲律宾质疑中国的"九段线"领海划分，该线深入到东南亚国家的重要沿海区域，并将绝大部分南海海域划归在中国版图内，其中包括数百个有争议的导礁。武汉大学国际法研究所首席专家易显河（Sienho Yee）对路透社表示，"客观而言，国际仲裁法庭对此争议没有管辖权"，"双方曾就谈判达成一致，这才是解决纠纷的正道。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
