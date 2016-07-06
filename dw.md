@@ -188,7 +188,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JK80?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">官方报告：布莱尔当年草率决定参与伊战</a>
 </h2>
@@ -281,7 +281,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JK5H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南非“刀锋战士”被改判六年监禁</a>
 </h2>
