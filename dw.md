@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JK80?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">官方报告：布莱尔当年草率决定参与伊战</a>
 </h2>
@@ -312,7 +312,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJvu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国：中国任意拘留美国女商人违反人权</a>
 </h2>
@@ -470,7 +470,7 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJlB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾总统：要对话，不要开战</a>
 </h2>
