@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国的欧洲足球梦</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北京时间6月17日凌晨1点半，德国驻华大使馆的门前排起长队。大约700名穿着德国球衣的中国球迷摇着黑红金三色旗等待进入大使馆观看欧洲杯小组赛德国对波兰一战。德国驻华大使柯慕贤（Michael Clauss）向球迷们发出了邀请，除了看球外，球迷们还可以享用免费啤酒和烤香肠。</p>
+<p>
+几十年来，欧洲足球受到中国人极大喜爱。德甲等欧洲顶级联赛在中国电视台进行直播。本届欧洲杯，央视对所有51场比赛都进行转播。40多名体育记者亲赴法国报道。据一项收视率统计，6月最后一个周末，大约7000万中国人半夜起来观看欧洲杯八分之一决赛直播。</p>
+<p>
+经济巨人中国其实却是足球侏儒。在国际足协的排行榜上，中国男足在204个队中排名第81位。不过，中国却拥有最忠实、最舍得消费的球迷。</p>
+<div class="picBox	medium
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,19378218_4,00.jpg" alt="China Public Viewing in der deutschen Botschaft in Peking " title="中国球迷在德国驻华大使馆中看比赛"><p>中国球迷在德国驻华大使馆中看比赛</p>
+</div> <p>
+<b>赞助作为敲门砖</b></p>
+<p>
+本届欧洲杯上首次出现了一位中国赞助商：家电与电子产品生产商海信。在绕球场的LED显示屏上以及采访的背景画面上，230个国家的球迷都可以看到海信Logo。该公司在德国的总部位于杜塞尔多夫。</p>
+<p>
+海信品管部的朱淑琴说，海信希望通过赞助欧洲杯在全球宣传其品牌，并推动在海外研发。她没有透露此次赞助欧洲杯花了多少广告费，业内人士估计，价格至少为5000万欧元。2015年，该公司在海外的营业额为32亿美元。</p>
+<p>
+<b>欧洲足球中的中国资金</b></p>
+<p>
+体育评论员冯涛认为，在顶尖体育赛事上打广告是中国企业打响自己品牌最好的方式，可以将站稳市场的进程缩小5到8年。从2013年以来，华为就是德甲多特蒙德队的赞助商。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19381302/19374175" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19374175_404,00.jpg" alt="UEFA EURO 2016 Deutschland vs. Italien tor" title="本届欧洲杯上首次出现了一位中国赞助商——海信"></a>
+<p>本届欧洲杯上首次出现了一位中国赞助商——海信</p>
+</div> <p>
+2015年1月，中国房地产大亨王健林以4500万欧元参股马德里竞技俱乐部，并在董事会中获得一席。西班牙媒体称，西甲20个球队中有16个都有中方参股或者和中国人签署了赞助合同，总金额高达10亿欧元。中国企业拥有国际米兰70%的股份，英格兰阿斯顿维拉足球俱乐部的主人也是中国人，曼联则是中国买主下一个目标。意大利前总理贝卢斯科尼刚刚宣布，他将把掌控了30年的AC米兰卖给中国投资者-一家中国国企。他提出的要求是，新主人今后两年里至少为该俱乐部投资4亿欧元。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19381302/18972785" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18972785_404,00.jpg" alt="China Wang Jianlin Wanda Group übernimmt US-Firma Legendary Entertainment" title="房地产大亨王健林"></a>
+<p>房地产大亨王健林</p>
+</div> <p>
+最后不得不提的是，瑞士领军体育营销公司盈方体育传媒集团（Infront Sports & Media)也已经掌握在中国人手中。2015年，万达集团的王健林以10.05亿欧元的价格购得该集团68.2%的股份。</p>
+<p>
+<b>来自最上层的支持</b></p>
+<p>
+中国投资者对欧洲职业足球的投资完全符合超级球迷、国家主席习近平的路线。他最大的愿望就是中国男足再次获得进入世界杯决赛圈的资格以及由中国来举办一次世界杯，甚至有朝一日中国队夺冠。2002年，中国队参加了日本和韩国举办的世界杯。因为东道主自动获得参赛资格，中国因此得到了参赛的机会。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19381302/18801975" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18801975_404,00.jpg" alt="Großbritannien Manchester David Cameron & Patrick Vieira & Xi Jinping & Khaldoon Al Mubarak" title="习近平2015年参观曼彻斯特一个足球学校"></a>
+<p>习近平2015年参观曼彻斯特一个足球学校</p>
+</div> <p>
+马德里竞技俱乐部的新董事会王健林希望来自中国的年轻球员能在欧洲参加训练，今后能进入欧洲职业联赛。2015年，中锋张稀哲加盟德甲沃尔夫斯堡队。此举被视为该俱乐部队主要赞助商大众瞄准中国市场的营销手段。不过，张稀哲没有在德甲任何一场比赛中出场，6个月后就结束了在德生涯。</p>
+<p>
+不过，张稀哲的命运却丝毫没有影响中国球迷对德国足球的热情。欧洲杯显然也是为德国作宣传的大好时机。德国驻华大使柯慕贤宣布，如果德国队进入决赛，他将再次邀请中国球迷来使馆看球。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJvu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国：中国任意拘留美国女商人违反人权</a>
 </h2>
 <p>
@@ -972,36 +1040,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJ1R?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特再发生一起自杀式炸弹袭击</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据沙特阿拉伯国家电视台报道，圣城麦地那的先知清真寺周一遭遇自杀式爆炸袭击。先知清真寺是伊斯兰教最为重要的圣地之一。</p>
-<p>
-在这一爆炸案发生前，沙特阿拉伯周一还另外发生了两起爆炸案。沙特东部城市卡提夫的一座清真寺门前发生了汽车炸弹爆炸。之后又发生了第二次爆炸。目击证人表示，他们在爆炸发生地看到遇难者的尸体。沙特官方判断卡提夫清真寺门前发生的爆炸案为自杀式袭击。</p>
-<p>
-卡提夫的居民以什叶派信徒为主。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19377693/19375715" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19375715_401,00.jpg" alt="Saudi-Arabien Selbstmordanschlag nahe US-Konsulat in Dschidda"></a>
-
-</div> <p>
-另外，本周一，美国驻沙特吉达（Dschidda）领事馆建筑物前发生一起人肉炸弹袭击事件，所幸未造成重大人员财产损失。</p>
-<p>
-沙特内政部在利雅得通报说，由于安全人员行为果断，自杀式袭击者未能接近领事馆，而只来得及在领事馆大楼对面的一家医院停车场点爆身上的炸药带。根据内政部的声明，袭击者本人炸死，两名安全人员受轻伤。</p>
-<p>
-官方媒体报道了这起"被挫败的炸弹袭击事件"，刊登了爆炸现场图片，图片上鲜血和受损汽车清晰可见。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
