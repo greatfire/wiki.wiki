@@ -332,7 +332,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJJh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨省垃圾倾倒重演：上海垃圾偷倒苏州太湖</a>
 </h2>
@@ -990,7 +990,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
