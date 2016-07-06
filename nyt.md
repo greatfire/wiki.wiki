@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">大陆警方要求林荣基返回宁波，否则将严惩</a>
+</h2>
+<p>香港媒体称，中国大陆警方要求书商林荣基返回宁波，否则他将违反假释规定，面临更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席香港七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/hillary-clinton-fbi-email-comey/" target="nyt-mirror">FBI不建议就“邮件门”起诉希拉里</a>
 </h2>
 <p>FBI局长指责克林顿的行为“极其大意”，但表示未找到她故意传送机密信息或有不当处理的证据，这两点是提起刑事指控的条件。这为希拉里的竞选之路扫清了一大障碍。                Cliff Owen/Associated Press                FBI局长詹姆斯·B·科米周二在新闻发布会上。                                    Nancy Wiechec/Reuters                    美国司法部长洛蕾塔·林奇上周表示会接受FBI的建议。                    华盛顿——联邦调查局(FBI)局长詹...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/jared-kushner-donald-trump/" target="nyt-mirror">特朗普的富二代女婿：与家族与信仰“为敌”</a>
 </h2>
 <p>35岁的库什纳是特朗普竞选中的关键人物，依靠的不是履历，而是女婿的身份。但他出身于一个长期支持民主党的显赫家族，是个正统的犹太人，这让他的参政道路充满争议。                Todd Heisler/The New York Times                贾里德·库什纳（左二）是唐纳德·J·特朗普的女婿。去年特朗普宣布参加总统竞选时，他和妻子也在场。                                    Jeff J Mitchell/Getty Images                    上月，库什纳和妻子伊万卡·特朗普在苏格兰阿伯丁的特朗普...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160705/t05well-watermelon/" target="nyt-mirror">西瓜有多好？你可能不知道</a>
-</h2>
-<p>西瓜营养丰富，除了各种维生素、钾，它含有的番茄红素有益于心血管健康，能够降低中风风险；而且它不含脂肪，水分丰富，热量低，含糖量也比许多人认为的要低。                Karsten Moran for The New York Times                                问：西瓜对人体有好处吗？有多大好处？答： 西瓜营养丰富，包括维生素A、维生素C、B族维生素和钾，但西瓜最有用的成分是番茄红素，即让西瓜呈现出深红色的那种抗氧化剂色素。一些研究表明，番茄红素可能有益于心血管健康，包括降低中风风险，并且吃西瓜可能会轻微降低血压。研究人员还对番茄红素在预防...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
