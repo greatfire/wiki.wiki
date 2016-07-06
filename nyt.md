@@ -32,7 +32,7 @@
 </h2>
 <p>香港媒体称，中国大陆警方指林荣基违法假释条例，要求他必须返回宁波，否则将施以更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关系...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">大陆警方要求林荣基返回宁波，否则将严惩</a>
 </h2>
