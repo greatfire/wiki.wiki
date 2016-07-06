@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JJvu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">联合国：中国任意拘留美国女商人违反人权</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2015年3月，56岁的美国越南裔女商人潘婉芬（Phan Sandy Phan-Gillis，又译桑迪·潘-吉利斯）在与一组贸易代表团前往澳门途中被中国当局拘留，并被指控窃取国家机密。中国外交部曾表示，该案将依照中国法律立案调查。</p>
+<p>
+联合国任意拘留问题工作小组（WGAD）上周日公布的一份报告指出，潘婉芬并未接受司法当局审判，也没有获得法律协助。该小组表示，此事件未依照"公平审判权、自由和安全的相关国际规范"处理。</p>
+<p>
+WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送往广西南部的拘留中心，并一度遭单独拘禁。该工作小组在声明中指出，潘婉芬在被拘留14个月后才获准与律师会面。</p>
+<p>
+总部设于旧金山的"中美对话基金会"周二表示，虽然联合国多次批评中国拘禁本国公民，但这是联合国任意拘留问题工作小组成立25年来首次指责中国任意拘留美国公民并伤害国际人权规范。"任意拘留"的定义是在未依照法律基础或尊重法律权益的情况下任意剥夺人身自由。</p>
+<p>
+联合国秘书长潘基文将于周四（7月7日）在北京与中国国家主席习近平会面，周五会晤中国国务院总理李克强。目前暂不清楚潘基文是否会在会晤时提起潘婉芬一案。</p>
+<p>
+联合国任意拘留问题工作小组已呼吁中方释放潘婉芬，或允许其获得法律协助。</p>
+<p>
+对话基金会创始人兼执行主任康原（John Kamm）表示，这起案件"严重破坏美中关系"，"对话基金会与WGAD、美国政府和国会成员都呼吁'立即释放'潘婉芬" 。</p>
+<p>
+<b>外国公民被控从事间谍行为</b></p>
+<p>
+休士顿国际贸易和发展委员会成员潘婉芬是目前唯一因间谍活动指控仍被中国当局拘留的美国人。除了潘婉芬外，还有其他外国公民也曾遭遇相同指控。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381194/18361248" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18361248_404,00.jpg" alt="Xue Feng " title="华裔美国地质学家薛峰曾因被控从事间谍活动在中国遭监禁7年多"></a>
+<p>华裔美国地质学家薛峰曾因被控从事间谍活动在中国遭监禁7年多</p>
+</div>
+<p>华裔美国地质学家薛峰被控从事工业间谍活动在中国遭监禁7年多，去年获释后被遣返美国。</p>
+<p>
+澳大利亚铁矿石企业力拓公司（Rio Tinto）上海首席代表、澳籍公民胡士泰（Stern Hu）2010年因受贿和窃取商业机密被判10年有期徒刑。</p>
+<p>
+此外，一对在中国边境地区辽宁省丹东经营咖啡厅的加拿大夫妇被控在华窃取国家机密。丈夫高凯文（Kevin Garratt）因涉嫌非法刺探、窃取国家秘密罪被丹东市人民检察院提起公诉。高凯文的妻子朱莉亚于2015年取保候审。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJv3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会败笔？各国议会获CETA表决权</a>
 </h2>
 <p>
@@ -82,7 +126,7 @@
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJpZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港保安局：內地刑事措施在港无法律效力</a>
 </h2>
@@ -951,61 +995,6 @@ rechts
 沙特内政部在利雅得通报说，由于安全人员行为果断，自杀式袭击者未能接近领事馆，而只来得及在领事馆大楼对面的一家医院停车场点爆身上的炸药带。根据内政部的声明，袭击者本人炸死，两名安全人员受轻伤。</p>
 <p>
 官方媒体报道了这起"被挫败的炸弹袭击事件"，刊登了爆炸现场图片，图片上鲜血和受损汽车清晰可见。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JIzP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一走皆走 一留皆留</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，英国移民部长英国移民部长詹姆斯·布罗肯希尔（James Brokenshire）周一（7月4日）在下议院说："有人建议政府现在向欧盟其它成员国承诺，允许欧盟其它国家国民在英国退出欧盟后仍然能在英国继续居留。但是在没有获得对等的保障前做出这样的承诺是十分不明智的做法。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E7%8B%AC%E7%AB%8B%E5%85%9A%E9%A2%86%E8%A2%96%E6%B3%95%E6%8B%89%E5%A5%87%E8%AF%B7%E8%BE%9E%E5%85%9A%E4%B8%BB%E5%B8%AD/a-19376071" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国独立党领袖法拉奇请辞党主席</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国脱欧阵营领导人奈杰尔·法拉奇（Nigel Farage)宣布，辞去右翼民粹主义政党英国独立党（Ukip）党主席的职务。批评者指责，脱欧导火者的悄然撤离表明，主张退欧派的不负责任和盲目性。 (04.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BC%A6%E6%95%A6%E4%B8%87%E4%BA%BA%E7%A4%BA%E5%A8%81%E6%8A%97%E8%AE%AE%E5%85%AC%E6%8A%95%E7%BB%93%E6%9E%9C/a-19373991" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 伦敦万人示威抗议公投结果</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国“退盟”公投结果能否翻案？对此英国政治高层明确表示不可能。但是周六（7月2日），伦敦街头又有数以万计的人游行示威，反对英国退出欧盟。
-(02.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F%E6%97%85%E6%B8%B8%E4%B8%9A%E9%9A%BE%E9%80%83%E5%86%B2%E5%87%BB/a-19360328" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国退盟：旅游业难逃冲击</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>从长远的眼光来看，英国退欧将对旅游业带来冲击。无论是英国旅游业或受到英国人青睐的旅游胜地，都可能因此蒙受损失。 (02.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-英国退出欧盟的公投结束后，有关在欧盟生活的英国人以及在英国生活的欧盟成员国公民未来去留的问题也就随之成为一个政治议题。按照目前的规定，欧盟成员国公民可在欧盟范围内自由通行、居住、就业和读书。</p>
-<p>
-布罗肯希尔也表示，英国仍然继续欢迎欧盟公民。</p>
-<p>
-英国真正退出欧盟还需要数年时间。在野党一些政治家提出英国政府应该确保在英国生活的300万欧盟公民的居留权。</p>
-<p>
-工党议员斯图尔特（Gisela Stuart）表示不应该把在英国生活的欧盟成员国公民当作讨价还价的筹码。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
