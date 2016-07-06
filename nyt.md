@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">那些令公众和专家产生分歧的“健康”食物</a>
+</h2>
+<p>如果用横轴展示普通人对食品营养价值的评估，纵轴展示营养学家的版本，会惊讶地发现他们对一些常见的“健康”食物，如酸奶、谷物、寿司、豆腐，持有非常不同的看法。                                                                                                                                                                                                                               ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160706/snapchat-snow-korea/" target="nyt-mirror">中国修建“防火长城”为韩国社交应用带来机会</a>
 </h2>
 <p>与Snapchat一样，Snow为用户提供各式滤镜，还可以添加狗耳朵、炸鸡等。风靡美国的应用曾经意味着在海外也获得成功。但如今中日韩迅速就可以攻占市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                                                        Snow（右）与Snapchat（左）里的警察滤镜。                                                        ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉奇“功成身退”</a>
 </h2>
 <p>法拉奇近20年来一直致力于推动英国离开欧盟，目标达成后，他宣布辞去独立党领袖职位。他被批评者有种族主义和仇外心理，但善于使用直率的政治话语吸引右翼保守派。                Peter Nicholls/Reuters                本周一，右翼民粹主义政党英国独立党领袖奈吉尔·法拉杰宣布辞去党内职务。他说自己让英国脱欧的政治抱负已经实现。                伦敦——他花了近20年的时间来推动英国离开欧盟，这个目标实现之后，现在他要功成身退了。奈吉尔·法拉奇(Nigel Farage)可能是强行推动英国脱欧公投的政界人士中最积极的一位，本周一他宣布辞去右...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉杰“功成身退”</a>
-</h2>
-<p>法拉杰近20年来一直致力于推动英国离开欧盟，目标达成后，他宣布辞去独立党领袖职位。他被批评者有种族主义和仇外心理，但善于使用直率的政治话语吸引右翼保守派。                Peter Nicholls/Reuters                本周一，右翼民粹主义政党英国独立党领袖奈吉尔·法拉杰宣布辞去党内职务。他说自己让英国脱欧的政治抱负已经实现。                伦敦——他花了近20年的时间来推动英国离开欧盟，这个目标实现之后，现在他要功成身退了。奈吉尔·法拉杰(Nigel Farage)可能是强行推动英国脱欧公投的政界人士中最积极的一位，本周一他宣布辞去右...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
