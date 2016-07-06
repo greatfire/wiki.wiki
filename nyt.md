@@ -32,7 +32,7 @@
 </h2>
 <p>香港媒体称，中国大陆警方指林荣基违法假释条例，要求他必须返回宁波，否则将施以更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关系...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">大陆警方要求林荣基返回宁波，否则将严惩</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>FBI局长指责克林顿的行为“极其大意”，但表示未找到她故意传送机密信息或有不当处理的证据，这两点是提起刑事指控的条件。这为希拉里的竞选之路扫清了一大障碍。                Cliff Owen/Associated Press                FBI局长詹姆斯·B·科米周二在新闻发布会上。                                    Nancy Wiechec/Reuters                    美国司法部长洛蕾塔·林奇上周表示会接受FBI的建议。                    华盛顿——联邦调查局(FBI)局长詹...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/china-pigs-floods/" target="nyt-mirror">中国南方洪灾，上演“救猪总动员”</a>
 </h2>
@@ -62,13 +62,13 @@
 </h2>
 <p>日本出于全球贸易和世界格局的考虑，以及对英国的认同感，对英国退出欧盟深感担忧。但中国领导人却很可能乐见一个更加“分裂”、更加多元化的西方世界。                Eugene Hoshiko/Associated Press                英国退欧公投后，在东京一家证券公司的屏幕上显示的汇率。                6月23日，即英国举行公投，选择要不要脱离欧盟的那一天午后，我从北京飞回到了东京。从下午到晚上，在沿着街道播放的电视上、地铁候车道的报亭、与媒体、企业界的朋友聊天等场合，赤裸裸地感觉到，日本社会非同寻常地关注英国公投的结果，以及欧洲乃至世界局势从...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/china-internet-social-media/" target="nyt-mirror">网信办：社交媒体消息不能直接刊发</a>
 </h2>
 <p>国家网信办发通知，严禁新闻网站未经核实将社交工具等网络平台上的内容直接作为新闻报道刊发。评论认为，这是习近平政府进一步收紧新闻采编空间的表现。                Kevin Frayer/Getty Images                四川省的一位村民在阅读手机上的新闻。                 北京——下面这些中国新闻报道的题材有什么共同点？• 中国东北农村的道德标准沦丧。• 湖南省长沙市公交车纵火案。• 上海女子逃离男友南方老家年夜饭，因为吃的东西太差。有很大权力的国家互联网信息办公室对这些报道的判断是，它们都来自社交媒体上传播的虚假信息，网信办的任务是审查网上...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/nigel-farage-ukip-brexit/" target="nyt-mirror">英国退欧主将法拉奇“功成身退”</a>
 </h2>
