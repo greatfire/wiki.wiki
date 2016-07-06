@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">中国警方要求林荣基返回大陆，否则将严惩</a>
+</h2>
+<p>香港媒体称，中国大陆警方指林荣基违法假释条例，要求他必须返回宁波，否则将施以更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关系...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">大陆警方要求林荣基返回宁波，否则将严惩</a>
 </h2>
 <p>香港媒体称，中国大陆警方要求书商林荣基返回宁波，否则他将违反假释规定，面临更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席香港七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/hillary-clinton-fbi-email-comey/" target="nyt-mirror">FBI不建议就“邮件门”起诉希拉里</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/branding-day-fading-elsewhere-is-still-a-ritual-in-colorado/" target="nyt-mirror">给牛犊打烙印，美国西部不褪色的传统</a>
 </h2>
 <p>虽然给牲畜打上烙印的过程被指太残忍，但在美国西部的一些牧场，牛仔们担心科技正在威胁他们安身立命的技能和对繁重工作近乎宗教般的投入，而坚持采用传统的烙印方式。                Nick Cote for The New York Times                本月，在科罗拉多州克罗利县比尔·格雷的牧场，人们正在用烧好的烙铁给一头小牛打烙印。                                    Nick Cote for The New York Times                    利昂·莱昂纳德（左），正在画烙印图案。要将图案印在牛身上，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160705/jared-kushner-donald-trump/" target="nyt-mirror">特朗普的富二代女婿：与家族与信仰“为敌”</a>
-</h2>
-<p>35岁的库什纳是特朗普竞选中的关键人物，依靠的不是履历，而是女婿的身份。但他出身于一个长期支持民主党的显赫家族，是个正统的犹太人，这让他的参政道路充满争议。                Todd Heisler/The New York Times                贾里德·库什纳（左二）是唐纳德·J·特朗普的女婿。去年特朗普宣布参加总统竞选时，他和妻子也在场。                                    Jeff J Mitchell/Getty Images                    上月，库什纳和妻子伊万卡·特朗普在苏格兰阿伯丁的特朗普...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
