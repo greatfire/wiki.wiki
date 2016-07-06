@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKCI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一夜成中国"网红"的质检平台</a>
 </h2>
@@ -322,7 +322,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JK3U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">环太平洋军演开幕 中国参加“低敏感”项目</a>
 </h2>
@@ -544,7 +544,7 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJpZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港保安局：內地刑事措施在港无法律效力</a>
 </h2>
