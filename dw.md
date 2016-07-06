@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JK6l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林祖恋家属拒绝官方指定律师</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）6月17日，广东汕尾市乌坎村党委书记、村委会主任林祖恋被警方以涉嫌受贿罪带走。3天后，汕尾人民检察院作出通报，并播放了林祖恋供认收受贿赂的视频。期间，据了解该案的刘晓原律师称，林祖恋的家属为其聘请了律师，但遭到警方的拒绝。</p>
+<p>
+7月6日，林祖恋妻子杨珍在网上发表声明，指汕尾人民政府为林祖恋聘请了律师，但林祖恋涉案并不在"法律援助"条款的权限之内。家属认为"完全有经济能力为其聘请律师，因而不需劳烦政府耗费为林祖恋聘请律师。"家属强调，"当局指派的2位律师的任何意见或辩护，林祖恋本人或其近亲属均不予认可。"</p>
+<p>
+刘晓原律师对德国之声表示认同林祖恋家属的说法："法律援助一条在刑事法方面只适用于那些经济条件特别差、没有聘请律师经济能力的人；再者就是死刑案件，如果当事者或家属不聘请律师，办案机关便要指定律师。而林祖恋的案子显然不属于法律援助范畴。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381867/15785815" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15785815_401,00.jpg" alt="China Wukan Kommunalwahl" title="林祖恋在2012年初当选乌坎村委会主任"></a>
+<p>林祖恋在2012年初当选乌坎村委会主任</p>
+</div> <p>
+香港媒体此前报道，汕尾市检查院称收到通举报指林祖恋贪污，在2012年出任乌坎村党总支书记及村委会主任期间收受职务便利，数额巨大，行为触犯刑法。据自由亚洲电台的消息，汕尾当局指责林祖恋插手乌坎学校塑胶跑道工程，从42万元人民币费用中收受8万元回扣。</p>
+<p>
+林祖恋在汕尾检察院播放的"认罪视频"中说："由于自己对于法律事实的淡薄和无知，在民生工程中收受了各项目回扣，以及在村集体购买资产中也收受了巨大的回扣，这点是我最大的犯罪行为……我在这个问题上一定如实地向检察机关投案自首，对这点我会如实坦白地交待"。林祖恋目前已被免去乌坎村党总支部书记职务，其受贿问题正受到进一步侦办。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="zh" dir="ltr">乌坎原村委书记林祖恋夫人及两孙发表公开声明，拒绝政府协助且不会承认政府安排的两名律师代为抗辩，亲属有经济能力为林祖恋聘律师。早前明报披露陆丰市委派两名广州律师，省律协副会长王波及汕尾人大代表方振宏 图: 林祖恋夫人手拿声明 <a href="https://twitter.com/hashtag/%E4%B9%8C%E5%9D%8E?src=hash">#乌坎</a> <a href="https://t.co/n0S4MYUBgS">pic.twitter.com/n0S4MYUBgS</a></p>— 东邪西毒 (@gzdxxd) <a href="https://twitter.com/gzdxxd/status/750352236899766274">2016年7月5日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+林祖恋是乌坎村在2011年11月风波之后被村民一人一票选举出的村委会主任。但这些年来，引发乌坎事件的征收土地的问题仍未能解决。据港媒报道，本来林祖恋计划就在他被警方带走的那个周末，召开村民大会，讨论遗留的土地问题，组织大家集体上访。林祖恋在被抓的数天前发表过一封公开信，表示要进行一次新的大型抗议活动追讨土地流失问题。<br></p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JK5H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南非“刀锋战士”被改判六年监禁</a>
 </h2>
 <p>
@@ -959,71 +997,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJ09?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯央行已开始储备人民币</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 俄央行本周一(7月4日)透露了上述消息。一名发言人称，截至2015年底，人民币在央行外汇储备中占比0.1%。而在去年9月底，俄罗斯央行一揽子储备货币中还没有人民币的影踪。</p>
-<p>
-目前，只有少数国家的央行将人民币作为储备货币，其中绝大多数都是亚洲国家。</p>
-<p>
-自从2014年乌克兰危机爆发、俄罗斯遭受西方国家制裁以来，俄中关系不断升温。就在6月底，俄罗斯总统普京刚刚访问了中国。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19377613/18884887" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18884887_401,00.jpg" alt="IMF Scheine chinesisches Yuan"></a>
-
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/imf%E6%94%B9%E9%9D%A9%E4%B8%AD%E5%9B%BD%E5%BD%B1%E5%93%8D%E5%8A%9B%E5%B0%86%E5%A4%A7%E5%A2%9E/a-18929573" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">IMF改革：中国影响力将大增</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际货币基金组织终于要开始改革。早在5年前，这些改革计划就被作为一个划时代的行动获庆贺，但是直到现在才逐渐得到落实。改革将让中国为首的新兴国家获得更大影响力。
-(19.12.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%85%B3%E4%BA%8E%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE-%E4%BD%A0%E4%B8%8D%E5%BE%97%E4%B8%8D%E7%9F%A5%E7%9A%84%E5%85%AD%E4%BB%B6%E4%BA%8B/a-18884068" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">关于人民币“入篮” 你不得不知的六件事</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际货币基金组织执行董事会周一讨论人民币加入特别提款权的相关事宜。不出所料，人民币正式成为第五种世界储备货币。对全球经济格局来说，会产生怎样的影响呢？ (30.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%B0%91%E5%B8%81%E5%85%A5%E7%AF%AE%E7%9A%84%E5%A4%9A%E9%87%8D%E6%84%8F%E4%B9%89/a-18884138" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人民币“入篮”的多重意义</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周一，国际货币基金组织(IMF)执行董事会在华盛顿会议上做出决定，从明年起，将人民币纳入特别提款权(SDR)货币篮。人民币"入篮"有怎样的意义？对人民币国际化进程又有何种影响？ (30.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-俄央行一名女发言人指出，目前，由于人民币还没有被正式纳入国际货币基金组织特别提款权一揽子货币，因此人民币还没有取得俄罗斯的官方储备货币地位。不过，国际货币基金组织已经在去年11月决定在2016年10月吸纳人民币"入篮"；这也被视为中国经济实力上升的重要里程碑。</p>
-<p>
-根据去年年底的数字，俄央行的外汇储备中比重最大的是美元资产，占47.5%；欧元占37%，英镑占9.9%。此外，还有加拿大元、日元、澳元等外汇资产。</p>
-<p>
-为了尽可能减轻制裁等外部因素带来的不利影响，俄罗斯正努力使其央行储备多样化。除了外汇，俄罗斯央行还购入了一些黄金资产。而俄罗斯经济近期正在趋于稳定。去年，受国际油价下跌、西方制裁等多重因素的影响，俄罗斯经济衰退了3.7%。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
