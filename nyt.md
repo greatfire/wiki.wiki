@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/hillary-clinton-obama/" target="nyt-mirror">奥巴马为希拉里助选：没人比她更有资格</a>
+</h2>
+<p>奥巴马首次在今年的竞选活动中亮相，表达了对希拉里的全力支持，称赞她是“敢于面对未来的总统候选人”。希拉里则将奥巴马与特朗普作比较，批评后者无法胜任总统之职。                Doug Mills/The New York Times                总统奥巴马与希拉里·克林顿周二在北卡罗来纳州进行竞选活动。                北卡罗来纳州夏洛特——本周二，奥巴马首次在今年的竞选活动中亮相，表达了对希拉里·克林顿(Hillary Clinton)的全力支持。仅仅几个小时之前，联邦政府官员批评了克林顿在处理电子邮件问题上的“大意”，但认为不需要提出指控。在这...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160706/a-sad-day-for-punchers-blackberry-to-discontinue-its-last-keyboard-phone/" target="nyt-mirror">实体键盘终成绝唱：黑莓经典款将停产</a>
 </h2>
 <p>对黑莓的死忠粉来说，这是一个令人悲伤的消息：黑莓宣布停产最后一款拥有标志性实体键盘的手机。黑莓手机业务持续亏损，其他基于黑莓10操作系统的机型命运悬而未决。                Brendan Mcdermid/Reuters                黑莓的首席执行官程守宗手持黑莓经典款。                周二，艰难挣扎的加拿大智能手机制造商黑莓(BlackBerry)大幅度改变一贯路线，宣布停止生产最后一款拥有该公司标志性实体键盘和触控板的手机。“有时放弃很难，”黑莓的首席运营官兼电子设备总经理拉尔夫·皮尼(Ralph Pini)在公司博客上宣布黑莓经典(Bla...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160705/trump-trade-and-workers/" target="nyt-mirror">特朗普攻击中国是为了美国劳工？</a>
 </h2>
 <p>特朗普就经济政策再次向中国开炮。他做出的每个事实性论断几乎都是错的。以强硬态度对待外国人并撕毁贸易协议，并不能让美国重回伟大。                    Fred R. Conrad/The New York Times                    保罗·克鲁格曼                     上周，唐纳德·特朗普(Donald Trump)就经济政策发表了演讲。他做出的每个事实性论断几乎都是错的，但我并不打算逐条加以批驳，而是想要讨论其基本要旨：这位候选人声称，他站在美国劳工一边。当然了，大家都这么说。但特朗普经济学已经超越了共和党通常的主张——即对企业和富人...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160705/elie-wiesel-auschwitz-survivor-and-nobel-peace-prize-winner-dies-at-87/" target="nyt-mirror">从纳粹集中营走出来的诺奖得主威塞尔去世</a>
-</h2>
-<p>埃利·威塞尔是纳粹集中营的一名幸存者。获救后，他通过文学作品为“二战”中被屠杀的犹太人发声，并于1986年获得诺贝尔和平奖。威塞尔于上周六去世，享年87岁。                Neal Boenzi/The New York Times                                                    Bjoern Sigurdsoen/NTB, via Associated Press                    1986年在获得诺贝尔和平奖之后，埃利·威塞尔（中）和妻子玛丽昂，儿子什洛莫·埃利沙还有挪威诺贝尔委员会主席埃吉尔・阿尔维...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
