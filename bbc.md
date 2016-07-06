@@ -69,7 +69,7 @@
 </h2>
 <p>美国白宫表示，总统奥巴马因要出席女儿的毕业典礼，将缺席“拳王”穆罕默德·阿里的追思会。</p>
 <p>
-	<small> ============== 28天前</small>
+	<small> ============== 29天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160608_panama_president_chinese" target="bbc-mirror">巴拿马总统为非法滞留中国公民开绿灯</a>
 </h2>
