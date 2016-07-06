@@ -173,7 +173,7 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJlB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾总统：要对话，不要开战</a>
 </h2>

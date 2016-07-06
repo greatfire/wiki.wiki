@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿的保密措施太苛刻，还是希拉里太大意？</a>
+</h2>
+<p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括负责管理它们的人，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/hillary-clinton-obama/" target="nyt-mirror">奥巴马为希拉里助选：没人比她更有资格</a>
 </h2>
 <p>奥巴马首次在今年的竞选活动中亮相，表达了对希拉里的全力支持，称赞她是“敢于面对未来的总统候选人”。希拉里则将奥巴马与特朗普作比较，批评后者无法胜任总统之职。                Doug Mills/The New York Times                总统奥巴马与希拉里·克林顿周二在北卡罗来纳州进行竞选活动。                北卡罗来纳州夏洛特——本周二，奥巴马首次在今年的竞选活动中亮相，表达了对希拉里·克林顿(Hillary Clinton)的全力支持。仅仅几个小时之前，联邦政府官员批评了克林顿在处理电子邮件问题上的“大意”，但认为不需要提出指控。在这...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160705/germany-china-midea-kuka-technology-robotics/" target="nyt-mirror">美的收购德国机器人公司在德遭遇政治阻力</a>
 </h2>
 <p>美的斥资12亿欧元，购得机器人公司库卡约1/4股份，距离接管该公司更近一步。这可能成为最大一宗中国公司对德企收购案。中国收购德国工业技术的势头在德国引发不安。                Shizuo Kambayashi/Associated Press                德国库卡公司的机器人去年在东京机器人展会上。库卡制造的机器人已经帮助拥有约10万员工的美的减少了人员数量，美的正努力在更多的生产线上推进自动化。                香港——中国一家家电制造商已经达成了一项13亿美元的协议，距离接管一家德国机器人公司更进了一步。这个拟议中的交易引发了德国的担心，中国...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160705/trump-trade-and-workers/" target="nyt-mirror">特朗普攻击中国是为了美国劳工？</a>
-</h2>
-<p>特朗普就经济政策再次向中国开炮。他做出的每个事实性论断几乎都是错的。以强硬态度对待外国人并撕毁贸易协议，并不能让美国重回伟大。                    Fred R. Conrad/The New York Times                    保罗·克鲁格曼                     上周，唐纳德·特朗普(Donald Trump)就经济政策发表了演讲。他做出的每个事实性论断几乎都是错的，但我并不打算逐条加以批驳，而是想要讨论其基本要旨：这位候选人声称，他站在美国劳工一边。当然了，大家都这么说。但特朗普经济学已经超越了共和党通常的主张——即对企业和富人...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
