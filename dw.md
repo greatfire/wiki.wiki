@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JK9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度总理访非意在平衡中国影响力？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）印度总理莫迪本周将访问非洲四国，这是印度领导人34年来首次造访这片土地。莫迪周四首先将造访莫桑比克，接着前往南非、坦桑尼亚及肯尼亚。</p>
+<p>
+政治分析家强德（Manish Chand）对法新社表示，随着莫迪出访，印度的外交触手将前所未有地延伸至非洲，也反映出印度相当重视与崛起地区的多层次关系。</p>
+<p>
+与此同时，印度外交部试图淡化有关印度意在抗衡中国对非洲影响力的说法，并表示印度从未忽视非洲的重要性。印度外交部官员辛哈（Amar Sinha）表示，莫迪此行预定与四个非洲国家签订多项协议。</p>
+<p>
+辛哈指出，这些国家一直是印度在印度洋的海洋邻国，也是印度对非洲出口及贸易的途径。海洋安全是双方存在共同利益的领域。此外，在非洲地区也有大量印度移民，其中有8万人在肯尼亚，5万人生活在坦桑尼亚、2万人在莫桑比克，另外有超过100万印度裔人士生活在南非。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19382041/18895346" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18895346_401,00.jpg" alt="China Südafrika Xi mit Zuma und Mugabe in Johannesburg" title="中国与非洲各国的合作日益深入"></a>
+<p>中国与非洲各国的合作日益深入</p>
+</div> <p>
+辛哈称："印度和非洲的关系如同一条河流的两岸，虽然被隔开，但从未分散。我们试图搭建起桥梁。"他强调，非洲是一个庞大的大陆，需要大量的发展援助以及基础设施建设，任何人都能投入其中。</p>
+<p>
+印度金德尔全球大学国际事务学院院长休利亚（Sreeram Chaulia）表示，在对非洲影响力上，印度与中国之间并不存在竞争。他对美联社指出，中国将目光集中在铁路、港口和高速公路建设等大型基础设施项目上；印度则能帮助非洲开发中小型工业，并在教育、健康、农业领域上发展人力资源。他分析称："印度需要资金建设本国的基础建设。"</p>
+<p>
+辛哈强调，能源以及食品安全将是莫迪此行的关注重点之一。他表示，莫桑比克假以时日将成为继卡塔尔和澳大利亚之后，全球第三大天然气出口国。此外，印度还希望与非洲国家签署民航协议，实现印度、非洲直航。迄今为止，没有任何印度航空公司的航班直飞非洲。</p>
+<p>
+<b>志同道合的盟友</b></p>
+<p>
+在周五和周六访问南非期间，莫迪将与南非总统祖马及其他高层官员会晤，并预定访问约翰尼斯堡、彼德马里茨堡以及德班。本周五，莫迪将在约翰斯尼堡体育场发表演说。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19382041/19263159" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19263159_404,00.jpg" alt="Jacob Zuma Staatspräsident Südafrika" title="莫迪将与南非总统祖马会晤"></a>
+<p>莫迪将与南非总统祖马会晤</p>
+</div>
+<p>值得关注的是，南非正呼吁联合国安理会进行改革，而印度则谋求成为联合国常任理事国，这使得双方成为志同道合的"天然盟友"。印度和非洲人口的总和占全球人口的三分之一，但印度及非洲国家皆非安理会常任理事国。如今的安理会常任理事国席位由中国、俄罗斯、美国、英国和法国占据。</p>
+<p>
+政治分析家强德指出，南非被视为非洲的代表，它是金砖国家的一部分，也带动全球政策讨论。</p>
+<p>
+印度如今是南非第六大贸易伙伴，2015年至2016年的双边贸易额达到53亿美元。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JK80?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">官方报告：布莱尔当年草率决定参与伊战</a>
 </h2>
 <p>
@@ -946,74 +998,6 @@ rechts
 <p>
 迪士尼动画片开头的城堡原型——
 <a href="http://dw.com/zh/%E5%A4%A9%E6%B4%A5%E9%9D%92%E5%B9%B4%E5%9C%A8%E5%BE%B7%E5%9B%BD%E4%B8%BE%E8%A1%8C%E7%AB%A5%E8%AF%9D%E8%88%AC%E5%A9%9A%E7%A4%BC/a-5716765">新天鹅堡</a>是很多中国游客来德国旅游的必经之地。当地警方指出，经常发生游客没有按照集合时间准时归队的现象，但是失踪时间这么久还是第一次。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJAJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">库卡两大股东齐抛售 美的收购案接近尾声</a>
-</h2>
-<p>
-<p>
-（德国之声中文网 ）中国家电生产商美的收购德国机器人巨头库卡的计划已接近实现。周一，库卡第二大股东、企业家F.罗赫（ Friedhelm Loh）宣布，他所持有的库卡10%的股份已全部出售给了美的。罗赫告诉《商报》，他于上周四做出这一出售决定，次日便将之付诸行动了。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E5%A4%A7%E8%82%A1%E4%B8%9C%E5%90%91%E7%BE%8E%E7%9A%84%E5%87%BA%E5%94%AE251%E7%9A%84%E8%82%A1%E4%BB%BD/a-19374957" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡大股东向美的出售25.1%的股份</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国企业收购德国机器人制造商库卡股份的交易取得进一步进展。库卡大股东弗伊特（Voith）家族集团周日宣布，将向中国家电企业美的集团出售其持有的25.1%的股份。 (03.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E7%90%86%E7%9B%91%E4%B8%A4%E4%BC%9A%E5%9D%87%E5%BB%BA%E8%AE%AE%E8%82%A1%E4%B8%9C%E5%90%91%E7%BE%8E%E7%9A%84%E5%87%BA%E5%94%AE%E8%82%A1%E7%A5%A8/a-19365273" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡理监两会均建议股东向美的出售股票</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美的收购库卡事宜又朝前迈进一步。库卡建议股东向美的出售股票，工会也打出绿灯放行。 (29.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E7%9A%84%E5%85%AC%E5%B8%83%E6%8A%A5%E4%BB%B7-%E6%AF%8F%E8%82%A1115%E6%AC%A7%E5%85%83%E6%94%B6%E8%B4%AD%E5%BA%93%E5%8D%A1/a-19335859" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美的公布报价 每股115欧元收购库卡</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美的集团周四正式启动对库卡公司的收购要约，目标是持有其30%以上的股份。这一德国机器人制造商随即表示，将在两周之内作出回复。自从美的表现出收购意向开始，围绕库卡该不该被一家中国企业控制的争议就始终没有平息。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此前，库卡的最大股东、科技公司弗伊特（Voith）也已全部抛售了25.1%的库卡股份。这样，美的加上原先就已持有的13.5%的股份，已达到库卡股份的48.5%占有率，离绝对多数控股只差一小步。目前库卡小股东出售股票的情形如何，媒体还没有透露。库卡之前曾宣布，此次收购的最低目标是完成30%的持有率，目前看，这一最低限早已突破。</p>
-<p>
-美的公开报价并收购库卡股份的期限持续到今年7月15日。美的对每股的报价为1.15欧元，弗伊特希望本次出售行动能带来12亿欧元的盈利，罗赫的盈利将是5亿欧元。后者对媒体强调，在整个决策的过程中，没有同弗伊特进行过协商，"协调行动没有丝毫意义，每个股东都必须出于自己利益的考虑做出决定。"</p>
-<p>
-<b>库卡总裁也出售一半股份</b></p>
-<p>
-库卡理事会上周表示，同美的达成的投资协议对公司非常有利，美的在库卡的投资义务将持续到2023年，即7年半时间，而这类收购的一般投资期限则为3至5年。上周双方签署合同后，库卡管理层即向股东做出出售股份的建议。6月底理事会对此表决时，10票赞成，2票弃权，这一基础上决定也就容易形成。库卡总裁劳伊特（Till Reuter）对媒体说，他本人也将出售所持有库卡股份的一半。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19378243/19212520" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19212520_404,00.jpg" alt="Deutschland Eröffnungsrundgang Hannover-Messe Merkel Obama" title="2016年汉诺威工业博览会上默克尔同奥巴马在库卡展位"></a>
-<p>2016年汉诺威工业博览会上默克尔同奥巴马在库卡展位</p>
-</div> <p>
-库卡出售案的反对者则担心，德国的国家利益会由此受到损害，毕竟库卡是工业4.0的领军人，未来科技的先行者。不过，直到目前还没有来自欧洲方面的投资要约。</p>
-<p>
-<b>工会对两大股东的抛售表失望</b></p>
-<p>
-在库卡的两大主要股份东先后撤离后，工会方表示失望。工会并非反对美的的收购，而是开放了绿灯，其原因之一是库卡在德国南部的工业基地将至少保住了7年多，在此期间不会出现大规模裁员的现象。但工会希望大股东不被中方的报价所诱惑，坚守目前的地位。五金工会在库卡总部所在地奥格斯堡的全权代表、库卡公司监事会副主席雷派克（ Michael Leppek）对德新社说，"我本希望大股东起着稳定的作用，我们会一同将库卡带向成功。"</p>
-<p>
-雷派克认为，库卡收购案将掀起一场重要的讨论，即政界能否干预、有怎样的干预可能？人们应该采取怎样的防护措施，以避免这样的收购案今后不再重演？</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
