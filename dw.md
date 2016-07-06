@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JKoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场交易恐难逃流产厄运</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德新社报道， 莱法州内政秘书施特希（Randolf Stich)得知，
+<a href="http://dw.com/zh/%E8%8E%B1%E6%B3%95%E5%B7%9E%E6%94%BF%E5%BA%9C%E6%B4%BE%E5%9B%A2%E8%B0%83%E6%9F%A5%E4%B8%8A%E6%B5%B7%E7%9B%8A%E8%B0%A6%E5%85%AC%E5%8F%B8/a-19379594">上海益谦贸易公司</a>（SYT）到目前为止并没有向相关部门递交购买哈恩机场股份的申请。这与该公司之前的说法不符。另外，益谦提供的文件中存在疑点。该公司没有在规定期限内支付一笔款项，因此上个星期这笔合约已被暂时叫停。</p>
+<p>
+大约一个月前，莱法州政府对外表示，财政状况不佳的法兰克福-哈恩机场将出售给来自上海的益谦贸易公司，整个机场的出售价格大约是1000万欧元。 </p>
+<p>
+这家名不见经传的公司引起人们的怀疑。西南广播电视台的记者实地走访，在益谦公司的法定地址只看到一个根本没挂公司牌子的简陋的办公室。益谦公司的一名代表声称，该公司很快将从蒂森克虏伯得到一个大项目，但蒂森克虏伯称根本不知道这回事。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19384576/19347613" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19347613_404,00.jpg" alt="Frankfurt Hahn Flughafen Yu Tao Chou und Kyle Wang" title="上海益谦公司的代表Kyle Wang(左）及公司发言人Yu Tao Chou"></a>
+<p>上海益谦公司的代表Kyle Wang(左）及公司发言人Yu Tao Chou</p>
+</div>
+<p>路透社指出，莱法州正在考虑另外两家投资方的收购报价。两家公司已经做好洽谈的准备。该州内政部长勒温茨（Roger Lewentz）表示："我相信哈恩机场会拥有未来。"</p>
+<p>
+其中一家公司是前德国莱法州经济秘书Siegfried Englert参与的ADC GmbH，另外一家是中美合资企业。</p>
+<p>
+哈恩机场的股份82%属于莱法州，其余18%属于毗邻的黑森州。虽然莱法州已和益谦贸易公司签署了收购合同，不过这项合约还需得到该州州议会的批准。</p>
+<p>
+莱法州女州长德莱尔女士（Malu Dreyer）如今也被卷入事件，本周四，该州州议会的相关特别会议上，她将就收购事件发表讲话并回答问题。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JKCI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一夜成中国"网红"的质检平台</a>
 </h2>
 <p>
@@ -557,7 +591,7 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJlB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾总统：要对话，不要开战</a>
 </h2>
@@ -913,113 +947,6 @@ rechts
 据中青在线报道，上海市绿化和市容管理局本周二（7月5日）称，该局已成立专项工作组，全力配合苏州警方及相关管理部门调查。同时，派专人赴苏州现场调查取证，将依法依规严肃处理相关责任人。</p>
 <p>
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJKR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">独家专访：林荣基讲述被跟踪过程</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在内地被拘禁近8月的铜锣湾书店店长林荣基, 原定出席七一游行中并担任领头角色, 却于当天早上透过帮助他的民主党议员涂谨申向外宣布, 基于个人安全受到威胁而取消游行及媒体的访问。林荣基于7月2日接受德国之声独家访问, 是自他取消游行后至今唯一一次接受媒体访问。访问中他讲述被跟踪的过程经过, 以及对将来的初步意向及计划。<br><br>
-德国之声: 你原定出席七一游行, 并会带头领军, 然而之后却取消出席, 并透过涂议员向外转述你被跟踪, 个人安全受到威胁。个中到底发生怎么事情, 令你作出这个决定?<br><br>
-林荣基: 事情经过是这样的。六月三十晚上, 我的姐夫向我透露, 有附近的街坊告诉他. 我于六月二十九日晚上回家时, 背后有4名人士近距离跟踪我, 由于我当时并不知情, 当我进入大厦门闸后, 那4个人不能进内, 站在铁闸外, 似乎在观察我住在那个楼层. 这个消息对我来说是很大的震撼, 因为过去他们都只是远距离的监视, 但现在变成了贴身的跟踪, 基于个人的安全的忧虑, 第二天早上我便通知涂谨申议员我不出席游行了。<br><br>
-德国之声: 你认为跟踪你的人是什么人? 你担心他们会怎样对付你? 跟踪对你构成怎样的威胁?<br><br>
-林荣基: 我相信跟踪我的人是内地的公安。 因为香港的警方不会这样做的。他们(内地的执法部门)曾经跨境执法, 我担心他们会重覆运用这个手段。 事实上, 过去几天我去警署报案时, 曾经有摩托车一直跟随我们的车辆, 我和涂谨申议员都可以清楚看到摩托车的车牌号码. 再加上六月二十九日那个晚上, 街坊告诉我姐夫, 他们目击四名跟踪者, 甚中一人是乘摩托车离开的, 这说明整件跟踪事件不是巧合的。这对我构成很大的威胁, 担心个人的安全。<br><br>
-德国之声: 他们有否跟你说话? 或言语上做出恐吓?<br><br>
-林荣基: 他们只是跟踪, 但已构成我很大很威胁, 因为早前他们只是远距离的监视, 但今次是贴身的, 而且是四个人这么多, 不是一两个。<br><br>
-德国之声: 六月三十日之后你去了哪里, 藏身在什么地方?<br><br>
-林荣基: 我去了一个可以住的地方, 昨晚(七一晚上) 我去了一个十多年没见面的朋友家里暂住下来. 将来如果被逼要离开的话, 就可能去台湾, 不过这是后话了。<br><br>
-德国之声: 现在你的感到安全吗, 仍然感到受威胁吗? 为什么仍然愿意接受我们的访问?<br><br>
-林荣基: (我感到)不大安全, (接受访问) 值得呀, 感谢你们传媒。<br><br>
-我原本是一个无忧无虑的香港人, 因为透露了一些真相, 我的生活受到很大的干扰, 我开始担心自己的个人安全。如果我继续留在香港, 我要提防我的安全受到威胁, 即是我已经失去了免于恐惧的自由。<br><br>
-德国之声：取消出席七一游行, 对你来说是一个困难的决定吗?<br><br>
-林荣基: 香港是公民社会, 香港人也是很明白事理的, 今日发生在我身上的事可能另一天也会同样发生在他们身上, 之前我已经作出呼吁。所以对我来说这不是很难的决定。<br><br>
-德国之声： 你决定出来开记者招待会时, 有没有机会与你内地的女朋友商量或知会她? 她和李波都出来指责你说话不诚实, 你可担心她情况?<br><br>
-林荣基: 我的女朋友及李波都是被迫说着违心的话, 这个我完全谅解, 也不会和他们对质, 每一次对质都是对他们一次伤害。<br><br>
-他们(指中央专案组)一直都不让我联络她(女朋友), 由过关到宁波再到韶关整整8个月都不允许我联络她。我曾经在回到香港那一天, 偷偷地致电她, 但她的手机原来已停止服务。 我相信她的罪名不是太严重的, 因为她只是帮我转寄书而已, 现在保释候审, 相信判刑不会太重, 她仍会有自由的。但唯一的问题是我不能再和她一起了。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B8%AF%E5%BA%9C%E5%B0%86%E6%B4%BE%E4%BB%A3%E8%A1%A8%E5%9B%A2%E4%B8%8A%E4%BA%AC%E6%A3%80%E8%AE%A8%E4%B8%AD%E6%B8%AF%E9%80%9A%E6%8A%A5%E6%9C%BA%E5%88%B6/a-19375626" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">港府将派代表团上京"检讨"中港通报机制</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>铜锣湾书店事件后，周二（7月5日）港府将派高级别官员代表团赴北京与内地官员商讨如何改善中港通报机制。批评人士称，仅有通报机制是不够的，还应设立司法互助机制。 (04.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B8%83%E4%B8%80%E4%B8%8D%E5%A4%AA%E5%B9%B3%E4%B8%AD%E8%81%94%E5%8A%9E%E5%A4%96%E5%A4%9A%E5%90%8D%E7%94%B7%E5%AD%90%E9%81%AD%E6%8B%98/a-19372304" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港七一不太平！中联办外多名男子遭拘</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为声援铜锣湾书店店长林荣基，香港多个本土派团体号召市民周五晚间到中联办门口集会，媒体消息称，警方至少带走3人，其中1名男子被怀疑带有攻击性武器。 (01.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B9%A6%E5%95%86%E6%9E%97%E8%8D%A3%E5%9F%BA%E7%BC%BA%E5%B8%AD%E4%B8%83%E4%B8%80%E6%B8%B8%E8%A1%8C/a-19370837" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港书商林荣基缺席七一游行</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>不久前公开揭露被中国当局拘禁经历的香港铜锣湾书店店长林荣基，原定应在周五带头参加当天下午举行的“七一大游行”。不过，在游行开始前的最后一刻，他却突然宣布退出，原因则是他感觉自己受到了“严重威胁”。 (01.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E7%BB%A7%E7%BB%AD%E7%88%86%E6%96%99-%E6%A2%81%E6%8C%AF%E8%8B%B1%E9%A6%96%E6%AC%A1%E8%A1%A8%E6%80%81/a-19341983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林荣基继续“爆料” 梁振英首次表态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>被中方扣留八个月后，香港铜锣湾书店店长林荣基回到香港，并对外界讲述个人经历。稍后接受国际媒体采访时，林荣基透露更多消息。同时，也有港媒刊登林在大陆女友访谈，指责他“不顾别人死活”。而特首梁振英周一首次就该起事件表态。 (20.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E7%8E%B0%E8%BA%AB%E6%B8%B8%E8%A1%8C-%E5%90%91%E5%BC%BA%E6%9D%83%E8%AF%B4%E4%B8%8D/a-19339821" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林荣基现身游行 “向强权说不”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，香港泛民阵营组织游行，声援"铜锣湾书店事件"当事人之一林荣基。《南华早报》指出，逾千人参加集会，林荣基也出现在集合地点，并回应铜锣湾书店股东李波的否认。 (18.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9E%97%E8%8D%A3%E5%9F%BA%E4%BA%8B%E4%BB%B6%E5%BB%B6%E7%83%A7-%E6%9D%8E%E6%B3%A2%E5%90%A6%E8%AE%A4%E5%9C%A8%E6%B8%AF%E8%A2%AB%E6%8B%98/a-19337834" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林荣基事件延烧 李波否认“在港被拘”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>“铜锣湾书店事件”五名当事人之一的林荣基周四举办记者会，透露过去八个月内被大陆调查人员扣留经过。尤其指称事件另一当事人李波是在香港被大陆方面拘捕。这一“重磅爆料”在香港社会引发强烈震荡，中国大陆官方和媒体也分别作出回应。 (17.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%A6%99%E6%B8%AF%E4%B8%93%E7%A8%BF%E6%9E%97%E8%8D%A3%E5%9F%BA%E8%AE%B0%E8%80%85%E4%BC%9A%E4%BA%B2%E5%8E%86%E8%AE%B0/a-19337175" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">香港专稿：林荣基记者会亲历记</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>铜锣湾书店店长林荣基失踪近八个月后，突然宣布召开记者会，并披露过去半年经历，除了受压被迫撒谎，他亦形容自己为“孤立无援”。 本网记者从新闻发布会现场发回报道。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%87%8D%E7%A3%85%E9%93%9C%E9%94%A3%E6%B9%BE%E4%B9%A6%E5%BA%97%E5%BA%97%E9%95%BF%E9%80%8F%E9%9C%B2%E5%A4%B1%E8%B8%AA%E5%86%85%E5%B9%95/a-19336709" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">重磅：铜锣湾书店店长透露“失踪”内幕</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>6月16日，“失踪”近8个月并于两天前突然从内地返港的香港铜锣湾书店店长林荣基突然召开记者会，向公众透露了大量在内地被关押的细节，包括被要求交出客户名录、铜锣湾书店股东李波曾对他承认自己是在香港被人带返大陆的。 (16.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><br><br>
-德国之声：你认为他们为什么不派其他被扣留的同事回香港拿回读者名单, 而要派你亲自回来领取?<br><br>
-林荣基: 我想有几个原因的. 首先是我是5个当中唯一一个仍未回来香港探望家人的一个；第二, 我对他们有求必应, 表现很良好, 如一头纯羊, 没办法, 在这个情境我只能听话； 第三是那个中央专案组姓史的人员告诉我, 由于我是亲手负责输入读者资料库及邮寄书给读者的, 所以如果由我带回记录读者资料库的硬碟回去, 会是一个力的证据检椌读者。基于以上理由, 他们就给我回来, 但最初只给我一天时间, 是我想办法拖延, 利用他们安排的人拿错了电脑给李波而拖延一天, 就利用那天去面对传媒说出真相。<br><br>
-德国之声： 你将来有什么打算, 会再从事售卖违禁书的行业吗?<br><br>
-林荣基: 我想不会了, 售卖违禁书已经划上了句号。我或许会写写东西, 我一向都有写散文, BLOG的, 或从事一些文字编辑的工作。<br><br>
-德国之声：你会否争取外国政治庇护?<br><br>
-林荣基: 视乎真的有此需要吧, 申请外国政治庇护是一个很大的事情, 在国内, 俨如判国。我并无意弄到如此此僵裂的地步。 我今次事件其实是一件小事, 发展到今天, 我认为完全是中共处理不当, 是他们先点起火头。<br><br>
-德国之声： 如果你之后去台湾, 会否担心内地执法人员会到台湾绑架你, 如桂民海在泰国被扣?<br><br>
-林荣基: 我相信台湾相对泰国安全, 而且我认为今次事件其实是一件小事, 我既不是老板, 我只是打工而己, 中共是否值得这样花巨大的气力去抓我回来, 我想这个应个不是太合逻辑。<br><br><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
