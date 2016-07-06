@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JK3U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">环太平洋军演开幕 中国参加“低敏感”项目</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）第25届环太平洋军演在美国夏威夷州和南加州拉开帷幕。美国太平洋舰队司令斯威夫特（Scott Swift）周二在军演开幕记者会上表示，他希望参与环太平洋军演的26个国家都能做好更完善的准备，以应对人道主义危机。</p>
+<p>
+斯威夫特还指出，军演的目的是让参加者了解到如何将海军的军事力量更好地用在提升安全及稳定上。据美国海军网站上公布的消息，此次共有45艘舰艇、5艘潜艇，超过200架飞机和2.5万人参与环太平洋军演。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381664/19381202" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19381202_404,00.jpg" alt="Hawaii Kommandant Scott Swift Pressekonferenz in Pearl Harbour" title="美国太平洋舰队司令斯威夫特"></a>
+<p>美国太平洋舰队司令斯威夫特</p>
+</div> <p>
+在环太平洋军演期间，各国军队将演练灾难应变、扫雷、搜寻潜艇、两栖部队登陆等项目。日本和韩国各派出地面部队和两艘驱逐舰。澳大利亚则出动2艘巡防舰、1艘两栖突击舰、多架直升机和地面部队。</p>
+<p>
+据中国《解放军报》报道，此次中国海军派出了5艘舰船和3架直升机、1个陆战分队、1个潜水分队，共计1200余人。中国海军153编队的5艘军舰在经过15日航渡后于当地时间6月29日抵达美国夏威夷珍珠港。这五艘军舰分别为导弹驱逐舰"西安舰"、导弹护卫舰"衡水舰"、和平方舟医院船、综合补给舰"高邮湖舰"、援潜救生船"长岛船"。该报指出，中国参加兵力仅次于美国和加拿大。</p>
+<p>
+但中国舰队将会被排除在个别被归类为机密级别的演习科目之外。美国法律严格限制中国在参与美国军演时只能加入敏感级低的项目，例如搜救、人道救援和救灾等。</p>
+<p>
+在被问及对中国参与军演有何期待时，斯威夫表示并不仅仅只对中国有特殊期待，所有参与环太平洋军演的国家都应该有共同的目标。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381664/19381210" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19381210_401,00.jpg" alt="Hawaii Marine Militärübung Manöver im Pazifik" title="中国海军舰队编队参与2016环太平洋军演"></a>
+<p>中国海军舰队编队参与2016环太平洋军演</p>
+</div> <p>
+斯威夫也承认，部分批评者希望将中国排除在环太平洋军演外。夏威夷国会议员塔凯(Mark Takai)便是其中一人。鉴于中国在南中国海争议海域进行大规模填海造岛项目及实施军事化，塔凯在今年三月曾呼吁军方禁止中国参加军演。</p>
+<p>
+斯威夫表示，美国是民主国家，也乐见军方决议过程中出现各种讨论。他强调，美方目前最大的挑战是如何为所有希望参加军演的国家做出妥善安排，因为珍珠港无法容纳更多船舰。他表示，未来部分国家或只能派遣更少的船舰，以便让其他国家也能参与军演。斯威夫最后强调，区域的利益是提震全球经济的重要动力。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JJxe?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国的欧洲足球梦</a>
 </h2>
 <p>
@@ -987,56 +1030,6 @@ rechts
 <em>长平是中国资深媒体人、时事评论作家，现居德国。</em></p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJ6S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">沙特又发生多起自杀式炸弹袭击事件</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）沙特内政部通报说，当地时间周一（7月4日）沙特国内发生至少3起恐袭事件，导致多人伤亡。其中，当天晚间在圣城麦地纳（Medina）发生的一起自杀式炸弹袭击事件导致4名警察丧生、另5人受伤，一名自杀式袭击者在麦地纳的默罕默德先知清真寺前点爆了身上的炸药带；几乎在同时，在卡迪夫（Katif）发生一起类似恐袭事件，导致3人死亡。此前，在毗邻穆斯林圣地麦加的红海海滨城市吉达（Dschidda）的美国领事馆前发生一起人肉炸弹攻击事件，导致多人受伤。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19378004/19377847" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377847_404,00.jpg" alt="Saudi-Arabien, Selbstmordanschlag in Medina" title="麦地纳发生恐袭事件（2016.7.4）"></a>
-<p>麦地纳发生恐袭事件（2016.7.4）</p>
-</div> 
-<p>
-近年来，沙特不断成为极端伊斯兰组织恐袭场所，但像昨天这样在短时间里连续发生恐袭事件，殊不寻常。这些袭击行为均发生在斋月结束之际，成百万教徒涌上街头或前往清真寺，庆祝开斋。迄今，尚无组织或个人宣布对袭击行为负责。</p>
-<p>
-麦地纳先知清真寺是伊斯兰教的最大圣地之一。该清真寺被认为是伊斯兰教创始人穆罕默德的灵寝，受穆斯林的顶礼膜拜。尽管发生恐袭，周一至周二夜间，仍有成千上万朝圣者继续涌往该清真寺祈祷。</p>
-<p>
-几乎就在同时，在什叶派居多数的沙特海湾城市卡迪夫的一座什叶派清真寺附近发生一起自杀式炸弹袭击事件，导致至少3人丧生。沙特内政部称，死者身份尚未澄清。沙特国内什叶派机构一再成为极端逊尼派的袭击目标。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19378004/19377850" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377850_404,00.jpg" alt="Saudi-Arabien, Selbstmordanschlag in Medina" title="沙特王室成员看望伤者（2016.7.4）"></a>
-<p>沙特王室成员看望伤者（2016.7.4）</p>
-</div> 
-<p>
-此前，在上周日至本周一夜间，在海滨城市吉达的美国领事馆驻地发生一起人肉炸弹袭击事件，两人受伤。沙特当局称，由于安全人员行动迅速，得以阻止袭击者进入美国领事馆，导致更大伤亡。有关方面目前已查清袭击者的身份，此人是一名巴基斯坦籍司机，已在吉达生活了12年。</p>
-<p>
-过去两年里，逊尼派王国沙特国内一再发生针对安全力量和什叶派少数族群的暴力行为。逊尼派圣战者民兵"伊斯兰国"声称对此负责。伊斯兰国领导人巴格达迪（Abu</p>
-<p>
-<strong>印尼也发生恐袭事件</strong></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19378004/19377865" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377865_404,00.jpg" alt="Indonesien Selbstmordanschlag in Jakarta" title="印尼梭罗发生恐袭事件（2016.7.5）"></a>
-<p>印尼梭罗发生恐袭事件（2016.7.5）</p>
-</div>
-<p>穆斯林开斋节之际，全球穆斯林人口最多的国家-印度尼西亚周二也发生恐袭事件，导致至少一名警察丧生。据印尼警方通报，当地时间周二早晨７时３０分左右，在梭罗市（Solo）的警察总部前发生一起自杀式炸弹袭击事件，导致一名警察死亡。当局相信，袭击行为是一个专事攻击警察和其它安全力量的军事网络组织所为。</p>
-<p>
-自２００２年印尼度假胜地巴厘岛发生"伊斯兰祈祷团（Jemaah Islamiyah）"制造的血腥炸弹袭击事件以来，印尼当局采取了一系列坚决措施，打击极端伊斯兰军事组织。随着其不断受到削弱，伊斯兰军事网络组织近来的恐袭规模缩小，但因在意识形态上受到"伊斯兰国"的鼓励，一些地方极端组织得以复燃。</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
