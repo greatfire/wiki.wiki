@@ -44,7 +44,7 @@
 </h2>
 <p>FBI局长指责克林顿的行为“极其大意”，但表示未找到她故意传送机密信息或有不当处理的证据，这两点是提起刑事指控的条件。这为希拉里的竞选之路扫清了一大障碍。                Cliff Owen/Associated Press                FBI局长詹姆斯·B·科米周二在新闻发布会上。                                    Nancy Wiechec/Reuters                    美国司法部长洛蕾塔·林奇上周表示会接受FBI的建议。                    华盛顿——联邦调查局(FBI)局长詹...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/china-pigs-floods/" target="nyt-mirror">中国南方洪灾，上演“救猪总动员”</a>
 </h2>
