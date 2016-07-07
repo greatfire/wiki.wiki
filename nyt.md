@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 6小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/china-hague-philippines-spratlys/" target="nyt-mirror">南海仲裁对中国的真正考验</a>
+</h2>
+<p>虽然中国一直拒绝承认海牙国际仲裁庭的南海仲裁，但即将宣布的结果可能改变南海冲突的局势，更将成为对北京的一次引人注目的考验，看它是否遵守国际规则。                Bryan Denton for The New York Times                3月，中国海军的一艘护卫舰在斯普拉特利群岛附近巡逻。三年多以来，中国一直拒绝参加一个国际仲裁机构进行的活动。该仲裁机构正在审议中国在南海的广泛主张所受到的挑战。                                    Reuters                    1月，帕拉塞尔群岛永兴岛上的中国海军...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">中国警方要求林荣基返回大陆，否则将严惩</a>
 </h2>
 <p>香港媒体称，中国大陆警方指林荣基违法假释条例，要求他必须返回宁波，否则将施以更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关系...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿的保密措施太苛刻，还是希拉里太大意？</a>
 </h2>
 <p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括负责管理它们的人，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/t05americandream/" target="nyt-mirror">���国人自己的“美国梦”是什么样？</a>
-</h2>
-<p>美国人心中的“美国梦”是什么？他们梦想摆脱毒品；成功变性；或是消除歧视；甚至只是希望能够安稳地度过每一天。这些故事鼓舞人心，又或是令人心碎，正如美国一样。                Ian Brown..                自从他的朋友在2014年过度吸食海洛因之后，比利·普法夫一直在与失业和健康问题做斗争。                                    Ian Brown                    莉萨·维阿是巴尔的摩市沙镇社区(Sandtown)新伯利恒浸信会的牧师。2015年，黑人青年弗雷迪·格雷在被警方羁押时死于该社区。       ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
