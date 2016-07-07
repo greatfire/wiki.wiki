@@ -38,7 +38,7 @@
 </h2>
 <p>如果用横轴展示普通人对食品营养价值的评估，纵轴展示营养学家的版本，会惊讶地发现他们对一些常见的“健康”食物，如酸奶、谷物、寿司、豆腐，持有非常不同的看法。                                                                                                                                                                                                                               ...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160707/bits-daily-report-snapchats-asian-clone-isnt-vanishing/" target="nyt-mirror">用不了Snapchat，中国人转投Snow</a>
 </h2>
