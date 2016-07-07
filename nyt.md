@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/china-water-pollution/" target="nyt-mirror">中国将进行城市水质排名</a>
+</h2>
+<p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望藉此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正开始越来越多地对治理污染不力的城市用排名的方式进行批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，它计划发布城市的水质排名。环保部已经在发布城市的空气质量排名，让普通老百姓得以...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/finland-baby-box/" target="nyt-mirror">芬兰宝宝为什么睡在���箱里</a>
 </h2>
 <p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">中国警方要求林荣基返回大陆，否则将严惩</a>
 </h2>
 <p>香港媒体称，中国大陆警方指林荣基违法假释条例，要求他必须返回宁波，否则将施以更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关系...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160706/hong-kong-bookseller-lam-wing-kee/" target="nyt-mirror">大陆警方要求林荣基返回宁波，否则将严惩</a>
-</h2>
-<p>香港媒体称，中国大陆警方要求书商林荣基返回宁波，否则他将违反假释规定，面临更严厉的惩罚。林荣基此前公开谈论被拘押数月的经历，并因安全担忧缺席香港七一大游行。                Isaac Lawrence/Agence France-Presse — Getty Images                林荣基是去年失踪的五名书商之一。                 北京——香港新闻媒体周二报道，中国大陆警方称，一名公开谈论自己数月拘押经历的香港书商必须返回宁波市，否则将因违反假释规定面临惩罚。这名书商叫林荣基，曾于去年和其他四名男子同时失踪，五人都和香港的一家书店和出版社有关...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
