@@ -32,7 +32,7 @@
 </h2>
 <p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">吃什么最“健康”？专家和你想的不一样</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>Snapchat在亚洲遭遇挫折，韩国一款名为Snow的应用功能与它如出一辙，却拥有前者没有的优势：在中国未遭屏蔽。这款“山寨”产品已经迅速占据了亚洲市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                无数的美国科技公司在进军亚洲市场——尤其是中国——的时候遭遇过挫折，有些根本就没能踏过门槛。现在，同样的遭遇可能会降临到快速增长的美国应用上。据孟宝勒(Paul Mozur)的报道，因可以发送“阅后即焚”的短视频和图片而日趋流行的社交媒体应用...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/qiuxiaolong/" target="nyt-mirror">裘小龙：文革给我带来写作自信</a>
 </h2>
