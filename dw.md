@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JL0k?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美中投资双边谈判 华盛顿对北京表示不满</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)弗罗曼(Michael Froman)是在接受彭博新闻社的电视采访时作出上述表态的。他透露，北京方面最近开出了 "负面清单"，列出了宜暂缓对美国投资开放的一些产业。弗罗曼认为，这体现了中国正在为解决经济开放过程中的难题而作出努力。他表示，美方将在接下来的接洽中继续向中方强调达成一份高标准协议所必需的条件。</p>
+<p>
+美中双方是在今年6月举行的
+<a href="http://dw.com/zh/%E4%B8%AD%E7%BE%8E%E5%B9%B4%E5%BA%A6%E6%88%98%E7%95%A5%E5%AF%B9%E8%AF%9D%E7%BB%93%E6%9D%9F-%E6%88%90%E6%9E%9C%E6%9C%89%E9%99%90/a-19311995">战略经济对话</a>中承诺交换新版投资负面清单的。中国商务部新闻发言人沈丹阳曾在6月17日对媒体表示，负面清单谈判标志着中美投资贸易协定的双边谈判(BIT)已经进入了最为实质的阶段。弗罗曼此前则透露，双边谈判将持续到今年秋季。而美国财长杰克·卢(Jack Lew)也曾在6月表示，美中双方应当利用今年9月的G20峰会，推动谈判取得更多进展。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19385338/17613399" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17613399_404,00.jpg" alt=" Veranstaltung zu Freihandelsabkommen TTIP Michael Froman" title="美国贸易代表弗罗曼"></a>
+<p>美国贸易代表弗罗曼</p>
+</div> <p>
+<b>建议英国拥抱太平洋</b></p>
+<p>
+在同一个采访中，弗罗曼还提到了两周前公投决定退出欧盟的英国。他说，一旦英国脱欧，可以考虑加入跨太平洋战略经济协议(TPP)。</p>
+<p>
+弗罗曼同时指出，
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E6%AC%A7-%E8%B7%A8%E5%A4%A7%E8%A5%BF%E6%B4%8B%E5%85%B3%E7%B3%BB%E5%8F%97%E6%B3%A2%E5%8F%8A/a-19356012">英国脱欧</a>不会拖慢
+<a href="http://dw.com/zh/ttip%E8%B0%88%E5%88%A4%E9%9A%BE%E4%BB%A5%E4%B8%BA%E7%BB%A7/a-19231449">与欧盟的跨大西洋自贸协定(TTIP)谈判进程</a>。他说，在英国与欧盟的关系明朗之前，华盛顿方面将难以和英国商讨一份单独的经贸协定。"美国当然想要尽力深化同英国以及欧盟的关系；这最终也意味着英国届时可以加入跨大西洋自贸协定；同时我也听到有人建议让英国加入跨太平洋协议。"</p>
+<p>
+与跨大西洋自贸协定不同的是，
+<a href="http://dw.com/zh/%E6%8A%97%E8%AE%AE%E7%9B%B8%E4%BC%B4-%E5%8D%81%E4%BA%8C%E5%9B%BD%E7%AD%BE%E7%BD%B2tpp/a-19026093">跨太平洋战略经济协议</a>已经完成谈判，并于今年2月由12个国家的代表正式签署。除了美国之外，签字国还包括日本、澳大利亚、加拿大、新加坡、越南等美国在亚太地区的盟友。这12个签字国的经济产值占全球经济总量的40%。目前，该协议还有待各签字国议会最终批准实施。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JKv5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅警告美国"南海仲裁闹剧该收场了"</a>
 </h2>
 <p>
@@ -867,61 +902,6 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJO9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">卡梅伦继位战启幕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英国保守派阵营周二（7月5日）开始遴选党首和内阁首相卡梅伦继位侯选人。5名政治家有意竞争。保守党议会党团总共可举行三轮投票，每一轮中得票最少的候选人失去继续竞争资格。</p>
-<p>
-本周四及7月12日分别举行第二轮和第三轮投票，15万名党员最后从得票数最多的两名候选人中确定继位者，9月9日公布胜选者大名。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19377801" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19377801_404,00.jpg" alt="Großbritannien Innenministerin Theresa May & Premierminister David Cameron" title="内政大臣梅被认为是热门侯选人"></a>
-<p>内政大臣梅被认为是热门侯选人</p>
-</div> <p>
-最有希望的候选人被认为是现任内政大臣特里萨·梅（Theresa May）。全民公投前，她表态支持英国留在欧盟内，不过并未全力以赴。她执掌内政部大权已逾6年。如果成为英国下届首相，她将致力于在与布鲁塞尔达成的新贸易协定中限制欧盟公民移民英国。</p>
-<p>
-梅表示，英国人公投赞同退出联盟是反对现行迁徙自由规定的一个清晰信息。她同时强调，不存在英国退盟的"时间框架"。在岐见纷呈的党内，这位政治家以平衡派的形象出现。她的支持者中不乏大员，其中包括现任外交大臣哈蒙德（Philip Hammond）。哈蒙德在为《每日电讯报》撰写的一篇评论中赞扬梅注重务实，是英国与欧盟谈判达成最佳分手协议的最合适人选。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19378087" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19378087_404,00.jpg" alt="Großbritannien Andrea Leadsom in London" title="利德森可能是梅的最有力对手"></a>
-<p>利德森可能是梅的最有力对手</p>
-</div> <p>
-梅的最强大竞争对手是现任能源部国务秘书安德烈娅·利德森（Andrea Leadsom）。与梅正好相反，她希望英国尽速落实退盟。现年53岁的这位前银行家和基金高管属于"退盟"阵营中的高层代表。6月23日公投结束后，她呼吁庆祝英国重获"独立地位"。利德森得到退盟的代言人、前伦敦市长约翰逊的支持。约翰逊称，利德森精力充沛，做事果决，均是下任政府首脑所必备的素质。约翰逊本人上周出人意料地宣布不参与竞选下届首相职位。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19368218" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19368218_404,00.jpg" alt="Großbritannien Liam Fox " title="前国防大臣福克斯"></a>
-<p>前国防大臣福克斯</p>
-</div> <p>
-严重打击</p>
-<p>
-现年48岁的现任司法大臣米夏埃尔·戈夫（Michael Gove）参与竞选引起广泛惊讶。这位前记者在卡梅伦内阁中曾任教育大臣至2014年。2015年大选后，他转任司法大臣。戈夫是卡梅伦的密友和长年同路人。在退盟问题上，他转投退盟营垒，构成对党首卡梅伦的沉重一击。戈夫同退盟代言人约翰逊携手，被视为退盟阵营内更富理性、更显智慧的代表人物。随着他突然宣布有意角逐卡梅伦后任，约翰逊被迫放弃竞争打算。戈夫称，如果他当选，不会在明年到来之前启动退盟程序。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379101/19356750" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19356750_404,00.jpg" alt="Brexit Boris Johnson" title="约翰逊出人意料，不竞争争首相职位"></a>
-<p>约翰逊出人意料，不竞争争首相职位</p>
-</div>
-<p>一般认为，43岁的劳动大臣斯蒂芬·克拉布（Stephen Crabb）不太有机会成为卡梅伦的后继者。这位留盟的赞同者今年３月才接替辞职的史密斯（Iain Duncan Smith）成为劳动大臣，此前，他是威尔士事务部大臣。克拉布是威尔士人。他与单身母亲一起在社会福利房里长大，对一个某些人批评为精英意识浓烈的保守党而言，他的生平非同寻常。同事们赞赏这位基督教徒可亲、可信，但对他是否有领导资质存有疑虑。</p>
-<p>
-前国防大臣、坚定的欧洲怀疑论者利亚姆·福克斯（Liam Fox）不被看好。现年５４岁的这位医生出身的政治家属于保守党内右翼营垒。２０１１年，因与一位隶属一游说组织的好友的不正当利益关系，他被迫辞职。１１年前，福克斯已经竞争过一次首相，输给了卡梅伦。</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
