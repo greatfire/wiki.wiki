@@ -50,7 +50,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKv5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅警告美国"南海仲裁闹剧该收场了"</a>
 </h2>
@@ -136,7 +136,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场交易恐难逃流产厄运</a>
 </h2>
