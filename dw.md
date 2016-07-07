@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKCI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一夜成中国"网红"的质检平台</a>
 </h2>
@@ -281,7 +281,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JK5H?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南非“刀锋战士”被改判六年监禁</a>
 </h2>
