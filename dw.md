@@ -735,7 +735,7 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JJW6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莱法州政府派团调查上海益谦公司</a>
 </h2>

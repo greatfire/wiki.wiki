@@ -99,7 +99,7 @@
 </h2>
 <p>中国首次向美国提供2500亿元人民币（约385亿美元）合格境外机构投资者（RQFII）额度，用于购买中国股票和债券等金融资产。</p>
 <p>
-	<small> ============== 29天前</small>
+	<small> ============== 30天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/world/2016/06/160607_thai_japan_defence_southsea" target="bbc-mirror">日本防卫大臣访问泰国谈及南海问题</a>
 </h2>
