@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLQm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国下一位女首相姓梅还是姓李？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）59岁的特里莎·梅（Theresa May）是支持英国留在欧盟的积极分子，53岁的安德雷亚·李德森（Andrea Leadsom）是坚持英国退出欧盟的强硬人物。周四（7月7日）英国保守党举行的第二轮选举中，这两人的得票均超过司法大臣格夫（Michael Gove），进入最终的首相竞选环节。</p>
+<p>
+9月9日前，保守党将最终选出新任首相。这也将是自1990年撒切尔夫人辞去首相一职之后，伦敦唐宁街10号将迎来第二位女首相。</p>
+<p>
+无论新一任首相姓梅还是姓李，摆在她面前的都将是一段漫长且艰难的退盟谈判。德新社报道说，特里莎·梅表示，希望英国最好明年再开始启动退盟程序。而欧盟当然希望英国越快启动退盟手续越好。与特里莎·梅的态度相反，李德森对英国退出欧盟的迫切心情可谓是分秒必争。</p>
+<p>
+今天保守党第二轮选举中，特里莎·梅以199票赢得该轮选举，能源国务大臣安德雷亚·李德森获得84票，司法大臣格夫获得46票。格夫在第二轮投票中出局。</p>
+<p>
+特里莎·梅在第二轮投票结束后向支持者表示感谢，她说："这一轮投票显示出，保守党可以团结起来。在我的领导下，这个党就将团结起来。"</p>
+<p>
+在公投前表示支持英国留在欧盟的特里莎·梅现在更像是一个试图将内部分裂严重的保守党重新团结在一起的协调者角色。</p>
+<p>
+而李德森则强调说，只有一个退欧的支持者担任政府首脑一职才能为这个国家指引正确的方向。她表示，如果她能够成为卡梅伦的继任，她将扫除人们心中的悲观情绪。</p>
+<p>
+今年6月23日，英国举行关于退出欧盟的全民公投。52%的投票者表示支持英国退出欧盟。一直为英国留在欧盟大力呼吁的首相卡梅伦在公投结果公布后宣布辞职。</p>
+<p>
+民调机构YouGov最新公布的一项调查显示，英国53%的受访者认为欧盟应该在英国退欧的谈判中显示出慷慨与大度，因为双方在未来仍然应该保持友好的"邻里关系"和贸易关系。但是在德国，超过一半的受访者都认为英国最好不要期待还能在谈判中得到任何便宜。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JLNL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场遭遇中国骗子 州长面临不信任投票</a>
 </h2>
 <p>
@@ -84,7 +113,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JL9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"不"就是"不"！德国议会通过性犯罪新法</a>
 </h2>
@@ -149,7 +178,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JL1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：布莱尔没有明白</a>
 </h2>
@@ -893,86 +922,6 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJlB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾总统：要对话，不要开战</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BB%B2%E8%A3%81%E5%89%8D%E5%86%9B%E6%BC%94%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B2%A1%E6%84%8F%E8%A7%81-%E8%B6%8A%E5%8D%97%E5%85%88%E6%8A%97%E8%AE%AE/a-19377924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国仲裁前军演：菲律宾没意见 越南先抗议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南海仲裁结果宣布在即，中国开始在南海海域举行为期一周的军演。虽然官方强调是“例行性演练”，但依旧引起国际高度关注。越南更是提出强烈抗议，并要求立即停止演习。 (05.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%97%A5%E6%8A%A5%E5%96%8A%E8%AF%9D%E8%8F%B2%E5%BE%8B%E5%AE%BE-%E6%90%81%E7%BD%AE%E4%BB%B2%E8%A3%81-%E5%BC%80%E5%90%AF%E8%B0%88%E5%88%A4/a-19376572" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《中国日报》喊话菲律宾： 搁置仲裁 开启谈判</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际仲裁法庭将于下周宣布南海一案的仲裁结果。这一背景下，北京通过媒体向马尼拉喊话，希望其搁置仲裁案结果，为开启双边谈判铺平道路。 (04.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E7%89%B9%E6%9C%97%E6%99%AE%E6%AD%A3%E5%BC%8F%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%8C/a-19368236" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“菲律宾特朗普”正式宣誓就职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾第16任总统杜特尔特周四正式宣誓就职。任期为6年。有“菲律宾特朗普”之称的杜特尔特在就职仪式上说：“任何政治家，无论他有多强大，如果缺少人民的支持与配合，都无法实现重要的目标。” (30.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88qa/a-19339726" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案Q&A</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾提出哪些诉求？法律依据是什么？"九段线"是怎么回事儿？仲裁结果有什么作用？德国之声为您解答有关南海仲裁案的关键问题。 (03.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-(德国之声中文网) 菲律宾新总统杜特尔特(Rodrigo Duterte)周二表示，南中国海仲裁案即便对菲律宾有利、对中国不利，菲律宾也准备和中国对话而非开战。他说，菲律宾方面乐观地认为，仲裁结果将对菲律宾有利，"但如果结果对菲律宾不利，我们也将接受并遵守。"</p>
-<p>
-杜特尔特同时也强调，在收到判决书后，马尼拉的进一步决定将立足于扩大菲律宾的利益。</p>
-<p>
-按照计划，海牙国际仲裁庭将在下周二(7月12日)就菲律宾提出的南海仲裁案作出判决。英文出版的《中国日报》周一指出，如果马尼拉届时能对判决结果进行"冷处理"，北京方面愿意同菲律宾开展谈判。</p>
-<p>
-就在上周，新上任的总统杜特尔特召开了第一次内阁会议。他在会上表示，不论判决结果如何，菲律宾都需要彻底地研究仲裁对菲律宾造成的影响。</p>
-<p>
-新任外交部长亚赛(Perfecto Yasay)则在会上透露，一些外国政府希望菲律宾能够在判决结果有利的情况下作出更为强硬的表态，"但是我反对这一建议。有许多微妙的细节我们还并不清楚。"他还强调，最关键的问题是"如果判决结果对菲律宾有利，会发生什么"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19380529/18491654" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18491654_404,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="2013年10月，美国海军“乔治·华盛顿”号航母正在南海水域。"></a>
-<p>2013年10月，美国海军“乔治·华盛顿”号航母正在南海水域。</p>
-</div> <p>
-<b>中国前外交官：仲裁结果不过废纸</b></p>
-<p>
-周二，曾任中国国务委员、外交部副部长的戴秉国在华盛顿出席中美智库南海问题对话会。戴秉国在发言中强硬地表示，南海仲裁案"完全是菲律宾强加给中国的，它建立在菲律宾一系列违法行为和非法诉求基础之上；实际上这背后隐藏着不良政治图谋，即有人有意挑事，刻意激化矛盾，怂恿对抗，唯恐南海不乱"。戴秉国强调，仲裁庭没有管辖权，因此中国不参与、不接受、不承认"所谓的裁决"。他还表示，仲裁结果"没什么了不起，不过是一张废纸"。</p>
-<p>
-戴秉国呼吁，仲裁庭停止审理菲律宾的仲裁案是"当务之急"，还说"如强行推出非法仲裁结果，任何人、任何国家均不得以任何方式执行非法仲裁结果，更不得强压中国执行裁决。尤其是要严格约束菲律宾不得采取任何挑衅活动，否则中方决不会坐视不管。"</p>
-<p>
-他还借此向美国喊话，要求华盛顿停止对南海问题的"强势介入"。戴秉国说："哪怕美国全部10个航母战斗群都开进南海，也吓不倒中国人。"</p>
-<p>
-但戴秉国同时也表示，南海和平稳定是中国的重大利益所在。"除非受到武力挑衅，中方不会动用武力。"他强调，中国坚持通过双边谈判协商和平解决南海问题的政策依然没有变化。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
