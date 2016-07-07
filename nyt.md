@@ -32,7 +32,7 @@
 </h2>
 <p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/china-laos-boten-gambling/" target="nyt-mirror">磨丁，枯荣皆因中国起的老挝边城</a>
 </h2>
