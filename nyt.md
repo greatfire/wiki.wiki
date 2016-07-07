@@ -32,7 +32,7 @@
 </h2>
 <p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">吃什么最“健康”？专家和你想的不一样</a>
 </h2>
@@ -44,7 +44,7 @@
 </h2>
 <p>Snapchat在亚洲遭遇挫折，韩国一款名为Snow的应用功能与它如出一辙，却拥有前者没有的优势：在中国未遭屏蔽。这款“山寨”产品已经迅速占据了亚洲市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                无数的美国科技公司在进军亚洲市场——尤其是中国——的时候遭遇过挫折，有些根本就没能踏过门槛。现在，同样的遭遇可能会降临到快速增长的美国应用上。据孟宝勒(Paul Mozur)的报道，因可以发送“阅后即焚”的短视频和图片而日趋流行的社交媒体应用...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/qiuxiaolong/" target="nyt-mirror">裘小龙：文革给我带来写作自信</a>
 </h2>
@@ -57,6 +57,12 @@
 <p>耗时多年的齐尔考特报告终于发表。报告称，英国出兵伊拉克是“基于有缺欠的情报和分析基础之上”，而前首相布莱尔对伊战负有不可推卸的责任。                Doug Mills/The New York Times                2003年1月，时任英国首相的托尼·布莱尔与美国前总统乔治·W·布什在白宫。                 伦敦——人们期待已久的伊拉克调查委员会报告终于出台，这个由约翰·齐尔考特领导的委员会得出结论称，布莱尔和英国政府低估了伊拉克战争的困难和后果，高估了布莱尔可能对美国总统乔治·W·布什的影响力。这个结论在很大程度上谴责了英国参与推翻萨达姆...</p>
 <p>
 	<small> ============== 8小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/helpless-to-prevent-cancer-actually-a-lot-is-in-your-control/" target="nyt-mirror">从改变生活方式做起，有7成几率可预防癌症</a>
+</h2>
+<p>有越来越多的证据表明，癌症或许可以预防。一项研究认为，罹患癌症的终生风险有不到30%由内在因素导致，或者说“坏运气”。其他的都属于你可以改变的东西。                Dominic Kesterton                                美国人似乎非常惧怕癌症，而且有着充分的理由。跟其他那些杀死我们的东西不一样，癌症仿佛总是从天而降。不过，有越来越多的证据表明，癌症或许也可以预防。不幸的是，这一发现引发的恐惧，和它驱除的一样多。作为一名医生，我遇到的很多人相信，美国人的单一最大死因——心脏病——在很大程度上是可控的。毕竟，如果吃得更健康，多做运动，并停止...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/china-hague-philippines-spratlys/" target="nyt-mirror">南海仲裁对中国的真正考验</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/30well-milk-and-other-surprising-ways-to-stay-hydrated/" target="nyt-mirror">喝牛奶竟比喝水更补水，你真的懂怎么喝水吗？</a>
 </h2>
 <p>每天八杯水也许不是最有效的补水方式。有研究表明，喝牛奶、橙汁等4种饮品比喝水更能帮助人体补充水分。由于含有营养物质和电解质，它们能在体内停留更久时间。                Tony Cenicola/The New York Times                                大多数美国人都听说过，每天必须喝八杯水，以保持身体水分，但是令人意外的是，几乎没有数据支持这一建议。但是现在，一种新的“饮料水分指数”为如何最有效地补水提供了以事实为依据的建议。这一指数是根据英国去年12月公布的一项研究开发出来的。这项研究追踪了喝下13种常见饮料后，它们在身体里停留的时长...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿的保密措施太苛刻，还是希拉里太大意？</a>
-</h2>
-<p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括负责管理它们的人，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
