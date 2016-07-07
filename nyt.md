@@ -142,9 +142,9 @@
 <p>
 	<small> ============== 2天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/hillary-clinton-fbi-email-comey/" target="nyt-mirror">FBI不建议就“邮件门”起诉希拉里</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160704/review-bush-a-biography-as-scathing-indictment/" target="nyt-mirror">透过新书《布什》，���视美国当今政坛</a>
 </h2>
-<p>FBI局长指责克林顿的行为“极其大意”，但表示未找到她故意传送机密信息或有不当处理的证据，这两点是提起刑事指控的条件。这为希拉里的竞选之路扫清了一大障碍。                Cliff Owen/Associated Press                FBI局长詹姆斯·B·科米周二在新闻发布会上。                                    Nancy Wiechec/Reuters                    美国司法部长洛蕾塔·林奇上周表示会接受FBI的建议。                    华盛顿——联邦调查局(FBI)局长詹...</p>
+<p>当人们拼命想要理解特朗普的崛起意味着什么的时候，这本布什的新传记值得讨论。特朗普的名字虽未出现，但把他推向共和党提名的这股民粹主义反叛根源正是在布什执政时期。                Patricia Wall/The New York Times                                                    Rick Haye                    吉恩·爱德华·史密斯                    对于乔治·W·布什(George W. Bush)来说，这个夏天已经显得难以忍受。他为之奉献终身的党要和他断绝关系，准备提名...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
