@@ -38,7 +38,7 @@
 </h2>
 <p>如果用横轴展示普通人对食品营养价值的评估，纵轴展示营养学家的版本，会惊讶地发现他们对一些常见的“健康”食物，如酸奶、谷物、寿司、豆腐，持有非常不同的看法。                                                                                                                                                                                                                               ...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160707/bits-daily-report-snapchats-asian-clone-isnt-vanishing/" target="nyt-mirror">用不了Snapchat，中国人转投Snow</a>
 </h2>
@@ -50,7 +50,7 @@
 </h2>
 <p>裘小龙的父亲文革时隐瞒阶级敌人的身份住进医院，引来革命群众的警觉， 十几岁的他出手相救。日后成为美国侦探小说家的裘小龙第一次得知父亲的经历，并学会编故事。                Li Zhensheng/Contact Press Images                1968年9月5日，在哈尔滨的一个军队医院，病人们在毛主席肖像前进行“早请示”。                1949年前，我父亲在上海有一家小香精厂；解放后，按照毛泽东的阶级划分理论，他就成了资本家，他的厂子也给“公私合营”了。文革开始，他因此在已“国营“了的上海香精厂里接受群众的革命大批判。起初，我并不太清楚...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160707/bc-flash-britain-iraq-inquiry-nyt/" target="nyt-mirror">英伊战报告出炉，布莱尔愿担全责</a>
 </h2>
