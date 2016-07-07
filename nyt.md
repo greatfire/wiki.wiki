@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">吃什么最“健康”？专家和你想的不一样</a>
+</h2>
+<p>如果用横轴展示普通人对食品营养价值的评估，纵轴展示营养学家的版本，会惊讶地发现他们对一些常见的“健康”食物，如酸奶、谷物、寿司、豆腐，持有非常不同的看法。                                                                                                                                                                                                                               ...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160707/bits-daily-report-snapchats-asian-clone-isnt-vanishing/" target="nyt-mirror">用不了Snapchat，中国人转投Snow</a>
 </h2>
 <p>Snapchat在亚洲遭遇挫折，韩国一款名为Snow的应用功能与它如出一辙，却拥有前者没有的优势：在中国未遭屏蔽。这款“山寨”产品已经迅速占据了亚洲市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                无数的美国科技公司在进军亚洲市场——尤其是中国——的时候遭遇过挫折，有些根本就没能踏过门槛。现在，同样的遭遇可能会降临到快速增长的美国应用上。据孟宝勒(Paul Mozur)的报道，因可以发送“阅后即焚”的短视频和图片而日趋流行的社交媒体应用...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/hillary-clinton-obama/" target="nyt-mirror">奥巴马为希拉里助选：没人比她更有资格</a>
 </h2>
 <p>奥巴马首次在今年的竞选活动中亮相，表达了对希拉里的全力支持，称赞她是“敢于面对未来的总统候选人”。希拉里则将奥巴马与特朗普作比较，批评后者无法胜任总统之职。                Doug Mills/The New York Times                总统奥巴马与希拉里·克林顿周二在北卡罗来纳州进行竞选活动。                北卡罗来纳州夏洛特——本周二，奥巴马首次在今年的竞选活动中亮相，表达了对希拉里·克林顿(Hillary Clinton)的全力支持。仅仅几个小时之前，联邦政府官员批评了克林顿在处理电子邮件问题上的“大意”，但认为不需要提出指控。在这...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160706/a-sad-day-for-punchers-blackberry-to-discontinue-its-last-keyboard-phone/" target="nyt-mirror">实体键盘终成绝唱：黑莓经典款将停产</a>
-</h2>
-<p>对黑莓的死忠粉来说，这是一个令人悲伤的消息：黑莓宣布停产最后一款拥有标志性实体键盘的手机。黑莓手机业务持续亏损，其他基于黑莓10操作系统的机型命运悬而未决。                Brendan Mcdermid/Reuters                黑莓的首席执行官程守宗手持黑莓经典款。                周二，艰难挣扎的加拿大智能手机制造商黑莓(BlackBerry)大幅度改变一贯路线，宣布停止生产最后一款拥有该公司标志性实体键盘和触控板的手机。“有时放弃很难，”黑莓的首席运营官兼电子设备总经理拉尔夫·皮尼(Ralph Pini)在公司博客上宣布黑莓经典(Bla...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
