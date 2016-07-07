@@ -100,6 +100,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿的保密措施太���刻，还是希拉里太大意？</a>
+</h2>
+<p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括管理者，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到底有多敏感...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/china-hague-philippines-spratlys/" target="nyt-mirror">南海仲裁对中国的真正考验</a>
 </h2>
 <p>虽然中国一直拒绝承认海牙国际仲裁庭的南海仲裁，但即将宣布的结果可能改变南海冲突的局势，更将成为对北京的一次引人注目的考验，看它是否遵守国际规则。                Bryan Denton for The New York Times                3月，中国海军的一艘护卫舰在斯普拉特利群岛附近巡逻。三年多以来，中国一直拒绝参加一个国际仲裁机构进行的活动。该仲裁机构正在审议中国在南海的广泛主张所受到的挑战。                                    Reuters                    1月，帕拉塞尔群岛永兴岛上的中国海军...</p>
@@ -141,12 +147,6 @@
 <p>在朝鲜提供剧本、演员和指导，每天审查拍摄成果的情况下，一位俄国导演巧妙地运用技术手段，真实地记录了一部反映朝鲜“真实”生活的纪录片，究竟是怎么拍出来的。                Icarus Films                《太阳之下》的导演维塔利·曼斯基。                                    Icarus Films                    《太阳之下》的主角珍美。                    新纪录片《太阳之下》(Under the Sun)讲述了8岁朝鲜女孩珍美（Zin-mi，音）准备加入“朝鲜少年团”的故事。这是...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">那些令公众和专家产生分歧的“健康”食物</a>
-</h2>
-<p>如果用横轴展示普通人对食品营养价值的评估，纵轴展示营养学家的版本，会惊讶地发现他们对一些常见的“健康”食物，如酸奶、谷物、寿司、豆腐，持有非常不同的看法。                                                                                                                                                                                                                               ...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
