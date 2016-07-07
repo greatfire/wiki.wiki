@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JL9p?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"不"就是"不"！德国议会通过性犯罪新法</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%8B%9F%E6%89%A9%E5%A4%A7%E5%BC%BA%E5%A5%B8%E7%BD%AA%E5%AE%9A%E4%B9%89/a-18968851" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国拟扩大强奸罪定义</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>科隆大规模性侵事件发生一周多后，德国政府计划填补尚存法律漏洞、实施更加严厉的性犯罪刑法修正案。据悉，该草案还有可能在今年年内获得议会批准。 (09.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E9%9A%BE%E6%B0%91%E5%88%91%E4%BA%8B%E7%8A%AF%E7%BD%AA%E7%9F%A5%E5%A4%9A%E5%B0%91/a-19318084" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国难民刑事犯罪知多少？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国发生的刑事犯罪案件中，有多少是由难民造成的？根据联邦刑警局公布的最新调查数字，今年一月至三月，难民刑事犯罪案共发生69000起，明显少于往年同期。
+(09.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%88%B6%E5%AE%9A%E6%96%B0%E6%B3%95%E4%B8%A5%E6%83%A9%E6%80%A7%E4%BE%B5%E7%8A%AF%E7%BD%AA/a-19122254" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国制定新法严惩性侵犯罪</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦政府将推出严惩性侵案件的新法律，以弥补这方面的法律漏洞。今后，即使强奸犯没有对受害者使用暴力或者威胁使用暴力，也会受到法律制裁。
+(17.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%BB%98%E5%85%8B%E5%B0%94%E4%BB%A5%E6%B3%95%E6%B2%BB%E5%9B%BD%E5%AE%B6%E6%89%8B%E6%AE%B5%E4%BD%9C%E5%87%BA%E5%BC%BA%E7%A1%AC%E5%9B%9E%E7%AD%94/a-18958798" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">默克尔：以法治国家手段作出强硬回答</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>跨年夜德国科隆火车站附近发生大规模性骚扰事件震惊德国，也令德国总理默克尔感到愤怒。在政界要求将肇事者追究到底的同时，警方和当局加大了对科隆的安保力度。 (05.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）按照没有修改的旧法，只有受害者奋力反抗，或者肇事者使用暴力以及威胁言语，只有在上述情况下发生的性交才是法律意义上的强奸。如果受害女性只是请求男性住手，或者哭泣求饶，根据现行法律，都不能判男方有罪。男性未经同意在女性的胸部及臀部摸索，可以完全不受处罚。简言概括：私人财产同女性的自决权相比，前者受到德国法律更好的保护。这是法治国家德国的现实：男性允许这么做。</p>
+<p>
+正因如此，女权主义者一直以来通过各种形式争取对性犯罪法律的改革。女权运动者伦茨（Kristina Lunz）认为，德国的相关法律是"中世纪"的，但德国却签署了《国际伊斯坦布尔公约》，该公约规定，所有未得到双方一致同意的性接触都必须受到惩罚，而这一基本原则也可以表达成"'不'就是'不'"，不过，德国议会并没有通过这个公约。</p>
+<p>
+今年科隆发生的跨年夜性侵丑闻为推出新法带来转机。那夜喜迎新年的人群中，也包括据目击者称大批来自北非的男子，他们在科隆火车站附近，骚扰和强奸女性，抢走她们的随身财物。之后德国舆论就宗教、文化、种族歧视等展开激烈争辩，这一背景下，人们开始重提修改性犯罪法律一事。</p>
+<p>
+修改法案今年3月送交政府批示。修改后的文稿周四（2016.7.7）在联邦议院表决通过。联邦参议院是否也将进入表决程序，目前还不清楚。</p>
+<p>
+按照新法，如果不顾对方"明确的意愿"而产生性行为，可以判处高达5年的监禁。言语表达的"不"就是"不同意"。此外，极具攻击性的在女性身体上摸索以及众人一道实施的性攻击都被列入刑法犯罪的栏目下。</p>
+<p>
+到目前为止，只有6%的性犯罪案例在警察局报案。法律专家估计，新法通过后情形也不会发生根本改变，因为受害者对司法程序心有余悸。受害者出于颜面不愿公开这样的事件，她们也不愿重温这样的事件，而且很难有证人，因此取证难度大。法庭上，经常是双方各执一词。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JL1u?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：布莱尔没有明白</a>
 </h2>
 <p>
@@ -900,33 +965,6 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 作者在文章末尾指出："中国的产业政策就是：党指引方向，然后几乎所有人都蜂拥而至。在美的之后，还会有许多中资企业跟进。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJW6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莱法州政府派团调查上海益谦公司</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）《法兰克福汇报》在报道中说，由莱法州内政秘书施特希（Randolf Stich)本周一和毕马威（KPMG)国际会计师事务所的代表一起飞往上海了解法兰克福-哈恩机场买家的情况。政府发言人向该报表示，莱法州女州长德莱尔女士（Malu Dreyer）在这笔机场交易中和上海益谦贸易公司的代表或出资人有过任何联系。该报还写道，毕马威国际会计师事务所在致州内政部的一封信中写道，政府委托的核查任务是从公众渠道进行有限调查。对此，北大会计学教授保罗·吉利斯（Paul Gillis）表示，这只是级别非常低的调查，而毕马威透露曾在委托之外派人到上海益谦办公室了解情况的信息显示，莱法州不愿付出高昂费用进行全面核查。州内政部虽然称，中国投资者出具了中国银行有关其付款能力的证明，但保罗·吉利斯认为，在中国，银行证明造假的情况很常见，会计师因此通常需要再次到银行去确认，即便如此，也会出现腐败的银行管员提供假证明的情况。</p>
-<p>
-<b>毕马威曾评估益谦可能有支付问题</b></p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19379594/19347615" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347615_401,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）"></a>
-<p>从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）</p>
-</div> 
-<p>
-据西南广播电视台的调查，毕马威曾向莱法州州政府指出，中方公司提供的名称和商业登记的名称不相符。德国《经济周刊》的一篇报道指，内政部一名发言人周一下午承认，在合同签署前两个月，毕马威对哈恩机场这位上海竞购者的评估是可能有支付问题。</p>
-<p>
-西南广播电视台在报道中说，目前人们不仅对中方买主上海益谦贸易公司的支付能力产生怀疑，也对该公司的信誉有了更多怀疑。该电台的记者在上海益谦公司的法定地址只看到一个根本没挂公司牌子的简陋的办公室。益谦公司的一名代表声称，该公司很快将从蒂森克虏伯得到一个大项目，但蒂森克虏伯称根本不知道这回事。</p>
-<p>
-据西南广播电视台的另一报道，代表益谦公司在收购哈恩机场合同上签字的是该公司的全权代表，一位名叫汉斯-维内尔·米勒（Hans-Werner Müller) 的宝石商人。"Report Mainz"报道说，此人曾和毕马威的代表在上海见过面。</p>
-<p>
-<em>使用我们的</em><i>App</i><i>，阅读文章更方便！给</i><i><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
