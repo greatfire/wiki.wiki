@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160707/daily-stock-market-activity/" target="nyt-mirror">退欧余震：投资日本国债变赔钱买卖</a>
+</h2>
+<p>受退欧冲击，金融市场本周疲软开市，英镑币值创下31年来新低。英国央行承诺拿出2500亿英镑充当后盾。日本国债收益率转负，投资者正在“倒贴”让日本政府借自己的钱。                Shizuo Kambayashi/Associated Press                周三，股价下跌，东京一家证券公司显示的股市数据。                伦敦——周三，随着因英国投票退出欧盟而受到惊吓的投资者逃离股市，寻找更安全的投资渠道，金融市场再次疲软开市。紧张情绪使英国货币英镑的币值创下31年以来的新低，并导致日本国债收益率变为负值，也就是说投资者实际上正在出钱让日本政府借...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160707/abbas-kiarostami-iran-tehran/" target="nyt-mirror">审查制度的周旋者：伊朗导演阿巴斯</a>
 </h2>
 <p>阿巴斯的影片虽然都以伊朗为背景，但他关注的不仅是伊朗。尽管他选择非政治的手法，但还是与伊朗当权者多次发生冲突。他在全球观众中的号召力也让他成为伊朗的危险人物。                Marta Perez/European Pressphoto Agency                阿巴斯·基亚罗斯塔米，摄于2015年。                德黑兰——去年6月一个炎热的傍晚，我和妻子收到了一份邀请，是在当地一座屋顶花园的聚会。邀请函没有给出聚会的原因，而当我们漫不经心地什么礼物都没带就来到聚会地点时，发现原来是一位电影大师在庆祝75岁生日。那是一次意想不到的聚会，寿星是...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">那些令公众和专家产生分歧的“健康”食物</a>
 </h2>
 <p>如果用横轴展示普通人对食品营养价值的评估，纵轴展示营养学家的版本，会惊讶地发现他们对一些常见的“健康”食物，如酸奶、谷物、寿司、豆腐，持有非常不同的看法。                                                                                                                                                                                                                               ...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160706/snapchat-snow-korea/" target="nyt-mirror">中国修建“防火长城”为韩国社交应用带来机会</a>
-</h2>
-<p>与Snapchat一样，Snow为用户提供各式滤镜，还可以添加狗耳朵、炸鸡等。风靡美国的应用曾经意味着在海外也获得成功。但如今中日韩迅速就可以攻占市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                                                        Snow（右）与Snapchat（左）里的警察滤镜。                                                        ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
