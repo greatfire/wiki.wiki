@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160707/bits-daily-report-snapchats-asian-clone-isnt-vanishing/" target="nyt-mirror">用不了Snapchat，中国人转投Snow</a>
+</h2>
+<p>Snapchat在亚洲遭遇挫折，韩国一款名为Snow的应用功能与它如出一辙，却拥有前者没有的优势：在中国未遭屏蔽。这款“山寨”产品已经迅速占据了亚洲市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                无数的美国科技公司在进军亚洲市场——尤其是中国——的时候遭遇过挫折，有些根本就没能踏过门槛。现在，同样的遭遇可能会降临到快速增长的美国应用上。据孟宝勒(Paul Mozur)的报道，因可以发送“阅后即焚”的短视频和图片而日趋流行的社交媒体应用...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/qiuxiaolong/" target="nyt-mirror">裘小龙：文革给我带来写作自信</a>
 </h2>
 <p>裘小龙的父亲文革时隐瞒阶级敌人的身份住进医院，引来革命群众的警觉， 十几岁的他出手相救。日后成为美国侦探小说家的裘小龙第一次得知父亲的经历，并学会编故事。                Li Zhensheng/Contact Press Images                1968年9月5日，在哈尔滨的一个军队医院，病人们在毛主席肖像前进行“早请示”。                1949年前，我父亲在上海有一家小香精厂；解放后，按照毛泽东的阶级划分理论，他就成了资本家，他的厂子也给“公私合营”了。文革开始，他因此在已“国营“了的上海香精厂里接受群众的革命大批判。起初，我并不太清楚...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160706/a-sad-day-for-punchers-blackberry-to-discontinue-its-last-keyboard-phone/" target="nyt-mirror">实体键盘终成绝唱：黑莓经典款将停产</a>
 </h2>
 <p>对黑莓的死忠粉来说，这是一个令人悲伤的消息：黑莓宣布停产最后一款拥有标志性实体键盘的手机。黑莓手机业务持续亏损，其他基于黑莓10操作系统的机型命运悬而未决。                Brendan Mcdermid/Reuters                黑莓的首席执行官程守宗手持黑莓经典款。                周二，艰难挣扎的加拿大智能手机制造商黑莓(BlackBerry)大幅度改变一贯路线，宣布停止生产最后一款拥有该公司标志性实体键盘和触控板的手机。“有时放弃很难，”黑莓的首席运营官兼电子设备总经理拉尔夫·皮尼(Ralph Pini)在公司博客上宣布黑莓经典(Bla...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160706/chappatte-on-the-globalization-of-nationalism/" target="nyt-mirror">���族主义的全球化（漫画）</a>
-</h2>
-<p>几个重要国家的极端阵营纷纷崛起。推动“退欧”的英国独立党与法国国民阵线、特朗普、普京们站在了一起，民族主义走向“全球化”。                                                 英国独立党和志同道合的“邻居”站在一起。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
