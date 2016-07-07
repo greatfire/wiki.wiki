@@ -17,6 +17,213 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLRU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:哈恩机场交易中说翻就翻的友谊小船</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）莱法州与上海益谦贸易公司签署的哈恩机场的出售合约夭折，事件的一名主角引起了人们的关注。《法兰克福汇报》一篇文章指出，来自莱法州伊达尔-奥伯尔施泰因（Idar-Oberstein）的一名琥珀商人在这笔收购中起到了中间人的作用，现在，大家都想知道其中的前因后果，现在，64岁的汉斯-维内尔·穆勒（Hans-Werner Müller）接受这家媒体的采访。作者写到："这名男子说了很多，但却没有什么具体的内容。他原本想回应众人对他的猜疑，不过却受限于秘密条款的约束。"</p>
+<p>
+文章接着介绍了穆勒的"中国缘"："他与当时还是货运飞行员的Yu Tao Chou在穆勒位于伊达尔-奥伯尔施泰因的商店里结识。这名为扬子江快运航空有限公司工作的男子定期飞往哈恩机场，并发现了穆勒在这附近的琥珀珠宝店。据悉，Yu Tao Chou的妻子在上海也有一家琥珀珠宝店铺。穆勒还补充表示，琥珀在中国极受欢迎，他珠宝的90%都运向中国。"</p>
+<p>
+作者Bernd Freytag接着写道，两人结下了深厚的友谊。穆勒访问上海不下30次，两家甚至还组团去香港旅游："有一天，穆勒听说了哈恩机场要卖出的消息，他当然把这个消息告诉了他的小伙伴，Yu Tao Chou对这个机场再熟悉不过了。事情就是这样开始的。不过谁都没有料到，收购会演变成了一场闹剧。"</p>
+<p>
+穆勒表示自己并不是益谦贸易公司的职员，那他为什么作为全权代表在收购哈恩机场合同上签了字呢？对此他反问答道："如果您不会德语，又得公证，您会怎么办呢？"</p>
+<p>
+按照莱法州政府内政部长列文茨(Roger Lewentz)的说法，谈判的时候穆勒在场，在收购合约新闻发布会现场上他十分低调，现场合照上可以看到穆勒与乌克兰妻子的身影。直到今天，他都对这份合同和朋友Chou心存信任。</p>
+<p>
+文章写到，穆勒表示："事情到了这个地步确实很不幸，但Chou是一个靠谱、可信的人，并且在机场行业有一定的知名度。并补充一切都会变好的，到时候，有些人就会大吃一惊。"</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="哈恩机场收购疑云" data-id="19371850" data-date="20160701" data-datetime="201607011429">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347600_303,00.jpg" alt="Frankfurt Hahn Flughafen Roger Lewentz und Yu Tao Chou" title="1000万欧元">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>1000万欧元</h2>
+<p>莱法州政府内政部长列文茨(Roger Lewentz)2016年6月6日对外宣布，财政状况不佳的法兰克福-哈恩机场将出售给来自上海的益谦贸易公司(SYT)，整个机场的出售价格大约是1000万欧元。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18039856_303,00.jpg" alt="Flughafen Frankfurt-Hahn Archivbild 2013" title="业绩不佳">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>业绩不佳</h2>
+<p>法兰克福-哈恩机场距离法兰克福120公里，其最主要客户是廉价航空Ryanair(瑞安航空)。但由于地处偏远，瑞安航空近年来将不少航班转移到了科隆波恩机场等地。这影响了机场的业绩。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16723708_303,00.jpg" alt="Regionalflughäfen in Deutschland" title="政府接管">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>政府接管</h2>
+<p>该机场早年间是军用机场，美军撤出后，该机场一直没有找到合适的商业模式。90年代末，莱法州政府接管了机场的经营权。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348010_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="神秘企业">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>神秘企业</h2>
+<p>而今年6月初的收购消息公开后，上海益谦贸易公司的背景引起了许多人的怀疑。这家名不见经传的企业没有设立官方网站，其注册办公地点则位于上海市闸北区的一座写字楼里。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348008_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="无标无识">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>无标无识</h2>
+<p>德广联驻沪记者走访了这家公司。写字楼里，从大厦入口、大堂到位于17楼的办公室门口，不见这家公司的任何招牌。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348003_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="“无可奉告”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>“无可奉告”</h2>
+<p>办公室里，几名员工对着陈旧的电脑工作，布置简陋。墙上没有公司标志、广告或任何装饰。地上放着几个大纸箱，里头装着生活日用品。员工“不愿也不能透露有关公司运营模式或所有人的信息”</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370690_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="更神秘企业">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>更神秘企业</h2>
+<p>更为可疑的是上海国青投资管理公司（Shanghai Guo Qing Investment Company），该公司的法定代理人Zhu Qing是上海益谦公司的大股东。德广联记者对这家公司的实地探访，令人大跌眼镜。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370664_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="“行业领军企业”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>“行业领军企业”</h2>
+<p>这家自称“中国国内建筑行业领军企业”的公司，注册地址位于上海浦东民雷路319号，建筑业内人士也从来没有听说过这家公司。记者到现场后发现，民雷路319号是一家轮胎商店。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370686_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="“骗子公司”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>“骗子公司”</h2>
+<p>更为精彩的是：轮胎商店的员工问记者“是不是也是要来找那家骗子公司讨个说法”，还说许多被骗的投资者后来都去找警察。而在该建筑物的二楼，也就是该公司的法定注册地址，德广联记者见到了一副破败景象。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370680_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="无影无踪">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>无影无踪</h2>
+<p>记者在屋内屋外都找不到任何国青公司的标志，也没有门铃。即便敲门，房间内也没有任何动静。一名住在这幢楼里的居民对记者表示，他曾经看到过那间房间内的模样，里面除了隔墙什么都没有。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347615_303,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="交易暂缓">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>交易暂缓</h2>
+<p>由于媒体的揭露，以及益谦公司没有在规定期限内支付款项，莱法州政府6月29日宣布推迟决定机场的买家。事实上，除了益谦公司，还有两家更有实力与知名度的中资企业也参与了竞购。图中从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）</p>
+<p class="author">
+作者: 文山
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>作者在文章的末尾写道，与穆勒接触后，人们感觉他并不是一个想法天真的人："这名男子在商海中打拚了多年，曾涉足琥珀、旅游、海鲜业。《莱茵报》（Rhein Zeitung）曾报道，2002年穆勒的琥珀珠宝店曾遭遇破产。此后他经营了三年的海鲜批发。去年他在德国东部亮相时的身份是Eurasia Amber GmbH公司总裁。"</p>
+<p>
+令人尴尬的合照</p>
+<p>
+《焦点在线》本周四发表的一篇关于哈恩机场的文章写到，现在，哈恩机场收购事件演变成一场难看的灾难："一个中国人借助一名德国珠宝商人的帮助'买下'一个机场。合约已经进行了公证，只剩下州议会的许可。然而，媒体却发现了四大之一、以处理收购业务为名的国际会计师事务所毕马威不知道的信息。名不见经传的益谦公司没有真正的办公室、显然谎报了虚假信息，这样的公司居然拿到了公证了的出售合同。"</p>
+<p>
+作者Ralf-Dieter Brunowsky接着写道，令人尴尬的照片和视频中可以看到高高兴兴的中国人、高高兴兴的莱法州政界人物以及一名宝石商："事实上，莱法州这次脸丢大了。"</p>
+<p>
+题目为"只要政府参与，多半就会坏事"（Wenn der Staat sich einmischt, geht es meistens schief）的文章接着把矛头对准官方机构，指出，几乎，每次政治人物参与到大型经济项目中，纳税人的钱就打了水漂，举例说明：柏林机场、易北爱乐厅、斯图加特21"名单可以无限延长。这是偶然吗？答案是否定的，问题在制度之中。让民众纳税，政府部门会利用一切必要手段，但挥霍纳税人的钱却没有任何限制。"</p>
+<p>
+摘编自其他媒体的内容，不代表德国之声的立场或观点</p>
+
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JLQm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国下一位女首相姓梅还是姓李？</a>
 </h2>
 <p>
@@ -44,7 +251,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLNL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">莱法州政府准备向中国骗子提起诉讼</a>
 </h2>
@@ -289,7 +496,7 @@
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKv5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅警告美国"南海仲裁闹剧该收场了"</a>
 </h2>
@@ -835,73 +1042,6 @@ WGAD称，潘婉芬先是被拘留于秘密地点长达六个月，之后被送�
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJv3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会败笔？各国议会获CETA表决权</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）说这是欧盟委员会的一大败笔并不为过。就在几天前，欧委会主席容克还在坚称，欧盟同加拿大计划签署的自由贸易协定（CETA）从法律的角度看，只牵扯欧盟，由此，各成员国议会没有发言权。不过，容克也补充道，就他个人而言，谁有发言权，都无所谓。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B1%89%E8%AF%BA%E5%A8%81%E7%88%86%E5%8F%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%B8%B8%E8%A1%8C-%E5%90%91ttip%E8%AF%B4%E4%B8%8D/a-19210339" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">汉诺威爆发大规模游行 向TTIP说"不"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>奥巴马到访德国前夕，数万民众走上汉诺威街头，抗议欧美酝酿中的跨大西洋贸易与投资伙伴协定（TTIP）。本周末默克尔行程紧张，与奥巴马周日在汉诺威参加工业展开幕仪式之前，她周六短暂到访土耳其，走访了靠近叙利亚边境的一处难民营。 (23.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9F%8F%E6%9E%97%E7%88%86%E5%8F%91%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A4%BA%E5%A8%81-%E5%90%91%E6%AC%A7%E7%BE%8E%E5%8A%A0%E8%87%AA%E8%B4%B8%E5%8D%8F%E5%AE%9A%E8%AF%B4%E4%B8%8D/a-18774677" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">柏林爆发大规模示威 向欧美加自贸协定说“不”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>至少有15万名来自德国各地的民众走上柏林街头，抗议欧美酝酿中的跨大西洋贸易与投资伙伴协定（TTIP）。他们担心这一自贸协定将会削弱民主。但经济界代表却完全不这样认为。 (10.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-布鲁塞尔在CETA议会表决问题上改弦更张之后，默克尔总理刻意表现出轻松，"有关自由贸易的讨论又不是第一次"，交由各国议会表决，并非新事。</p>
-<p>
-有关CETA法律地位，即它究竟是纯粹欧盟条约还是一种混合的条约法律，人们各执一词。具备欧盟宪法意义的《里斯本条约》在2009年12月1日生效后，各成员国向欧盟上交了部分原属于国家的职能权限。比如重大的投资项目过去是各国的事务，《里斯本条约》签署后，它变成由欧盟管辖。</p>
-<p>
-在CETA问题上，各国希望这一协定是"混合"性质的，从而夺得话语权。从目前欧委会立场"软化"的迹象看，各国的政治反抗的确把CETA定性成了"混合"协定。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381141/19379887" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19379887_401,00.jpg" alt="Demo gegen CETA und TTIP in Brüssel " title="布鲁塞尔民众示威反对CETA"></a>
-<p>布鲁塞尔民众示威反对CETA</p>
-</div> <p>
-<b>CETA</b><b>通过程序漫长，前景惨淡</b></p>
-<p>
-接下来的表决程序将复杂且漫长。首先，欧盟理事会以及欧洲议会对此表决，只有在通过的情况下，才能进入各国议会表决的下一个程序。</p>
-<p>
-欧盟各国总共42个议会以及参议院都要参加表决程序，如果当中有一个议会或参议院没有通过，CETA便就此夭折。</p>
-<p>
-从目前已知的消息看，罗马尼亚和比利时的议会宣布反对CETA，荷兰可能举行公投，而公投的结果很可能是"拒绝"。</p>
-<p>
-德国在联合执政的社民党内部，反对CETA的呼声很高涨；绿党虽是反对党，但如果参院表决的话，没有绿党的同意，CETA很难过关。</p>
-<p>
-表决程序会持续多长？没有人知道。欧盟同韩国的类似协定，表决程序用了4年时间。</p>
-<p>
-<b>暂时生效部分</b><b>CETA</b><b>条款</b></p>
-<p>
-不过，即便在CETA表决期间，欧盟理事会可以让CETA暂时生效。今年10月欧盟同加拿大举行的峰会上可能会作出这样的决定。</p>
-<p>
-但在这一前提下暂时生效的CETA，并不包含全部条款。其中一些由欧盟管辖且毫无疑义的条款可以生效，比如CETA协议规定的双方取消至99%的关税等。但争议较大的投资以及海洋运输等条款暂不生效。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
