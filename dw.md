@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JKv5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">王毅警告美国"南海仲裁闹剧该收场了"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国外交部周三（7月6日）发布消息称，王毅在电话中对克里表示，美国应恪守在有关领土争议问题上不持立场的承诺，谨言慎行，不采取任何损害中方主权和安全利益的行动。</p>
+<p>
+王毅在电话中重申，所谓的南海仲裁案在程序、法律、证据适用方面牵强附会，漏洞百出。</p>
+<p>
+他强调，中方坚持不参与及不接受南海案仲裁结果，是为了维护国际法治和规则，维护《联合国海洋法公约》的严肃性和完整性。</p>
+<p>
+外交部官网引述王毅的警告称，仲裁庭的这场闹剧该收场了。</p>
+<p>
+长期以来，北京一直主张与存在主权争议的国家进行"一对一"的双边谈判，反对与声索国举行多边谈判。中国对南中国海大部分地区提出主权要求，这与文莱、马来西亚、菲律宾、越南和台湾声称拥有主权的海域有部分重叠。</p>
+<p>
+中国不断指责美国，对美国军舰数次在南海巡航表示强烈不满。而华盛顿也表达对中国在南海多处岛礁建设军事设施的关注。</p>
+<p>
+此次通话王毅是受克里之约，通话中王毅还表示，中美当前保持良好合作势头，双方应进一步聚焦合作，妥善处理分歧。</p>
+<p>
+美国国务院发言人普莱斯（Gabrielle Price）表示，"中美两国外长讨论了两国共同关心的问题"。但并未透露细节。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19384987/17612364" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17612364_401,00.jpg" alt="Paracel Inseln im Südchinesischen Meer China Vietnam"></a>
+
+</div> <p>
+几个月来，中国一再被美国在南中海的海上巡逻所激怒。周二（7月5日）中国宣布，在南海海域举行为期一周的军演，并强调是"例行性演练"。</p>
+<p>
+当天，中国官媒一家有影响力的报纸发表社论称，"中国讲理也要准备好应对压力"。文章指出，"南海问题彻底变味儿了。它原来是中国与菲、越等国的领土和海上权益纠纷，如今美国的力量深度卷入，一个权威性受到争议的仲裁庭也扮演了角色，中国的海上领土主权受到新中国建立以来鲜有的挑战。"</p>
+<p>
+美国官员日前还警告，仲裁结果可能促使中国在南海设立防空识别区，如同2013年在东海一样。</p>
+<p>
+7月12日，荷兰海牙国际常设仲裁法院将对菲律宾提出的南海仲裁案做出裁决。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br><br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JKuu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄美商定加强在叙军事协调</a>
 </h2>
 <p>
@@ -59,7 +101,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场交易恐难逃流产厄运</a>
 </h2>
@@ -879,76 +921,6 @@ rechts
 <p>一般认为，43岁的劳动大臣斯蒂芬·克拉布（Stephen Crabb）不太有机会成为卡梅伦的后继者。这位留盟的赞同者今年３月才接替辞职的史密斯（Iain Duncan Smith）成为劳动大臣，此前，他是威尔士事务部大臣。克拉布是威尔士人。他与单身母亲一起在社会福利房里长大，对一个某些人批评为精英意识浓烈的保守党而言，他的生平非同寻常。同事们赞赏这位基督教徒可亲、可信，但对他是否有领导资质存有疑虑。</p>
 <p>
 前国防大臣、坚定的欧洲怀疑论者利亚姆·福克斯（Liam Fox）不被看好。现年５４岁的这位医生出身的政治家属于保守党内右翼营垒。２０１１年，因与一位隶属一游说组织的好友的不正当利益关系，他被迫辞职。１１年前，福克斯已经竞争过一次首相，输给了卡梅伦。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JJKO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国指责日机在东海高速逼近挑衅</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国防部周一在记者会上表示，6月17日，中国军队两架苏-30战斗机在"东海防空识别区"进行例行巡航时，日本两架F-15战斗机"高速逼近挑衅"，甚至开启火控雷达照射中国军机。</p>
-<p>
-中国国防部称，中方军机"果断应对，采取战术机动等措施，日机投放红外干扰弹后逃逸。"中方还强调："日机的挑衅行动极易引发空中意外事件，危害双方人员安全，破坏地区和平稳定。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BB%B2%E8%A3%81%E5%89%8D%E5%86%9B%E6%BC%94%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B2%A1%E6%84%8F%E8%A7%81-%E8%B6%8A%E5%8D%97%E5%85%88%E6%8A%97%E8%AE%AE/a-19377924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国仲裁前军演：菲律宾没意见 越南先抗议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南海仲裁结果宣布在即，中国开始在南海海域举行为期一周的军演。虽然官方强调是“例行性演练”，但依旧引起国际高度关注。越南更是提出强烈抗议，并要求立即停止演习。 (05.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E9%98%B2%E5%8D%AB%E7%9C%81%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%88%B0%E8%BF%9B%E5%85%A5%E6%97%A5%E6%9C%AC%E9%A2%86%E6%B5%B7/a-19330568" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本防卫省：中国军舰进入日本领海</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继一周前一艘中国军舰进入东海中日争议岛屿附近水域引起日本方面的紧张和抗议后，本周三日本防卫省称，一艘中国情报收集舰进入日本领海。这是十余年来首次有中国军舰进入日本领海。 (15.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%88%B0%E7%8E%B0%E8%BA%AB%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%97%A5%E6%9C%AC%E8%B7%B3%E8%84%9A/a-19318982" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访:中国军舰现身争议海域为何让日本跳脚？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国军舰出现在东海争议海域，引起日方严正关切及抗议。德国国际法专家塔尔蒙认为，中国此举是为了对美日提倡的航行自由权作出回应。 (09.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E5%8F%AC%E8%A7%81%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF-%E6%8A%97%E8%AE%AE%E4%B8%AD%E5%9B%BD%E5%86%9B%E8%88%B0%E5%87%BA%E6%B2%A1%E4%BA%89%E8%AE%AE%E6%B5%B7%E5%9F%9F/a-19317629" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日召见中国大使 抗议中国军舰出没争议海域 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>有争议的东中国海和南中国海海域“摩擦”事件频发。美中战机再度发生“不安全”拦截行为的转天，日本政府指，中国一艘军舰驶近东海钓鱼岛（日本称尖阁诸岛）争议海域，传召中国驻日本大使以示抗议。 (09.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-中国国防部还要求日方"停止一切挑衅行为"，"尽早同中方相向而行，排除有关谈判障碍，为启动和运行中日防务部门海空联络机制创造条件"。</p>
-<p>
-日本防卫省一名发言人周二则否认日本军机曾对中方作出挑衅。而日本共同社也引述日本官方副长官荻生田光一称："完全不存在对中国军机采取挑衅行为的事实"。他指出，无论是否存在威胁，日方有时会预防性地使用红外干扰弹，但他"目前不掌握是否曾使用的相关情况"。荻生田光一强调，日本将继续由自卫队"严肃实施应对侵犯领空的举措"。</p>
-<p>
-这起中日军机近距离接触事件发生于中日争议岛屿钓鱼岛（日本称尖阁诸岛）海域。中国2013年宣布设立"东海防空识别区"，范围涵盖争议岛屿并与日本的防空识别区有部分重叠。</p>
-<p>
-共同网周二发布快讯引述日本防卫省称，该国的航空自卫队在今年第二季度为应对可能侵犯领空的中国飞机，紧急升空199次，超过第一季度的198次，创下最高季度记录。美联社则指出，去年相同季度中，日本自卫队紧急升空的次数仅为80次。日本已对中国频繁在该地区进行军事活动表达担忧。</p>
-<p>
-六月中旬，日本海上自卫队一架P-3C巡逻机发现中国海军的一艘情报收集舰于当天淩晨3点半左右进入鹿儿岛县口永良部岛以西的日本领海。日方已向中国表达关切称，此一事件以及近期中国的其它军事活动正造成紧张局势升级。</p>
-<p>
-六月初，日本官员因一艘中国海军护卫舰驶入尖阁诸岛海域的"毗连区"，召见中国驻日大使程永华表达严重关切并提出抗议。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
