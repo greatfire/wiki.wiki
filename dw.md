@@ -222,7 +222,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLQm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国下一位女首相姓梅还是姓李？</a>
 </h2>
@@ -582,7 +582,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JKoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场交易恐难逃流产厄运</a>
 </h2>
