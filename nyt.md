@@ -106,6 +106,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿���保密措施太苛刻，还是希拉里太大意？</a>
+</h2>
+<p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括管理者，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到底有多敏感...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/china-hague-philippines-spratlys/" target="nyt-mirror">南海仲裁对中国的真正考验</a>
 </h2>
 <p>虽然中国一直拒绝承认海牙国际仲裁庭的南海仲裁，但即将宣布的结果可能改变南海冲突的局势，更将成为对北京的一次引人注目的考验，看它是否遵守国际规则。                Bryan Denton for The New York Times                3月，中国海军的一艘护卫舰在斯普拉特利群岛附近巡逻。三年多以来，中国一直拒绝参加一个国际仲裁机构进行的活动。该仲裁机构正在审议中国在南海的广泛主张所受到的挑战。                                    Reuters                    1月，帕拉塞尔群岛永兴岛上的中国海军...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160706/cc06kato-brexit/" target="nyt-mirror">日本人和中国人看待英国退欧的异同</a>
 </h2>
 <p>日本出于全球贸易和世界格局的考虑，以及对英国的认同感，对英国退出欧盟深感担忧。但中国领导人却很可能乐见一个更加���分裂”、更加多元化的西方世界。                Eugene Hoshiko/Associated Press                英国退欧公投后，在东京一家证券公司的屏幕上显示的汇率。                6月23日，即英国举行公投，选择要不要脱离欧盟的那一天午后，我从北京飞回到了东京。从下午到晚上，在沿着街道播放的电视上、地铁候车道的报亭、与媒体、企业界的朋友聊天等场合，赤裸裸地感觉到，日本社会非同寻常地关注英国公投的结果，以及欧洲乃至世界局...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160706/under-the-sun-documentary-north-korea/" target="nyt-mirror">《太阳之下》以瞒天过海术拍下真实朝鲜</a>
-</h2>
-<p>在朝鲜提供剧本、演员和指导，每天审查拍摄成果的情况下，一位俄国导演巧妙地运用技术手段，真实地记录了一部反映朝鲜“真实”生活的纪录片，究竟是怎么拍出来的。                Icarus Films                《太阳之下》的导演维塔利·曼斯基。                                    Icarus Films                    《太阳之下》的主角珍美。                    新纪录片《太阳之下》(Under the Sun)讲述了8岁朝鲜女孩珍美（Zin-mi，音）准备加入“朝鲜少年团”的故事。这是...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
