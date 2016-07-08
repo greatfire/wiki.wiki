@@ -73,7 +73,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆跨年夜性侵案 首次判决被告有罪</a>
 </h2>
@@ -310,7 +310,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美达拉斯枪击案多名警员遇难 奥巴马紧急发话</a>
 </h2>

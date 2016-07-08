@@ -38,13 +38,19 @@
 </h2>
 <p>视频中这名男子身中多枪，其女友称他只是在按照警察的要求掏驾照。随着视频在社交媒体上传播，事件引发大规模抗议。据死者女友描述，开枪警察是一名亚裔。                Stephen Maturen/Getty Images                周四，圣保罗，抗议者在州长官邸外大声呼喊：“举起手来，不要开枪”。                                    Christopher Lee for The New York Times                    抗议者周四在纽约的联合广场。                    更新：据达拉斯...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟加拉国开斋节聚会发生爆炸案</a>
 </h2>
 <p>袭击造成至少3人死亡。上周ISIS在该国首都外交区制造了一场血腥的人质事件，导致至少20人丧生，并威胁发动更多袭击。                European Pressphoto Agency                周四，孟加拉国吉绍尔甘杰地区发生了一起炸弹袭击案。                孟加拉国达卡——警方官员表示，周四在孟加拉国最大的开斋节聚会上发生的爆炸，已导致两名警察和一名平民丧生。这次事件发生的前一天，伊斯兰国曾警告说，武装分子上周在孟加拉国首都制造了血腥人质事件后，还会发动更多的袭击。周四的袭击事件发生在首都达卡东北部约100公里的吉绍尔甘杰县的秀拉奇亚·埃...</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160708/south-korea-and-us-agree-to-deploy-missile-defense-system/" target="nyt-mirror">美在韩部署“萨德”，引发中国强烈抗议</a>
+</h2>
+<p>美韩宣布，双方决定在韩国部署先进的美国导弹防御系统。中国将该计划视为对中国安全和半岛和平的威胁，并进行公开谴责。朝鲜并未立即就该声明做出反应。                Lee Jin-Man/Associated Press                周五，韩国国防部国防政策室室长柳济柳济昇发表讲话。                韩国首尔——周五，韩国与美国宣布，双方决定在韩国部署一种先进的美国导弹防御系统，尽管中国将其视为对自身安全的威胁，提出了强烈的抗议。韩国国防部高级官员柳济昇(Ryu Jae-seung)在新闻发布会上表示，两个盟国达成协议，准备部署末段高空区域防御系统（T...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">布莱尔如何兜售战争</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160707/abbas-kiarostami-iran-tehran/" target="nyt-mirror">审查制度的周旋者：伊朗导演阿巴斯</a>
 </h2>
 <p>阿巴斯的影片虽然都以伊朗为背景，但他关注的不仅是伊朗。尽管他选择非政治的手法，但还是与伊朗当权者多次发生冲突。他在全球观众中的号召力也让他成为伊朗的危险人物。                Marta Perez/European Pressphoto Agency                阿巴斯·基亚罗斯塔米，摄于2015年。                德黑兰——去年6月一个炎热的傍晚，我和妻子收到了一份邀请，是在当地一座屋顶花园的聚会。邀请函没有给出聚会的原因，而当我们漫不经心地什么礼物都没带就来到聚会地点时，发现原来是一位电影大师在庆祝75岁生日。那是一次意想不到的聚会，寿星是...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">英国伊战报告背后的隐含目的</a>
-</h2>
-<p>齐尔考特报告揭露了布莱尔对发动伊拉克战争的责任，但伊拉克民众遭受的巨大苦难与损失鲜被提及，以及这场战争与伊斯兰国的关系。                Bill Bragg                                本周三，调查英国在2003年伊拉克战争中行为的特别报告终于在推迟多年之后问世。这项调查由曾担任高层公务员的约翰·齐尔考特(John Chilcot)牵头进行，审阅了数千份文档并采访了上百名目击者，最终报告的篇幅超过了两百万单词。文中得出的结论清晰无误。以首相托尼·布莱尔(Tony Blair)为首的英国政府夸大了开战的理由，并在尚未穷尽其他选择的情况下决定采取军...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
