@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160709/taiwan-taipei-songshan-train-bomb/" target="nyt-mirror">台铁爆炸案后续：警方排除恐袭可能</a>
+</h2>
+<p>台北一列火车周四晚间发生爆炸，至少25人受伤。警方在新闻发布会上称，已排除恐袭可能。事件让人想起2014年的捷运袭击事件，引发人们对台湾公共安全的担忧。                Agence France-Presse — Getty Images                一名防暴警察在车厢中。周四，这列火车发生爆炸，事件可能重新加剧人们对台湾公共交通安全的担心。                香港——台湾当局周五称，已经排除了台铁爆炸案为有组织的恐怖袭击的可能。爆炸已造成至少25人受伤。周四晚上，一辆列车在台湾首都台北某站进站时，一节车厢发生了爆炸。台湾官方的中央通讯社引用了目击...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/a-fire-monkey-can-usher-in-chaos-so-can-600-or-so-macaques/" target="nyt-mirror">命理大师提示：中国“火猴年”，请小心</a>
 </h2>
 <p>根据中国的风水学说，2016年是罕见的“火猴年”，“火猴”常常预示着混乱。在四川省先锋村，600多只猕猴占领村庄，引发巨大骚乱。“火猴年”，小心别被“火猴”扰。                Illustration by Leif Parsons; Photo by Ben Sklar for The New York Times, Eric Thayer/Reuters                                有什么能把朱利叶斯·凯撒(Julius Caesar)、麦莉·赛勒斯(Miley Cyrus)和中国四川省的一个村庄联系起来？猴年。通过在大盘宫保鸡丁和捞面上桌...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/qiuxiaolong/" target="nyt-mirror">裘小龙：文革给我带来写作自信</a>
 </h2>
 <p>裘小龙的父亲文革时隐瞒阶级敌人的身份住进医院，引来革命群众的警觉， 十几岁的他出手相救。日后成为美国侦探小说家的裘小龙第一次得知父亲的经历，并学会编故事。                Li Zhensheng/Contact Press Images                1968年9月5日，在哈尔滨的一个军队医院，病人们在毛主席肖像前进行“早请示”。                1949年前，我父亲在上海有一家小香精厂；解放后，按照毛泽东的阶级划分理论，他就成了资本家，他的厂子也给“公私合营”了。文革开始，他因此在已“国营“了的上海香精厂里接受群众的革命大批判。起初，我并不太清楚...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160707/bc-flash-britain-iraq-inquiry-nyt/" target="nyt-mirror">英伊战报告出炉，布莱尔愿担全责</a>
-</h2>
-<p>耗时多年的齐尔考特报告终于发表。报告称，英国出兵伊拉克是“基于有缺欠的情报和分析基础之上”，而前首相布莱尔对伊战负有不可推卸的责任。                Doug Mills/The New York Times                2003年1月，时任英国首相的托尼·布莱尔与美国前总统乔治·W·布什在白宫。                 伦敦——人们期待已久的伊拉克调查委员会报告终于出台，这个由约翰·齐尔考特领导的委员会得出结论称，布莱尔和英国政府低估了伊拉克战争的困难和后果，高估了布莱尔可能对美国总统乔治·W·布什的影响力。这个结论在很大程度上谴责了英国参与推翻萨达姆...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
