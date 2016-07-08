@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/nicholas-kristof-china-tiananmen-times-insider/" target="nyt-mirror">纪思道：天安门事件和我的道德困境</a>
+</h2>
+<p>1989年，纪思道和妻子伍洁芳遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。多年后，面对现场听众，纪思道回顾了他的痛苦决定。1989年，《纽约时报》北京分社社长纪思道(Nicholas Kristof)和同为时报记者的妻子伍洁芳(Sheryl WuDunn)遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。作为新闻记者的职业守则和他们认为是正义之举的行为之间，发生了矛盾。多年之后，面对现场听众，纪思道回忆了那个令他痛苦的决定：有一个清华的孩子，19岁，叫刘翔（音）。我们报道天安门事件的过程中，他提供了帮助。学潮期间，他帮我们进入清华校园。他本人也是个学生示威...</p>
+<p>
+	<small> ============== 4分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/philando-castile-falcon-heights-shooting/" target="nyt-mirror">美国再现警察枪杀黑人事件，开枪者或为亚裔</a>
 </h2>
 <p>视频中这名男子身中多枪，其女友称他只是在按照警察的要求掏驾照。随着视频在社交媒体上传播，事件引发大规模抗议。据死者女友描述，开枪警察是一名亚裔。                Stephen Maturen/Getty Images                周四，圣保罗，抗议者在州长官邸外大声呼喊：“举起手来，不要开枪”。                                    Christopher Lee for The New York Times                    抗议者周四在纽约的联合广场。                    更新：据达拉斯...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟加拉国开斋节聚会发生爆炸案</a>
 </h2>
@@ -50,7 +56,7 @@
 </h2>
 <p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望藉此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正开始越来越多地对治理污染不力的城市用排名的方式进行批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，它计划发布城市的水质排名。环保部已经在发布城市的空气质量排名，让普通老百姓得以...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/finland-baby-box/" target="nyt-mirror">芬兰宝宝为什么睡在���箱里</a>
 </h2>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿的保密措���太苛刻，还是希拉里太大意？</a>
-</h2>
-<p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括管理者，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到底有多敏感...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿的保密措施太���刻，还是希拉里太大意？</a>
 </h2>
 <p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括管理者，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到底有多敏感...</p>
 <p>
