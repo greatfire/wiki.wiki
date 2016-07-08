@@ -134,7 +134,7 @@
 </h2>
 <p>阿巴斯的影片虽然都以伊朗为背景，但他关注的不仅是伊朗。尽管他选择非政治的手法，但还是与伊朗当权者多次发生冲突。他在全球观众中的号召力也让他成为伊朗的危险人物。                Marta Perez/European Pressphoto Agency                阿巴斯·基亚罗斯塔米，摄于2015年。                德黑兰——去年6月一个炎热的傍晚，我和妻子收到了一份邀请，是在当地一座屋顶花园的聚会。邀请函没有给出聚会的原因，而当我们漫不经心地什么礼物都没带就来到聚会地点时，发现原来是一位电影大师在庆祝75岁生日。那是一次意想不到的聚会，寿星是...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">英国伊战报告背后的隐含目的</a>
 </h2>
