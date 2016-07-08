@@ -17,6 +17,103 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆跨年夜性侵案 首次判决被告有罪</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%80%A7%E4%BE%B5-%E4%B8%8D%E5%8F%AA%E7%A7%91%E9%9A%86%E6%9C%89/a-19000336" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">跨年夜性侵 不只科隆有</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国联邦刑警总局的一份报告显示，跨年夜的大规模性侵、盗窃案件不仅仅在科隆发生。12个联邦州内的众多城市也都有类似事件。不过，报告同时指出，作案者通常并没有事先串通。 (23.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E9%97%B9%E5%BF%83-%E7%A7%91%E9%9A%86%E5%A5%B3%E6%80%A7%E8%BF%98%E5%A5%BD%E5%90%97/a-18971072" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">跨年夜"闹心" 科隆女性还好吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>科隆跨年夜大规模性骚扰事件过后，城市中仍笼罩着恐惧感。许多女性都变得更为小心--这对科隆马上将要到来的狂欢节花车游行将意味着什么？ (11.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E9%99%A4%E5%A4%95%E5%A4%9C%E4%BA%8B%E4%BB%B6%E9%A6%96%E8%B5%B7%E6%80%A7%E4%BE%B5%E6%A1%88%E5%BC%80%E5%BA%AD/a-19240476" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆除夕夜事件：首起性侵案开庭 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>科隆跨年夜发生的大规模性侵、盗窃案件震惊全球各地。涉嫌性侵的犯罪嫌疑人本周五首次出庭受审。 (06.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）"您认识这个人吗？"法官问证人。被告席上坐着21岁的胡赛因·A， 21岁，他抬眼向20岁的女证人望去。"是的，"20岁的女证人答道。法官追问："您肯定吗？"她回答："不能百分之百肯定。"证人回答完立即垂下头，将视线投向地面。这是科隆地方法院审理性侵案的一个片段。</p>
+<p>
+高等检察官布劳特（Bastian Blaut）在其最后发言中指出，科隆跨年夜性侵案发生时，"一片混乱"，围绕这个事件，只有个别案子以判决了结，但这不是司法拖沓，而是因为举证很困难，"辨认嫌疑犯的过程非常困难"。</p>
+<p>
+<b>年夜那晚</b></p>
+<p>
+法庭证人是一对情侣以及他们的一位女友。年夜那天，他们来到科隆一同观看焰火。前往酒店的路上，有两名年轻男子在科隆大教堂的广场上要同这两名女子合影，男友用自己的手机拍了一张，之后又被要求再拍一张大家的合影。这时，来了另一群青年男子，拥挤中，原先的3人分散了。</p>
+<p>
+作为证人的男友陈述说，法庭上另一名被告、阿尔及利亚人哈桑·T. 当时说道："要么把女孩交给我们，要么去死。"此前哈桑·T.还要出5000欧元跟这两名女伴进行性行为。而就在这一过程中，女友已被骚扰，26岁的她在法庭上说："他们摸我的臀部以及两腿中间的部位，还大喊'Fucking, Fucking'"。20岁的女证人说："我被乱吻，脸上被乱舔。"此时的她被那个要求合影的男子紧紧抓在臂弯中。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19387875/19126896" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19126896_401,00.jpg" alt="Köln Übergriffe in der Silvesternacht" title="科隆跨年夜大教堂前的广场"></a>
+<p>科隆跨年夜大教堂前的广场</p>
+</div> <p>
+后来三人都逃到酒店，他们拿着带有照片的手机赶往警察局报案，几天后，照片登在地方报纸上，不久胡赛因·A.和哈桑·T.自首，但坚称自己无辜。</p>
+<p>
+<b>举证艰难</b></p>
+<p>
+半年过去了，现在被告和证人都来到法庭。两名女证人哭诉她们的经历。她们被问的最多的问题是：当时谁站在哪个位置？他们究竟有多少人？被告之间是什么关系？</p>
+<p>
+但庭审到最后，只得出个别清晰的答案。男证人甚至将翻译误认作被告，对此他解释说"当时天很黑"。</p>
+<p>
+法官认为手机里的照片是最重要的证据。照片上，同被告在一起的两名女性还显得很轻松愉快。她们说，很快，"他们就越来越靠近我们"。</p>
+<p>
+法官说，两名女证人基本吻合的描述是他判案的关键。两名被告被判处1年有期徒刑，缓期执行：哈桑·T.的罪名是协助性骚扰；胡赛因·A.根据青少年刑法犯有性骚乱罪，除缓期一年的刑期外，他还要作80小时义工。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JLcb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美韩决定部署萨德 中国强烈抗议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据韩国中央日报8日报道，韩国与美国最终决定在韩国部署萨德导弹防御系统。两国的决定一经宣布，立即引起中方的强烈抗议。<br><br>
+中国外交部新闻发言人洪磊8日在例行记者会上表示，中方已就美韩部署“萨德”系统向两国驻华大使分别提出严正交涉。洪磊表示，美国和韩国不顾包括中国在内有关国家的明确反对立场，宣布将在韩国部署“萨德”反导系统，中方对此表示强烈不满和坚决反对。<br><br>
+据悉，中国外交部8日上午召见了韩国和美国的驻华大使，就部署"萨德"系统提出抗议。<br><br><strong> “损害中国安全利益”</strong><br><br>
+中国外交部发言人指出，美韩部署“萨德”反导系统，无助于实现半岛无核化目标，不利于维护半岛和平稳定，与各方对话协商解决问题的努力背道而驰，将严重损害包括中国在内本地区国家的战略安全利益和地区战略平衡。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19387685/16190235" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16190235_404,00.jpg" alt="Symbolbild - US Raketenabwehrsystem"></a>
+
+</div>
+<p><br><br>
+中国外交部发言人表示，中方强烈敦促美韩停止“萨德”反导系统部署进程，不要采取导致地区形势复杂化的行动，不要做损害中国战略安全利益的事情。<br><br>
+韩国联合通讯社报道称，韩国国防部此前在首尔宣布韩国与美国就部署萨德反导系统达成协议。韩国国防部称，在韩国部署反导系统有利于韩国安全，可以防御来自朝鲜的核武器和大规模杀伤武器威胁。<br><br><strong>即将公布部署地点</strong><br><br>
+自从朝鲜5个月前试射了一枚远程导弹之后，韩美之间于今年2月开始就部署萨德反导系统进行谈判。此举从一开始就引起中国的强烈不满和抗议。现在，处于夹缝中的韩国终于做出选择。据韩国中央日报今天（8日）的报道，韩美最终决定部署“萨德”反导系统， 并有望于本月发表“萨德”部署地点。<br><br><br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em><br><br></p>
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JLeY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"周永康背后的男人"曹永正获刑7年</a>
 </h2>
 <p>
@@ -908,113 +1005,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JK9Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">印度总理访非意在平衡中国影响力？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）印度总理莫迪本周将访问非洲四国，这是印度领导人34年来首次造访这片土地。莫迪周四首先将造访莫桑比克，接着前往南非、坦桑尼亚及肯尼亚。</p>
-<p>
-政治分析家强德（Manish Chand）对法新社表示，随着莫迪出访，印度的外交触手将前所未有地延伸至非洲，也反映出印度相当重视与崛起地区的多层次关系。</p>
-<p>
-与此同时，印度外交部试图淡化有关印度意在抗衡中国对非洲影响力的说法，并表示印度从未忽视非洲的重要性。印度外交部官员辛哈（Amar Sinha）表示，莫迪此行预定与四个非洲国家签订多项协议。</p>
-<p>
-辛哈指出，这些国家一直是印度在印度洋的海洋邻国，也是印度对非洲出口及贸易的途径。海洋安全是双方存在共同利益的领域。此外，在非洲地区也有大量印度移民，其中有8万人在肯尼亚，5万人生活在坦桑尼亚、2万人在莫桑比克，另外有超过100万印度裔人士生活在南非。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19382041/18895346" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18895346_401,00.jpg" alt="China Südafrika Xi mit Zuma und Mugabe in Johannesburg" title="中国与非洲各国的合作日益深入"></a>
-<p>中国与非洲各国的合作日益深入</p>
-</div> <p>
-辛哈称："印度和非洲的关系如同一条河流的两岸，虽然被隔开，但从未分散。我们试图搭建起桥梁。"他强调，非洲是一个庞大的大陆，需要大量的发展援助以及基础设施建设，任何人都能投入其中。</p>
-<p>
-印度金德尔全球大学国际事务学院院长休利亚（Sreeram Chaulia）表示，在对非洲影响力上，印度与中国之间并不存在竞争。他对美联社指出，中国将目光集中在铁路、港口和高速公路建设等大型基础设施项目上；印度则能帮助非洲开发中小型工业，并在教育、健康、农业领域上发展人力资源。他分析称："印度需要资金建设本国的基础建设。"</p>
-<p>
-辛哈强调，能源以及食品安全将是莫迪此行的关注重点之一。他表示，莫桑比克假以时日将成为继卡塔尔和澳大利亚之后，全球第三大天然气出口国。此外，印度还希望与非洲国家签署民航协议，实现印度、非洲直航。迄今为止，没有任何印度航空公司的航班直飞非洲。</p>
-<p>
-<b>志同道合的盟友</b></p>
-<p>
-在周五和周六访问南非期间，莫迪将与南非总统祖马及其他高层官员会晤，并预定访问约翰尼斯堡、彼德马里茨堡以及德班。本周五，莫迪将在约翰斯尼堡体育场发表演说。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19382041/19263159" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19263159_404,00.jpg" alt="Jacob Zuma Staatspräsident Südafrika" title="莫迪将与南非总统祖马会晤"></a>
-<p>莫迪将与南非总统祖马会晤</p>
-</div>
-<p>值得关注的是，南非正呼吁联合国安理会进行改革，而印度则谋求成为联合国常任理事国，这使得双方成为志同道合的"天然盟友"。印度和非洲人口的总和占全球人口的三分之一，但印度及非洲国家皆非安理会常任理事国。如今的安理会常任理事国席位由中国、俄罗斯、美国、英国和法国占据。</p>
-<p>
-政治分析家强德指出，南非被视为非洲的代表，它是金砖国家的一部分，也带动全球政策讨论。</p>
-<p>
-印度如今是南非第六大贸易伙伴，2015年至2016年的双边贸易额达到53亿美元。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JK80?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">官方报告：布莱尔当年草率决定参与伊战</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）以奇尔科特（John Chilcot）勋爵为首的一个调查委员会按计划于周三（7月6日）在伦敦公布了关于英国2003年参与对伊战争的调查报告。该报告确认，当时由布莱尔为首相的英国政府过于急躁地作出了参与美国领导的2003年入侵伊拉克战争的决定。</p>
-<p>
-奇尔科特勋爵在介绍该报告时指出，在尽一切可能、以和平方式解除萨达姆·侯赛因武装之前，布莱尔政府就作出了参与作战的这一"政治决定"。这位前外交官批评说，此外，当时有关战后的计划"完全不充分"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381944/19381294" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19381294_404,00.jpg" alt="Großbritannien Chilcot-Bericht Anhörung und Ergebnis des Ausschusses" title="英国前首相布莱尔（2016.7.5）"></a>
-<p>英国前首相布莱尔（2016.7.5）</p>
-</div>
-<p>奇尔科特勋爵表示，"当时，战争并非唯一可行的手段"，但布莱尔首相仍向时任美国总统布什作出了参战许诺。他强调，就战后阶段而言，"尽管有关方面已提出强烈警告，但当局仍低估了入侵的后果，对后萨达姆时代伊拉克的安排和准备极不充分"。</p>
-<p>
-该报告共260万字，费时7年。 </p>
-<p>
-2003年对伊拉克的入侵一直引起激烈争议，原因是，它并非获得联合国安理会的明确授权。据称萨达姆·侯赛因政权拥有大规模杀伤性武器，但从未被找到。还在2004年，英国的一份官方报告就得出这一结论：布莱尔首相在议会夸大了情报机构关于所谓的大规模杀伤性武器的"证据"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381944/19381672" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19381672_404,00.jpg" alt="Großbritannien Chilcot-Bericht Anhörung und Ergebnis des Ausschusses" title="奇尔科特勋爵公布报告（2016.7.6）"></a>
-<p>奇尔科特勋爵公布报告（2016.7.6）</p>
-</div> <p>
-在多年的伊拉克武装冲突及战后阶段，驻伊英军最多时达到4.6万。伊拉克战争以及战后有族群背景的暴力冲突导致数以万计的伊拉克人丧生，殉职英军官兵数量达179人。</p>
-<p>
-直至今天，伊拉克国内依然充满暴力。2014年夏以来，圣战者民兵组织"伊斯兰国"控制了伊拉克的大片领土。虽然近来在军事上节节败退，但伊斯兰国仍继续通过恐怖袭击，散播恐惧和震惊。上周六夜间，伊拉克首都巴格达发生一起自杀式炸弹袭击事件，导致至少200人丧生、200人受伤。</p>
-<p>
-<b>朝野强烈反应</b></p>
-<p>
-报告在英国朝野引起强烈反响。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381944/19380981" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19380981_404,00.jpg" alt="London Proteste vor Haus von Tony Blair " title="布莱尔住所前的示威者（2016.7.6）"></a>
-<p>布莱尔住所前的示威者（2016.7.6）</p>
-</div> <p>
-布莱尔本人表态说，他愿意承担报告所涉的关于英国参与美国领导的2003年入侵伊拉克战争的全部责任。</p>
-<p>
-卡梅伦首相表示，英国应从该报告中吸取教训。卡梅伦今天在议会就奇尔科特委员会的伊拉克战争报告表态时称，时钟无法倒拨，但我们应能担保，教训将被吸取，并将投入实际行动。在野的工党领袖科尔宾要求，政府未来应将是否参与战争的决定权交由议会。他同时强调，在同美国的关系上，英国未来应持更加独立和开放的立场。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
