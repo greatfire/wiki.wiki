@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
+</h2>
+<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">日本收纳女王的整理经（上）：整洁改变人生</a>
 </h2>
 <p>近藤麻理惠因为擅长收纳而出名，她的生活方式已经变成了一种哲学。成为热门整理顾问的她，梦想是让世界变得有条理。近藤表示，愉悦是整理的唯一目标。                Photo illustration by Christopher Mitchell                                                    Andrew T. Warman for The New York Times                    近藤麻理惠和她标志性的“愉悦”手势。                    据近藤麻理惠(Marie Kondo)讲，愉悦...</p>
@@ -141,12 +147,6 @@
 <p>一场抗议警察枪杀黑人的示威演变为针对警察的暴力屠杀，2名狙击手杀死4名警察，打伤7人。达拉斯警方怀疑他们还布置了爆炸物，正在排查搜寻。一名嫌疑人被捕，另一人自首。                Smiley N. Pool/The Dallas Morning News, via Associated Press                                达拉斯警察局局长大卫·O·布朗(David O. Brown)表示，在周四晚间一场抗议明尼苏达州和路易斯安那州警察枪杀黑人的示威中，狙击手枪杀了4名警察，打伤7人。达拉斯警方在推特上发布的消息称，已经逮捕了一名嫌疑人，另一...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/finland-baby-box/" target="nyt-mirror">芬兰宝宝为什么睡在���箱里</a>
-</h2>
-<p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
