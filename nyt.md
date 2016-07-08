@@ -32,13 +32,13 @@
 </h2>
 <p>1989年，纪思道和妻子伍洁芳遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。多年后，面对现场听众，纪思道回顾了他的痛苦决定。1989年，《纽约时报》北京分社社长纪思道(Nicholas Kristof)和同为时报记者的妻子伍洁芳(Sheryl WuDunn)遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。作为新闻记者的职业守则和他们认为是正义之举的行为之间，发生了矛盾。多年之后，面对现场听众，纪思道回忆了那个令他痛苦的决定：有一个清华的孩子，19岁，叫刘翔（音）。我们报道天安门事件的过程中，他提供了帮助。学潮期间，他帮我们进入清华校园。他本人也是个学生示威...</p>
 <p>
-	<small> ============== 4分钟前</small>
+	<small> ============== 9分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/philando-castile-falcon-heights-shooting/" target="nyt-mirror">美国再现警察枪杀黑人事件，开枪者或为亚裔</a>
 </h2>
 <p>视频中这名男子身中多枪，其女友称他只是在按照警察的要求掏驾照。随着视频在社交媒体上传播，事件引发大规模抗议。据死者女友描述，开枪警察是一名亚裔。                Stephen Maturen/Getty Images                周四，圣保罗，抗议者在州长官邸外大声呼喊：“举起手来，不要开枪”。                                    Christopher Lee for The New York Times                    抗议者周四在纽约的联合广场。                    更新：据达拉斯...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟加拉国开斋节聚会发生爆炸案</a>
 </h2>
