@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 11小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/anti-internet-porn-addict/" target="nyt-mirror">一个昔日网络色情上瘾者的自我救赎</a>
+</h2>
+<p>罗兹曾经沉迷于网络色情，结果无法与他人建立长久的亲密关系。他决定戒除黄片，利用为谷歌工作挣到的钱建起一个互助网站，帮助那些同样想戒黄的人。他为此还收到死亡威胁。                Kristian Thacker for The New York Times                亚历山大·罗兹是一个戒黄网站的创始人。他说，戒除黄片让他能够建立有意义的恋爱关系。                亚历山大·罗兹(Alexander Rhodes)坐在一片草地边上，遥望阿勒格尼河(Allegheny River)。我们俩坐在匹兹堡近郊一个安静的开阔地，打算那个晚上在那里搭帐篷野营...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/donald-trump-president/" target="nyt-mirror">特朗普会在赢得选举后放弃当总统吗？</a>
 </h2>
 <p>有人猜测称，特朗普或许会在当选总统后放弃入主白宫。特朗普对这种说法不置可否。观察人士称，特朗普完全不知如何治理国家，比起担任总统，他或许只对赢得选举更感兴趣。                Ty Wright for The New York Times                周三，稳获共和党总统候选人提名的唐纳德·特朗普在辛辛那提的一个竞选集会上。                总统候选人通常是以赢得大选并担任总统为目标。而唐纳德·J·特朗普(Donald J. Trump)并非通常意义上的总统候选人。在最近的一次采访中，特朗普被问及了一种在政坛不太可能出现的情形：稳获共和党总统候选...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160707/bits-daily-report-snapchats-asian-clone-isnt-vanishing/" target="nyt-mirror">用不了Snapchat，中国人转投Snow</a>
 </h2>
 <p>Snapchat在亚洲遭遇挫折，韩国一款名为Snow的应用功能与它如出一辙，却拥有前者没有的优势：在中国未遭屏蔽。这款“山寨”产品已经迅速占据了亚洲市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                无数的美国科技公司在进军亚洲市场——尤其是中国——的时候遭遇过挫折，有些根本就没能踏过门槛。现在，同样的遭遇可能会降临到快速增长的美国应用上。据孟宝勒(Paul Mozur)的报道，因可以发送“阅后即焚”的短视频和图片而日趋流行的社交媒体应用...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160707/daily-stock-market-activity/" target="nyt-mirror">退欧余震：投资日本国债变赔钱买卖</a>
-</h2>
-<p>受退欧冲击，金融市场本周疲软开市，英镑币值创下31年来新低。英国央行承诺拿出2500亿英镑充当后盾。日本国债收益率转负，投资者正在“倒贴”让日本政府借自己的钱。                Shizuo Kambayashi/Associated Press                周三，股价下跌，东京一家证券公司显示的股市数据。                伦敦——周三，随着因英国投票退出欧盟而受到惊吓的投资者逃离股市，寻找更安全的投资渠道，金融市场再次疲软开市。紧张情绪使英国货币英镑的币值创下31年以来的新低，并导致日本国债收益率变为负值，也就是说投资者实际上正在出钱让日本政府借...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>

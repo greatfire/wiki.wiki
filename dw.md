@@ -17,6 +17,99 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLrH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场上空的阴云</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)法兰克福机场是德国最主要的航空枢纽。而在法兰克福机场往西120公里处，还有一座机场也冠以"法兰克福"之名。</p>
+<p>
+从法兰克福到"法兰克福-哈恩机场"，驱车要行驶大约2个小时--连接这座机场的高速公路至今没有通车，往来车辆只能通过拓宽过的E42国道。两地之间还有一条废弃多年的铁路线，近年来，地方政府已经多次将重启铁路交通提上议事日程，但具体何时落实，仍然毫无眉目。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19388595/18039856" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18039856_404,00.jpg" alt="Flughafen Frankfurt-Hahn Archivbild 2013" title="由于交通不便，瑞安航空最近几年将不少航班转移到了其他机场。"></a>
+<p>由于交通不便，瑞安航空最近几年将不少航班转移到了其他机场。</p>
+</div> <p>
+早年间，这里曾是驻德美军的军用机场。90年代冷战结束后，美军撤出，自此之后，地处偏僻的该机场就一直没有找到合适的商业模式。90年代末，莱法州政府接管了机场的经营权。而随着廉价航空Ryanair(瑞安航空)的兴起，机场的财务状况有所好转，瑞安航空将这座机场作为其在德国地区的一大枢纽。</p>
+<p>
+然而，由于交通不便，瑞安航空最近几年将不少航班转移到了其他机场。与此同时，一些货运航班也逐渐撤出了该地，法兰克福-哈恩机场的财政状况再次吃紧：2014年，机场亏损4000万欧元。在这一背景下，莱法州政府考虑将这座机场出售给私人经营者。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19388595/19347615" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19347615_404,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="图中从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）"></a>
+<p>图中从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）</p>
+</div> <p>
+<b>神秘买家</b></p>
+<p>
+就在今年6月6日，莱法州政府召开新闻发布会，州内政部长勒文茨(Roger Lewentz)宣布，机场将出售给上海益谦贸易公司(SYT)，
+<a href="http://dw.com/zh/%E5%BE%B7%E5%AA%92%E4%B8%AD%E5%9B%BD%E5%95%86%E4%BA%BA%E8%B4%AD%E4%B9%B0%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA/a-19309129">双方已经签署协议</a>，价格大约为1000万欧元。</p>
+<p>
+益谦公司提出了雄心勃勃的机场改建方案，其中包括增建第二跑道、修建养老设施"从而为哈恩地区的社会福利作贡献"、兴建豪华宾馆。方案还提出将投资重启废弃数十年的铁路线，甚至还考虑成立一所飞行学院，被设立配套的学生宿舍等设施。益谦公司表示，扩建后的机场将重点吸引来自亚洲地区的航空公司，为他们提供一个位于欧洲腹地、价格低廉的航空交通集散地。按照方案，这一大刀阔斧的改扩建方案在2024年前需要5600万欧元的投资，其中2250万欧元将来自于政府补贴。而整个扩建项目将需要欧盟以及莱法州政府总共7300万欧元的资金补贴。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19388595/19348003" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19348003_404,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="益谦公司办公室里，几名员工对着陈旧的电脑工作，布置简陋。地上放着几个大纸箱，里头装着生活日用品。"></a>
+<p>益谦公司办公室里，几名员工对着陈旧的电脑工作，布置简陋。地上放着几个大纸箱，里头装着生活日用品。</p>
+</div> <p>
+益谦公司的方案一经公布，便引起了不少人的质疑。航空经济专家布吕策尔(Christoph Brützel)就表示，该方案既不现实，也不可持续。</p>
+<p>
+而更令人感到蹊跷的是投资人的身份。名不见经传的
+<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918">益谦公司</a>根本没有设立官方网站。因此，德广联驻上海记者6月22日实地前往该公司注册地址探查。在位于上海市闸北区的一座写字楼里，记者找不到这家公司的任何标识；而在写字楼17层的办公室里，几名员工对着陈旧的电脑工作，布置简陋。墙上没有公司标志、广告或任何装饰。地上放着几个大纸箱，里头装着生活日用品。员工"不愿也不能透露有关公司运营模式或所有人的信息"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19388595/19370664" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19370664_404,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="而上海国青投资管理公司的注册地址实际上是一家轮胎商店"></a>
+<p>而上海国青投资管理公司的注册地址实际上是一家轮胎商店</p>
+</div> <p>
+更为可疑的是上海国青投资管理公司（Shanghai Guo Qing Investment Company），该公司的法定代理人Zhu Qing是上海益谦公司的大股东。
+<a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E9%9A%BE%E9%81%93%E6%98%AF%E4%B8%AA%E9%AA%97%E5%AD%90/a-19369259">德广联驻沪记者6月29日对这家公司的实地探访</a>，令人大跌眼镜：注册地址实际上是一家轮胎商店，而轮胎商店的员工问记者"是不是也是要来找那家骗子公司讨个说法"，还说许多被骗的投资者后来都去找警察。</p>
+<p>
+就在德广联记者的报道刊发后几个小时，莱法州政府召开新闻发布会，州内政部长勒文茨表示，机场的买家没能按时支付一笔款项，因此
+<a href="http://dw.com/zh/%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%BA%A4%E6%98%93%E6%88%96%E7%94%9F%E5%8F%98/a-19365746">将推迟出售机场的决定</a>。他同时也强调，机场私有化的最终目标不变，必要时将找另外的买家。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19388595/19347595" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19347595_404,00.jpg" alt="Frankfurt Hahn Flughafen Schild" title="州内政部长勒文茨强调，机场私有化的最终目标不变，必要时将找另外的买家。"></a>
+<p>州内政部长勒文茨强调，机场私有化的最终目标不变，必要时将找另外的买家。</p>
+</div> <p>
+<b>州政府发觉受骗</b></p>
+<p>
+随后的几天里，更多的细节
+<a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E6%94%B6%E8%B4%AD%E7%96%91%E4%BA%91-%E7%9B%8A%E8%B0%A6%E5%85%AC%E5%8F%B8%E8%87%AA%E7%A7%B0%E5%BE%88%E5%8A%AA%E5%8A%9B/a-19371125">浮出水面</a>：受州政府委托对益谦公司进行审计的毕马威会计事务所在6月6日协议签署之前，就已经向州政府提醒了益谦公司的异常状况。</p>
+<p>
+7月4日，莱法州内政部州务秘书施特希（Randolf Stich)和毕马威事务所的代表一起飞往上海了解机场买家的情况。施特希从上海市政府商务委员会处得知，益谦公司根本就没有向主管当局提交境外收购的批文申请，这与益谦公司此前对州政府的表态大相径庭。上海市政府还告诉施特希一行，益谦公司在7月5日才刚刚与主管当局取得联系。</p>
+<p>
+7月6日，莱法州内政部长勒文茨召开新闻发布会，表示
+<a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%BA%A4%E6%98%93%E6%81%90%E9%9A%BE%E9%80%83%E6%B5%81%E4%BA%A7%E5%8E%84%E8%BF%90/a-19384576">州政府将不会继续与益谦公司进行这笔交易</a>。一天后，州长德莱尔(Malu Dreyer)进一步表示，
+<a href="http://dw.com/zh/%E8%8E%B1%E6%B3%95%E5%B7%9E%E6%94%BF%E5%BA%9C%E5%87%86%E5%A4%87%E5%90%91%E4%B8%AD%E5%9B%BD%E9%AA%97%E5%AD%90%E6%8F%90%E8%B5%B7%E8%AF%89%E8%AE%BC/a-19386739">州政府准备向涉嫌诈骗的中国买家提起诉讼</a>；她说，施特希一行在上海发现，益谦公司的财力证明文件存在造假的情况。而在当天莱法州议会的特别会议上，在野的基民盟正式对州长提出不信任案。而德莱尔则回应称，对如此严重的错误"十分痛心"，直到现在才发现"所谓的买家怀有犯罪的企图"；但她同时也强调，州政府及时采取了紧急措施，因此"并无必要由州长个人承担后果"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19388595/19385492" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19385492_404,00.jpg" alt="Deutschland Debatte im Landtag zum Verkauf des Flughafens Frankfurt Hahn Malu Dreyer" title="7月7日，莱法州议会就哈恩机场出售风波召开特别会议。图中发言人为内政部长勒文茨，左一为州长德莱尔。"></a>
+<p>7月7日，莱法州议会就哈恩机场出售风波召开特别会议。图中发言人为内政部长勒文茨，左一为州长德莱尔。</p>
+</div> <p>
+现在，州政府准备重新和益谦公司的竞争对手接洽。据德国西南广播电视台消息，中德合资的ADC公司已经购入了机场地区的部分地皮，计划在两个月内提出具体的投资方案。值得注意的是，该公司也计划重点吸引中国的航空公司前来哈恩机场开设航线。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JLu1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本议会大选：安倍能否得偿所愿？</a>
 </h2>
 <p>
@@ -998,40 +1091,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JKoS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场交易恐难逃流产厄运</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德新社报道， 莱法州内政秘书施特希（Randolf Stich)得知，
-<a href="http://dw.com/zh/%E8%8E%B1%E6%B3%95%E5%B7%9E%E6%94%BF%E5%BA%9C%E6%B4%BE%E5%9B%A2%E8%B0%83%E6%9F%A5%E4%B8%8A%E6%B5%B7%E7%9B%8A%E8%B0%A6%E5%85%AC%E5%8F%B8/a-19379594">上海益谦贸易公司</a>（SYT）到目前为止并没有向相关部门递交购买哈恩机场股份的申请。这与该公司之前的说法不符。另外，益谦提供的文件中存在疑点。该公司没有在规定期限内支付一笔款项，因此上个星期这笔合约已被暂时叫停。</p>
-<p>
-大约一个月前，莱法州政府对外表示，财政状况不佳的法兰克福-哈恩机场将出售给来自上海的益谦贸易公司，整个机场的出售价格大约是1000万欧元。 </p>
-<p>
-这家名不见经传的公司引起人们的怀疑。西南广播电视台的记者实地走访，在益谦公司的法定地址只看到一个根本没挂公司牌子的简陋的办公室。益谦公司的一名代表声称，该公司很快将从蒂森克虏伯得到一个大项目，但蒂森克虏伯称根本不知道这回事。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19384576/19347613" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19347613_404,00.jpg" alt="Frankfurt Hahn Flughafen Yu Tao Chou und Kyle Wang" title="上海益谦公司的代表Kyle Wang(左）及公司发言人Yu Tao Chou"></a>
-<p>上海益谦公司的代表Kyle Wang(左）及公司发言人Yu Tao Chou</p>
-</div>
-<p>路透社指出，莱法州正在考虑另外两家投资方的收购报价。两家公司已经做好洽谈的准备。该州内政部长勒温茨（Roger Lewentz）表示："我相信哈恩机场会拥有未来。"</p>
-<p>
-其中一家公司是前德国莱法州经济秘书Siegfried Englert参与的ADC GmbH，另外一家是中美合资企业。</p>
-<p>
-哈恩机场的股份82%属于莱法州，其余18%属于毗邻的黑森州。虽然莱法州已和益谦贸易公司签署了收购合同，不过这项合约还需得到该州州议会的批准。</p>
-<p>
-莱法州女州长德莱尔女士（Malu Dreyer）如今也被卷入事件，本周四，该州州议会的相关特别会议上，她将就收购事件发表讲话并回答问题。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
