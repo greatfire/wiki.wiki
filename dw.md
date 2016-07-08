@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLeY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"周永康背后的男人"曹永正获刑7年</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）负责审理曹永正案件的宜昌中院也审理过周永康案多名涉案人员。周永康之妻贾晓烨、周永康之子周滨等涉案人都是在这里宣判的。</p>
+<p>
+去年6月，天津市第一中级人民对周永康案进行了一审判决。因受贿罪、滥用职权罪、故意泄露国家秘密罪，周永康被判处终身监禁。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A9%AC%E5%88%97%E5%AD%90%E5%AD%99%E4%BF%A1%E9%AC%BC%E7%A5%9E/a-18616000" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“马列子孙信鬼神”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>有人调侃，北京目前最不缺的就是“各类上师”和“散装仁波切”，这从一个侧面反映了当代中国：在经历了“精神真空”后，越来越多人开始从宗教和神学中寻找寄托，其中也包括不少共产党员。 (29.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%A3%8E%E6%B0%B4%E6%83%85%E7%BB%93%E5%BC%A5%E6%BC%AB-%E5%A4%A7%E5%B8%88%E7%BA%B5%E6%A8%AA%E5%AE%98%E5%95%86/a-18517686" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0"> 风水情结弥漫 大师纵横官商</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>涉及周永康事件的一连串关键人物中包括与其关系紧密的气功师曹永正。此人自称拥有特异功能，被称为是周的"国师"。美联社报道指出，迷信现象普遍存在于中国官场，风水、气功大师们也因此有着强大的朋友圈。 (21.06.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>中国官媒曾在周永康案宣判后发布通报称，周永康违反保守国家秘密法的规定，在其办公室将5份绝密级文件、1份机密级文件交给不应知悉上述文件内容的曹永正。</p>
+<p>
+中国一些媒体形容，这位周永康的密友被周永康本人称为"国师"。报道称，曹永正精通气功、太极拳、算命、预言和风水，并借此纵横政商名流朋友圈。</p>
+<p>
+《新京报》的报道称，周、曹两人地位悬殊的友谊不知何时开始的。但有消息认识透露，周永康称曹永正为"很好的朋友"，对曹永正来说，周永康是其最信任的人。</p>
+<p>
+一审判决的法庭上，这位"国师"表示服从判决，不上诉。</p>
+<p>
+曹永正早年被中国媒体称为"新疆三大仙"之一。20世纪90年代，曹永正已成为官场界的一个名人。他声称，能治愈无法治愈的绝症。他甚至得到党报《人民日报》记者的认可。一位记者曾在文中写道，单凭一张照片，曹永正就可以看到他的过去、现在和未来。他还成功预测1993年中国成功申奥的结果。</p>
+<p>
+商业杂志《财新》曾报道，曹永正的"才华"令其有机会接触到中国的上层精英。</p>
+<p>
+公开资料显示，现年57岁的曹永正生于山东，长于新疆。1982年从新疆大学政治系毕业。凭借"特异功能"担任新疆超越医学研究所副所长。随后还凭借"特异功能"转战商场。</p>
+<p>
+90年代末，凭借气功和算命，曹永正逐渐与政法、石油系统的高官结下私交，其中包括周永康及在周永康案件中出庭前中共高官，其中包括蒋洁敏、李春城等。</p>
+<p>
+路透社周五发文称，秉持无神论的中国共产党不会允许任何对无神论的挑战，并强力维护社会稳定。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JLb0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："709事件"受伤的不止是律师</a>
 </h2>
 <p>
@@ -956,44 +1015,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JK6l?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林祖恋家属拒绝官方指定律师</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）6月17日，广东汕尾市乌坎村党委书记、村委会主任林祖恋被警方以涉嫌受贿罪带走。3天后，汕尾人民检察院作出通报，并播放了林祖恋供认收受贿赂的视频。期间，据了解该案的刘晓原律师称，林祖恋的家属为其聘请了律师，但遭到警方的拒绝。</p>
-<p>
-7月6日，林祖恋妻子杨珍在网上发表声明，指汕尾人民政府为林祖恋聘请了律师，但林祖恋涉案并不在"法律援助"条款的权限之内。家属认为"完全有经济能力为其聘请律师，因而不需劳烦政府耗费为林祖恋聘请律师。"家属强调，"当局指派的2位律师的任何意见或辩护，林祖恋本人或其近亲属均不予认可。"</p>
-<p>
-刘晓原律师对德国之声表示认同林祖恋家属的说法："法律援助一条在刑事法方面只适用于那些经济条件特别差、没有聘请律师经济能力的人；再者就是死刑案件，如果当事者或家属不聘请律师，办案机关便要指定律师。而林祖恋的案子显然不属于法律援助范畴。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381867/15785815" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15785815_401,00.jpg" alt="China Wukan Kommunalwahl" title="林祖恋在2012年初当选乌坎村委会主任"></a>
-<p>林祖恋在2012年初当选乌坎村委会主任</p>
-</div> <p>
-香港媒体此前报道，汕尾市检查院称收到通举报指林祖恋贪污，在2012年出任乌坎村党总支书记及村委会主任期间收受职务便利，数额巨大，行为触犯刑法。据自由亚洲电台的消息，汕尾当局指责林祖恋插手乌坎学校塑胶跑道工程，从42万元人民币费用中收受8万元回扣。</p>
-<p>
-林祖恋在汕尾检察院播放的"认罪视频"中说："由于自己对于法律事实的淡薄和无知，在民生工程中收受了各项目回扣，以及在村集体购买资产中也收受了巨大的回扣，这点是我最大的犯罪行为……我在这个问题上一定如实地向检察机关投案自首，对这点我会如实坦白地交待"。林祖恋目前已被免去乌坎村党总支部书记职务，其受贿问题正受到进一步侦办。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="zh" dir="ltr">乌坎原村委书记林祖恋夫人及两孙发表公开声明，拒绝政府协助且不会承认政府安排的两名律师代为抗辩，亲属有经济能力为林祖恋聘律师。早前明报披露陆丰市委派两名广州律师，省律协副会长王波及汕尾人大代表方振宏 图: 林祖恋夫人手拿声明 <a href="https://twitter.com/hashtag/%E4%B9%8C%E5%9D%8E?src=hash">#乌坎</a> <a href="https://t.co/n0S4MYUBgS">pic.twitter.com/n0S4MYUBgS</a></p>— 东邪西毒 (@gzdxxd) <a href="https://twitter.com/gzdxxd/status/750352236899766274">2016年7月5日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-林祖恋是乌坎村在2011年11月风波之后被村民一人一票选举出的村委会主任。但这些年来，引发乌坎事件的征收土地的问题仍未能解决。据港媒报道，本来林祖恋计划就在他被警方带走的那个周末，召开村民大会，讨论遗留的土地问题，组织大家集体上访。林祖恋在被抓的数天前发表过一封公开信，表示要进行一次新的大型抗议活动追讨土地流失问题。<br></p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
