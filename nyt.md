@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 7小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/dallas-police-officers-killed/" target="nyt-mirror">抗议变屠杀：狙击手枪杀4名达拉斯警察</a>
+</h2>
+<p>一场抗议警察枪杀黑人的示威演变为针对警察的暴力屠杀，2名狙击手杀死4名警察，打伤7人。达拉斯警方怀疑他们还布置了爆炸物，正在排查搜寻。一名嫌疑人被捕，另一人自首。                Smiley N. Pool/The Dallas Morning News, via Associated Press                                达拉斯警察局局长大卫·O·布朗(David O. Brown)表示，在周四晚间一场抗议明尼苏达州和路易斯安那州警察枪杀黑人的示威中，狙击手枪杀了4名警察，打伤7人。达拉斯警方在推特上发布的消息称，已经逮捕了一名嫌疑人，另一...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/finland-baby-box/" target="nyt-mirror">芬兰宝宝为什么睡在���箱里</a>
 </h2>
 <p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/helpless-to-prevent-cancer-actually-a-lot-is-in-your-control/" target="nyt-mirror">从改变生活方式做起，有7成几率可预防癌症</a>
 </h2>
 <p>有越来越多的证据表明，癌症或许可以预防。一项研究认为，罹患癌症的终生风险有不到30%由内在因素导致，或者说“坏运气”。其他的都属于你可以改变的东西。                Dominic Kesterton                                美国人似乎非常惧怕癌症，而且有着充分的理由。跟其他那些杀死我们的东西不一样，癌症仿佛总是从天而降。不过，有越来越多的证据表明，癌症或许也可以预防。不幸的是，这一发现引发的恐惧，和它驱除的一样多。作为一名医生，我遇到的很多人相信，美国人的单一最大死因——心脏病——在很大程度上是可控的。毕竟，如果吃得更健康，多做运动，并停止...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿的保密措���太苛刻，还是希拉里太大意？</a>
-</h2>
-<p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括管理者，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到底有多敏感...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
