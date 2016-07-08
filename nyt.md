@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟加拉国开斋节聚会发生爆炸案</a>
+</h2>
+<p>袭击造成至少3人死亡。上周ISIS在该国首都外交区制造了一场血腥的人质事件，导致至少20人丧生，并威胁发动更多袭击。                European Pressphoto Agency                周四，孟加拉国吉绍尔甘杰地区发生了一起炸弹袭击案。                孟加拉国达卡——警方官员表示，周四在孟加拉国最大的开斋节聚会上发生的爆炸，已导致两名警察和一名平民丧生。这次事件发生的前一天，伊斯兰国曾警告说，武装分子上周在孟加拉国首都制造了血腥人质事件后，还会发动更多的袭击。周四的袭击事件发生在首都达卡东北部约100公里的吉绍尔甘杰县的秀拉奇亚·埃...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">布莱尔如何兜售战争</a>
 </h2>
 <p>英国伊战报告揭露了布莱尔政府如何合谋兜售了一场不必要的战争，但伊拉克民众遭受的苦难和损失鲜被提及，也没有建议对他们道歉或赔偿。                Bill Bragg                                本周三，调查英国在2003年伊拉克战争中行为的特别报告终于在推迟多年之后问世。这项调查由曾担任高层公务员的约翰·齐尔考特(John Chilcot)牵头进行，审阅了数千份文档并采访了上百名目击者，最终报告的篇幅超过了两百万单词。文中得出的结论清晰无误。以首相托尼·布莱尔(Tony Blair)为首的英国政府夸大了开战的理由，并在尚未穷尽其他选择的情况下决定...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160706/what-the-email-inquiry-says-about-washington-and-its-secrets/" target="nyt-mirror">华盛顿���保密措施太苛刻，还是希拉里太大意？</a>
 </h2>
 <p>美国的保密分级措施不受任何一套规则的约束。跟这些措施打过交道的人，包括管理者，几乎都对其持批评态度。但还是有13封邮件，佐证了对希拉里的指控。                Richard Perry/The New York Times                上月，希拉里·克林顿在北卡罗来纳州罗利市举行的一场竞选活动上。                联邦调查局(FBI)局长詹姆斯·B·科米(James B. Comey)宣布了该机构在有关希拉里私人邮件服务器调查中的发现，他披露了一些信息，尽管其中包含技术语言，但也有助于回答这一争议中长久存在的核心问题：这些邮件中的信息到底有多敏感...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/china-hague-philippines-spratlys/" target="nyt-mirror">南海仲裁对中国的真正考验</a>
-</h2>
-<p>虽然中国一直拒绝承认海牙国际仲裁庭的南海仲裁，但即将宣布的结果可能改变南海冲突的局势，更将成为对北京的一次引人注目的考验，看它是否遵守国际规则。                Bryan Denton for The New York Times                3月，中国海军的一艘护卫舰在斯普拉特利群岛附近巡逻。三年多以来，中国一直拒绝参加一个国际仲裁机构进行的活动。该仲裁机构正在审议中国在南海的广泛主张所受到的挑战。                                    Reuters                    1月，帕拉塞尔群岛永兴岛上的中国海军...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
