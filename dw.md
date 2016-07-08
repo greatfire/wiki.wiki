@@ -74,7 +74,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLb0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："709事件"受伤的不止是律师</a>
 </h2>
@@ -155,7 +155,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美达拉斯枪击案多名警员遇难 奥巴马紧急发话</a>
 </h2>
