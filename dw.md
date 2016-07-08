@@ -531,7 +531,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美达拉斯枪击案多名警员遇难 奥巴马紧急发话</a>
 </h2>
