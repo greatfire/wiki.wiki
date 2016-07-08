@@ -56,7 +56,13 @@
 </h2>
 <p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望藉此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正开始越来越多地对治理污染不力的城市用排名的方式进行批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，它计划发布城市的水质排名。环保部已经在发布城市的空气质量排名，让普通老百姓得以...</p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/dallas-police-officers-killed/" target="nyt-mirror">抗议变屠杀：狙击手枪杀5名达拉斯警察</a>
+</h2>
+<p>一场抗议警察枪杀黑人的示威演变为针对警察的暴力屠杀，至少5名警察遇难。达拉斯警方怀疑枪手还布置了爆炸物。3名嫌犯已被捕，警方仍在与第4名嫌犯谈判。                Smiley N. Pool/The Dallas Morning News, via Associated Press                                达拉斯警察局局长大卫·O·布朗(David O. Brown)表示，在周四晚间一场抗议明尼苏达州和路易斯安那州警察枪杀黑人的示威中，狙击手枪杀了五名警察，打伤数人。布朗称，警方认为有四名嫌疑人使用步枪协同发动了袭击，他们在抗议者计划的路线...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/dallas-police-officers-killed/" target="nyt-mirror">抗议变屠杀：狙击手枪杀4名达拉斯警察</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160707/obama-puts-sanctions-on-north-korean-leaders-for-human-rights-abuse/" target="nyt-mirror">美国将首次对金正恩实施个人制裁</a>
 </h2>
 <p>奥巴马政府发布报告，详述金正恩及14名朝鲜高官的人权迫害行动。他们被列入资产冻结黑名单，任何美国公民都被禁止与其做交易。美国还加在推进针对朝鲜核计划的制裁。                Wong Maye-E/Associated Press                朝鲜领导人金正恩五月在平壤。他和另外14名朝鲜高官被美国加入黑名单。                华盛顿——奥巴马政府周三宣布，将对侵犯人权的朝鲜领导人金正恩(Kim Jong Un)进行个人制裁。就在金正恩的政府积极推进其核武器和弹道导弹计划的时候，这个行事出人预料的领导人首次被列入了黑名单。国务院的这个做法很不寻常，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/helpless-to-prevent-cancer-actually-a-lot-is-in-your-control/" target="nyt-mirror">从改变生活方式做起，有7成几率可预防癌症</a>
-</h2>
-<p>有越来越多的证据表明，癌症或许可以预防。一项研究认为，罹患癌症的终生风险有不到30%由内在因素导致，或者说“坏运气”。其他的都属于你可以改变的东西。                Dominic Kesterton                                美国人似乎非常惧怕癌症，而且有着充分的理由。跟其他那些杀死我们的东西不一样，癌症仿佛总是从天而降。不过，有越来越多的证据表明，癌症或许也可以预防。不幸的是，这一发现引发的恐惧，和它驱除的一样多。作为一名医生，我遇到的很多人相信，美国人的单一最大死因——心脏病——在很大程度上是可控的。毕竟，如果吃得更健康，多做运动，并停止...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
