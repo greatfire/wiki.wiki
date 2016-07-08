@@ -108,7 +108,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLu1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本议会大选：安倍能否得偿所愿？</a>
 </h2>
@@ -291,7 +291,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLcb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美韩决定部署萨德 中国强烈抗议</a>
 </h2>
