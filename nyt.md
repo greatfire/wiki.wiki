@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/china-water-pollution/" target="nyt-mirror">中国将进行城市���质排名</a>
+</h2>
+<p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望借此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正在越来越多地对治理污染不力的城市进行点名和公开批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，计划发布城市的水质排名。环保部已经发布过城市的空气质量排名，让普通老百姓得知，就雾...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/anti-internet-porn-addict/" target="nyt-mirror">一个昔日网络色情上瘾者的自我救赎</a>
 </h2>
 <p>罗兹曾经沉迷于网络色情，结果无法与他人建立长久的亲密关系。他决定戒除黄片，利用为谷歌工作挣到的钱建起一个互助网站，帮助那些同样想戒黄的人。他为此还收到死亡威胁。                Kristian Thacker for The New York Times                亚历山大·罗兹是一个戒黄网站的创始人。他说，戒除黄片让他能够建立有意义的恋爱关系。                亚历山大·罗兹(Alexander Rhodes)坐在一片草地边上，遥望阿勒格尼河(Allegheny River)。我们俩坐在匹兹堡近郊一个安静的开阔地，打算那个晚上在那里搭帐篷野营...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/dallas-police-officers-killed/" target="nyt-mirror">抗议变屠杀：狙击手枪杀5名达拉斯警察</a>
 </h2>
 <p>一场抗议警察枪杀黑人的示威演变为针对警察的暴力屠杀，至少5名警察遇难。达拉斯警方怀疑枪手还布置了爆炸物。3名嫌犯已被捕，警方仍在与第4名嫌犯谈判。                Smiley N. Pool/The Dallas Morning News, via Associated Press                                达拉斯警察局局长大卫·O·布朗(David O. Brown)表示，在周四晚间一场抗议明尼苏达州和路易斯安那州警察枪杀黑人的示威中，狙击手枪杀了五名警察，打伤数人。布朗称，警方认为有四名嫌疑人使用步枪协同发动了袭击，他们在抗议者计划的路线...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/dallas-police-officers-killed/" target="nyt-mirror">抗议变屠杀：狙击手枪杀4名达拉斯警察</a>
-</h2>
-<p>一场抗议警察枪杀黑人的示威演变为针对警察的暴力屠杀，2名狙击手杀死4名警察，打伤7人。达拉斯警方怀疑他们还布置了爆炸物，正在排查搜寻。一名嫌疑人被捕，另一人自首。                Smiley N. Pool/The Dallas Morning News, via Associated Press                                达拉斯警察局局长大卫·O·布朗(David O. Brown)表示，在周四晚间一场抗议明尼苏达州和路易斯安那州警察枪杀黑人的示威中，狙击手枪杀了4名警察，打伤7人。达拉斯警方在推特上发布的消息称，已经逮捕了一名嫌疑人，另一...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
