@@ -128,7 +128,7 @@
 </h2>
 <p>中老边境小镇磨丁曾经赌场云集，后因中国要求关闭赌场而陷入衰败。现在，又因为中国人投资建设开发区和高铁项目，这里或将再现繁华。但当地居民还是盼着重开赌场。                Gilles Sabrie for The New York Times                磨丁，一场表演结束后，来自泰国的舞者和观看歌舞表演的顾客。                                    Gilles Sabrie for The New York Times                    老挝磨丁镇，这座大型免税商场以前是一家夜总会，这里顾客寥寥无几，摆放着...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">吃什么最“健康”？专家和你想的不一样</a>
 </h2>
