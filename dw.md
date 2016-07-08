@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">狙击手枪击达拉斯多名警察 奥巴马紧急发话</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）狙击手向示威期间维持秩序的4名警察开枪。达拉斯警察局长大卫·布朗（David Brown）透露，此次枪击事件中共有11名警员中抢。截至发稿前，伤者中有2人仍在接受手术，3人生命垂危。枪手是从高处向警察开枪的。布朗还表示，枪手曾威胁"在达拉斯市区安置一枚炸弹"。</p>
+<p>
+警方呼吁公众帮助寻找犯罪嫌疑人，并公布了一张嫌疑人的照片。这张照片上显示了一个身穿迷彩T恤、携带步枪的男子。据警方称，两名嫌犯中的一名已被逮捕。</p>
+<p>
+死者中有一人是达拉斯地区捷运（DART）的运输警察。而达拉斯捷运（DART）也在推特上发布消息称，还有3人被射伤。</p>
+<p>
+《达拉斯晨报》（Dallas Morning News）的报道称，警方呼吁市民避免前往达拉斯市中心，该市公共交通也被中断。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19387407/19387349" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19387349_401,00.jpg" alt="USA Dallas Schießerei bei Demonstrationen gegen Polizeigewalt" title="枪击案现场"></a>
+<p>枪击案现场</p>
+</div> <p>
+周四晚间的示威集会是为抗议近日发生在美国路易斯安那州和明尼苏达州发生的两起警察开枪打死黑人事件。其中在明尼苏达州发生的事件中，32岁的黑人男子Philando Castile在自己的车中遭警察枪击，后在医院死亡。</p>
+<p>
+此前，在路易斯安那州的巴吞鲁日还发生37岁男子男子斯特林（Alton Sterling）在一个停车场的地上被警方按倒在地上，遭警员近距离开枪击毙。</p>
+<p>
+周四枪击事件后，刚刚抵达波兰首都华沙准备参加北约峰会的奥巴马总统表示，我们全体美国人都应该对这些枪击事件感到不安。他说，"发生了太多这样的悲剧。"奥巴马呼吁美国民众在最新的悲剧事件发生后，不要陷入旧有的反应模式，而是应该进行冷静思考。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JLY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美达拉斯枪击案多名警员遇难 奥巴马紧急发话</a>
 </h2>
 <p>
@@ -49,7 +83,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLSl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台铁松山车站发生爆炸</a>
 </h2>
@@ -953,49 +987,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JK3U?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">环太平洋军演开幕 中国参加“低敏感”项目</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）第25届环太平洋军演在美国夏威夷州和南加州拉开帷幕。美国太平洋舰队司令斯威夫特（Scott Swift）周二在军演开幕记者会上表示，他希望参与环太平洋军演的26个国家都能做好更完善的准备，以应对人道主义危机。</p>
-<p>
-斯威夫特还指出，军演的目的是让参加者了解到如何将海军的军事力量更好地用在提升安全及稳定上。据美国海军网站上公布的消息，此次共有45艘舰艇、5艘潜艇，超过200架飞机和2.5万人参与环太平洋军演。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381664/19381202" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19381202_404,00.jpg" alt="Hawaii Kommandant Scott Swift Pressekonferenz in Pearl Harbour" title="美国太平洋舰队司令斯威夫特"></a>
-<p>美国太平洋舰队司令斯威夫特</p>
-</div> <p>
-在环太平洋军演期间，各国军队将演练灾难应变、扫雷、搜寻潜艇、两栖部队登陆等项目。日本和韩国各派出地面部队和两艘驱逐舰。澳大利亚则出动2艘巡防舰、1艘两栖突击舰、多架直升机和地面部队。</p>
-<p>
-据中国《解放军报》报道，此次中国海军派出了5艘舰船和3架直升机、1个陆战分队、1个潜水分队，共计1200余人。中国海军153编队的5艘军舰在经过15日航渡后于当地时间6月29日抵达美国夏威夷珍珠港。这五艘军舰分别为导弹驱逐舰"西安舰"、导弹护卫舰"衡水舰"、和平方舟医院船、综合补给舰"高邮湖舰"、援潜救生船"长岛船"。该报指出，中国参加兵力仅次于美国和加拿大。</p>
-<p>
-但中国舰队将会被排除在个别被归类为机密级别的演习科目之外。美国法律严格限制中国在参与美国军演时只能加入敏感级低的项目，例如搜救、人道救援和救灾等。</p>
-<p>
-在被问及对中国参与军演有何期待时，斯威夫表示并不仅仅只对中国有特殊期待，所有参与环太平洋军演的国家都应该有共同的目标。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19381664/19381210" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19381210_401,00.jpg" alt="Hawaii Marine Militärübung Manöver im Pazifik" title="中国海军舰队编队参与2016环太平洋军演"></a>
-<p>中国海军舰队编队参与2016环太平洋军演</p>
-</div> <p>
-斯威夫也承认，部分批评者希望将中国排除在环太平洋军演外。夏威夷国会议员塔凯(Mark Takai)便是其中一人。鉴于中国在南中国海争议海域进行大规模填海造岛项目及实施军事化，塔凯在今年三月曾呼吁军方禁止中国参加军演。</p>
-<p>
-斯威夫表示，美国是民主国家，也乐见军方决议过程中出现各种讨论。他强调，美方目前最大的挑战是如何为所有希望参加军演的国家做出妥善安排，因为珍珠港无法容纳更多船舰。他表示，未来部分国家或只能派遣更少的船舰，以便让其他国家也能参与军演。斯威夫最后强调，区域的利益是提震全球经济的重要动力。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
