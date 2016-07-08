@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLnC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国国务院再次调查克林顿的"电邮门"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国各大媒体周五都先后爆出国务院将调查克林顿"电邮门"的消息。对民主党总统参选人希拉里·克林顿而言，这一消息无异于当头的棒喝。两天前，美国联邦调查局FBI做出不起诉克林顿的建议，一天后，联邦司法部宣布接受FBI的建议，结束调查。司法部的调查，在最终不起诉的类别里，堪称范围最广、且对当事者具有潜在威胁最大的一次行动。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/fbi%E5%B1%80%E9%95%BF%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%B5%B7%E8%AF%89%E5%B8%8C%E6%8B%89%E9%87%8C%E5%85%8B%E6%9E%97%E9%A1%BF/a-19380418" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">FBI局长建议不起诉希拉里·克林顿</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>美国联邦调查局建议司法部门不要对民主党总统候选人希拉里·克林顿就“电邮门”事件进行起诉。但是联邦调查局局长对克林顿违规的做法提出强烈指责。 (05.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B5%E9%82%AE%E9%97%A8%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C%E5%B8%8C%E6%8B%89%E9%87%8C%E8%A2%ABfbi%E9%97%AE%E8%AF%9D/a-19374026" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"电邮门"再起波澜：希拉里被FBI问话</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周六，希拉里·克林顿的一位竞选发言人表示，希拉里因"电邮门"接受FBI的讯问，并补充说，她是自愿接受问话并很高兴有机会协助司法部门进行调查。 (02.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%94%B5%E9%82%AE%E9%97%A8%E6%96%B0%E5%89%A7%E6%83%85%E7%BE%8E%E5%9B%BD%E5%8A%A1%E9%99%A2%E6%89%B9%E8%AF%84%E5%85%8B%E6%9E%97%E9%A1%BF/a-19283810" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“电邮门”新剧情：美国务院批评克林顿</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>民主党总统初选即将结束，胜选热门希拉里·克林顿在国务卿任内的一桩丑闻又有新进展。国务院督察长办公室发表报告称，希拉里设立私人电邮服务器的做法违反内部规定。 (26.05.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+美国国务院发言人柯比（John Kirby）对《The Hill》周五表示，国务院将就电邮门展开内部调查。"电邮门"是指克林顿在任职美国国务卿期间，其电子邮件使用的不是政府的服务器，而是一家私人服务器。国务院于今年4月结束的一项调查得出明确结论，指克林顿的做法违反了内部规定。而新的调查旨在查明，克林顿及其部下是否违反了对待机密资料的有关规定。迄今为止，克林顿一直声称机密文件从未进入过以上私人服务器，但FBI的调查却得出了相反的结论：110份电邮含有秘密信息。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19388342/18771223" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18771223_404,00.jpg" alt="James Comey" title="美国联邦调查局局长柯梅：110份电邮含机密信息"></a>
+<p>美国联邦调查局局长柯梅：110份电邮含机密信息</p>
+</div> <p>
+美国国务院的新一轮调查不设期限，最终不会启动诉讼程序。然而，原先认为司法调查已经了结的电邮门，在总统大选之年仍然阴魂难散，对克林顿而言自然是一场灾难，本来在公众信誉上就很成问题的她，现在更是雪上加霜。</p>
+<p>
+而且倒霉的不止她一人。当年电邮门的参与者都将受罚。即便希拉里·克林顿成功当选总统，在其新组建的政府内，也不能任命这些人进入国家机密级别的高层。换言之，他们无法再次成为克林顿的左膀右臂了。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JLff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆跨年夜性侵案 首次判决被告有罪</a>
 </h2>
 <p>
@@ -286,7 +344,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLSl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台铁松山车站发生爆炸</a>
 </h2>
@@ -965,46 +1023,6 @@ rechts
 <p>
 摘编自其他媒体的内容，不代表德国之声的立场或观点</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JKB7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">绿茵场上的“禁童令”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）小阿尔巴-维尔莉特(Alba Violet Bale）在绿茵场上蹦蹦跳跳，尖叫着追着蹦得老高的皮球。威尔士的球迷们开心地笑了，对超级球星贝尔的三岁小千金报以欢呼。这样萌萌哒的画面给人们带来许多乐趣，也给比赛带来轻松的气氛。但这样的画面今后却将消失--出于安全原因，欧洲足协将禁止儿童到球场上嬉戏。</p>
-<p>
-欧洲足协赛事主管马丁·凯伦（Martin Kallen）说，"孩子们到球场上玩耍很可爱，画面很漂亮。但这是欧洲杯，至少不是亲子活动。"</p>
-<p>
-<b>德国队领队表示支持</b></p>
-<p>
-许多人对这样的表态感到难以理解。不过，德国队领队比尔霍夫（Oliver Bierhoff）并不属于其中之一。在周二的新闻会上，他表示支持足协的决定："我可以理解这样的决定。在球场上庆祝的圈子越来越大了。" 比尔霍夫有一个已成年的女儿。 他说，在普通的职业生活中，人们有时也会带上孩子。孩子跑到球场上蹦蹦跳跳也是"时代发展"的结果。不过，对他本人而言，这有点过了。他认为球队踢完球后也该作为一个球队留在球场上。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19382137/19357523" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19357523_401,00.jpg" alt="UEFA EURO 2016 - Achtelfinale | Wales vs. Nordirland Gareth Bale Tochter" title="威尔士队球星贝尔和可爱的女儿阿尔巴-维尔莉特"></a>
-<p>威尔士队球星贝尔和可爱的女儿阿尔巴-维尔莉特</p>
-</div> <p>
-<b>"永生难忘的时刻"</b></p>
-<p>
-威尔士队却无论如何不想放弃和孩子们一起在球场上庆祝的时光。威尔士足协会长戴维·格里菲特斯（Davod Groffotjs)说，"很遗憾欧洲足球不同意孩子到球场上，但我们的球队就是一个大家庭。"</p>
-<p>
-对加雷斯·贝尔（Gareth Bale)来说，欧洲杯八分之一决赛后那快乐的几分钟远比进球更宝贵。"这是我永生难忘的激动美妙的时刻"，他之后这样说道。贝尔和队友们同孩子们追逐嬉戏，还骄傲地把孩子们带到射点球的位置上告诉他们怎么成功射门。</p>
-<p>
-在威尔士和比利时的四分之一决赛后，也有几个孩子跑到球场上。为此，威尔士足协受到了欧洲足协的警告。</p>
-<p>
-<b>安全隐患</b></p>
-<p>
-欧洲足协认为这带来了安全隐患。欧洲足协赛事主管马丁·凯伦说，他并非百分之百反对，但他认为应该有明确的要求。"我们很谨慎，我们必须保证安全。只有那些登记了的人员才能到球场上去。"</p>
-<p>
-如果威尔士队赢了葡萄牙队，很难阻止球员的孩子们跑向球场上张开双臂迎接他们的父亲怀中。欧洲足协的人会不会把孩子们从球场上抬走呢？</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
