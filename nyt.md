@@ -40,6 +40,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">日本收纳女王的整理经（上）：整洁改变人生</a>
+</h2>
+<p>近藤麻理惠因为擅长收纳而出名，她的生活方式已经变成了一种哲学。成为热门整理顾问的她，梦想是让世界变得有条理。近藤表示，愉悦是整理的唯一目标。                Photo illustration by Christopher Mitchell                                                    Andrew T. Warman for The New York Times                    近藤麻理惠和她标志性的“愉悦”手势。                    据近藤麻理惠(Marie Kondo)讲，愉悦...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
+</h2>
+<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">解码日本收纳女王的整理经（上）：整洁改变人生</a>
 </h2>
 <p>近藤麻理惠因为擅长收纳而出名，她的生活方式已经变成了一种哲学。成为热门整理顾问的她，梦想是让世界变得有条理。近藤表示，愉悦是整理的唯一目标。                Photo illustration by Christopher Mitchell                                                    Andrew T. Warman for The New York Times                    近藤麻理惠和她标志性的“愉悦”手势。                    据近藤麻理惠(Marie Kondo)讲，愉悦...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/finland-baby-box/" target="nyt-mirror">芬兰宝宝为什么睡在���箱里</a>
 </h2>
 <p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/finland-baby-box/" target="nyt-mirror">芬兰宝宝为什么睡在纸箱里</a>
-</h2>
-<p>芬兰政府每年向准妈妈赠送约4万个婴儿箱，里面有床上用品和婴儿用品，许多新生儿最初就睡在这里。芬兰的婴儿死亡率全世界最低，婴儿箱被认为是原因之一。                Ilvy Njiokiktjien for The New York Times                芬兰向准父母发放婴儿箱，图为一个婴儿睡在箱子中。                                    Ilvy Njiokiktjien for The New York Times                    婴儿箱套件包括夏装和冬装、可反复使用的尿布、玩具、一支体温计以及其他的新...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/china-laos-boten-gambling/" target="nyt-mirror">磨丁，枯荣皆因中国起的老挝边城</a>
-</h2>
-<p>中老边境小镇磨丁曾经赌场云集，后因中国要求关闭赌场而陷入衰败。现在，又因为中国人投资建设开发区和高铁项目，这里或将再现繁华。但当地居民还是盼着重开赌场。                Gilles Sabrie for The New York Times                磨丁，一场表演结束后，来自泰国的舞者和观看歌舞表演的顾客。                                    Gilles Sabrie for The New York Times                    老挝磨丁镇，这座大型免税商场以前是一家夜总会，这里顾客寥寥无几，摆放着...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
