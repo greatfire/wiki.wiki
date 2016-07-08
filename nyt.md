@@ -38,19 +38,25 @@
 </h2>
 <p>视频中这名男子身中多枪，其女友称他只是在按照警察的要求掏驾照。随着视频在社交媒体上传播，事件引发大规模抗议。据死者女友描述，开枪警察是一名亚裔。                Stephen Maturen/Getty Images                周四，圣保罗，抗议者在州长官邸外大声呼喊：“举起手来，不要开枪”。                                    Christopher Lee for The New York Times                    抗议者周四在纽约的联合广场。                    更新：据达拉斯...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟加拉国开斋节聚会发生爆炸案</a>
 </h2>
 <p>袭击造成至少3人死亡。上周ISIS在该国首都外交区制造了一场血腥的人质事件，导致至少20人丧生，并威胁发动更多袭击。                European Pressphoto Agency                周四，孟加拉国吉绍尔甘杰地区发生了一起炸弹袭击案。                孟加拉国达卡——警方官员表示，周四在孟加拉国最大的开斋节聚会上发生的爆炸，已导致两名警察和一名平民丧生。这次事件发生的前一天，伊斯兰国曾警告说，武装分子上周在孟加拉国首都制造了血腥人质事件后，还会发动更多的袭击。周四的袭击事件发生在首都达卡东北部约100公里的吉绍尔甘杰县的秀拉奇亚·埃...</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">布莱尔如何兜售战争</a>
 </h2>
 <p>英国伊战报告揭露了布莱尔政府如何合谋兜售了一场不必要的战争，但伊拉克民众遭受的苦难和损失鲜被提及，也没有建议对他们道歉或赔偿。                Bill Bragg                                本周三，调查英国在2003年伊拉克战争中行为的特别报告终于在推迟多年之后问世。这项调查由曾担任高层公务员的约翰·齐尔考特(John Chilcot)牵头进行，审阅了数千份文档并采访了上百名目击者，最终报告的篇幅超过了两百万单词。文中得出的结论清晰无误。以首相托尼·布莱尔(Tony Blair)为首的英国政府夸大了开战的理由，并在尚未穷尽其他选择的情况下决定...</p>
 <p>
 	<small> ============== 11小时前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160709/taiwan-typhoon-nepartak/" target="nyt-mirror">超强台风在台湾致2人死亡，正向大陆逼近</a>
+</h2>
+<p>台风“尼伯特”强力掠过台湾，造成至少两人死亡，72人受伤。中国气象局提醒，该台风可能于周六早间登陆福建，为已遭受数日强降雨和洪水侵袭的福建、浙江带来新的威胁。                Agence France-Presse — Getty Images                周五，台湾台东的一条街在台风尼伯特肆虐过后。                香港——据台湾官方称，超强台风周五强力掠过台湾，造成至少两人死亡，72人受伤。台风随后向中国大陆逼近。此次的“尼伯特”台风是太平洋西北部今年形成的首个台风。它为岛内带来强降雨和强风，迫使学校和政府部门关闭。视频显示的破坏性场面中，建...</p>
+<p>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/china-water-pollution/" target="nyt-mirror">中国将进行城市水质排名</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">英国伊战报告背后的隐含目的</a>
 </h2>
 <p>齐尔考特报告揭露了布莱尔对发动伊拉克战争的责任，但伊拉克民众遭受的巨大苦难与损失鲜被提及，以及这场战争与伊斯兰国的关系。                Bill Bragg                                本周三，调查英国在2003年伊拉克战争中行为的特别报告终于在推迟多年之后问世。这项调查由曾担任高层公务员的约翰·齐尔考特(John Chilcot)牵头进行，审阅了数千份文档并采访了上百名目击者，最终报告的篇幅超过了两百万单词。文中得出的结论清晰无误。以首相托尼·布莱尔(Tony Blair)为首的英国政府夸大了开战的理由，并在尚未穷尽其他选择的情况下决定采取军...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/qiuxiaolong/" target="nyt-mirror">裘小龙：文革给我带来写作自信</a>
-</h2>
-<p>裘小龙的父亲文革时隐瞒阶级敌人的身份住进医院，引来革命群众的警觉， 十几岁的他出手相救。日后成为美国侦探小说家的裘小龙第一次得知父亲的经历，并学会编故事。                Li Zhensheng/Contact Press Images                1968年9月5日，在哈尔滨的一个军队医院，病人们在毛主席肖像前进行“早请示”。                1949年前，我父亲在上海有一家小香精厂；解放后，按照毛泽东的阶级划分理论，他就成了资本家，他的厂子也给“公私合营”了。文革开始，他因此在已“国营“了的上海香精厂里接受群众的革命大批判。起初，我并不太清楚...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
