@@ -58,6 +58,12 @@
 <p>
 	<small> ============== 9小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160708/the-story-after-chariots-of-fire/" target="nyt-mirror">一位英国奥运冠军在中国最后的日子</a>
+</h2>
+<p>奥斯卡获奖电影《烈火战车》中，英国奥运冠军李爱锐的传奇令观众心潮澎湃。35年后，另一部电影讲述了他作为传教士在中国的命运。二战期间，他死于一座日本劳改营。                Guoxiong Seying Studio                约瑟夫·费恩斯在《终极胜利》中扮演埃里克· 里德尔。                北京——35年前，一部讲述两名赛跑运动员代表国家参加1924年奥运会的英国低成本电影，在全球掀起热潮，并赢得包括最佳影片奖在内的四项奥斯卡奖。在激越的电子配乐的推动下，这部《烈火战车》(Chariots of Fire)用运动员——犹太英格兰人哈罗德·亚...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/dallas-police-officers-killed/" target="nyt-mirror">抗议变屠杀：狙击手枪杀5名达拉斯警察</a>
 </h2>
 <p>一场抗议警察枪杀黑人的示威演变为针对警察的暴力屠杀，至少5名警察遇难。达拉斯警方怀疑枪手还布置了爆炸物。3名嫌犯已被捕，警方仍在与第4名嫌犯谈判。                Smiley N. Pool/The Dallas Morning News, via Associated Press                                达拉斯警察局局长大卫·O·布朗(David O. Brown)表示，在周四晚间一场抗议明尼苏达州和路易斯安那州警察枪杀黑人的示威中，狙击手枪杀了五名警察，打伤数人。布朗称，警方认为有四名嫌疑人使用步枪协同发动了袭击，他们在抗议者计划的路线...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160707/cc07chinadetain/" target="nyt-mirror">简讯：联合国人权机构称中国随意拘押美国公民</a>
 </h2>
 <p>一个联合国人权机构认为，中国国家安全部随意拘捕美国人潘婉芬，侵犯了她的权利。该机构说，潘婉芬曾被关押在黑监狱，无法会见律师。中国官员否认侵犯人权。                Jeff Gillis, via Associated Press                美国人潘婉芬被中国拘押已经超过一年。                一个联合国人权机构表示，中国在缺乏正当理由的情况下拘押了一名美国公民，呼吁中国立即放人。美国商人潘婉芬(Phan Phan-Gillis)2015年初在中国被拘留，下半年被正式逮捕。中国当局指控她窃取国家机密。本周，总部在旧金山的人权倡导组织对话基金会高调...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160707/obama-puts-sanctions-on-north-korean-leaders-for-human-rights-abuse/" target="nyt-mirror">美国将首次对金正恩实施个人制裁</a>
-</h2>
-<p>奥巴马政府发布报告，详述金正恩及14名朝鲜高官的人权迫害行动。他们被列入资产冻结黑名单，任何美国公民都被禁止与其做交易。美国还加在推进针对朝鲜核计划的制裁。                Wong Maye-E/Associated Press                朝鲜领导人金正恩五月在平壤。他和另外14名朝鲜高官被美国加入黑名单。                华盛顿——奥巴马政府周三宣布，将对侵犯人权的朝鲜领导人金正恩(Kim Jong Un)进行个人制裁。就在金正恩的政府积极推进其核武器和弹道导弹计划的时候，这个行事出人预料的领导人首次被列入了黑名单。国务院的这个做法很不寻常，...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
