@@ -40,6 +40,18 @@
 <p>
 	<small> ============== 12小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">解码日本收纳女王的整理经（上）：整洁改变人生</a>
+</h2>
+<p>近藤麻理惠因为擅长收纳而出名，她的生活方式已经变成了一种哲学。成为热门整理顾问的她，梦想是让世界变得有条理。近藤表示，愉悦是整理的唯一目标。                Photo illustration by Christopher Mitchell                                                    Andrew T. Warman for The New York Times                    近藤麻理惠和她标志性的“愉悦”手势。                    据近藤麻理惠(Marie Kondo)讲，愉悦...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/t08kondo2/" target="nyt-mirror">解码日本收纳女王的整理经（下）：怀旧是种负担</a>
+</h2>
+<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/anti-internet-porn-addict/" target="nyt-mirror">一个昔日网络色情上瘾者的自我救赎</a>
 </h2>
 <p>罗兹曾经沉迷于网络色情，结果无法与他人建立长久的亲密关系。他决定戒除黄片，利用为谷歌工作挣到的钱建起一个互助网站，帮助那些同样想戒黄的人。他为此还收到死亡威胁。                Kristian Thacker for The New York Times                亚历山大·罗兹是一个戒黄网站的创始人。他说，戒除黄片让他能够建立有意义的恋爱关系。                亚历山大·罗兹(Alexander Rhodes)坐在一片草地边上，遥望阿勒格尼河(Allegheny River)。我们俩坐在匹兹堡近郊一个安静的开阔地，打算那个晚上在那里搭帐篷野营...</p>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160707/china-laos-boten-gambling/" target="nyt-mirror">磨丁，枯荣皆因中国起的老挝边城</a>
 </h2>
 <p>中老边境小镇磨丁曾经赌场云集，后因中国要求关闭赌场而陷入衰败。现在，又因为中国人投资建设开发区和高铁项目，这里或将再现繁华。但当地居民还是盼着重开赌场。                Gilles Sabrie for The New York Times                磨丁，一场表演结束后，来自泰国的舞者和观看歌舞表演的顾客。                                    Gilles Sabrie for The New York Times                    老挝磨丁镇，这座大型免税商场以前是一家夜总会，这里顾客寥寥无几，摆放着...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/health/20160706/t06sushi/" target="nyt-mirror">吃什么最“健康”？专家和你想的不一样</a>
-</h2>
-<p>如果用横轴展示普通人对食品营养价值的评估，纵轴展示营养学家的版本，会惊讶地发现他们对一些常见的“健康”食物，如酸奶、谷物、寿司、豆腐，持有非常不同的看法。                                                                                                                                                                                                                               ...</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/technology/20160707/bits-daily-report-snapchats-asian-clone-isnt-vanishing/" target="nyt-mirror">用不了Snapchat，中国人转投Snow</a>
-</h2>
-<p>Snapchat在亚洲遭遇挫折，韩国一款名为Snow的应用功能与它如出一辙，却拥有前者没有的优势：在中国未遭屏蔽。这款“山寨”产品已经迅速占据了亚洲市场。                                颇受欢迎的韩国应用Snow是Snapchat的克隆版。它的小狗滤镜（右）与Snapchat（左）的非常类似。                无数的美国科技公司在进军亚洲市场——尤其是中国——的时候遭遇过挫折，有些根本就没能踏过门槛。现在，同样的遭遇可能会降临到快速增长的美国应用上。据孟宝勒(Paul Mozur)的报道，因可以发送“阅后即焚”的短视频和图片而日趋流行的社交媒体应用...</p>
 <p>
 	<small> ============== 2天前</small>
 </p>
