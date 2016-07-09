@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JMJ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德国小镇的浓郁中国风</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）名不见经传的莱法州小镇霍普斯特滕-魏埃尔斯巴赫（Hoppstädten-Weiersbach）与中国有着万缕牵连。《经济周刊》（Wirtschaftswoche）记者采访了名为"橡树园"的创业定居项目。文章写到："三条相邻的街道上低矮的住宅小区可以看到印着用中德文双语的巨型标语'为了更好的未来'。"</p>
+<p>
+随着时间的推移，现在有逾200个中国人居住在这个小区。中德橡树园（Oak Garden）总裁朔尔茨接受采访时表示："我们没有想到项目会这么成功。"在这三条街道上登记的中国公司共有180家。</p>
+<p>
+文章指出，根据上海中介网站Juwai.com发布的中国在全球投资项目的排行榜中可以看到，柏林是中国人最喜欢买房的地方。接着作者提出问题，在霍普斯特滕-魏埃尔斯巴赫这几条街区的都是些什么样的中国公司呢？</p>
+<p>
+朔尔茨揭开了问题的答案："许多客户都是商人，他们在这里开公司，从事贸易。" 橡树园创业定居项目的想法是他的妻子侯计香提出的。文章写到："她2011年注意到了当年美军撤离后的这片空置房区。朔尔茨表示，对他们来说，这地理位置十分理想。距离法兰克福机场大约一个半小时的车距，巴黎距离这里大约三个小时，马克思的出生地特里尔就在这附近。就在这一年，两人着手打造'橡树园'，并且在深圳和上海开设了销售处。" 朔尔茨说，几个月后他们就知道这个商业模式受到欢迎。现在他们正在扩建三栋办公楼。</p>
+<p>
+题目为"中国的前哨"（Chinas Vorposten）的文章指出，中国人在海外投资买房的一个主要原因就是国内缺少好的投资机遇："像上海北京或是深圳这些一线城市，专家们早已提出房产泡沫的警告。中国股市去年经历暴跌后情况一直惊险如过山车，因此许多人都把投资的目光投向外国。"</p>
+<p>
+中国人也利用在外国买房这种渠道取得居留身份，开设公司时手续也更为简便。一名二十多岁的中国人接受采访时表示"这尤其加大了行动的灵活度。"他经常往返于中美两国之间。他委托一间中介进行投资移民。虽然可以自己选择投资对象，但是对方会向他提供分类选项。为了拿到美国绿卡，他的投资额需要达到50万美元，并且要向中介公司支付数万欧元的服务费用。</p>
+<p>
+热情的中国球迷</p>
+<p>
+《西德意志汇报》（WAZ）本周五（7月8日）发表的一篇文章则关注了沙尔克04的中国之行。文章写到，球队的最后一站是香港，队员们周五从这里启程飞回杜塞尔多夫："一个星期之内，沙尔克04的主要任务是扩大'朋友圈'，打广告。" 沙尔克04市场总监于波斯特（Alexander Jobst）表示，中国对球队十分看好，并表示了极大的兴趣。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19390314/16435199" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16435199_404,00.jpg" alt="Fans FC Schalke 04" title="沙尔克04国内外都拥有大量球迷"></a>
+<p>沙尔克04国内外都拥有大量球迷</p>
+</div>
+<p>作者Elmar Redemann援引荷兰籍明星射手亨特拉尔(Klaas Jan Huntelaar)在行程末尾表示："很高兴能来到这里，见到了许多支持我们的热情球迷。"题目为"中国对沙尔克的狂热"（Große Euphorie um Schalke in China）的文章指出，这支德甲劲旅在中国踢了两场友谊赛，一场以6-1大胜广州富力，另外一场对阵广州恒大，最终恒大在点球大战时5-4小胜沙尔克。</p>
+<p>
+沙尔克04带队弗拉德里希（Marco Fladrich）认为此行获得成功，并表示："在中国，与孩子们一起站在球场上是非常棒的体验。"</p>
+<p>
+摘编自其他媒体的内容，不代表德国之声的立场或观点</p>
+<p>
+<br></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JMGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达拉斯枪手囤积大量武器弹药</a>
 </h2>
 <p>
@@ -867,213 +906,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JLRU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体:哈恩机场交易中说翻就翻的友谊小船</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）莱法州与上海益谦贸易公司签署的哈恩机场的出售合约夭折，事件的一名主角引起了人们的关注。《法兰克福汇报》一篇文章指出，来自莱法州伊达尔-奥伯尔施泰因（Idar-Oberstein）的一名琥珀商人在这笔收购中起到了中间人的作用，现在，大家都想知道其中的前因后果，现在，64岁的汉斯-维内尔·穆勒（Hans-Werner Müller）接受这家媒体的采访。作者写到："这名男子说了很多，但却没有什么具体的内容。他原本想回应众人对他的猜疑，不过却受限于秘密条款的约束。"</p>
-<p>
-文章接着介绍了穆勒的"中国缘"："他与当时还是货运飞行员的Yu Tao Chou在穆勒位于伊达尔-奥伯尔施泰因的商店里结识。这名为扬子江快运航空有限公司工作的男子定期飞往哈恩机场，并发现了穆勒在这附近的琥珀珠宝店。据悉，Yu Tao Chou的妻子在上海也有一家琥珀珠宝店铺。穆勒还补充表示，琥珀在中国极受欢迎，他珠宝的90%都运向中国。"</p>
-<p>
-作者Bernd Freytag接着写道，两人结下了深厚的友谊。穆勒访问上海不下30次，两家甚至还组团去香港旅游："有一天，穆勒听说了哈恩机场要卖出的消息，他当然把这个消息告诉了他的小伙伴，Yu Tao Chou对这个机场再熟悉不过了。事情就是这样开始的。不过谁都没有料到，收购会演变成了一场闹剧。"</p>
-<p>
-穆勒表示自己并不是益谦贸易公司的职员，那他为什么作为全权代表在收购哈恩机场合同上签了字呢？对此他反问答道："如果您不会德语，又得公证，您会怎么办呢？"</p>
-<p>
-按照莱法州政府内政部长列文茨(Roger Lewentz)的说法，谈判的时候穆勒在场，在收购合约新闻发布会现场上他十分低调，现场合照上可以看到穆勒与乌克兰妻子的身影。直到今天，他都对这份合同和朋友Chou心存信任。</p>
-<p>
-文章写到，穆勒表示："事情到了这个地步确实很不幸，但Chou是一个靠谱、可信的人，并且在机场行业有一定的知名度。并补充一切都会变好的，到时候，有些人就会大吃一惊。"</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="哈恩机场收购疑云" data-id="19371850" data-date="20160701" data-datetime="201607011429">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347600_303,00.jpg" alt="Frankfurt Hahn Flughafen Roger Lewentz und Yu Tao Chou" title="1000万欧元">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>1000万欧元</h2>
-<p>莱法州政府内政部长列文茨(Roger Lewentz)2016年6月6日对外宣布，财政状况不佳的法兰克福-哈恩机场将出售给来自上海的益谦贸易公司(SYT)，整个机场的出售价格大约是1000万欧元。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18039856_303,00.jpg" alt="Flughafen Frankfurt-Hahn Archivbild 2013" title="业绩不佳">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>业绩不佳</h2>
-<p>法兰克福-哈恩机场距离法兰克福120公里，其最主要客户是廉价航空Ryanair(瑞安航空)。但由于地处偏远，瑞安航空近年来将不少航班转移到了科隆波恩机场等地。这影响了机场的业绩。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16723708_303,00.jpg" alt="Regionalflughäfen in Deutschland" title="政府接管">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>政府接管</h2>
-<p>该机场早年间是军用机场，美军撤出后，该机场一直没有找到合适的商业模式。90年代末，莱法州政府接管了机场的经营权。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348010_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="神秘企业">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>神秘企业</h2>
-<p>而今年6月初的收购消息公开后，上海益谦贸易公司的背景引起了许多人的怀疑。这家名不见经传的企业没有设立官方网站，其注册办公地点则位于上海市闸北区的一座写字楼里。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348008_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="无标无识">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>无标无识</h2>
-<p>德广联驻沪记者走访了这家公司。写字楼里，从大厦入口、大堂到位于17楼的办公室门口，不见这家公司的任何招牌。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348003_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="“无可奉告”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>“无可奉告”</h2>
-<p>办公室里，几名员工对着陈旧的电脑工作，布置简陋。墙上没有公司标志、广告或任何装饰。地上放着几个大纸箱，里头装着生活日用品。员工“不愿也不能透露有关公司运营模式或所有人的信息”</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370690_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="更神秘企业">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>更神秘企业</h2>
-<p>更为可疑的是上海国青投资管理公司（Shanghai Guo Qing Investment Company），该公司的法定代理人Zhu Qing是上海益谦公司的大股东。德广联记者对这家公司的实地探访，令人大跌眼镜。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370664_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="“行业领军企业”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>“行业领军企业”</h2>
-<p>这家自称“中国国内建筑行业领军企业”的公司，注册地址位于上海浦东民雷路319号，建筑业内人士也从来没有听说过这家公司。记者到现场后发现，民雷路319号是一家轮胎商店。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370686_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="“骗子公司”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>“骗子公司”</h2>
-<p>更为精彩的是：轮胎商店的员工问记者“是不是也是要来找那家骗子公司讨个说法”，还说许多被骗的投资者后来都去找警察。而在该建筑物的二楼，也就是该公司的法定注册地址，德广联记者见到了一副破败景象。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370680_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="无影无踪">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>无影无踪</h2>
-<p>记者在屋内屋外都找不到任何国青公司的标志，也没有门铃。即便敲门，房间内也没有任何动静。一名住在这幢楼里的居民对记者表示，他曾经看到过那间房间内的模样，里面除了隔墙什么都没有。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347615_303,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="交易暂缓">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>哈恩机场收购疑云</h4>
-<h2>交易暂缓</h2>
-<p>由于媒体的揭露，以及益谦公司没有在规定期限内支付款项，莱法州政府6月29日宣布推迟决定机场的买家。事实上，除了益谦公司，还有两家更有实力与知名度的中资企业也参与了竞购。图中从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）</p>
-<p class="author">
-作者: 文山
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>作者在文章的末尾写道，与穆勒接触后，人们感觉他并不是一个想法天真的人："这名男子在商海中打拚了多年，曾涉足琥珀、旅游、海鲜业。《莱茵报》（Rhein Zeitung）曾报道，2002年穆勒的琥珀珠宝店曾遭遇破产。此后他经营了三年的海鲜批发。去年他在德国东部亮相时的身份是Eurasia Amber GmbH公司总裁。"</p>
-<p>
-令人尴尬的合照</p>
-<p>
-《焦点在线》本周四发表的一篇关于哈恩机场的文章写到，现在，哈恩机场收购事件演变成一场难看的灾难："一个中国人借助一名德国珠宝商人的帮助'买下'一个机场。合约已经进行了公证，只剩下州议会的许可。然而，媒体却发现了四大之一、以处理收购业务为名的国际会计师事务所毕马威不知道的信息。名不见经传的益谦公司没有真正的办公室、显然谎报了虚假信息，这样的公司居然拿到了公证了的出售合同。"</p>
-<p>
-作者Ralf-Dieter Brunowsky接着写道，令人尴尬的照片和视频中可以看到高高兴兴的中国人、高高兴兴的莱法州政界人物以及一名宝石商："事实上，莱法州这次脸丢大了。"</p>
-<p>
-题目为"只要政府参与，多半就会坏事"（Wenn der Staat sich einmischt, geht es meistens schief）的文章接着把矛头对准官方机构，指出，几乎，每次政治人物参与到大型经济项目中，纳税人的钱就打了水漂，举例说明：柏林机场、易北爱乐厅、斯图加特21"名单可以无限延长。这是偶然吗？答案是否定的，问题在制度之中。让民众纳税，政府部门会利用一切必要手段，但挥霍纳税人的钱却没有任何限制。"</p>
-<p>
-摘编自其他媒体的内容，不代表德国之声的立场或观点</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
