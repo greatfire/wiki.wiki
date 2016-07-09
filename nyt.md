@@ -104,7 +104,7 @@
 </h2>
 <p>袭击造成至少3人死亡。上周ISIS在该国首都外交区制造了一场血腥的人质事件，导致至少20人丧生，并威胁发动更多袭击。                European Pressphoto Agency                周四，孟加拉国吉绍尔甘杰地区发生了一起炸弹袭击案。                孟加拉国达卡——警方官员表示，周四在孟加拉国最大的开斋节聚会上发生的爆炸，已导致两名警察和一名平民丧生。这次事件发生的前一天，伊斯兰国曾警告说，武装分子上周在孟加拉国首都制造了血腥人质事件后，还会发动更多的袭击。周四的袭击事件发生在首都达卡东北部约100公里的吉绍尔甘杰县的秀拉奇亚·埃...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160708/south-korea-and-us-agree-to-deploy-missile-defense-system/" target="nyt-mirror">美在韩部署“萨德”，引发中国强烈抗议</a>
 </h2>
