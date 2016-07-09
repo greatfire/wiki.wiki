@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JMKt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约延长在阿富汗的军事任务</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国作战部队将继续留在阿富汗。北约也继续对当地安保力量进行培训和咨询，延长它的"坚定支持任务"。北约秘书长斯托尔滕伯格（Jens Stoltenberg）周六（7月9日）在华沙北约峰会上称，北约做出这一决定的原因是当地糟糕的安全局势、塔利班的攻击以及炸弹袭击。</p>
+<p>
+目前，塔利班占据着阿富汗东北部城市昆都士，一再向警方与军方设施发动攻击。斯托尔滕伯格说，"阿富汗的局势很艰难，我们不认为，这将会很快发生变化"，表示要因此做长远打算。</p>
+<p>
+<b>长远打算</b></p>
+<p>
+自2015年一月开始，北约与其盟友一起为阿富汗士兵和警察提供培训。北约方面称，这一工作进展良好，阿富汗正在建立自己的空军，来打击塔利班；阿富汗安保力量已经可以独自维护该国的秩序。目前，北约已经不再直接参与作战任务。共有13000名北约士兵驻守阿富汗，提供"坚决支持"，其中大多数来自美国（6800人），排在第二位的是德国--980人。北约首脑在华沙决定，至少在明年继续保持这一驻军水平。目前，该任务没有具体的终止时间。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19390431/19389605" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19389605_401,00.jpg" alt="Polen Nato-Gipfel in Warschau " title="华沙北约峰会（7月8日-9日）会场"></a>
+<p>华沙北约峰会（7月8日-9日）会场</p>
+</div> <p>
+<b>奥巴马没有信守承诺</b></p>
+<p>
+在北约之外，美国与阿富汗政府也有双边协议。除了之前提到的6800人，还有3000名美军士兵依据双边协议被派驻当地，这些部队直接与塔利班等恐怖组织作战。奥巴马在峰会前表示，要将美国总体驻军数从目前的9800人微降至8400人。</p>
+<p>
+奥巴马原计划在今年年底将驻军减至5500，而这位美国总统在7年前尚未就职时还曾许诺要结束美国在伊拉克和阿富汗的军事任务。在谈到为何没有大幅减少驻军人数时，奥巴马说："我们不能允许阿富汗再次成为恐怖分子的避风港。"</p>
+<p>
+<b>阿富汗方面的反应</b></p>
+<p>
+参加这次华沙峰会的阿富汗总统加尼（Ashraf Ghani）对国际社会所做的努力表示感谢。他说："我们将继续抗击共同的敌人，提升地区的稳定。"作为回报，他表示将在阿富汗推行改革、打击腐败。</p>
+<p>
+对于美方的表示，塔利班在数天前已经做出回应。一名塔利班发言人在Twitter上称，美国当年14.9万人没有办到的事情，如今靠8400人也不会办到。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JMJ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德国小镇的浓郁中国风</a>
 </h2>
 <p>
@@ -876,39 +916,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JLSl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台铁松山车站发生爆炸</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据台湾中央社报道，7日晚间，台铁1258次区间车在松山站爆炸起火，乘客尖叫逃出车外。台北消防局接警后派出12辆消防车、11辆救护车和66名救护救灾人员赶到现场。据报道，受伤人数超过20人。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19387075/19387063" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19387063_401,00.jpg" alt="Taiwan, Explosion in Nahverkehrszug"></a>
-
-</div> <p>
-《中时电子报》引述目击者的话说，看到一名40岁上下的男子拿着一个黑色长条物进入车厢。这名男子离开后，车厢内就发生了爆炸。报道称，警方消息指"不排除事件为恐怖袭击"。</p>
-<p>
-《自由时报》的相关报道中写道："警方指出，此次爆炸的爆竹，歹徒疑似利用'白火药'作案，以瞬间爆燃来达到伤人的目的。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19387075/19387069" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19387069_401,00.jpg" alt="Taiwan, Explosion in Nahverkehrszug"></a>
-
-</div> <p>
-台湾行政院长林全周五清晨1时前往联合医院忠孝院区探视了松山车站爆炸案中的伤者。他表示，初步了解这是恶意事件，将彻查到底。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
