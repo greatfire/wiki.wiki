@@ -17,6 +17,58 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JMLQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国罢工事件数量继续上升</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）"中国劳工通讯"在其网站发布的最新报告指出，尽管有些迹象表明，中国经济正趋于稳定，不过各地劳资纠纷现象继续增加。多个产业都出现了针对不公待遇的罢工和抗议活动。</p>
+<p>
+从统计数字来看，今年前6个月，中国平均一天出现了8场抗议。"中国劳工通讯"的罢工数据地图显示，引起员工不满举行抗议的原因大多是拖欠工资、企业倒闭和社会保险。总体来看，2016年上半年共出现了1454起抗议事件，比去年同期数字高出18.6%。</p>
+<p>
+其中值得注意的是，交通系统的罢工出现陡升，今年前半年的数字为205起，去年同期数字为127起。其主要原因是传统出租司机对软件专车影响生计感到不安。</p>
+
+<div class="col2">
+<div class="group">
+
+<div class="standaloneWrap">
+
+<div class="imgTeaserM video" data-media-id="18071157">
+<div class="mediaItem" data-media-id="18071157">
+
+<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2014/bchi141118_001_uber_01v_sd"><input type="hidden" name="file_duration" value="166"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="拼车软件冲击出租车行业"><input type="hidden" name="media_id" value="18071157"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2014/bchi141118_001_uber_01v.jpg"><div class="teaserImg">
+<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
+<div class="videoContainer" rel="dynamic videoData for javascript"></div>
+</a>
+
+<div class="customPlayBtn">
+<div class="playBtnImgBox"></div>
+<span class="playBtnText">观看视频</span>
+<span class="right">02:46</span>
+</div>
+
+</div>
+<div class="teaserContentWrap information">
+<h2>拼车软件冲击出租车行业</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</div>
+<p>《纽约时报》文章指出，虽然出租车罢运在中国并非是什么新鲜事，但全国各地纷纷效仿的现象突显了社交媒体的组织能力，给基本不能容忍劳工骚动的政府带来挑战。随着工人抗议活动变得日益频繁、浩大而严密，国家安全部门收紧了控制。去年年末，当局逮捕了中国著名的劳动活动组织者曾飞洋，罪名是"聚众扰乱社会秩序"。</p>
+<p>
+"中国劳工通讯"指出，在未来，工人举行罢工的更大焦点可能是越来越重要的零售和服务行业。这些部门的许多员工并没有正式合同或是社会保险，他们的工作时间往往过长，并且在工资和工作条件方面可能会突然发生变化。例如沃尔玛工人罢工。《联合新闻网》消息，由于不满推行的综合工时制，中国几个城市的沃尔玛门市店的一些员工在近日进行了短暂罢工，员工质疑新规定为变相降薪。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JMKt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约延长在阿富汗的军事任务</a>
 </h2>
 <p>
@@ -850,40 +902,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">狙击手枪击达拉斯多名警察 奥巴马紧急发话</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）狙击手向示威期间维持秩序的4名警察开枪。达拉斯警察局长大卫·布朗（David Brown）透露，此次枪击事件中共有11名警员中抢。截至发稿前，伤者中有2人仍在接受手术，3人生命垂危。枪手是从高处向警察开枪的。布朗还表示，枪手曾威胁"在达拉斯市区安置一枚炸弹"。</p>
-<p>
-警方呼吁公众帮助寻找犯罪嫌疑人，并公布了一张嫌疑人的照片。这张照片上显示了一个身穿迷彩T恤、携带步枪的男子。据警方称，两名嫌犯中的一名已被逮捕。</p>
-<p>
-死者中有一人是达拉斯地区捷运（DART）的运输警察。而达拉斯捷运（DART）也在推特上发布消息称，还有3人被射伤。</p>
-<p>
-《达拉斯晨报》（Dallas Morning News）的报道称，警方呼吁市民避免前往达拉斯市中心，该市公共交通也被中断。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19387407/19387349" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19387349_401,00.jpg" alt="USA Dallas Schießerei bei Demonstrationen gegen Polizeigewalt" title="枪击案现场"></a>
-<p>枪击案现场</p>
-</div> <p>
-周四晚间的示威集会是为抗议近日发生在美国路易斯安那州和明尼苏达州发生的两起警察开枪打死黑人事件。其中在明尼苏达州发生的事件中，32岁的黑人男子Philando Castile在自己的车中遭警察枪击，后在医院死亡。</p>
-<p>
-此前，在路易斯安那州的巴吞鲁日还发生37岁男子男子斯特林（Alton Sterling）在一个停车场的地上被警方按倒在地上，遭警员近距离开枪击毙。</p>
-<p>
-周四枪击事件后，刚刚抵达波兰首都华沙准备参加北约峰会的奥巴马总统表示，我们全体美国人都应该对这些枪击事件感到不安。他说，"发生了太多这样的悲剧。"奥巴马呼吁美国民众在最新的悲剧事件发生后，不要陷入旧有的反应模式，而是应该进行冷静思考。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JLY7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美达拉斯枪击案多名警员遇难 奥巴马紧急发话</a>
 </h2>
 <p>
 <p>
