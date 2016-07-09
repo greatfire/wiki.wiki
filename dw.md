@@ -54,7 +54,7 @@
 
 </p>
 <p>
-	<small> ============== 8分钟前</small>
+	<small> ============== 13分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达拉斯枪手囤积大量武器弹药</a>
 </h2>
@@ -251,7 +251,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JM5e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲外长称马尼拉愿同北京共享南海资源</a>
 </h2>
