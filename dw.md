@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMKt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约延长在阿富汗的军事任务</a>
 </h2>
@@ -107,7 +107,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMJ0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：德国小镇的浓郁中国风</a>
 </h2>
@@ -343,7 +343,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JM5e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲外长称马尼拉愿同北京共享南海资源</a>
 </h2>
