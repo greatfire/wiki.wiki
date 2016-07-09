@@ -231,7 +231,7 @@ rechts
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMFn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁在即 中国海军实兵演习</a>
 </h2>
@@ -296,7 +296,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLp2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退盟公投反倒令德国人对欧盟更亲</a>
 </h2>
