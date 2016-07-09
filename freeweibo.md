@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 用玩三流学术的心态、方式（玩概念）治国，焉能不败？//@晚霞中的小豆娘: 人家擅长搞概念，我是听不懂，我只知道能讲清楚的理念不需要造新词。<br><br>RE: 悲剧<br><img src="http://ww1.sinaimg.cn/large/54493690gw1f5nq2emlabj20qo1bfn07.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3995361746207787" target="freeweibo-mirror">悲剧</a>
 </h2>
@@ -66,7 +66,7 @@
 </h2>
 <p>这独立那独立，就是不提'独立于'资本。这条资本犬儒，说说独立的壹基金怎么样？比红会更值得信任？资本权贵，为了实现资本独裁，真是各种忽悠姿势用尽。只是看评论，好像忽悠效果不佳啊，这条资本犬儒的吃相太难看，利用价值在自由落体啊</p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3995289079163693" target="freeweibo-mirror">[话筒]//@六安自媒体: //@饮水居士:其实这一波互联网…</a>
 </h2>
@@ -78,7 +78,7 @@
 </h2>
 <p>709山巅一周年！[话筒][话筒][围观][围观]<br><img src="http://ww4.sinaimg.cn/large/006ewAEngw1f5nhbkfa8pj30qo12qgt3.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3995280410496279" target="freeweibo-mirror">萨德反导系统几乎覆盖了除新疆西藏之外的大部分中国领土，所有这…</a>
 </h2>
