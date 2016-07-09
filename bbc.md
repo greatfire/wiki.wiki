@@ -129,7 +129,7 @@
 </h2>
 <p>2016欧洲杯比赛本周五（6月10日）拉开序幕，英国外交部表示，前往巴黎观看欧洲杯足球赛的球迷应该对恐怖袭击保持警惕。</p>
 <p>
-	<small> ============== 31天前</small>
+	<small> ============== 32天前</small>
 </p><h2>
 	<a href="http://www.bbc.com/zhongwen/simp/china/2016/06/160607_ana_heyunshi_hongkong_china_market_lancome" target="bbc-mirror">观察：何韵诗事件与“吃中国饭砸中国锅”</a>
 </h2>
