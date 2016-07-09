@@ -140,7 +140,7 @@
 </h2>
 <p>根据中国的风水学说，2016年是罕见的“火猴年”，“火猴”常常预示着混乱。在四川省先锋村，600多只猕猴占领村庄，引发巨大骚乱。“火猴年”，小心别被“火猴”扰。                Illustration by Leif Parsons; Photo by Ben Sklar for The New York Times, Eric Thayer/Reuters                                有什么能把朱利叶斯·凯撒(Julius Caesar)、麦莉·赛勒斯(Miley Cyrus)和中国四川省的一个村庄联系起来？猴年。通过在大盘宫保鸡丁和捞面上桌...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/theresa-may-andrea-leadsom/" target="nyt-mirror">她们中间谁会成为英国第二位女首相</a>
 </h2>
