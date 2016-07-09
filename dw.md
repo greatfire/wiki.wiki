@@ -53,7 +53,7 @@
 
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 19分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMLQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国罢工事件数量继续上升</a>
 </h2>
@@ -105,7 +105,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMKt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约延长在阿富汗的军事任务</a>
 </h2>
