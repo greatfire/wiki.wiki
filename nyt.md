@@ -44,13 +44,13 @@
 </h2>
 <p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">日本收纳女王的整理经（上）：整洁改变人生</a>
 </h2>
 <p>近藤麻理惠因为擅长收纳而出名，她的生活方式已经变成了一种哲学。成为热门整理顾问的她，梦想是让世界变得有条理。近藤表示，愉悦是整理的唯一目标。                Photo illustration by Christopher Mitchell                                                    Andrew T. Warman for The New York Times                    近藤麻理惠和她标志性的“愉悦”手势。                    据近藤麻理惠(Marie Kondo)讲，愉悦...</p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
 </h2>
