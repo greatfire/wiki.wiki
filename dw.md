@@ -67,7 +67,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">老移民为何反对新移民？</a>
 </h2>
