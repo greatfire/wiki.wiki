@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMYZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20国贸易部长：铲除保护主义 促进跨境投资</a>
 </h2>
@@ -132,7 +132,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMUc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：禁书、抗争与异议文化</a>
 </h2>
