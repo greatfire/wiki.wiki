@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JMaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本国会上院选举 自民党明显获胜</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E8%AE%AE%E4%BC%9A%E5%A4%A7%E9%80%89%E5%AE%89%E5%80%8D%E8%83%BD%E5%90%A6%E5%BE%97%E5%81%BF%E6%89%80%E6%84%BF/a-19388765" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本议会大选：安倍能否得偿所愿？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周日举行的日本参议院选举中，首相安倍晋三有望进一步扩大执政党在议会中的多数优势。而颇有意思的是，日本共产党可能成为其中最大的受益者。 (08.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%9B%BD%E4%BC%9A%E5%8F%82%E8%AE%AE%E9%99%A2%E7%89%B9%E5%88%AB%E5%A7%94%E5%91%98%E4%BC%9A%E9%80%9A%E8%BF%87%E5%AE%89%E4%BF%9D%E6%B3%95%E6%A1%88/a-18719360" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本国会参议院特别委员会通过安保法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本国会参议院特别委员会周四通过安保法案。执政党与在野党在参议院和平安全法制特别委员会展开激辩，有代表们拳脚互殴，场面混乱。 (17.09.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）日本自民党在周日举行的国会上院选举中再次巩固了多数地位，这是日本NHK电视台在当日关闭选举站之后经过调查得出的结论。正式的统计结果公布后，才知道执政联盟以及保守党在上院的势力是否达到了三分之二的多数，而修改和平宪法即告别其中的第9条款需要议会的三分之二多数才能通过。日本宪法第9条禁止日本使用武力威胁或者诉诸武力解决国际争端。</p>
+<p>
+目前，安倍在下院已拥有三分之二的多数支持。如果安倍在国会上、下两院均有超过三分之二多数的支持，修改和平宪法事宜就排除了主要障碍。为了赢得民心以获得议会选举的胜利，安倍推迟了将该国增值税从8%提升到10%的计划。而安倍最重要的政治目标是突破第二次世界大战之后形成的束缚日本军事与外交的格局，加强同美国的军事联盟。为达到这一目的，去年他在国内反对声浪高涨的情况下，依然通过了新的《安保法》，使得日本军队战后首次可以直接参与海外武装冲突。但在本次选战中，安倍刻意不提修宪之事，而是宣布本次上院选举投票是对政府的经济政策进行的"公投"。</p>
+<p>
+因此，选举刚一公布可能的投票结果，自民党立即表态称，人民用手中的选票表达了他们对继续"安倍经济主义"的支持。</p>
+<p>
+为制止安倍的修宪主张，日本反对派民主党和共产党推举了共同的参选人同自民党角逐上院议员席位。但目前的调查显示，反对党落败。日本国会上院共有242个议席，本次选举志涉及其中的一半即121席。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JMYZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20国贸易部长：铲除保护主义 促进跨境投资</a>
 </h2>
 <p>
@@ -914,55 +967,6 @@ rechts
 <p>
 摘编自其他媒体的内容，不代表德国之声的立场或观点</p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JM1z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达拉斯枪手死前曾称“要杀白人”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）达拉斯警方表示，一名枪手在向警员们发起致命袭击后曾称，想要杀死白人，特别是白人警察。</p>
-<p>
-当地警察局长布朗（David Brown）说，在警方与藏匿在袭击地点附近停车场的这名枪手交涉数小时无果后，对其使用了爆炸装置、令其毙命。布朗同时表示，目前还只能公布少量信息，希望公众理解。</p>
-<p>
-<b>目前没有嫌犯被拘捕</b></p>
-<p>
-布朗在此前曾表示，还有另外3人被捕，其中包括一名在停车场附近被抓的妇女及另外两名乘车逃跑的男子。不过，这三人似乎随后被排除了作案嫌疑。</p>
-<p>
-此外，警方曾公布一张照片，上面可以看到一名携带武器、穿迷彩T恤衫的男子。这名男子随后自行前往警局，在接受问讯后获释。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19389259/19387348" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19387348_401,00.jpg" alt="USA Dallas Schießerei bei Demonstrationen gegen Polizeigewalt" title="警方与枪手对峙"></a>
-<p>警方与枪手对峙</p>
-</div> <p>
-当地警方晚些时候在Facebook上表示，仍在对嫌犯进行追捕，目前无嫌犯被拘。</p>
-<p>
-<b>示威活动期间的血腥袭击</b></p>
-<p>
-这场造成了5名警员丧生、7名警员以及2名平民受伤的袭击事件，发生在周四晚的示威活动期间。示威旨在抗议警察暴力，导火索是近日发生在美国路易斯安那州和明尼苏达州的两起警察开枪打死黑人事件。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19389259/19387356" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19387356_401,00.jpg" alt="USA Dallas Schießerei bei Demonstrationen gegen Polizeigewalt" title="周四晚的示威活动"></a>
-<p>周四晚的示威活动</p>
-</div> <p>
-在袭击发生后，警方要求民众不要前往达拉斯市中心。当地公共交通中断。美国联邦航空局（FAA）禁止航班飞越达拉斯市中心上空。</p>
-<p>
-美国总统奥巴马表示要严厉追究所有参与者责任，很多名人、政要也对此事表态。</p>
-<p>
-共和党总统竞选人特朗普称，要"重建法律和秩序"，并表示目前"种族矛盾没有好转，反而恶化，这不是我们要给予孩子们的美国梦"。民主党的希拉里则对那些"履行保护和平示威者这个神圣职责"的遇难警察表示哀悼。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
