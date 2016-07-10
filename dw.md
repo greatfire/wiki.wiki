@@ -17,6 +17,140 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JLvz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">老移民为何反对新移民？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在英国居住的阿拉伯人怎样看待"脱欧"公投结果？为了找到答案，我来到了伦敦。为了得到一个更为全面的认识，我尝试跟尽可能多的人谈话。然而在那所听到的，却让我感到失望和气愤。</p>
+<p>
+这些有阿拉伯移民背景的英国公民一而再再而三地向我抱怨，英国的移民和外国人太多，尤其抱怨来自东欧的移民。因此他们在公投中选择了脱欧。对此我感到特别惊讶并问道，你们自己不也是作为外国人而移民到这里的吗？这完全是两码事，他们回应道。毕竟他们现在已经是英国人了。此外，按照他们的说法，阿拉伯人是因为战乱而逃难到英国，但是东欧人在自己的国家过得安逸舒适，这是本质上的区别。</p>
+<p>
+这些千方百计来到一个陌生国家寻求帮助的人，却在潜意识中或公开表明他们的种族主义思想，对那些跟他们有着相同命运的新来者没有一丝同情。移民反而成了反对移民者。</p>
+<p>
+<b>自私的态度</b></p>
+<p>
+也许他们当中很多人过日子也不容易，害怕再次失去自己好不容易得来的安全保障，这是可以理解的。但是他们对待移民的态度 :"只要自己好，其他人无所谓"。这种自私自利的行为实在让人无法理解。他们难道不应该同情那些跟他们有着类似经历的新移民吗？</p>
+<p>
+我相信，我对有移民背景的阿拉伯民众相当了解。因为我自己就是一个阿拉伯裔德国人，而我的工作就是同他们交谈。作为记者和脱口秀主持人，我并不愿简单笼统地做出结论。但是在演播厅与移民，以及在阿拉伯国家与当地民众进行的多次对话中，我察觉到的情况与在伦敦所经历的完全符合。</p>
+<p>
+我现在就知道，很多人特别是移民者会批评这篇文章，然后在脸书上这么写："是的，但是欧洲人也是种族主义者 "。这不过是五十步笑百步而已。种族主义与不宽容态度永远都是错误的，不管是谁说这样的话。</p>
+<p>
+<b>移民者当中的彼此歧视</b></p>
+<p>
+我在柏林的难民营多次听到这样的说法。"我们这里的难民营都是来自阿富汗和马里的人。我们不希望和'这些人'有任何关联。"一个叙利亚人曾经这样对我说："你怎么想的，你觉得我们来自索马里吗？"</p>
+<p>
+一个埃及人在伦敦告诉我，东欧人将抢走所有的工作机会。然而他自己当年也是因为工作而来到英国，现在他是一名司机。</p>
+<p>
+我在约旦的时候，许多来自巴勒斯坦的难民如今也说道："我们不希望接受更多的叙利亚难民"。</p>
+<p>
+一个几年前来到德国的叙利亚人对我说："德国不应该再接收更多的叙利亚人了"。</p>
+<p>
+在黎巴嫩也总能听到这样的话："这些叙利亚人到底是怎么了？"这些人看起来好像已忘记，他们自己国家也曾发生内战，迫使黎巴嫩人四处逃亡。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19388887/19150965" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19150965_404,00.jpg" alt="Journalist Jaafar Abdul Karim" title="德国之声记者Jaafar Abdul Karim"></a>
+<p>德国之声记者Jaafar Abdul Karim</p>
+</div> <p>
+<b>强调相互团结！</b></p>
+<p>
+用宗教、肤色、人种及出生来对人群进行划分，恰恰是这种做法导致当前阿拉伯世界的混乱局面，无数民众流离失所。许多阿拉伯人会说自己是某某教派或某某国家的人，以此来作为自己的身份认同。但是我们都是人。如果我仅用宗教或国籍来区分他人，便恰恰忽视了这一点。</p>
+<p>
+在法治国家，所有人都享有人权。 然而很多人并不懂这项原则。因为在这些人的祖国，并没有法治的概念。因为对促进和平、和解、民主和人权作出重要贡献，欧盟荣获2012年诺贝尔和平奖。这也意味着一个巨大机遇，让世界改观：强调包容多样、和睦相处及相互团结。</p>
+<p>
+尤其是移民们不应该忘记，社会对他们的包容有多重要。我认为，自己正处在社会包容阶段，或者儿孙辈正在或将要依靠社会包容的移民，更应当对其他移民展示包容心。他们应该非常了解被社会歧视和标签化的感受。让我深感失望的是，他们自己过上了安定的生活，却一点都不同情那些跟他们同样，自己决定或被迫无奈而背井离乡、踏上充满风险旅途的人们。</p>
+<p>
+<i> Jaafar Abdul Karim</i><i>：</i><i>33 </i><i>岁</i><i>,</i><i>德国之声阿拉伯语青年节目</i><i>Shababtalk</i><i>的主持人及责编。这一谈话类电视节目以其社会批判性话题在北非、中东和海湾地区吸引了上百万观众。</i><i>Jaafar Abdul Karim</i><i>出生于利比亚，他的父母来自黎巴嫩。他在黎巴嫩和瑞士长大，先后分别在德累斯顿、里昂、伦敦和柏林上大学。</i> <i>现今他住在柏林。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JL6Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">客座评论：中欧合作，谁赢谁输？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）经济合作貌似可以和政治分歧共存。中欧合作似乎就是这样的一个好例子。中国和欧洲在经济上互相需要，但是欧洲人一直认为：中国的政治价值观和欧洲格格不入-这样的合作总是让人不放心。因为经济利益的纽带是脆弱的和短期的，只有政治上有共识，彼此之间才会是真正的朋友。那么最近的英国脱欧，对中欧合作，为什么会提供一个价值观的共同基础呢？</p>
+<p>
+很显然，这次公投的举行，践行了欧洲人一直秉持的民主原则。把留欧与否这样的国家大事交给老百姓一人一票来决定，是中国的政治精英们不可想象的事情，至少在目前阶段。但在这次公投之后，实际上欧洲人也会不得不反思:理论上的民主原则是不是就可以如此简单地运用到实际生活中去？是不是在实际运用过程中需要加以完善和修正？</p>
+<p>
+建立欧盟的目的，就是试图用民主程序整合欧洲市场，在经济统一的前提下推动政治统一。而统一的经验，中国已经有了两千年。全世界范围而言，可以说没有哪一个国家可以和中国一样有资格谈论"如何统一"。中国人的"大一统"价值观，可以说和欧洲人的"民主"价值观一样，有悠久的历史和丰富的实践。如果能够把"民主和统一"共同作为未来的合作基础，那么就会找到彼此的共同价值基础，也就可能把经济上的互相利用，推进到政治上的互相信任。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19385698/19352077" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19352077_401,00.jpg" alt="London Brexit Referendum Symbolbild" title="英国脱欧对欧中关系会造成怎样的影响？"></a>
+<p>英国脱欧对欧中关系会造成怎样的影响？</p>
+</div> <p>
+所以，从这个意义上讲，英国脱欧未必是一个坏事。虽然未来的欧盟会因为英国脱欧而出现一定程度的不确定性。但是在中欧合作上，反而会使得双方更加平等和互相需要。</p>
+<p>
+<b>中国消费转型升级</b></p>
+<p>
+不必掩饰，中国最近的经济增长率明显下降。特别是年初，中国的政治权威人士在《人民日报》发表文章，为未来一定时间内的经济走势定调。"L型"的刻画意味着：现在和未来，也许再也看不到过去9-10%的增长率了。如果能够保持6-7%的年均增长率再增长20年，就已经谢天谢地了。那么这样的中速增长，或者说增速放缓，是不是就意味着对中欧合作构成负面影响了呢？未必！</p>
+<p>
+首先，中国的增速放缓是在达到了中等收入水平之后的现象，这对欧洲这样的合作者相当关键。如果你在中国大中城市的shopping-mall里面逛一逛，你就会发现，中国消费者对欧洲高质量商品的需求是在井喷式增长，而不是在放缓。为什么？因为只有到了这样的收入水平，才消费得起欧洲高质量的商品。在二十年前，中国的增长率是很高，1000美元增加到1100美元是10%的增长率，但是1100美元的收入水平买得起德国的汉斯格雅水龙头吗？现在7000美元的收入水平，即便才6%的增长率，在新增的420美元收入中，有可能90%是对高质量商品的需求，而Made in Germany在中国老百姓的心目中就是高质量的代表。所以，尽管最近几年的中国经济增长率在下降，但是中国从德国的进口在增加，2014年中德双边贸易额突破1800亿美元，其中德国对中国的出口占到了1000亿美元，增长率11.7%，顺差200亿美元。</p>
+<p>
+可以说，中国消费转型升级构成了对欧洲的第一个重大利好。也因此，欧洲应该制定政策，吸引中国中产阶级消费，从而在中欧合作中获得更加大的利益。那么中国的中产阶级需要什么样的产品呢？</p>
+<p>
+<b>中国中产究竟需要什么？</b></p>
+<p>
+这并不是一个十分难以琢磨的问题。因为欧洲社会本身就是由中产阶级占主体地位的。只要看看欧洲中产阶级喜欢什么就可以揣度中国中产阶级的流行趋势了。德国人最喜欢度假，中国现在的旅游尤其是自助游也方兴未艾。全世界都在抢着欢迎中国游客，美国政府和中国政府总有这样那样的不和谐，远不如德国政府和中国政府关系好，但是美国总统大笔一挥给了中国老百姓十年多次签证，日本政府和中国政府的关系差那是人所共知，但现在也开放了五年多次签证。欧盟呢？固步自封，毫无进步。是欧盟完全不知道中国中产阶级很喜欢看看莱茵河边的古堡吗？还是欧盟不知道中国中产阶级喜欢巴黎的shopping-mall？</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19385698/18727763" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18727763_401,00.jpg" alt="Deutschland Oktoberfest in München Besucher aus China" title="欧盟是中国游客的重要目的地之一"></a>
+<p>欧盟是中国游客的重要目的地之一</p>
+</div> <p>
+除了旅游，中国中产阶级更加注重孩子的教育。因为现在中国教育体制落后，已经和经济增长不相匹配。所以中国中产阶级不惜代价把孩子送出国门，每年的小留学生递增速度超过30%。这本来是一个两国间重要的合作领域，但是现在却基本被欧盟忽视了。中国中产阶级送孩子出国，首选英美。美国英国很多大学里面，中国人人满为患。特别在美国，有人调侃道：一个中国教授（早先出国，已经变身华裔美籍教授）在给一群中国孩子（比如网上流传的芝加哥大学统计系学生名单，全是中国名字）用英语授课，结果美国政府拿走了五万美元一年。</p>
+<p>
+教育合作，不仅仅是一个赚取学费的短期问题。人员交流所带动的文化交流，才是最好的商业合作基础。很难想象，一个留学德国回国工作的中国学生会去买一量日本车。美国人在中国最大的投资项目是什么？清华大学！在克林顿访华时诘问他的中国学生毕业后去的是美国，这样的文化魅力并不是哪一任美国总统造成的，而是像清华大学这样的教育文化交流项目长期潜移默化的结果。</p>
+<p>
+很多人认为：语言是一个阻碍中国学生去欧洲大陆留学的重要原因。我不否认德语法语的难学。但是除非你认为中国人最聪明的10%也比欧洲最笨的人都笨，那么语言并不是阻碍交流的重要原因。因为即使最笨的德国人也会说德语，而能够出国留学的中国学生占整个学生比例远低于10%。这就好像是欧盟的高质量消费品一样，高价格并不能阻碍中国中产阶级对此趋之若鹜。而且去欧盟留学并不意味着一定要学德语和法语，因为至少在大学里，英语的普及程度远超中国，欧盟教授基本都可以英语交流。</p>
+<p>
+<b>产业转型：以合作代替对抗</b></p>
+<p>
+最近的欧盟和中国合作之间出现杂音，最大的一个障碍就是所谓的市场经济地位。欧洲人试图和中国在这个问题上对抗，其目的不过是希望保护落后的产业。但是经济增长可以依赖于对落后产业的保护吗？</p>
+<p>
+中国的制造业经历了三十年的高速增长之后，需要升级换代。劳动密集型产业需要升级，资本密集型和技术密集型企业将会是中国制造业的主流。这样的转型已经是中国政府和经济界的一种共识。所以李克强总理再三说要"万众创新，全民创业"。但是经济转型自有其规律，在某几个行业出现跨越式的增长和超越是有可能的，但是整体的制造能力想一步登天太难了。中国过去三十年的劳动密集型产业的增长，也是和亚洲四小龙这些新兴经济体向中国大陆的产业转移分不开的。正是他们把成熟技术转移到了中国大陆，才启动了中国的高速增长。</p>
+<p>
+那么，回顾历史，看看那些前二十年把劳动密集型产业转移到了中国大陆的新兴经济体，是不是因为把产业技术转移给中国，就衰落到了落后贫困经济体了呢？没有！恰恰相反，虽然他们国内都有反对的声音，但是整体而言这些地区现在都加入了世界发达经济体的行列，没有哪一个掉队。这说明：把本国成熟技术成熟产业转移到更具成本优势的地方去生产，并不会直接导致这些地区增长停滞，相反，他们只要也只有依旧保持创造力，才能够跨越中等收入陷阱，进入发达经济体的行列。</p>
+<p>
+同理，欧洲人想要保持住目前的优越生活水准，也不可能永远靠一项成熟技术，而需要依靠不断地创新。最近默克尔总理提出工业4.0，中国很多政府官员跃跃欲试，想和德国开展这方面的合作。我倒是不敢苟同！因为欧洲人既不可能把真正高精尖的技术（4.0对德国来讲都是一个计划，怎么可能是已经成熟的技术？）转让给中国，中国人也没有这样的能力消化和吸收这样的技术。对中国而言，德国工业4.0的机会在于：在德国向更高一级制造业技术攀登的过程中，可以也应该把淘汰下来的成熟技术转让给中国这样的有能力承接的制造业大国，从而完成世界生产产业链的重组，这样才是最现实的选择。也是中欧合作的美好前景。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19385698/16986769" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16986769_401,00.jpg" alt="Bildergalerie Siemens Pannen" title="中国高铁抢了西门子的生意？"></a>
+<p>中国高铁抢了西门子的生意？</p>
+</div> <p>
+<b>合作是双赢，而不是零和博弈</b></p>
+<p>
+于是，有人会问：欧盟对中国的技术转让，会不会养虎成患？</p>
+<p>
+据说在德国，中国高铁常常被拿出来作为"养虎为患论"的经典案例。因为现在中国高铁在世界范围高调出击，让一部分德国人非常酸溜溜：这不是我的菜吗？怎么被中国人端走了呢？要我说，恰恰相反，这个高铁案例正是中欧制造业合作的双赢案例。为什么这么讲？</p>
+<p>
+首先，高铁技术已经是一项成熟的技术，高铁在世界发达国家已经商业运行几十年，技术也不是单独掌握在一家公司手里面。实际上，十年前中国刚刚提出高铁建设计划的时候，西门子在第一轮投标时并没有主动转让技术的想法，结果就被别的公司抢走了订单。这说明：即便西门子坚持不转让其技术，中国高铁也不会因此就建不成了。今天的世界高铁市场上，西门子也未必就能够战胜中国中车了。所以说：这是部分德国人臆想出来的失落。你本来就得不到，现在哪里来的失去呢？</p>
+<p>
+其实这是一个相当简单的推理。如果中国高铁是在抢本来属于德国的市场，那么应该看一看究竟德国高铁在中国高铁之前，拥有世界哪一个国家的市场？是印尼？泰国？还是马来西亚？都没有。日本作为另外一个高铁技术拥有者，在中国高铁出击之前，也只有一个海外市场：台湾。但这是一个相当失败的案例。台湾高铁亏损累累，欲罢不能！</p>
+<p>
+所以，与其说是德国转让技术让中国高铁走向世界，还不如说是德国成熟技术加上了中国的制造能力唤醒了（或者说满足了）本来沉睡的市场需求。这不仅是双赢，甚至是三赢的结局，因为买到高铁的消费国也是赢家之一。也许部分德国人并不否认这是一个多方共赢的结局，只是觉得德方在这个博弈中得利不多。</p>
+<p>
+经济学认为市场交易是双赢的，但是具体在某一个案例中谁赢多谁赢少，可能具体问题需要具体分析，但是这不能改变整体的双赢格局。国家交往主要是看整体是否有利，然后为具体的商业合作划定基本的制度框架，而具体赚钱多少，则是厂商的行为，和政府无关。</p>
+<p>
+<i>作者沈凌：德国波恩大学经济学博士，现执教于上海华东理工大学经济系。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JKoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤向欧洲系统性输出现代“奴工”</a>
 </h2>
 <p>
@@ -99,7 +233,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JIqS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">脱欧经济前景：英国“伤” 欧盟“痛”</a>
 </h2>
@@ -145,7 +279,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JLKT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退欧，爱尔兰获益？</a>
 </h2>
@@ -200,7 +334,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMBY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄美外交开撕？ 相互驱逐外交官</a>
 </h2>
@@ -859,136 +993,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JLnC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国国务院再次调查克林顿的"电邮门"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国各大媒体周五都先后爆出国务院将调查克林顿"电邮门"的消息。对民主党总统参选人希拉里·克林顿而言，这一消息无异于当头的棒喝。两天前，美国联邦调查局FBI做出不起诉克林顿的建议，一天后，联邦司法部宣布接受FBI的建议，结束调查。司法部的调查，在最终不起诉的类别里，堪称范围最广、且对当事者具有潜在威胁最大的一次行动。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/fbi%E5%B1%80%E9%95%BF%E5%BB%BA%E8%AE%AE%E4%B8%8D%E8%B5%B7%E8%AF%89%E5%B8%8C%E6%8B%89%E9%87%8C%E5%85%8B%E6%9E%97%E9%A1%BF/a-19380418" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">FBI局长建议不起诉希拉里·克林顿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国联邦调查局建议司法部门不要对民主党总统候选人希拉里·克林顿就“电邮门”事件进行起诉。但是联邦调查局局长对克林顿违规的做法提出强烈指责。 (05.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%94%B5%E9%82%AE%E9%97%A8%E5%86%8D%E8%B5%B7%E6%B3%A2%E6%BE%9C%E5%B8%8C%E6%8B%89%E9%87%8C%E8%A2%ABfbi%E9%97%AE%E8%AF%9D/a-19374026" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"电邮门"再起波澜：希拉里被FBI问话</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>本周六，希拉里·克林顿的一位竞选发言人表示，希拉里因"电邮门"接受FBI的讯问，并补充说，她是自愿接受问话并很高兴有机会协助司法部门进行调查。 (02.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%94%B5%E9%82%AE%E9%97%A8%E6%96%B0%E5%89%A7%E6%83%85%E7%BE%8E%E5%9B%BD%E5%8A%A1%E9%99%A2%E6%89%B9%E8%AF%84%E5%85%8B%E6%9E%97%E9%A1%BF/a-19283810" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“电邮门”新剧情：美国务院批评克林顿</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>民主党总统初选即将结束，胜选热门希拉里·克林顿在国务卿任内的一桩丑闻又有新进展。国务院督察长办公室发表报告称，希拉里设立私人电邮服务器的做法违反内部规定。 (26.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-美国国务院发言人柯比（John Kirby）对《The Hill》周五表示，国务院将就电邮门展开内部调查。"电邮门"是指克林顿在任职美国国务卿期间，其电子邮件使用的不是政府的服务器，而是一家私人服务器。国务院于今年4月结束的一项调查得出明确结论，指克林顿的做法违反了内部规定。而新的调查旨在查明，克林顿及其部下是否违反了对待机密资料的有关规定。迄今为止，克林顿一直声称机密文件从未进入过以上私人服务器，但FBI的调查却得出了相反的结论：110份电邮含有秘密信息。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19388342/18771223" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18771223_404,00.jpg" alt="James Comey" title="美国联邦调查局局长柯梅：110份电邮含机密信息"></a>
-<p>美国联邦调查局局长柯梅：110份电邮含机密信息</p>
-</div> <p>
-美国国务院的新一轮调查不设期限，最终不会启动诉讼程序。然而，原先认为司法调查已经了结的电邮门，在总统大选之年仍然阴魂难散，对克林顿而言自然是一场灾难，本来在公众信誉上就很成问题的她，现在更是雪上加霜。</p>
-<p>
-而且倒霉的不止她一人。当年电邮门的参与者都将受罚。即便希拉里·克林顿成功当选总统，在其新组建的政府内，也不能任命这些人进入国家机密级别的高层。换言之，他们无法再次成为克林顿的左膀右臂了。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JLff?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">科隆跨年夜性侵案 首次判决被告有罪</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%80%A7%E4%BE%B5-%E4%B8%8D%E5%8F%AA%E7%A7%91%E9%9A%86%E6%9C%89/a-19000336" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">跨年夜性侵 不只科隆有</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国联邦刑警总局的一份报告显示，跨年夜的大规模性侵、盗窃案件不仅仅在科隆发生。12个联邦州内的众多城市也都有类似事件。不过，报告同时指出，作案者通常并没有事先串通。 (23.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E9%97%B9%E5%BF%83-%E7%A7%91%E9%9A%86%E5%A5%B3%E6%80%A7%E8%BF%98%E5%A5%BD%E5%90%97/a-18971072" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">跨年夜"闹心" 科隆女性还好吗？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>科隆跨年夜大规模性骚扰事件过后，城市中仍笼罩着恐惧感。许多女性都变得更为小心--这对科隆马上将要到来的狂欢节花车游行将意味着什么？ (11.01.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%A7%91%E9%9A%86%E9%99%A4%E5%A4%95%E5%A4%9C%E4%BA%8B%E4%BB%B6%E9%A6%96%E8%B5%B7%E6%80%A7%E4%BE%B5%E6%A1%88%E5%BC%80%E5%BA%AD/a-19240476" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">科隆除夕夜事件：首起性侵案开庭 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>科隆跨年夜发生的大规模性侵、盗窃案件震惊全球各地。涉嫌性侵的犯罪嫌疑人本周五首次出庭受审。 (06.05.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）"您认识这个人吗？"法官问证人。被告席上坐着21岁的胡赛因·A， 21岁，他抬眼向20岁的女证人望去。"是的，"20岁的女证人答道。法官追问："您肯定吗？"她回答："不能百分之百肯定。"证人回答完立即垂下头，将视线投向地面。这是科隆地方法院审理性侵案的一个片段。</p>
-<p>
-高等检察官布劳特（Bastian Blaut）在其最后发言中指出，科隆跨年夜性侵案发生时，"一片混乱"，围绕这个事件，只有个别案子以判决了结，但这不是司法拖沓，而是因为举证很困难，"辨认嫌疑犯的过程非常困难"。</p>
-<p>
-<b>年夜那晚</b></p>
-<p>
-法庭证人是一对情侣以及他们的一位女友。年夜那天，他们来到科隆一同观看焰火。前往酒店的路上，有两名年轻男子在科隆大教堂的广场上要同这两名女子合影，男友用自己的手机拍了一张，之后又被要求再拍一张大家的合影。这时，来了另一群青年男子，拥挤中，原先的3人分散了。</p>
-<p>
-作为证人的男友陈述说，法庭上另一名被告、阿尔及利亚人哈桑·T. 当时说道："要么把女孩交给我们，要么去死。"此前哈桑·T.还要出5000欧元跟这两名女伴进行性行为。而就在这一过程中，女友已被骚扰，26岁的她在法庭上说："他们摸我的臀部以及两腿中间的部位，还大喊'Fucking, Fucking'"。20岁的女证人说："我被乱吻，脸上被乱舔。"此时的她被那个要求合影的男子紧紧抓在臂弯中。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19387875/19126896" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19126896_401,00.jpg" alt="Köln Übergriffe in der Silvesternacht" title="科隆跨年夜大教堂前的广场"></a>
-<p>科隆跨年夜大教堂前的广场</p>
-</div> <p>
-后来三人都逃到酒店，他们拿着带有照片的手机赶往警察局报案，几天后，照片登在地方报纸上，不久胡赛因·A.和哈桑·T.自首，但坚称自己无辜。</p>
-<p>
-<b>举证艰难</b></p>
-<p>
-半年过去了，现在被告和证人都来到法庭。两名女证人哭诉她们的经历。她们被问的最多的问题是：当时谁站在哪个位置？他们究竟有多少人？被告之间是什么关系？</p>
-<p>
-但庭审到最后，只得出个别清晰的答案。男证人甚至将翻译误认作被告，对此他解释说"当时天很黑"。</p>
-<p>
-法官认为手机里的照片是最重要的证据。照片上，同被告在一起的两名女性还显得很轻松愉快。她们说，很快，"他们就越来越靠近我们"。</p>
-<p>
-法官说，两名女证人基本吻合的描述是他判案的关键。两名被告被判处1年有期徒刑，缓期执行：哈桑·T.的罪名是协助性骚扰；胡赛因·A.根据青少年刑法犯有性骚乱罪，除缓期一年的刑期外，他还要作80小时义工。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i><br><i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
