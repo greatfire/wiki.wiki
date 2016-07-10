@@ -98,7 +98,7 @@
 </h2>
 <p>有人猜测称，特朗普或许会在当选总统后放弃入主白宫。特朗普对这种说法不置可否。观察人士称，特朗普完全不知如何治理国家，比起担任总统，他或许只对赢得选举更感兴趣。                Ty Wright for The New York Times                周三，稳获共和党总统候选人提名的唐纳德·特朗普在辛辛那提的一个竞选集会上。                总统候选人通常是以赢得大选并担任总统为目标。而唐纳德·J·特朗普(Donald J. Trump)并非通常意义上的总统候选人。在最近的一次采访中，特朗普被问及了一种在政坛不太可能出现的情形：稳获共和党总统候选...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟加拉国开斋节聚会发生爆炸案</a>
 </h2>
