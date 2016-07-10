@@ -110,7 +110,7 @@
 </h2>
 <p>美韩宣布，双方决定在韩国部署先进的美国导弹防御系统。中国将该计划视为对中国安全和半岛和平的威胁，并进行公开谴责。朝鲜并未立即就该声明做出反应。                Lee Jin-Man/Associated Press                周五，韩国国防部国防政策室室长柳济柳济昇发表讲话。                韩国首尔——周五，韩国与美国宣布，双方决定在韩国部署一种先进的美国导弹防御系统，尽管中国将其视为对自身安全的威胁，提出了强烈的抗议。韩国国防部高级官员柳济昇(Ryu Jae-seung)在新闻发布会上表示，两个盟国达成协议，准备部署末段高空区域防御系统（T...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">布莱尔如何兜售战争</a>
 </h2>
