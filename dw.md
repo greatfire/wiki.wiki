@@ -17,6 +17,64 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JMkL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲杯决赛葡萄牙赢了！ 场外乱了！</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）7月10日深夜，葡萄牙队队长C罗似乎忘记了伤痛，在颁奖仪式上捧起了欧洲杯冠军奖杯。</p>
+<p>
+决赛开始没多久便出现了戏剧性一幕，葡萄牙队头号球星C罗因控球时被对方球员撞到支撑腿受到重创，此后他试图忍痛继续比赛，最终还是无奈离场。上半场比赛0比0收场。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19392009/19391748" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19391748_401,00.jpg" alt="Frankreich Euro 2016 Finale Frankreich gegen Portugal Ronaldo verletzt" title="无奈的C罗"></a>
+<p>无奈的C罗</p>
+</div> <p>
+下半场葡萄牙主帅桑托斯三次换人，先后派上夸雷斯马、穆蒂尼奥和埃德尔，但双方在90分钟内依旧未能攻破对方大门，0比0踢平。</p>
+<p>
+正当人们将目光投向稍后的点球大战时，在加时赛第109分钟时葡萄牙队替补上场的埃德尔的一记远射敲开了对方大门，也使1比0的比分保持到终场。</p>
+<p>
+赛后葡萄牙主教练桑托斯对媒体表示，"C罗是一个令人惊叹的榜样，他今天试图留在场上的表现很顽强，他帮助所有年轻队员。这才是团队的意义。"</p>
+<p>
+领奖台上的C罗终于又笑了，他在31岁的时刻捧起了他梦寐以求的欧洲杯的冠军奖杯。</p>
+<p>
+赛后法国队球员默默地坐在法兰西体育场的草地上，面无表情的看着葡萄牙队的狂欢。法国队主教练德尚赛后对媒体表示，比赛中法国队有破门机会，但错过了一次有可能成为冠军的机会。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19392009/19391825" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19391825_401,00.jpg" alt="Symbolbild Frankreich Protest" title="骚乱现场"></a>
+<p>骚乱现场</p>
+</div> 
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19392009/19391829" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19391829_401,00.jpg" alt="Symbolbild Frankreich Protest" title="骚乱现场"></a>
+<p>骚乱现场</p>
+</div> <p>
+<b>球迷骚乱</b></p>
+<p>
+比赛进行之际，在巴黎铁塔下的球迷观看区爆发了球迷与警察之间的冲突。警方使用高压水枪。</p>
+<p>
+当晚的决赛由于观看直播的球迷人数接近饱和，警察在场外试图阻止更多球迷进场。球迷因不能进入在场外与警方发生冲突，甚至有球迷燃烧垃圾。</p>
+<p>
+据西德意志广播电台报道，警方逮捕了40人。现场骚乱已恢复平静。整个欧洲杯赛事期间法国警方共逮捕1400人。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JMaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本国会上院选举 自民党明显获胜</a>
 </h2>
 <p>
@@ -944,32 +1002,6 @@ rechts
 </p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JM1w?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：吃了一堑，难长一智</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国《经济周刊》（Wirtschaftswoche）的一篇文章关注中国的市场经济地位。作者Silke Wettach写道，有欧盟官员透露："只有满足三个条件，欧盟才会同意北京获得世界贸易组织下的市场经济地位。 "</p>
-<p>
-下周二和周三，欧盟与中国将在北京召开峰会。"在此之前，欧委会敦促欧盟各国推出保护贸易的改革措施。第二，中国的钢铁过剩产能须受到国际监督。第三个条件是出台暂时措施保护欧盟境内尤其会受到冲击的行业，比如钢铁产业。"</p>
-<p>
-题目为"布鲁塞尔为中国市场经济地位开出条件"（Brüssel stellt Bedingungen für Chinas Marktwirtschaftsstatus）文章指出，早在今年4月，欧盟已与中国在经合组织峰会上就钢铁过剩产能进行国际监督进行了讨论，这一主张受到了美、日、韩等国家的赞同。迄今为止，北京对此持拒绝态度。</p>
-<p>
-作者接着写道："欧盟之中，贸易保护措施的改革尤其受到英国等成员的反对，在英国举行退盟公投后，这种情形大概会发生改变。"</p>
-<p>
-噩梦重现</p>
-<p>
-"这个故事听起来像是剧本中的情节：两名男子愿意出资买下负债累累的哈恩机场，报出高价且做出创造新工作岗位的承诺 。直到钱没到位的时候，莱法州才派出内政秘书飞往上海，结果是：所谓的商业伙伴是骗子。" 德国《日报》（Die Tageszeitung）发表的一篇文章开头这样写道。作者接着指出，对于刚刚被选上的红黄绿莱法州政府来说这可是出了一个大洋相。莱法州女州长德莱尔（Malu Dreyer）和该州内政部长勒温茨（Roger Lewentz）都被卷了进去，文章指出，因有前车之鉴，他们处理这类事件的时候本应更为谨慎："这场交易不免让人想起关于德国纽博格林赛道（Nürburgring）游乐园项目付出的昂贵代价，当时有私人投资者计划在这里建座综合游乐园。"</p>
-<p>
-这个项目最后以惨败告终。纽博格林赛道同样位于莱法州。作者Anja Krüger接着写道，州长德莱尔的前任贝克（Kurt Beck）因此下台。无独有偶，同为社民盟的波恩前市长迪克曼（Bärbel Dieckmann）也因为落入了骗子的陷阱告别了市长一职，骗子据称要建立一座会议中心："显然，社民盟的政客们对民营投资热情有加，把谨慎完全抛在脑后，这不是经济政策，而是相信奇迹。"</p>
-<p>
-这篇标题为"相信奇迹而非政策"（Wunderglaube statt Politik）的文章末尾写道，莱法州州长德莱尔指出，投资者通过了毕马威的审计。该公司并没有发现可疑的地方，文章写道："一家大型国际会计师事务所出现重大错误这并非首次，这些公司通常来讲都不站在纳税人一方。正因如此，把责任推向一家提供服务的机构是个差劲儿的借口。政府部门需要一个自身的经济部门。显然，经历了纽博格林综合游乐园项目重创7年之后，莱法州依旧没有这个能力。"</p>
-<p>
-摘编自其他媒体的内容，不代表德国之声的立场或观点</p>
-
-</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
