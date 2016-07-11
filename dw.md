@@ -158,6 +158,89 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JN3V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">竞争者退出 梅周三出任首相</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 李德森(Andrea Leadsom)说，她感到自己并没有获得足够的支持去领导一个稳定的政府。按照原先的计划，保守党应在9月9日之前在李德森和梅(Theresa May)之间选出新党魁，并以首相身份领导组建内阁。</p>
+<p>
+而英国首相卡梅伦(David Cameron)则在同一天下午宣布，将在本周三辞去首相一职，并正式由梅接任。在6月23日的全民公决中，英国民众投票决定退出欧盟；卡梅伦此前一直表态支持英国留在欧盟。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19393197/19386807" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19386807_401,00.jpg" alt="Kombobild Theresa May und Andrea Leadsom " title="李德森（左） 与梅"></a>
+<p>李德森（左） 与梅</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E4%B8%8B%E4%B8%80%E4%BD%8D%E5%A5%B3%E9%A6%96%E7%9B%B8%E5%A7%93%E6%A2%85%E8%BF%98%E6%98%AF%E5%A7%93%E6%9D%8E/a-19386952" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国下一位女首相姓梅还是姓李？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>时隔20多年，英伦三岛的沉浮将再次主导在一位女性手中。英国内政大臣特里莎·梅和能源国务大臣安德雷亚·李德森纷纷闯入最终首相竞选环节。 (07.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A6%E7%BF%B0%E9%80%8A%E9%80%80%E5%8D%B4-%E8%B0%81%E6%9C%89%E6%84%8F%E5%85%A5%E4%B8%BB%E5%94%90%E5%AE%81%E8%A1%97%E5%8D%81%E5%8F%B7/a-19367983" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">约翰逊退却 谁有意入主唐宁街十号？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国保守党拉开了下任党魁和英国首相的角逐战。英国内政大臣特蕾莎·梅在周四发行的《泰晤士报》上撰文，宣布参加首相角逐。“脱欧派”前伦敦市长鲍里斯•约翰逊周四却出人意料地宣布不参加竞选。 (30.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7%E5%BC%95%E5%B7%A5%E5%85%9A%E5%86%85%E6%96%97-%E5%BD%B1%E5%AD%90%E5%86%85%E9%98%81%E7%9B%B8%E7%BB%A7%E8%BE%9E%E8%81%8C/a-19358171" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国脱欧引工党内斗 影子内阁相继辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继英国首相卡梅伦宣布秋季辞职后，在野党工党也发生人事震荡，多名影子内阁成员相继请辞，该党党魁科尔宾面临党内“逼宫”。与此同时，要求“重新公投”的网上联署活动已获得300万人支持。 (26.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E7%BB%A7%E4%BB%BB%E8%80%85%E4%B9%8B%E6%88%98%E5%BC%80%E5%BC%A0-%E7%83%AD%E9%97%A8%E4%BA%BA%E9%80%89%E6%9C%89%E5%93%AA%E4%BA%9B/a-19356639" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦继任者之战开张 热门人选有哪些？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着卡梅伦宣布今秋辞职，继任人竞争战启动。一般分析，即使被视为最大热门的前伦敦市长约翰逊最终败阵，下届首相亦会是一名欧盟怀疑论者。
+(25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F-%E5%8D%A1%E6%A2%85%E4%BC%A6%E6%88%90%E6%9B%BF%E7%BD%AA%E7%BE%8A/a-19356392" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国退盟 卡梅伦成替罪羊</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>要对英国退盟负责的首先该是该国保守党籍首相卡梅伦？从柏林到布鲁塞尔，很多政界高层人士持类似看法。随着大不列颠铁定退盟，对卡梅伦的严厉抨击之声此起彼伏。 (25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+李德森宣布退出后的第一时间，保守党内竞选委员会主席布莱迪(Graham Brady)就已经对外界表示，党魁以及首相的竞逐"很快就会结束"，不会像原先计划的那样再持续9个星期。</p>
+<p>
+在英国退欧公投前，内政大臣梅一直表态支持英国留在欧盟内。而在公投结果揭晓后，梅则一再表示，她不会允许就脱欧议题举行第二次公投；她还强调，她不会寻求通过"走后门"的方式让英国重新加入欧盟。</p>
+<p>
+<b>工党也要换党魁</b></p>
+<p>
+此外，在野的英国工党也将在近期确认新的党魁人选。下议院议员伊格尔(Angela Eagle)已经正式向现任党魁科尔宾(Jeremy Corbyn)提出了挑战。伊格尔指责科尔宾在公投前只是半心半意地为留欧阵营作宣传，并认为后者缺乏领导能力。工党议员已经对科尔宾提起了不信任案。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JN23?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁前  越南又批中国</a>
 </h2>
 <p>
@@ -401,7 +484,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMpC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">回应萨德 朝鲜威胁变韩国为“火海与灰烬”</a>
 </h2>
@@ -1037,44 +1120,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMBY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄美外交开撕？ 相互驱逐外交官</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）俄罗斯副外长里亚比科夫（Sergej Rjabkow）本周六（7月9日）表示，俄方认为，这两人是美国情报部门CIA的雇员。</p>
-<p>
-美国国务院发言人科比（John Kirby）表示，6月6日一名美国外交官在莫斯科遭到一名俄罗斯警察攻击之后，美国方面于6月17日做出回应，将2名俄罗斯公民驱逐出境。在美国居留的两名俄罗斯人的身份及所担负的任务不详。科比说，6月6日，一名美国外交官在莫斯科美国大使馆门前遭到警察攻击，尽管他已经向警方出示了证件。</p>
-<p>
-美国国务院发言人科比说，对美国外交官的"攻击毫无理由，并且威胁到我们工作人员的安全。"科比驳回了俄罗斯警方有关为保护使馆安全阻止不明身份者闯入的说法。他认为这一说法"不属实"。</p>
-<p>
-"干扰外交公务"</p>
-<p>
-科比没有介绍这位遭攻击的美国外交官的状况。但是他笼统地抱怨，俄罗斯安全部门对美国大使馆人员的刁难变本加厉。他说俄方的目的就是干扰美国的外交和领馆公务。</p>
-<div class="picBox	full
-
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,1401856_4,00.jpg" alt="Polizist vor Jukos Zentrale in Moskau" title="美国外交官抱怨俄罗斯警察常常“干扰外交公务”"><p>美国外交官抱怨俄罗斯警察常常“干扰外交公务”</p>
-</div> <p>
-6月底，美国国务院一名发言人证实《华盛顿邮报》有关美国驻俄罗斯外交官经常受到刁难的相关报道。该报的报道称，自俄罗斯2年前吞并克里米亚半岛以来，俄罗斯安全官员和交通警察刁难美国外交官的事件频频发生。报道称，俄罗斯安全官员对美国外交官及其家属进行跟踪监视，多次"不请自来"光顾使馆招待会，并付钱收买媒体对其进行负面报道。</p>
-<p>
-相互指责</p>
-<p>
-《华盛顿邮报》援引美国驻莫斯科外交官的话说，他们的私人住宅夜间遭人入室偷盗，家具被挪动，电灯被打开。美国驻莫斯科大使馆武官的家也遭偷盗，家里的宠物狗被杀死。还有一名外交官的家被盗窃之后，地毯上还留下粪便。</p>
-<p>
-俄罗斯则指责美方刁难其外交官并表示，只对这类挑衅进行回应。但是华盛顿方面驳斥俄方的指责毫无根据。</p>
-<p>
-俄罗斯副外长里亚比科夫周六表示，莫斯科希望华盛顿能够认识到，咄咄逼人的反俄路线不能继续下去。他提出警告：“如果对方决定让事态继续升级，必定将会得到回应。”</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
