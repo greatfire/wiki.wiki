@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMkM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国赴南苏丹维和人员遇袭伤亡</a>
 </h2>
@@ -162,7 +162,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本国会上院选举 自民党明显获胜</a>
 </h2>
