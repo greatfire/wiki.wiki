@@ -70,7 +70,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JN3V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">竞争者退出 梅锁定英国首相一职</a>
 </h2>
