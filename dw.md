@@ -17,6 +17,92 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JN3V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">竞争者退出 梅锁定英国首相一职</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 李德森(Andrea Leadsom)说，她感到自己并没有获得足够的支持去领导一个稳定的政府。按照原先的计划，保守党应在9月9日之前在李德森和梅(Theresa May)之间选出新党魁，并以首相身份领导组建内阁。</p>
+<p>
+此前，现英国首相卡梅伦(David Cameron)已经宣布在今年9月辞去首相一职。在6月23日的全民公决中，英国民众投票决定退出欧盟。</p>
+<p>
+<b>很快出任首相?</b></p>
+<p>
+在李德森宣布退出竞逐后，保守党将决定是否允许在之前党内投票中出局的竞争者重新加入竞逐。在7月7日的第二轮投票中，司法大臣格夫(Michael Gove)被淘汰出局。如果保守党决定不让此前的出局者重新加入竞选，梅可能会在数天内正式出任英国首相一职。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19393197/19378419" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19378419_401,00.jpg" alt="London Theresa May vor Downing Street No. 10" title="梅是否将很快入主唐宁街?"></a>
+<p>梅是否将很快入主唐宁街?</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E4%B8%8B%E4%B8%80%E4%BD%8D%E5%A5%B3%E9%A6%96%E7%9B%B8%E5%A7%93%E6%A2%85%E8%BF%98%E6%98%AF%E5%A7%93%E6%9D%8E/a-19386952" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国下一位女首相姓梅还是姓李？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>时隔20多年，英伦三岛的沉浮将再次主导在一位女性手中。英国内政大臣特里莎·梅和能源国务大臣安德雷亚·李德森纷纷闯入最终首相竞选环节。 (07.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BA%A6%E7%BF%B0%E9%80%8A%E9%80%80%E5%8D%B4-%E8%B0%81%E6%9C%89%E6%84%8F%E5%85%A5%E4%B8%BB%E5%94%90%E5%AE%81%E8%A1%97%E5%8D%81%E5%8F%B7/a-19367983" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">约翰逊退却 谁有意入主唐宁街十号？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国保守党拉开了下任党魁和英国首相的角逐战。英国内政大臣特蕾莎·梅在周四发行的《泰晤士报》上撰文，宣布参加首相角逐。“脱欧派”前伦敦市长鲍里斯•约翰逊周四却出人意料地宣布不参加竞选。 (30.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7%E5%BC%95%E5%B7%A5%E5%85%9A%E5%86%85%E6%96%97-%E5%BD%B1%E5%AD%90%E5%86%85%E9%98%81%E7%9B%B8%E7%BB%A7%E8%BE%9E%E8%81%8C/a-19358171" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国脱欧引工党内斗 影子内阁相继辞职</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>继英国首相卡梅伦宣布秋季辞职后，在野党工党也发生人事震荡，多名影子内阁成员相继请辞，该党党魁科尔宾面临党内“逼宫”。与此同时，要求“重新公投”的网上联署活动已获得300万人支持。 (26.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E7%BB%A7%E4%BB%BB%E8%80%85%E4%B9%8B%E6%88%98%E5%BC%80%E5%BC%A0-%E7%83%AD%E9%97%A8%E4%BA%BA%E9%80%89%E6%9C%89%E5%93%AA%E4%BA%9B/a-19356639" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦继任者之战开张 热门人选有哪些？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>随着卡梅伦宣布今秋辞职，继任人竞争战启动。一般分析，即使被视为最大热门的前伦敦市长约翰逊最终败阵，下届首相亦会是一名欧盟怀疑论者。
+(25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F-%E5%8D%A1%E6%A2%85%E4%BC%A6%E6%88%90%E6%9B%BF%E7%BD%AA%E7%BE%8A/a-19356392" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国退盟 卡梅伦成替罪羊</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>要对英国退盟负责的首先该是该国保守党籍首相卡梅伦？从柏林到布鲁塞尔，很多政界高层人士持类似看法。随着大不列颠铁定退盟，对卡梅伦的严厉抨击之声此起彼伏。 (25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+周一晚些时候，保守党内竞选委员会主席布拉迪(Graham Brady)已经对外界表示，党魁以及首相的竞逐"很快就会结束"，不会像原先计划的那样再持续9个星期。</p>
+<p>
+在英国退欧公投前，内政大臣梅一直表态支持英国留在欧盟内。而在公投结果揭晓后，梅则一再表示，她不会允许就脱欧议题举行第二次公投；她还强调，她不会寻求通过"走后门"的方式让英国重新加入欧盟。</p>
+<p>
+<b>工党也要换党魁</b></p>
+<p>
+此外，在野的英国工党也将在近期确认新的党魁人选。下议院议员伊格尔(Angela Eagle)已经正式向现任党魁科尔宾(Jeremy Corbyn)提出了挑战。伊格尔指责科尔宾在公投前只是半心半意地为留欧阵营作宣传，并认为后者缺乏领导能力。工党议员已经对科尔宾提起了不信任案。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JN23?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁前  越南又批中国</a>
 </h2>
 <p>
@@ -49,7 +135,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JN0Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告：中国跨国企业透明度有待改进</a>
 </h2>
@@ -176,7 +262,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMrF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">借钱治病 让中国家庭债台高筑</a>
 </h2>
@@ -982,46 +1068,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMKt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北约延长在阿富汗的军事任务</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国作战部队将继续留在阿富汗。北约也继续对当地安保力量进行培训和咨询，延长它的"坚定支持任务"。北约秘书长斯托尔滕伯格（Jens Stoltenberg）周六（7月9日）在华沙北约峰会上称，北约做出这一决定的原因是当地糟糕的安全局势、塔利班的攻击以及炸弹袭击。</p>
-<p>
-目前，塔利班占据着阿富汗东北部城市昆都士，一再向警方与军方设施发动攻击。斯托尔滕伯格说，"阿富汗的局势很艰难，我们不认为，这将会很快发生变化"，表示要因此做长远打算。</p>
-<p>
-<b>长远打算</b></p>
-<p>
-自2015年一月开始，北约与其盟友一起为阿富汗士兵和警察提供培训。北约方面称，这一工作进展良好，阿富汗正在建立自己的空军，来打击塔利班；阿富汗安保力量已经可以独自维护该国的秩序。目前，北约已经不再直接参与作战任务。共有13000名北约士兵驻守阿富汗，提供"坚决支持"，其中大多数来自美国（6800人），排在第二位的是德国--980人。北约首脑在华沙决定，至少在明年继续保持这一驻军水平。目前，该任务没有具体的终止时间。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19390431/19389605" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19389605_401,00.jpg" alt="Polen Nato-Gipfel in Warschau " title="华沙北约峰会（7月8日-9日）会场"></a>
-<p>华沙北约峰会（7月8日-9日）会场</p>
-</div> <p>
-<b>奥巴马没有信守承诺</b></p>
-<p>
-在北约之外，美国与阿富汗政府也有双边协议。除了之前提到的6800人，还有3000名美军士兵依据双边协议被派驻当地，这些部队直接与塔利班等恐怖组织作战。奥巴马在峰会前表示，要将美国总体驻军数从目前的9800人微降至8400人。</p>
-<p>
-奥巴马原计划在今年年底将驻军减至5500，而这位美国总统在7年前尚未就职时还曾许诺要结束美国在伊拉克和阿富汗的军事任务。在谈到为何没有大幅减少驻军人数时，奥巴马说："我们不能允许阿富汗再次成为恐怖分子的避风港。"</p>
-<p>
-<b>阿富汗方面的反应</b></p>
-<p>
-参加这次华沙峰会的阿富汗总统加尼（Ashraf Ghani）对国际社会所做的努力表示感谢。他说："我们将继续抗击共同的敌人，提升地区的稳定。"作为回报，他表示将在阿富汗推行改革、打击腐败。</p>
-<p>
-对于美方的表示，塔利班在数天前已经做出回应。一名塔利班发言人在Twitter上称，美国当年14.9万人没有办到的事情，如今靠8400人也不会办到。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
