@@ -40,6 +40,12 @@
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟���拉国开斋节聚会发生爆炸案</a>
+</h2>
+<p>袭击造成至少3人死亡。上周ISIS在该国首都外交区制造了一场血腥的人质事件，导致至少20人丧生，并威胁发动更多袭击。                European Pressphoto Agency                周四，孟加拉国吉绍尔甘杰地区发生了一起炸弹袭击案。                孟加拉国达卡——警方官员表示，周四在孟加拉国最大的开斋节聚会上发生的爆炸，已导致两名警察和一名平民丧生。这次事件发生的前一天，伊斯兰国曾警告说，武装分子上周在孟加拉国首都制造了血腥人质事件后，还会发动更多的袭击。周四的袭击事件发生在首都达卡东北部约100公里的吉绍尔甘杰县的秀拉奇亚·埃...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
 </h2>
 <p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/a-fire-monkey-can-usher-in-chaos-so-can-600-or-so-macaques/" target="nyt-mirror">命理大师提示：中国“火猴年”，请小心</a>
 </h2>
 <p>根据中国的风水学说，2016年是罕见的“火猴年”，“火猴”常常预示着混乱。在四川省先锋村，600多只猕猴占领村庄，引发巨大骚乱。“火猴年”，小心别被“火猴”扰。                Illustration by Leif Parsons; Photo by Ben Sklar for The New York Times, Eric Thayer/Reuters                                有什么能把朱利叶斯·凯撒(Julius Caesar)、麦莉·赛勒斯(Miley Cyrus)和中国四川省的一个村庄联系起来？猴年。通过在大盘宫保鸡丁和捞面上桌...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/theresa-may-andrea-leadsom/" target="nyt-mirror">她们中间谁会成为英国第二位女首相</a>
-</h2>
-<p>撒切尔之后的英国史上第二位女首相将在现任内政大臣梅与现任能源部副部长利德索姆之间产生。她们的女性身份有望为男性精英主导的保守党带来改变。如何恢复经济是首个考验。                Reuters                保守党的内政大臣特里莎·梅（左）和能源部副部长安德烈娅·利德索姆将竞逐英国首相之职。                伦敦——无论如何，英国都将迎来第二任女首相。周四，执政的保守党(Conservative Party)在为现任首相戴维·卡梅伦(David Cameron)寻找继任者的过程中又迈出了一步，将争夺缩小到了两名候选人：内政大臣特丽莎·梅(Theres...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
