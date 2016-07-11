@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JN2N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕着“考拉就是考拉”的谜团</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）赵威曾担任著名维权律师李和平的助理，李和平以及赵威均在去年的“709事件”中被捕，被控涉嫌颠覆国家政权。赵威被当局称"认罪态度比较好、对罪行供认不讳"，在上周四取保候审。</p>
+<p>
+在赵威被释放后，她在微博上发布文章《亲爱的老妈，生日快乐》，称自己为母亲庆生。不过，似乎目前还没人见过赵威和她的母亲。</p>
+<p>
+与此同时，赵威似乎在社交媒体上表现积极，在微博上接连发布文章《震惊与愤怒》、《致朋友们的一封信》以及自拍照，引发不少疑问。</p>
+<p>
+在这个用户名为"考拉就是考拉"的微博帐号上，赵威感谢了"像亲人一样给予我无数帮助和真情的办案民警"，感概之前太过"天真、幼稚"，"不经意间使自己成为别有用心的人的棋子"。</p>
+<p>
+她在文中称，律师李和平所供职的机构"名义上是做'反酷刑'研究，实际是通过资助项目来搜集、整理一些国内敏感案事件的资料并进行炒作，借此抨击中国的司法体制和社会制度、鼓动改变现行体制、实现中国和平转型。他们组织的所谓的'研讨会'无非是给'维权律师'和敏感人士提供认识和交流平台，使这些人成为他们在中国进行渗透和平演变的帮手和棋子"。</p>
+<p>
+此外，她称代理律师任全牛"编造并在互联网上散步自己人身受辱的虚假信息"，用卑劣的手段"肆无忌惮地诋毁我的声誉"。</p>
+<p>
+<b>其夫游明磊提出质疑</b></p>
+<p>
+对于来自赵威的批评言论，认识她的人表示非常惊讶。赵威的丈夫游明磊在电话中对路透社表示，不认为发出这些微博的是妻子赵威，"这些帖子非常可疑"。</p>
+<p>
+在赵威获释后一天的周五（7月8日），律师任全牛在河南省因"寻衅滋事"被捕。对此，100多名维权律师在网络上发布声明，声援任全牛，要求对其立即无条件释放。​</p>
+<p>
+游明磊同时表示，任全牛尽职尽责地想要了解赵威被捕真相，但每次提出要求会见赵威时都被拒绝。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19393127/17854053" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17854053_404,00.jpg" alt="Symbolbild Polizei China" title="“709事件”周年之际，美国国务院发布声明，呼吁中国释放被捕的维权律师、维权人士"></a>
+<p>“709事件”周年之际，美国国务院发布声明，呼吁中国释放被捕的维权律师、维权人士</p>
+</div> <p>
+自习近平上台以来，中国领导层全面加强对社会的管控，打压异议人士，多名维权律师在政府打击犯罪的行动中被捕、入狱。</p>
+<p>
+在关押维权律师的问题上，北京反复表示，触犯法律将受到惩罚，中国是维护人权的国家。</p>
+<p>
+美国国务院之前发布声明，呼吁中国释放被捕的维权律师、维权人士。中国外交部发言人陆慷则批评美国，干涉中国内政和司法主权，称华盛顿"借所谓的人权问题干涉中国内政……不会得逞"。</p>
+<p>
+<b>事情"很怪异"</b></p>
+<p>
+对于赵威的微博表态，一些博主表示怀疑和担忧，其中一些内容被当局删除。其中被删除的就包括"吕良彪-阿呆"的微博："所谓'谣言'：明明有两个玻璃球放在那里，白的白，黑的黑，一看便知，警察却偏偏捂住让你猜，猜错了就是造谣。"</p>
+<p>
+还有网友表示："看到@考拉就是考拉 微博下面的转发和评论里的人，我感觉好奇怪，都是新注册的号，都只评论了考拉，而且评论的内容都是……[阴险]。"查阅赵威相关微博后确实可以发现，不少评论是千篇一律的"支持天津警方依法处理"。</p>
+<p>
+还有评论直接称，"这是官方精心策划的'一箭多雕'"。</p>
+<p>
+另一位曾与赵威有紧密联系的消息人士对路透社说，"我们不知道她（赵威）是被完全洗脑了，还是她的名字被盗用了。我们没有见到她，也无法核实。"这位消息人士说，事情"很怪异"。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JN3V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">竞争者退出 梅锁定英国首相一职</a>
 </h2>
 <p>
@@ -262,7 +317,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JMrF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">借钱治病 让中国家庭债台高筑</a>
 </h2>
@@ -1012,58 +1067,6 @@ rechts
 俄罗斯则指责美方刁难其外交官并表示，只对这类挑衅进行回应。但是华盛顿方面驳斥俄方的指责毫无根据。</p>
 <p>
 俄罗斯副外长里亚比科夫周六表示，莫斯科希望华盛顿能够认识到，咄咄逼人的反俄路线不能继续下去。他提出警告：“如果对方决定让事态继续升级，必定将会得到回应。”</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMLQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">调查：中国罢工事件数量继续上升</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"中国劳工通讯"在其网站发布的最新报告指出，尽管有些迹象表明，中国经济正趋于稳定，不过各地劳资纠纷现象继续增加。多个产业都出现了针对不公待遇的罢工和抗议活动。</p>
-<p>
-从统计数字来看，今年前6个月，中国平均一天出现了8场抗议。"中国劳工通讯"的罢工数据地图显示，引起员工不满举行抗议的原因大多是拖欠工资、企业倒闭和社会保险。总体来看，2016年上半年共出现了1454起抗议事件，比去年同期数字高出18.6%。</p>
-<p>
-其中值得注意的是，交通系统的罢工出现陡升，今年前半年的数字为205起，去年同期数字为127起。其主要原因是传统出租司机对软件专车影响生计感到不安。</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="18071157">
-<div class="mediaItem" data-media-id="18071157">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2014/bchi141118_001_uber_01v_sd"><input type="hidden" name="file_duration" value="166"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="拼车软件冲击出租车行业"><input type="hidden" name="media_id" value="18071157"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2014/bchi141118_001_uber_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">02:46</span>
-</div>
-
-</div>
-<div class="teaserContentWrap information">
-<h2>拼车软件冲击出租车行业</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>《纽约时报》文章指出，虽然出租车罢运在中国并非是什么新鲜事，但全国各地纷纷效仿的现象突显了社交媒体的组织能力，给基本不能容忍劳工骚动的政府带来挑战。随着工人抗议活动变得日益频繁、浩大而严密，国家安全部门收紧了控制。去年年末，当局逮捕了中国著名的劳动活动组织者曾飞洋，罪名是"聚众扰乱社会秩序"。</p>
-<p>
-"中国劳工通讯"指出，在未来，工人举行罢工的更大焦点可能是越来越重要的零售和服务行业。这些部门的许多员工并没有正式合同或是社会保险，他们的工作时间往往过长，并且在工资和工作条件方面可能会突然发生变化。例如沃尔玛工人罢工。《联合新闻网》消息，由于不满推行的综合工时制，中国几个城市的沃尔玛门市店的一些员工在近日进行了短暂罢工，员工质疑新规定为变相降薪。</p>
 <p>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
