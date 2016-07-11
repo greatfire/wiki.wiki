@@ -36,7 +36,7 @@
 </h2>
 <p>回复@laozu:每个共产党员、中国人都应崇敬国父毛主席，毛泽东思想是我们应永远高举的旗帜。毛主席是全党、全军和全国人民心中，举世无双的伟大领袖和导师。所有正直的人都无仰毛主席和毛泽东思想！而那些仇视\抹黑与诋毁毛主席和毛泽东思想，所谓的中国人或假共党，都是丑恶的民族败类丶汉奸卖国贼！</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3996184395195033" target="freeweibo-mirror">SPAM 吹～[偷乐]</a>
 </h2>
@@ -54,7 +54,7 @@
 </h2>
 <p>向十一国宣战，相信义和团无坚不摧，这是某些人真能干出来的事。</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3996148077712303" target="freeweibo-mirror">SPAM #金希澈# #金政模# 新专辑《#综合大礼包# 》…</a>
 </h2>
@@ -102,7 +102,7 @@
 </h2>
 <p>人民日报，你老祖宗喊你回家看看，看看到底哪个才是中国的版图？真是个不孝子，都做“鸡”了还能这么自豪。<br><img src="http://ww3.sinaimg.cn/large/006uAtJkgw1f5q2hl15vhj30k00zk0uw.jpg"></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3996094189374658" target="freeweibo-mirror">SPAM 俗话说：冬吃萝卜，夏吃姜。姜能在夏天给人体补充足够…</a>
 </h2>
