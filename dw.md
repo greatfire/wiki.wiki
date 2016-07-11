@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JN0Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告：中国跨国企业透明度有待改进</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）位于柏林的透明国际（Transparency International）组织周一（7月11日）发布报告称，来自新兴市场、活跃在185个国家的100家企业中，四分之三在透明度方面表现不佳。</p>
+<p>
+报告称，这凸显跨国企业亟须加强打击腐败。</p>
+<p>
+报告称，中国企业表现不如人意，原因是反腐政策、程序不力或缺失。印度表现最佳，其19家企业在公司结构、股权结构方面较为透明，这要归功于该国强有力的立法。</p>
+<p>
+报告称，中兴（ZTE）是唯一得分在前25名的中国企业。表现尚佳的中国企业还有联想、利丰集团和中国水电建设集团。</p>
+<p>
+报告共列入37家中国企业。其它中国企业还包括中国交通建设股份有限公司、华为、中国国际海运集装箱集团、比亚迪、阿里巴巴、中国铁路建设有限公司、兖州矿业、包钢、上海电气、中国铝业、腾讯、海尔、塞维太阳能、中联重科、中远集团、中石油、中海油、中石化、顺风清洁能源、鞍钢、中国五矿集团、中港集团、中国船舶重工集团、中国机械工业集团、吉利、中国建筑工程总公司、奇瑞、万向集团等。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="en" dir="ltr">NEW REPORT World's largest emerging market companies fail transparency test, risk corruption <a href="https://t.co/xSS7OpQs7N">https://t.co/xSS7OpQs7N</a> <a href="https://t.co/V9SG1HnxPV">pic.twitter.com/V9SG1HnxPV</a></p>— Transparency Int'l (@anticorruption) <a href="https://twitter.com/anticorruption/status/752385781147238400">2016年7月11日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+透明国际主席乌加兹（José Ugaz）发表声明称，来自新兴市场的大型企业严重的不透明问题令人质疑：私有经济领域对于在其开展业务的国家打击腐败、克服贫困、减少不平等究竟有多大的兴趣。</p>
+<p>
+今年4月曝光的"巴拿马文件"揭露使用离岸皮包公司避税、洗钱的行为。</p>
+<p>
+透明国际的报告对来自15个新兴市场的100家企业进行评估。总体得分情况不及上次于2013年的调查。这15个国家是：阿根廷、巴西、智利、中国、埃及、匈牙利、印度、印尼、马来西亚、墨西哥、南非、俄罗斯、泰国、土耳其和阿联酋。</p>
+<p>
+报告从三个方面评估一家企业打击腐败的努力。这包括有关禁止行贿等方面的政策、公开企业和股权结构以及公开在所运作国家的纳税额等关键性的财政信息。</p>
+<p>
+报告的撰写者表示，相关信息取自企业网站等公开信息来源。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JMyq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨年夜性侵案：警方间接确认"无能为力"？</a>
 </h2>
 <p>
@@ -988,53 +1028,6 @@ rechts
 <p>
 <br></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMGj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">达拉斯枪手囤积大量武器弹药</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国警方对枪击犯位于达拉斯郊区的住宅进行搜查时，发现了大量用于制造炸弹的材料，防弹背心，枪支和武器。同时还有一本类似日记的作战技巧笔记本。</p>
-<p>
-警方证实，制造了血案的25岁嫌犯名叫约翰逊（ Micah Johnson）。美国军方提供消息称，他在2013年11月至2014年7月曾经在驻阿富汗的美军中服役。</p>
-<p>
-<b>仇恨白人警察</b></p>
-<p>
-根据迄今所掌握的情况，嫌犯在周四晚上达拉斯举行的一次示威活动期间向警察开枪，打死5名警察，打伤7人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19390173/19389600" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19389600_404,00.jpg" alt="USA Trauer nach Ermordung von Polizisten in Dallas" title="达拉斯民众哀悼被杀害的5名警察"></a>
-<p>达拉斯民众哀悼被杀害的5名警察</p>
-</div> <p>
-之后他藏匿在一个停车场继续顽抗。期间警方与其谈判时他表示，其行动是针对最近以来警察打死黑人的事件。他说他是单独行动，没有任何组织背景。</p>
-<p>
-<b>显然亲近激进黑人组织</b></p>
-<p>
-但是从种种迹象来看，约翰逊至少是在思想上接近激进的美国黑人组织。据一家媒体报道，在目前已经被删除的其Facebook页面上可以发现相关迹象。</p>
-<p>
-纽约市长白思豪（Bill de Blasio ）现在宣布，将加强对纽约所有警察的保护措施。他说，"警车将不再允许单人驾驶，出于安全考虑必须至少2人同行。"</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19390173/19389628" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19389628_404,00.jpg" alt="USA Ermittlung nach Ermordung von Polizisten in Dallas Haus von Micah Xavier Johnson" title="纽约市长要求加强警察安全至少二人出行"></a>
-<p>纽约市长要求加强警察安全至少二人出行</p>
-</div>
-<p>2014年年底有2名警察在纽约被枪杀。此前凶犯曾在社交网站上对警方发出威胁，并对警方此前打死2位黑人事件表示了愤慨。</p>
-<p>
-<b>奥巴马缩短欧洲行程</b></p>
-<p>
-达拉斯血案发生后，正在欧洲访问的美国总统奥巴马将其访欧行程缩短了一天。白宫发布消息说，奥巴马周六参加完在华沙举行的北约峰会之后，将按照计划继续前往马德里访问。周日（7月10日）他将同西班牙政府代表举行会晤，但是取消了前往塞维利亚的访问行程。奥巴马总统将在周日当天返回美国。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br><br>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
