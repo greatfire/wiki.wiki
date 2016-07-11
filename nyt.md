@@ -94,6 +94,12 @@
 <p>
 	<small> ============== 3天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/anti-internet-porn-addict/" target="nyt-mirror">一个昔���网络色情上瘾者的自我救赎</a>
+</h2>
+<p>罗兹曾经沉迷于网络色情，结果无法与他人建立长久的亲密关系。他决定戒除黄片，利用为谷歌工作挣到的钱建起一个互助网站，帮助那些同样想戒黄的人。他为此还收到死亡威胁。                Kristian Thacker for The New York Times                亚历山大·罗兹是一个戒黄网站的创始人。他说，戒除黄片让他能够建立有意义的恋爱关系。                亚历山大·罗兹(Alexander Rhodes)坐在一片草地边上，遥望阿勒格尼河(Allegheny River)。我们俩坐在匹兹堡近郊一个安静的开阔地，打算那个晚上在那里搭帐篷野营...</p>
+<p>
+	<small> ============== 3天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/anti-internet-porn-addict/" target="nyt-mirror">一个昔日网络色情上瘾者的自我救赎</a>
 </h2>
 <p>罗兹曾经沉迷于网络色情，结果无法与他人建立长久的亲密关系。他决定戒除黄片，利用为谷歌工作挣到的钱建起一个互助网站，帮助那些同样想戒黄的人。他为此还收到死亡威胁。                Kristian Thacker for The New York Times                亚历山大·罗兹是一个戒黄网站的创始人。他说，戒除黄片让他能够建立有意义的恋爱关系。                亚历山大·罗兹(Alexander Rhodes)坐在一片草地边上，遥望阿勒格尼河(Allegheny River)。我们俩坐在匹兹堡近郊一个安静的开阔地，打算那个晚上在那里搭帐篷野营...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160709/taiwan-taipei-songshan-train-bomb/" target="nyt-mirror">台铁爆炸案后续：警方排除恐袭可能</a>
 </h2>
 <p>台北一列火车周四晚间发生爆炸，至少25人受伤。警方在新闻发布会上称，已排除恐袭可能。事件让人想起2014年的捷运袭击事件，引发人们对台湾公共安全的担忧。                Agence France-Presse — Getty Images                一名防暴警察在车厢中。周四，这列火车发生爆炸，事件可能重新加剧人们对台湾公共交通安全的担心。                香港——台湾当局周五称，已经排除了台铁爆炸案为有组织的恐怖袭击的可能。爆炸已造成至少25人受伤。周四晚上，一辆列车在台湾首都台北某站进站时，一节车厢发生了爆炸。台湾官方的中央通讯社引用了目击...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/a-fire-monkey-can-usher-in-chaos-so-can-600-or-so-macaques/" target="nyt-mirror">命理大师提示：中国“火猴年”，请小心</a>
-</h2>
-<p>根据中国的风水学说，2016年是罕见的“火猴年”，“火猴”常常预示着混乱。在四川省先锋村，600多只猕猴占领村庄，引发巨大骚乱。“火猴年”，小心别被“火猴”扰。                Illustration by Leif Parsons; Photo by Ben Sklar for The New York Times, Eric Thayer/Reuters                                有什么能把朱利叶斯·凯撒(Julius Caesar)、麦莉·赛勒斯(Miley Cyrus)和中国四川省的一个村庄联系起来？猴年。通过在大盘宫保鸡丁和捞面上桌...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
