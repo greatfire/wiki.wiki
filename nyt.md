@@ -52,6 +52,12 @@
 <p>
 	<small> ============== 4天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收纳女王的���理经（下）：怀旧是种负担</a>
+</h2>
+<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>
+	<small> ============== 4天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
 </h2>
 <p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160709/taiwan-typhoon-nepartak/" target="nyt-mirror">超强台风在台湾致2人死亡，正向大陆逼近</a>
 </h2>
 <p>台风“尼伯特”强力掠过台湾，造成至少两人死亡，72人受伤。中国气象局提醒，该台风可能于周六早间登陆福建，为已遭受数日强降雨和洪水侵袭的福建、浙江带来新的威胁。                Agence France-Presse — Getty Images                周五，台湾台东的一条街在台风尼伯特肆虐过后。                香港——据台湾官方称，超强台风周五强力掠过台湾，造成至少两人死亡，72人受伤。台风随后向中国大陆逼近。此次的“尼伯特”台风是太平洋西北部今年形成的首个台风。它为岛内带来强降雨和强风，迫使学校和政府部门关闭。视频显示的破坏性场面中，建...</p>
-<p>
-	<small> ============== 4天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/china-water-pollution/" target="nyt-mirror">中国将进行城市水质排名</a>
-</h2>
-<p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望藉此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正开始越来越多地对治理污染不力的城市用排名的方式进行批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，它计划发布城市的水质排名。环保部已经在发布城市的空气质量排名，让普通老百姓得以...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
