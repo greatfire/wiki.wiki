@@ -17,6 +17,62 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNUm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Bye-bye, 卡梅伦</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国脱欧公投结果公布后的那一天，也是戴维·卡梅伦（David Cameron）政治生涯结束的日子，他宣布将辞去首相职务，英国脱欧的具体谈判将由继任负责。</p>
+<p>
+《经济学人》杂志撰文写道，"会有一天，人们会来反思卡梅伦执政中值得肯定的地方，比如他以务实的政治形式 - '全国一体的保守党'（one-nation Tory party）为基础的根本上正确的执政愿景。"</p>
+<p>
+鉴于卡梅伦也是促成英国就在欧盟去留问题进行公投的首相，《经济学人》认为，"这一会给国家带来巨大改变、也会在未来数十年还会留下伤痕的过失，当然也将降低他在史册中的地位。"</p>
+<p>
+<b>出身中产 名校子弟</b></p>
+<p>
+卡梅伦出生在伦敦一个中产家庭，父亲是股票经纪人，母亲是军官之女，卡梅伦是家里最小的儿子。他在伊顿公学和牛津大学接受了顶级教育。不过卡梅伦曾承认，在大学期间，是以豪饮和搞破坏出名的学生社团"布灵顿俱乐部"的成员。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394888/19321292" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19321292_401,00.jpg" alt="Großbritannien London Queen feiert 90.Geburtstag David Cameron and his wife Samantha " title="卡梅伦和太太萨曼莎"></a>
+<p>卡梅伦和太太萨曼莎</p>
+</div> <p>
+从上世纪80年代末，卡梅伦就开始供职保守党的研究部。1991年，卡梅伦被借调到唐宁街10号为时任首相工作，并很快受到赏识和重用，先后担任过保守党选战策略专家、财政大臣顾问等职。1994年，卡梅伦离开政府部门，进入卡尔顿传媒公司主管公关。1996年，他和女友萨曼莎结婚。2001年，卡梅伦重返政坛。2005年，当年只有39岁的他当选保守党主席，是保守党100多年来最年轻的领袖。</p>
+<p>
+<b>年轻有为 仕途早顺</b></p>
+<p>
+2010年，英国还没有完全走出全球金融和经济危机，选民对时任工党政府怨声载道。卡梅伦领导的保守党在选举中获胜却未能取得过半数议席。在经过数天的联合政府组建谈判后，卡梅伦接任英国首相，当年他年仅43岁，是英国近200年来最年轻的首相，并于2015年成功连任。</p>
+<p>
+卡梅伦将执政重点放在发展经济、巩固和加强英国的全球金融中心地位，并在兼顾英国欧盟成员身份的同时，努力为本国争取诸多"特别优惠"。2013年，英国议会通过同性婚姻合法化，卡梅伦是支持这项法案的代表之一，并不得不面临"为了讨好民心，不惜放弃保守党核心价值"的指责。</p>
+<p>
+曾经做过多年公关主管的卡梅伦再度发挥"洞察民心"的特长，发现了留欧还是脱欧这一英国选民多年来极为关注的话题。卡梅伦当时希望能争取选民的支持以及党内对欧盟持质疑态度的人的团结。2013年初，卡梅伦承诺，如果2015年保守党赢得选举，将让国民自己决定国家命运，就脱欧问题举行公投。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394888/19393054" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19393054_401,00.jpg" alt="Großbritannien Theresa May vor 10 Downing Street " title="英国新首相特雷莎·梅"></a>
+<p>英国新首相特雷莎·梅</p>
+</div> <p>
+2016年6月23日，是英国脱欧公投举行的日子，是卡梅伦兑现承诺的日子。脱欧派险胜的公投结果也直接断送了卡梅伦仕途。</p>
+<p>
+英国脱欧公投结束几周以来，英镑大跌、欧盟大怒、脱欧派领袖人物接连退缩、英国人不知所措、卡梅伦忙找继任。</p>
+<p>
+本周一（7月11日），卡梅伦宣布，他将在周二最后一次主持内阁会议，周三晚，唐宁街10号的新主人就将是现任内政大臣特雷莎·梅。梅也将成为英国历史上第二位女首相。</p>
+<p>
+卡梅伦周一在向媒体做了上述宣布后，转身走进首相府，而当时他身上的麦克风还没有关掉，在走向大门的几步间，卡梅伦哼唱着"嘟嘟...嘟嘟"，跨进首相府的那一刻，他只说了一个词"right!"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙作出判决：中国在南海不享有“历史权益”</a>
 </h2>
 <p>
@@ -30,7 +86,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNRx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IMF促意大利加紧整顿金融业</a>
 </h2>
@@ -58,6 +114,233 @@
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JNOr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁今日出炉 菲方提醒公民注意安全</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在国际仲裁法庭就菲中南海争议宣布仲裁结果前不久，菲律宾驻华使馆提醒公民，提高警惕、谨防个人威胁，避免政治辩论。</p>
+<p>
+据法新社消息，在一封电子邮件中，菲使馆建议在华菲律宾公民“避免参与就政治问题的会议和公共讨论”，也劝告他们“特别不要参加社交媒体上的政治讨论”。此外，菲使馆建议其公民24小时携带个人证件，如遇任何威胁立刻向菲使馆和中国警方报告。<br><br>
+在中国，带有民族主义情绪的抗议并不少见，这些抗议有些时候也带着官方策划的痕迹。在2012年针对钓鱼岛（日称尖阁列岛）问题的抗议中，出现了不少针对日系车的打砸行为，日本领使馆等一些日本外交、商业设施受抗议民众冲击，也发生了个别针对在华日本公民的骚扰情况。</p>
+<p>
+<strong>中国官媒再次狠批仲裁案</strong></p>
+<p>
+中国英文官媒《中国日报》周二头版发表题为"仲裁无效"（Arbitration invalid） 的文章，配以帕拉塞尔群岛（中方称西沙群岛）伍迪岛（中方称永兴岛）的图片。 </p>
+<p>
+新华网的英文版上，有关南海仲裁案的内容也占据首要位置，标题包括"中国学者：南海仲裁滥用国际法"，"必须防止常设仲裁庭被政治企图利用"，"中国渔民生死与共的大海"等。</p>
+<p>
+新华中文网页的头条也是南海仲裁案的专题栏目，副标题为"披着法律外衣的政治闹剧"。栏目中的分析文章称菲律宾提起的南海仲裁案是"心怀鬼胎的拙劣表演者"，并强调，对于仲裁结果，中国坚持"不接受，不承认，不执行"的立场。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394521/19389770" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19389770_401,00.jpg" alt="China Soldaten im Südchinesischen Meer - Xisha Islands" title="驻守南海西沙群岛（国际称帕拉塞尔群岛）的中国士兵"></a>
+<p>驻守南海西沙群岛（国际称帕拉塞尔群岛）的中国士兵</p>
+</div> <p>
+中国外交部发言人陆慷１１日表示，越来越多的国家公开表态支持中国在南海问题上的立场，充分证明了"公道自在人心"。陆慷说，面对越来越多的国家支持中方的立场，支持直接当事方通过双边谈判解决争议，支持主权国家自主选择解决争端的方式，个别仍在试图拿所谓仲裁案抹黑中国的国家已经很难再以国际社会自居，已经很难再以国际法代言人自居，已经很难再称中国是所谓自我孤立了。</p>
+<p>
+<strong>菲方人士在中国使馆前抗议</strong></p>
+<p>
+周二，有菲律宾活动人士在马尼拉中国大使馆门前举行示威。示威者手举"中国离开菲律宾海域"、"不要碰菲律宾"等标语，并游行至位于金融区的中国使馆。 </p>
+<p>
+参与游行的一菲律宾渔民组织负责人对德新社表示，他对仲裁庭将做出有利于菲律宾的裁决充满信心，"我们就能驳回中国对菲律宾海域无理的主权要求"。</p>
+<p>
+这位渔民代表还说："如果裁决利于菲律宾在争议海域的主权要求，中国必须立即停止在西菲律宾海声索主权的行动，并离开这一水域。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394521/17935275" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17935275_401,00.jpg" alt="Chinesisches Meer Spratly Islands Territorialkonflikte" title="南海仲裁结果周二出炉，图为南沙群岛（国际称斯普拉特利群岛）"></a>
+<p>南海仲裁结果周二出炉，图为南沙群岛（国际称斯普拉特利群岛）</p>
+</div> <p>
+设在荷兰海牙的国际常设仲裁庭7月12日公布对南海仲裁的裁决。根据《联合国海洋法公约》规定，仲裁法庭的裁决对争议双方都具约束力。依该公约附件七规定，裁决是最终的，不可抗辩的。从理论上来说，两国均须承认并遵守裁决。但实际上，海牙国际仲裁法庭并不具备执行裁决的可能性。</p>
+<p>
+<strong>日本密切关注中方在东海的动向</strong></p>
+<p>
+南海仲裁案结果即将出炉之际，在同样存在主权纠纷的东中国海，日本军方正密切注视着中方的动向。日本防卫大臣中谷元在东京记者会上谈到南海仲裁一事时称，“我们敦促有关各方，以不引发紧张局势的方式作出反应”。</p>
+<p>
+北京已经反复表示，不会理会仲裁案的判决结果。美国和日本都在担心，地区紧张将会加剧。</p>
+<p>
+美方官员称，担心中国在南海上宣布划定一个防空识别区，或者进一步扩张其在南海的人工岛屿。日本方面则更担心中国在东海上的行动。2013年11月，中国国防部曾宣布，在东海上划定防空识别区，其范围涵盖争议岛屿，引发巨大争议。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="中国南海“微整形”工程 效果清晰可见" data-id="18560709" data-date="20150703" data-datetime="201507031657">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558429_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="接近完工">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>接近完工</h2>
+<p>今年6月28日拍摄的卫星图像显示，中国在存在主权争议的永暑礁（Fiery Cross Riff）修建的一条3000米长的飞机跑道修建已经进入尾声。理论上，该跑道足以满足空客A380机型的起降。与7个月之前的卫星图像比较，中国在南中国海人工岛屿的建造速度惊人。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270381_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="岛上设施">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>岛上设施</h2>
+<p>这张卫星图片是去年11月拍摄的，人们可以看到岛上正在进行建造工程。据悉，岛屿上已经设有一个直升机停机坪，一个300米长的码头，还有面积大到足以停靠军队油轮的海港。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558433_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="赤瓜礁">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>赤瓜礁</h2>
+<p>中国在争议海域填的首个海造地工程之一就是在赤瓜礁（South Johnson Reef）进行的。赤瓜礁由中国实际控制。这张最近拍摄的图片可以看到，岛上北端一座雷达塔的修建接近完工。华盛顿战略与国际研究中心下属机构亚洲海事透明倡议（AMTI）表示，岛屿中心位置可能修建了一座大型的多层军事基地。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18389801_303,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="军事基地？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>军事基地？</h2>
+<p>自从今年年初，在斯普拉特利群岛（Spratly Islands，中国称为南沙群岛)之内的美济礁（Mischief Reef）附近，中国也开始大兴土木。专家推测，美济礁未来可能会成为中方的海军军事基地。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17993844_303,00.jpg" alt="EINSCHRÄNKUNG Projekt IHS Jane’s " title="飞速建设">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>飞速建设</h2>
+<p>南熏礁（Gaven-Riff）的人工岛工程始于2014年，施工速度很快，已经填海造出11.4万平方米土地。对比2014年3月的左图和2014年8月的右图，一座人工新岛赫然成形。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270389_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="防空塔">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>防空塔</h2>
+<p>根据亚洲海事透明倡议，自2003年起，中国就在南熏礁部署了军力。专家们表示，岛上主广场上似乎建立一个防空塔。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270391_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="如何造岛">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>如何造岛</h2>
+<p>扩张岛礁的基本流程是从海底疏浚砂石，倒在浅滩上，砂会聚集至高水位线以上，之前岸床或者岛礁的位置就被隐藏起来。然后用推土机等工具将砂子弄平。建造完想要的土地面积后，岛屿周边工人要建立壁垒，防止侵蚀和风暴潮。之后就开始建造各种设施。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,15847554_303,00.jpg" alt="Karte Südchinesisches Meer Chinesisch" title="“沙土长城”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>“沙土长城”</h2>
+<p>中国对南中国海上约90%的区域提出领土要求，而菲律宾、越南、马来西亚、文莱等国也对这块资源丰富的水域提出主权要求。南中国海是重要的世界贸易航运通道，每年都有价值约5万亿美元的货物经由该海域运往全球各地。中国的填海造地被美国军方称为“沙土长城”工程，美国对建造人工岛屿的意图表示严重关切。北京认为，其对南中国海拥有“历史性权利”。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18491654_303,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国的担忧">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>美国的担忧</h2>
+<p>华盛顿担心，中国在南中国海地区军事层面的努力会削弱美国在太平洋地区的海军和经济力量。美国考虑派遣美国军机和军舰进入南中国海新造岛礁12海里内海域。华盛顿一再向北京和其他在争议海域进行填海的国家结束工程，但北京对此表示拒绝。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17081533_303,00.jpg" alt="Thunfischschwarm" title="生态影响 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>生态影响 </h2>
+<p>菲律宾政府表示，中国的人工造岛活动对南中国海的“生物多样性和生态平衡造成不可逆转的广泛破坏”。并且，珊瑚礁系统因此遭到破坏，导致周边沿海国家每年蒙受1亿美元的经济损失。</p>
+<p class="author">
+作者: Gabriel Domínguez
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1小时前</small>
@@ -799,117 +1082,6 @@ rechts
 <br><br></p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMkL?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧洲杯决赛葡萄牙赢了！ 场外乱了！</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）7月10日深夜，葡萄牙队队长C罗似乎忘记了伤痛，在颁奖仪式上捧起了欧洲杯冠军奖杯。</p>
-<p>
-决赛开始没多久便出现了戏剧性一幕，葡萄牙队头号球星C罗因控球时被对方球员撞到支撑腿受到重创，此后他试图忍痛继续比赛，最终还是无奈离场。上半场比赛0比0收场。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19392009/19391748" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19391748_401,00.jpg" alt="Frankreich Euro 2016 Finale Frankreich gegen Portugal Ronaldo verletzt" title="无奈的C罗"></a>
-<p>无奈的C罗</p>
-</div> <p>
-下半场葡萄牙主帅桑托斯三次换人，先后派上夸雷斯马、穆蒂尼奥和埃德尔，但双方在90分钟内依旧未能攻破对方大门，0比0踢平。</p>
-<p>
-正当人们将目光投向稍后的点球大战时，在加时赛第109分钟时葡萄牙队替补上场的埃德尔的一记远射敲开了对方大门，也使1比0的比分保持到终场。</p>
-<p>
-赛后葡萄牙主教练桑托斯对媒体表示，"C罗是一个令人惊叹的榜样，他今天试图留在场上的表现很顽强，他帮助所有年轻队员。这才是团队的意义。"</p>
-<p>
-领奖台上的C罗终于又笑了，他在31岁的时刻捧起了他梦寐以求的欧洲杯的冠军奖杯。</p>
-<p>
-赛后法国队球员默默地坐在法兰西体育场的草地上，面无表情的看着葡萄牙队的狂欢。法国队主教练德尚赛后对媒体表示，比赛中法国队有破门机会，但错过了一次有可能成为冠军的机会。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19392009/19391825" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19391825_401,00.jpg" alt="Symbolbild Frankreich Protest" title="骚乱现场"></a>
-<p>骚乱现场</p>
-</div> 
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19392009/19391829" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19391829_401,00.jpg" alt="Symbolbild Frankreich Protest" title="骚乱现场"></a>
-<p>骚乱现场</p>
-</div> <p>
-<b>球迷骚乱</b></p>
-<p>
-比赛进行之际，在巴黎铁塔下的球迷观看区爆发了球迷与警察之间的冲突。警方使用高压水枪。</p>
-<p>
-当晚的决赛由于观看直播的球迷人数接近饱和，警察在场外试图阻止更多球迷进场。球迷因不能进入在场外与警方发生冲突，甚至有球迷燃烧垃圾。</p>
-<p>
-据西德意志广播电台报道，警方逮捕了40人。现场骚乱已恢复平静。整个欧洲杯赛事期间法国警方共逮捕1400人。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMaa?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本国会上院选举 自民党明显获胜</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E8%AE%AE%E4%BC%9A%E5%A4%A7%E9%80%89%E5%AE%89%E5%80%8D%E8%83%BD%E5%90%A6%E5%BE%97%E5%81%BF%E6%89%80%E6%84%BF/a-19388765" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本议会大选：安倍能否得偿所愿？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周日举行的日本参议院选举中，首相安倍晋三有望进一步扩大执政党在议会中的多数优势。而颇有意思的是，日本共产党可能成为其中最大的受益者。 (08.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E5%9B%BD%E4%BC%9A%E5%8F%82%E8%AE%AE%E9%99%A2%E7%89%B9%E5%88%AB%E5%A7%94%E5%91%98%E4%BC%9A%E9%80%9A%E8%BF%87%E5%AE%89%E4%BF%9D%E6%B3%95%E6%A1%88/a-18719360" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本国会参议院特别委员会通过安保法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本国会参议院特别委员会周四通过安保法案。执政党与在野党在参议院和平安全法制特别委员会展开激辩，有代表们拳脚互殴，场面混乱。 (17.09.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%97%A5%E6%9C%AC%E4%BC%97%E8%AE%AE%E9%99%A2%E6%89%B9%E5%87%86%E4%BA%89%E8%AE%AE%E5%AE%89%E5%85%A8%E6%B3%95%E6%A1%88/a-18587848" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">日本众议院批准争议安全法案</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>日本首相安倍晋三希望赋予该国“集体自卫权”。如今，众议院批准了相关的安全法案。但宪法专家和许多民众并未信服。 (16.07.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）日本自民党在周日举行的国会上院选举中再次巩固了多数地位，这是日本NHK电视台在当日关闭选举站之后经过调查得出的结论。正式的统计结果公布后，才知道执政联盟以及保守党在上院的势力是否达到了三分之二的多数，而修改和平宪法即告别其中的第9条款需要议会的三分之二多数才能通过。日本宪法第9条禁止日本使用武力威胁或者诉诸武力解决国际争端。</p>
-<p>
-目前，安倍在下院已拥有三分之二的多数支持。如果安倍在国会上、下两院均有超过三分之二多数的支持，修改和平宪法事宜就排除了主要障碍。为了赢得民心以获得议会选举的胜利，安倍推迟了将该国增值税从8%提升到10%的计划。而安倍最重要的政治目标是突破第二次世界大战之后形成的束缚日本军事与外交的格局，加强同美国的军事联盟。为达到这一目的，去年他在国内反对声浪高涨的情况下，依然通过了新的《安保法》，使得日本军队战后首次可以直接参与海外武装冲突。但在本次选战中，安倍刻意不提修宪之事，而是宣布本次上院选举投票是对政府的经济政策进行的"公投"。</p>
-<p>
-因此，选举刚一公布可能的投票结果，自民党立即表态称，人民用手中的选票表达了他们对继续"安倍经济主义"的支持。</p>
-<p>
-为制止安倍的修宪主张，日本反对派民主党和共产党推举了共同的参选人同自民党角逐上院议员席位。但目前的调查显示，反对党落败。日本国会上院共有242个议席，本次选举志涉及其中的一半即121席。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
