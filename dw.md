@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙：中国在南海不享有“历史性权利”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）海牙国际法庭周二（7月12日）作出判决：中国在南海的海洋权利，不能超过《联合国海洋法公约》明文允许的范围；中国"九段线"的“历史性权利”主张与公约相违，没有法律基础；黄岩岛（<span class="st">Scarborough Shoal</span>）不能产生专属经济区或者大陆架；美济礁（Mischief Reef）、仁爱礁（Second Thomas Shoal）和渚碧岛（<span class="st">Subi Reef</span>）不能产生领海、专属经济区或者大陆架；美济礁和仁爱礁为菲律宾专属经济区和大陆架。</p>
+<p>
+在海牙国际法庭宣布仲裁结果后，中国官媒新华社报道称，"菲律宾南海仲裁案仲裁庭作出非法无效的所谓最终裁决，中国不接受、不承认"。</p>
+<p>
+不久前，菲律宾新上任的总统杜特尔特表示，如果判决结果对菲方有利，其将寻求与中国对话；反之，菲律宾将遵守判决。菲律宾外长也在上周五接受法新社采访时表示，马尼拉愿同北京共享南海资源。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394901/17935275" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17935275_401,00.jpg" alt="Chinesisches Meer Spratly Islands Territorialkonflikte"></a>
+
+</div> <p>
+北京对南中国海约90%的区域提出领土要求，并在官方地图中标出绵延至东南亚海域深处的"九段线"（由9条断续线组成的南海海域国界线）。菲律宾、越南等国同样对该海域提出主权要求。</p>
+<p>
+南中国海的渔业资源丰富，每年全球价值超过5万亿美元的货物运经此地。此外，南海战略意义重要，同时被认为蕴藏着大量油气资源。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNUm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">Bye-bye, 卡梅伦</a>
 </h2>
 <p>
@@ -343,7 +372,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁即将出炉 菲方提醒公民注意安全</a>
 </h2>
@@ -463,7 +492,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中锋会启幕     市场经济地位争议突出</a>
 </h2>
@@ -1041,45 +1070,6 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMkM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国赴南苏丹维和人员遇袭伤亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国防部11日在其网站发布消息称，南苏丹时间7月10日，"我赴南苏丹维和步兵营1辆装甲车在联南苏团总部营地执行难民营警戒任务时，突遭一发炮弹袭击，造成中国维和人员1人牺牲、3人重伤、3人轻伤。"</p>
-<p>
-国防部表示，事件发生后，中国军队立即启动应急机制，中国维和分队已经组织对伤员全力抢救，并进一步加强安全防范措施。</p>
-<p>
-7月7日，南苏丹总统基尔（Salva Kiir）和第一副总统马查尔（Riek Machar）的部队在首都朱巴（Juba）爆发冲突。据路透社援引该国卫生部消息人士的消息，截至目前，冲突已造成至少272人死亡。安理会就此于10日下午召开紧急会议。</p>
-<p>
-据联合国网站消息，安理会在会后发表声明称，以最强烈的措辞谴责这场不断升级的战斗，安理会同时对在袭击中遇难或受伤的中国和卢旺达维和人员的家人表示深切的同情与慰问。</p>
-<p>
-安理会成员敦促所有相关方立即停止战斗，并要求南苏丹总统基尔和第一副总统马查尔尽最大努力控制其部队，紧急结束战斗，预防暴力扩散，并真正致力于全面和立即落实和平协议，包括永久停火，并从朱巴撤出军队。</p>
-<p>
-声明还指出，安理会成员提醒所有各方联合国保护平民场地的民事性质，并强调袭击平民和联合国驻地及人员可构成战争罪。安理会成员表示准备好考虑增强联合国南苏丹特派团，以便南苏丹特派团和国际社会能够更好地预防和应对南苏丹的暴力。</p>
-<p>
-美国国务院周日也要求立即结束南苏丹的战斗，并下令从美国驻当地大使馆撤出非紧急人员。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19392010/19391927" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19391927_401,00.jpg" alt="Südsudan Präsident Salva Kiir und Vizepräsident Riek Machar" title="南苏丹总统基尔（右）和第一副总统马查尔（资料图片）"></a>
-<p>南苏丹总统基尔（右）和第一副总统马查尔（资料图片）</p>
-</div> <p>
-2011年建国的南苏丹是世界上最年轻的国家。基尔和马查尔之间的权力斗争在2013年底演变为武装冲突，造成大量民众流离失所。<br>
-　　<br>
-2015年，联合国威胁制裁后，基尔与反对派签署和平协议。联合国秘书长潘基文今年2月在朱巴与南苏丹总统基尔举行高级别会谈。基尔在会谈中向潘基文保证，将完全执行《解决南苏丹冲突协议》。马查尔于4月返回南苏丹，继续担任第一副总统。</p>
-<p>
-值得一提的是，马查尔在2014年接受德国之声采访时表示，他在和联合安理会使者的会谈中提到，中国应该停止对南苏丹进行军售，"我甚至就停止对南苏丹的一切军售致信中国国家主席习近平，以避免战争激化。他们（中国）应该通过不支持南苏丹政府军备，来支持和平。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-<br><br></p>
 <p>
 	<small> ============== 1天前</small>
 </p>
