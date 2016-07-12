@@ -40,7 +40,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中锋会启幕     市场经济地位争议突出</a>
 </h2>
@@ -65,6 +65,35 @@
 <p>
 容克和图斯克在此次访华之行中也将同中国领导层就"英国退盟"的后果交换意见。英国多数选民所要求的退盟预期会影响英国与中国这个全球第二大经济体之间的经济合作。专家们相信，退盟将消减中国投资人在英投资的热情。多年来，中国在英投资超过在任何一个其它欧盟成员国的投资；作为交换，英国在布鲁塞尔始终致力于制定和实施对华友好政策。</p>
 
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JNOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中峰会启幕     市场经济地位争议突出</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）欧盟理事会常任主席图斯克和欧委会主席容克抵达北京，出席本年度欧中锋会。周二（7月12日），峰会首天，中国总理李克强会晤欧盟代表团。经济议题居于为期两天峰会中心。观察家预期，有关是否现在就承认中国为市场经济体的争议亦是本届峰会议题。</p>
+<p>
+在2001年接纳中国为世贸组织成员时，西方国家曾向中国确认，至今年年底，承认中国为完全市场经济体。拥有这一身份后，中国将免予昂贵的反倾销诉讼。尽管从法律角度看，中国占据有利地位，但今年5月，欧盟议会以绝对多数表决通过反对承认中国为市场经济体议案。欧盟认为，暂时还必须设置针对中国廉价产品的保护机制。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394520/18550467" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18550467_404,00.jpg" alt="Chinesischer Premier Li Keqiang mit EU-Kommissionspräsident Juncker" title="欧中2015年度双边峰会（2015.6.29）"></a>
+<p>欧中2015年度双边峰会（2015.6.29）</p>
+</div>
+<p>布鲁塞尔指责中国，向欧盟市场倾销廉价钢，危及欧洲就业。欧洲制造业的代表今天指控说，廉价进口也扩展到了其它行业。欧洲钢业联合会发表一份声明称，中国的价格倾销不限于钢，欧洲的每一家生产厂商都会受到影响。欧洲钢业联合会敦促欧盟代表，在与中方的谈判中表现强硬。声明指出，仅铝业目前就有8万个工作岗位受到威胁。</p>
+<p>
+经济构成布鲁塞尔和北京之间关系的基础。欧盟是中国最大贸易伙伴，而中国又是欧盟仅次于美国的第二大贸易对象。双方相互依赖。不过，尤其是欧洲企业多年来抱怨中国市场难以进入、竞争条件不公平、缺乏透明性及法律安全。</p>
+<p>
+容克和图斯克在此次访华之行中也将同中国领导层就"英国退盟"的后果交换意见。英国多数选民所要求的退盟预期会影响英国与中国这个全球第二大经济体之间的经济合作。专家们相信，退盟将消减中国投资人在英投资的热情。多年来，中国在英投资超过在任何一个其它欧盟成员国的投资；作为交换，英国在布鲁塞尔始终致力于制定和实施对华友好政策。</p>
 <p>
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
@@ -988,90 +1017,6 @@ rechts
 <i>作者沈凌：德国波恩大学经济学博士，现执教于上海华东理工大学经济系。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JKoX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">平壤向欧洲系统性输出现代“奴工”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）路透社引述朝鲜人权欧洲联盟（European Alliance for Human Rights in North Korea）的消息称，这些带有"国家背景"的朝鲜劳工每天要工作10至12个小时，一周工作6天。收入中90%以上都必须汇回朝鲜。</p>
-<p>
-除了多数在波兰的造船厂、建筑公司和农场工作，还有一些朝鲜劳务输出人员在马耳他的旅游行业或者制衣厂工作。据朝鲜人权欧洲联盟统计，朝鲜劳工还在包括德国、意大利、奥地利和荷兰在内的欧盟其它国家工作。</p>
-<p>
-朝鲜驻波兰大使馆的工作人员否认朝鲜工人的工资遭政府抢夺。</p>
-<p>
-朝鲜使馆一名不愿透露姓名的工作人员说："这简直是胡说八道。没人抢他们的工资，他们干活赚钱都是为自己。"</p>
-<p>
-荷兰莱顿大学亚洲研究中心（LeidenAsiaCentre）周三（7月6日）公布了一份有关朝鲜劳工在波兰工作生活状况的调查报告。</p>
-<p>
-报告中称，金正恩政权利用在海外的朝鲜劳工赚取外汇以抵消联合国制裁构成的影响。</p>
-<p>
-联合国一份报告估测在海外工作的朝鲜人人数超过5万人，每年为朝鲜创造出12亿至23亿美元的外汇。不过一些专家对这些数据的真实性表示怀疑。</p>
-<p>
-朝鲜海外劳工多数在俄罗斯和中国工作，还有一部分人在非洲、中东等地区工作。</p>
-<p>
-朝鲜人权欧洲联盟负责人格兰丁宁（Michael Glendinning）说，由于薪酬高，欧盟国家对朝鲜劳工的吸引力更大。</p>
-<p>
-荷兰莱顿大学亚洲研究中心的报告引述了在欧盟境内以及在其它国家工作的朝鲜劳工的证词，同时对波兰的情况进行了实地考察，该中心还搜索了各类官方和非官方的数据。</p>
-<p>
-报告中提到2014年，一名在波兰造船厂工作的朝鲜电焊工在一场事故中全身烧伤面积高达95%，最终不治身亡。在调查过程中发生，雇主为这名朝鲜电焊工提供的工作服竟然是易燃材料做成的。调查人员还发现了一系列与安全规则不符的问题。</p>
-<p>
-因烧伤死亡的朝鲜工人生前每周工作时间长达70多个小时，而且还没有获得加班费。</p>
-<p>
-报告指出，海外朝鲜劳工通常都没有签署正式的工作合同或者得不到工资单。他们必须上交护照，行动还会受到诸多限制，受人监视以及定期参加思想学习。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%B7%A5%E5%87%BA%E5%9B%BD%E8%B5%9A%E5%A4%96%E6%B1%87%E9%81%AD%E5%89%A5%E5%89%8A/a-19181206" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">朝鲜劳工出国赚外汇遭剥削</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>数名曾在海外打工的朝鲜人诉说了自己在国外工作时受到的血汗剥削及艰辛。尽管在国外讨生活并不容易，他们仍认为“总比留在朝鲜好”。 (17.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%81%94%E5%90%88%E5%9B%BD%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%B7%A5%E6%B5%B7%E5%A4%96%E4%B8%BA%E5%B9%B3%E5%A3%A4%E8%B5%9A%E5%A4%96%E6%B1%87/a-18320490" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">联合国：朝鲜劳工海外为平壤赚外汇</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>联合国朝鲜人权状况调查员周一表示，他将对约2万名朝鲜人在海外遭到奴役的指控进行调查，其工作地点主要在中国、俄罗斯和中东。 (17.03.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BA%BA%E6%9D%83%E7%BB%84%E7%BB%87%E5%91%BC%E5%90%81%E7%A6%81%E6%AD%A2%E6%9C%9D%E9%B2%9C%E5%87%BA%E5%8F%A3%E8%A1%80%E7%9F%BF%E4%BA%A7/a-17242682" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">人权组织呼吁禁止朝鲜出口"血矿产"</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>多名脱北者在朝鲜人权状况听证会中叙述了朝鲜的奴工们如何以血泪为国家赚取外汇。由于矿产不在联合国的制裁决议清单中，朝鲜政府得以“钻空子”利用出口矿物资源提高收入。 (20.11.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-朝鲜人权欧洲联盟负责人格兰丁宁在接受路透社采访时说："我们看到的就是一个向海外输出的'迷你平壤'。他们向欧盟输出践踏人权的例子，而我们却对此宽宏大量。"</p>
-<p>
-莱顿大学亚洲研究中心统计，2008年至2015年间，波兰向朝鲜签发的工作许可为2783件。今年波兰开始停止向朝鲜签发工作许可。</p>
-<p>
-朝鲜官方在向海外派遣劳工前会严密地审查海外务工叛逃的风险。只有那些已经结婚生子的朝鲜人才有可能被派到海外工作，在国内的家人实际上就成为了"人质"。</p>
-<p>
-有一部比较新的纪录片就是讲述在波兰船厂和建筑业工作的朝鲜工人的生活。但是在影片中，这些工人不得与电影制作人说话。</p>
-<p>
-一名在俄罗斯工作期间叛逃的朝鲜工人说，自从他变节后，他的家庭就被"毁坏"了。</p>
-<p>
-报告中称，朝鲜海外劳工的人数有增长的趋势。报告指出："朝鲜创造出这个新的且复杂的方法，向中国、卡塔尔、波兰或者荷兰输出他们的工人，以此努力维持在崩溃边缘的朝鲜经济。"</p>
-<p>
-2016年"全球奴役指数"公布的数据显示，全世界范围内的奴工数量高达4600万。而朝鲜是奴工比例最高的国家，平均每20个朝鲜人当中就有一人处于现代奴隶状况。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
