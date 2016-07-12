@@ -17,6 +17,21 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙作出判决：中国在南海不享有“历史权益”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）海牙国际法庭周二（7月12日）作出判决，中国"九段线"的主权主张没有法律基础，美济礁和托马斯浅滩以外200海里不属于中国的专属经济区。中国侵犯了菲律宾渔民在斯卡伯勒浅滩的传统捕鱼权。海牙同时表示，自己对中国的"九段线"主张，有司法管辖权。</p>
+<p>
+在海牙国际法庭宣布仲裁结果后，中国官媒新华社报道称，"菲律宾南海仲裁案仲裁庭作出非法无效的所谓最终裁决，中国不接受、不承认"。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNRx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IMF促意大利加紧整顿金融业</a>
 </h2>
 <p>
@@ -890,70 +905,6 @@ rechts
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMYZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20国贸易部长：铲除保护主义 促进跨境投资</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在全球经济发展疲软的背景下，G20国贸易部长希望大力提振贸易发展，铲除保护主义。会议闭幕式公布的联合声明要求制定全球投资政策，支持全球通行的贸易指导原则。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E4%B8%AD%E6%8A%95%E8%B5%84%E5%8F%8C%E8%BE%B9%E8%B0%88%E5%88%A4-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E5%AF%B9%E5%8C%97%E4%BA%AC%E8%A1%A8%E7%A4%BA%E4%B8%8D%E6%BB%A1/a-19385338" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美中投资双边谈判 华盛顿对北京表示不满</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>美国贸易代表弗罗曼周三晚间表示，在美中投资贸易协定的双边谈判中，中方提出的最新建议“与可接受方案相去甚远”。不过他同时也保证，同北京方面的接触将继续进行。此外，弗罗曼还建议英国加入跨太平洋战略经济协议。 (07.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/c20%E4%BC%9A%E8%AE%AE%E9%97%AD%E5%B9%95-%E5%90%81%E5%85%A8%E7%90%83%E9%99%A4%E8%B4%AB%E7%BB%BF%E8%89%B2%E5%8F%91%E5%B1%95/a-19380778" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">C20会议闭幕 吁全球除贫、绿色发展</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2016年C20在中国青岛闭幕。会议发表联合公报，呼吁全球致力于消除贫困、绿色发展和创新。
-(06.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/c20%E5%BC%80%E5%B9%95-%E5%8C%97%E4%BA%AC%E4%B8%BA%E4%B8%A5%E6%A0%BC%E7%AE%A1%E6%8E%A7ngo%E8%BE%A9%E6%8A%A4/a-19378470" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">C20开幕 北京为严格管控NGO辩护</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>为本年度二十国集团峰会G20做铺垫的二十国集团民间社会会议C20今天在中国海滨城市青岛开始举行。北京高层人士在开幕讲话中为中国制定《境外非政府组织境内活动管理法》辩护。 (05.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-联合声明写道，"全球经济在继续复苏，但仍不平衡，同我们希望的出现一个强有力、持续性且平衡发展的经济有很大距离。""我们需要付出更多努力，以达到全球发展、稳定及繁荣的目标。"</p>
-<p>
-全球贸易保护主义问题曾为本次会议投上阴影，尤其中国对此表示了很大忧虑。中国的钢铁工业虽堪称强大，但也面临产能过剩等一系列严重问题，在国内经济持续下行的背景下，中国钢铁工业需要大量出口以转嫁国内的危机，但这样的做法招致其他国家提出"价格不公"以及"不公平竞争"等指责。</p>
-<p>
-一名参与会议的不愿透露姓名的高层官员说，G20贸易部长们在两天期间探讨了钢铁业产能过剩的问题，但他们认为没有必要为解决这个问题作出新的决议。这名高层官员不愿说出更多不能外传的细节。</p>
-<p>
-世界银行今年6月向下修改了今年度的发展预期，从1月的2.9%修改到6月的2.4%。而中国今年第2季度的经济增长很可能完不成预期的6.7%的目标。下周五将正式公布今年第2季度的增长数据。</p>
-<p>
-路透社的报道指，会议联合声明也反映出中国的忧虑，中国担心被单独批评并为全球价格系统的崩溃承担责任。联合声明指出，钢铁领域以及其他工业行业的产能过剩是"一个全球性议题，需要集体应对"，而政府补贴以及其他支持会扭曲竞争。</p>
-<p>
-美国曾是中国产能过剩最主要的批评者，美方称，他们的呼吁还没有能够解决问题。美国贸易代表弗罗曼（Michael Froman）此前在另一项声明中说，G20贸易部长如今"加入到呼吁铲除造成产能过剩根本原因的大合唱，这对发展中国家和发达国家都有利"。</p>
-<p>
-中国贸易官员不断强调，中国是过度打击倾销的受害者，这些对中国实施倾销制裁的国家没有将中国工业的高效率以及生产成本考虑进去。</p>
-<p>
-与会贸易部长们通过的《G20全球贸易增长战略》特别解释了包括降低贸易成本、促进贸易融资以及刺激相关服务的内容。会议通过的《G20全球投资指导原则》则呼吁各国政府在过境投资中避免贸易保护主义，为方便投资建立"不歧视、透明以及可预测性"的机制。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<br><p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
