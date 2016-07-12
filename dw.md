@@ -71,7 +71,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中峰会启幕     市场经济地位争议突出</a>
 </h2>
@@ -100,7 +100,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JN2N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕着“考拉就是考拉”的谜团</a>
 </h2>
