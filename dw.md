@@ -17,6 +17,95 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNrP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾不接受南海仲裁结果</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E4%B8%BB%E6%9D%83%E5%92%8C%E6%9D%83%E7%9B%8A%E4%B8%8D%E5%8F%97%E4%BB%B2%E8%A3%81%E5%BD%B1%E5%93%8D/a-19395485" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E4%BB%8A%E6%97%A5%E5%87%BA%E7%82%89-%E8%8F%B2%E6%96%B9%E6%8F%90%E9%86%92%E5%85%AC%E6%B0%91%E6%B3%A8%E6%84%8F%E5%AE%89%E5%85%A8/a-19394521" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁今日出炉 菲方提醒公民注意安全</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在南海仲裁结果出炉的当日，北京的舆论势头不减，再次批评仲裁案“滥用国际法”。菲律宾方面则提醒该国在华公民，注意人身安全，避免参与政治讨论。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）南海仲裁案结果12日出炉，海牙常设仲裁法院判定，中国大陆在9段线范围内主张的历史权利没有法律依据，而南沙群岛的所有海上地物，包括太平岛在内均为"岩礁"。</p>
+<p>
+对于南海仲裁案的结果，台湾总统府在12日晚间发出声明，表示绝不接受，并主张此仲裁判断对中华民国不具法律拘束力。总统府强调，南海诸岛及其相关海域主权属于中华民国所有，中华民国绝对会捍卫国家的领土与主权，也不让任何损害我国家利益的情形发生。</p>
+<p>
+<b>太平岛是"礁"？</b></p>
+<p>
+此前，蔡英文政府就一再重申会维护太平岛的主权；前总统马英九更亲自登岛，在2015年提出"南海和平倡议"，并用其他行动来证明太平岛是岛；所以消息传来，台湾朝野还是一片错愕。立法院各党团一致认為，政府必须重申太平岛的主权地位，也呼吁相关单位要做好冲突准备。</p>
+<p>
+前总统马英九将在14日举行的中华民国国际法学会中发表他对仲裁结果的看法。一般认为，他会强烈抨击仲裁结果。</p>
+<p>
+有媒体甚至传出，原定14日赴南海进行巡弋任务的海军康定级舰，因此将提前一天，也就是13日出发。蔡英文总统将登舰，对官兵发表精神讲话，以彰显台湾政府的立场。</p>
+<p>
+<b>太平岛暂"维持现状"</b></p>
+<p>
+新台湾国策智库副执行长林廷辉接受德国之声访问时称，太平岛应该暂时不受影响。林指出，海牙的判决标准是一定要有人民居住才算岛（军队或海巡队驻守不算）。所以，未来台湾可以考虑让平民移居太平岛。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396291/19292584" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19292584_401,00.jpg" alt="Taiwan Präsident Ma Ying-jeou" title="台湾前总统马英九2016年1月到访太平岛"></a>
+<p>台湾前总统马英九2016年1月到访太平岛</p>
+</div> <p>
+南华大学国际事务与企业学系副教授孙国祥在接受德国之声访问时指出，太平岛是"岛礁"，对民进党政府而言，其实不是太坏的事。因为如果太平岛是"岛"，则投射出的200海里专属经济区，将与菲国巴拉旺岛的200海里专属经济区重叠，并且会涵盖部分大陆、菲律宾和越南实质占领的岛礁。区域紧张情势，势必升高。 再者，如果太平岛是岛，那么，太平岛是"中国台湾省"的岛吗？这将碰触"一个中国" 原则，民进党一定不能接受，只怕会衍生更多、更棘手的问题。</p>
+<p>
+<b>U</b><b>型线没法律依据？</b></p>
+<p>
+不同于对太平岛的明确表态，蔡政府对"U型线"（大陆称9段线；台湾称11段线）没有特别的说法。其实，在此之前蔡英文政府从未触及 "U型线"。学者观察认为，一方面可能民进党政府有附和美国、不想得罪美国的意思。二来，也可能不想继承国民党的思维，再者也可能认为"U型线"在法理上不是太站得住脚，所以，蔡政府避免对此明确表态，甚至因此被外界质疑有淡化乃至放弃"U型线"的可能。</p>
+<p>
+林廷辉称，仲裁法庭对"U型线"的判决不太令人意外。他说："台湾历代政府其实对9段线只有立场宣誓的部分，官方却从未对9段线做出明确的表述，特别是有关海洋区域的部分"。 林廷辉称，1947年的确有"南海诸岛位置图"的存在，但在此图中，只标示岛礁的名字和位置。除此之外，没有更具体、更有说服力的证据显示中华民国拥有中沙、南沙和西沙群岛的主权。</p>
+<p>
+<b>南海政策</b> <b>新旧政府不同</b></p>
+<p>
+前总统马英九的南海政策非常明确，即"搁置争议、共同开发"，让各国同享丰富海洋资源，转变南海成为"和平之海"。尽管蔡英文总统在520就职演说，也主张南海问题应"搁置争议、共同开发"，但从蔡英文历次有关南海问题的发言来看，其南海主张其实和国民党不同，特别是在"U型线"的议题上。</p>
+<p>
+如果放弃了"U型线"，相当程度就等于放弃南海诸岛。因此，蔡政府虽然心里可能不想继承"U型线"，但在对外说法上不得不小心翼翼，尽量闪躲，无非不想引起北京的不悦，使得两岸关系进一步恶化，而且绝对要避免被大陆解释为具有"台独"的倾向。</p>
+<p>
+过去许多民进党人士曾公开提出执政后要放弃南海诸岛，如今执政了，这样的声音明显降低；媒体还曾报道，北京担心，一旦仲裁案结果否定"U型线"，蔡政府可能将太平岛租借给美军使用，使得美国有更多机会干涉南海及两岸事务。林廷辉笑称，这是假命题，根本不存在，因为这样做只会引起两岸关系的紧张，蔡英文政府不会这么做。</p>
+<p>
+<b>两岸在南海合作？</b></p>
+<p>
+仲裁出炉后，大陆国台办呼吁两岸民众"有责任共同维护南海领土主权和海洋权益，共同维护中华民族整体和根本利益"。之前，大陆也曾多次希望台湾和大陆在南海议题上合作，部分台湾学者也附议北京的想法，比如两岸合组舰队巡视南海。孙国祥指出，这样的提议不切实际，因为到时军舰是要挂中华民国国旗还是中华人民共和国的旗帜。此外，台湾军舰所使用的武器大部分是美国制造，美国一定不乐意让他的武器如此曝光，而对台湾强力施压。</p>
+<p>
+蔡政府对这样的建议显得兴趣缺缺，学者分析，一来蔡英文政府不愿与北京有更多的接触，二来，如果两岸在此议题上合作，只怕会招致美、日和南海各国的猜忌和不安，三来，此合作对台湾没有实质的好处。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNqU?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：赵威微博揭露了什么？</a>
 </h2>
 <p>
@@ -613,7 +702,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁即将出炉 菲方提醒公民注意安全</a>
 </h2>
@@ -733,7 +822,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中锋会启幕     市场经济地位争议突出</a>
 </h2>
@@ -1049,46 +1138,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JN0Y?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">报告：中国跨国企业透明度有待改进</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）位于柏林的透明国际（Transparency International）组织周一（7月11日）发布报告称，来自新兴市场、活跃在185个国家的100家企业中，四分之三在透明度方面表现不佳。</p>
-<p>
-报告称，这凸显跨国企业亟须加强打击腐败。</p>
-<p>
-报告称，中国企业表现不如人意，原因是反腐政策、程序不力或缺失。印度表现最佳，其19家企业在公司结构、股权结构方面较为透明，这要归功于该国强有力的立法。</p>
-<p>
-报告称，中兴（ZTE）是唯一得分在前25名的中国企业。表现尚佳的中国企业还有联想、利丰集团和中国水电建设集团。</p>
-<p>
-报告共列入37家中国企业。其它中国企业还包括中国交通建设股份有限公司、华为、中国国际海运集装箱集团、比亚迪、阿里巴巴、中国铁路建设有限公司、兖州矿业、包钢、上海电气、中国铝业、腾讯、海尔、塞维太阳能、中联重科、中远集团、中石油、中海油、中石化、顺风清洁能源、鞍钢、中国五矿集团、中港集团、中国船舶重工集团、中国机械工业集团、吉利、中国建筑工程总公司、奇瑞、万向集团等。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="en" dir="ltr">NEW REPORT World's largest emerging market companies fail transparency test, risk corruption <a href="https://t.co/xSS7OpQs7N">https://t.co/xSS7OpQs7N</a> <a href="https://t.co/V9SG1HnxPV">pic.twitter.com/V9SG1HnxPV</a></p>— Transparency Int'l (@anticorruption) <a href="https://twitter.com/anticorruption/status/752385781147238400">2016年7月11日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-透明国际主席乌加兹（José Ugaz）发表声明称，来自新兴市场的大型企业严重的不透明问题令人质疑：私有经济领域对于在其开展业务的国家打击腐败、克服贫困、减少不平等究竟有多大的兴趣。</p>
-<p>
-今年4月曝光的"巴拿马文件"揭露使用离岸皮包公司避税、洗钱的行为。</p>
-<p>
-透明国际的报告对来自15个新兴市场的100家企业进行评估。总体得分情况不及上次于2013年的调查。这15个国家是：阿根廷、巴西、智利、中国、埃及、匈牙利、印度、印尼、马来西亚、墨西哥、南非、俄罗斯、泰国、土耳其和阿联酋。</p>
-<p>
-报告从三个方面评估一家企业打击腐败的努力。这包括有关禁止行贿等方面的政策、公开企业和股权结构以及公开在所运作国家的纳税额等关键性的财政信息。</p>
-<p>
-报告的撰写者表示，相关信息取自企业网站等公开信息来源。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
