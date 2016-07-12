@@ -17,6 +17,32 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNmN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意大利两火车迎面相撞 死伤惨重</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 发生事故的两列火车各自拥有4节车厢，均由私营铁路公司Ferrotramviaria运营。目前，仍然有部分乘客被困车内，救援人员正在全力作业。事发时两列火车具体的载客人数暂时还不清楚。</p>
+<p>
+当地警察部门长官津加罗(Riccardo Zingaro)对意大利安莎通讯社表示，部分车厢严重挤压变形，救援人员不得不从金属残骸中艰难地将伤者救出。科拉托镇(Corato)镇长则说，事发现场惨状堪比空难。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19395979/19395483" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19395483_404,00.jpg" alt="Italien Apulien Andria Mehrere Tote nach Zusammenstoß von zwei Zügen " title="堪比空难现场"></a>
+<p>"堪比空难现场"</p>
+</div> <p>
+德广联前方记者报道，意大利南部近日来正遭遇35度的高温天气，这进一步加大了救援工作的难度，许多消防员以及警察也都面临中暑的威胁。</p>
+<p>
+事故原因目前还不清楚。调查人员并没有排除人为疏失的可能性。按照安全规程，两列火车在单线铁路会车时，其中一列必须先在火车站等候，待反方向的列车进站、并收到绿灯信号后，才能驶出车站。意大利总理伦齐已经批示要求尽快查出事故原因。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNeP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁案 各方反应不一</a>
 </h2>
 <p>
@@ -248,7 +274,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙作出判决：中国在南海不享有“历史权益”</a>
 </h2>
@@ -615,7 +641,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁当日 中国官媒再批“闹剧”</a>
 </h2>
@@ -1033,56 +1059,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JMsc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中欧峰会将谈些啥？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中欧峰会召开前一天，欧盟贸易委员马尔斯托姆（Cecilia Malmstrom)本周一在北京的对外经贸大学发表演讲，呼吁在讨论双边自由贸易协议之前让欧洲企业在中国获得类似于中国企业在欧洲享受的贸易准入。</p>
-<p>
-<b>呼吁与批评</b></p>
-<p>
-她说，欧盟28个成员国支持北京2013年做出的加强经济市场化发展的承诺，但迄今未能看到显著进步。"自由贸易区进步有限或被抛之脑后，我们仍然担心知识产权的贯彻以及对欧盟商业的歧视。"马尔斯托姆还指出，中国在国家安全法规，非政府组织法规以及网络安全方面有退步，中国"司法和管理体系的可预见性及透明度"仍然令人担心。在批评中国限制律师和网络自由的同时，马尔斯托姆强调，"将中国推向发展新阶段需要法治成为其中的一部分"，需要推动言论自由。<strong></strong></p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19392522/19083818" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19083818_404,00.jpg" alt="Belgien PK Cecilia Malmström EU Kanada CETA" title="欧盟贸易委员马尔斯托姆（Cecilia Malmstrom)"></a>
-<p>欧盟贸易委员马尔斯托姆（Cecilia Malmstrom)</p>
-</div>
-<p></p>
-<p>
-<b>投资欧盟基金缓和关系</b></p>
-<p>
-据路透社报道，欧盟官员表示，中国预计将在中欧峰会上兑现向欧盟新的基础设施基金投资20亿欧元的承诺--中国对该基金没有直接的话语权，这一姿态一定程度旨在缓和中欧双方在其它议题上的紧张关系。从
-<a href="http://dw.com/zh/%E6%AC%A7%E6%B4%B2%E5%B7%A5%E4%BA%BA%E6%80%A5%E4%BA%86-%E4%B8%8D%E6%BB%A1%E4%B8%AD%E5%9B%BD%E9%92%A2%E9%93%81%E5%80%BE%E9%94%80/a-19049084">中国大量出口钢铁</a>到南海问题，欧盟都对其第二大贸易伙伴存有戒心。</p>
-<p>
-欧委会主席容克2014年11月上任后提出价值3150亿欧元的欧洲战略投资基金计划，但该计划一直受到质疑。在2015年的年度中欧峰会上，中国总理李克强表示中国愿意同欧洲战略投资计划对接，在基础设施共建上取得突破。一名不愿透露姓名的欧盟官员向路透社表示："中国有很多流动资金，需要参与投资。我们明确表示，中国对欧洲基金虽然没有发言权，但中国银行可以期待从贷款中获得回报。"</p>
-<p>
-<b>你来我往</b></p>
-<p>
-中国对欧盟基础设施基金的投资也将标志着中欧经济关系的加深。先前，欧盟各国不顾华盛顿的不快签署加入中国领导的亚投行。该行的创建被视为中国争取更大影响力的所谓"支票外交"的一部分。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19392522/18550460" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18550460_404,00.jpg" alt="Chinesischer Premier Li Keqiang mit EU-Kommissionspräsident Juncker" title="中国总理李克强2015年6月29日访问布鲁塞尔并与欧委会主席容克会晤"></a>
-<p>中国总理李克强2015年6月29日访问布鲁塞尔并与欧委会主席容克会晤</p>
-</div> <p>
-欧盟官员还期待，中国对欧盟基础设施基金的投资很快能够冲向100亿欧元大关。而这将取决于欧盟如何对中国的一带一路倡议提供支持。</p>
-<p>
-中国官员向路透社表示，中方最初的投资承诺是资金应该用在中国公司，比如华为参与的欧洲高科技基础设施项目上。但布鲁塞尔方面则坚持，该基础设施基金是由欧委会和欧洲投资银行全权控制，应该由它们进行项目选择。</p>
-<p>
-从2007年以来，欧洲的基础设施投入减少了15%。从机场到宽带网络，欧盟项目捉襟见肘，很难获得资金。欧盟官员期待中国的投资能够带动其它新兴市场到欧洲投资，而欧盟基础设施基金能成为"婚姻介绍所"，替投资者找到回报丰厚的欧洲项目。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
