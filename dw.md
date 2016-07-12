@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNsC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：判决否定了中国在南海的最基本诉求</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E4%B8%BB%E6%9D%83%E5%92%8C%E6%9D%83%E7%9B%8A%E4%B8%8D%E5%8F%97%E4%BB%B2%E8%A3%81%E5%BD%B1%E5%93%8D/a-19395485" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E7%BB%93%E6%9E%9C-%E5%8F%B0%E6%B9%BE%E4%B8%8D%E6%8E%A5%E5%8F%97/a-19396291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾不接受南海仲裁结果 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾向海牙常设仲裁法庭提出的"南海仲裁案"今日宣布结果，台北方面表示无法接受。学者分析仲裁结果对台湾的影响。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><b>德国之声：国际仲裁法庭周二宣布了菲律宾提交的南海案的裁决。中国遭受挫败？</b></p>
+<p>
+<b>孔弼永：</b>是的，而且程度比挫败更严重。裁决比预期的更苛刻。判决否定了中国在南海问题上最基本的诉求。此外它指出，中国在南海的行为，比如人工修筑岛屿，违背了自己面对《联合国海洋法公约》承担的责任与义务。</p>
+<p>
+<b>德国之声：中国此前拒绝参与国际仲裁法庭，现在又迅速拒绝了法庭的裁决。这意味着什么？</b></p>
+<p>
+孔弼永：中国拒绝裁决，而不是遵守游戏规则，实际上是在说，"我们不遵守自己也签署了的多国协定。"而如此明确的表态，这在中国还是第一次。这同我们的希望形成矛盾：我们一直希望越来越多地将中国融入世界秩序。</p>
+<p>
+<b>德国之声：这是中国咄咄逼人架势的又一例子。从地缘战略看，判决对当地有什么影响？冲突会进一步加剧吗？</b></p>
+<p>
+孔弼永：事态的背后是美国同中国之间进行的较量。他们都会进一步加强对该地区的控制和影响力 ，这将使冲突成为影响该地区的重要因素，很危险。在某些区域，中国同美国的海军都同时存在，他们相互对峙，不排除武力升级的可能。</p>
+<p>
+对欧洲而言可以扮演建设性角色，尝试避免局势的升级，找到解决冲突的更多渠道。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396340/18586377" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18586377_404,00.jpg" alt="Björn Conrad EINSCHRÄNKUNG" title="孔弼永（Björn Conrad）"></a>
+<p>孔弼永（Björn Conrad）</p>
+</div> <p>
+<b>德国之声：您认为，这是美国同中国之间的冲突。中国一贯强调，同在南海有主权声索的</b><b>5</b><b>个国家，在双边对话的基础上解决矛盾。这是解决问题的途径吗？或者美国必须参与进来？</b></p>
+<p>
+孔弼永：对中国而言，双边对谈是最理想的战略。在双边谈判桌旁，中方作出的建议很难被对方驳回。比如同菲律宾的双边谈判，中国可以提供建筑援助，扩展硬件设施，以及提供给菲律宾其它需要的东西，菲律宾也就越来越难以在中国面前坚持原先的立场。这将是中国从今以后双边谈判战略的一个组成部分。</p>
+<p>
+<b>德国之声：中国会惩罚挑战其强势地位的国家吗？</b></p>
+<p>
+孔弼永：我想，中国会展开双重策略。一方面给予那些在南海有主权声索的国家经济援助，让它们放弃声索，或者至少减小音量，而同时继续加强在南海的活动，而这又会增加同美国的冲突。</p>
+<p>
+<b>德国之声：南中国海作为国际航道至关重要。这场冲突会怎样继续发展？</b></p>
+<p>
+孔弼永：仍然有解决冲突的途径。美国、中国以及所有在南海有主权声索的国家，都不真正希望冲突白热化，或者出现严重冲突，这将影响当地的经济利益，我想，仍然存在外交解决途径，这也应是欧洲扮演角色的地方。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNrP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾不接受南海仲裁结果</a>
 </h2>
 <p>
@@ -853,7 +929,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中峰会启幕     市场经济地位争议突出</a>
 </h2>
@@ -882,7 +958,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JN2N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕着“考拉就是考拉”的谜团</a>
 </h2>
@@ -1104,40 +1180,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JN23?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁前  越南又批中国</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）越南广义省搜救机构发言人Phan Van On周一（7月11日）表示，中国船只周六在有主权争议的帕拉塞尔群岛（Paracel Islands/中国称西沙群岛，越南称黄沙群岛）附近撞击越南两艘渔船，一艘被撞沉，另一艘则最终被渔民成功援救。</p>
-<p>
-这名发言人还说，两艘中国船只不但撞击了越南渔船，还试图阻碍救援行动。他向德新社强调，这一冷酷无情的行为应该受到谴责。中国方面尚未对此事作出回应。</p>
-<p>
-近年来，中国和越南船只多次在有争议的海域发生冲突。上一次是今年3月，越南方面称，一艘越南渔船遭遇中国海警的攻击和抢劫。</p>
-<p>
-中国声称对南海绝大部分区域拥有主权。而菲律宾、越南、马来西亚、台湾和文莱均声称对南海享有部分主权，其声索区域同中国的有重叠之处。最近数周里，北京进行了旨在低调处理仲裁结果的宣传攻势。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19393107/15888528" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15888528_401,00.gif" alt="Karte Südchinesisches Meer Besitzanspruch China" title="中国声称对南海绝大部分区域拥有主权"></a>
-<p>中国声称对南海绝大部分区域拥有主权</p>
-</div> <p>
-2013年1月，菲律宾根据《联合国海洋法公约》关于争端的解决以及附件七关于仲裁程序的规定，就南海岛礁争议向海牙国际法院单方面提起南海仲裁案。中国再三强调对此仲裁的态度是：不参与、不接受。</p>
-<p>
-菲律宾主要希望澄清，中华人民共和国对南中国海的领土主张具有什么样的法律地位。但海牙国际仲裁法庭本周二将不会判决，有争议的岛礁到底属于哪国。</p>
-<p>
-根据《
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88qa/a-19339726">联合国海洋法公约</a>》规定，仲裁法庭的裁决对争议双方都具约束力。依该公约附件七规定，裁决是最终的，不可抗辩的。纯从理论上来说，两国均须承认并遵守裁决。但实际上，海牙国际仲裁法庭并不具备执行裁决的可能性。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
