@@ -45,7 +45,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁即将出炉 菲方提醒公民注意安全</a>
 </h2>
@@ -105,7 +105,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNSH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缠讼不断 香港六四纪念馆闭馆</a>
 </h2>
@@ -196,7 +196,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNOq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧中峰会启幕     市场经济地位争议突出</a>
 </h2>
@@ -225,7 +225,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JN2N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕着“考拉就是考拉”的谜团</a>
 </h2>
