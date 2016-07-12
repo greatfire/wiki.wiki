@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：付之东流</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)<strong>德国《日报》</strong>以"给北京的一记耳光"为题，认为中国现在也成为了一个傲慢的大国，只在对自己有利的时候认可国际法。"固然，仲裁法庭是否对此事具有管辖权，在国际法层面存在争议。即便在这起案件中，北京的立场并非一无是处，但是中国却是以强国的形象在同弱小的菲律宾进行权力的较量。在当地的较量中，中国可能胜出，但将付出巨大的代价。这并不明智。小国菲律宾现在从巨人中国手中赢得了一分，而北京则挨了一记耳光。这有可能导致中国立场更加强硬，北京也总喜欢强调自己是美国遏制中国政策的受害者。但是，现在其实有必要转变一下思路。"</p>
+<p>
+作者接着指出，对于崛起的中国而言，南海争端其实是一场同美国的地缘政治较量，目的是将美国军事力量排挤出南海地区；在这一过程中，北京无视邻国的利益，导致后者投向华盛顿的怀抱，而非以相互妥协的态度建立互信。"偏偏是美国，这一从来在南海地区无所顾忌、也至今没有批准联合国海洋法公约的国家，现在可以扮演起海上自由捍卫者、甚至国际法捍卫者的角色。这一现实，也意味着中国在该地区的失败。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19396441/19068539" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19068539_404,00.jpg" alt="China Spratly-Inseln Luftaufnahmen von chinesischen Radar-Anlagen " title="中国是否会出于报复，再扩建几个岛礁？"></a>
+<p>中国是否会出于报复，再扩建几个岛礁？</p>
+</div> <p>
+<strong>奥地利《新闻报》</strong>则以"这样的中国不会被视为领导全球的大国"为题，评论指出："北京想通过不承认裁决的方式，开启一个先例：违背一个如此强大国家意愿的裁决，是无法有效执行的。而裁决之后中国作出怎样的反应，则能显现出中国的发展方向：究竟是成为一个全球性的领军国家，还是成为一个会以单边手段对付邻国的超级霸权。如果中国总是强调强者的权益，那中国人在亚洲地区就无法受欢迎，反而会让美国人以保护者的身份来到亚洲的竞技场。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E4%B8%BB%E6%9D%83%E5%92%8C%E6%9D%83%E7%9B%8A%E4%B8%8D%E5%8F%97%E4%BB%B2%E8%A3%81%E5%BD%B1%E5%93%8D/a-19395485" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%88%A4%E5%86%B3%E5%90%A6%E5%AE%9A%E4%BA%86%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E7%9A%84%E6%9C%80%E5%9F%BA%E6%9C%AC%E8%AF%89%E6%B1%82/a-19396340" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：判决否定了中国在南海的最基本诉求</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三国际仲裁法庭宣布了南海一案的判决之后，德国墨卡托中国研究中心（MERICS）研究领域副总裁孔弼永（Björn Conrad）接受了德国之声的采访。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<strong>《法兰克福汇报》</strong>则以"北京挨了一记重击"为题，评论指出："对于菲律宾而言，这次裁决结果是一个重大胜利。对于中国而言则是一记重击。裁决说明，没有国家可以凌驾于国际法之上，就算是大国或者军事强国也不行。而在裁决之后，艰难的时刻才刚刚开始。北京是联合国海洋法公约的签署国，因此该裁决也对其具有效力。但是，仲裁庭并没有任何手段能够落实裁决。而且，北京政府从一开始就明确表示不会接受裁决。中国现在更可能以激化争端的方式进行回应，比如再扩建一个岛礁，或者设立南海防空识别区。"</p>
+<p>
+作者笔锋一转接着指出，裁决其实也释放了一个信号，"不仅仅是针对中国，也针对那些现在感到更有底气的邻国。中国现在被视作是故意蔑视国际法的国家，但对于北京而言，国家利益始终比国家形象更为重要，在领土与主权问题上尤为如此。"</p>
+<p>
+<strong>德国《商报》</strong>的评论则写道："北京希望，东南亚邻国能够将其视为开放的经济大国。通过'一带一路'、亚投行等项目，北京将为周边地区进行投资。但是，在领土争端中的强硬语气，让上述努力付之东流。海牙仲裁庭公布裁决结果后，北京方面的反应再好不过的体现了这一点。对于北京而言，这桩仲裁案可谓是双重失败。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNsC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：判决否定了中国在南海的最基本诉求</a>
 </h2>
 <p>
@@ -1086,89 +1147,6 @@ rechts
 </div>
 <p>
 周一晚些时候，保守党内竞选委员会主席布拉迪(Graham Brady)已经对外界表示，党魁以及首相的竞逐"很快就会结束"，不会像原先计划的那样再持续9个星期。</p>
-<p>
-在英国退欧公投前，内政大臣梅一直表态支持英国留在欧盟内。而在公投结果揭晓后，梅则一再表示，她不会允许就脱欧议题举行第二次公投；她还强调，她不会寻求通过"走后门"的方式让英国重新加入欧盟。</p>
-<p>
-<b>工党也要换党魁</b></p>
-<p>
-此外，在野的英国工党也将在近期确认新的党魁人选。下议院议员伊格尔(Angela Eagle)已经正式向现任党魁科尔宾(Jeremy Corbyn)提出了挑战。伊格尔指责科尔宾在公投前只是半心半意地为留欧阵营作宣传，并认为后者缺乏领导能力。工党议员已经对科尔宾提起了不信任案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JN3V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">竞争者退出 梅周三出任首相</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 李德森(Andrea Leadsom)说，她感到自己并没有获得足够的支持去领导一个稳定的政府。按照原先的计划，保守党应在9月9日之前在李德森和梅(Theresa May)之间选出新党魁，并以首相身份领导组建内阁。</p>
-<p>
-而英国首相卡梅伦(David Cameron)则在同一天下午宣布，将在本周三辞去首相一职，并正式由梅接任。在6月23日的全民公决中，英国民众投票决定退出欧盟；卡梅伦此前一直表态支持英国留在欧盟。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19393197/19386807" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19386807_401,00.jpg" alt="Kombobild Theresa May und Andrea Leadsom " title="李德森（左） 与梅"></a>
-<p>李德森（左） 与梅</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E4%B8%8B%E4%B8%80%E4%BD%8D%E5%A5%B3%E9%A6%96%E7%9B%B8%E5%A7%93%E6%A2%85%E8%BF%98%E6%98%AF%E5%A7%93%E6%9D%8E/a-19386952" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国下一位女首相姓梅还是姓李？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>时隔20多年，英伦三岛的沉浮将再次主导在一位女性手中。英国内政大臣特里莎·梅和能源国务大臣安德雷亚·李德森纷纷闯入最终首相竞选环节。 (07.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A6%E7%BF%B0%E9%80%8A%E9%80%80%E5%8D%B4-%E8%B0%81%E6%9C%89%E6%84%8F%E5%85%A5%E4%B8%BB%E5%94%90%E5%AE%81%E8%A1%97%E5%8D%81%E5%8F%B7/a-19367983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">约翰逊退却 谁有意入主唐宁街十号？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国保守党拉开了下任党魁和英国首相的角逐战。英国内政大臣特蕾莎·梅在周四发行的《泰晤士报》上撰文，宣布参加首相角逐。“脱欧派”前伦敦市长鲍里斯•约翰逊周四却出人意料地宣布不参加竞选。 (30.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7%E5%BC%95%E5%B7%A5%E5%85%9A%E5%86%85%E6%96%97-%E5%BD%B1%E5%AD%90%E5%86%85%E9%98%81%E7%9B%B8%E7%BB%A7%E8%BE%9E%E8%81%8C/a-19358171" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国脱欧引工党内斗 影子内阁相继辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继英国首相卡梅伦宣布秋季辞职后，在野党工党也发生人事震荡，多名影子内阁成员相继请辞，该党党魁科尔宾面临党内“逼宫”。与此同时，要求“重新公投”的网上联署活动已获得300万人支持。 (26.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E7%BB%A7%E4%BB%BB%E8%80%85%E4%B9%8B%E6%88%98%E5%BC%80%E5%BC%A0-%E7%83%AD%E9%97%A8%E4%BA%BA%E9%80%89%E6%9C%89%E5%93%AA%E4%BA%9B/a-19356639" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦继任者之战开张 热门人选有哪些？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着卡梅伦宣布今秋辞职，继任人竞争战启动。一般分析，即使被视为最大热门的前伦敦市长约翰逊最终败阵，下届首相亦会是一名欧盟怀疑论者。
-(25.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F-%E5%8D%A1%E6%A2%85%E4%BC%A6%E6%88%90%E6%9B%BF%E7%BD%AA%E7%BE%8A/a-19356392" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国退盟 卡梅伦成替罪羊</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>要对英国退盟负责的首先该是该国保守党籍首相卡梅伦？从柏林到布鲁塞尔，很多政界高层人士持类似看法。随着大不列颠铁定退盟，对卡梅伦的严厉抨击之声此起彼伏。 (25.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-李德森宣布退出后的第一时间，保守党内竞选委员会主席布莱迪(Graham Brady)就已经对外界表示，党魁以及首相的竞逐"很快就会结束"，不会像原先计划的那样再持续9个星期。</p>
 <p>
 在英国退欧公投前，内政大臣梅一直表态支持英国留在欧盟内。而在公投结果揭晓后，梅则一再表示，她不会允许就脱欧议题举行第二次公投；她还强调，她不会寻求通过"走后门"的方式让英国重新加入欧盟。</p>
 <p>
