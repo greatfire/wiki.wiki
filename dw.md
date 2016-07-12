@@ -76,7 +76,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 5分钟前</small>
+	<small> ============== 10分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNsC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：判决否定了中国在南海的最基本诉求</a>
 </h2>
@@ -152,7 +152,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNrP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾不接受南海仲裁结果</a>
 </h2>
@@ -582,7 +582,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNRx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IMF促意大利加紧整顿金融业</a>
 </h2>
