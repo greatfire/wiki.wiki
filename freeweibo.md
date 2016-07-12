@@ -132,7 +132,7 @@
 </h2>
 <p>SPAM 高//@简直://@刘力博士:[偷笑]//@未得糊涂://@华富婧: //@织梦作坊: //@守候者说: //@石榴红chn:非浅见，简直高见，甩长安街好几条街咧。<br><br>RE: 国际关系，一位妇人之浅见。<br><img src="http://ww3.sinaimg.cn/large/7c0e9549jw1f5r4ewgvpuj20ri2cjtqj.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p>
 <table>
     <tr>
