@@ -219,7 +219,7 @@ rechts
 本周二，海牙国际仲裁庭就南海仲裁案作出了裁决。德国墨卡托中国研究中心的国际法专家戴昕昊(Thomas Eder)对德广联指出，由于中国无意让争端升级，因此，北京方面今后还会继续让海上民兵在南海争端中发挥重要作用。</p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：付之东流</a>
 </h2>
