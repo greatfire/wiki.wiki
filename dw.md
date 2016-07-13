@@ -17,6 +17,118 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JNnj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海的中国渔民 是"民"还是"兵“？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 近年来，拥有导弹驱逐舰、航空母舰、核潜艇的中国海军日益引发了邻国的忧虑以及美国的关注。除了这些身在明处的常规军事力量，中国在南海岛礁争端中还有一支毫不起眼、但却作用显著的队伍。他们也同样在捍卫中国的国家利益。</p>
+<p>
+在中国南方的一些沿海地区，当局一直在吸纳渔民加入民兵组织。一些海军官兵在退役后也会成为海上民兵。当然，中国官方对此讳莫如深；因此，外界也无从得知海上民兵组织的规模究竟有多大。</p>
+<p>
+与正规的军队相比，这些渔民往往还具备一些优势。他们具有平民身份，出现在争议海域时，也不至于像军舰那般招摇。柏林科学与政治基金会(SWP)的防务问题专家保罗(Michael Paul)在接受德广联采访时指出，一方面，渔船与海监船都能够捍卫中国的海洋权益；另一方面，渔民在争议海域的捕鱼作业，还能对外诠释为"正常经济活动"，为中国的主权诉求创造既成事实。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%8A%97%E8%AE%AE%E5%8D%B0%E5%B0%BC%E6%B5%B7%E5%86%9B%E6%9E%AA%E5%87%BB%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9/a-19342252" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京抗议印尼海军枪击中国渔船 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国渔船上周在南海与印尼海军发生冲突后，中国外交部就中国渔船遭到“袭击”提出强烈抗议，而印尼方面则称当时印尼军警只是“射击示警”。 (20.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E5%89%8D-%E8%B6%8A%E5%8D%97%E5%8F%88%E6%89%B9%E4%B8%AD%E5%9B%BD/a-19393107" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁前 越南又批中国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>就在广受关注的海牙国际仲裁法庭12日就南海仲裁案发布仲裁结果的前一天，越南又对中国发出严重指责，称其渔船被中国船只撞沉。 (11.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%8A%97%E8%AE%AE%E5%8D%B0%E5%B0%BC%E6%B5%B7%E5%86%9B%E6%9E%AA%E5%87%BB%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9/a-19342252" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京抗议印尼海军枪击中国渔船 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国渔船上周在南海与印尼海军发生冲突后，中国外交部就中国渔船遭到“袭击”提出强烈抗议，而印尼方面则称当时印尼军警只是“射击示警”。 (20.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B8%AD%E5%9B%BD%E9%BC%93%E5%8A%B1%E6%B8%94%E6%B0%91%E6%B7%B1%E5%85%A5%E5%8D%97%E6%B5%B7%E6%8D%95%E9%B1%BC/a-17813974" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：中国鼓励渔民深入南海捕鱼</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社报道称，中国近海的渔业资源日益稀少，渔民在政府的鼓励及支持下深入南海争议海域捕鱼。部分中国渔船配备北斗系统，在紧急状况下可发出求救信号，渔船前往南海捕鱼还可获得燃料补贴。 (28.07.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A2%9E%E6%B4%BE%E5%9B%9B%E5%BA%A7%E9%92%BB%E4%BA%95%E5%B9%B3%E5%8F%B0-%E4%B8%AD%E5%9B%BD%E5%8A%A0%E7%B4%A7%E5%8B%98%E6%8E%A2%E5%8D%97%E6%B5%B7%E6%B2%B9%E6%B0%94/a-17723300" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">增派四座钻井平台 中国加紧勘探南海油气</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在离越南海岸240公里处部署了981大型钻井平台后，中国目前正在向南海增派四座钻井平台。路透社认为，此举表明北京正在进一步勘探这一紧张海域的油气。 (20.06.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%B8%8D%E6%B6%88%E5%81%9C%E8%8F%B2%E6%8B%A6%E6%88%AA%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9-%E8%B6%8A%E5%8D%97%E6%8A%97%E8%AE%AE%E9%92%BB%E6%B2%B9/a-17616892" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海不消停：菲拦截中国渔船 越南抗议钻油</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾在南海截获一艘中国渔船的当天，越南对中国在南海设置钻油平台探勘石油一事发出严正抗议。路透社指出，中国和其他声索国在该地区的关系频繁紧张，特别是和越南与菲律宾。 (07.05.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>"捍卫国家海洋主权的中坚力量"</b></p>
+<p>
+2013年4月，习近平考察了海南省潭门镇。当地的渔民长年在南海水域捕鱼为生，如今，他们也是最为积极的捕鱼民兵。习近平的到访也彰显了他们的重要性。</p>
+<p>
+不过，潭门镇的居民并不愿意向外人过多谈及武装民兵事宜，对于外国记者来说尤其如此。半岛电视台记者曾经在当地注意到有许多人身着统一制服在进行训练；后来，中国方面解释说，这些人都在拍电影。一名叫作王书茂的渔民甚至表示，渔民身穿统一制服是为了抵御阳光的照射，并宣称对海上民兵一事一无所知。</p>
+<p>
+而事实上，王书茂是潭门海上民兵连副连长。
+<a href="http://124.225.111.92/qh/pxcx_show.asp?id=419&toboxnum=1&toboxfl=0&toboxpage=1&tbid=0&tsid=0" rel="nofollow" target="external" class="icon external">据中共琼海市委党校网站介绍</a>，"王书茂同志给海军部队提供了周边国家占领我国南沙岛礁的形状、结构以及水文、气象等重要信息"，"先后被海军总部评为'先进个人'、南海舰队评为'先进个人'、海南军区评为'个人三等功'、连续4年被琼海市政府评为'优秀民兵干部'。"他还参与过南沙地区的赤瓜、东门、南熏、华阳岛礁扩建工程，还曾在2012年4月黄岩岛事件期间"身先士卒，指挥他的船只在海上与菲律宾的渔船进行了顽强的斗争"，他的举动"让当时所在附近捕鱼作业的中国船只受到了鼓舞，在他行动的感召下，其他船只放弃生产纷纷加入维权队伍"。</p>
+<p>
+2013年4月习近平考察潭门镇时，新华社也刊发过一篇
+<a href="http://www.hq.xinhuanet.com/news/2013-04/26/c_115560539.htm" rel="nofollow" target="external" class="icon external">稿件</a>，其中引述了潭门镇党委副书记许德群称，"海上民兵连发挥的最大作用是海上维权。" 许德群还强调："虽然很多渔民民兵没接受过多少教育，但他们都有着深厚的爱国主义思想和海上维权的大局观；面对敌对势力的威胁，他们能够不屈不挠地斗争，是捍卫国家海洋主权的中坚力量。"</p>
+<p>
+<b>紧密合作</b></p>
+<p>
+美国外交杂志《国家利益》撰稿人埃里克森(Andrew Erickson)以及肯尼迪(Conor Kennedy)在
+<a href="http://cimsec.org/chinas-daring-vanguard-introducing-sanya-citys-maritime-militia/19753" rel="nofollow" target="external" class="icon external">调查</a>中发现，自从习近平考察了潭门镇后，海南当地政府明显加大了对海上民兵的支持力度。当局为钢结构渔船
+<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B8%AD%E5%9B%BD%E9%BC%93%E5%8A%B1%E6%B8%94%E6%B0%91%E6%B7%B1%E5%85%A5%E5%8D%97%E6%B5%B7%E6%8D%95%E9%B1%BC/a-17813974">提供补贴</a>。与此前只能在近海地区作业的木制渔船相比，新型渔船更大，更重，航程可达2000海里。两名撰稿人指出，这些吃水大约500吨的新型渔船，造价大约500万人民币，其中的政府补贴达180万。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396063/17723558" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17723558_404,00.jpg" alt="China Vietnam Konflikt Südchinesisches Meer 13.06.2014" title="2014年6月，981号石油钻井平台移动时，海军、海监、渔民都参与了护航。海监船与军舰都只是在外围游弋。"></a>
+<p>2014年6月，981号石油钻井平台移动时，海军、海监、渔民都参与了护航。海监船与军舰都只是在外围游弋。</p>
+</div> <p>
+而《华盛顿邮报》记者则发现，当局给渔民的补贴远不止于造船费用，还包括油料等其他开支。海南省大约5万艘渔船以几乎免费的价格获得了导航与通讯系统，方便渔民在紧急情况时呼叫海监船的援助。</p>
+<p>
+这些措施，都使得海上民兵与正规军事力量的合作更为紧密。2014年春，海监船、渔船、海军舰艇共同参与了对981号钻井平台的西沙护航行动。《国家利益》撰稿人埃里克森与肯尼迪指出，当时，离钻井平台最近的是渔船，而海监船以及军舰则是在外围地带游弋。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396063/18808626" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18808626_404,00.jpg" alt="USA Zerstörer USS Lassen" title="2015年10月，美军驱逐舰拉森号在南海巡航时就曾遭到中国渔船干扰"></a>
+<p>2015年10月，美军驱逐舰拉森号在南海巡航时就曾遭到中国渔船干扰</p>
+</div> <p>
+而在去年秋天之后美国海军的数次"自由航行"行动中，美军舰艇也不断受到中国渔船的干扰。但是并没有直接证据表明这些渔船属于海上民兵。对于美国海军而言，这是一个棘手的难题：并没有现成的行为规则可以适用于同中国渔船打交道。而北京方面也能够很容易地撇清同这些渔船的关系。</p>
+<p>
+防务问题专家保罗对德广联指出，大多数情况下，中国海上民兵参与的各类摩擦都不会引起媒体的关注，因此也难以判断此类摩擦究竟有多频繁。但是，越南以及印尼的相关部门对德广联透露，这种摩擦"不断发生"。</p>
+<p>
+本周二，海牙国际仲裁庭就南海仲裁案作出了裁决。德国墨卡托中国研究中心的国际法专家戴昕昊(Thomas Eder)对德广联指出，由于中国无意让争端升级，因此，北京方面今后还会继续让海上民兵在南海争端中发挥重要作用。</p>
+</p>
+<p>
+	<small> ============== 6小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JNtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：付之东流</a>
 </h2>
 <p>
@@ -1072,92 +1184,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JN3V?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">竞争者退出 梅锁定英国首相一职</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 李德森(Andrea Leadsom)说，她感到自己并没有获得足够的支持去领导一个稳定的政府。按照原先的计划，保守党应在9月9日之前在李德森和梅(Theresa May)之间选出新党魁，并以首相身份领导组建内阁。</p>
-<p>
-此前，现英国首相卡梅伦(David Cameron)已经宣布在今年9月辞去首相一职。在6月23日的全民公决中，英国民众投票决定退出欧盟。</p>
-<p>
-<b>很快出任首相?</b></p>
-<p>
-在李德森宣布退出竞逐后，保守党将决定是否允许在之前党内投票中出局的竞争者重新加入竞逐。在7月7日的第二轮投票中，司法大臣格夫(Michael Gove)被淘汰出局。如果保守党决定不让此前的出局者重新加入竞选，梅可能会在数天内正式出任英国首相一职。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19393197/19378419" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19378419_401,00.jpg" alt="London Theresa May vor Downing Street No. 10" title="梅是否将很快入主唐宁街?"></a>
-<p>梅是否将很快入主唐宁街?</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E4%B8%8B%E4%B8%80%E4%BD%8D%E5%A5%B3%E9%A6%96%E7%9B%B8%E5%A7%93%E6%A2%85%E8%BF%98%E6%98%AF%E5%A7%93%E6%9D%8E/a-19386952" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国下一位女首相姓梅还是姓李？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>时隔20多年，英伦三岛的沉浮将再次主导在一位女性手中。英国内政大臣特里莎·梅和能源国务大臣安德雷亚·李德森纷纷闯入最终首相竞选环节。 (07.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BA%A6%E7%BF%B0%E9%80%8A%E9%80%80%E5%8D%B4-%E8%B0%81%E6%9C%89%E6%84%8F%E5%85%A5%E4%B8%BB%E5%94%90%E5%AE%81%E8%A1%97%E5%8D%81%E5%8F%B7/a-19367983" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">约翰逊退却 谁有意入主唐宁街十号？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国保守党拉开了下任党魁和英国首相的角逐战。英国内政大臣特蕾莎·梅在周四发行的《泰晤士报》上撰文，宣布参加首相角逐。“脱欧派”前伦敦市长鲍里斯•约翰逊周四却出人意料地宣布不参加竞选。 (30.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E8%84%B1%E6%AC%A7%E5%BC%95%E5%B7%A5%E5%85%9A%E5%86%85%E6%96%97-%E5%BD%B1%E5%AD%90%E5%86%85%E9%98%81%E7%9B%B8%E7%BB%A7%E8%BE%9E%E8%81%8C/a-19358171" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国脱欧引工党内斗 影子内阁相继辞职</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>继英国首相卡梅伦宣布秋季辞职后，在野党工党也发生人事震荡，多名影子内阁成员相继请辞，该党党魁科尔宾面临党内“逼宫”。与此同时，要求“重新公投”的网上联署活动已获得300万人支持。 (26.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%A1%E6%A2%85%E4%BC%A6%E7%BB%A7%E4%BB%BB%E8%80%85%E4%B9%8B%E6%88%98%E5%BC%80%E5%BC%A0-%E7%83%AD%E9%97%A8%E4%BA%BA%E9%80%89%E6%9C%89%E5%93%AA%E4%BA%9B/a-19356639" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">卡梅伦继任者之战开张 热门人选有哪些？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>随着卡梅伦宣布今秋辞职，继任人竞争战启动。一般分析，即使被视为最大热门的前伦敦市长约翰逊最终败阵，下届首相亦会是一名欧盟怀疑论者。
-(25.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%80%80%E7%9B%9F-%E5%8D%A1%E6%A2%85%E4%BC%A6%E6%88%90%E6%9B%BF%E7%BD%AA%E7%BE%8A/a-19356392" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国退盟 卡梅伦成替罪羊</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>要对英国退盟负责的首先该是该国保守党籍首相卡梅伦？从柏林到布鲁塞尔，很多政界高层人士持类似看法。随着大不列颠铁定退盟，对卡梅伦的严厉抨击之声此起彼伏。 (25.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-周一晚些时候，保守党内竞选委员会主席布拉迪(Graham Brady)已经对外界表示，党魁以及首相的竞逐"很快就会结束"，不会像原先计划的那样再持续9个星期。</p>
-<p>
-在英国退欧公投前，内政大臣梅一直表态支持英国留在欧盟内。而在公投结果揭晓后，梅则一再表示，她不会允许就脱欧议题举行第二次公投；她还强调，她不会寻求通过"走后门"的方式让英国重新加入欧盟。</p>
-<p>
-<b>工党也要换党魁</b></p>
-<p>
-此外，在野的英国工党也将在近期确认新的党魁人选。下议院议员伊格尔(Angela Eagle)已经正式向现任党魁科尔宾(Jeremy Corbyn)提出了挑战。伊格尔指责科尔宾在公投前只是半心半意地为留欧阵营作宣传，并认为后者缺乏领导能力。工党议员已经对科尔宾提起了不信任案。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
