@@ -17,6 +17,173 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOVz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："我本想仲裁裁决会不偏不倚"</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%88%A4%E5%86%B3%E5%90%A6%E5%AE%9A%E4%BA%86%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E7%9A%84%E6%9C%80%E5%9F%BA%E6%9C%AC%E8%AF%89%E6%B1%82/a-19396340" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：判决否定了中国在南海的最基本诉求</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周三国际仲裁法庭宣布了南海一案的判决之后，德国墨卡托中国研究中心（MERICS）研究领域副总裁孔弼永（Björn Conrad）接受了德国之声的采访。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88-%E5%90%84%E6%96%B9%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19395485" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E4%B8%8D%E6%8E%A5%E5%8F%97%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E7%BB%93%E6%9E%9C/a-19396291" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾不接受南海仲裁结果 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>菲律宾向海牙常设仲裁法庭提出的"南海仲裁案"今日宣布结果，台北方面表示无法接受。学者分析仲裁结果对台湾的影响。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p><b>德国之声：海牙仲裁法庭的裁决是菲律宾的全面胜利吗？</b></p>
+<p>
+塔尔蒙：是，是一次全面胜利。</p>
+<p>
+<b><b>德国之声：</b>您感到吃惊吗？</b></p>
+<p>
+塔尔蒙：有一点儿。我本想裁决会是不偏不倚的。菲律宾提出的15项裁决申请中，有14项的裁决结果对菲律宾有利，而且文字不容置疑。这超出了一般情况下对国际法庭的期待。</p>
+<p>
+<b><b>德国之声：</b>让您最感意外的是什么？</b></p>
+<p>
+塔尔蒙：当然作为法学家我能够理解仲裁法庭的书面解释，但经常的情况是，司法领域会有若干个经得起推敲的见解。比如我对"岛屿"概念非常严格的解释持批评立场。这是一个法庭首次在这个问题上表态，首次对非常重要的海洋权协约里的一个重要条款进行解释。仲裁法院认为，在南中国海的南部不存在一座岛屿。</p>
+<p>
+<b><b>德国之声：</b>这难道不是也自动驳回了越南和马来西亚在南沙群岛（国际称</b><b>Spratly</b><b>）部分控制地带的主权声索吗？</b></p>
+<p>
+塔尔蒙：是的。但对越南和菲律宾而言，这样的判决最终是有利的，因为它们都是周边国家，没有岛屿，反倒对它们有利。它们可以从大陆海岸线出发纵深至海洋的200海里，为"专属经济区"划界，而不受从岛屿衍生出来的主权影响，况且相关岛屿常有主权争议。</p>
+<p>
+<b><b>德国之声：</b>仲裁法庭严格的岛屿解释是最终解释吗？</b></p>
+<p>
+塔尔蒙：国际法不使用这样的逻辑。这个法庭是专门为这个案子设立的，也可以继续设立其它法庭，而且前者的判决对后者不具约束力。可能导致另一个法庭在类似问题上得出完全不同的解释，为岛屿概念赋予更广的含义。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19398807/15887734" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15887734_404,00.jpg" alt="Stefan Talmon Universität Bonn"></a>
+
+</div> <p>
+<b><b>德国之声：</b>这对第一个裁决有影响吗？</b></p>
+<p>
+塔尔蒙：前后裁决具有平等的地位。</p>
+<p>
+<b><b>德国之声：</b>如果它们是矛盾的呢？</b></p>
+<p>
+塔尔蒙：即便出现这样的情况，它们也是平等的。国际法不同于国内法律，国内法有中高级之分，便于厘清判决等级，国际法里没有联邦法院或者联邦宪法法院。最终形成一场博弈，看最后谁的意见得以占上风。</p>
+<p>
+<b><b>德国之声：</b>这场"意见竞赛"中，仲裁裁决有一定的地位吗？</b></p>
+<p>
+塔尔蒙：国际法的一个很大问题是，它不具备执法机制。最终仲裁结果只能是各方作为接下来政治博弈的论据。这样，法律从某种意义上说沦落成政治工具，而这支剑究竟有多锋利，取决于判决的水准，以及判决在法学界和国际社会认可的程度。</p>
+<p>
+没有人去阅读500页的仲裁文本，哪怕只是通读。我们目前看到和听到的，全都是情绪化的过激言论。而许多国家的司法部门会在未来数周以及数月里仔细研读仲裁文本，在这之后，他们才会考虑怎样表达立场。</p>
+<p>
+不能忘记的是，仲裁判决对岛屿过窄的定义有着超出南海区域的普遍影响力。如果仲裁的这一观点得到伸张，受影响的不仅是中国，美国、加拿大、法国、英国、日本等因岛屿而获得海洋区域主权的国家，都将受到影响，因为按照仲裁法庭的意见，一些地方不再是岛屿，也就不能顺理成章地衍生出200海里专属经济区。而这将在全球范围内带来海洋新秩序。</p>
+<p>
+<b><b>德国之声：</b>在您看来，这一案子有助于增强国际法的地位，还是对其有所削弱？</b></p>
+<p>
+塔尔蒙：总体而言，国与国之间产生冲突不是诉诸武力、而是通过法律的途径加以解决，总是值得欢迎的。但我们面对的是一个特殊境况，首先一个国家从一开始就质疑法院的管辖权，其次，作为中立观察者，人们的印象是，法律以及仲裁法庭被菲律宾弄成一场政治官司。联系到仲裁判决之后得不到贯彻，国际法将承受中期性较大打击，而在我看来仲裁法庭根本没有探讨最关键的问题，更为这一打击增添力度。</p>
+<p>
+<b>德国之声：</b><strong>怎么解释？</strong></p>
+<p>
+塔尔蒙：中国、越南和菲律宾一样，都将群岛作为整体看待，并称对它们整个享有主权，只有法庭内不这么做。只有在法庭内，菲律宾说，他们只关注一些单个的岛礁。本应在该案提出的问题是：在南中国海，基于周边国家的一向做法，有没有一种地区性的、为群岛规定了领土主权的"国际习惯法"？如果提出这样的问题，那么就不会再去探讨单一的岛、岩或者礁石，而是一个整体，即南沙群岛（国际称Spratly）。虽然这一观点在探讨《海洋法公约》时被驳倒，当时称，只有像菲律宾这样的岛国才有权将所谓的"内部水域"作为自己的领土，但地区性的、作为"习惯国际法"的概念是否沿袭下来这一问题没有得到回答。因为虽然中国、越南和菲律宾都是《海洋法公约》的签署国，但他们在整个谈判期间以及后来都一直在坚持他们的信念，即群岛是一整体概念。</p>
+<p>
+也就是说，我们面对的是一个国际法还没有给出答案的问题：如果海洋当中的群岛（ Archipel）没有构成一个国家，那么它们拥有怎样的地位？这一问题在仲裁程序中完全没有得到考虑，因为仲裁法官不允许对此表态。但这一问题依然存在。因此整个仲裁程序也显得有些不接地气。</p>
+<p>
+<b><b>德国之声：</b>仲裁之后，周边国家向解决冲突前进了一步？</b></p>
+<p>
+塔尔蒙：没有。完全没有。我想，这一裁决对于解决冲突至少中期性是于事无补。中国从一开始就拒绝了仲裁，在国内这一点无法改变。如果菲律宾只认准仲裁判决，将会引发中国的回应，而中国是不接受仲裁的。</p>
+<p>
+菲律宾虽然在仲裁上获胜，但现在必须超越自我，将仲裁裁决整理好放到一边，同时寻求与中国找到共同的基础。不过这一点可能作不到，那么，仲裁裁决还将继续被政治化。菲律宾赢了官司，却失去对判决的控制。美国会利用判决，越南和其他国家也会这样做。想抨击中国时，就可以拿裁决来说事，如指责中国不信守法律，中国不是国际社会的好成员。这一裁决将在今后数年内同中国如影随形，不肯离去。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JOVv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国首相上任 内阁大换班</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）特雷莎·梅（Theresa May）周三（7月13日）傍晚受到英国女王伊丽莎白二世的接见，正式出任该国的首相，由此成为继撒切尔夫人之后英国历史上的第二位女首相。</p>
+<p>
+梅首次以首相身份走进唐宁街10号前表示："公投后我们面临一个国家巨变的时期。我知道因为我们是大不列颠，所以我们可以接受挑战。随着我们离开欧盟，我们将在世界打造一个全新的积极形象，我们将把英国变成一个不是为特权服务，而是为我们每一个人服务的国家。"</p>
+<p>
+梅首先任命前外交大臣哈蒙德（Philip Hammond）担任财政大臣。卡梅伦的亲密盟友、2010年以来担任此项职位的奥斯本（George Osborne）由此被取代。</p>
+<p>
+退欧领袖人物鲍里斯·约翰逊（Boris Johnson）被任命为新外相。但是他在英国和欧盟就未来双边关系的谈判中的角色可能会受到限制，因为梅预设立了一个新的内阁职位，专门负责英国脱欧的事务。这个大臣职位由对欧盟持怀疑态度的保守党议员戴维斯（David Davis）出任。</p>
+<p>
+前伦敦市长约翰逊曾被视作首相职位的热门人选，但是他于6月底宣布不参加保守党党魁竞选，由此放弃可能成为下任英国首相的机会。</p>
+<p>
+梅任命前能源与气候变化大臣安布尔·拉德(Amber Rudd)为新的内政大臣。这一职位将在梅领导下的英国对待移民的态度上起到关键作用。拉德是留欧派的高调代表人物。</p>
+<p>
+<span class="st">支持脱欧的保守党议员、曾担任过国防大臣的福克斯（Liam Fox）将出任英国贸易大臣。</span></p>
+<p>
+英国国防大臣迈克尔•法伦(Michael Fallon)得以留任。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19398803/19398613" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19398613_401,00.jpg" alt="Großbritannien Theresa May bei der Queen" title="梅受到女王的接见"></a>
+<p>梅受到女王的接见</p>
+</div> <p>
+<b>各方反应</b></p>
+<p>
+美国白宫向新首相表示祝贺，并相信她有能力领导英国与欧盟成功进行协商。美国国务院表示，期待和新外交大臣约翰逊的合作。国务院的一名发言人指出，美国永远都能和英国的官员合作，因为两国有"深厚且持久"的关系。</p>
+<p>
+欧盟委员会主席容克（Jean-Claude Juncker）在祝梅成功的同时也敦促她尽快着手和欧盟的分离谈判。</p>
+<p>
+俄罗斯总统普京分别向卡梅伦和梅发送了电报。他向前首相就双方的合作表示感谢。在给新首相的电报中，普京表示准备好与其就双边关系和国际时事展开有建设性的对话。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19398803/19398581" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19398581_401,00.jpg" alt="Großbritannien Cameron verlässt mit seiner Familie Downing Street " title="卡梅伦最后一次作为首相在唐宁街10号"></a>
+<p>卡梅伦最后一次作为首相在唐宁街10号</p>
+</div> <p>
+<b>卸任首相的最后一天</b></p>
+<p>
+周三早些时候，卡梅伦最后一次在议会出席首相问答环节。他表示："下一任首相是一名谈判高手，我对她的建议是，我们应该鉴于贸易、合作和安全利益，尽量与 欧洲靠近。" 下午，他在唐宁街10号首相府发表讲话时强调："我唯一的愿望是希望我深爱的这个伟大国家不断取得成功。"</p>
+<p>
+傍晚，卡梅伦前往白金汉宫向英国女王伊丽莎白二世正式递交辞呈。白金汉宫发表声明称，女王接受其辞职。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，</i>天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOCx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国进出口双降 官方称外贸形势严峻</a>
 </h2>
 <p>
@@ -936,87 +1103,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNcs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国版"默克尔"-特里莎·梅</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）现年59岁的特里莎·梅（Theresa May）被认为是当代英国政界人物中的一大"另类"，是德国女总理默克尔的"英国版"，正派、谦恭、勤奋、稳健、务实。</p>
-<p>
-这样描写她的不止是保守党的友人，而且也包括那些与她有私交的人士。</p>
-<p>
-特里莎·梅是一名英国牧师之女，已婚，膝下无儿。</p>
-<p>
-有着这些特性的特里莎·梅牛津出身，毕业后，曾在英国银行奉事6年，2010年起执掌内政部至今。很多人对她油然生敬，因为，100年来，还从未有哪一位高人能在此位子上坚持这么多年。这也是特里莎·梅一再被人们拿来与"铁娘子"玛格丽特·撒切尔相比的原因之一。不过，这类比较反让她难堪。近日，她在接受英国广播公司的一次采访时便明确表示，她不善言辞，更操心的是如何完成摆在面前的任务。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19395390/19393039" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19393039_404,00.jpg" alt="Großbritannien Theresa May kommt in Downing Street an" title="唐宁街10号新主人"></a>
-<p>唐宁街10号新主人</p>
-</div> <p>
-<b>梅如何看待"英国退盟"</b></p>
-<p>
-媾和派还是强硬派？尤其是因"退盟"而犯难的英国人甚为关心这一问题。作为卡梅伦的后继者，梅会有何种举动？</p>
-<p>
-在"英国退盟"公投选战过程中，梅态度谨慎，但公开批评欧盟；她虽支持卡梅伦的"留盟"运动，但同时不吝抨击欧盟。她一再抱怨说，欧盟尤其缺乏对外部边界的安全控制。</p>
-<p>
-在正式宣布竞选时，梅表示，在退盟问题上，绝不考虑第二次全民公投。她宣布，一旦她就任首相，最早也只会在几个月后才会正式提交英国退盟申请，欧盟条约第50款，即申请退盟条款不会在年底前启动；不过，"英国退盟"无论如何都将生效。她称，英国人退盟的公投结果是反对现行人员自由迁徙规定的清晰信号。至晚在退盟后，她将计划限制移民。在内政大臣任期间，她尤其在移民问题上扮演了强硬派角色。这一点使她在党内竞争中获益。很多保守派人士要求实施移民改革。</p>
-<p>
-梅已打算限制对在英国高校的外国学生资助计划、要求来自欧盟其他成员国的劳工支付更高的医疗保险费。</p>
-<p>
-<b>广泛支持</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19395390/19390076" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19390076_404,00.jpg" alt="Großbritannien London Theresa May " title="特里莎·梅有“英国版默克尔”之称"></a>
-<p>特里莎·梅有“英国版默克尔”之称</p>
-</div>
-<p>还在30岁前，梅即已投身于地方政治。1990年代初，她跃身进入英国国会下院。据民意研究所ICM公布的一项最新调查结果，她在党内的支持率超过60%，远高于所有其他竞争对手。一个原因应该是，保守派阵营渴望政坛恢复平静、领袖可靠。</p>
-<p>
-多年前，梅便曾公开形容本党是一个"糟糕的党"。但，显然没有人怪罪她的这种与众不同的坦率。梅是要通过这样的表述力促改善本党状况。</p>
-<p>
-梅被认为是卡梅伦的铺路者。因此，一段时间来，卡梅伦一再高调主张由梅作为自己的后继人。民意研究所ICM的调查结果显示，梅在选民中也有良好口碑。《星期日太阳报》这样引述ICM报道说，"不论男女、无论地方，不管是哪一个党的支持者或成员，她被绝大多数选民认为是最有能力的候选人"。惯于攻击的英国媒体中的多数也赞扬梅是理性的候选人，理应成为卡梅伦的继位者。《每日电讯报》称梅是一颗"冉冉上升的明星"。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNUz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙：中国在南海不享有“历史性权利”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）海牙国际法庭周二（7月12日）作出判决：中国在南海的海洋权利，不能超过《联合国海洋法公约》明文允许的范围；中国"九段线"的“历史性权利”主张与公约相违，没有法律基础；黄岩岛（<span class="st">Scarborough Shoal</span>）不能产生专属经济区或者大陆架；美济礁（Mischief Reef）、仁爱礁（Second Thomas Shoal）和渚碧岛（<span class="st">Subi Reef</span>）不能产生领海、专属经济区或者大陆架；美济礁和仁爱礁为菲律宾专属经济区和大陆架。</p>
-<p>
-在海牙国际法庭宣布仲裁结果后，中国官媒新华社报道称，"菲律宾南海仲裁案仲裁庭作出非法无效的所谓最终裁决，中国不接受、不承认"。</p>
-<p>
-不久前，菲律宾新上任的总统杜特尔特表示，如果判决结果对菲方有利，其将寻求与中国对话；反之，菲律宾将遵守判决。菲律宾外长也在上周五接受法新社采访时表示，马尼拉愿同北京共享南海资源。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394901/17935275" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17935275_401,00.jpg" alt="Chinesisches Meer Spratly Islands Territorialkonflikte"></a>
-
-</div> <p>
-北京对南中国海约90%的区域提出领土要求，并在官方地图中标出绵延至东南亚海域深处的"九段线"（由9条断续线组成的南海海域国界线）。菲律宾、越南等国同样对该海域提出主权要求。</p>
-<p>
-南中国海的渔业资源丰富，每年全球价值超过5万亿美元的货物运经此地。此外，南海战略意义重要，同时被认为蕴藏着大量油气资源。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
