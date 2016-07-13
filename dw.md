@@ -17,6 +17,51 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JO7I?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">菲律宾：先和盟友商量再行动</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）南海仲裁案判决12日宣布后，中国国务院新闻办公室次日发表《中国坚持通过谈判解决中国与菲律宾在南海的有关争议》白皮书，并举行新闻会。据中国网报道，外交部副部长刘振民在回答路透社和CNN记者的提问时，表示"中国希望和菲律宾能够回归到双边谈判的轨道上来"，并且"要把仲裁裁决搁到一边"。</p>
+<p>
+<b>"菲律宾不会急于行动"</b></p>
+<p>
+提出南海诉讼案的菲律宾对仲裁结果表示欢迎，称其为"里程碑式的裁决"。但该国国防部长德芬•洛伦扎纳(Delfin Lorenzana)周三表示，菲律宾总统杜特尔特（Rodrigo Duterte)已委托专家对479页的裁决书进行研究。洛伦扎纳说，总统表示政府不会急于决定将如何行动，而是要等待发展并先和盟友进行磋商，"我们的行动将取决于怎样才对我们的国家有利。"</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397276/19378719" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19378719_404,00.jpg" alt="Philippinen Rodrigo Roa Duterte Präsident " title="菲律宾总统杜特尔特（Rodrigo Duterte)：不会急于决定将如何行动"></a>
+<p>菲律宾总统杜特尔特（Rodrigo Duterte)：不会急于决定将如何行动</p>
+</div> <p>
+<b>日澳呼吁当事国遵从仲裁法庭裁决</b></p>
+<p>
+据日本共同社援引日本外务省官员表示，日本副外相杉山伸介（Shinsuke Sugiyama）下周一起将对中国进行三天访问，并与中国副外长张业遂等中国官员会晤，讨论南海仲裁案。日本外相岸田雄文在南海仲裁裁决宣布之日已表明了日本的立场，即"仲裁法庭裁决是最终结果，对争端当事国具有法律约束力。当事国要遵从这一裁决"。周三，白宫亚洲事务高级主任康达（Daniel Kritenbrink）也呼吁中国和菲律宾接受海牙国际法庭的仲裁。</p>
+<p>
+澳大利亚总理特恩布尔(MalcolmTurnbull）本周三也做出类似表示。他说："重要的是南海争端所有当事国遵守本周国际仲裁法庭的决定，和平解决分歧。"澳大利亚外长毕晓普（Julie Bishop）周三表示，如果中国无视国际仲裁，其国际声誉和成为领导大国的的雄心将受到损害。但对于反对党工党中要求澳大利亚派出军舰到南海宣示航行自由的呼声，毕晓普予以了谴责，称这样的行动只会让紧张局势升级。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397276/19389778" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19389778_404,00.jpg" alt="China Südchinesisches Meer - Manöver " title="中国官媒公布的导弹驱逐舰在南海上军演的照片"></a>
+<p>中国官媒公布的导弹驱逐舰在南海上军演的照片</p>
+</div> <p>
+<b>欧盟呼吁尊重司法裁决</b></p>
+<p>
+欧盟外交和安全政策高级代表费代丽卡·莫盖里尼（Federica Mogherini ）周三表示，欧盟在南海主权问题上不选边站，而是呼吁所有各方尊重司法裁决，维护包括保护航行自由在内的《联合国海洋法公约》。欧盟理事会主席图斯克在北京出席中欧峰会时呼吁中国遵守国际法。而中国总理李克强则表示，中国政府不接受、不承认菲律宾南海仲裁案的所谓"裁决"是维护国际法的举措。图斯克还表示，希望南海仲裁会成为解决有关争议的一个积极动向。</p>
+<p>
+<b>印尼宣布提高安全警戒</b></p>
+<p>
+印尼国防部长利雅米萨德（Ryamizard Ryacudu）周三表示，印尼将在南海上与中国船只有过冲突的纳土纳群岛海域大力提高安全警戒，包括部署战舰、一架F16战斗机、地对空导弹，雷达和无人机以及建设新机场，改进简易机场。他说，最近数月开始的军事建设将在不到一年的时间里完成。印尼曾多次抗议中国渔船进入纳土纳群岛海域，并扣留进入该海域的中国渔船。6月中旬，中方称中国渔船在南海水域遭印尼海军舰船袭扰和枪击，造成中国渔船受损，船员受伤或被印尼方抓扣。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JO5n?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">国际媒体看南海仲裁：风险机遇并存</a>
 </h2>
 <p>
@@ -966,233 +1011,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNOr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁今日出炉 菲方提醒公民注意安全</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在国际仲裁法庭就菲中南海争议宣布仲裁结果前不久，菲律宾驻华使馆提醒公民，提高警惕、谨防个人威胁，避免政治辩论。</p>
-<p>
-据法新社消息，在一封电子邮件中，菲使馆建议在华菲律宾公民“避免参与就政治问题的会议和公共讨论”，也劝告他们“特别不要参加社交媒体上的政治讨论”。此外，菲使馆建议其公民24小时携带个人证件，如遇任何威胁立刻向菲使馆和中国警方报告。<br><br>
-在中国，带有民族主义情绪的抗议并不少见，这些抗议有些时候也带着官方策划的痕迹。在2012年针对钓鱼岛（日称尖阁列岛）问题的抗议中，出现了不少针对日系车的打砸行为，日本领使馆等一些日本外交、商业设施受抗议民众冲击，也发生了个别针对在华日本公民的骚扰情况。</p>
-<p>
-<strong>中国官媒再次狠批仲裁案</strong></p>
-<p>
-中国英文官媒《中国日报》周二头版发表题为"仲裁无效"（Arbitration invalid） 的文章，配以帕拉塞尔群岛（中方称西沙群岛）伍迪岛（中方称永兴岛）的图片。 </p>
-<p>
-新华网的英文版上，有关南海仲裁案的内容也占据首要位置，标题包括"中国学者：南海仲裁滥用国际法"，"必须防止常设仲裁庭被政治企图利用"，"中国渔民生死与共的大海"等。</p>
-<p>
-新华中文网页的头条也是南海仲裁案的专题栏目，副标题为"披着法律外衣的政治闹剧"。栏目中的分析文章称菲律宾提起的南海仲裁案是"心怀鬼胎的拙劣表演者"，并强调，对于仲裁结果，中国坚持"不接受，不承认，不执行"的立场。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394521/19389770" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19389770_401,00.jpg" alt="China Soldaten im Südchinesischen Meer - Xisha Islands" title="驻守南海西沙群岛（国际称帕拉塞尔群岛）的中国士兵"></a>
-<p>驻守南海西沙群岛（国际称帕拉塞尔群岛）的中国士兵</p>
-</div> <p>
-中国外交部发言人陆慷１１日表示，越来越多的国家公开表态支持中国在南海问题上的立场，充分证明了"公道自在人心"。陆慷说，面对越来越多的国家支持中方的立场，支持直接当事方通过双边谈判解决争议，支持主权国家自主选择解决争端的方式，个别仍在试图拿所谓仲裁案抹黑中国的国家已经很难再以国际社会自居，已经很难再以国际法代言人自居，已经很难再称中国是所谓自我孤立了。</p>
-<p>
-<strong>菲方人士在中国使馆前抗议</strong></p>
-<p>
-周二，有菲律宾活动人士在马尼拉中国大使馆门前举行示威。示威者手举"中国离开菲律宾海域"、"不要碰菲律宾"等标语，并游行至位于金融区的中国使馆。 </p>
-<p>
-参与游行的一菲律宾渔民组织负责人对德新社表示，他对仲裁庭将做出有利于菲律宾的裁决充满信心，"我们就能驳回中国对菲律宾海域无理的主权要求"。</p>
-<p>
-这位渔民代表还说："如果裁决利于菲律宾在争议海域的主权要求，中国必须立即停止在西菲律宾海声索主权的行动，并离开这一水域。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19394521/17935275" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17935275_401,00.jpg" alt="Chinesisches Meer Spratly Islands Territorialkonflikte" title="南海仲裁结果周二出炉，图为南沙群岛（国际称斯普拉特利群岛）"></a>
-<p>南海仲裁结果周二出炉，图为南沙群岛（国际称斯普拉特利群岛）</p>
-</div> <p>
-设在荷兰海牙的国际常设仲裁庭7月12日公布对南海仲裁的裁决。根据《联合国海洋法公约》规定，仲裁法庭的裁决对争议双方都具约束力。依该公约附件七规定，裁决是最终的，不可抗辩的。从理论上来说，两国均须承认并遵守裁决。但实际上，海牙国际仲裁法庭并不具备执行裁决的可能性。</p>
-<p>
-<strong>日本密切关注中方在东海的动向</strong></p>
-<p>
-南海仲裁案结果即将出炉之际，在同样存在主权纠纷的东中国海，日本军方正密切注视着中方的动向。日本防卫大臣中谷元在东京记者会上谈到南海仲裁一事时称，“我们敦促有关各方，以不引发紧张局势的方式作出反应”。</p>
-<p>
-北京已经反复表示，不会理会仲裁案的判决结果。美国和日本都在担心，地区紧张将会加剧。</p>
-<p>
-美方官员称，担心中国在南海上宣布划定一个防空识别区，或者进一步扩张其在南海的人工岛屿。日本方面则更担心中国在东海上的行动。2013年11月，中国国防部曾宣布，在东海上划定防空识别区，其范围涵盖争议岛屿，引发巨大争议。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="中国南海“微整形”工程 效果清晰可见" data-id="18560709" data-date="20150703" data-datetime="201507031657">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558429_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="接近完工">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>接近完工</h2>
-<p>今年6月28日拍摄的卫星图像显示，中国在存在主权争议的永暑礁（Fiery Cross Riff）修建的一条3000米长的飞机跑道修建已经进入尾声。理论上，该跑道足以满足空客A380机型的起降。与7个月之前的卫星图像比较，中国在南中国海人工岛屿的建造速度惊人。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270381_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="岛上设施">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>岛上设施</h2>
-<p>这张卫星图片是去年11月拍摄的，人们可以看到岛上正在进行建造工程。据悉，岛屿上已经设有一个直升机停机坪，一个300米长的码头，还有面积大到足以停靠军队油轮的海港。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18558433_303,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="赤瓜礁">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>赤瓜礁</h2>
-<p>中国在争议海域填的首个海造地工程之一就是在赤瓜礁（South Johnson Reef）进行的。赤瓜礁由中国实际控制。这张最近拍摄的图片可以看到，岛上北端一座雷达塔的修建接近完工。华盛顿战略与国际研究中心下属机构亚洲海事透明倡议（AMTI）表示，岛屿中心位置可能修建了一座大型的多层军事基地。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18389801_303,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="军事基地？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>军事基地？</h2>
-<p>自从今年年初，在斯普拉特利群岛（Spratly Islands，中国称为南沙群岛)之内的美济礁（Mischief Reef）附近，中国也开始大兴土木。专家推测，美济礁未来可能会成为中方的海军军事基地。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17993844_303,00.jpg" alt="EINSCHRÄNKUNG Projekt IHS Jane’s " title="飞速建设">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>飞速建设</h2>
-<p>南熏礁（Gaven-Riff）的人工岛工程始于2014年，施工速度很快，已经填海造出11.4万平方米土地。对比2014年3月的左图和2014年8月的右图，一座人工新岛赫然成形。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270389_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="防空塔">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>防空塔</h2>
-<p>根据亚洲海事透明倡议，自2003年起，中国就在南熏礁部署了军力。专家们表示，岛上主广场上似乎建立一个防空塔。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18270391_303,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="如何造岛">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>如何造岛</h2>
-<p>扩张岛礁的基本流程是从海底疏浚砂石，倒在浅滩上，砂会聚集至高水位线以上，之前岸床或者岛礁的位置就被隐藏起来。然后用推土机等工具将砂子弄平。建造完想要的土地面积后，岛屿周边工人要建立壁垒，防止侵蚀和风暴潮。之后就开始建造各种设施。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,15847554_303,00.jpg" alt="Karte Südchinesisches Meer Chinesisch" title="“沙土长城”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>“沙土长城”</h2>
-<p>中国对南中国海上约90%的区域提出领土要求，而菲律宾、越南、马来西亚、文莱等国也对这块资源丰富的水域提出主权要求。南中国海是重要的世界贸易航运通道，每年都有价值约5万亿美元的货物经由该海域运往全球各地。中国的填海造地被美国军方称为“沙土长城”工程，美国对建造人工岛屿的意图表示严重关切。北京认为，其对南中国海拥有“历史性权利”。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18491654_303,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国的担忧">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>美国的担忧</h2>
-<p>华盛顿担心，中国在南中国海地区军事层面的努力会削弱美国在太平洋地区的海军和经济力量。美国考虑派遣美国军机和军舰进入南中国海新造岛礁12海里内海域。华盛顿一再向北京和其他在争议海域进行填海的国家结束工程，但北京对此表示拒绝。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17081533_303,00.jpg" alt="Thunfischschwarm" title="生态影响 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>生态影响 </h2>
-<p>菲律宾政府表示，中国的人工造岛活动对南中国海的“生物多样性和生态平衡造成不可逆转的广泛破坏”。并且，珊瑚礁系统因此遭到破坏，导致周边沿海国家每年蒙受1亿美元的经济损失。</p>
-<p class="author">
-作者: Gabriel Domínguez
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
