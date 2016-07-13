@@ -86,6 +86,63 @@ rechts
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JO5d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“梅娘子”入主唐宁街10号</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）英国公投决定退欧不到三周，本周三（7月13日），特雷莎·梅（Theresa May）将成为该国第54任首相。</p>
+<p>
+保守党原计划进行为期9周的选战。然而，随着竞争对手李德森（Andrea Leadsom）出人意料地退选，梅仅有48小时来筹组新政府。</p>
+<p>
+周三早晨，卸任首相卡梅伦与女王会面，正式辞职。而新任首相梅则将与女王行"吻手礼"，并将发表入主唐宁街10号后的首次演说。</p>
+<p>
+周三晚些时候，梅将宣布内阁改组，预计多名女性同侪将执掌显要位置。</p>
+<p>
+BBC政治通讯员弗西斯（Alex Forsyth）表示，作为曾支持英国留在欧盟内的政界人士，梅将面临压力任用退欧支持者参与内阁。弗西斯分析说，梅必须在改变与传承之间作好平衡，同时要团结保守党、克服退欧公投带来的损伤。</p>
+<p>
+59岁的梅自2010年担任内政部长。长期以来，她悉心营造出果决、冷静、临危不乱的形象。</p>
+<p>
+退欧领袖人物迈克尔·戈夫（Michael Gove）、鲍里斯·约翰逊（Boris Johnson）相继退选。梅则强调，她是带领英国走过动荡期的"严肃、成熟"人选。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397173/19378438" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19378438_401,00.jpg" alt="London Theresa May und ihre Schuhe"></a>
+
+</div> <p>
+<b>梅的鞋子</b></p>
+<p>
+一直以来，梅的鞋子引起英国媒体极大的关注（她尤其喜欢彩色的小细跟）。17年来，在保守党领导层，梅是为数不多的女性。</p>
+<p>
+作为内政部长，梅在移民政策上持强硬立场。2015年，她在一篇受到争议的演说中称，移民让"建立有凝聚力的社会不再可能"。</p>
+<p>
+此外，梅还曾制定政策，禁止年收入低于18600英镑的英国公民的配偶及子女移民至英国。受此政策影响而不能团聚的人上诉至最高法院。一位伦敦的社会工作者沃克尔（Lucy Walker）表示，特别是难民受到严重影响。沃克尔表示，在目前对移民日益排斥的气氛之下，梅任首相令人十分忧虑。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397173/19377801" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19377801_401,00.jpg" alt="Großbritannien Innenministerin Theresa May & Premierminister David Cameron"></a>
+
+</div> <p>
+<b>"冷静的风格与政治经验"</b></p>
+<p>
+不过，梅在其长期的政治生涯中，也被视为实用主义者。2002年，她曾发表演说称保守党被视为"讨厌的政党"，必须改革。她支持同性婚姻，近期反对警方在确定犯罪嫌疑人时将种族列入考虑范围内。</p>
+<p>
+在英国退欧公投期间，梅支持留在欧盟。但她也表示"退欧就是退欧（Brexit means Brexit）"，不会有第二次公投。她承诺把退欧"变成一种成功"，也承诺实行尖锐改革以促进社会平等。</p>
+<p>
+不少人认为，梅冷静的风格和政治经验使她能带领英国走过挑战的时期。曼彻斯特律师皮姆布鲁克（Matt Pembroke）表示："我不是保守党的选民，单看到有丰富政府经验的人执掌这个混乱时期，令我觉得安心。我不想再看到更多的选战了。我只想有人能从现在的灾难中救出点什么。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JO5d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“梅娘子”即将入主唐宁街10号</a>
 </h2>
 <p>
@@ -416,7 +473,7 @@ rechts
 本周二，海牙国际仲裁庭就南海仲裁案作出了裁决。德国墨卡托中国研究中心的国际法专家戴昕昊(Thomas Eder)对德广联指出，由于中国无意让争端升级，因此，北京方面今后还会继续让海上民兵在南海争端中发挥重要作用。</p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JNtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：付之东流</a>
 </h2>
@@ -981,36 +1038,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNRx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">IMF促意大利加紧整顿金融业</a>
-</h2>
-<p>
-<p>
-（德国之声中文网） 国际货币基金组织要求意大利尽快整治其百病丛生的银行。该组织在一份最新国别报告中写道："为实现稳定、为复苏提供支持，金融领域的改革具决定性意义"。</p>
-<p>
-也鉴于在金融市场上引发震波的"英国退盟"全民公投结果，国际货币基金组织分别下调了对意大利今、明两年的经济增长预测值：从1.1%下调至不足1%（2016年）；从1.3%下调至1%（2017年）。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19394713/19394435" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19394435_404,00.jpg" alt="Italien Monte dei Paschi di Siena Bank" title="意大利国内排名第四的西雅那银行（Monte dei Paschi di Siena）"></a>
-<p>意大利国内排名第四的西雅那银行（Monte dei Paschi di Siena）</p>
-</div> <p>
-报告指出，意大利经济近来虽有所回升，但结构性问题依然严重：生产率低、失业率高、投资少。</p>
-<p>
-国际货币基金组织尤其关注深受打击的意大利银行业。根据该组织提供的统计数字，意大利各银行积累的不良贷款数量目前约达3600亿欧元。报告指出，鉴于经济增长率低下，银行碍难依靠自己的力量、在适当时期内解决不良贷款问题。国际货币基金组织在另一份文件中强调，"这表明，有必要采取更多措施"。</p>
-<p>
-国际货币基金组织的报告指出，意大利有关当局启动了一系列重要改革，但"全面实施并深化改革，极其必要"。</p>
-<p>
-伦齐（Matteo Renzi）总理为首的意大利政府希望使用公共资金扶持困难重重的银行业。但根据欧盟以2008/09全球金融风暴为训制定的银行新法，为受创银行解困，先得动用持股者和私人主顾资金，在此之后，国家才能考虑提供救助资金。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
