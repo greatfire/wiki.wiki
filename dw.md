@@ -58,7 +58,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12分钟前</small>
+	<small> ============== 17分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“黄金时代”难以持久</a>
 </h2>
@@ -338,7 +338,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中方并购库卡　西方警觉</a>
 </h2>
@@ -394,7 +394,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京并购库卡　西方警觉</a>
 </h2>
@@ -447,7 +447,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美采取“安静外交”缓解南中国海紧张</a>
 </h2>
