@@ -17,6 +17,29 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究报告：中国国内商业信誉明显恶化</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据国际著名信用保险公司裕利安逸（Euler Hermes）周四（7月14日）公布的一份研究报告，目前，中国国内，账单平均要在92天后才会付清，比2015年（平均88天）拖得还久。裕利安逸首席经济学家苏布兰（Ludovic Subran）表示，2016年，没有哪个国家的支付拖延现象比中国国内更严重。</p>
+<p>
+全球范围，账单平均在64天内会付清。裕利安逸是全球最大商业保险公司安联的旗下公司。</p>
+<p>
+苏布兰表示，中国国内支付道德每况愈下的原因一是经济增速减缓，另一原因也在于上市企业一般都有巨大现金库存，能够支撑延期付款。2010年以来，上市企业的现金库存增加了一倍。这样，它们尤其拥有在海外投资的手段。此外，它们有能力以长期支付目标替代银行贷款，由此支持客户。在中国，银行提供贷款的条件非常苛刻。</p>
+<p>
+统计显示，在中国电子工业，2015年，平均付款期是139天；机械制造业是134天；建筑业平均在109天后方才付账。</p>
+<p>
+裕利安逸预期，除中国外，巴西、土耳其和沙特阿拉巴伯等国家的支付道德也将明显恶化。相反，德国则和许多其它欧洲国家一样将继续属于传统型的"快速付款人"。报告指出，2015年和2016年，联邦德国的上市企业都平均在53天内付清账单，从而在所调查的总共36国中排名第13位。</p>
+<p>
+"快速付款人"中的排头兵是奥地利，平均44天便能结帐。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOoK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访中俄间的“马驹”意在何？</a>
 </h2>
 <p>
@@ -1220,67 +1243,6 @@ rechts
 防务问题专家保罗对德广联指出，大多数情况下，中国海上民兵参与的各类摩擦都不会引起媒体的关注，因此也难以判断此类摩擦究竟有多频繁。但是，越南以及印尼的相关部门对德广联透露，这种摩擦"不断发生"。</p>
 <p>
 本周二，海牙国际仲裁庭就南海仲裁案作出了裁决。德国墨卡托中国研究中心的国际法专家戴昕昊(Thomas Eder)对德广联指出，由于中国无意让争端升级，因此，北京方面今后还会继续让海上民兵在南海争端中发挥重要作用。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNtp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：付之东流</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)<strong>德国《日报》</strong>以"给北京的一记耳光"为题，认为中国现在也成为了一个傲慢的大国，只在对自己有利的时候认可国际法。"固然，仲裁法庭是否对此事具有管辖权，在国际法层面存在争议。即便在这起案件中，北京的立场并非一无是处，但是中国却是以强国的形象在同弱小的菲律宾进行权力的较量。在当地的较量中，中国可能胜出，但将付出巨大的代价。这并不明智。小国菲律宾现在从巨人中国手中赢得了一分，而北京则挨了一记耳光。这有可能导致中国立场更加强硬，北京也总喜欢强调自己是美国遏制中国政策的受害者。但是，现在其实有必要转变一下思路。"</p>
-<p>
-作者接着指出，对于崛起的中国而言，南海争端其实是一场同美国的地缘政治较量，目的是将美国军事力量排挤出南海地区；在这一过程中，北京无视邻国的利益，导致后者投向华盛顿的怀抱，而非以相互妥协的态度建立互信。"偏偏是美国，这一从来在南海地区无所顾忌、也至今没有批准联合国海洋法公约的国家，现在可以扮演起海上自由捍卫者、甚至国际法捍卫者的角色。这一现实，也意味着中国在该地区的失败。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19396441/19068539" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19068539_404,00.jpg" alt="China Spratly-Inseln Luftaufnahmen von chinesischen Radar-Anlagen " title="中国是否会出于报复，再扩建几个岛礁？"></a>
-<p>中国是否会出于报复，再扩建几个岛礁？</p>
-</div> <p>
-<strong>奥地利《新闻报》</strong>则以"这样的中国不会被视为领导全球的大国"为题，评论指出："北京想通过不承认裁决的方式，开启一个先例：违背一个如此强大国家意愿的裁决，是无法有效执行的。而裁决之后中国作出怎样的反应，则能显现出中国的发展方向：究竟是成为一个全球性的领军国家，还是成为一个会以单边手段对付邻国的超级霸权。如果中国总是强调强者的权益，那中国人在亚洲地区就无法受欢迎，反而会让美国人以保护者的身份来到亚洲的竞技场。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E4%B8%BB%E6%9D%83%E5%92%8C%E6%9D%83%E7%9B%8A%E4%B8%8D%E5%8F%97%E4%BB%B2%E8%A3%81%E5%BD%B1%E5%93%8D/a-19395485" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%88%A4%E5%86%B3%E5%90%A6%E5%AE%9A%E4%BA%86%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E7%9A%84%E6%9C%80%E5%9F%BA%E6%9C%AC%E8%AF%89%E6%B1%82/a-19396340" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：判决否定了中国在南海的最基本诉求</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三国际仲裁法庭宣布了南海一案的判决之后，德国墨卡托中国研究中心（MERICS）研究领域副总裁孔弼永（Björn Conrad）接受了德国之声的采访。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<strong>《法兰克福汇报》</strong>则以"北京挨了一记重击"为题，评论指出："对于菲律宾而言，这次裁决结果是一个重大胜利。对于中国而言则是一记重击。裁决说明，没有国家可以凌驾于国际法之上，就算是大国或者军事强国也不行。而在裁决之后，艰难的时刻才刚刚开始。北京是联合国海洋法公约的签署国，因此该裁决也对其具有效力。但是，仲裁庭并没有任何手段能够落实裁决。而且，北京政府从一开始就明确表示不会接受裁决。中国现在更可能以激化争端的方式进行回应，比如再扩建一个岛礁，或者设立南海防空识别区。"</p>
-<p>
-作者笔锋一转接着指出，裁决其实也释放了一个信号，"不仅仅是针对中国，也针对那些现在感到更有底气的邻国。中国现在被视作是故意蔑视国际法的国家，但对于北京而言，国家利益始终比国家形象更为重要，在领土与主权问题上尤为如此。"</p>
-<p>
-<strong>德国《商报》</strong>的评论则写道："北京希望，东南亚邻国能够将其视为开放的经济大国。通过'一带一路'、亚投行等项目，北京将为周边地区进行投资。但是，在领土争端中的强硬语气，让上述努力付之东流。海牙仲裁庭公布裁决结果后，北京方面的反应再好不过的体现了这一点。对于北京而言，这桩仲裁案可谓是双重失败。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
