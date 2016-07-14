@@ -17,6 +17,259 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOej?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">哈恩机场后续：德莱尔保住州长职位</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%B8%8A%E7%A9%BA%E7%9A%84%E9%98%B4%E4%BA%91/a-19388595" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">哈恩机场上空的阴云</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>这桩扑朔迷离的德国哈恩机场收购案究竟是怎么回事？堂堂州政府为何差点栽在一间不知名的投资公司手里？上海益谦公司又做了哪些“伤天害理”的事，以至于莱法州州长直呼上当受骗？ (08.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E9%9A%BE%E9%81%93%E6%98%AF%E4%B8%AA%E9%AA%97%E5%AD%90/a-19369259" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">哈恩机场：中国买家难道是个骗子？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>没有标牌、没有门铃，甚至没有办公室。德广联驻上海记者在实地走访后发现，之前宣称买下了法兰克福-哈恩机场的中国投资公司，兴许就压根不存在。 (01.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F-%E5%93%88%E6%81%A9%E6%9C%BA%E5%9C%BA%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%B9%B0%E5%AE%B6%E7%A9%B6%E7%AB%9F%E6%98%AF%E8%B0%81/a-19347918" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法兰克福-哈恩机场的中国买家究竟是谁？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>收购法兰克福-哈恩机场股份的上海益谦公司既没有网站，也没有企业商标。ARD电台记者实地走访了该公司总部，发现里头陈设简单，完全看不出其经营内容。 (26.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>(德国之声中文网) 在周四的莱法州议会投票中，针对州长德莱尔(Malu Dreyer)的不信任案以49票支持、52票反对未获通过。在州议会中，三个执政党总共拥有52席，而两个在野党总共拥有49席。本次投票为记名投票，因此他人可以获知某一议员是否和自己党派的立场保持一致。</p>
+<p>
+莱法州政府拥有哈恩机场82.5%的股权。近年来，由于机场财政状况不佳，州政府寻求将该机场出售，并且在今年6月6日与上海益谦贸易公司(SYT)达成出售协议。然而，由于益谦公司没能按时支付一笔款项，以及众多媒体揭露了该公司的不少疑点，州政府在协议签署后三周暂缓了这笔交易。</p>
+<p>
+莱法州内政部后来又从上海市政府处得知，益谦公司根本就没有向主管当局提交境外收购的批文申请，这与益谦公司此前对州政府的表态大相径庭。7月6日，莱法州政府宣布终止与益谦公司的交易。州长德莱尔还表示，考虑向涉嫌诈骗的中国买家提起诉讼。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="哈恩机场收购疑云" data-id="19371850" data-date="20160708" data-datetime="201607081447">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347600_303,00.jpg" alt="Frankfurt Hahn Flughafen Roger Lewentz und Yu Tao Chou" title="1000万欧元">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>1000万欧元</h2>
+<p>莱法州政府内政部长列文茨(Roger Lewentz)2016年6月6日对外宣布，财政状况不佳的法兰克福-哈恩机场将出售给来自上海的益谦贸易公司(SYT)，整个机场的出售价格大约是1000万欧元。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18039856_303,00.jpg" alt="Flughafen Frankfurt-Hahn Archivbild 2013" title="业绩不佳">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>业绩不佳</h2>
+<p>法兰克福-哈恩机场距离法兰克福120公里，其最主要客户是廉价航空Ryanair(瑞安航空)。但由于地处偏远，瑞安航空近年来将不少航班转移到了科隆波恩机场等地。这影响了机场的业绩。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16723708_303,00.jpg" alt="Regionalflughäfen in Deutschland" title="政府接管">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>政府接管</h2>
+<p>该机场早年间是军用机场，美军撤出后，该机场一直没有找到合适的商业模式。90年代末，莱法州政府接管了机场的经营权。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348010_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="神秘企业">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>神秘企业</h2>
+<p>而今年6月初的收购消息公开后，上海益谦贸易公司的背景引起了许多人的怀疑。这家名不见经传的企业没有设立官方网站，其注册办公地点则位于上海市闸北区的一座写字楼里。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348008_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="无标无识">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>无标无识</h2>
+<p>德广联驻沪记者走访了这家公司。写字楼里，从大厦入口、大堂到位于17楼的办公室门口，不见这家公司的任何招牌。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19348003_303,00.jpg" alt="China Phantom kauft Flughafen - Neueigner des Airports Hahn aus China gibt Rätsel auf" title="“无可奉告”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>“无可奉告”</h2>
+<p>办公室里，几名员工对着陈旧的电脑工作，布置简陋。墙上没有公司标志、广告或任何装饰。地上放着几个大纸箱，里头装着生活日用品。员工“不愿也不能透露有关公司运营模式或所有人的信息”</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370690_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="更神秘企业">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>更神秘企业</h2>
+<p>更为可疑的是上海国青投资管理公司（Shanghai Guo Qing Investment Company），该公司的法定代理人Zhu Qing是上海益谦公司的大股东。德广联记者对这家公司的实地探访，令人大跌眼镜。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370664_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="“行业领军企业”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>“行业领军企业”</h2>
+<p>这家自称“中国国内建筑行业领军企业”的公司，注册地址位于上海浦东民雷路319号，建筑业内人士也从来没有听说过这家公司。记者到现场后发现，民雷路319号是一家轮胎商店。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370686_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="“骗子公司”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>“骗子公司”</h2>
+<p>更为精彩的是：轮胎商店的员工问记者“是不是也是要来找那家骗子公司讨个说法”，还说许多被骗的投资者后来都去找警察。而在该建筑物的二楼，也就是该公司的法定注册地址，德广联记者见到了一副破败景象。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19370680_303,00.jpg" alt="vermeintliche Investmentfirma in Shanghai " title="无影无踪">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>无影无踪</h2>
+<p>记者在屋内屋外都找不到任何国青公司的标志，也没有门铃。即便敲门，房间内也没有任何动静。一名住在这幢楼里的居民对记者表示，他曾经看到过那间房间内的模样，里面除了隔墙什么都没有。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347615_303,00.jpg" alt="Frankfurt Hahn Flughafen Randolf Stich mit Yu Tao Chou und Kyle Wang" title="交易暂缓">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>交易暂缓</h2>
+<p>由于媒体的揭露，以及益谦公司没有在规定期限内支付款项，莱法州政府6月29日宣布推迟决定机场的买家。事实上，除了益谦公司，还有两家更有实力与知名度的中资企业也参与了竞购。图中从左至右：莱法州内政秘书施特希（Randolf Stich)、益谦公司代表Kyle Wang、公司发言人Yu Tao Chou和莱法州内政部长勒文茨（Roger Lewentz）</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19385492_303,00.jpg" alt="Deutschland Debatte im Landtag zum Verkauf des Flughafens Frankfurt Hahn Malu Dreyer" title="中止交易">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>中止交易</h2>
+<p>州政府从上海市政府处得知，益谦公司根本就没有向主管当局提交境外收购的批文申请，这与益谦公司此前对州政府的表态大相径庭。7月6日，莱法州内政部长勒文茨召开新闻发布会，表示州政府将不会继续与益谦公司进行这笔交易。州长德莱尔(Malu Dreyer)进一步表示，州政府准备向涉嫌诈骗的中国买家提起诉讼。莱法州议会为此召开了特别会议。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19347595_303,00.jpg" alt="Frankfurt Hahn Flughafen Schild" title="赤字机场将另找买家">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>哈恩机场收购疑云</h4>
+<h2>赤字机场将另找买家</h2>
+<p>州内政部长勒文茨表示，机场私有化的最终目标不变，将另找买家。据德国西南广播电视台消息，中德合资的ADC公司已经购入了机场地区的部分地皮，计划在两个月内提出具体的投资方案。值得注意的是，该公司也计划重点吸引中国的航空公司前来哈恩机场开设航线。</p>
+<p class="author">
+作者: 文山
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOaG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">盼东盟取一致立场  马尼拉愿望可能落空</a>
 </h2>
 <p>
@@ -1085,32 +1338,6 @@ rechts
 正如铜锣湾书店案所暴露的一样，赵威微博所揭露的真正事实，是中共当局的残忍与荒唐。</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNmN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">意大利两火车迎面相撞 死伤惨重</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 发生事故的两列火车各自拥有4节车厢，均由私营铁路公司Ferrotramviaria运营。目前，仍然有部分乘客被困车内，救援人员正在全力作业。事发时两列火车具体的载客人数暂时还不清楚。</p>
-<p>
-当地警察部门长官津加罗(Riccardo Zingaro)对意大利安莎通讯社表示，部分车厢严重挤压变形，救援人员不得不从金属残骸中艰难地将伤者救出。科拉托镇(Corato)镇长则说，事发现场惨状堪比空难。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19395979/19395483" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19395483_404,00.jpg" alt="Italien Apulien Andria Mehrere Tote nach Zusammenstoß von zwei Zügen " title="堪比空难现场"></a>
-<p>"堪比空难现场"</p>
-</div> <p>
-德广联前方记者报道，意大利南部近日来正遭遇35度的高温天气，这进一步加大了救援工作的难度，许多消防员以及警察也都面临中暑的威胁。</p>
-<p>
-事故原因目前还不清楚。调查人员并没有排除人为疏失的可能性。按照安全规程，两列火车在单线铁路会车时，其中一列必须先在火车站等候，待反方向的列车进站、并收到绿灯信号后，才能驶出车站。意大利总理伦齐已经批示要求尽快查出事故原因。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
