@@ -17,6 +17,67 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOtg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国投资者在德收购额激增</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B9%B6%E8%B4%AD%E5%BA%93%E5%8D%A1%E8%A5%BF%E6%96%B9%E8%AD%A6%E8%A7%89/a-19399602" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方并购库卡　西方警觉</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国是全球硕果仅存的由政府指定经济战略的国家，并购德国机器人生产商库卡可谓最新明证。继美国之后，德国以及欧盟均在相关问题上倍加小心。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8C%96%E5%B7%A5%E5%A4%A9%E4%BB%B7%E4%B9%B0%E7%91%9E%E4%BC%81-%E7%A0%B4%E6%B5%B7%E5%A4%96%E6%94%B6%E8%B4%AD%E7%BA%AA%E5%BD%95/a-19025770" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国化工天价买瑞企 破海外收购纪录</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国化工集团以每股465美元的价格，收购瑞士农业化学企业先正达。这个交易估值428亿美元，将成为中国企业在海外的最大一笔收购。 (03.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%B0%E4%B9%B0%E4%B9%B0-%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E5%BE%B7%E5%9B%BD%E5%9E%83%E5%9C%BE%E5%A4%84%E7%90%86%E5%85%AC%E5%8F%B8/a-19027938" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"买买买" 中企收购德国垃圾处理公司</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>2016年，中国公司在欧洲收购的脚步继续前进。尤其是技术型的德国企业受到中国买主的青睐。年初德国克劳斯玛菲集团被中企收购后，北京控股公司现在以高价购买德国EEW垃圾能源公司。 (04.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）中国投资者正在欧洲寻找大型收购项目。据安永咨询公司周四（7月14日）发布的信息，今年上半年，中国投资者已宣布收购欧洲企业的交易额为724亿美元（约合652亿欧元），创下纪录。总交易笔数为164笔，到年中已接近去年全年的水平（183笔）。此外，还有其它收购交易在筹备中。</p>
+<p>
+德国是最受中国投资者青睐的目标国，中国投资者共收购或参股37家德国企业。中国收购的法国企业为23家，英国企业20家。对德国企业的投资额或计划投资额跃升至108亿美元（约合97亿欧元），去年全年也仅为5.26亿美元（约合4.74亿欧元）。</p>
+<p>
+美的计划收购库卡占据中国对德国企业收购金额的半壁江山。这笔交易也是今年中国投资者在欧洲的第三大收购交易。头两大收购案分别是：中国化工收购瑞士先正达，金额为440亿美元，同样尚未完成；腾讯收购芬兰游戏开发商Supercell，金额为86亿美元。列第四位的是北京控股收购德国垃圾能源公司EEW。</p>
+
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,15481892_4,00.jpg" alt="China will Europa helfen">
+</div>
+<p>安永咨询公司预期，今年下半年还将有大规模的收购案。中国国内市场增长放缓，投资者寻求专业化方向。而欧洲市场则有不少信托投资公司希望将手中的资产脱手。安永分析认为，中国投资者的兴趣所在不单是科技、机械企业，还包括医院、养老院、制药、生物科技等领域。</p>
+<p>
+安永的中国业务专家孙怡（音译Yi Sun）表示，企业被收购对员工来说未必是坏事。她表示，中国投资者通常会在现有的生产能力之外在中国开设新厂。对高科技企业来说，由于技术的高度复杂性，更换企业地点甚至常常是不可能的。"在这里拆除一家钢厂，在中国重新建起来的时代已经一去不复返。"</p>
+<p>
+<em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOs9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国新首相：请给我一点时间</a>
 </h2>
 <p>
@@ -80,7 +141,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究报告：中国国内商业信誉明显恶化</a>
 </h2>
@@ -1160,68 +1221,6 @@ BBC政治通讯员弗西斯（Alex Forsyth）表示，作为曾支持英国留�
 问题在于，人们根本无从知晓，各方该如何达成一致。在北京政府已经如此清晰地表明立场之后，中国作出让步、放弃部分主权诉求的可能性几乎不存在。在判决公布之后的今天，南中国海争端的解决比以往任何时期更遥不可及。</p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNlN?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国退盟  英中“黄金时代”终结？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）近年来，英国与中国的经济关系日益密切，这首先要归功于英国财政大臣乔治·奥斯本（George Osborne）。在他的努力下，中国投资商尤其对英国的能源和房地产领域进行了上百亿欧元的巨额投资，两国间的经济关系被誉为进入"黄金时代"。中国领导人在这个岛国访问时受到隆重、殷勤的招待，尽管该国的批评人士讽刺奥斯本在讨好中国。2015年10月底中国国家主席习近平对英国进行国事访问时，英国首相卡梅伦（David Cameron）甚至邀请这位中国领导人前往距伦敦足足一小时车程的白金汉郡的一个村庄酒馆品尝啤酒、鱼和炸薯条。</p>
-<p>
-当时，习近平明确表示，中国政府希望英国留在欧盟。中方表达这样的愿望毫不奇怪，因为中国在这个岛国拥有的利益价值上百亿欧元。最近15年来，英国成为中国投资商在欧盟最重要的投资目标。自2000年以来，中国人在英国的投资高达122亿欧元，几乎比德国多一倍。中国人在德国总共投资68亿欧元，排名第二。作为回报，英国也在欧盟伙伴中积极维护中国的利益。如果英国不再是欧盟的一部分，英中两国间的这种友好关系今后将如何发展呢？</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19395917/18794175" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18794175_404,00.jpg" alt="Großbritannien, Xi Jinping auf Staatsbesuch" title="习近平访问英国受到隆重欢迎"></a>
-<p>习近平访问英国受到隆重欢迎</p>
-</div> <p>
-<b>中国在欧盟的首位朋友</b></p>
-<p>
-驻北京的一位西方外交官在接受《华盛顿邮报》采访时就谈到："英国领导人一直强调，他们在西方和欧盟全力袒护中国的利益。"因此英国的退盟"对中国来说是一个非常糟糕的消息。"</p>
-<p>
-北京中国人民大学的经济学家郑朝宇（音译）认为，今后中国投资商将对英国市场抱有负面印象。"这对英国的投资市场将是一个打击。"</p>
-<p>
-中国官方报纸《环球时报》评论员也认为，现在出现了一种英国、中国和欧盟皆输的状况。他说："这意味着一种双输的局面。"中国官方媒体《环球时报》预言，未来英国将重新退回到对中国无足轻重的地位。"英国拥有300年的历史。在其鼎盛时期，英国是在全世界拥有殖民地的日不落帝国。现在却又将重新返回原起点。"</p>
-<p>
-<b>欧洲失去分量</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19395917/19392083" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19392083_404,00.jpg" alt="Großbritannien Sunderland Brexit Referendum Jubel" title="多数英国人赞成退盟"></a>
-<p>多数英国人赞成退盟</p>
-</div>
-<p>柏林墨卡托研究所欧盟-中国政策部负责人加斯珀（Jan Gaspers）认为，对于中国来说，英国举行退盟公投的另一个结果是世界政策的权力中心继续向亚洲转移。他说："在中国人看来，欧盟现在就已经输了。"中国的政治精英们普遍担心的是，英国的公投可能会引发多米诺骨牌效应，有可能其他欧盟成员国也跟着宣布退盟。</p>
-<p>
-加斯珀感到担忧的是，如果欧盟继续衰落，中国会首先担忧欧洲内部市场萎缩以及中国产品出口欧洲受到限制。他说，"北京也非常担心欧元区解体。"如果欧元区解体，预计外币兑换率将出现动荡，并且将对中国产品在欧洲的交易产生负面影响。</p>
-<p>
-曾经在2007年至2013年年担任德国驻华大使的施明贤（ Michael Schaefer）认为，目前的欧中经济关系不太可能急剧恶化。他说："中国在欧盟的第二大贸易伙伴英国脱离欧盟之后，中欧双边经济交流当然会减少。但是英国与中国的贸易额在整个欧中经贸交流中所占的比例远不如德国。仅德国与中国的贸易额就占整个欧洲对华贸易的三分之一多。"</p>
-<p>
-英国退盟后给中英贸易带来的后果现在还难以估量。一切都将取决于英国是否继续作为欧洲内部市场的一部分。</p>
-<p>
-<b>最后的王牌-伦敦金融中心</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19395917/17265218" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17265218_404,00.jpg" alt="David Cameron in Peking" title="英国首相卡梅伦访问北京受到友好接待"></a>
-<p>英国首相卡梅伦访问北京受到友好接待</p>
-</div>
-<p>谈到中国的未来战略，所有观察员都认为英国退盟会削弱伦敦的金融中心地位。前德国驻华大使施明贤说："迄今北京一直有意将伦敦作为欧洲最重要的金融中心，然而现在已经不可忽略地将目标转向法兰克福。可以预见，在涉及全球金融市场的问题上，中国会继续将伦敦放在首要位置。不过法兰克福也将变得日益重要，因为未来几年，中国将继续在欧洲市场进行显著投资。"</p>
-<p>
-华盛顿布鲁金斯研究所的科尔（Philippe Le Corre）得出的结论是："中国将不会完全放弃英国，而是将客观地看待其未来的重要性。在中国看来，未来的英国是一个以金融服务行业为重点的中等国民经济体，其工业则几乎不值一提。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
