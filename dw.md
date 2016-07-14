@@ -17,6 +17,65 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOoK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">默克尔访中俄间的“马驹”意在何？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网）德国总理默克尔当政已经快11年了，出访之国很难再有不重复的。不过，本周三晚，默克尔却来到一个之前从未访问过的国家--吉尔吉斯斯坦。她也是吉尔吉斯坦1991年独立后首位访问该国的德国总理。</p>
+<p>
+在吉尔吉斯斯坦首都比什凯克，迎接默克尔的不仅是鲜花和点心。该国总统阿坦巴耶夫(Almasbek Atambajew)对这位著名的贵宾到访如此欢欣，以至于半夜里也要举行全套的欢迎仪式：检阅仪仗队、奏国歌，一样都不少。</p>
+<p>
+<b>向民主致敬</b></p>
+<p>
+吉尔吉斯斯坦是中亚第二小国，面积是德国的一半，人口近6百万。该国虽然蕴藏着黄金、石油和铜，三分之一的居民却生活在贫困线以下。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19399944/19399240" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19399240_404,00.jpg" alt="Kirgisistan Angela Merkel und Almasbek Atambajew in Bischkek" title="吉尔吉斯斯坦总统阿坦巴耶夫在机场为默克尔举行欢迎仪式"></a>
+<p>吉尔吉斯斯坦总统阿坦巴耶夫在机场为默克尔举行欢迎仪式</p>
+</div> <p>
+该国与德国的经贸关系十分有限，在德国的约200个贸易伙伴中排名仅第146位。两国的发展援助和教育项目也不多。吉尔吉斯斯坦曾生活着10万德裔居民，如今却只剩下8000人。不过，比什凯克仍然保留着一家德式酿酒厂，还供应猪肘。</p>
+<p>
+尽管经济和政治联系都较弱，默克尔却希望通过此次访问向该国表示敬意，主要原因是吉尔吉斯坦在6年前的政变后朝着民主的方向迈出了步伐，成为该地区第一个以西方为榜样引入议会民主制的国家，因此也被称为"民主绿洲"。除政治会谈外，默克尔将参观一个德国资助的教育项目。如果天公作美，还将去比什凯克南面的国家公园走走看看。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19399944/19399787" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19399787_404,00.jpg" alt="Transparent an einer Brücke Angela Merkel in Kirgisien " title="吉尔吉斯坦迎接首位来访的德国总理"></a>
+<p>吉尔吉斯坦迎接首位来访的德国总理</p>
+</div> <p>
+<b>蒙古国：加入全球博弈者行列</b></p>
+<p>
+此外，该国也正好在默克尔前往此行目的地蒙古国的途中。吉尔吉斯斯坦和蒙古国有一个共同点：它们位于中俄两个大国的势力范围内。蒙古国总统额勒贝格道尔吉就说过这么一句话：蒙古国觉得自己是夹在两头大象中间的小马驹。不过，另一方面，蒙古也将自己视为连接欧亚的桥梁。在联合国、欧安组织中以及作为上合组织观察员，蒙古国都比许多国家更为活跃。该国1万名士兵中有1000名随时准备接受联合国维和使命。</p>
+<p>
+本周五，蒙古国首都乌兰巴托将举行亚欧峰会，蒙古国希望以全球博弈者的形象出现在全世界面前。对150百万人口的乌拉巴托市来说，51个代表团的访问对安全警戒和后勤都是一大考验。30多国的国家和政府首脑将与会，包括俄罗斯总理梅德韦杰夫、中国总理李克强。600多名外国记者将前往报道这次主旨为"互联互通创建未来伙伴关系"的峰会。</p>
+<p>
+尽管蒙古国陈旧的铁路线只不过是观光客的出游工具，从亚洲通往欧洲的现代化货运也避开该国绕道而行，但是该国外长普日布苏伦仍然强调该国连接两大洲的历史地位。</p>
+<p>
+<b>闲聊也有意义</b></p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19399944/19399311" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19399311_404,00.jpg" alt="Mongolei ASEM Asien-Europa-Gipfel in Ulan Bator" title="越南总理阮春福、蒙古国总统额勒贝格道尔吉和欧委会主席容克在亚欧峰会商业论坛上"></a>
+<p>越南总理阮春福、蒙古国总统额勒贝格道尔吉和欧委会主席容克在亚欧峰会商业论坛上</p>
+</div> 
+<p>
+本次峰会的重点是经济议题。围绕南海仲裁案的判决结果的争执也会 从中扮演着角色，尽管中国强调亚欧峰会根本不是谈该问题的合适场所。人们感兴趣的还有，欧洲人在英国退盟公投后是否还能发出团结的信号。这不是件易事。在中国的问题上，欧洲就不能达成一致。在峰会间隙，欧洲的领导人们还可能和梅德韦杰夫举行会谈。这将是北约在华沙就加强集体防御和威慑能力达成决议后首次高层会晤。</p>
+<p>
+尽管亚欧峰会被视为只是絮絮叨叨的闲聊，但专家却认为这种松散的形式有它特别的意义。汉堡全球和区域研究中心的帕斯卡·阿布（Pascal Abb）认为，跨地区的联系很难形成机制或者不断达成有约束力的协议，但其实后者没有什么必要性，参与亚欧峰会的亚洲国家其实认为非正式的会议更有吸引力。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i>发送一封空白电子邮件就能完成订阅！</p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京并购库卡　西方警觉</a>
 </h2>
 <p>
@@ -1222,82 +1281,6 @@ rechts
 <strong>德国《商报》</strong>的评论则写道："北京希望，东南亚邻国能够将其视为开放的经济大国。通过'一带一路'、亚投行等项目，北京将为周边地区进行投资。但是，在领土争端中的强硬语气，让上述努力付之东流。海牙仲裁庭公布裁决结果后，北京方面的反应再好不过的体现了这一点。对于北京而言，这桩仲裁案可谓是双重失败。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNsC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：判决否定了中国在南海的最基本诉求</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E4%B8%BB%E6%9D%83%E5%92%8C%E6%9D%83%E7%9B%8A%E4%B8%8D%E5%8F%97%E4%BB%B2%E8%A3%81%E5%BD%B1%E5%93%8D/a-19395485" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E7%BB%93%E6%9E%9C-%E5%8F%B0%E6%B9%BE%E4%B8%8D%E6%8E%A5%E5%8F%97/a-19396291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾不接受南海仲裁结果 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾向海牙常设仲裁法庭提出的"南海仲裁案"今日宣布结果，台北方面表示无法接受。学者分析仲裁结果对台湾的影响。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><b>德国之声：国际仲裁法庭周二宣布了菲律宾提交的南海案的裁决。中国遭受挫败？</b></p>
-<p>
-<b>孔弼永：</b>是的，而且程度比挫败更严重。裁决比预期的更苛刻。判决否定了中国在南海问题上最基本的诉求。此外它指出，中国在南海的行为，比如人工修筑岛屿，违背了自己面对《联合国海洋法公约》承担的责任与义务。</p>
-<p>
-<b>德国之声：中国此前拒绝参与国际仲裁法庭，现在又迅速拒绝了法庭的裁决。这意味着什么？</b></p>
-<p>
-孔弼永：中国拒绝裁决，而不是遵守游戏规则，实际上是在说，"我们不遵守自己也签署了的多国协定。"而如此明确的表态，这在中国还是第一次。这同我们的希望形成矛盾：我们一直希望越来越多地将中国融入世界秩序。</p>
-<p>
-<b>德国之声：这是中国咄咄逼人架势的又一例子。从地缘战略看，判决对当地有什么影响？冲突会进一步加剧吗？</b></p>
-<p>
-孔弼永：事态的背后是美国同中国之间进行的较量。他们都会进一步加强对该地区的控制和影响力 ，这将使冲突成为影响该地区的重要因素，很危险。在某些区域，中国同美国的海军都同时存在，他们相互对峙，不排除武力升级的可能。</p>
-<p>
-对欧洲而言可以扮演建设性角色，尝试避免局势的升级，找到解决冲突的更多渠道。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396340/18586377" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18586377_404,00.jpg" alt="Björn Conrad EINSCHRÄNKUNG" title="孔弼永（Björn Conrad）"></a>
-<p>孔弼永（Björn Conrad）</p>
-</div> <p>
-<b>德国之声：您认为，这是美国同中国之间的冲突。中国一贯强调，同在南海有主权声索的</b><b>5</b><b>个国家，在双边对话的基础上解决矛盾。这是解决问题的途径吗？或者美国必须参与进来？</b></p>
-<p>
-孔弼永：对中国而言，双边对谈是最理想的战略。在双边谈判桌旁，中方作出的建议很难被对方驳回。比如同菲律宾的双边谈判，中国可以提供建筑援助，扩展硬件设施，以及提供给菲律宾其它需要的东西，菲律宾也就越来越难以在中国面前坚持原先的立场。这将是中国从今以后双边谈判战略的一个组成部分。</p>
-<p>
-<b>德国之声：中国会惩罚挑战其强势地位的国家吗？</b></p>
-<p>
-孔弼永：我想，中国会展开双重策略。一方面给予那些在南海有主权声索的国家经济援助，让它们放弃声索，或者至少减小音量，而同时继续加强在南海的活动，而这又会增加同美国的冲突。</p>
-<p>
-<b>德国之声：南中国海作为国际航道至关重要。这场冲突会怎样继续发展？</b></p>
-<p>
-孔弼永：仍然有解决冲突的途径。美国、中国以及所有在南海有主权声索的国家，都不真正希望冲突白热化，或者出现严重冲突，这将影响当地的经济利益，我想，仍然存在外交解决途径，这也应是欧洲扮演角色的地方。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
