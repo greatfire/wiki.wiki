@@ -331,7 +331,7 @@
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOaG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">盼东盟取一致立场  马尼拉愿望可能落空</a>
 </h2>
@@ -435,7 +435,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOVz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："我本想仲裁裁决会不偏不倚"</a>
 </h2>
