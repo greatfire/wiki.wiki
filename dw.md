@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京并购库卡　西方警觉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国领导人习近平有这么一个理想：至本世纪中叶，中国要成为全球高科技领先国家。在今年5月召开的一次高科技会议上，习近平要求，截至2020年, 中国进入创新型国家行列；到2030年，中国则进入创新型国家前列；而在2049年，即中华人民共和国建国100周年，成为世界科技强国。</p>
+<p>
+<b>西方政界紧张</b></p>
+<p>
+中国的这一成为全球占主导地位科技强国的信念和决心已让越来越多的欧洲人忧虑。尤其是机器人制造商库卡（Kuka）所在的德国，忧虑情绪更重。随着库卡被并购，又一家德国傲人企业落入中国人之手。德国政府副总理、联邦经济部长加布里尔呼吁欧洲制造业康采恩，也参与提出收购库卡报价，以阻止中国的并购。德国籍欧委会委员厄廷格尔（Günther Oettinger）也要求从中国家电生产商美的并购库卡这家德国奥格斯堡机器人生产商事件中汲取教训，制定欧盟对外经济法。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19399602/19221599" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19221599_404,00.jpg" alt="Deutschland Wolfsburg Produktion VW Golf VII " title="大众沃尔夫斯堡自动生产线上的库卡机器人"></a>
+<p>大众沃尔夫斯堡自动生产线上的库卡机器人</p>
+</div> <p>
+欧洲政界的这一惶惶不安让中国人难以理解。位于深圳的高工产业研发院（GGII）的技术专家张洪飚（音译）甚至还表示，购买库卡并无惊天意义。他指出，在欧盟境内，库卡主要是提供工业解决办法和方案，某些配件还需外购，并不属于拥有敏感技术的企业。</p>
+<p>
+高工产业研发院是中国专注于国家战略型新兴产业的规模最大的研究机构。</p>
+<p>
+当然，很多德国专家的看法则完全不同。库卡生产的机器人现在就已在美国参与未来工业的建构：在越野名牌吉普工厂里，库卡机器人经由与生产程序的密切交流，生产着"威格（Wrangler）"车身。</p>
+<p>
+张洪飚认为，只要库卡仍在德国股市挂牌，欧洲人和德国人就无需特别紧张。他指出，即使美的成为库卡的最大股东，仍还有其它持股人，拥有发言权。而所有重要决策都是由董事会共同作出的。</p>
+<p>
+<b>美国政府已设限</b></p>
+<p>
+这位来自深圳的技术专家同时指出，中国市场当然具备着巨大潜力，跨国康采恩不会永远都领先于中国企业。他强调，涉及机器人技术，中国现在就已有能力在中、低端领域逐步以国产品取代舶来品。</p>
+<p>
+对未来发展的这一提示似乎印证了厄廷格尔这样的怀疑论者。批评者们指出，中国领导人提出的"中国制造2025"发展计划几乎就是对德国雄心勃勃的"工业4.0"蓝图的挑战书。</p>
+<p>
+美国的立法者已先行了一步。只要与美国关键技术有关的国家利益因外国并购受到威胁，"美国外来投资委员会（CFIUS）"就会出场。这个权力巨大的机构与财政部挂钩，其成员来自财政、国防、司法、内政及另外10个部门。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19399602/19024813" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19024813_404,00.jpg" alt="Schweiz China Syngenta Schriftzug Symbolbild" title="中化欲出巨资收购瑞士先正达"></a>
+<p>中化欲出巨资收购瑞士先正达</p>
+</div> <p>
+<b>先正达并购受阻</b></p>
+<p>
+去夏，美国外来投资委员会便曾引起轰动。当时，该委员会杯葛了中国国有物业巨头华润（China Resources）出价230亿美元的并购美国芯片生产商美光（Micron Technologies）计划。其实，美国外来投资委员会并非只顾及对美国企业的购买意图。今年一月底，该机构否决了中资30亿美元并购荷兰菲利浦在美企业亮锐（Lumileds）计划。有报道说，原因是，该机构认为，菲利普这一旗下企业与美国的半导体行业关系密切。官方的解释则相当模糊：否决是出于"unforeseen concerns"，-"难以预料的忧虑"。</p>
+<p>
+该委员会目前还在审议中国化学集团公司（ChemChina）收购瑞士种子巨头先正达（Syngenta）事宜。先正达也在美国经营。这次是涉及到美国农场主和美国食品安全利益。中化已就此作出反应，将430亿美元的报价延长到了9月13日。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美采取“安静外交”缓解南中国海紧张</a>
 </h2>
 <p>
@@ -1245,95 +1298,6 @@ rechts
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNrP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾不接受南海仲裁结果</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%AD%E5%9B%BD%E4%B8%BB%E6%9D%83%E5%92%8C%E6%9D%83%E7%9B%8A%E4%B8%8D%E5%8F%97%E4%BB%B2%E8%A3%81%E5%BD%B1%E5%93%8D/a-19395485" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E4%BB%8A%E6%97%A5%E5%87%BA%E7%82%89-%E8%8F%B2%E6%96%B9%E6%8F%90%E9%86%92%E5%85%AC%E6%B0%91%E6%B3%A8%E6%84%8F%E5%AE%89%E5%85%A8/a-19394521" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁今日出炉 菲方提醒公民注意安全</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在南海仲裁结果出炉的当日，北京的舆论势头不减，再次批评仲裁案“滥用国际法”。菲律宾方面则提醒该国在华公民，注意人身安全，避免参与政治讨论。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）南海仲裁案结果12日出炉，海牙常设仲裁法院判定，中国大陆在9段线范围内主张的历史权利没有法律依据，而南沙群岛的所有海上地物，包括太平岛在内均为"岩礁"。</p>
-<p>
-对于南海仲裁案的结果，台湾总统府在12日晚间发出声明，表示绝不接受，并主张此仲裁判断对中华民国不具法律拘束力。总统府强调，南海诸岛及其相关海域主权属于中华民国所有，中华民国绝对会捍卫国家的领土与主权，也不让任何损害我国家利益的情形发生。</p>
-<p>
-<b>太平岛是"礁"？</b></p>
-<p>
-此前，蔡英文政府就一再重申会维护太平岛的主权；前总统马英九更亲自登岛，在2015年提出"南海和平倡议"，并用其他行动来证明太平岛是岛；所以消息传来，台湾朝野还是一片错愕。立法院各党团一致认為，政府必须重申太平岛的主权地位，也呼吁相关单位要做好冲突准备。</p>
-<p>
-前总统马英九将在14日举行的中华民国国际法学会中发表他对仲裁结果的看法。一般认为，他会强烈抨击仲裁结果。</p>
-<p>
-有媒体甚至传出，原定14日赴南海进行巡弋任务的海军康定级舰，因此将提前一天，也就是13日出发。蔡英文总统将登舰，对官兵发表精神讲话，以彰显台湾政府的立场。</p>
-<p>
-<b>太平岛暂"维持现状"</b></p>
-<p>
-新台湾国策智库副执行长林廷辉接受德国之声访问时称，太平岛应该暂时不受影响。林指出，海牙的判决标准是一定要有人民居住才算岛（军队或海巡队驻守不算）。所以，未来台湾可以考虑让平民移居太平岛。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396291/19292584" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19292584_401,00.jpg" alt="Taiwan Präsident Ma Ying-jeou" title="台湾前总统马英九2016年1月到访太平岛"></a>
-<p>台湾前总统马英九2016年1月到访太平岛</p>
-</div> <p>
-南华大学国际事务与企业学系副教授孙国祥在接受德国之声访问时指出，太平岛是"岛礁"，对民进党政府而言，其实不是太坏的事。因为如果太平岛是"岛"，则投射出的200海里专属经济区，将与菲国巴拉旺岛的200海里专属经济区重叠，并且会涵盖部分大陆、菲律宾和越南实质占领的岛礁。区域紧张情势，势必升高。 再者，如果太平岛是岛，那么，太平岛是"中国台湾省"的岛吗？这将碰触"一个中国" 原则，民进党一定不能接受，只怕会衍生更多、更棘手的问题。</p>
-<p>
-<b>U</b><b>型线没法律依据？</b></p>
-<p>
-不同于对太平岛的明确表态，蔡政府对"U型线"（大陆称9段线；台湾称11段线）没有特别的说法。其实，在此之前蔡英文政府从未触及 "U型线"。学者观察认为，一方面可能民进党政府有附和美国、不想得罪美国的意思。二来，也可能不想继承国民党的思维，再者也可能认为"U型线"在法理上不是太站得住脚，所以，蔡政府避免对此明确表态，甚至因此被外界质疑有淡化乃至放弃"U型线"的可能。</p>
-<p>
-林廷辉称，仲裁法庭对"U型线"的判决不太令人意外。他说："台湾历代政府其实对9段线只有立场宣誓的部分，官方却从未对9段线做出明确的表述，特别是有关海洋区域的部分"。 林廷辉称，1947年的确有"南海诸岛位置图"的存在，但在此图中，只标示岛礁的名字和位置。除此之外，没有更具体、更有说服力的证据显示中华民国拥有中沙、南沙和西沙群岛的主权。</p>
-<p>
-<b>南海政策</b> <b>新旧政府不同</b></p>
-<p>
-前总统马英九的南海政策非常明确，即"搁置争议、共同开发"，让各国同享丰富海洋资源，转变南海成为"和平之海"。尽管蔡英文总统在520就职演说，也主张南海问题应"搁置争议、共同开发"，但从蔡英文历次有关南海问题的发言来看，其南海主张其实和国民党不同，特别是在"U型线"的议题上。</p>
-<p>
-如果放弃了"U型线"，相当程度就等于放弃南海诸岛。因此，蔡政府虽然心里可能不想继承"U型线"，但在对外说法上不得不小心翼翼，尽量闪躲，无非不想引起北京的不悦，使得两岸关系进一步恶化，而且绝对要避免被大陆解释为具有"台独"的倾向。</p>
-<p>
-过去许多民进党人士曾公开提出执政后要放弃南海诸岛，如今执政了，这样的声音明显降低；媒体还曾报道，北京担心，一旦仲裁案结果否定"U型线"，蔡政府可能将太平岛租借给美军使用，使得美国有更多机会干涉南海及两岸事务。林廷辉笑称，这是假命题，根本不存在，因为这样做只会引起两岸关系的紧张，蔡英文政府不会这么做。</p>
-<p>
-<b>两岸在南海合作？</b></p>
-<p>
-仲裁出炉后，大陆国台办呼吁两岸民众"有责任共同维护南海领土主权和海洋权益，共同维护中华民族整体和根本利益"。之前，大陆也曾多次希望台湾和大陆在南海议题上合作，部分台湾学者也附议北京的想法，比如两岸合组舰队巡视南海。孙国祥指出，这样的提议不切实际，因为到时军舰是要挂中华民国国旗还是中华人民共和国的旗帜。此外，台湾军舰所使用的武器大部分是美国制造，美国一定不乐意让他的武器如此曝光，而对台湾强力施压。</p>
-<p>
-蔡政府对这样的建议显得兴趣缺缺，学者分析，一来蔡英文政府不愿与北京有更多的接触，二来，如果两岸在此议题上合作，只怕会招致美、日和南海各国的猜忌和不安，三来，此合作对台湾没有实质的好处。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
