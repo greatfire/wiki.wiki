@@ -58,7 +58,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“黄金时代”难以持久</a>
 </h2>
@@ -91,7 +91,7 @@ rechts
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOuf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点：打开窗户说亮话</a>
 </h2>
@@ -823,7 +823,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOaA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">官媒眼中的"英雄"窃取美军机资料被判入狱</a>
 </h2>
