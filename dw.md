@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOs9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国新首相：请给我一点时间</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 德国政府发言人赛伯特(Steffen Seibert)透露，默克尔在电话中对英国首相表示，德英两国应秉持睦邻友好的精神继续开展合作，即便在即将开始的英国退欧谈判中也应如此。</p>
+<p>
+而法国总统奥朗德则在电话中呼吁特里莎·梅(Theresa May)尽快向欧盟方面提交退出申请。此外，欧盟委员会主席容克(Jean-Claude Juncker)、欧洲理事会主席图斯克(Donald Tusk)、欧洲议会议长舒尔茨(Martin Schulz)也对英国首相提出了这一要求。梅则表示，英国在今年年底、即形成确切的谈判立场之前，不会提交正式的退出申请。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19400181/19399519" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19399519_401,00.jpg" alt="Kombi-Bild Theresa May Boris Johnson" title="梅对约翰逊的任命引发争议"></a>
+<p>梅对约翰逊的任命引发争议</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%B8%8A%E4%BB%BB-%E5%86%85%E9%98%81%E5%A4%A7%E6%8D%A2%E7%8F%AD/a-19398803" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国首相上任 内阁大换班</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>特雷莎·梅正式出任英国首相，欧、美、俄方面皆作出反应。新首相随即任命新的内阁成员,并新设“退欧大臣”。退欧领袖人物约翰逊出任英国外交大臣。 (13.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%A2%85%E5%A8%98%E5%AD%90%E5%85%A5%E4%B8%BB%E5%94%90%E5%AE%81%E8%A1%9710%E5%8F%B7/a-19397173" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“梅娘子”入主唐宁街10号</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>外界对梅的评价不一：改革者、独裁者、实用主义者。但英国公众对她的期待是一致的：带来稳定。 (13.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E7%89%B9%E9%87%8C%E8%8E%8E%E6%A2%85-%E6%94%B6%E6%8B%BE%E6%AE%8B%E5%B1%80%E7%9A%84%E5%A5%B3%E4%BA%BA/a-19397629" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论:特里莎·梅-收拾残局的女人</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国政府领导人换届的速度之快超出人们的预料，而且违背保守党的章程。本台评论员Birgit Maaß认为，卡梅伦的继任接手的是一个烂摊子。 (13.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>约翰逊受质疑</b></p>
+<p>
+在梅任命的新内阁中，脱欧阵营的旗手人物、伦敦前市长约翰逊(Boris Johnson)出任外交大臣一职。而另一名脱欧派代表人物戴维斯(David Davis)则出任新设立的退欧事务大臣一职。</p>
+<p>
+法国外长艾罗(Jean-Marc Ayrault)对此人事任命表示不解，他说："在公投前，约翰逊多次欺骗了英国民众。我需要的是一个可以谈判的对手，一个明确、可信、可靠的谈判对象。"</p>
+<p>
+德国执政联盟中的社民党也抨击了这一任命。社民党副主席施特格纳（Ralf Stegner）认为，约翰逊不具备优秀外交官的形象。在野的绿党党团主席霍夫莱特(Anton Hofreiter)也表示，这一任命释放了一个非常糟糕的信号，让人怀疑新首相的能力。</p>
+<p>
+具体负责谈判事务的，则将是英国退欧事务大臣戴维斯。</p>
+<p>
+英国媒体对约翰逊获得外交大臣任命评价不一。亲保守党的《每日电讯报》指出："约翰逊对退欧深信不疑，但他却是支持欧洲的；他想要加强对移民入境的管控，但他却是支持移民的。对他的任命，将有助于为英国退欧巩固自由主义、支持全球化的形象。"中间派的《独立报》则认为，约翰逊从前只是祸害英国，今后可是要祸害世界了，"他的脱欧态度获得了奖赏，这将分裂民众以及国家，还注定要使我们与其他所有国家分裂"。而左派报纸《卫报》则呼吁担任外长的约翰逊别再只是追求自己的个人利益，而应该开始去追寻国家利益。</p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOpS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">研究报告：中国国内商业信誉明显恶化</a>
 </h2>
 <p>
@@ -97,7 +162,63 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JOio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中方并购库卡　西方警觉</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国领导人习近平有这么一个理想：至本世纪中叶，中国要成为全球高科技领先国家。在今年5月召开的一次高科技会议上，习近平要求，截至2020年, 中国进入创新型国家行列；到2030年，中国则进入创新型国家前列；而在2049年，即中华人民共和国建国100周年，成为世界科技强国。</p>
+<p>
+<b>西方政界紧张</b></p>
+<p>
+中国的这一成为全球占主导地位科技强国的信念和决心已让越来越多的欧洲人忧虑。尤其是机器人制造商库卡（Kuka）所在的德国，忧虑情绪更重。随着库卡被并购，又一家德国傲人企业落入中国人之手。德国政府副总理、联邦经济部长加布里尔呼吁欧洲制造业康采恩，也参与提出收购库卡报价，以阻止中国的并购。德国籍欧委会委员厄廷格尔（Günther Oettinger）也要求从中国家电生产商美的并购库卡这家德国奥格斯堡机器人生产商事件中汲取教训，制定欧盟对外经济法。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19399602/19221599" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19221599_404,00.jpg" alt="Deutschland Wolfsburg Produktion VW Golf VII " title="大众沃尔夫斯堡自动生产线上的库卡机器人"></a>
+<p>大众沃尔夫斯堡自动生产线上的库卡机器人</p>
+</div> 
+<p>
+欧洲政界的这一惶惶不安让中国人难以理解。位于深圳的高工产业研发院（GGII）的技术专家张洪飚（音译）甚至还表示，购买库卡并无惊天意义。他指出，在欧盟境内，库卡主要是提供工业解决办法和方案，某些配件还需外购，并不属于拥有敏感技术的企业。</p>
+<p>
+高工产业研发院是中国专注于国家战略型新兴产业的规模最大的研究机构。</p>
+<p>
+当然，很多德国专家的看法则完全不同。库卡生产的机器人现在就已在美国参与未来工业的建构：在越野名牌吉普工厂里，库卡机器人经由与生产程序的密切交流，生产着"威格（Wrangler）"车身。</p>
+<p>
+张洪飚认为，只要库卡仍在德国股市挂牌，欧洲人和德国人就无需特别紧张。他指出，即使美的成为库卡的最大股东，仍还有其它持股人，拥有发言权。而所有重要决策都是由董事会共同作出的。</p>
+<p>
+<b>美国政府已设限</b></p>
+<p>
+这位来自深圳的技术专家同时指出，中国市场当然具备着巨大潜力，跨国康采恩不会永远都领先于中国企业。他强调，涉及机器人技术，中国现在就已有能力在中、低端领域逐步以国产品取代舶来品。</p>
+<p>
+对未来发展的这一提示似乎印证了厄廷格尔这样的怀疑论者。批评者们指出，中国领导人提出的"中国制造2025"发展计划几乎就是对德国雄心勃勃的"工业4.0"蓝图的挑战书。</p>
+<p>
+美国的立法者已先行了一步。只要与美国关键技术有关的国家利益因外国并购受到威胁，"美国外来投资委员会（CFIUS）"就会出场。这个权力巨大的机构与财政部挂钩，其成员来自财政、国防、司法、内政及另外10个部门。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19399602/19024813" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19024813_404,00.jpg" alt="Schweiz China Syngenta Schriftzug Symbolbild" title="中化欲出巨资收购瑞士先正达"></a>
+<p>中化欲出巨资收购瑞士先正达</p>
+</div> 
+<p>
+<b>先正达并购受阻</b></p>
+<p>
+去夏，美国外来投资委员会便曾引起轰动。当时，该委员会杯葛了中国国有物业巨头华润（China Resources）出价230亿美元的并购美国芯片生产商美光（Micron Technologies）计划。其实，美国外来投资委员会并非只顾及对美国企业的购买意图。今年一月底，该机构否决了中资30亿美元并购荷兰菲利浦在美企业亮锐（Lumileds）计划。有报道说，原因是，该机构认为，菲利普这一旗下企业与美国的半导体行业关系密切。官方的解释则相当模糊：否决是出于"unforeseen concerns"，-"难以预料的忧虑"。</p>
+<p>
+该委员会目前还在审议中国化学集团公司（ChemChina）收购瑞士种子巨头先正达（Syngenta）事宜。先正达也在美国经营。这次是涉及到美国农场主和美国食品安全利益。中化已就此作出反应，将430亿美元的报价延长到了9月13日。</p>
+
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京并购库卡　西方警觉</a>
 </h2>
@@ -150,7 +271,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOh1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美采取“安静外交”缓解南中国海紧张</a>
 </h2>
@@ -1104,148 +1225,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNyw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁 扰了谁喜了谁？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国国务院新闻办公室周三（7月13日）日发表《中国坚持通过谈判解决中国与菲律宾在南海的有关争议》白皮书，再度强调南海诸岛是中国固有领土。中国在南海的领土主权和海洋权益在任何情况下不受仲裁裁决的影响。中国不接受、不承认该裁决，反对且不接受任何以仲裁裁决为基础的主张和行动。</p>
-<p>
-白皮书指出中菲两国曾就妥善处理海上争议进行多次磋商，就通过谈判协商解决有关争议达成共识。白皮书表示，中国坚持与地区国家共同维护南海和平稳定，坚定维护各国依据国际法在南海享有的航行和飞越自由，积极倡导域外国家尊重地区国家的努力，在维护南海和平稳定问题上发挥建设性作用。</p>
-<p>
-中国国防部长常万全周三在会见欧盟外交事务高级代表莫格里尼（Federica Mogherini）是表示，中国在南海的主权不会受到仲裁的影响。前一天，中国国家主席习近平在会见欧盟领导人是也做出同样的表述。</p>
-<p>
-在仲裁判决宣布后，菲律宾已对结果表示欢迎，称之为"里程碑式的裁决"。菲律宾外长雅塞（Perfecto Yasay）表示，裁决对解决南海争议将起到重要作用，菲律宾对裁决予以尊重。他说，该国专家正在"审慎、全面地解读这一具有标志意义的裁决结果"，同时呼吁有关各方采取冷静、克制的态度。</p>
-<p>
-台湾方面继周二表示不接受海牙仲裁庭对南海问题的裁决后，周三又派出一艘护卫舰前往南海太平岛。总统蔡英文星期三上午前往高雄海军基地，登上将出发前往南海巡戈任务的海军康定级迪化舰视察。她表示，这次巡航就是要展现台湾人民捍卫国家利益的决心。台湾认为仲裁庭对太平岛的裁决"严重伤害了其领土主权"。但蔡英文同时表示，"我们也愿意在平等协商的基础上，跟相关国家共同促进南海区域的和平及稳定"。</p>
-<p>
-澳大利亚外长毕晓普（Julie Bishop）周三表示，如果中国无视对南海争端的国际仲裁，其国际声誉和成为领导大国的的雄心将受到损害。澳大利亚视这一仲裁结果为具有法律约束力的最终裁决，并呼吁各方予以尊重。毕晓普说，她期待与中国和菲律宾代表就此进行讨论，并使之在即将举行的东盟及东亚峰会上成为议题之一。</p>
-<p>
-周三，白宫亚洲事务高级主任康达（Daniel Kritenbrink）呼吁中国和菲律宾接受海牙国际法庭就南海争端作出的仲裁。他强调"以法律为基础的国际秩序"非常重要。美国将接受任何在国际法框架内以和平协商方式产生的结果。</p>
-<p>
-欧盟理事会主席图斯克周三表示，希望南海仲裁会成为解决有关争议的一个积极动向。正在北京出席中欧峰会的图斯克表示，欧盟对仲裁的司法程序充满信心，并将继续支持贯彻包括海洋法在内的国际法。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-<p>
-叶宣</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JNnj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海的中国渔民 是"民"还是"兵“？</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 近年来，拥有导弹驱逐舰、航空母舰、核潜艇的中国海军日益引发了邻国的忧虑以及美国的关注。除了这些身在明处的常规军事力量，中国在南海岛礁争端中还有一支毫不起眼、但却作用显著的队伍。他们也同样在捍卫中国的国家利益。</p>
-<p>
-在中国南方的一些沿海地区，当局一直在吸纳渔民加入民兵组织。一些海军官兵在退役后也会成为海上民兵。当然，中国官方对此讳莫如深；因此，外界也无从得知海上民兵组织的规模究竟有多大。</p>
-<p>
-与正规的军队相比，这些渔民往往还具备一些优势。他们具有平民身份，出现在争议海域时，也不至于像军舰那般招摇。柏林科学与政治基金会(SWP)的防务问题专家保罗(Michael Paul)在接受德广联采访时指出，一方面，渔船与海监船都能够捍卫中国的海洋权益；另一方面，渔民在争议海域的捕鱼作业，还能对外诠释为"正常经济活动"，为中国的主权诉求创造既成事实。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%8A%97%E8%AE%AE%E5%8D%B0%E5%B0%BC%E6%B5%B7%E5%86%9B%E6%9E%AA%E5%87%BB%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9/a-19342252" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京抗议印尼海军枪击中国渔船 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国渔船上周在南海与印尼海军发生冲突后，中国外交部就中国渔船遭到“袭击”提出强烈抗议，而印尼方面则称当时印尼军警只是“射击示警”。 (20.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E5%89%8D-%E8%B6%8A%E5%8D%97%E5%8F%88%E6%89%B9%E4%B8%AD%E5%9B%BD/a-19393107" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁前 越南又批中国</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>就在广受关注的海牙国际仲裁法庭12日就南海仲裁案发布仲裁结果的前一天，越南又对中国发出严重指责，称其渔船被中国船只撞沉。 (11.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%8A%97%E8%AE%AE%E5%8D%B0%E5%B0%BC%E6%B5%B7%E5%86%9B%E6%9E%AA%E5%87%BB%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9/a-19342252" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京抗议印尼海军枪击中国渔船 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国渔船上周在南海与印尼海军发生冲突后，中国外交部就中国渔船遭到“袭击”提出强烈抗议，而印尼方面则称当时印尼军警只是“射击示警”。 (20.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B8%AD%E5%9B%BD%E9%BC%93%E5%8A%B1%E6%B8%94%E6%B0%91%E6%B7%B1%E5%85%A5%E5%8D%97%E6%B5%B7%E6%8D%95%E9%B1%BC/a-17813974" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">路透社：中国鼓励渔民深入南海捕鱼</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社报道称，中国近海的渔业资源日益稀少，渔民在政府的鼓励及支持下深入南海争议海域捕鱼。部分中国渔船配备北斗系统，在紧急状况下可发出求救信号，渔船前往南海捕鱼还可获得燃料补贴。 (28.07.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A2%9E%E6%B4%BE%E5%9B%9B%E5%BA%A7%E9%92%BB%E4%BA%95%E5%B9%B3%E5%8F%B0-%E4%B8%AD%E5%9B%BD%E5%8A%A0%E7%B4%A7%E5%8B%98%E6%8E%A2%E5%8D%97%E6%B5%B7%E6%B2%B9%E6%B0%94/a-17723300" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">增派四座钻井平台 中国加紧勘探南海油气</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在离越南海岸240公里处部署了981大型钻井平台后，中国目前正在向南海增派四座钻井平台。路透社认为，此举表明北京正在进一步勘探这一紧张海域的油气。 (20.06.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%B8%8D%E6%B6%88%E5%81%9C%E8%8F%B2%E6%8B%A6%E6%88%AA%E4%B8%AD%E5%9B%BD%E6%B8%94%E8%88%B9-%E8%B6%8A%E5%8D%97%E6%8A%97%E8%AE%AE%E9%92%BB%E6%B2%B9/a-17616892" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海不消停：菲拦截中国渔船 越南抗议钻油</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾在南海截获一艘中国渔船的当天，越南对中国在南海设置钻油平台探勘石油一事发出严正抗议。路透社指出，中国和其他声索国在该地区的关系频繁紧张，特别是和越南与菲律宾。 (07.05.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>"捍卫国家海洋主权的中坚力量"</b></p>
-<p>
-2013年4月，习近平考察了海南省潭门镇。当地的渔民长年在南海水域捕鱼为生，如今，他们也是最为积极的捕鱼民兵。习近平的到访也彰显了他们的重要性。</p>
-<p>
-不过，潭门镇的居民并不愿意向外人过多谈及武装民兵事宜，对于外国记者来说尤其如此。半岛电视台记者曾经在当地注意到有许多人身着统一制服在进行训练；后来，中国方面解释说，这些人都在拍电影。一名叫作王书茂的渔民甚至表示，渔民身穿统一制服是为了抵御阳光的照射，并宣称对海上民兵一事一无所知。</p>
-<p>
-而事实上，王书茂是潭门海上民兵连副连长。
-<a href="http://124.225.111.92/qh/pxcx_show.asp?id=419&toboxnum=1&toboxfl=0&toboxpage=1&tbid=0&tsid=0" rel="nofollow" target="external" class="icon external">据中共琼海市委党校网站介绍</a>，"王书茂同志给海军部队提供了周边国家占领我国南沙岛礁的形状、结构以及水文、气象等重要信息"，"先后被海军总部评为'先进个人'、南海舰队评为'先进个人'、海南军区评为'个人三等功'、连续4年被琼海市政府评为'优秀民兵干部'。"他还参与过南沙地区的赤瓜、东门、南熏、华阳岛礁扩建工程，还曾在2012年4月黄岩岛事件期间"身先士卒，指挥他的船只在海上与菲律宾的渔船进行了顽强的斗争"，他的举动"让当时所在附近捕鱼作业的中国船只受到了鼓舞，在他行动的感召下，其他船只放弃生产纷纷加入维权队伍"。</p>
-<p>
-2013年4月习近平考察潭门镇时，新华社也刊发过一篇
-<a href="http://www.hq.xinhuanet.com/news/2013-04/26/c_115560539.htm" rel="nofollow" target="external" class="icon external">稿件</a>，其中引述了潭门镇党委副书记许德群称，"海上民兵连发挥的最大作用是海上维权。" 许德群还强调："虽然很多渔民民兵没接受过多少教育，但他们都有着深厚的爱国主义思想和海上维权的大局观；面对敌对势力的威胁，他们能够不屈不挠地斗争，是捍卫国家海洋主权的中坚力量。"</p>
-<p>
-<b>紧密合作</b></p>
-<p>
-美国外交杂志《国家利益》撰稿人埃里克森(Andrew Erickson)以及肯尼迪(Conor Kennedy)在
-<a href="http://cimsec.org/chinas-daring-vanguard-introducing-sanya-citys-maritime-militia/19753" rel="nofollow" target="external" class="icon external">调查</a>中发现，自从习近平考察了潭门镇后，海南当地政府明显加大了对海上民兵的支持力度。当局为钢结构渔船
-<a href="http://dw.com/zh/%E8%B7%AF%E9%80%8F%E7%A4%BE%E4%B8%AD%E5%9B%BD%E9%BC%93%E5%8A%B1%E6%B8%94%E6%B0%91%E6%B7%B1%E5%85%A5%E5%8D%97%E6%B5%B7%E6%8D%95%E9%B1%BC/a-17813974">提供补贴</a>。与此前只能在近海地区作业的木制渔船相比，新型渔船更大，更重，航程可达2000海里。两名撰稿人指出，这些吃水大约500吨的新型渔船，造价大约500万人民币，其中的政府补贴达180万。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396063/17723558" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17723558_404,00.jpg" alt="China Vietnam Konflikt Südchinesisches Meer 13.06.2014" title="2014年6月，981号石油钻井平台移动时，海军、海监、渔民都参与了护航。海监船与军舰都只是在外围游弋。"></a>
-<p>2014年6月，981号石油钻井平台移动时，海军、海监、渔民都参与了护航。海监船与军舰都只是在外围游弋。</p>
-</div> <p>
-而《华盛顿邮报》记者则发现，当局给渔民的补贴远不止于造船费用，还包括油料等其他开支。海南省大约5万艘渔船以几乎免费的价格获得了导航与通讯系统，方便渔民在紧急情况时呼叫海监船的援助。</p>
-<p>
-这些措施，都使得海上民兵与正规军事力量的合作更为紧密。2014年春，海监船、渔船、海军舰艇共同参与了对981号钻井平台的西沙护航行动。《国家利益》撰稿人埃里克森与肯尼迪指出，当时，离钻井平台最近的是渔船，而海监船以及军舰则是在外围地带游弋。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19396063/18808626" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18808626_404,00.jpg" alt="USA Zerstörer USS Lassen" title="2015年10月，美军驱逐舰拉森号在南海巡航时就曾遭到中国渔船干扰"></a>
-<p>2015年10月，美军驱逐舰拉森号在南海巡航时就曾遭到中国渔船干扰</p>
-</div> <p>
-而在去年秋天之后美国海军的数次"自由航行"行动中，美军舰艇也不断受到中国渔船的干扰。但是并没有直接证据表明这些渔船属于海上民兵。对于美国海军而言，这是一个棘手的难题：并没有现成的行为规则可以适用于同中国渔船打交道。而北京方面也能够很容易地撇清同这些渔船的关系。</p>
-<p>
-防务问题专家保罗对德广联指出，大多数情况下，中国海上民兵参与的各类摩擦都不会引起媒体的关注，因此也难以判断此类摩擦究竟有多频繁。但是，越南以及印尼的相关部门对德广联透露，这种摩擦"不断发生"。</p>
-<p>
-本周二，海牙国际仲裁庭就南海仲裁案作出了裁决。德国墨卡托中国研究中心的国际法专家戴昕昊(Thomas Eder)对德广联指出，由于中国无意让争端升级，因此，北京方面今后还会继续让海上民兵在南海争端中发挥重要作用。</p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
