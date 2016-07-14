@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JOzR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国人怒了和北京的胜利</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）瑞士《苏黎世报》在其国际版发表署名文章"中国人群情激愤（Chinas Volksseele kocht）"。文章作者注意到，海牙国际法庭公布仲裁结果后，中国的社交媒体上反响强烈，政治人物和官方媒体也发表了激烈言论，甚至一般表现内敛、避免正面冲突的外长王毅都将南海仲裁案直接称作一场"政治闹剧"。</p>
+<p>
+文章继续写道："据《外交政策》（Foreign Policy）的作者艾伦-艾布拉希敏（Bethany Allen-Ebrahimian）称，海牙宣布仲裁结果后，中国的网络审查人员忙得不可开交。他们既要处理反中国的言论，……也要关注那些呼吁开战的民族主义腔调。"</p>
+<p>
+<b>物极必反</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19400633/18690973" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690973_404,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie" title="去年秋天的阅兵式将爱国主义宣传推向高潮"></a>
+<p>去年秋天的阅兵式将爱国主义宣传推向高潮</p>
+</div>
+<p>《苏黎世报》的作者认为："这一趋势应该引起北京政府的深思。虽然过去几年，当权者自己也很喜欢打爱国民族主义牌。去年秋天举行的抗日战争胜利（70周年）阅兵式将这一招数推向高潮。阅兵结束的几个月后，北京的地铁里仍能看到国家和党领导人习近平乘车阅兵的片断。"</p>
+<p>
+"以习近平为首的中国领导层向外界展示一种新的自信，以及与此相关联、跨越国界的权力要求。但是这股民族主义潮流很显然不应过度泛滥，这从海牙仲裁后审查部门处理社交媒体信息的方式也不难看出。因为如果北京不能满足自己带头挑起的爱国、民族主义期望，那么就会引起广大民众的不满，他们就会由此将矛头转向执政的共产党。"</p>
+<p>
+<b>"北京的胜利"</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19400633/19396761" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19396761_404,00.jpg" alt="China EU-China-Gipfel Jean-Claude Juncker und Li Keqiang" title="欧盟委员会主席容克和中国总理李克强会晤"></a>
+<p>欧盟委员会主席容克和中国总理李克强会晤</p>
+</div>
+<p>《法兰克福汇报》将目光聚焦本周在北京召开的
+<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E5%B3%B0%E4%BC%9A%E5%90%AF%E5%B9%95-%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%BA%89%E8%AE%AE%E7%AA%81%E5%87%BA/a-19394520">欧中峰会</a>，发表文章"北京的胜利（Pekings Sieg）"。欧盟委员会主席容克（Jean-Claude Juncker） 在会上建议建立一个双边钢材"平台"，允许欧盟对来自中国的钢铁出货量进行"核查和监测"，由此判断中国是否遵守诺言。</p>
+<p>
+该报用"不祥"二字形容这个平台，并指出："这个建议应该不会吓到中国人。实际上，容克由此为欧盟给予中国市场经济地位铺平了道路。此前，中国之所以不具市场经济地位是因为该国许多行业不对外国企业开放，而且国家对市场的干预也只增不减，现在看来这些理由对欧盟委员会而言都不是问题了。目前也没有任何迹象显示，欧洲在敦促中国推动急需的经济自由化方面想要表现强势。南海争端中失利受辱的次日，中国又很快取得了一次胜利。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“黄金时代”难以持久</a>
 </h2>
 <p>
@@ -87,7 +130,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOtg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国投资者在德收购额激增</a>
 </h2>
@@ -1113,63 +1156,6 @@ rechts
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JO5d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“梅娘子”入主唐宁街10号</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英国公投决定退欧不到三周，本周三（7月13日），特雷莎·梅（Theresa May）将成为该国第54任首相。</p>
-<p>
-保守党原计划进行为期9周的选战。然而，随着竞争对手李德森（Andrea Leadsom）出人意料地退选，梅仅有48小时来筹组新政府。</p>
-<p>
-周三早晨，卸任首相卡梅伦与女王会面，正式辞职。而新任首相梅则将与女王行"吻手礼"，并将发表入主唐宁街10号后的首次演说。</p>
-<p>
-周三晚些时候，梅将宣布内阁改组，预计多名女性同侪将执掌显要位置。</p>
-<p>
-BBC政治通讯员弗西斯（Alex Forsyth）表示，作为曾支持英国留在欧盟内的政界人士，梅将面临压力任用退欧支持者参与内阁。弗西斯分析说，梅必须在改变与传承之间作好平衡，同时要团结保守党、克服退欧公投带来的损伤。</p>
-<p>
-59岁的梅自2010年担任内政部长。长期以来，她悉心营造出果决、冷静、临危不乱的形象。</p>
-<p>
-退欧领袖人物迈克尔·戈夫（Michael Gove）、鲍里斯·约翰逊（Boris Johnson）相继退选。梅则强调，她是带领英国走过动荡期的"严肃、成熟"人选。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397173/19378438" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19378438_401,00.jpg" alt="London Theresa May und ihre Schuhe"></a>
-
-</div> <p>
-<b>梅的鞋子</b></p>
-<p>
-一直以来，梅的鞋子引起英国媒体极大的关注（她尤其喜欢彩色的小细跟）。17年来，在保守党领导层，梅是为数不多的女性。</p>
-<p>
-作为内政部长，梅在移民政策上持强硬立场。2015年，她在一篇受到争议的演说中称，移民让"建立有凝聚力的社会不再可能"。</p>
-<p>
-此外，梅还曾制定政策，禁止年收入低于18600英镑的英国公民的配偶及子女移民至英国。受此政策影响而不能团聚的人上诉至最高法院。一位伦敦的社会工作者沃克尔（Lucy Walker）表示，特别是难民受到严重影响。沃克尔表示，在目前对移民日益排斥的气氛之下，梅任首相令人十分忧虑。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397173/19377801" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19377801_401,00.jpg" alt="Großbritannien Innenministerin Theresa May & Premierminister David Cameron"></a>
-
-</div> <p>
-<b>"冷静的风格与政治经验"</b></p>
-<p>
-不过，梅在其长期的政治生涯中，也被视为实用主义者。2002年，她曾发表演说称保守党被视为"讨厌的政党"，必须改革。她支持同性婚姻，近期反对警方在确定犯罪嫌疑人时将种族列入考虑范围内。</p>
-<p>
-在英国退欧公投期间，梅支持留在欧盟。但她也表示"退欧就是退欧（Brexit means Brexit）"，不会有第二次公投。她承诺把退欧"变成一种成功"，也承诺实行尖锐改革以促进社会平等。</p>
-<p>
-不少人认为，梅冷静的风格和政治经验使她能带领英国走过挑战的时期。曼彻斯特律师皮姆布鲁克（Matt Pembroke）表示："我不是保守党的选民，单看到有丰富政府经验的人执掌这个混乱时期，令我觉得安心。我不想再看到更多的选战了。我只想有人能从现在的灾难中救出点什么。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JO5d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“梅娘子”即将入主唐宁街10号</a>
 </h2>
 <p>
 <p>
