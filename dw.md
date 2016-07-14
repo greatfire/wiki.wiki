@@ -17,6 +17,86 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JP5Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特考虑派特使访问中国</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E9%80%80%E5%BD%B9%E9%AB%98%E5%AE%98%E5%BB%BA%E8%AE%AE%E5%8D%8F%E9%98%B2%E8%8F%B2%E5%BE%8B%E5%AE%BE/a-19399814" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军退役高官建议协防菲律宾</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>曾经担任美军太平洋司令部作战司令、美国国家情报总监的布莱尔周三对美国国会表示，如果菲律宾沿海的争议岛礁遭到中国侵犯，美军应当具备动用军事力量的意愿。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E9%87%87%E5%8F%96%E5%AE%89%E9%9D%99%E5%A4%96%E4%BA%A4%E7%BC%93%E8%A7%A3%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E7%B4%A7%E5%BC%A0/a-19399491" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美采取“安静外交”缓解南中国海紧张</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>路透社引述美国官员称，美国正在使用“安静外交”，劝说菲律宾、印尼、越南等国不要利用国际仲裁庭的裁决采取激进行动。仲裁庭的裁决否认中国对“九段线”区域拥有历史权利。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%85%88%E5%92%8C%E7%9B%9F%E5%8F%8B%E5%95%86%E9%87%8F%E5%86%8D%E8%A1%8C%E5%8A%A8/a-19397276" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾：先和盟友商量再行动</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>南海仲裁判决宣布后，菲律宾在表示欢迎的同时也表明不会急于行动，而是要先与盟友磋商。美、日、澳大利亚明确呼吁当事国遵从仲裁法庭裁决，印尼则宣布提高南海上的安全警戒。 (13.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）海牙南海仲裁案判决两天之后，菲律宾总统杜特尔特周四（7月14日）表示，他将派遣前总统拉莫斯（Fidel Ramos）作为特使前往中国，就南海主权争议问题举行会谈。不过目前还不清楚这一计划实施的时间表。</p>
+<p>
+在周四有拉莫斯参加的一次校友会上，杜特尔特说，"战争不是选项。要进行和平谈判"。他表示，他还要就南海问题咨询很多人，其中包括前总统拉莫斯，"我将怀着尊敬的心情请求拉莫斯前往中国开启谈判。"杜特尔特没有对仲裁裁决进行置评，只是说，南海主权争议非常复杂，它会影响到同盟友美国的关系以及菲律宾自身的经济。</p>
+<p>
+周二海牙国际仲裁法庭宣布的裁决被普遍看作是菲律宾的外交胜利，菲律宾在15项仲裁申请中赢了14项，尤其是中国基于"历史性权利"而划定的九段线被仲裁法庭认作"没有证据"而被驳回。</p>
+<p>
+不过，该裁决也让中国同菲律宾之间的关系更为紧张。中国不承认法庭在南海主权问题上具有管辖权，并宣布不参与庭审、不接受判决结果。</p>
+<p>
+拉莫斯曾在1992年至1998年间担任菲律宾总统，被认为是亲中派。现年88岁的拉莫斯间接做出表示，由于年事过高以及其它事务缠身，他可能无法接受杜特尔特的重托。但他对记者说，"如果世界和平以及持续性发展需要的话，我会去做。"</p>
+<p>
+杜特尔特的高参们表示，总统就同中国展开谈判一事持开放态度，并指出，海牙仲裁案裁决后，菲律宾的谈判地位变得较为有利。目前，菲律宾已从原先的要求中国"必须遵守裁决"的态度上有所软化，这同杜特尔特总统主张在同中国南海争端问题上实现"软着陆"的方针保持了连贯性。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401004/18774460" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774460_404,00.jpg" alt="Spratly Islands Inseln"></a>
+
+</div> <p>
+杜特尔特于今年6月30日宣誓就任菲律宾总统，他在公共场合表达的对华政策同其前任阿基诺三世有很大的反差。杜特尔特更希望缓解同中国的紧张关系，以便吸引中国的投资，改善本国的基础设施环境。</p>
+<p>
+<b>亚欧首脑会议：仲裁裁决后首个共同的大舞台</b></p>
+<p>
+菲律宾外长雅赛（ Perfecto Yasay）和中国总理李克强都将出席周五开幕的亚欧首脑会议。周四，菲律宾外长在马尼拉说，会议期间有关南海问题的讨论都必须建立在仲裁裁决的基础上，他的国家希望坚持和平以及遵守规则。</p>
+<p>
+法新社评论认为，仅仅是亚欧峰会探讨南海议题就会让中国很不高兴。迄今为止，中国都是本着双边对话、解决冲突的原则，并对菲律宾提出的多边参与的讨论采取置之不理的态度。中国外交部部长助理孔铉佑周三强调，亚欧首脑会议"不是谈论这个问题的合适场所"。周四中国外交部发言人陆慷又表示，倘若任何人意图利用这项仲裁结果，做出不利中国安全利益的挑衅行为，中国将做出果断回应。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JOzR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国人怒了和北京的胜利</a>
 </h2>
 <p>
@@ -1151,63 +1231,6 @@ rechts
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JO5d?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“梅娘子”入主唐宁街10号</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）英国公投决定退欧不到三周，本周三（7月13日），特雷莎·梅（Theresa May）将成为该国第54任首相。</p>
-<p>
-保守党原计划进行为期9周的选战。然而，随着竞争对手李德森（Andrea Leadsom）出人意料地退选，梅仅有48小时来筹组新政府。</p>
-<p>
-周三早晨，卸任首相卡梅伦与女王会面，正式辞职。而新任首相梅则将与女王行"吻手礼"，并将发表入主唐宁街10号后的首次演说。</p>
-<p>
-周三晚些时候，梅将宣布内阁改组，预计多名女性同侪将执掌显要位置。</p>
-<p>
-BBC政治通讯员弗西斯（Alex Forsyth）表示，作为曾支持英国留在欧盟内的政界人士，梅将面临压力任用退欧支持者参与内阁。弗西斯分析说，梅必须在改变与传承之间作好平衡，同时要团结保守党、克服退欧公投带来的损伤。</p>
-<p>
-59岁的梅自2010年担任内政部长。长期以来，她悉心营造出果决、冷静、临危不乱的形象。</p>
-<p>
-退欧领袖人物迈克尔·戈夫（Michael Gove）、鲍里斯·约翰逊（Boris Johnson）相继退选。梅则强调，她是带领英国走过动荡期的"严肃、成熟"人选。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397173/19378438" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19378438_401,00.jpg" alt="London Theresa May und ihre Schuhe"></a>
-
-</div> <p>
-<b>梅的鞋子</b></p>
-<p>
-一直以来，梅的鞋子引起英国媒体极大的关注（她尤其喜欢彩色的小细跟）。17年来，在保守党领导层，梅是为数不多的女性。</p>
-<p>
-作为内政部长，梅在移民政策上持强硬立场。2015年，她在一篇受到争议的演说中称，移民让"建立有凝聚力的社会不再可能"。</p>
-<p>
-此外，梅还曾制定政策，禁止年收入低于18600英镑的英国公民的配偶及子女移民至英国。受此政策影响而不能团聚的人上诉至最高法院。一位伦敦的社会工作者沃克尔（Lucy Walker）表示，特别是难民受到严重影响。沃克尔表示，在目前对移民日益排斥的气氛之下，梅任首相令人十分忧虑。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19397173/19377801" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19377801_401,00.jpg" alt="Großbritannien Innenministerin Theresa May & Premierminister David Cameron"></a>
-
-</div> <p>
-<b>"冷静的风格与政治经验"</b></p>
-<p>
-不过，梅在其长期的政治生涯中，也被视为实用主义者。2002年，她曾发表演说称保守党被视为"讨厌的政党"，必须改革。她支持同性婚姻，近期反对警方在确定犯罪嫌疑人时将种族列入考虑范围内。</p>
-<p>
-在英国退欧公投期间，梅支持留在欧盟。但她也表示"退欧就是退欧（Brexit means Brexit）"，不会有第二次公投。她承诺把退欧"变成一种成功"，也承诺实行尖锐改革以促进社会平等。</p>
-<p>
-不少人认为，梅冷静的风格和政治经验使她能带领英国走过挑战的时期。曼彻斯特律师皮姆布鲁克（Matt Pembroke）表示："我不是保守党的选民，单看到有丰富政府经验的人执掌这个混乱时期，令我觉得安心。我不想再看到更多的选战了。我只想有人能从现在的灾难中救出点什么。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
