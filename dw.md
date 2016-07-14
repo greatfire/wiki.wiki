@@ -418,7 +418,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JOio?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中方并购库卡　西方警觉</a>
 </h2>
