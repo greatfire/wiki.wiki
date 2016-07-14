@@ -21,9 +21,31 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%8E%8B%E9%85%A5%E9%BA%BB-%E5%92%AA%E8%92%99%E9%87%8D%E6%96%B0%E5%8F%91%E6%98%8E%E4%BA%86%E4%B8%80%E7%A7%8D%E5%A5%B3%E4%BA%BA%EF%BC%9A%E7%88%B1%E5%9B%BD%E5%A9%8A/" target="cdt-mirror">王酥麻 | 咪蒙重新发明了一种女人：爱国婊</a>
+</h2>
+<p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-14-at-%E4%B8%8A%E5%8D%8811.08.04.png?resize=451%2C425" alt="Screen Shot 2016-07-14 at 上午11.08.04" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-14-at-上午11.08.04.png?w=451 451w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-14-at-上午11.08.04.png?resize=300%2C283 300w" sizes="(max-width: 451px) 100vw, 451px" data-recalc-dims="1"></p>
+<p>取这个标题时，我鼓足了勇气，我是不愿意这么去描述一个名女人的，显得细腻的我很粗鲁,咪蒙也不属于我的审美范畴，直到她写了《永远爱国，永远热泪盈眶》。在我翻阅咪蒙老师的著作时，我发现她曾经写了一篇题为《田朴珺重新发明了一种女人：独立婊》的文章，我突然释怀了，我觉得这个标题太适合她了，不仅仅是这个标题，咪蒙老师很多文章的标题都特别适合她自己，比如《致贱人》、《致low逼》、《正因为有人不要脸，我们更得要脸》……,这算因果轮回吗？我知道爱国婊这个标题对婊有不尊重的成分，如果伤害了你们的感情，请女权主义者放过我，这个标题好像对爱国者也不是很礼貌，如果伤害了你们，我就一笑而过。</p>
+<blockquote><p>相关阅读：<a href="http://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E5%BC%82%E9%97%BB%E8%A7%82%E6%AD%A2%E3%80%91%E5%92%AA%E8%92%99%EF%BC%9A%E6%B0%B8%E8%BF%9C%E7%88%B1%E5%9B%BD-%E6%B0%B8%E8%BF%9C%E7%83%AD%E6%B3%AA%E7%9B%88%E7%9C%B6/">【异闻观止】咪蒙：永远爱国 永远热泪盈眶</a></p></blockquote>
+<p>咪蒙老师这篇《永远爱国，永远热泪盈眶》的文章，让我身边很多见过大世面大风浪，经历过小平、千芳这种百年一遇级呕像洗礼的朋友们都看吐了，纷纷表示千年等一回。罗大佑在《恋曲1980》唱到，“你曾对我说会永远爱着我，爱情这东西我明白，但永远是什 么?”，爱国这东西我明白，但永远是什么？另外，永远热泪盈眶应该是你下眼睑外翻所致。以前很多人让我写写咪蒙，我都觉得没有什么必要写，编几个假故事，造几个假靶子，再拎出几个极端的观点展开讨论，聚百来万脑残粉，挣几千万人民币，这种小事有什么好写的，我一个说大明英烈传的，怎么能讲五鼠闹东京呢？直到她昨天涉足了爱国这个领域，我才感受到了威胁，爱国可是我们这些经常被封号并且还没接到统战部八局培训电话的自媒体人最后的避难所啊，本来我们已经跟一堆傻逼挤在一处了，又挤进来个滋养傻逼的导师，谁受得了……，爱国需要的是鸡血，你一个贩卖鸡汤的进来凑什么热闹，虽然鸡血和鸡汤都可以让人变得愚蠢，但喝完鸡血至少还让人精神亢奋，喝完鸡汤人就彻底葛优瘫了，这对于爱国事业是一种沉重的打击。</p>
+<p>在《永远2》一文中，咪蒙说她拉黑了一个朋友，因为这个朋友说“我以为只有那些没头没脑的穷屌丝才喜欢说爱国”，难道不是吗？有头有脑的富贵人统治着这个国家的各个环节，剩下的穷屌丝可不就只能打打零工顺便爱国了吗？咪蒙在文中说她以前不爱谈论爱不爱国这件事，现在她的态度是“妈蛋，爱国不是很正常的一件事吗。”，或许是她的记忆不好，在她的心里，爱国可不是什么正常的事，她曾在微博里写过这么一条“哪怕《中国合伙人》的价值观我不喜欢，但也比《致青春》好点，后者就是《泼妇和她的朋友们》，……台词还有“爱一个人要像爱祖国”，太惊悚了（再说一次，爱国不是单恋，是兽交）……”，不知道这中间她经历了什么，突然就从当初那个清纯少女过渡成现在这个喜欢“兽交”的熟妇。</p>
+<p>咪蒙老师的文章中说她爱国的第一大原因是，“我们大中国好吃！很好吃！非常好吃！”，然后举例她在欧洲各国旅行时如何思念火锅，以及欧洲各国没吃过什么好吃的人民多迷恋火锅，并突出重点“讲真，我全身上下最爱国的部位就是我的胃。”，我不知道她是用什么逻辑把爱吃火锅跟爱国联系在一起的，也不知道用胃这个器官如何爱国，拥有四个胃的牛是不是应该比你更爱国一些？那些在猪食槽里吃得正欢的肉猪是不是对猪圈爱的深沉？提起中国的饮食，我第一个反应是地沟油、苏丹红、三聚氰胺、瘦肉精、孔雀石绿，以及很多餐馆后厨的增香膏、白骨膏、飘香剂……，对于国内日益严重的食品安全问题咪蒙老师也早有耳闻，在她的一条微博里她是这样写的，“早晨C说，南都爆料中山一个生产红薯粉丝的，添加了墨汁和工业石蜡。我问她，我能说一句很温馨的话么——活着真是一种幸运。一转眼，又看到目前中国累计对外提供的援助金额超过2500亿元，免债255亿，随着经济实力加强，这个数字还会增加。所以我真心爱国且哪儿都不想去。除了贵国，哪里还能看到奇迹。”，不难看出，那时的咪蒙老师对于她爱的国还是有不少看法的，对于食品安全问题也是充满了担忧，她并不是懵懂无知的少女。当然，人都会转变的，她现在可以说自己对这个国家爱的深沉，没有问题，只是不能这么没逻辑和自相矛盾，你是把你微信公号的粉丝当傻逼还是要把他们培养成傻逼。</p>
+<p>咪蒙还说了其他三大爱国的理由，“我们大中国生活超！级！方！便！”、“我们大中国有夜！生！活！”、“我们大中国很给人安全感”，在说这些理由时，她使用了独家的形式，也就是说这些好处只有中国有而国外没有，你还真成新闻联播前后十分钟了，前面都是国内人民生活祥和幸福，后面都是国外人民处于水深火热之中，你是以为我们没出过国呢？还是我们没看过国内发生的事？有些事不能张嘴就胡逼逼，你这么快就忘了自己孩子上不了学时四处求救的样子了？你说大中国很给你安全感，你以为自己表态爱国就可以有安全感了？你这次爱国爱得很不严肃很轻佻，还是按照爆款文章的思路在写，你之前在一篇文章中说过，“写作上第一人称叙述，不仅拉近与读者距离，增加可信度，也容易让读者产生代入感。因此，想要有源源不断的以“我”开头的故事，你就必须得擅长贩卖朋友和同事的隐私。脑子里必须时刻有一本小本子，谁说了什么、做了什么，要第一时间记录下来，并且要懂得提炼、添油加醋、夸张化。你大可放心地爆料和杜撰，没有读者会去深究这个朋友是否存在，读者只在乎这个故事的代入感和猎奇程度。”，你的确有不少技巧，也懂得如何挑逗粉丝，只是这种杜撰、夸张的手法，用你之前的话说，是不是太low逼了？</p>
+<p>咪蒙的文章阅读数是很大的，她自己也骄傲的说过，“作为新媒体写作领域最专业的人，给我一个标题，我能瞬间判断它阅读量会达到多少。给我一个烂标题，我能5秒钟换一个标题让这篇文章至少超过10万+。所以我的经验简直就是无价，说1000万是低估了。”，这其实有点吹过头了，没有粉丝基数你的标题再牛也没用，你自媒体写作的那点经验，跟大部分自媒体人没什么两样，经常教我们一些人生经验的长者都没说自己的经验值一千万，你怎么就好意思，另外阅读数高就代表了专业度吗？你的问题还是逻辑不行，就像你曾经分析的医患矛盾那样，逼逼了几千字，连皮毛都没搞懂，连焦点在哪都不知道，只是一个劲的树靶子立假想敌，然后讲一通极端话语，就靠着这些让你那群傻逼粉丝们高潮，真的挺low逼。</p>
+<p>在咪蒙以往的文章里，这个国家充满了跟老板套近乎碧池、跟辅导员开房的女生、跟女生开房的辅导员、作弊的小学生、骗取学校奖学金的大学生、卖假药的、大丑逼博士、流氓留学生、天天在群里发负能量的人，以及说老公不好的，对上司不满的，对社会抵触的，偏偏就是这么个招人恨的国家，在她最新的文章里她又爱的死去活来，我都有点分不清她哪句话是真哪句话是假了，在她写女生和辅导员开房的文章里，她说，“那个女生从大一开始，就一步步勾搭辅导员，跟他开房，据说还给辅导员口过。”口肯定不会在大庭广众之下，女生和辅导员也不会到处嚷嚷，那究竟是谁看见了？又是据谁说呢？她的文章中到处都是这样的例子。</p>
+<p>张嘴就胡逼逼丝毫不讲逻辑的咪蒙老师在她的爱国文章中最后提到，“国家怎么才能更强大？道理很简单，卖煎饼的好好摊煎饼，写代码的好好编程，我们写字的就好好写文章，不要以为爱国是一件很宏大的事。”爱国的确不是宏大的事，但它也是讲逻辑的事啊，摊摊煎饼编编程写写字国家就强大了？养带鱼的周小平同志和养鸡的花千芳同志都不敢这么说，他们还提倡大家参政议政呢。</p>
+<p>写到这的时候我又开始纠结了，本来这篇文章是要发到王红杏那个号的，结果就在写的过程中被封了，所以只能发在这个新号上，之前有个人说我写微信公号是为了吸粉，我只能苦笑一下，真吸粉我就珍惜号了，这次写咪蒙真不是什么吸粉，是我掉价了。写这篇文章之前我没看过咪蒙的文章，为了写我看了几篇，包括下面粉丝的留言，我真的是觉得自己做出了巨大的牺牲，成堆成堆的傻逼，漫山遍野一望无际，发誓以后再也不要相见。“不要以为你们爱国了，祖国就不知道你们傻逼的样子”，送给你们当作临别赠言。</p>
+<p>咪蒙说自己是“只要瞟到中国选手拿了冠军，开始升国旗、奏国歌，就不受控制地热泪盈眶的人。关键是我是资深体育盲，多半都不知道他是谁，以及是参加了什么项目……”如果真是这样，那么我就推荐个牛逼的体育微信公众号给咪蒙吧，学学体育知识，万一哪天又想胡逼逼点体育内容呢。</p>
+<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%8E%8B%E9%85%A5%E9%BA%BB-%E5%92%AA%E8%92%99%E9%87%8D%E6%96%B0%E5%8F%91%E6%98%8E%E4%BA%86%E4%B8%80%E7%A7%8D%E5%A5%B3%E4%BA%BA%EF%BC%9A%E7%88%B1%E5%9B%BD%E5%A9%8A/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%92%AA%E8%92%99/?category=18271" rel="tag">咪蒙</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E5%AE%A3%E4%BC%A0/?category=18271" rel="tag">爱国宣传</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E4%BA%94%E5%9B%9B/?category=18271" rel="tag">王五四</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%8E%8B%E9%85%A5%E9%BA%BB/?category=18271" rel="tag">王酥麻</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%87%AF%E8%BF%AA%E7%A4%BE%E5%8C%BA%EF%BD%9C%E7%8C%AB%E7%9C%BC%E7%9C%8B%E4%BA%BA%EF%BC%9A%E4%BD%A0%E4%BB%A5%E4%B8%BA%E7%88%B1%E4%BA%86%E5%9B%BD%EF%BC%8C%E7%A5%96%E5%9B%BD%E5%B0%B1%E7%9C%8B%E4%B8%8D/" target="cdt-mirror">猫眼看人｜押沙龙：你以为爱了国，祖国就看不出你是个傻逼吗</a>
 </h2>
 <p><p>（原文在凯迪社区已被删除）</p>
@@ -115,7 +137,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8A%BC%E6%B2%99
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E6%80%BB%E6%97%A5%E8%AE%B0/?category=18271" rel="tag">习总日记</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/?category=18271" rel="tag">南海仲裁</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/cnd%EF%BD%9C%E5%87%8C%E5%85%B5%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%AD%E5%9B%BD%E6%8B%92%E7%BB%9D%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%9C%89%E6%8D%9F%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%9D%83/" target="cdt-mirror">CND｜凌兵：为什么中国拒绝南海仲裁有损中国的权益？</a>
 </h2>
@@ -748,20 +770,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-%E4%B9%A0%E7%94%B2%E8%99%AB%E4%B9%A0%E5%A3%B3%E9%83%8E%E4%B9%A0%E6%B0%8F%E7%94%B2%E8%99%AB/" target="cdt-mirror">【真理部】“习甲虫”“习壳郎”“习氏甲虫”“ 习大大甲虫”“习大虫”</a>
-</h2>
-<p><p>请各网在微博、博客、公众账号、论坛、贴吧等互动平台，查删拦截<a href="http://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91%E6%88%91%E5%9B%BD%E5%AD%A6%E8%80%85%E4%BB%A5%E4%B9%A0%E5%A4%A7%E5%A4%A7%E5%91%BD%E5%90%8D%E4%B8%80%E7%94%B2%E8%99%AB%E6%96%B0%E7%A7%8D/">以下样本</a>，并将“习甲虫”“习壳郎”“习氏甲虫”“ 习大大甲虫”“习大虫” 设置为禁发关键词组合，关键词禁发请简繁体同步落实。</p>
-<p>【“真理部”是网民对中国共产党中央委员会宣传部和其下属的各省宣传部，以及国务院新闻办公室，互联网信息办公室，中央文明办，国家新闻出版广电总局，文化部等一系列言论出版审查机构的总称。】</p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg"><img title="zhenlibu" src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?resize=550%2C120" alt="" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?w=550 550w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?resize=300%2C65 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640.jpeg?resize=550%2C848" alt="640" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640.jpeg?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640.jpeg?resize=195%2C300 195w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<hr><p><small>© Xiao Qiang for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-%E4%B9%A0%E7%94%B2%E8%99%AB%E4%B9%A0%E5%A3%B3%E9%83%8E%E4%B9%A0%E6%B0%8F%E7%94%B2%E8%99%AB/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8%E6%8C%87%E4%BB%A4/?category=18271" rel="tag">真理部指令</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -773,7 +781,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d23aogqa1gwht.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://db4ntzw9weua3.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -783,5 +791,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86
                 <td></td>
                 
         
-        <td><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
 </table>
