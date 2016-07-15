@@ -331,7 +331,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给</em><em><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美海军作战部长将访华 谈南海</a>
 </h2>
@@ -400,7 +400,7 @@ rechts
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPCV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又遭恐袭！法国国庆日成喋血日</a>
 </h2>
