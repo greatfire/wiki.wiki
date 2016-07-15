@@ -67,7 +67,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPaJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专家：中国经济走势稳 代价大</a>
 </h2>
@@ -92,7 +92,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！给</em><em><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPZV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">超额完成任务！美的掌握库卡近80%股份</a>
 </h2>
