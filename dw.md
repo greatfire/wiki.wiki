@@ -72,7 +72,7 @@ rechts
 <em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给</em><em><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美海军作战部长将访华 谈南海</a>
 </h2>
