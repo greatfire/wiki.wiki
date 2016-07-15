@@ -17,6 +17,63 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPKl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国恐袭事件年表</a>
+</h2>
+<p>
+<p>
+<b>（德国之声中文网）2015</b><b>年１月</b><b>7</b><b>日</b>：讽刺杂志《查理周刊》遭到两名持枪恐怖分子袭击，12人丧生。恐怖组织"基地组织"的一个分支宣称对此负责。第三名凶手枪杀了一名警员，并在一个犹太超市劫持人质。在被警方击毙前，他杀死了被劫持人质中的四人。此前他宣布效忠恐怖组织"伊斯兰国"。</p>
+<p>
+<b>2015</b><b>年</b><b>4</b><b>月</b><b>19</b><b>日</b>：巴黎附近的维勒瑞夫（Villejuif），一名女性被谋杀后，警方逮捕了一名学生。这名24岁的学生与叙利亚方面有联系。据称，他曾计划用包括卡拉什尼科夫突击步枪、手枪和左轮手枪等武器袭击教堂。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401955/18542582" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18542582_404,00.jpg" title="圣屈昂坦法拉维耶（Saint-Quentin-Fallavier）工业气体厂"></a>
+<p>圣屈昂坦法拉维耶（Saint-Quentin-Fallavier）工业气体厂</p>
+</div>
+<p> 2015<b>年</b><b>6</b><b>月</b><b>26</b><b>日</b>：警方在里昂附近的圣屈昂坦法拉维耶（Saint-Quentin-Fallavier）工业气体厂制服了一名35岁的伊斯兰极端分子，他企图制造爆炸事件。此前他斩杀了他的雇主，并把头颅和两面伊斯兰极端主义旗帜插在工厂的围墙上。</p>
+<p>
+<b>2015</b><b>年</b><b>8</b><b>月</b><b>21</b><b>日</b>：一名持有自动步枪的25岁伊斯兰极端主义者，在由布鲁塞尔开往巴黎的特快列车上被制服。两名列车乘客受伤。</p>
+<p>
+<b>2015</b><b>年</b><b>11</b><b>月</b><b>13</b><b>日</b>：在巴黎一场有组织的系列袭击中， "伊斯兰国"极端分子杀死了130人。他们在巴塔克兰剧场（Bataclan）展开屠杀，在酒吧和餐厅向人们开火，在法兰西大球场附近（此时正值法国足球和德国足球友谊赛比赛期间），三名自杀式炸弹袭击者引爆了身上的炸弹。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401955/18849392" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849392_401,00.jpg" title="2015年11月13日，法兰西大球场外的警察"></a>
+<p>2015年11月13日，法兰西大球场外的警察</p>
+</div> <p>
+<b>2015</b><b>年</b><b>11</b><b>月</b><b>18</b><b>日</b>：在巴黎附近圣但尼（Saint-Denis）的一场反恐行动中，警察逮捕了恐怖袭击事件的７名同伙，此外还有三名嫌疑人丧生。事后发现，其中一人为被通缉的阿巴伍德（Abaaoud）。</p>
+<p>
+<b>2016</b><b>年</b><b>1</b><b>月</b><b>7</b><b>日</b>：在《查理周刊》遇袭一周年之际，警方在巴黎一个警察局前击毙一名男子。当时他持刀，身穿仿造的炸弹背心。</p>
+<p>
+<b>2016</b><b>年</b><b>3</b><b>月</b><b>24</b><b>日</b>：调查人员逮捕了一名34岁的法国人，在他所租的、位于巴黎郊区阿让特伊（Argenteuil）的公寓内发现大量武器军火，其中包括五支卡拉什尼科夫突击步枪、机枪和爆炸物。调查人员认为，被捕者属于一个为大型袭击而组建的恐怖组织网络。</p>
+<p>
+
+</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401955/19329179" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19329179_404,00.jpg" title="刺杀警察的凶手阿巴拉（Larossi Abbala）"></a>
+<p>刺杀警察的凶手阿巴拉（Larossi Abbala）</p>
+</div>
+<p> 2016<b>年</b><b>6</b><b>月</b><b>14</b><b>日</b>：一名男子在巴黎西郊马尼安维尔（Magnanville）刺死了一名警察，并躲进他的住所，后来发现该警察的伴侣也在住所内被杀死。警察冲进该公寓大楼并击毙了凶手。凶手此前宣誓效忠伊斯兰国。在欧洲杯进行的背景下，巴黎众多部门对法国的高恐袭风险，多次发出警告。</p>
+<p>
+<b>2016</b><b>年</b><b>7</b><b>月</b><b>14</b><b>日</b>：在港口城市尼斯，一名男子驾驶一辆卡车冲入庆祝法国国庆的人群中。此次袭击共造成至少84人死亡，此外还有多人受伤。司机是否存在伊斯兰背景，目前仍在调查之中。</p>
+<p>
+<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给</em><em><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPHr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美海军作战部长将访华 谈南海</a>
 </h2>
 <p>
@@ -1218,64 +1275,6 @@ rechts
 菲律宾虽然在仲裁上获胜，但现在必须超越自我，将仲裁裁决整理好放到一边，同时寻求与中国找到共同的基础。不过这一点可能作不到，那么，仲裁裁决还将继续被政治化。菲律宾赢了官司，却失去对判决的控制。美国会利用判决，越南和其他国家也会这样做。想抨击中国时，就可以拿裁决来说事，如指责中国不信守法律，中国不是国际社会的好成员。这一裁决将在今后数年内同中国如影随形，不肯离去。</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JOVv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国首相上任 内阁大换班</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）特雷莎·梅（Theresa May）周三（7月13日）傍晚受到英国女王伊丽莎白二世的接见，正式出任该国的首相，由此成为继撒切尔夫人之后英国历史上的第二位女首相。</p>
-<p>
-梅首次以首相身份走进唐宁街10号前表示："公投后我们面临一个国家巨变的时期。我知道因为我们是大不列颠，所以我们可以接受挑战。随着我们离开欧盟，我们将在世界打造一个全新的积极形象，我们将把英国变成一个不是为特权服务，而是为我们每一个人服务的国家。"</p>
-<p>
-梅首先任命前外交大臣哈蒙德（Philip Hammond）担任财政大臣。卡梅伦的亲密盟友、2010年以来担任此项职位的奥斯本（George Osborne）由此被取代。</p>
-<p>
-退欧领袖人物鲍里斯·约翰逊（Boris Johnson）被任命为新外相。但是他在英国和欧盟就未来双边关系的谈判中的角色可能会受到限制，因为梅预设立了一个新的内阁职位，专门负责英国脱欧的事务。这个大臣职位由对欧盟持怀疑态度的保守党议员戴维斯（David Davis）出任。</p>
-<p>
-前伦敦市长约翰逊曾被视作首相职位的热门人选，但是他于6月底宣布不参加保守党党魁竞选，由此放弃可能成为下任英国首相的机会。</p>
-<p>
-梅任命前能源与气候变化大臣安布尔·拉德(Amber Rudd)为新的内政大臣。这一职位将在梅领导下的英国对待移民的态度上起到关键作用。拉德是留欧派的高调代表人物。</p>
-<p>
-<span class="st">支持脱欧的保守党议员、曾担任过国防大臣的福克斯（Liam Fox）将出任英国贸易大臣。</span></p>
-<p>
-英国国防大臣迈克尔•法伦(Michael Fallon)得以留任。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19398803/19398613" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19398613_401,00.jpg" alt="Großbritannien Theresa May bei der Queen" title="梅受到女王的接见"></a>
-<p>梅受到女王的接见</p>
-</div> <p>
-<b>各方反应</b></p>
-<p>
-美国白宫向新首相表示祝贺，并相信她有能力领导英国与欧盟成功进行协商。美国国务院表示，期待和新外交大臣约翰逊的合作。国务院的一名发言人指出，美国永远都能和英国的官员合作，因为两国有"深厚且持久"的关系。</p>
-<p>
-欧盟委员会主席容克（Jean-Claude Juncker）在祝梅成功的同时也敦促她尽快着手和欧盟的分离谈判。</p>
-<p>
-俄罗斯总统普京分别向卡梅伦和梅发送了电报。他向前首相就双方的合作表示感谢。在给新首相的电报中，普京表示准备好与其就双边关系和国际时事展开有建设性的对话。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19398803/19398581" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19398581_401,00.jpg" alt="Großbritannien Cameron verlässt mit seiner Familie Downing Street " title="卡梅伦最后一次作为首相在唐宁街10号"></a>
-<p>卡梅伦最后一次作为首相在唐宁街10号</p>
-</div> <p>
-<b>卸任首相的最后一天</b></p>
-<p>
-周三早些时候，卡梅伦最后一次在议会出席首相问答环节。他表示："下一任首相是一名谈判高手，我对她的建议是，我们应该鉴于贸易、合作和安全利益，尽量与 欧洲靠近。" 下午，他在唐宁街10号首相府发表讲话时强调："我唯一的愿望是希望我深爱的这个伟大国家不断取得成功。"</p>
-<p>
-傍晚，卡梅伦前往白金汉宫向英国女王伊丽莎白二世正式递交辞呈。白金汉宫发表声明称，女王接受其辞职。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，</i>天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
