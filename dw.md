@@ -17,6 +17,73 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPOB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：伦敦新内阁令人有哪些期待？</a>
+</h2>
+<p>
+<p>
+<b>德国之声：迄今，几位新部长的任命对英国与欧盟的未来关系意味着什么呢？</b></p>
+<p>
+达内曼：特雷莎·梅把一些重要的位置给了积极主张脱欧者，让他们来为英国与欧盟以及与其它世界的关系进行决策。这些人中包括专门负责退盟问题的部长大卫·戴维斯（David Davis）、负责重新洽谈国际贸易协定的经贸部长福克斯（Liam Fox）以及外交大臣鲍里斯·约翰逊（Boris Johnson ）。</p>
+<p>
+反对英国退盟的特雷莎·梅曾承诺，将让主张退盟派负责英国的退盟谈判。这些人在内阁中地位强势，占据着关键的位置。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19402167/19398736" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19398736_404,00.jpg" alt="Großbritannien Theresa May Downing Street 10" title="英国新首相特雷莎·梅已组建新内阁"></a>
+<p>英国新首相特雷莎·梅已组建新内阁</p>
+</div> <p>
+<b>德国之声：退盟问题在特雷莎·梅的政治议程中占据着首要位置吗？ </b></p>
+<p>
+达内曼：是的。她立即对那些传统的关键岗位做了安排。如内政部、财政部、外交部和国防部。除此之外还额外增加了专门负责退盟问题的部门。</p>
+<p>
+<b>德国之声：新政府中脱欧派与反对派之间的争论将继续左右英国的政治吗？ </b></p>
+<p>
+达内曼：特雷莎·梅试图解决这些分歧。她因此宣布了一项类似工党竞选纲领的经济计划：更加重视工人的利益；让工人在企业拥有参与权，这些是迄今在英国不可想象的。她还计划加强对董事会成员薪水的监督以及提高企业的纳税份额。特雷莎·梅希望以此赢得较贫穷民众的支持，这些人大多数投票赞成英国退盟。当然她也想以此阻止这部分人持续转向对欧盟持批评态度的独立党。</p>
+<p>
+<b>德国之声：鲍里斯·约翰逊除了积极支持英国退盟外，他还有哪些外交政策方面的目标呢？ </b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19402167/16373454" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16373454_404,00.jpg" alt="Prof. Dr. Gerhard Dannemann " title="格哈德·达内曼是英国的法学、经济和政治学教授。"></a>
+<p>格哈德·达内曼是英国的法学、经济和政治学教授。</p>
+</div>
+<p>达内曼：还看不出约翰逊有哪些重要的外交政策方针。人们对他个人倒是很了解。一位评论员曾经说，应该把那些还没有被鲍里斯·约翰逊侮辱过的国家和高层政治家列个名单。约翰逊说话口无遮拦。他自以为成功的那些玩笑令很多人感到恼火。我不知道，他会制定出什么重大的外交政策。</p>
+<p>
+<b>德国之声：像约翰逊这样觊觎首相位置的人，他会对外交大臣的位置感到满足吗？ </b></p>
+<p>
+达内曼：从目前的情况来看，他能够得到外交大臣的位置已经是再好不过的了。他是否对首相位置报有野心，我不清楚。但是如果他再次尝试，可能会像上一次临阵逃脱时一样，受到人们的指责。</p>
+<p>
+<b>德国之声：积极主张脱欧的约翰逊会不会持久干涉负责退盟谈判的欧洲事务部大臣戴维斯的管辖范畴呢？ </b></p>
+<p>
+达内曼：戴维斯是一位非常严肃的政治家。人们相信他会系统、执著以及全面地完成他的任务。在处理退盟问题上他比约翰逊更有权力，因为这项任务已经不属外交部的管辖范围。当然，如果没有明确划分责任范畴，出现紧张局面是有可能的。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19402167/19400167" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19400167_404,00.jpg" alt="Großbritannien Boris Johnson Außenminister" title="新任外交大臣约翰逊幽默、风趣"></a>
+<p>新任外交大臣约翰逊幽默、风趣</p>
+</div> <p>
+<b>德国之声：其他欧盟国家对英国这些新内阁成员有哪些期待？</b></p>
+<p>
+达内曼：人们对约翰逊的看法还有待观察。他现在成了外交大臣，人们当然会和他交谈。他很幽默，也很会自嘲。他的这一擅长肯定会继续对他有所帮助。</p>
+<p>
+戴维斯的优点是可靠、值得信任。他无疑将面临艰苦的谈判，但是这已在意料之中。我相信戴维斯一定能够做好。</p>
+<p>
+对利亚姆·福克斯（Liam Fox）比较难以评判。他曾担任国防大臣，不过时间相对短暂。在国际贸易方面，迄今还没有显现出他的出众之处。</p>
+<p>
+<i>格哈德·达内曼是英国的法学、经济和政治学教授。除此之外他还兼任柏林洪堡大学英国问题研究中心主任。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPOB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">伦敦新内阁令人有哪些期待？</a>
 </h2>
 <p>
@@ -259,7 +326,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPCV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国又遭恐袭    这回在尼斯</a>
 </h2>
@@ -482,7 +549,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JP6O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁后 欧盟为何不作声？</a>
 </h2>
@@ -1353,66 +1420,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JOaG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">盼东盟取一致立场  马尼拉愿望可能落空</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）菲律宾政府宣布，该国外长亚赛（Perfecto Yasay）将代表总统杜特尔特（Rodrigo Duterte）出席7月15日至16日在蒙古举行的东盟峰会。菲律宾外交部在一份声明中称，亚赛外长将在会议议程框架内与各国代表磋商菲对南中国海的以法律为基础的和平声索，并希望各国支持尊重海牙法院的裁决。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19399072/16699667" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16699667_404,00.jpg" alt="Scarborough Inseln im Südchinesischen Meer" title="斯卡伯勒浅滩（中国称“黄岩岛”）"></a>
-<p>斯卡伯勒浅滩（中国称“黄岩岛”）</p>
-</div>
-<p>本届东盟峰会是菲律宾新政府成立以来出席的首次国际会议。会议议程中包括贸易、财政和海上安全等全球性挑战。</p>
-<p>
-预定出席本届东盟峰会的将有来自亚洲和欧洲53个国家的领导人。</p>
-<p>
-<b>老挝反对</b></p>
-<p>
-东盟本届轮值主席国老挝已表示，此次会议上，东盟将难以就海牙的裁决表达一致立场。据日本共同社援引东盟一位未透露姓名的官员报道，万象政府已通知其它各国，在东盟会议声明中将不会有相关表态。该消息来源称，老挝政府本周三晚间通过各国说，鉴于不可能达成共识，不会就海牙裁决发表共同声明。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19399072/18491660" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18491660_404,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国舰艇在南中国海巡逻"></a>
-<p>美国舰艇在南中国海巡逻</p>
-</div>
-<p>海牙国际常设仲裁法院本周二就菲律宾提出的有关与中国在南海的主权争议的起诉作出裁决，根据该项裁决，中方主张的在"九段线"内的历史性权利无法律依据；南沙群岛所有在潮涨时高于水面的岛礁，在法律上都是岩礁，不能享有专属经济区或大陆架地位；菲律宾渔民与中国渔民一样，有权在有争议的斯卡伯勒浅滩（Scarborough Shoal，中方称"黄岩岛"，菲方称"民主礁"）一带作业，由于争议地区落入菲律宾专属经济区内，中方兴筑人工岛、妨碍菲律宾捕鱼及采矿，都不合法，侵犯了菲律宾对其专属经济区与大陆架的主权权利。一般认为，这一裁决有利于菲律宾，意味着中国在外交上的一次严重失利。</p>
-<p>
-<b>美前军方将领吁军事支持菲律宾</b></p>
-<p>
-前美国太平洋驻军司令布莱尔（Dennis Blair）当地时间周三在国会参院听证会上表示，必要时，美国应动用军事力量，抵抗中国在菲律宾沿海有争议岛礁的侵略行为。他称，美国无意与中国在有争议的斯卡伯勒岛礁交战，但应对其军事活动设限。他表示，美方应设定若干特殊界限，然后，鼓励中国在某些项目上采取妥协。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19399072/15888299" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15888299_404,00.jpg" alt="Philippinen China Streit um Seegebiet Fischereikontrolle im Südchinesischen Meer Demonstration Manilla" title="菲律宾渔民抗议中国"></a>
-<p>菲律宾渔民抗议中国</p>
-</div>
-<p>菲律宾是美国的盟友，但两国签署的协议中没有明确规定，美国是否在有争议领土问题上向菲律宾提供防卫支持。</p>
-<p>
-中菲两国2012年在斯卡伯勒浅滩海域的对峙成为马尼拉向国际常设仲裁法院提出有关南中国海主权争议起诉的导火索。</p>
-<p>
-由奥巴马总统提名的美国驻菲律宾候任大使金成（Sung Kim）在听证会上表示，美国应支持中菲达成不含任何威胁和高压的妥协。</p>
-<p>
-美国官员指出，中国占领或使斯拉伯勒浅滩军事化都极其危险，都将危及地区稳定。不过，他们拒绝表示，一旦出现这一情况，是否会启动美菲双边协议，根据该协议，一旦协议方的军队、船只、飞机或岛屿受到军事攻击，另一协议方就将帮助防卫。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
