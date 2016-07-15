@@ -193,6 +193,229 @@ rechts
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JPCV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国又遭恐袭    这回在尼斯</a>
+</h2>
+<p>
+
+
+<p>
+（德国之声中文网）国庆日之际，法国又遭遇恐怖袭击：在南部海滨城市尼斯，一名袭击者驾驶一辆载重车冲入人群，杀死至少84人，其中包括儿童。法国内政部长卡赞诺夫（Bernard Cazeneuve）表示，另有18人生命垂危。媒体报道说，另有100多人受伤。据检查院通报，袭击者驾驶该车冲撞人群，路线长达2公里。袭击者本人被安全人员击毙。警方称，卡车内发现了这名31岁原籍法属突尼斯人的身份证。尼斯当局通报说，车内还发现了枪支和手榴弹。</p>
+<p>
+这是法国在不到两年的时间里发生的第三起血腥恐袭事件。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401274" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401274_404,00.jpg" alt="Frankreich Anschlag Präsident Francois Hollande Fernsehansprache" title="奥朗德发表对全国电视讲话（2016.7.15）"></a>
+<p>奥朗德发表对全国电视讲话（2016.7.15）</p>
+</div>
+<p>2014年9月，“伊斯兰国”发言人阿德纳尼（Abu Mohammed al-Adnani）曾在一份声明中号召穆斯林以包括“用自己车辆撞击的”任何可能的方式打击包括法国在内的“肮脏国家”。他的原话是：打击“不信教的美国人或欧洲人，—尤其是丑恶和肮脏的法国人、澳大利亚人或加拿大人”。</p>
+<p>
+<strong>袭击者身份已确认</strong></p>
+<p>
+卡赞诺夫内政部长称，警方在非常危险的情况下得以击毙一名恐怖分子。他补充说，"我们正与恐怖主义者进行着一场殊死战斗，恐怖分子们不惜一切要让我们痛苦"。一名目击者报告说，驾车人首先向警方开了火。名为纳德尔（Nader）说英语男子对法国电视台说，驾车者用手枪透过前挡风玻璃开了枪。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="尼斯恐怖之夜—法新社记者的亲身经历" data-id="19401557" data-date="20160715" data-datetime="201607150854">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401207_303,00.jpg" alt="Frankreich Anschlag LKW rast in Nizza in Menschenmenge" title="那辆载重车">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>那辆载重车</h2>
+<p>挡风玻璃上满布洞眼：凶手驾驶的那辆载重车。根据到目前为止的报道，车上发现了这名31岁作案者的身份证。此人原籍法属突尼斯。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401329_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="震惊">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>震惊</h2>
+<p>袭击事件发生后的最初数小时，蓝色海岸（Cote d'Azur）的这座美丽城市的街上一片混乱。施救人员照看幸存者和遇难者亲人；当局致力于摸清情况。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401325_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="首条报道—23时刚过">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>首条报道—23时刚过</h2>
+<p>当通讯社援引地方报纸《尼斯马丁》（Nice Martin）发出以下报道时，23点刚过：一辆载重车冲入人群。随后数小时，来自法国的特急报道接踵而至。第二天1点时分，当局已宣布死者数量达60。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401328_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="幸免于难">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>幸免于难</h2>
+<p>谁是作案人？谁是受害者？一名幸存者举起臂膀示意，他同袭击行为无关。到目前为止，警方相信，作案人是单枪匹马。不过，直至了解到有关载重车上这名男子的更多情况，还会延续一段时间。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401335_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="至少84人死亡">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>至少84人死亡</h2>
+<p>抢救人员眼前呈现的是一幅幅可怖场景。大街上到处是非死即伤的受害人。及至黎明，众多伤者仍生命垂危。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401322_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="原为节庆烟花盛会而来">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>原为节庆烟花盛会而来</h2>
+<p>摄影记者阿什本意是来报道国庆之夜的焰火盛会的。通讯社收到的他发来的照片均为当夜喜庆场面。但，很快，主题变了。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401326_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="“我们身处一场战争中”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>“我们身处一场战争中”</h2>
+<p>警察和军队先后出现在尼斯街头。谁要是一时还未意识到局势的严峻性的话，那么，在内政部长卡赞诺夫早晨5时刚过所做的首次表态后就该清楚了：“我们处在同恐怖分子的战争中”。</p>
+<p class="author">
+作者: Marko Langer
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> 
+<p>
+尼斯警方周五上午10时左右举行记者会，正式公布了这名恐怖分子的身份：31岁，原籍法属突尼斯人，家住尼斯，数天前租用了作案载重车。</p>
+<p>
+袭击事件发生在法国国庆日之夜约２３点，焰火施放完毕之时。为观看焰火，大量人群涌上街头。正在著名的盎格鲁（Anglai）海滨大道作现场报道的法新社一名记者成了目击者。他报道说，一辆白色载重车高速冲入人群，"我们亲眼看到了，人们被撞倒、各种物件四处飞散"，"人们在恐惧中四散奔逃"，"现场混乱至极"。</p>
+<p>
+法国外交部施救中心为遇难者家属设置了紧急热线；法国反恐检查院立即牵头主持对事件的调查。检方称，调查对象是恐怖主义谋杀行为和恐怖主义组织。送入医院治疗的伤者中至少有50名儿童。</p>
+<p>
+法国总统奥朗德上午主持安全内阁紧急会议。</p>
+<p>
+法国政府总理瓦尔斯在会议结束后宣布，明天起举行为期三天国哀，悼念尼斯恐袭事件遇难者。</p>
+<p>
+今天下午，瓦尔斯陪同奥朗德总统前往尼斯视察。正在乌兰巴托出席亚欧会议的法国外长艾罗（Jean-Marc Ayrault）提前回国。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401571" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401571_404,00.jpg" alt="Frankreich Lastwagen-Anschlag in Nizza" title="作案车挡风玻璃上布满弹洞"></a>
+<p>作案车挡风玻璃上布满弹洞</p>
+</div> 
+<p>
+尼斯所在的普罗旺斯-阿尔卑斯-蓝色海岸大区（Provence-Alpes-Côte d'Azur）省长埃斯特罗西（Christian Estrosi）敦促当地住民，不要离开住家。他在新闻会上通报说，摄像记录显示，作案人是在尼斯郊外上的车，然后驶往尼斯，录像表明，他非常可能有同谋。他称，恐袭行动不是单人准备的，而是有同谋，是一连串共谋的结果。</p>
+<p>
+<strong>一系列活动取消</strong></p>
+<p>
+作为对尼斯恐袭案的反应，环法自行车赛组委会宣布，即日起中止赛事。尼斯邻城马赛市政府宣布取消原定今晚的焰火晚会。</p>
+<p>
+德国外交部紧急呼吁在当地的德国公民，遵守法国安全部门的指令，并注意通过媒体了解局势的变化和发展。德国当局同时表示，不排除在遇难者中有德国公民的可能性。德国联邦警察宣布，经与法方磋商，德国一侧已提升德法边境线安检级别。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401335" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401335_404,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="恐袭案发生后"></a>
+<p>恐袭案发生后</p>
+</div> 
+<p>
+法国驻德使馆宣布，取消原定今、明两天在柏林市中心勃兰登堡法国使馆前举行的旨在欢度法国国庆，加强法德睦邻友好关系的庆祝活动。</p>
+<p>
+<strong>国际震惊</strong></p>
+<p>
+包括中国在内，世界各国政府纷纷发表声明，最强烈谴责恐怖主义，并向法国人民表达深切同情和团结之意。</p>
+<p>
+正在蒙古召开的亚欧首脑会议发表声明，强烈谴责这一令人发指和怯懦的恐怖行为。</p>
+<p>
+美国国务院宣布，有两名美国公民在尼斯恐袭案中丧生。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401746" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401746_404,00.jpg" alt="Frankreich Lastwagen-Anschlag in Nizza Rettungswagen" title="急救车"></a>
+<p>急救车</p>
+</div> 
+<p>
+爱沙尼亚外交部称，有两名本国公民在尼斯恐袭案中受伤。俄罗斯旅游业联合会一名发言人表示，有一名俄罗斯女性在尼斯恐袭事件中丧生，其男友受伤。</p>
+<p>
+比利时首相宣布周五主持召开国家安全会议，以磋商局势，研究在尼斯事件后如何确保下周比利时国庆节的安全。</p>
+<p>
+伦敦市长可汗（SadiqKhan）宣布，他已指令伦敦市警察局长，重新评估本市安全措施，并采取一切可能的手段，确保首都及居民安全。</p>
+
+
+
+
+
+
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 4小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JP6O?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁后 欧盟为何不作声？</a>
 </h2>
 <p>
@@ -1169,115 +1392,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JOVz?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访："我本想仲裁裁决会不偏不倚"</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E5%88%A4%E5%86%B3%E5%90%A6%E5%AE%9A%E4%BA%86%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E7%9A%84%E6%9C%80%E5%9F%BA%E6%9C%AC%E8%AF%89%E6%B1%82/a-19396340" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访：判决否定了中国在南海的最基本诉求</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周三国际仲裁法庭宣布了南海一案的判决之后，德国墨卡托中国研究中心（MERICS）研究领域副总裁孔弼永（Björn Conrad）接受了德国之声的采访。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88-%E5%90%84%E6%96%B9%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19395485" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">南海仲裁案 各方反应不一</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙仲裁庭做出中国在南海的主权主张“没有法律基础”、中国在南海海域不享有“历史性权利”的裁决后，中方称该判决“非法无效”，中国的邻国则开始对裁决结果表示肯定。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E4%B8%8D%E6%8E%A5%E5%8F%97%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E7%BB%93%E6%9E%9C/a-19396291" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾不接受南海仲裁结果 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>菲律宾向海牙常设仲裁法庭提出的"南海仲裁案"今日宣布结果，台北方面表示无法接受。学者分析仲裁结果对台湾的影响。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p><b>德国之声：海牙仲裁法庭的裁决是菲律宾的全面胜利吗？</b></p>
-<p>
-塔尔蒙：是，是一次全面胜利。</p>
-<p>
-<b><b>德国之声：</b>您感到吃惊吗？</b></p>
-<p>
-塔尔蒙：有一点儿。我本想裁决会是不偏不倚的。菲律宾提出的15项裁决申请中，有14项的裁决结果对菲律宾有利，而且文字不容置疑。这超出了一般情况下对国际法庭的期待。</p>
-<p>
-<b><b>德国之声：</b>让您最感意外的是什么？</b></p>
-<p>
-塔尔蒙：当然作为法学家我能够理解仲裁法庭的书面解释，但经常的情况是，司法领域会有若干个经得起推敲的见解。比如我对"岛屿"概念非常严格的解释持批评立场。这是一个法庭首次在这个问题上表态，首次对非常重要的海洋权协约里的一个重要条款进行解释。仲裁法院认为，在南中国海的南部不存在一座岛屿。</p>
-<p>
-<b><b>德国之声：</b>这难道不是也自动驳回了越南和马来西亚在南沙群岛（国际称</b><b>Spratly</b><b>）部分控制地带的主权声索吗？</b></p>
-<p>
-塔尔蒙：是的。但对越南和菲律宾而言，这样的判决最终是有利的，因为它们都是周边国家，没有岛屿，反倒对它们有利。它们可以从大陆海岸线出发纵深至海洋的200海里，为"专属经济区"划界，而不受从岛屿衍生出来的主权影响，况且相关岛屿常有主权争议。</p>
-<p>
-<b><b>德国之声：</b>仲裁法庭严格的岛屿解释是最终解释吗？</b></p>
-<p>
-塔尔蒙：国际法不使用这样的逻辑。这个法庭是专门为这个案子设立的，也可以继续设立其它法庭，而且前者的判决对后者不具约束力。可能导致另一个法庭在类似问题上得出完全不同的解释，为岛屿概念赋予更广的含义。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19398807/15887734" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15887734_404,00.jpg" alt="Stefan Talmon Universität Bonn"></a>
-
-</div> <p>
-<b><b>德国之声：</b>这对第一个裁决有影响吗？</b></p>
-<p>
-塔尔蒙：前后裁决具有平等的地位。</p>
-<p>
-<b><b>德国之声：</b>如果它们是矛盾的呢？</b></p>
-<p>
-塔尔蒙：即便出现这样的情况，它们也是平等的。国际法不同于国内法律，国内法有中高级之分，便于厘清判决等级，国际法里没有联邦法院或者联邦宪法法院。最终形成一场博弈，看最后谁的意见得以占上风。</p>
-<p>
-<b><b>德国之声：</b>这场"意见竞赛"中，仲裁裁决有一定的地位吗？</b></p>
-<p>
-塔尔蒙：国际法的一个很大问题是，它不具备执法机制。最终仲裁结果只能是各方作为接下来政治博弈的论据。这样，法律从某种意义上说沦落成政治工具，而这支剑究竟有多锋利，取决于判决的水准，以及判决在法学界和国际社会认可的程度。</p>
-<p>
-没有人去阅读500页的仲裁文本，哪怕只是通读。我们目前看到和听到的，全都是情绪化的过激言论。而许多国家的司法部门会在未来数周以及数月里仔细研读仲裁文本，在这之后，他们才会考虑怎样表达立场。</p>
-<p>
-不能忘记的是，仲裁判决对岛屿过窄的定义有着超出南海区域的普遍影响力。如果仲裁的这一观点得到伸张，受影响的不仅是中国，美国、加拿大、法国、英国、日本等因岛屿而获得海洋区域主权的国家，都将受到影响，因为按照仲裁法庭的意见，一些地方不再是岛屿，也就不能顺理成章地衍生出200海里专属经济区。而这将在全球范围内带来海洋新秩序。</p>
-<p>
-<b><b>德国之声：</b>在您看来，这一案子有助于增强国际法的地位，还是对其有所削弱？</b></p>
-<p>
-塔尔蒙：总体而言，国与国之间产生冲突不是诉诸武力、而是通过法律的途径加以解决，总是值得欢迎的。但我们面对的是一个特殊境况，首先一个国家从一开始就质疑法院的管辖权，其次，作为中立观察者，人们的印象是，法律以及仲裁法庭被菲律宾弄成一场政治官司。联系到仲裁判决之后得不到贯彻，国际法将承受中期性较大打击，而在我看来仲裁法庭根本没有探讨最关键的问题，更为这一打击增添力度。</p>
-<p>
-<b>德国之声：</b><strong>怎么解释？</strong></p>
-<p>
-塔尔蒙：中国、越南和菲律宾一样，都将群岛作为整体看待，并称对它们整个享有主权，只有法庭内不这么做。只有在法庭内，菲律宾说，他们只关注一些单个的岛礁。本应在该案提出的问题是：在南中国海，基于周边国家的一向做法，有没有一种地区性的、为群岛规定了领土主权的"国际习惯法"？如果提出这样的问题，那么就不会再去探讨单一的岛、岩或者礁石，而是一个整体，即南沙群岛（国际称Spratly）。虽然这一观点在探讨《海洋法公约》时被驳倒，当时称，只有像菲律宾这样的岛国才有权将所谓的"内部水域"作为自己的领土，但地区性的、作为"习惯国际法"的概念是否沿袭下来这一问题没有得到回答。因为虽然中国、越南和菲律宾都是《海洋法公约》的签署国，但他们在整个谈判期间以及后来都一直在坚持他们的信念，即群岛是一整体概念。</p>
-<p>
-也就是说，我们面对的是一个国际法还没有给出答案的问题：如果海洋当中的群岛（ Archipel）没有构成一个国家，那么它们拥有怎样的地位？这一问题在仲裁程序中完全没有得到考虑，因为仲裁法官不允许对此表态。但这一问题依然存在。因此整个仲裁程序也显得有些不接地气。</p>
-<p>
-<b><b>德国之声：</b>仲裁之后，周边国家向解决冲突前进了一步？</b></p>
-<p>
-塔尔蒙：没有。完全没有。我想，这一裁决对于解决冲突至少中期性是于事无补。中国从一开始就拒绝了仲裁，在国内这一点无法改变。如果菲律宾只认准仲裁判决，将会引发中国的回应，而中国是不接受仲裁的。</p>
-<p>
-菲律宾虽然在仲裁上获胜，但现在必须超越自我，将仲裁裁决整理好放到一边，同时寻求与中国找到共同的基础。不过这一点可能作不到，那么，仲裁裁决还将继续被政治化。菲律宾赢了官司，却失去对判决的控制。美国会利用判决，越南和其他国家也会这样做。想抨击中国时，就可以拿裁决来说事，如指责中国不信守法律，中国不是国际社会的好成员。这一裁决将在今后数年内同中国如影随形，不肯离去。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
