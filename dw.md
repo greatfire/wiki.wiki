@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机事件冲击亚欧峰会</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在蒙古首都乌兰巴托召开的亚欧峰会周六（7月16日）闭幕，与会者呼吁两大洲加强合作。</p>
+<p>
+参与本次峰会的包括34名国家元首或政府首脑，以及51个国家的官方代表，其中包括德国总理默克尔、欧洲理事会主席图斯克、中国总理李克强、俄罗斯总理梅德韦杰夫及日本首相安倍晋三。</p>
+<p>
+正式名称为"亚欧对话论坛"的这一会议一般仅对相关议题作非正式讨论，而此次为期两天的峰会期间，接连发生的一系列国际重大事件让会议蒙上阴影。周五，海牙常设总裁法院对南海争议作出非常不利于中国的判决。</p>
+<p>
+<b>欧盟全力支持土耳其民选政府</b></p>
+<p>
+在会议的最后一天，土耳其传来发生未遂军事政变的消息。参与欧亚峰年的欧盟成员国表示全力支持安拉卡政府。欧洲理事会主席图斯克代表28个欧盟成员国发表声明，呼吁土耳其回归宪政体制，并表示"欧盟全力支持民选政府、该国政府机构及法治国家制度"。</p>
+<p>
+稍后回答媒体提问时，图斯克对土耳其局势表示担忧："目前看来局势已经得到控制，但当地情况依然远未达到稳定的状态。"他表示，土耳其的紧张局势无法通过武力解决。安卡拉政府如何处理本次未遂军事政变，对于该国未来及与欧盟关系将起到决定性的作用。</p>
+<p>
+德国总理默克尔在乌兰巴托持续关注土耳其局势进展，她将按原计划搭乘专机返回柏林。此前默克尔还与中国总理李克强举行会晤，但具体会谈内容未见媒体报道。</p>
+<p>
+本次亚欧峰会的多个与会国家要求中国接受海牙常设仲裁法庭对于南海争端的裁决，其中尤以日本、菲律宾为代表。根据法庭裁决，中国在南中国海"九段线"内所主张的历史权利"没有法律依据"。中国在仲裁前后多次表示"四不"的态度，即"不接受、不参与、不承认、不执行"。</p>
+<p>
+尽管如此，曾于本周访问北京的欧洲理事会主席图斯克依然表示有所期待："在这个问题上与中国取得一致并不容易，虽然我们的会晤非常艰难、进展缓慢，但也很有希望。"但他并没有进一步解释，自己的乐观判断基于何种理由。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404297/19404248" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404248_401,00.jpg" alt="Angela Merkel Li Keqiang ASEM Gipfel Mongolia Ulan Bator " title="德国总理默克尔和中国总理李克强出席本次峰会"></a>
+<p>德国总理默克尔和中国总理李克强出席本次峰会</p>
+</div> <p>
+在会议的第二天，也是最后一天，各国领导人在一个蒙古包内举行会议，土耳其发生未遂军事政变成为主要话题。由于邻国土耳其局势动荡，塞浦路斯总统阿纳斯塔夏季斯（Nicos Anastasiades）周六提前启程回国。除此之外，因为尼斯在周五发生恐袭事件，法国外长艾罗（Jean-Marc Ayrault）周五也已经提前回国。</p>
+<p>
+两年一届亚欧峰会今年迎来20周年。这一非正式会晤的参与者包括51个亚欧国家及欧盟委员会和东盟秘书处。所有与会国家的人口总和与生产总值均相当于全球总量的60%。下一届峰会将于2018年在布鲁塞尔召开。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂政变 民主进程令人担忧</a>
 </h2>
 <p>
@@ -96,7 +137,147 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JPte?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂军事政变 至少90人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间周五（7月15日）晚间20点左右，土耳其最大城市伊斯坦布尔连接欧亚部分的两座大桥被土耳其军队封锁，有报道称军机在伊斯坦布尔和首都安卡拉上空飞行，另有传出零星枪声。此后土耳其总理耶尔德勒姆（Binali Yildirim）表示，一部分军方人员试图发动军事政变。</p>
+<p>
+与此同时，土耳其各电视台播送一份据信为政变力量发布的声明称，军方已经控制土耳其，目的是保护民主体制和维护人权。政变部队还宣布实行宵禁和军管。</p>
+<p>
+此后陆续有报道称，土耳其议会、情报机关总部等重要地点均发生枪战或攻击事件。周六凌晨0点许，耶尔德勒姆对外界表示情况已经"大致得到控制"，并同时宣布在安卡拉上空设立禁飞区。</p>
+<p>
+路透社报道称，数十名土耳其士兵在伊斯坦布尔市区中心的塔克西姆广场向警方缴械投降。</p>
+<p>
+土耳其总统埃尔多安在1点左右出现在私人电视频道NTV的画面上。他表示，少数军方人员发动未遂军事政变。埃尔多安称，这一事件显示有必要对军队进行整顿，并誓言政变者将付出高昂代价。</p>
+<p>
+他表示，其下榻的位于爱琴海岸宾馆在他离开后也遭到炸弹袭击。</p>
+<p>
+周六黎明破晓之前，埃尔多安乘坐飞机抵达伊斯坦布尔阿塔图尔克机场。</p>
+<p>
+路透社称，当地时间6点半左右，仍有政变者用土耳其军方总参某长媒体办公室的邮件地址发布消息称，战斗仍在进行，呼吁民众留在家中。政变者自称为“祖国和平运动”。目击者称，忠于埃尔多安总统的军队向伊斯坦布尔一座大桥发动攻击。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="土耳其发生未遂政变" data-id="19404123" data-date="20160716" data-datetime="201607160605">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404110_303,00.jpg" alt="Türkei Ankara " title="总统府附近浓烟滚滚">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>土耳其发生未遂政变</h4>
+<h2>总统府附近浓烟滚滚</h2>
+<p>周六早晨，忠于埃尔多安的部队基本控制形势。土耳其政府指责身在美国的宗教领袖法土拉•葛兰(Fethullah Gulen)策动军事政变，但遭到后者否认。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404096_303,00.jpg" alt="Türkei Gebäude Nationalversammlung Zerstörung durch Bomben Ankara " title="议会大楼遭到攻击">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>土耳其发生未遂政变</h4>
+<h2>议会大楼遭到攻击</h2>
+<p>军事政变期间，包括议会大楼、总统府及情报机关中心等土耳其重要政府部门均发生交火事件，有消息称政变部队甚至动用直升飞机攻击议会大楼。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404115_303,00.jpg" alt="Türkei Marmaris Polizei " title="土耳其警方在马尔马里斯巡逻">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>土耳其发生未遂政变</h4>
+<h2>土耳其警方在马尔马里斯巡逻</h2>
+<p>军事政变发生时，土耳其总统正在地中海渡假胜地马尔马里斯( Marmaris )度假。警方此后在他居住的宾馆外加强巡视。埃尔多安称，在他离开该处宾馆后，那里遭到炸弹袭击。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404081_303,00.jpg" alt="Türkei Putschversuch Präsident Erdogan in Istanbul " title="缴械投降">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>土耳其发生未遂政变</h4>
+<h2>缴械投降</h2>
+<p>周六凌晨，数十名土耳其士兵在伊斯坦布尔市区中心的塔克西姆广场向警方缴械投降。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404093_303,00.jpg" alt="Türkei nach Putschversuch Bosphorus Brücke Istanbul Menschenmenge " title="政变失败">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>土耳其发生未遂政变</h4>
+<h2>政变失败</h2>
+<p>军事政变遭到挫败后，伊斯坦布尔民众涌上博斯普鲁斯海峡大桥。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404091_303,00.jpg" alt="Tayyip Erdogan Türkei Atatürk Flughafen " title="埃尔多安抵达伊斯坦布尔">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>土耳其发生未遂政变</h4>
+<h2>埃尔多安抵达伊斯坦布尔</h2>
+<p>周六黎明破晓之前，埃尔多安乘坐飞机抵达伊斯坦布尔阿塔图尔克机场，受到支持者的拥簇欢迎。</p>
+<p class="author">
+作者: 石涛
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+7点左右，一名高级政府人士向外界透露，军方总部已经被政府军控制，但仍有小部分政变部队在进行抵抗。政变者拥有数家直升机，但没有喷气式战机。而针对议会大楼和总统府的攻击已经结束。</p>
+<p>
+此后，被政变者劫持的军方参谋长阿卡尔（Hulusi Akar）得到解救，土耳其政府之前已曾经任命了一位代理军方参谋长。</p>
+<p>
+NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭解职。该国司法部则表示，有754名军方人员遭到逮捕。</p>
+<p>
+另据土耳其阿纳多卢通讯社报道称，至少90人在冲突和交火中被打死，其中大部分为平民。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPte?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂军事政变 至少60人死亡</a>
 </h2>
@@ -160,7 +341,7 @@ NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭到解�
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖袭击过后的尼斯</a>
 </h2>
@@ -993,82 +1174,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JOzR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：中国人怒了和北京的胜利</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）瑞士《苏黎世报》在其国际版发表署名文章"中国人群情激愤（Chinas Volksseele kocht）"。文章作者注意到，海牙国际法庭公布仲裁结果后，中国的社交媒体上反响强烈，政治人物和官方媒体也发表了激烈言论，甚至一般表现内敛、避免正面冲突的外长王毅都将南海仲裁案直接称作一场"政治闹剧"。</p>
-<p>
-文章继续写道："据《外交政策》（Foreign Policy）的作者艾伦-艾布拉希敏（Bethany Allen-Ebrahimian）称，海牙宣布仲裁结果后，中国的网络审查人员忙得不可开交。他们既要处理反中国的言论，……也要关注那些呼吁开战的民族主义腔调。"</p>
-<p>
-<b>物极必反</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19400633/18690973" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18690973_404,00.jpg" alt="China Militärparade in Peking 70. Jahrestag Ende 2. Weltkrieg Bildergalerie" title="去年秋天的阅兵式将爱国主义宣传推向高潮"></a>
-<p>去年秋天的阅兵式将爱国主义宣传推向高潮</p>
-</div>
-<p>《苏黎世报》的作者认为："这一趋势应该引起北京政府的深思。虽然过去几年，当权者自己也很喜欢打爱国民族主义牌。去年秋天举行的抗日战争胜利（70周年）阅兵式将这一招数推向高潮。阅兵结束的几个月后，北京的地铁里仍能看到国家和党领导人习近平乘车阅兵的片断。"</p>
-<p>
-"以习近平为首的中国领导层向外界展示一种新的自信，以及与此相关联、跨越国界的权力要求。但是这股民族主义潮流很显然不应过度泛滥，这从海牙仲裁后审查部门处理社交媒体信息的方式也不难看出。因为如果北京不能满足自己带头挑起的爱国、民族主义期望，那么就会引起广大民众的不满，他们就会由此将矛头转向执政的共产党。"</p>
-<p>
-<b>"北京的胜利"</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19400633/19396761" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19396761_404,00.jpg" alt="China EU-China-Gipfel Jean-Claude Juncker und Li Keqiang" title="欧盟委员会主席容克和中国总理李克强会晤"></a>
-<p>欧盟委员会主席容克和中国总理李克强会晤</p>
-</div>
-<p>《法兰克福汇报》将目光聚焦本周在北京召开的
-<a href="http://dw.com/zh/%E6%AC%A7%E4%B8%AD%E5%B3%B0%E4%BC%9A%E5%90%AF%E5%B9%95-%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E4%BA%89%E8%AE%AE%E7%AA%81%E5%87%BA/a-19394520">欧中峰会</a>，发表文章"北京的胜利（Pekings Sieg）"。欧盟委员会主席容克（Jean-Claude Juncker） 在会上建议建立一个双边钢材"平台"，允许欧盟对来自中国的钢铁出货量进行"核查和监测"，由此判断中国是否遵守诺言。</p>
-<p>
-该报用"不祥"二字形容这个平台，并指出："这个建议应该不会吓到中国人。实际上，容克由此为欧盟给予中国市场经济地位铺平了道路。此前，中国之所以不具市场经济地位是因为该国许多行业不对外国企业开放，而且国家对市场的干预也只增不减，现在看来这些理由对欧盟委员会而言都不是问题了。目前也没有任何迹象显示，欧洲在敦促中国推动急需的经济自由化方面想要表现强势。南海争端中失利受辱的次日，中国又很快取得了一次胜利。"</p>
-<p>
-<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JOtG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“黄金时代”难以持久</a>
-</h2>
-<p>
-<p>
-<b>德国之声：在英国举办脱离欧盟的公投以及卡梅伦宣布辞职后，有媒体预言，中英关系的"黄金时代"将要结束了。对此您怎么看？</b></p>
-<p>
-布朗：我觉得去年出现的"黄金时代"的说法有些过分。因为除了投资和贸易之外，英中关系也有一些矛盾，特别是涉及到香港和人权的问题。这些不可能一下子就不谈了，这都是长期的问题。如果把英中关系简单化的话，可以说有一个黄金时代，但这不可能是一个长期的观点。</p>
-<p>
-现在英国首相和财政大臣都走了，我们的政府有一批新人物，他们对中国的观点还不是很清楚。比如新的首相，原来一直负责国内事务，和外国没有太大关系，所以不容易说出她对中国有什么具体的想法。况且她现在的首要任务是让英国顺利离开欧盟。</p>
-<p>
-英中关系现在是一个新的时期。一方面英国现在可能特别依赖跟中国有比较好的、丰富的贸易和经济关系，但同时英国又不可能改变与美国紧密的安全关系。</p>
-<p>
-<b>德国之声：英国上一任财政大臣奥斯本在英中经贸关系，特别是吸引中国的投资方面做了很多推动工作。他的继任原外交大臣哈蒙德，对中国有过比较明确的态度吗？ </b></p>
-<p>
-布朗：新的财政大臣他对中国没有非常具体的观点，他是一个比较实际的人，而且出身经济界。所以我觉得他对中国的态度应该是比较实际和冷静的。他不大可能那么雄心勃勃地说，现在英国和中国的关系是最好最紧密的。我想他希望跟中国发展一种务实的、做实事的关系。不过目前他可能更关注与美国和欧洲大陆的关系，而不是中国。</p>
-<p>
-<b>德国之声：新的外交大臣约翰逊是一个很有争议的人物。他对欧盟的立场很极端，对中国会有类似的态度吗？</b></p>
-<p>
-布朗：约翰逊对英国离开欧盟负有很大责任，如果不是他那么积极地推动脱欧，上个月的投票可能会是另一种结果。所以他现在的责任非常大。他以前对中国也是比较积极的，去中国访问过多次。我想因为英国要离开欧盟，他现在必须要说：我们跟最大的贸易市场的关系发生了这么大变化，所以我们应该尽快找到新的伙伴，而中国是最明显的。但现在有一个问题：中国在英国的投资很少，只占海外投资总额的0.1%。双边贸易规模也不是很大，英国出口到中国的东西比较少，进口的比较多。</p>
-<p>
-新的外交大臣现在要处理这样一个矛盾：一方面我们想要和中国建立强大的经济关系，但另一方面，新首相的主要顾问班子认为，不能对中国过于软弱，特别是在人权和政治方面。这是一个很大的矛盾。我觉得可能需要很多讨论和对话，因为现在两派间的分歧非常大。</p>
-<p>
-<b>德国之声：中国看重与英国的关系，也是因为英国在国际上、在欧盟内部是一个重要声音。脱离欧盟后，英国的这一地位也会受到影响？</b></p>
-<p>
-布朗：如果英国不再是欧盟的一部份，英国的外交影响力就会受到很大限制。我个人认为，英国离开欧盟后，就不再是一个有那么大国际影响力的国家。当然如果我们的政治家有能力有智慧，也可能赢得新的影响力。但今天我只能说，跟去年或几个月前相比，我们已经没有那么大的影响力。特别是与中国相对，中国现在是世界第二大经济体，在外交和政治上是一个非常重要的国家。我认为，如果要跟中国做事，必须要有非常好的联络关系。英国离开欧盟后，这种关系不会比以前更好，这就是一个问题。</p>
-<p>
-<i>凯利·布朗（</i><i>Kerry Brown</i><i>)，伦敦国王学院（King's College）中国研究中心主任，英国皇家国际事务研究所（Chatham House）亚洲项目客座研究员，曾出版过多部当代中国研究专著</i>。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
