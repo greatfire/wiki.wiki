@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPwp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯恐袭案凶犯据称曾患严重抑郁症</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，尼斯袭击案发生前，法国情报部门对袭击者布哈勒（Mohamed Lahouaiej-Bouhlel）一无所知。</p>
+<p>
+截至发稿，尚无个人或者组织声明对尼斯袭击案负责。巴黎检察官莫林斯（François Molins）周五表示，布哈勒的做法与极端伊斯兰恐怖组织发出的谋杀呼吁一致。</p>
+<p>
+莫林斯说，今年3月布哈勒曾因威胁、盗窃、破坏财物等罪名被判6个月缓刑。但是司法部门并没有认定布哈勒是危险人物，同时也没有证据显示他带有极端伊斯兰信仰。</p>
+<p>
+调查人员希望能在布哈勒的寓所中找到相关线索。布哈勒的前妻也接受了警方的问询。布哈勒的邻居们描述说，布哈勒平时喜欢独来独往。</p>
+<p>
+布哈勒的父亲仍生活在突尼斯。周五，他在接受法新社采访时说："布哈勒不做礼拜，不斋戒，他喝酒吸毒。"</p>
+<p>
+他说，自己的儿子在2002年到2004年间遇到一系列的问题，最终导致布哈勒精神崩溃。"他（布哈勒）愤怒的时候大喊大叫，摔东西砸东西，"布哈勒的父亲在接受采访时说，"有个医生给他开了治疗抑郁症的药物。"</p>
+<p>
+布哈勒的父亲还说，他们全家都对尼斯发生的惨剧感到震惊。</p>
+<p>
+另据英国《每日电讯报》报道，布哈勒的一位表姐描述布哈勒的为人时说："他曾经殴打他的妻子，他就是个混蛋。"她说："他（布哈勒）吃猪肉，磕药。根本不是穆斯林。"</p>
+<p>
+周四傍晚，布哈勒租了一辆白色载重卡车并在晚些时间将车开到了尼斯著名景点盎格鲁海滨大道。当时有大约3万人聚集在那里观看法国国庆焰火盛会。布哈勒开着载重卡车冲向盎格鲁海滨大道上的人群。车行驶了两公里后，布哈勒被警方击毙。</p>
+<p>
+到目前为止，已经有84人在这场袭击案中丧生，200多人受伤，其中50人伤势严重。死者中包含很多儿童和青少年。德国两名来自柏林的中学生和他们的一名老师不幸在袭击案中遇难。另外还有至少两名美国人、一名瑞士人、一名俄罗斯人、一名亚美尼亚人和一名乌克兰人在袭击中丧生。</p>
+<p>
+周六上午，法国总统奥朗德带领国家安全理事会召开安全内阁会议。此前他在电视电话中将这起袭击案定性为"恐怖主义袭击"。总理法尔斯表示，"（制造袭击案的）恐怖分子无疑同极端伊斯兰主义之间存在关联"。</p>
+<p>
+近两年来，法国国内已经发生过多起恐怖袭击案件。总统奥朗德昨天（周五）宣布，将全国紧急状态再延长3个月。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i> </p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机事件冲击亚欧峰会</a>
 </h2>
 <p>
@@ -1097,86 +1132,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JP5Q?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">杜特尔特考虑派特使访问中国</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E5%86%9B%E9%80%80%E5%BD%B9%E9%AB%98%E5%AE%98%E5%BB%BA%E8%AE%AE%E5%8D%8F%E9%98%B2%E8%8F%B2%E5%BE%8B%E5%AE%BE/a-19399814" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美军退役高官建议协防菲律宾</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>曾经担任美军太平洋司令部作战司令、美国国家情报总监的布莱尔周三对美国国会表示，如果菲律宾沿海的争议岛礁遭到中国侵犯，美军应当具备动用军事力量的意愿。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E9%87%87%E5%8F%96%E5%AE%89%E9%9D%99%E5%A4%96%E4%BA%A4%E7%BC%93%E8%A7%A3%E5%8D%97%E4%B8%AD%E5%9B%BD%E6%B5%B7%E7%B4%A7%E5%BC%A0/a-19399491" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美采取“安静外交”缓解南中国海紧张</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>路透社引述美国官员称，美国正在使用“安静外交”，劝说菲律宾、印尼、越南等国不要利用国际仲裁庭的裁决采取激进行动。仲裁庭的裁决否认中国对“九段线”区域拥有历史权利。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8F%B2%E5%BE%8B%E5%AE%BE%E5%85%88%E5%92%8C%E7%9B%9F%E5%8F%8B%E5%95%86%E9%87%8F%E5%86%8D%E8%A1%8C%E5%8A%A8/a-19397276" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">菲律宾：先和盟友商量再行动</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>南海仲裁判决宣布后，菲律宾在表示欢迎的同时也表明不会急于行动，而是要先与盟友磋商。美、日、澳大利亚明确呼吁当事国遵从仲裁法庭裁决，印尼则宣布提高南海上的安全警戒。 (13.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">海牙：中国在南海不享有“历史性权利”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>海牙作出了裁决：中方的“九段线”主权主张“没有法律基础”，中国在南海海域不享有“历史性权利”。中方称该判决“非法无效”，中国“不接受、不承认”，而台湾同样称裁决“不具法律约束力”，表态拒绝。 (12.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）海牙南海仲裁案判决两天之后，菲律宾总统杜特尔特周四（7月14日）表示，他将派遣前总统拉莫斯（Fidel Ramos）作为特使前往中国，就南海主权争议问题举行会谈。不过目前还不清楚这一计划实施的时间表。</p>
-<p>
-在周四有拉莫斯参加的一次校友会上，杜特尔特说，"战争不是选项。要进行和平谈判"。他表示，他还要就南海问题咨询很多人，其中包括前总统拉莫斯，"我将怀着尊敬的心情请求拉莫斯前往中国开启谈判。"杜特尔特没有对仲裁裁决进行置评，只是说，南海主权争议非常复杂，它会影响到同盟友美国的关系以及菲律宾自身的经济。</p>
-<p>
-周二海牙国际仲裁法庭宣布的裁决被普遍看作是菲律宾的外交胜利，菲律宾在15项仲裁申请中赢了14项，尤其是中国基于"历史性权利"而划定的九段线被仲裁法庭认作"没有证据"而被驳回。</p>
-<p>
-不过，该裁决也让中国同菲律宾之间的关系更为紧张。中国不承认法庭在南海主权问题上具有管辖权，并宣布不参与庭审、不接受判决结果。</p>
-<p>
-拉莫斯曾在1992年至1998年间担任菲律宾总统，被认为是亲中派。现年88岁的拉莫斯间接做出表示，由于年事过高以及其它事务缠身，他可能无法接受杜特尔特的重托。但他对记者说，"如果世界和平以及持续性发展需要的话，我会去做。"</p>
-<p>
-杜特尔特的高参们表示，总统就同中国展开谈判一事持开放态度，并指出，海牙仲裁案裁决后，菲律宾的谈判地位变得较为有利。目前，菲律宾已从原先的要求中国"必须遵守裁决"的态度上有所软化，这同杜特尔特总统主张在同中国南海争端问题上实现"软着陆"的方针保持了连贯性。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401004/18774460" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18774460_404,00.jpg" alt="Spratly Islands Inseln"></a>
-
-</div> <p>
-杜特尔特于今年6月30日宣誓就任菲律宾总统，他在公共场合表达的对华政策同其前任阿基诺三世有很大的反差。杜特尔特更希望缓解同中国的紧张关系，以便吸引中国的投资，改善本国的基础设施环境。</p>
-<p>
-<b>亚欧首脑会议：仲裁裁决后首个共同的大舞台</b></p>
-<p>
-菲律宾外长雅赛（ Perfecto Yasay）和中国总理李克强都将出席周五开幕的亚欧首脑会议。周四，菲律宾外长在马尼拉说，会议期间有关南海问题的讨论都必须建立在仲裁裁决的基础上，他的国家希望坚持和平以及遵守规则。</p>
-<p>
-法新社评论认为，仅仅是亚欧峰会探讨南海议题就会让中国很不高兴。迄今为止，中国都是本着双边对话、解决冲突的原则，并对菲律宾提出的多边参与的讨论采取置之不理的态度。中国外交部部长助理孔铉佑周三强调，亚欧首脑会议"不是谈论这个问题的合适场所"。周四中国外交部发言人陆慷又表示，倘若任何人意图利用这项仲裁结果，做出不利中国安全利益的挑衅行为，中国将做出果断回应。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
