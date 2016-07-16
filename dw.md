@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPyO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖组织“伊斯兰国”声称对尼斯恐袭案负责</a>
 </h2>
