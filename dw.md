@@ -93,6 +93,49 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安卡拉局势动荡 土耳其民主进程令人担忧</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）联合国秘书长潘基文（Ban Ki Moon）呼吁各方保持镇静。潘基文的发言人说，联合国正在密切关注土耳其的军事发展。</p>
+<p>
+正在蒙古共和国首都乌兰巴托出席亚欧峰会的欧盟外交特使莫盖里尼（Federica Mogherini）在推特上呼吁各方保持刻制，尊重土耳其的民主机制。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404244" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404244_401,00.jpg" alt="Türkei Istanbul Panzer rollt über Autos " title="土耳其发生未遂军事政变坦克行驶街头"></a>
+<p>土耳其发生未遂军事政变坦克行驶街头</p>
+</div> <p>
+<strong>尊重“民选政府</strong>”</p>
+<p>
+美国总统奥巴马呼吁冲突各方避免暴力和流血事件，尊重土耳其的"民选政府。"北约秘书长施托尔滕贝格（Jens Stoltenberg ）要求土耳其冲突各方"完全尊重"国家的民主机构。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404253" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404253_404,00.jpg" alt="Türkei Soldaten flüchten vor wütendem Mob" title="军事政变未遂士兵纷纷逃亡"></a>
+<p>军事政变未遂士兵纷纷逃亡</p>
+</div> <p>
+俄罗斯外长拉夫罗夫（Sergej Lawrow）在同美国国务卿克里（John Kerry）在莫斯科会晤时强调，土耳其"必须避免流血冲突，按照宪法规定解决所有问题。"</p>
+<p>
+德国联邦政府发言人也呼吁土耳其冲突各方注意保护民众的安全。德国绿党主席厄兹德米尔（Cem Özdemir ）对土耳其的民主表示担忧。他在接受德新社采访时表示，希望土耳其能够进行和平转变。他说："谁要是不想让脱独裁统治者埃尔多安执政，应在选举时不投他的票。"他表示采取军事政变的手段无法接受。厄兹德米尔希望能够"在避免流血的情况下尽快制止政变企图。"</p>
+<p>
+<b>避免内战</b></p>
+<p>
+德国联邦议院副主席罗特（Claudia Roth）告诫人们要提防土耳其爆发内战。这位绿党女政治家表示，"这是一个危险的局势。"她强调，"无论谁执政或者想要执政，都对阻止流血冲突和内战担负着重大责任。"罗特还担心土耳其的局势将给整个地区带来不稳定。</p>
+<p>
+由于土耳其发生政变，德国联邦外交部呼吁所有在安卡拉和伊斯坦布尔逗留的德国公民格外小心。联邦外交部一位发言人在柏林表示，"在情况不明的情况下，建议德国公民不要离开住宅和酒店。"外交部还建议当地的德国游客和商务旅行者尽快与旅行社或者相关航空公司取得联系。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安卡拉局势不稳 土耳其民主进程令人担忧</a>
 </h2>
 <p>
@@ -902,229 +945,6 @@ rechts
 
 <p>
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPCV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国又遭恐袭    这回在尼斯</a>
-</h2>
-<p>
-
-
-<p>
-（德国之声中文网）国庆日之际，法国又遭遇恐怖袭击：在南部海滨城市尼斯，一名袭击者驾驶一辆载重车冲入人群，杀死至少84人，其中包括儿童。法国内政部长卡赞诺夫（Bernard Cazeneuve）表示，另有18人生命垂危。媒体报道说，另有100多人受伤。据检查院通报，袭击者驾驶该车冲撞人群，路线长达2公里。袭击者本人被安全人员击毙。警方称，卡车内发现了这名31岁原籍法属突尼斯人的身份证。尼斯当局通报说，车内还发现了枪支和手榴弹。</p>
-<p>
-这是法国在不到两年的时间里发生的第三起血腥恐袭事件。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401274" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401274_404,00.jpg" alt="Frankreich Anschlag Präsident Francois Hollande Fernsehansprache" title="奥朗德发表对全国电视讲话（2016.7.15）"></a>
-<p>奥朗德发表对全国电视讲话（2016.7.15）</p>
-</div>
-<p>2014年9月，“伊斯兰国”发言人阿德纳尼（Abu Mohammed al-Adnani）曾在一份声明中号召穆斯林以包括“用自己车辆撞击的”任何可能的方式打击包括法国在内的“肮脏国家”。他的原话是：打击“不信教的美国人或欧洲人，—尤其是丑恶和肮脏的法国人、澳大利亚人或加拿大人”。</p>
-<p>
-<strong>袭击者身份已确认</strong></p>
-<p>
-卡赞诺夫内政部长称，警方在非常危险的情况下得以击毙一名恐怖分子。他补充说，"我们正与恐怖主义者进行着一场殊死战斗，恐怖分子们不惜一切要让我们痛苦"。一名目击者报告说，驾车人首先向警方开了火。名为纳德尔（Nader）说英语男子对法国电视台说，驾车者用手枪透过前挡风玻璃开了枪。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="尼斯恐怖之夜—法新社记者的亲身经历" data-id="19401557" data-date="20160715" data-datetime="201607150854">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401207_303,00.jpg" alt="Frankreich Anschlag LKW rast in Nizza in Menschenmenge" title="那辆载重车">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>那辆载重车</h2>
-<p>挡风玻璃上满布洞眼：凶手驾驶的那辆载重车。根据到目前为止的报道，车上发现了这名31岁作案者的身份证。此人原籍法属突尼斯。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401329_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="震惊">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>震惊</h2>
-<p>袭击事件发生后的最初数小时，蓝色海岸（Cote d'Azur）的这座美丽城市的街上一片混乱。施救人员照看幸存者和遇难者亲人；当局致力于摸清情况。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401325_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="首条报道—23时刚过">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>首条报道—23时刚过</h2>
-<p>当通讯社援引地方报纸《尼斯马丁》（Nice Martin）发出以下报道时，23点刚过：一辆载重车冲入人群。随后数小时，来自法国的特急报道接踵而至。第二天1点时分，当局已宣布死者数量达60。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401328_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="幸免于难">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>幸免于难</h2>
-<p>谁是作案人？谁是受害者？一名幸存者举起臂膀示意，他同袭击行为无关。到目前为止，警方相信，作案人是单枪匹马。不过，直至了解到有关载重车上这名男子的更多情况，还会延续一段时间。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401335_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="至少84人死亡">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>至少84人死亡</h2>
-<p>抢救人员眼前呈现的是一幅幅可怖场景。大街上到处是非死即伤的受害人。及至黎明，众多伤者仍生命垂危。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401322_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="原为节庆烟花盛会而来">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>原为节庆烟花盛会而来</h2>
-<p>摄影记者阿什本意是来报道国庆之夜的焰火盛会的。通讯社收到的他发来的照片均为当夜喜庆场面。但，很快，主题变了。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401326_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="“我们身处一场战争中”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>“我们身处一场战争中”</h2>
-<p>警察和军队先后出现在尼斯街头。谁要是一时还未意识到局势的严峻性的话，那么，在内政部长卡赞诺夫早晨5时刚过所做的首次表态后就该清楚了：“我们处在同恐怖分子的战争中”。</p>
-<p class="author">
-作者: Marko Langer
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> 
-<p>
-尼斯警方周五上午10时左右举行记者会，正式公布了这名恐怖分子的身份：31岁，原籍法属突尼斯人，家住尼斯，数天前租用了作案载重车。</p>
-<p>
-袭击事件发生在法国国庆日之夜约２３点，焰火施放完毕之时。为观看焰火，大量人群涌上街头。正在著名的盎格鲁（Anglai）海滨大道作现场报道的法新社一名记者成了目击者。他报道说，一辆白色载重车高速冲入人群，"我们亲眼看到了，人们被撞倒、各种物件四处飞散"，"人们在恐惧中四散奔逃"，"现场混乱至极"。</p>
-<p>
-法国外交部施救中心为遇难者家属设置了紧急热线；法国反恐检查院立即牵头主持对事件的调查。检方称，调查对象是恐怖主义谋杀行为和恐怖主义组织。送入医院治疗的伤者中至少有50名儿童。</p>
-<p>
-法国总统奥朗德上午主持安全内阁紧急会议。</p>
-<p>
-法国政府总理瓦尔斯在会议结束后宣布，明天起举行为期三天国哀，悼念尼斯恐袭事件遇难者。</p>
-<p>
-今天下午，瓦尔斯陪同奥朗德总统前往尼斯视察。正在乌兰巴托出席亚欧会议的法国外长艾罗（Jean-Marc Ayrault）提前回国。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401571" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401571_404,00.jpg" alt="Frankreich Lastwagen-Anschlag in Nizza" title="作案车挡风玻璃上布满弹洞"></a>
-<p>作案车挡风玻璃上布满弹洞</p>
-</div> 
-<p>
-尼斯所在的普罗旺斯-阿尔卑斯-蓝色海岸大区（Provence-Alpes-Côte d'Azur）省长埃斯特罗西（Christian Estrosi）敦促当地住民，不要离开住家。他在新闻会上通报说，摄像记录显示，作案人是在尼斯郊外上的车，然后驶往尼斯，录像表明，他非常可能有同谋。他称，恐袭行动不是单人准备的，而是有同谋，是一连串共谋的结果。</p>
-<p>
-<strong>一系列活动取消</strong></p>
-<p>
-作为对尼斯恐袭案的反应，环法自行车赛组委会宣布，即日起中止赛事。尼斯邻城马赛市政府宣布取消原定今晚的焰火晚会。</p>
-<p>
-德国外交部紧急呼吁在当地的德国公民，遵守法国安全部门的指令，并注意通过媒体了解局势的变化和发展。德国当局同时表示，不排除在遇难者中有德国公民的可能性。德国联邦警察宣布，经与法方磋商，德国一侧已提升德法边境线安检级别。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401335" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401335_404,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="恐袭案发生后"></a>
-<p>恐袭案发生后</p>
-</div> 
-<p>
-法国驻德使馆宣布，取消原定今、明两天在柏林市中心勃兰登堡法国使馆前举行的旨在欢度法国国庆，加强法德睦邻友好关系的庆祝活动。</p>
-<p>
-<strong>国际震惊</strong></p>
-<p>
-包括中国在内，世界各国政府纷纷发表声明，最强烈谴责恐怖主义，并向法国人民表达深切同情和团结之意。</p>
-<p>
-正在蒙古召开的亚欧首脑会议发表声明，强烈谴责这一令人发指和怯懦的恐怖行为。</p>
-<p>
-美国国务院宣布，有两名美国公民在尼斯恐袭案中丧生。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401746" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401746_404,00.jpg" alt="Frankreich Lastwagen-Anschlag in Nizza Rettungswagen" title="急救车"></a>
-<p>急救车</p>
-</div> 
-<p>
-爱沙尼亚外交部称，有两名本国公民在尼斯恐袭案中受伤。俄罗斯旅游业联合会一名发言人表示，有一名俄罗斯女性在尼斯恐袭事件中丧生，其男友受伤。</p>
-<p>
-比利时首相宣布周五主持召开国家安全会议，以磋商局势，研究在尼斯事件后如何确保下周比利时国庆节的安全。</p>
-<p>
-伦敦市长可汗（SadiqKhan）宣布，他已指令伦敦市警察局长，重新评估本市安全措施，并采取一切可能的手段，确保首都及居民安全。</p>
-
-
-
-
-
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
