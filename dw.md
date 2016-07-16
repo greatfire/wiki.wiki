@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQ1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国中餐馆：厨师与老板对簿公堂</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社消息，德国南部一家中餐馆的厨师和老板发生劳资纠纷，在德国兰茨胡特市地方法院对簿公堂。厨师指控餐馆老板拖欠其工资数月。该厨师控告说，在该中餐馆他每周至少工作66小时，每小时工资却只有2.27欧元。</p>
+<p>
+据报道，法院判决来自奥格斯堡县的中餐馆老板共犯有142次社保欺诈行为，证据确凿。由于被告在兰茨胡特在法院庭审时对案件供认不讳，因此行政法院一审做出的3年有期徒判决被改判为2年，缓期执行。同时，这位28岁的餐馆老板还被判决提供赔偿损失16万5000欧元。法院的判决开始具有法律效力。</p>
+<p>
+<b>劳资合同造假</b></p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404614/18011910" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18011910_401,00.jpg" alt="China Kochen in einem Restaurant in Hongkong" title="德国有些中餐馆厨师工资低劳动强度大"></a>
+<p>德国有些中餐馆厨师工资低劳动强度大</p>
+</div>
+<p>据称，该餐馆老板聘用厨师超过3年，但是没有按照规定为其交纳社会保险。法院发言人称，被告在完全知情的情况下，为厨师签署了工作时间和工资都有造假的劳资合同。</p>
+<p>
+由于签署的劳资合同规定，厨师只有在这位老板经营的2家中餐馆工作才有德国居留许可，因此他无法更换工作。除此之外，厨师的护照被老板扣留，他也无法返回中国。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPyO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖组织“伊斯兰国”声称对尼斯恐袭案负责</a>
 </h2>
 <p>
@@ -887,41 +917,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPD9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">亚欧峰会在尼斯血案阴影中开幕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）对于蒙古共和国来说，这还是首次主持如此高规模的首脑会议。据法新社报道，共有50个国家的政府领导人出席周五和周六（7月15至16日）举行的本届亚欧峰会。<br><br>
-除了东盟10个成员国和28个欧盟成员国的代表之外，瑞士、俄罗斯、印度、孟加拉、澳大利亚、中国、日本和韩国的国家和政府领导人都前来参加会议。与会代表中也包括德国总理默克尔。<br><br>
-主持会议开幕式的蒙古总统额勒贝格道尔吉（Tsakhia Elbegdorj）与与会代表一起，首先为法国尼斯卡车袭击案的遇难者默哀。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401483/19401393" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401393_404,00.jpg" alt="Mongolei ASEM Asien-Europa-Gipfel in Ulan Bator" title="开幕式上与会代表为尼斯血案遇难者默哀"></a>
-<p>开幕式上与会代表为尼斯血案遇难者默哀</p>
-</div>
-<p><br><br>
-欧盟理事会主席图斯克（Donald Tusk）以全体与会代表的名义向法国表示声援。他说：“今天，我们所有欧洲和亚洲国家都站在法国人民及其政府一边。我们谴责这一悲剧，将继续与激进主义和仇恨进行斗争。”<br><br>
-面对面对话的机会<br><br>
-亚欧峰会的目的是就各种议题进行非正式讨论。议题涵盖政治、经济、文化、教育以及环保等各个领域。然而由于各成员国利益不同，因此很难统一立场，做出具体决定。<br><br>
-当前中国与菲律宾之间的南中国海争议很可能是此次与会代表最关心的问题之一。7月12日，海牙国际仲裁法庭驳回了中国对南海的所有主权要求。<br><br></p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401483/18831179" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18831179_404,00.jpg" alt="ASEM Asien Europa Treffen Luxemburg Federica Mogherini " title="大约来自50个国家的代表出席在蒙古乌兰巴托举行的亚欧峰会"></a>
-<p>大约来自50个国家的代表出席在蒙古乌兰巴托举行的亚欧峰会</p>
-</div>
-<p>出席此次亚欧峰会的菲律宾外长佩费克托·雅赛（Perfecto Yasay Jr）此前要求中国尊重海牙仲裁法庭最近作出的裁决。日本首相安倍晋三（ Shinzo Abe）在动身前往蒙古出席峰会前也强调了“法治国家和和平解决争端的意义。”据媒体报道，安倍希望与中国总理李克强举行双边对话。<br><br><br>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
