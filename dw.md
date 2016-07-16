@@ -17,6 +17,31 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPyO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖组织“伊斯兰国”声称对尼斯恐袭案负责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）恐怖组织"伊斯兰国"的Amaq通讯社报道称，"伊斯兰国"对周四夜间在法国南部城市尼斯发生的恐怖袭击案负责。</p>
+<p>
+该组织在社交媒体Telegram上发布信息称："在法国尼斯开车冲向人群的那个人是伊斯兰国的一名战士。他用自己的行动对打击参与同伊斯兰国对抗的国家的平民这一呼吁做出了回应。"</p>
+<p>
+周四傍晚，突尼斯裔法国人布哈勒（Mohamed Lahouaiej-Bouhlel）租了一辆白色载重卡车并在晚些时间将车开到了尼斯著名景点盎格鲁海滨大道。当时有大约3万人聚集在那里观看法国国庆焰火盛会。布哈勒开着载重卡车冲向盎格鲁海滨大道上的人群。车行驶了两公里后，布哈勒被警方击毙。</p>
+<p>
+到目前为止，已经有84人在这场袭击案中丧生，200多人受伤，其中50人伤势严重。死者中包含很多儿童和青少年。</p>
+<p>
+在突尼斯生活的布哈勒的父亲周五接受法新社采访时说："布哈勒不做礼拜，不斋戒，他喝酒吸毒。"</p>
+<p>
+他说，自己的儿子在2002年到2004年间遇到一系列的问题，最终导致布哈勒精神崩溃。"他（布哈勒）愤怒的时候大喊大叫，摔东西砸东西，"布哈勒的父亲在接受采访时说，"有个医生给他开了治疗抑郁症的药物。"</p>
+<p>
+英国《每日电讯报》报道称，布哈勒的一位表姐描述布哈勒的为人时说："他曾经殴打他的妻子，他就是个混蛋。"她说："他（布哈勒）吃猪肉，磕药。根本不是穆斯林。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！ </i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPwp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯恐袭案凶犯据称曾患严重抑郁症</a>
 </h2>
 <p>
@@ -134,7 +159,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安卡拉局势不稳 土耳其民主进程令人担忧</a>
 </h2>
@@ -177,7 +202,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂政变 民主进程令人担忧</a>
 </h2>
@@ -221,7 +246,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPuH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨国犯罪集团 骇客手法盗领巨款</a>
 </h2>
@@ -897,56 +922,6 @@ rechts
 <p>出席此次亚欧峰会的菲律宾外长佩费克托·雅赛（Perfecto Yasay Jr）此前要求中国尊重海牙仲裁法庭最近作出的裁决。日本首相安倍晋三（ Shinzo Abe）在动身前往蒙古出席峰会前也强调了“法治国家和和平解决争端的意义。”据媒体报道，安倍希望与中国总理李克强举行双边对话。<br><br><br>
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPCV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">又遭恐袭！法国国庆日成喋血日</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）国庆日之际，法国又遭遇恐怖袭击：在南部海滨城市尼斯，一名袭击者驾驶一辆载重车冲入人群，杀死至少84人，其中包括儿童。法国内政部长卡赞诺夫（Bernard Cazeneuve）表示，另有18人生命垂危。媒体报道说，另有100多人受伤。据检查院通报，袭击者驾驶该车冲撞人群，路线长达2公里。袭击者本人被安全人员击毙。警方称，卡车内发现了这名31岁原籍突尼斯人的身份证。尼斯当局通报说，车内还发现了枪支和手榴弹。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401365" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401365_404,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="恐袭事件发生地—著名的尼斯海滨大道"></a>
-<p>恐袭事件发生地—著名的尼斯海滨大道</p>
-</div> 
-<p>
-<b>"恐怖主义者被击毙"</b></p>
-<p>
-卡赞诺夫内政部长称，警方在非常危险的情况下得以击毙一名恐怖分子。他补充说，"我们正与恐怖主义者进行着一场殊死战斗，恐怖分子们不惜一切要让我们痛苦"。一名目击者报告说，驾车人首先向警方开了火。名为纳德尔（Nader）说英语男子对法国电视台说，驾车者用手枪透过前挡风玻璃开了枪。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401322" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401322_404,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="7月14日夜，法国国庆施放烟花"></a>
-<p>7月14日夜，法国国庆施放烟花</p>
-</div> 
-<p>
-袭击事件发生在法国国庆日之夜约２３点，焰火施放完毕之时。为观看焰火，大量人群涌上街头。正在著名的盎格鲁（Anglai）海滨大道作现场报道的法新社一名记者成了目击者。他报道说，一辆白色载重车高速冲入人群，"我们亲眼看到了，人们被撞倒、各种物件四处飞散"，"人们在恐惧中四散奔逃"，"现场混乱至极"。</p>
-<p>
-法国外交部施救中心为遇难者家属设置了紧急热线；法国反恐检查院立即牵头主持对事件的调查。检方称，调查对象是恐怖主义谋杀行为和恐怖主义组织。至周五早晨７时３０分，当局尚未正式提供凶手的身份和可能的行为动机。法国总统奥朗德预定上午9时召开安全内阁紧急会议。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401443/19401274" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19401274_404,00.jpg" alt="Frankreich Anschlag Präsident Francois Hollande Fernsehansprache" title="奥朗德发表对全国电视讲话（2016.7.15）"></a>
-<p>奥朗德发表对全国电视讲话（2016.7.15）</p>
-</div> 
-<p>
-尼斯所在的普罗旺斯-阿尔卑斯-蓝色海岸大区（Provence-Alpes-Côte d'Azur）省长埃斯特罗西（Christian Estrosi）敦促当地住民，不要离开住家。德国外交部紧急呼吁在当地的德国公民，遵守法国安全部门的指令，并注意通过媒体了解局势的变化和发展。</p>
-<p>
-包括中国在内，世界各国政府纷纷发表声明，最强烈谴责恐怖主义，并向法国人民表达深切同情和团结之意。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
