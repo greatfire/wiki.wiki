@@ -45,7 +45,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPyO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖组织“伊斯兰国”声称对尼斯恐袭案负责</a>
 </h2>
@@ -189,7 +189,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安卡拉局势不稳 土耳其民主进程令人担忧</a>
 </h2>
@@ -232,7 +232,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂政变 民主进程令人担忧</a>
 </h2>
@@ -276,7 +276,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPuH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨国犯罪集团 骇客手法盗领巨款</a>
 </h2>
