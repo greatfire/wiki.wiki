@@ -84,7 +84,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQBh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土政变：政党罕见团结  逮捕行动继续</a>
 </h2>
@@ -475,7 +475,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安卡拉局势动荡 土耳其民主进程令人担忧</a>
 </h2>
