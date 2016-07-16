@@ -17,6 +17,35 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPte?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂军事政变 至少60人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间周五（7月15日）晚间20点左右，土耳其最大城市伊斯坦布尔连接欧亚部分的两座大桥被土耳其军队封锁，有报道称军机在伊斯坦布尔和首都安卡拉上空飞行，另有传出零星枪声。此后土耳其总理耶尔德勒姆（Binali Yildirim）表示，一部分军方人员试图发动军事政变。</p>
+<p>
+与此同时，土耳其各电视台播送一份据信为政变力量发布的声明称，军方已经控制土耳其，目的是保护民主体制和维护人权。政变部队还宣布实行宵禁和军管。</p>
+<p>
+此后陆续有报道称，土耳其议会、情报机关总部等重要地点均发生枪战或攻击事件。周六凌晨0点许，耶尔德勒姆对外界表示情况已经"大致得到控制"，并同时宣布在安卡拉上空设立禁飞区。</p>
+<p>
+路透社报道称，数十名土耳其士兵在伊斯坦布尔市区中心的塔克西姆广场向警方缴械投降。</p>
+<p>
+土耳其总统埃尔多安在1点左右出现在私人电视频道NTV的画面上。他表示，少数军方人员发动未遂军事政变。埃尔多安称，这一事件显示有必要对军队进行整顿，并誓言政变者将付出高昂代价。</p>
+<p>
+他表示，其下榻的位于爱琴海岸宾馆在他离开后也遭到炸弹袭击。</p>
+<p>
+周六黎明破晓之前，埃尔多安乘坐飞机抵达伊斯坦布尔阿塔图尔克机场。</p>
+<p>
+NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭到解职。该国司法部则表示，有754名军方人员遭到逮捕。</p>
+<p>
+官方消息称，至少60人在冲突和交火中被打死，其中大部分为平民。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPm9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：南海就是火药桶</a>
 </h2>
 <p>
@@ -1058,71 +1087,6 @@ rechts
 <em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JOs9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国新首相：请给我一点时间</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 德国政府发言人赛伯特(Steffen Seibert)透露，默克尔在电话中对英国首相表示，德英两国应秉持睦邻友好的精神继续开展合作，即便在即将开始的英国退欧谈判中也应如此。</p>
-<p>
-而法国总统奥朗德则在电话中呼吁特里莎·梅(Theresa May)尽快向欧盟方面提交退出申请。此外，欧盟委员会主席容克(Jean-Claude Juncker)、欧洲理事会主席图斯克(Donald Tusk)、欧洲议会议长舒尔茨(Martin Schulz)也对英国首相提出了这一要求。梅则表示，英国在今年年底、即形成确切的谈判立场之前，不会提交正式的退出申请。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19400181/19399519" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19399519_401,00.jpg" alt="Kombi-Bild Theresa May Boris Johnson" title="梅对约翰逊的任命引发争议"></a>
-<p>梅对约翰逊的任命引发争议</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%B8%8A%E4%BB%BB-%E5%86%85%E9%98%81%E5%A4%A7%E6%8D%A2%E7%8F%AD/a-19398803" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国首相上任 内阁大换班</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>特雷莎·梅正式出任英国首相，欧、美、俄方面皆作出反应。新首相随即任命新的内阁成员,并新设“退欧大臣”。退欧领袖人物约翰逊出任英国外交大臣。 (13.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%A2%85%E5%A8%98%E5%AD%90%E5%85%A5%E4%B8%BB%E5%94%90%E5%AE%81%E8%A1%9710%E5%8F%B7/a-19397173" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“梅娘子”入主唐宁街10号</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>外界对梅的评价不一：改革者、独裁者、实用主义者。但英国公众对她的期待是一致的：带来稳定。 (13.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E7%89%B9%E9%87%8C%E8%8E%8E%E6%A2%85-%E6%94%B6%E6%8B%BE%E6%AE%8B%E5%B1%80%E7%9A%84%E5%A5%B3%E4%BA%BA/a-19397629" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论:特里莎·梅-收拾残局的女人</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国政府领导人换届的速度之快超出人们的预料，而且违背保守党的章程。本台评论员Birgit Maaß认为，卡梅伦的继任接手的是一个烂摊子。 (13.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>约翰逊受质疑</b></p>
-<p>
-在梅任命的新内阁中，脱欧阵营的旗手人物、伦敦前市长约翰逊(Boris Johnson)出任外交大臣一职。而另一名脱欧派代表人物戴维斯(David Davis)则出任新设立的退欧事务大臣一职。</p>
-<p>
-法国外长艾罗(Jean-Marc Ayrault)对此人事任命表示不解，他说："在公投前，约翰逊多次欺骗了英国民众。我需要的是一个可以谈判的对手，一个明确、可信、可靠的谈判对象。"</p>
-<p>
-德国执政联盟中的社民党也抨击了这一任命。社民党副主席施特格纳（Ralf Stegner）认为，约翰逊不具备优秀外交官的形象。在野的绿党党团主席霍夫莱特(Anton Hofreiter)也表示，这一任命释放了一个非常糟糕的信号，让人怀疑新首相的能力。</p>
-<p>
-具体负责谈判事务的，则将是英国退欧事务大臣戴维斯。</p>
-<p>
-英国媒体对约翰逊获得外交大臣任命评价不一。亲保守党的《每日电讯报》指出："约翰逊对退欧深信不疑，但他却是支持欧洲的；他想要加强对移民入境的管控，但他却是支持移民的。对他的任命，将有助于为英国退欧巩固自由主义、支持全球化的形象。"中间派的《独立报》则认为，约翰逊从前只是祸害英国，今后可是要祸害世界了，"他的脱欧态度获得了奖赏，这将分裂民众以及国家，还注定要使我们与其他所有国家分裂"。而左派报纸《卫报》则呼吁担任外长的约翰逊别再只是追求自己的个人利益，而应该开始去追寻国家利益。</p>
 
 </p>
 <p>
