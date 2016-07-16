@@ -304,7 +304,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i> </p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机事件冲击亚欧峰会</a>
 </h2>
@@ -652,7 +652,7 @@ NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭解职�
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPte?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂军事政变 至少60人死亡</a>
 </h2>
@@ -681,7 +681,7 @@ NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭到解�
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPm9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：南海就是火药桶</a>
 </h2>
