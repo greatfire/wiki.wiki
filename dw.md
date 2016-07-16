@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPuH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">跨国犯罪集团 骇客手法盗领巨款</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）调查局发现盗领集团可能事先攻击第一银行内部网路后，再将恶意程式传送至ATM（automatic teller machine）。为追查有无内鬼，调查局另透过洗钱防制中心清查一银员工及眷属，初步未发现有异常的金流情形。一银证实遭盗领ATM共41台，盗领金额达台币8327万多元（约240万欧元）。</p>
+<p>
+<br>
+高科技犯罪手法<br></p>
+<p>
+警方调阅上千个监视器画面过滤，查出全案至少有6名以上外籍嫌犯，其中4人已出境。专案小组更发现，一银才刚完成系统更新，就有2名先遣成员到台中测试及调查分行据点，其他成员随后抵台利用台风侵袭的假日大肆盗领，怀疑犯罪集团早已掌握一银更新资讯，进而锁定犯案。<br></p>
+<p>
+警方说，犯罪集团主要是使用WhatsApp通讯软体，借此躲避查缉，也能与在境外的骇客集团联系，甚至利用此软体接受指示到一银分行的地址，完全是高科技犯罪的手法。</p>
+<p>
+已查出的6名涉案人中有俄罗斯、罗马尼亚、拉脱维亚等东欧国家成员，其中俄罗斯男子犯案后立即潜逃回莫斯科。刑事局虽立即掌握班机，并透过日本在国际刑警组织平台请求协缉，但嫌犯搭机抵达莫斯科后，迄今再无进展。目前滞留台湾的共犯不多，应正处理赃款问题，相关单位已加强对东欧人士出境的安检作为，并进行变装研判，防止嫌犯出境。<br></p>
+<p>
+金融业者发展ㄧ大警惕<br></p>
+<p>
+由于台湾诈骗案件频传，不少民众对俗称车手的嫌犯都有相当的敏感度，此案歹徒有时发现好像被盯上，就会迅速离开，或者到附近的公园厕所内变装，因市民的热心和敏感度，否则一银的损失金额可能更高。不过，像变魔术ㄧ般的ATM盗领事件，不用提款卡、不碰触ATM按键，提款机竟自动大量吐钞，民众对于金融安全已产生质疑，无疑是金融业者发展的一大警惕。<br></p>
+<p>
+专攻资讯安全业务的台湾趋势公司发表文章指出，其实自动提款机盗领在国际间层出不穷，早在几年前，资安人员就已发现歹徒使用的是专门针对ATM提款机的恶意程式。</p>
+<p>
+该文还强调，ATM相关诈骗与攻击从2014至2015成长15%，显示网路犯罪集团已意识到骇客工具的潜在应用管道。根据欧洲ATM资安团队数据，在单一欧元支付区之外的国家就有53起损失案例，前3名分别是美国、印尼和菲律宾。<br></p>
+<p>
+台湾金管会要求强化安全控管<br></p>
+<p>
+由于第一银行被盗领的ATM均是德国厂商德利多富（Wincor）的机型，引发台湾其他银行震惊，同型的1200台ATM纷纷停用检修。</p>
+<p>
+金管会银行局长詹庭祯表示，已发函银行公会，要求1个月内研拟强化ATM安全控管基准，并建立ATM运作监控机制。银行公会初步拟议，建议将ＡＴＭ委外管理部份，交回银行内部执行运作、汰换老旧ＡＴＭ机型等措施多管齐下。<br><br></p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPte?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂军事政变 至少60人死亡</a>
 </h2>
 <p>
@@ -1026,67 +1063,6 @@ rechts
 <i>德国之声专栏作者泽林（Frank Sieren）20多年来在北京生活。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JOtg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国投资者在德收购额激增</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%B9%B6%E8%B4%AD%E5%BA%93%E5%8D%A1%E8%A5%BF%E6%96%B9%E8%AD%A6%E8%A7%89/a-19399602" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方并购库卡　西方警觉</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国是全球硕果仅存的由政府指定经济战略的国家，并购德国机器人生产商库卡可谓最新明证。继美国之后，德国以及欧盟均在相关问题上倍加小心。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%8C%96%E5%B7%A5%E5%A4%A9%E4%BB%B7%E4%B9%B0%E7%91%9E%E4%BC%81-%E7%A0%B4%E6%B5%B7%E5%A4%96%E6%94%B6%E8%B4%AD%E7%BA%AA%E5%BD%95/a-19025770" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国化工天价买瑞企 破海外收购纪录</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国化工集团以每股465美元的价格，收购瑞士农业化学企业先正达。这个交易估值428亿美元，将成为中国企业在海外的最大一笔收购。 (03.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%B0%E4%B9%B0%E4%B9%B0-%E4%B8%AD%E4%BC%81%E6%94%B6%E8%B4%AD%E5%BE%B7%E5%9B%BD%E5%9E%83%E5%9C%BE%E5%A4%84%E7%90%86%E5%85%AC%E5%8F%B8/a-19027938" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">"买买买" 中企收购德国垃圾处理公司</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>2016年，中国公司在欧洲收购的脚步继续前进。尤其是技术型的德国企业受到中国买主的青睐。年初德国克劳斯玛菲集团被中企收购后，北京控股公司现在以高价购买德国EEW垃圾能源公司。 (04.02.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）中国投资者正在欧洲寻找大型收购项目。据安永咨询公司周四（7月14日）发布的信息，今年上半年，中国投资者已宣布收购欧洲企业的交易额为724亿美元（约合652亿欧元），创下纪录。总交易笔数为164笔，到年中已接近去年全年的水平（183笔）。此外，还有其它收购交易在筹备中。</p>
-<p>
-德国是最受中国投资者青睐的目标国，中国投资者共收购或参股37家德国企业。中国收购的法国企业为23家，英国企业20家。对德国企业的投资额或计划投资额跃升至108亿美元（约合97亿欧元），去年全年也仅为5.26亿美元（约合4.74亿欧元）。</p>
-<p>
-美的计划收购库卡占据中国对德国企业收购金额的半壁江山。这笔交易也是今年中国投资者在欧洲的第三大收购交易。头两大收购案分别是：中国化工收购瑞士先正达，金额为440亿美元，同样尚未完成；腾讯收购芬兰游戏开发商Supercell，金额为86亿美元。列第四位的是北京控股收购德国垃圾能源公司EEW。</p>
-
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,15481892_4,00.jpg" alt="China will Europa helfen">
-</div>
-<p>安永咨询公司预期，今年下半年还将有大规模的收购案。中国国内市场增长放缓，投资者寻求专业化方向。而欧洲市场则有不少信托投资公司希望将手中的资产脱手。安永分析认为，中国投资者的兴趣所在不单是科技、机械企业，还包括医院、养老院、制药、生物科技等领域。</p>
-<p>
-安永的中国业务专家孙怡（音译Yi Sun）表示，企业被收购对员工来说未必是坏事。她表示，中国投资者通常会在现有的生产能力之外在中国开设新厂。对高科技企业来说，由于技术的高度复杂性，更换企业地点甚至常常是不可能的。"在这里拆除一家钢厂，在中国重新建起来的时代已经一去不复返。"</p>
-<p>
-<em> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 
 </p>
 <p>
