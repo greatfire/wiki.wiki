@@ -198,6 +198,54 @@ rechts
 <p>
 	<small> ============== 4小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JPyO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”称对尼斯恐袭案负责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）恐怖组织"伊斯兰国"的Amaq通讯社报道称，"伊斯兰国"对周四夜间在法国南部城市尼斯发生的恐怖袭击案负责。</p>
+<p>
+该组织在社交媒体Telegram上发布信息称："在法国尼斯开车冲向人群的那个人是伊斯兰国的一名战士。他用自己的行动对打击参与同伊斯兰国对抗的国家的平民这一呼吁做出了回应。"</p>
+<p>
+周四傍晚，突尼斯裔法国人布赫勒（Mohamed Lahouaiej-Bouhlel）租了一辆白色载重卡车并在晚些时间将车开到了尼斯著名景点盎格鲁海滨大道。当时有大约3万人聚集在那里观看法国国庆焰火盛会。布赫勒开着载重卡车冲向盎格鲁海滨大道上的人群。车行驶了两公里后，布哈勒被警方击毙。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404412/19404822" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404822_404,00.jpg" alt="Mohamed Lahouaiej-Bouhlel Aufenthaltserlaubnis " title="作案人布赫勒身份证照片"></a>
+<p>作案人布赫勒身份证照片</p>
+</div> 
+<p>
+到目前为止，已经有84人在这场袭击案中丧生，200多人受伤，其中50人伤势严重。死者中包含很多儿童和青少年。</p>
+<p>
+在突尼斯生活的布赫勒的父亲周五接受法新社采访时说，他儿子"不做礼拜，不斋戒，喝酒吸毒。"</p>
+<p>
+他说，布赫勒在2002年到2004年间遇到一系列的问题，最终导致精神崩溃。"他（布赫勒）愤怒的时候大喊大叫，摔东西砸东西，"，"有个医生给他开了治疗抑郁症的药物"。</p>
+<p>
+英国《每日电讯报》报道称，布哈勒的一位表姐描述布赫勒的为人时说："他曾经殴打他的妻子，他就是个混蛋。"她说："他吃猪肉，磕药。根本不是穆斯林。"</p>
+<p>
+<strong>勒庞要求内政部长下台</strong></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404412/19403546" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19403546_404,00.jpg" alt="Frankreich Marion Le Pen bei der Messe im Nizzas Dom" title="勒庞在尼斯大教堂参加致哀仪式（2016.7.15）"></a>
+<p>勒庞在尼斯大教堂参加致哀仪式（2016.7.15）</p>
+</div>
+<p>尼斯恐袭血案发生翌日（7月16日），法国极右翼政党—国民阵线主席玛利·勒庞（Marine Le Pen）指控政府严重失职，要求内政部长辞职。</p>
+<p>
+据法新社报道，勒庞周六在巴黎附近的楠泰尔（Nanterre）举行的记者会上称，政府没有履行保护公民这一最重要职责。勒庞称，世上任何一个国家的内政部长，像卡赞诺夫（Bernard Cazeneuve，法国内政部长）这样，有18个月内250人丧生这一令人震惊“政绩”的，都会辞职。勒庞所说的这一数字指的是今年1月和去年11月在巴黎以及本周四在尼斯发生的恐袭事件导致的死亡人数之和。</p>
+
+<p>
+<i>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！ </i></p>
+</p>
+<p>
+	<small> ============== 7小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JPyO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖组织“伊斯兰国”声称对尼斯恐袭案负责</a>
 </h2>
 <p>
@@ -842,73 +890,6 @@ NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭到解�
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></i>发送一封空白电子邮件就能完成订阅！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPOB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：伦敦新内阁令人有哪些期待？</a>
-</h2>
-<p>
-<p>
-<b>德国之声：迄今，几位新部长的任命对英国与欧盟的未来关系意味着什么呢？</b></p>
-<p>
-达内曼：特雷莎·梅把一些重要的位置给了积极主张脱欧者，让他们来为英国与欧盟以及与其它世界的关系进行决策。这些人中包括专门负责退盟问题的部长大卫·戴维斯（David Davis）、负责重新洽谈国际贸易协定的经贸部长福克斯（Liam Fox）以及外交大臣鲍里斯·约翰逊（Boris Johnson ）。</p>
-<p>
-反对英国退盟的特雷莎·梅曾承诺，将让主张退盟派负责英国的退盟谈判。这些人在内阁中地位强势，占据着关键的位置。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19402167/19398736" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19398736_404,00.jpg" alt="Großbritannien Theresa May Downing Street 10" title="英国新首相特雷莎·梅已组建新内阁"></a>
-<p>英国新首相特雷莎·梅已组建新内阁</p>
-</div> <p>
-<b>德国之声：退盟问题在特雷莎·梅的政治议程中占据着首要位置吗？ </b></p>
-<p>
-达内曼：是的。她立即对那些传统的关键岗位做了安排。如内政部、财政部、外交部和国防部。除此之外还额外增加了专门负责退盟问题的部门。</p>
-<p>
-<b>德国之声：新政府中脱欧派与反对派之间的争论将继续左右英国的政治吗？ </b></p>
-<p>
-达内曼：特雷莎·梅试图解决这些分歧。她因此宣布了一项类似工党竞选纲领的经济计划：更加重视工人的利益；让工人在企业拥有参与权，这些是迄今在英国不可想象的。她还计划加强对董事会成员薪水的监督以及提高企业的纳税份额。特雷莎·梅希望以此赢得较贫穷民众的支持，这些人大多数投票赞成英国退盟。当然她也想以此阻止这部分人持续转向对欧盟持批评态度的独立党。</p>
-<p>
-<b>德国之声：鲍里斯·约翰逊除了积极支持英国退盟外，他还有哪些外交政策方面的目标呢？ </b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19402167/16373454" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,16373454_404,00.jpg" alt="Prof. Dr. Gerhard Dannemann " title="格哈德·达内曼是英国的法学、经济和政治学教授。"></a>
-<p>格哈德·达内曼是英国的法学、经济和政治学教授。</p>
-</div>
-<p>达内曼：还看不出约翰逊有哪些重要的外交政策方针。人们对他个人倒是很了解。一位评论员曾经说，应该把那些还没有被鲍里斯·约翰逊侮辱过的国家和高层政治家列个名单。约翰逊说话口无遮拦。他自以为成功的那些玩笑令很多人感到恼火。我不知道，他会制定出什么重大的外交政策。</p>
-<p>
-<b>德国之声：像约翰逊这样觊觎首相位置的人，他会对外交大臣的位置感到满足吗？ </b></p>
-<p>
-达内曼：从目前的情况来看，他能够得到外交大臣的位置已经是再好不过的了。他是否对首相位置报有野心，我不清楚。但是如果他再次尝试，可能会像上一次临阵逃脱时一样，受到人们的指责。</p>
-<p>
-<b>德国之声：积极主张脱欧的约翰逊会不会持久干涉负责退盟谈判的欧洲事务部大臣戴维斯的管辖范畴呢？ </b></p>
-<p>
-达内曼：戴维斯是一位非常严肃的政治家。人们相信他会系统、执著以及全面地完成他的任务。在处理退盟问题上他比约翰逊更有权力，因为这项任务已经不属外交部的管辖范围。当然，如果没有明确划分责任范畴，出现紧张局面是有可能的。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19402167/19400167" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19400167_404,00.jpg" alt="Großbritannien Boris Johnson Außenminister" title="新任外交大臣约翰逊幽默、风趣"></a>
-<p>新任外交大臣约翰逊幽默、风趣</p>
-</div> <p>
-<b>德国之声：其他欧盟国家对英国这些新内阁成员有哪些期待？</b></p>
-<p>
-达内曼：人们对约翰逊的看法还有待观察。他现在成了外交大臣，人们当然会和他交谈。他很幽默，也很会自嘲。他的这一擅长肯定会继续对他有所帮助。</p>
-<p>
-戴维斯的优点是可靠、值得信任。他无疑将面临艰苦的谈判，但是这已在意料之中。我相信戴维斯一定能够做好。</p>
-<p>
-对利亚姆·福克斯（Liam Fox）比较难以评判。他曾担任国防大臣，不过时间相对短暂。在国际贸易方面，迄今还没有显现出他的出众之处。</p>
-<p>
-<i>格哈德·达内曼是英国的法学、经济和政治学教授。除此之外他还兼任柏林洪堡大学英国问题研究中心主任。</i></p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
