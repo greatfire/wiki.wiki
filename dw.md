@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">各国敦促土耳其依法行事</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国总理默克尔16日对政变表示强烈谴责，并要求结束流血冲突。她指出，坦克开上街道、飞机对自己的人民发动袭击，这些都是不公正的。默克尔强调，德国站在所有“维护民主和法治的”土耳其人的一边。</p>
+<p>
+默克尔还敦促各方重视土耳其的基本民主权利，她说，这是克服冲突和分裂的前提，尊重所有人权利、保护少数族群的民主是其中最好的基础。她要求土耳其总统埃尔多安在法治的框架下处理政变策划者。</p>
+<p>
+德国绿党主席、土耳其移民后裔厄兹德米尔（Cem Özdemir ）对土耳其的民主表示担忧。他在接受德新社采访时表示，希望土耳其能够进行和平转变。他说："谁要是不想让脱独裁统治者埃尔多安执政，应在选举时不投他的票。"他表示采取军事政变的手段无法接受。厄兹德米尔希望能够"在避免流血的情况下尽快制止政变企图。"</p>
+<p>
+<strong>美国也惊讶不已</strong></p>
+<p>
+美国白宫发表声明称，总统奥巴马周六与其国家安全和外交政策团队就土耳其局势召开会议。美国国务卿克里（John Kerry）当天表示，美国完全没有料到其北约盟友土耳其会突然发生政变，他重申了美国对埃尔多安民选政府的支持。<br><br>
+当被问及美国情报机构为何会毫不知情时，克里说：“策划政变的人当然不会告诉其政府的北约盟友。政变出乎所有人的意料，包括土耳其人自己。”“我不得不说，这次政变看起来并不是经过精心策划或者得到出色执行的，但是让我们等弄清事实后再下结论。”</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404244" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404244_401,00.jpg" alt="Türkei Istanbul Panzer rollt über Autos " title="土耳其发生未遂军事政变坦克行驶街头"></a>
+<p>土耳其发生未遂军事政变坦克行驶街头</p>
+</div> <p>
+<strong>尊重“民选政府</strong>”</p>
+<p>
+联合国秘书长潘基文（Ban Ki Moon）呼吁各方保持镇静。潘基文的发言人说，联合国正在密切关注土耳其的军事发展。</p>
+<p>
+正在蒙古共和国首都乌兰巴托出席亚欧峰会的欧盟外交特使莫盖里尼（Federica Mogherini）在推特上呼吁各方保持刻制，尊重土耳其的民主机制。</p>
+<p>
+"北约秘书长施托尔滕贝格（Jens Stoltenberg ）要求土耳其冲突各方"完全尊重"国家的民主机构。</p>
+<p>
+俄罗斯外长拉夫罗夫（Sergej Lawrow）在莫斯科强调，土耳其"必须避免流血冲突，按照宪法规定解决所有问题。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404253" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404253_401,00.jpg" alt="Türkei Soldaten flüchten vor wütendem Mob" title="军事政变未遂士兵纷纷逃亡"></a>
+<p>军事政变未遂士兵纷纷逃亡</p>
+</div> <p>
+由于土耳其发生政变，德国联邦外交部呼吁所有在安卡拉和伊斯坦布尔逗留的德国公民格外小心。联邦外交部一位发言人在柏林表示，"在情况不明的情况下，建议德国公民不要离开住宅和酒店。"外交部还建议当地的德国游客和商务旅行者尽快与旅行社或者相关航空公司取得联系。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQ6z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体："亚欧峰会回避与北京交锋"</a>
 </h2>
 <p>
@@ -66,7 +116,7 @@ rechts
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQ1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国中餐馆：厨师与老板对簿公堂</a>
 </h2>
@@ -156,7 +206,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i> </p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JPwX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">危机事件冲击亚欧峰会</a>
 </h2>
@@ -877,63 +927,6 @@ rechts
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPKl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国恐袭事件年表</a>
-</h2>
-<p>
-<p>
-<b>（德国之声中文网）2015</b><b>年１月</b><b>7</b><b>日</b>：讽刺杂志《查理周刊》遭到两名持枪恐怖分子袭击，12人丧生。恐怖组织"基地组织"的一个分支宣称对此负责。第三名凶手枪杀了一名警员，并在一个犹太超市劫持人质。在被警方击毙前，他杀死了被劫持人质中的四人。此前他宣布效忠恐怖组织"伊斯兰国"。</p>
-<p>
-<b>2015</b><b>年</b><b>4</b><b>月</b><b>19</b><b>日</b>：巴黎附近的维勒瑞夫（Villejuif），一名女性被谋杀后，警方逮捕了一名学生。这名24岁的学生与叙利亚方面有联系。据称，他曾计划用包括卡拉什尼科夫突击步枪、手枪和左轮手枪等武器袭击教堂。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401955/18542582" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18542582_404,00.jpg" title="圣屈昂坦法拉维耶（Saint-Quentin-Fallavier）工业气体厂"></a>
-<p>圣屈昂坦法拉维耶（Saint-Quentin-Fallavier）工业气体厂</p>
-</div>
-<p> 2015<b>年</b><b>6</b><b>月</b><b>26</b><b>日</b>：警方在里昂附近的圣屈昂坦法拉维耶（Saint-Quentin-Fallavier）工业气体厂制服了一名35岁的伊斯兰极端分子，他企图制造爆炸事件。此前他斩杀了他的雇主，并把头颅和两面伊斯兰极端主义旗帜插在工厂的围墙上。</p>
-<p>
-<b>2015</b><b>年</b><b>8</b><b>月</b><b>21</b><b>日</b>：一名持有自动步枪的25岁伊斯兰极端主义者，在由布鲁塞尔开往巴黎的特快列车上被制服。两名列车乘客受伤。</p>
-<p>
-<b>2015</b><b>年</b><b>11</b><b>月</b><b>13</b><b>日</b>：在巴黎一场有组织的系列袭击中， "伊斯兰国"极端分子杀死了130人。他们在巴塔克兰剧场（Bataclan）展开屠杀，在酒吧和餐厅向人们开火，在法兰西大球场附近（此时正值法国足球和德国足球友谊赛比赛期间），三名自杀式炸弹袭击者引爆了身上的炸弹。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401955/18849392" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18849392_401,00.jpg" title="2015年11月13日，法兰西大球场外的警察"></a>
-<p>2015年11月13日，法兰西大球场外的警察</p>
-</div> <p>
-<b>2015</b><b>年</b><b>11</b><b>月</b><b>18</b><b>日</b>：在巴黎附近圣但尼（Saint-Denis）的一场反恐行动中，警察逮捕了恐怖袭击事件的７名同伙，此外还有三名嫌疑人丧生。事后发现，其中一人为被通缉的阿巴伍德（Abaaoud）。</p>
-<p>
-<b>2016</b><b>年</b><b>1</b><b>月</b><b>7</b><b>日</b>：在《查理周刊》遇袭一周年之际，警方在巴黎一个警察局前击毙一名男子。当时他持刀，身穿仿造的炸弹背心。</p>
-<p>
-<b>2016</b><b>年</b><b>3</b><b>月</b><b>24</b><b>日</b>：调查人员逮捕了一名34岁的法国人，在他所租的、位于巴黎郊区阿让特伊（Argenteuil）的公寓内发现大量武器军火，其中包括五支卡拉什尼科夫突击步枪、机枪和爆炸物。调查人员认为，被捕者属于一个为大型袭击而组建的恐怖组织网络。</p>
-<p>
-
-</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19401955/19329179" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19329179_404,00.jpg" title="刺杀警察的凶手阿巴拉（Larossi Abbala）"></a>
-<p>刺杀警察的凶手阿巴拉（Larossi Abbala）</p>
-</div>
-<p> 2016<b>年</b><b>6</b><b>月</b><b>14</b><b>日</b>：一名男子在巴黎西郊马尼安维尔（Magnanville）刺死了一名警察，并躲进他的住所，后来发现该警察的伴侣也在住所内被杀死。警察冲进该公寓大楼并击毙了凶手。凶手此前宣誓效忠伊斯兰国。在欧洲杯进行的背景下，巴黎众多部门对法国的高恐袭风险，多次发出警告。</p>
-<p>
-<b>2016</b><b>年</b><b>7</b><b>月</b><b>14</b><b>日</b>：在港口城市尼斯，一名男子驾驶一辆卡车冲入庆祝法国国庆的人群中。此次袭击共造成至少84人死亡，此外还有多人受伤。司机是否存在伊斯兰背景，目前仍在调查之中。</p>
-<p>
-<em>使用我们的</em><em>App</em><em>，阅读文章更方便！给</em><em><a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a></em><em>发送一封空白电子邮件就能得到软件和相关信息！</em><br><em>阅读每日时事通讯，天下大事一览无余！给</em><em><a href="mailto:xinwen@dingyue.info">xinwen@dingyue.info</a></em><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
