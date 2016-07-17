@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">退欧大臣：新移民走人，老移民留下</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E6%96%B0%E9%A6%96%E7%9B%B8%E8%AF%B7%E7%BB%99%E6%88%91%E4%B8%80%E7%82%B9%E6%97%B6%E9%97%B4/a-19400181" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国新首相：请给我一点时间</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>刚刚上任的英国新首相梅在与德国总理默克尔通电话时表示，英国需要一些时间来准备即将开始的退欧谈判。她对法国总统奥朗德也进行了相似的表态。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%B8%8A%E4%BB%BB-%E5%86%85%E9%98%81%E5%A4%A7%E6%8D%A2%E7%8F%AD/a-19398803" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国首相上任 内阁大换班</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>特雷莎·梅正式出任英国首相，欧、美、俄方面皆作出反应。新首相随即任命新的内阁成员,并新设“退欧大臣”。退欧领袖人物约翰逊出任英国外交大臣。 (13.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%80%81%E7%A7%BB%E6%B0%91%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%E6%96%B0%E7%A7%BB%E6%B0%91/a-19388887" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">老移民为何反对新移民？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>东欧人抢走了我们的工作！恰恰是很多在英国的移民持有这种看法。德国之声记者Jaafar Adbul Karim在英国脱欧共投后拜访了这些移民，这里是他此行后的内心感受。 (10.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）英国内阁新设立的退欧大臣戴维斯表示，已经生活在英国的约300万来自欧盟国家的移民不会遭到遣送的命运。他说，他会为已生活在英国的欧盟移民以及生活在欧洲大陆的英国公民寻求一个"慷慨的解决方案"。戴维斯还说，如果退欧前有大批移民抵达英国，那么"我们必须设定，某个日期前申请移民的人才能得到居留。"他认为有很多可能性，比如指定一个日期，之前抵英的人能够得到居留权。</p>
+<p>
+戴维斯是退欧阵营里的著名人士，这一点同新首相特雷莎·梅不同。退欧公投前，戴维斯一直在驳斥英国离开欧盟后经济将出现衰退的论调。周日，首相府发表一份声明，称澳大利亚总理特恩布尔（ Malcolm Turnbull）说将尽快同英国敲定建立双边自由贸易区的事宜。首相特雷莎·梅说，这是一个"鼓舞人心的消息"。首相府的声明中，英国方面强调伦敦希望近期内签署这一双边协议，但声明没有提及正式退欧前从法律角度而言英国不允许签署这类的协定。</p>
+<p>
+接受媒体采访时，戴维斯表示将在退欧谈判时坚持强硬立场，他批评了欧盟认为只有在正式退欧后才开启退欧谈判的主张。</p>
+<p>
+英国的移民问题一直是退欧阵营鼓动民众时的主打牌。英国选民中有相当部分对来自波兰以及罗马尼亚等国家的移民劳工充满了怨气。移民问题有可能成为退欧谈判的热点，一方面，伦敦希望保住进入欧洲市场的大门，另一方面，布鲁塞尔则强调，只有英国遵守欧盟4项原则的前提下，才能进入欧洲市场，而4项原则之一是伦敦必须尊重劳动力自由流动的原则。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQM9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安全部门：尼斯恐袭凶手或被“闪电”洗脑</a>
 </h2>
 <p>
@@ -966,35 +1019,6 @@ rechts
 NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭解职。该国司法部则表示，有754名军方人员遭到逮捕。</p>
 <p>
 另据土耳其阿纳多卢通讯社报道称，至少90人在冲突和交火中被打死，其中大部分为平民。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPte?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂军事政变 至少60人死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间周五（7月15日）晚间20点左右，土耳其最大城市伊斯坦布尔连接欧亚部分的两座大桥被土耳其军队封锁，有报道称军机在伊斯坦布尔和首都安卡拉上空飞行，另有传出零星枪声。此后土耳其总理耶尔德勒姆（Binali Yildirim）表示，一部分军方人员试图发动军事政变。</p>
-<p>
-与此同时，土耳其各电视台播送一份据信为政变力量发布的声明称，军方已经控制土耳其，目的是保护民主体制和维护人权。政变部队还宣布实行宵禁和军管。</p>
-<p>
-此后陆续有报道称，土耳其议会、情报机关总部等重要地点均发生枪战或攻击事件。周六凌晨0点许，耶尔德勒姆对外界表示情况已经"大致得到控制"，并同时宣布在安卡拉上空设立禁飞区。</p>
-<p>
-路透社报道称，数十名土耳其士兵在伊斯坦布尔市区中心的塔克西姆广场向警方缴械投降。</p>
-<p>
-土耳其总统埃尔多安在1点左右出现在私人电视频道NTV的画面上。他表示，少数军方人员发动未遂军事政变。埃尔多安称，这一事件显示有必要对军队进行整顿，并誓言政变者将付出高昂代价。</p>
-<p>
-他表示，其下榻的位于爱琴海岸宾馆在他离开后也遭到炸弹袭击。</p>
-<p>
-周六黎明破晓之前，埃尔多安乘坐飞机抵达伊斯坦布尔阿塔图尔克机场。</p>
-<p>
-NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭到解职。该国司法部则表示，有754名军方人员遭到逮捕。</p>
-<p>
-官方消息称，至少60人在冲突和交火中被打死，其中大部分为平民。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
