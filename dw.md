@@ -84,7 +84,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQBh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土政变：政党罕见团结  逮捕行动继续</a>
 </h2>
@@ -296,7 +296,7 @@ rechts
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQ1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国中餐馆：厨师与老板对簿公堂</a>
 </h2>
