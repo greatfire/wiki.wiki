@@ -17,6 +17,75 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQTB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政变危机后，土耳其大清洗对准军界与司法</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8C%87%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%98%AF%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98%E7%9A%84%E6%8E%A8%E6%89%8B/a-19405840" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其指责美国是未遂政变的推手</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土美关系进入高度紧张状态。安卡拉对华盛顿发出公开指责之后，奥巴马总统和克里国务卿均严词驳斥。美军轰炸IS的军机因土耳其关闭领空而无法起飞。 (17.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E6%94%BF%E5%8F%98%E6%94%BF%E5%85%9A%E7%BD%95%E8%A7%81%E5%9B%A2%E7%BB%93-%E9%80%AE%E6%8D%95%E8%A1%8C%E5%8A%A8%E7%BB%A7%E7%BB%AD/a-19405237" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土政变：政党罕见团结 逮捕行动继续 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其平日意见不合的四大政党罕见发表联合声明，谴责造成数百人死亡的未遂政变。该国当局发动进行大规模逮捕行动，对大批司法人员的解聘和逮捕尤受关注。 (16.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8C%BA%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89-%E5%90%81%E4%BE%9D%E6%B3%95%E8%A1%8C%E4%BA%8B/a-19404257" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">多国领导人：挺埃尔多安 吁依法行事</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其未遂军事政变震惊世界。包括德国和美国在内的土耳其北约盟友纷纷表态。多国政治家的第一反应就是对土耳其民主进程的担忧，并要求冲突各方保持镇静。 (16.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）土耳其未遂军事政变发生之后，安卡拉政府开始了大清洗行动。这一过程中，因斯里克基地的司令、空军准将厄肯（Bekir Ercan Van）因涉嫌参与政变而被捕。《明镜在线》此前报道，该国军事委员会成员、四星上将厄兹土克（Akin Öztürk）被警方带走，相关图片在土耳其媒体广泛传开。据CNN土耳其语节目报道，被捕的将军当中包括埃尔多安总统的最高军事顾问亚孜齐（Ali Yazici）。</p>
+<p>
+埃尔多安总统在伊斯坦布尔参加一个葬礼时称，要消灭导致这次严重事件、侵害国家肌体的"病毒"。</p>
+<p>
+政变爆发仅数小时后，土耳其政府便宣称政变失败，忠于国家的军队重新掌控了全国。土耳其官方消息，截至到周日，已有6000名涉嫌与政变有关的人士被捕，其中至少5名将军、29名上校被撤职。埃尔多安希望对军界进行一次"彻底大清洗"。他说，不排除议会就重新引入死刑展开辩论。</p>
+<p>
+埃尔多安的清洗行动并不仅限于土耳其军界。该国司法部长格兹达日（Bekir Bozdag）周日也宣布实施清扫行动。当地媒体称已向140名法官及检察官下达了逮捕令，指责他们的罪名是同恐怖主义组织有牵连。此前，土耳其国内已有约2700名法官被解职并拘留，其中包括该国宪法法院副主席、法官阿尔坦（Alparslan Altan）。</p>
+<p>
+周六夜间，土耳其军方的部分官兵试图发起政变。在首都安卡拉和大都市伊斯坦布尔几乎同时发生猛烈的枪战，据官方数据，265人丧生，其中161人为平民和忠于政府的士兵，104人为叛军，伤者达1440人。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19406321/19406257" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19406257_404,00.jpg" alt="Recep Tayyip Erdogan Türkei Istanbul "></a>
+
+</div> <p>
+<b>空军基地及领空重新开放</b></p>
+<p>
+土耳其未遂政变也将对美国主导的对所谓的"伊斯兰国"的空中打击一度造成严重影响。美国空袭的飞机主要来自土耳其的因斯里克（Incirlik）空军基地，军事政变发生后，土耳其立即关闭了从该地至叙利亚边境的领空，因而美军空军也无法从因斯里克基地起飞。周日从五角大楼传出消息，土耳其军方答应重新开放因斯里克军事基地以及飞往叙利亚方向的领空。该地也驻扎着250名德国士兵，德国空军从那里起飞执行侦察和空中加油的任务。</p>
+<p>
+土耳其同美国的关系在政变危机之后也变得更为紧张。安卡拉政府认为，该次政变的主要策划者是目前生活在美国的大教士葛兰（Fethullah Gulen）。土耳其总理耶尔德勒姆（Binali Yildirim）宣称，所有站在葛兰一边的国家都将被视为与土耳其宣战。埃尔多安总统也呼吁华盛顿引渡葛兰。对此克里表示，美国会协助将政变肇事者绳之以法，但在行动之前，必须要有证据。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQSF?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">越南活动人士抗议中国拒绝南海仲裁遭拘捕</a>
 </h2>
 <p>
@@ -222,7 +291,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JO59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰首展梵高自杀"凶器"</a>
 </h2>
@@ -855,50 +924,6 @@ rechts
 <b>避免内战</b></p>
 <p>
 德国联邦议院副主席罗特（Claudia Roth）告诫人们要提防土耳其爆发内战。这位绿党女政治家表示，"这是一个危险的局势。"她强调，"无论谁执政或者想要执政，都对阻止流血冲突和内战担负着重大责任。"罗特还担心土耳其的局势将给整个地区带来不稳定。</p>
-<p>
-由于土耳其发生政变，德国联邦外交部呼吁所有在安卡拉和伊斯坦布尔逗留的德国公民格外小心。联邦外交部一位发言人在柏林表示，"在情况不明的情况下，建议德国公民不要离开住宅和酒店。"外交部还建议当地的德国游客和商务旅行者尽快与旅行社或者相关航空公司取得联系。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂政变 民主进程令人担忧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）联合国秘书长潘基文（Ban Ki Moon）呼吁各方保持镇静。潘基文的发言人说，联合国正在密切关注土耳其的军事发展。</p>
-<p>
-正在蒙古共和国首都乌兰巴托出席亚欧峰会的欧盟外交特使莫盖里尼（Federica Mogherini）在推特上呼吁各方保持刻制，尊重土耳其的民主机制。</p>
-<p>
-<strong>尊重“民选政府</strong>”</p>
-<p>
-美国总统奥巴马呼吁冲突各方避免暴力和流血事件，尊重土耳其的"民选政府。"北约秘书长施托尔滕贝格（Jens Stoltenberg ）要求土耳其冲突各方"完全尊重"国家的民主机构。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404244" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404244_404,00.jpg" alt="Türkei Istanbul Panzer rollt über Autos " title="土耳其发生未遂军事政变坦克行驶街头"></a>
-<p>土耳其发生未遂军事政变坦克行驶街头</p>
-</div> <p>
-俄罗斯外长拉夫罗夫（Sergej Lawrow）在同美国国务卿克里（John Kerry）在莫斯科会晤时强调，土耳其"必须避免流血冲突，按照宪法规定解决所有问题。"</p>
-<p>
-德国联邦政府发言人也呼吁土耳其冲突各方注意保护民众的安全。德国绿党主席厄兹德米尔（Cem Özdemir ）页对土耳其的民主表示担忧。他在接受德新社采访时表示，希望土耳其能够进行和平转变。他说："谁要是不想让脱独裁统治者埃尔多安执政，应在选举时不投他的票。"他表示采取军事政变的手段无法接受。厄兹德米尔希望能够"在避免流血的情况下尽快制止政变企图。"、不必管、</p>
-<p>
-<b>避免内战</b></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404253" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404253_404,00.jpg" alt="Türkei Soldaten flüchten vor wütendem Mob" title="军事政变未遂士兵纷纷逃亡"></a>
-<p>军事政变未遂士兵纷纷逃亡</p>
-</div>
-<p>德国联邦议院副主席罗特（Claudia Roth）告诫人们要提防土耳其爆发内战。这位绿党女政治家表示，"这是一个危险的局势。"她强调，"无论谁执政或者想要执政，都对阻止流血冲突和内战担负着重大责任。"罗特还担心土耳其的局势将给整个地区带来不稳定。</p>
 <p>
 由于土耳其发生政变，德国联邦外交部呼吁所有在安卡拉和伊斯坦布尔逗留的德国公民格外小心。联邦外交部一位发言人在柏林表示，"在情况不明的情况下，建议德国公民不要离开住宅和酒店。"外交部还建议当地的德国游客和商务旅行者尽快与旅行社或者相关航空公司取得联系。</p>
 <p>
