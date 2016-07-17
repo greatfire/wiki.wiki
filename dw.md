@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQLQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其指责美国是未遂政变的推手</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其军事政变被镇压后，安卡拉同华盛顿的关系进入紧张状态。美国总统奥巴马呼吁土耳其政府保持克制态度，在处理政变的过程中，依法行事。据白宫消息，在一次高参电话会议上，奥巴马指出美国同土耳其面临共同的挑战。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E6%94%BF%E5%8F%98%E6%94%BF%E5%85%9A%E7%BD%95%E8%A7%81%E5%9B%A2%E7%BB%93-%E9%80%AE%E6%8D%95%E8%A1%8C%E5%8A%A8%E7%BB%A7%E7%BB%AD/a-19405237" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土政变：政党罕见团结 逮捕行动继续 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其平日意见不合的四大政党罕见发表联合声明，谴责造成数百人死亡的未遂政变。该国当局发动进行大规模逮捕行动，对大批司法人员的解聘和逮捕尤受关注。 (16.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8C%BA%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89-%E5%90%81%E4%BE%9D%E6%B3%95%E8%A1%8C%E4%BA%8B/a-19404257" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">多国领导人：挺埃尔多安 吁依法行事</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其未遂军事政变震惊世界。包括德国和美国在内的土耳其北约盟友纷纷表态。多国政治家的第一反应就是对土耳其民主进程的担忧，并要求冲突各方保持镇静。 (16.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/715%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98%E4%B8%BA%E4%BD%95%E5%8F%91%E7%94%9F%E5%90%8E%E7%BB%AD%E5%A6%82%E4%BD%95/a-19404746" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“7·15”军事政变：为何发生?后续如何?</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>上世纪80年代之前的30年里，土耳其几乎每十年都会发生一次军事政变，而且屡屡成功。而周五晚间爆发的最近一次尝试却在很短时间内便宣告失败。这次军事政变的诱因是什么？挫败政变之后的土耳其，又会迎来怎样的政治局面？ (16.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+同奥巴马相比，美国国务卿克里的言辞则更为明确。他向土耳其外长恰武什奥卢（Mevlut Cavosoglu）发出警告说，不要让土美关系受损。克里坚定地驳回了土耳其指责美国参与了未遂政变。美国国务院的声明写道："克里明确表示，美国将协助土耳其政府调查政变过程，而那些声称美国参与了未遂政变的公开暗示完全是不实之词，并对我们的双边关系造成负面影响。"</p>
+<p>
+未遂政变刚一发生，奥巴马和克里便发出声明予以谴责，并同时呼吁支持土耳其的民选政府。但土耳其劳动部长苏尔努（Sueleyman Soylu）稍后还是做出美国是此次未遂政变的幕后推手的公众暗示。</p>
+<p>
+安卡拉政府认为，该次政变的主要策划者是目前生活在美国的大教士葛兰（Fethullah Gulen）。土耳其总理耶尔德勒姆（Binali Yildirim）宣称，所有站在葛兰一边的国家都将被视为与土耳其宣战。埃尔多安总统也呼吁华盛顿引渡葛兰。对此克里表示，美国会协助将政变肇事者绳之以法，但在行动之前，必须要有证据。</p>
+<p>
+<b>土耳其关闭领空，美不得空袭IS</b></p>
+<p>
+土耳其未遂政变也将对美国主导的对所谓的"伊斯兰国"的空中打击造成严重影响。美国空袭的飞机主要来自土耳其的因斯里克（Incirlik），军事政变发生后，土耳其关闭了从该地至叙利亚边境的领空，因而美军空军也无法从因斯里克基地起飞。该地也驻扎着250名德国士兵，德国空军从那里起飞执行侦察和空中加油的任务。</p>
+<p>
+周六夜间，土耳其军方的部分官兵试图发生政变。在首都安卡拉和大都市伊斯坦布尔几乎同时发生猛烈的枪战，据官方数据，已有265人丧生，其中161人为平民和忠于政府的士兵，104人为叛军，伤者达1440人。</p>
+<p>
+政变爆发仅数小时后，土耳其政府便宣称政变失败。土耳其官方消息，截至到周日上午，已有近3000名叛军被捕，其中包括将军军衔，至少5名将军、29名上校被撤职，同时约2700名法官也被解职。埃尔多安希望对军界进行一次"彻底大清洗"。他说，不排除议会就重新引入死刑展开辩论。</p>
+<p>
+</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JO59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰首展梵高自杀"凶器"</a>
 </h2>
 <p>
@@ -939,58 +1002,6 @@ NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭到解�
 文章认为，随着这起并购案的进行，库卡公司也获得了博世、大陆集团一样的知名度。"库卡公司的管理层可以就此大作文章。如果他们果真成功地借助中国投资方美的集团进军中国市场，就会带来丰厚的利润。大众、奥迪等德国车企很早就染指中国，获利颇丰。目前面临灾难性柴油尾气作弊丑闻的大众集团，之所以还能维持稳定，也部分要归功于该企业在中国市场的地位。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPm7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">恐怖袭击过后的尼斯</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)周五的尼斯，阳光明媚。在蔚蓝色的地中海岸边、著名的盎格鲁海滨大道上，一对情侣相拥而泣。亚历山大(Alexandre)对德国之声记者说，在恐怖袭击前半个小时，他们还曾在此处逗留；后来，一辆白色的重型卡车开始碾压人群，慌乱之中，这对情侣和许多其他人都逃到了一间餐馆里，"我们不知道究竟发生了什么，只听到枪响。"亚历山大的女友阿曼丁(Amandine)则说："后来我们走出餐馆，看到了不少尸体。我从遍地尸体中走过，死去的人还包括孩子。"</p>
-<p>
-阿曼丁说："那个人对我们所热爱的这座城市犯下了暴行。"一旁满脸泪水的亚历山大则问道："为什么偏偏要选在7月14日国庆节这一天？"这对情侣甚至怀疑自己需要心理治疗，不过亚历山大也说："我们总是会翻过这个坎的。"</p>
-<p>
-这对情侣随后又在警戒线外的公众悼念处驻足片刻，不少人还在这里写下了对逝者的追思。一名女性正在这里向大家分发便笺卡片以及签字笔，同时还征集捐款。在这里踮起脚尖，还能远远地望见那辆白色的卡车。而在悼念处的旁边，一台CD播放机正在循环播放《马赛曲》。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19403651/19403134" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19403134_401,00.jpg" alt="Frankreich Gedenkstätte an der Strandpromenade in Nizza " title="埃米希(蓝衣女子)难以相信恐怖袭击竟然发生在离自己那么近的地方。"></a>
-<p>埃米希(蓝衣女子)难以相信恐怖袭击竟然发生在离自己那么近的地方。</p>
-</div> <p>
-埃米希来自附近的圣拉法埃尔镇(St. Raphael)，她的朋友卡伦则来自尼斯当地。埃米希在写完了她的卡片后对德国之声记者说："总得找个地方寄托我们的哀思、释放怒火。这起袭击在离我那么近的地方发生，让我非常震惊。"</p>
-<p>
-有人在悼念处挂起了法国国旗，还有人在地上摆放了鲜花。埃米希接着对记者说："对这样的杀戮，其实是没法防范的。"她表示，她和卡伦今后还是会前往人群密集的场所，"毕竟这是国庆日，不可能在节日还待在家里。"埃米希说，她不想被这一切吓跑。而在一旁的卡伦则说，她认识的一对夫妇在这场袭击中失去了一个孩子，"这真是太可怕了。"</p>
-<p>
-埃米希说，警察尽了力，但是对于这样疯狂的单独作案者依然是无能为力。不过，那些在警戒线处围观作案现场的人们并不这样认为。周五下午，载有总统奥朗德、总理瓦尔斯的车队疾驶而过，人群中爆发出一阵嘘声，并向车队投掷空的饮料杯。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19403651/19403138" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19403138_401,00.jpg" alt="Frankreich Täterfahrzeug Weißer LKW in Nizza " title="踮起脚尖，还能远远地望见那辆白色的卡车。"></a>
-<p>踮起脚尖，还能远远地望见那辆白色的卡车。</p>
-</div> <p>
-奥朗德与瓦尔斯周五除了考察袭击现场，还视察了医院，并和调查人员以及军警部门进行谈话。在一份简短的声明中，奥朗德说："法国受到了袭击，但是法国依旧强大。"相同的表态也曾出现在去年11月巴黎恐怖袭击事件之后。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19403651/19403148" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19403148_404,00.jpg" alt="Frankreich Deutsche Touristen auf der Strandpromenade in Nizza " title="克里斯蒂安和戴安娜表示，虽然遇到了恐怖袭击，但并不意味着以后不会再来尼斯。"></a>
-<p>克里斯蒂安和戴安娜表示，虽然遇到了恐怖袭击，但并不意味着以后不会再来尼斯。</p>
-</div> <p>
-克里斯蒂安和戴安娜是来自德国柏林的情侣。他们也在周五再次来到了盎格鲁海滨大道。他们对记者表示，许多游客依然处于震惊之中，想通过重访事发地点来为这一切画上一个句号。戴安娜说："昨天我们站在比较靠后的位置。"她用手指了指一个地方，离事发地点大约有300米。克里斯蒂安则说："许多人突然向我们跑来，所以我们就跟着他们一起跑。我们不知道究竟发生了什么，不知道那究竟是焰火还是枪击。我们只想着快点跑，快点逃命。"后来，这对德国情侣跑到了一间宾馆的大堂，"大家互帮互助，尽其所能。"他们相信，法国人也能挺过这次恐怖袭击，不会被犯罪分子吓倒。</p>
-<p>
-再过一天，克里斯蒂安和戴安娜就要结束一周的休假，返回柏林。他们表示，虽然遇到了恐怖袭击，但并不意味着以后不会再来尼斯。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
