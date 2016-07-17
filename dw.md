@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQPX?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：南海仲裁，台湾求打脸？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）旅美历史学者黎蜗藤在香港《苹果日报》发表文章《南海仲裁案给中国的惨重教训》认为，尽管中国一直坚持不承认、不参与、不接受、不执行的"四不"政策，甚至形容仲裁结果为"一张废纸"，但无可否认，仲裁庭的判决不但合法，而且这个判例还对以后的裁决具有法律效力。它不仅对南海局势产生深远的直接影响，更会影响以后海洋法在其他场合的应用。</p>
+<p>
+黎蜗藤说，越来越多的中国（和华裔）的国际法和国际关系学者意识到，从一开始，中国坚持不参与就是一个错误。如果中国参与了管辖权的审理程序，那么中国可做的事就很多。可惜，中国强调不承认不参与，仅仅出台了立场文件。中国为无视国际法程序付出惨痛的代价，以后的诉讼可能还会接踵而来。可是，"这个判决几乎剥去了中国的一切颜面，势必加剧中国与国际法的对抗，为通过国际法解决南海问题带来更悲观的前景"。</p>
+<p>
+<b>仲裁效力不及</b><b>11</b><b>段线？</b></p>
+<p>
+中华民国国际法学会理事长李念祖在台湾《上报》发表文章《南海仲裁对中华民国欠缺公道》认为，如果说菲律宾挑战了中华人民共和国的疆界主张，其所挑战的，其实是中华人民共和国的九段线，仲裁庭所判断的，也是中华人民共和国的九段线，其效力不及于中华民国的11段线。</p>
+<p>
+李念祖说，讨论这个问题，国际社会，包括北京政府在内，都不该忽略在台湾的中华民国一直存在的事实，也不该忽略中华民国宪法及宪政秩序的存在。从时间上就看得出来，11段线是紧接着1946年中华民国制定宪法，于宪法第四条规定固有疆域之后，为界定固有疆域而划定的。"位于台湾的中华民国没有受到仲裁庭应有的尊重，最令人遗憾地方的，就在于有没有提供我国一个公平的司法平台"。</p>
+<p>
+<b>激化台湾主权抗争情绪？</b></p>
+<p>
+台湾前立法委员陈昭南在《风传媒》发表文章《太平岛不太平，台湾又被出卖了吗》认为，中共似乎也已经成长为海洋大国，并蓄意要将南海海域圈成她自己的内海，这也就是小英政府之所以刻意回避11段线(或中国所称的9段线)论述的主要考虑之一。</p>
+<p>
+同时，如果太过明显附合美国立场发言，在两岸已进入冰冻期的现阶段状态下，很可能让北京政权视为挑衅行为而藉此打为"两国论"，进而故意挑起两岸事端，原所欠缺的两岸信任关系就更难建立了。</p>
+<p>
+陈昭南指出，细观蓝营的所有言论，基本上都在同一调性上：激化主权抗争情绪，将台湾立场往中国原所希望的方向挪移成两岸同调抗美的一致性。"也许有必要提醒，世界上只有一个国家会不断扬言要：血洗台湾、解放台湾、并吞台湾的"。</p>
+<p>
+<b>国家论述的陷阱？</b></p>
+<p>
+台湾《自由时报》发表社论《"保岛不保国"，台湾将成最大输家》认为，台湾政府诉诸所谓的"十一段线"，根本是自找麻烦，徒然予人两岸站在同一阵线之感。"包括太平岛的历史推论，只是统派连结中国的一端；基于台湾主体，新政府一定要拨云见日，避开那些国家论述的陷阱"。</p>
+<p>
+社论认为，在美国亚太再平衡、日本新安保、南海风云起之际，台湾更应该以本有的战略位置，连结有利于捍卫国家安全的民主盟友，从而打开外交、经贸的新局面，包括新南向政策之推动。"两岸关系位阶高于外交"，证明严重损害台湾主权，对国计民生造成极大负面冲击，且不符当今的亚太国际战略变化，当然不能马规蔡随。"蔡政府不仅要清除国民党执政时给予北京的幻想，也要加强对国际社会表达清晰有力的国家论述"。</p>
+<p>
+<em>摘编自其它媒体，不代表德国之声观点</em></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">退欧大臣：新移民走人，老移民留下</a>
 </h2>
 <p>
@@ -883,146 +917,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPte?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其发生未遂军事政变 至少90人死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间周五（7月15日）晚间20点左右，土耳其最大城市伊斯坦布尔连接欧亚部分的两座大桥被土耳其军队封锁，有报道称军机在伊斯坦布尔和首都安卡拉上空飞行，另有传出零星枪声。此后土耳其总理耶尔德勒姆（Binali Yildirim）表示，一部分军方人员试图发动军事政变。</p>
-<p>
-与此同时，土耳其各电视台播送一份据信为政变力量发布的声明称，军方已经控制土耳其，目的是保护民主体制和维护人权。政变部队还宣布实行宵禁和军管。</p>
-<p>
-此后陆续有报道称，土耳其议会、情报机关总部等重要地点均发生枪战或攻击事件。周六凌晨0点许，耶尔德勒姆对外界表示情况已经"大致得到控制"，并同时宣布在安卡拉上空设立禁飞区。</p>
-<p>
-路透社报道称，数十名土耳其士兵在伊斯坦布尔市区中心的塔克西姆广场向警方缴械投降。</p>
-<p>
-土耳其总统埃尔多安在1点左右出现在私人电视频道NTV的画面上。他表示，少数军方人员发动未遂军事政变。埃尔多安称，这一事件显示有必要对军队进行整顿，并誓言政变者将付出高昂代价。</p>
-<p>
-他表示，其下榻的位于爱琴海岸宾馆在他离开后也遭到炸弹袭击。</p>
-<p>
-周六黎明破晓之前，埃尔多安乘坐飞机抵达伊斯坦布尔阿塔图尔克机场。</p>
-<p>
-路透社称，当地时间6点半左右，仍有政变者用土耳其军方总参某长媒体办公室的邮件地址发布消息称，战斗仍在进行，呼吁民众留在家中。政变者自称为“祖国和平运动”。目击者称，忠于埃尔多安总统的军队向伊斯坦布尔一座大桥发动攻击。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="土耳其发生未遂政变" data-id="19404123" data-date="20160716" data-datetime="201607160605">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404110_303,00.jpg" alt="Türkei Ankara " title="总统府附近浓烟滚滚">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>土耳其发生未遂政变</h4>
-<h2>总统府附近浓烟滚滚</h2>
-<p>周六早晨，忠于埃尔多安的部队基本控制形势。土耳其政府指责身在美国的宗教领袖法土拉•葛兰(Fethullah Gulen)策动军事政变，但遭到后者否认。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404096_303,00.jpg" alt="Türkei Gebäude Nationalversammlung Zerstörung durch Bomben Ankara " title="议会大楼遭到攻击">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>土耳其发生未遂政变</h4>
-<h2>议会大楼遭到攻击</h2>
-<p>军事政变期间，包括议会大楼、总统府及情报机关中心等土耳其重要政府部门均发生交火事件，有消息称政变部队甚至动用直升飞机攻击议会大楼。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404115_303,00.jpg" alt="Türkei Marmaris Polizei " title="土耳其警方在马尔马里斯巡逻">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>土耳其发生未遂政变</h4>
-<h2>土耳其警方在马尔马里斯巡逻</h2>
-<p>军事政变发生时，土耳其总统正在地中海渡假胜地马尔马里斯( Marmaris )度假。警方此后在他居住的宾馆外加强巡视。埃尔多安称，在他离开该处宾馆后，那里遭到炸弹袭击。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404081_303,00.jpg" alt="Türkei Putschversuch Präsident Erdogan in Istanbul " title="缴械投降">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>土耳其发生未遂政变</h4>
-<h2>缴械投降</h2>
-<p>周六凌晨，数十名土耳其士兵在伊斯坦布尔市区中心的塔克西姆广场向警方缴械投降。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404093_303,00.jpg" alt="Türkei nach Putschversuch Bosphorus Brücke Istanbul Menschenmenge " title="政变失败">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>土耳其发生未遂政变</h4>
-<h2>政变失败</h2>
-<p>军事政变遭到挫败后，伊斯坦布尔民众涌上博斯普鲁斯海峡大桥。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404091_303,00.jpg" alt="Tayyip Erdogan Türkei Atatürk Flughafen " title="埃尔多安抵达伊斯坦布尔">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>土耳其发生未遂政变</h4>
-<h2>埃尔多安抵达伊斯坦布尔</h2>
-<p>周六黎明破晓之前，埃尔多安乘坐飞机抵达伊斯坦布尔阿塔图尔克机场，受到支持者的拥簇欢迎。</p>
-<p class="author">
-作者: 石涛
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-7点左右，一名高级政府人士向外界透露，军方总部已经被政府军控制，但仍有小部分政变部队在进行抵抗。政变者拥有数家直升机，但没有喷气式战机。而针对议会大楼和总统府的攻击已经结束。</p>
-<p>
-此后，被政变者劫持的军方参谋长阿卡尔（Hulusi Akar）得到解救，土耳其政府之前已曾经任命了一位代理军方参谋长。</p>
-<p>
-NTV报道称，五名将军和9名上校因涉嫌参与未遂政变而遭解职。该国司法部则表示，有754名军方人员遭到逮捕。</p>
-<p>
-另据土耳其阿纳多卢通讯社报道称，至少90人在冲突和交火中被打死，其中大部分为平民。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
