@@ -17,6 +17,48 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国警察又遭枪杀  奥巴马再吁团结</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间周日（7月17日）上午，在路易斯安那州的巴顿鲁日（Baton Rouge），有三名警察遭遇枪击身亡，另有三名警察受伤，其中一人重伤。</p>
+<p>
+事后警方确认被击毙袭击者身份是非洲裔退伍陆军中士朗恩（Gavin Long）。根据其在军方的记录，朗恩于2005年至2010年服役，并于2008年和2009年期间派驻伊拉克，并获多枚奖章。</p>
+<p>
+当局尚未透露他们猜测的凶手作案动机。外界知道的是，7月5日巴顿鲁日发生黑人被警察打死事件以来，该市的局势就格外紧张。</p>
+<p>
+<b>政要发声</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19406752/19406675" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19406675_404,00.jpg" alt="USA Barack Obama Rede über die Baton Rouge" title="奥巴马谴责枪击事件"></a>
+<p>奥巴马谴责枪击事件</p>
+</div>
+<p>美国总统奥巴马周日在白宫的记者会上表示，美国人"需要缓和言辞、敞开心胸" 。他说："我们作为一个国家必须清楚地表明，任何理由都无法为针对执法人员的袭击辩护。"他呼吁大家注意自己的言行，要以团结为目的，而不是分裂国家。他同时强调，会为失去生命的人逃回公道。</p>
+<p>
+民主党总统候选人希拉里·克林顿也是袭击事件发生后发声的政要之一。她将凶杀警察的行为称作"对我们所有人的袭击"。</p>
+<p>
+共和党总统候选人特朗普则在推特上发文表示，美国现在"处在四分五裂的失控状态"。</p>
+<p>
+<b>局势紧张升级</b></p>
+<p>
+美国目前警察与黑人的矛盾不断升级。7月5日，37岁小贩斯特林（Alton Sterling）在一家便利店前兜售光碟时被两名白人警察打死。从目击者拍摄的视频可以看到，警察将斯特林按倒在地，旁边有人喊"他有枪"，然而在斯特 林没有反抗余地的情况下，一名警察对准其头部开枪，造成其死亡。</p>
+<p>
+此后一天，明尼苏达州警察又开枪打伤一名被盘查的黑人司机，后者因受伤后失血过多死亡。这两起事件发生后，7月7日达拉斯市举行抗议警察枪杀黑人的活动过 程中，一名枪手袭击警察，造成5名警员丧生。作案人是曾在阿富汗参战的退役黑人士兵，他在袭击前曾表示，要"杀死白人"。</p>
+<p>
+奥巴马在出席达拉斯遇难警察悼念活动时也呼吁美国人要团结起来，不要使枪击事件分化国家。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅</i>！</p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国再有警察遇袭身亡</a>
 </h2>
 <p>
@@ -864,49 +906,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPvt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安卡拉局势动荡 土耳其民主进程令人担忧</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）联合国秘书长潘基文（Ban Ki Moon）呼吁各方保持镇静。潘基文的发言人说，联合国正在密切关注土耳其的军事发展。</p>
-<p>
-正在蒙古共和国首都乌兰巴托出席亚欧峰会的欧盟外交特使莫盖里尼（Federica Mogherini）在推特上呼吁各方保持刻制，尊重土耳其的民主机制。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404244" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19404244_401,00.jpg" alt="Türkei Istanbul Panzer rollt über Autos " title="土耳其发生未遂军事政变坦克行驶街头"></a>
-<p>土耳其发生未遂军事政变坦克行驶街头</p>
-</div> <p>
-<strong>尊重“民选政府</strong>”</p>
-<p>
-美国总统奥巴马呼吁冲突各方避免暴力和流血事件，尊重土耳其的"民选政府。"北约秘书长施托尔滕贝格（Jens Stoltenberg ）要求土耳其冲突各方"完全尊重"国家的民主机构。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404257/19404253" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404253_404,00.jpg" alt="Türkei Soldaten flüchten vor wütendem Mob" title="军事政变未遂士兵纷纷逃亡"></a>
-<p>军事政变未遂士兵纷纷逃亡</p>
-</div> <p>
-俄罗斯外长拉夫罗夫（Sergej Lawrow）在同美国国务卿克里（John Kerry）在莫斯科会晤时强调，土耳其"必须避免流血冲突，按照宪法规定解决所有问题。"</p>
-<p>
-德国联邦政府发言人也呼吁土耳其冲突各方注意保护民众的安全。德国绿党主席厄兹德米尔（Cem Özdemir ）对土耳其的民主表示担忧。他在接受德新社采访时表示，希望土耳其能够进行和平转变。他说："谁要是不想让脱独裁统治者埃尔多安执政，应在选举时不投他的票。"他表示采取军事政变的手段无法接受。厄兹德米尔希望能够"在避免流血的情况下尽快制止政变企图。"</p>
-<p>
-<b>避免内战</b></p>
-<p>
-德国联邦议院副主席罗特（Claudia Roth）告诫人们要提防土耳其爆发内战。这位绿党女政治家表示，"这是一个危险的局势。"她强调，"无论谁执政或者想要执政，都对阻止流血冲突和内战担负着重大责任。"罗特还担心土耳其的局势将给整个地区带来不稳定。</p>
-<p>
-由于土耳其发生政变，德国联邦外交部呼吁所有在安卡拉和伊斯坦布尔逗留的德国公民格外小心。联邦外交部一位发言人在柏林表示，"在情况不明的情况下，建议德国公民不要离开住宅和酒店。"外交部还建议当地的德国游客和商务旅行者尽快与旅行社或者相关航空公司取得联系。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！</i><i>给</i><i>xinwen@dingyue.info</i>发送一封空白电子邮件就能完成订阅！</p>
 </p>
 <p>
 	<small> ============== 2天前</small>
