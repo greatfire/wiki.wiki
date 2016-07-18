@@ -90,7 +90,7 @@
 </h2>
 <p>体制内乡愿太多，有几人为国分忧？//@平凡的小小兵:团中央此贴已经被人删除，我再次@共青团中央 ，请团团再发一次。//@朱德泉:举牌的扯布的是同一波，转发抹黑“爱国”的是同一波，用假舆情写歪评论的是同一波。然后黑心外媒和轮子媒体再大肆渲染，国际上污名中国的生产线就是这么在国内组装传递的。<br><br>RE: 听说有人抵制肯德基？然而网民不是傻瓜，反转来了<br><img src="http://ww1.sinaimg.cn/large/005JGRlJgw1f5x4m901etj30kz0bsgoe.jpg"></p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998359540620394" target="freeweibo-mirror">//@筑景园: //@似线的雨: //@天涯赵瑜:@共青团中…</a>
 </h2>
@@ -102,13 +102,13 @@
 </h2>
 <p>//@wangxiaoban://@陈光武律师://@昆明律师许思龙: @环球时报 快来辟谣！@//@梅丽芳菲://@华夏天会再蓝3://@阿淡6://@律师音之影://@腾晓东:[衰][衰][衰]<br><br>RE: 斯诺登爆料 :  中国贪官海外资产可供中国人免费医疗625年<br><img src="http://ww1.sinaimg.cn/large/005Akz8ajw1f5wum11vkaj30hs0qomz0.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998356567536406" target="freeweibo-mirror">//@点子正:→_→//@朱德泉:举牌的扯布的是同一波，转发…</a>
 </h2>
 <p>//@点子正:→_→//@朱德泉:举牌的扯布的是同一波，转发抹黑“爱国”的是同一波，用假舆情写歪评论的是同一波。然后黑心外媒和轮子媒体再大肆渲染，国际上污名中国的生产线就是这么在国内组装传递的<br><br>RE: 听说有人抵制肯德基？然而网民不是傻瓜，反转来了<br><img src="http://ww1.sinaimg.cn/large/005JGRlJgw1f5x4m901etj30kz0bsgoe.jpg"></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998355136822235" target="freeweibo-mirror">举牌的扯布的这批人冒充爱国者，为的是给爱国抹黑。//@椒江叶…</a>
 </h2>
