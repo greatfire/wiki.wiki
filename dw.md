@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQsG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：政变带来的讽刺</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这是一种强权的示威，而绝非只是为显示团结：上周六（7月16日）晚，土耳其发生未遂军事政变次日，又有成千上万埃尔多安的支持者上了街。如同在前夜起而抵抗政变军人一样，他们这一次也是响应了这位总统的号召。</p>
+<p>
+埃尔多安总统自夸有能力随时动员大众，他也证实了所言不虚。然而，这真的是团结的表现吗？数年来越来越深的土耳其社会裂隙难以在一夜间消弭。另一方面，呼吁团结以及各政党作为对7月15日事件的反应表现出来的合作能力，又多少给了人们一线希望。</p>
+<p>
+<b>新一波抓捕潮</b></p>
+<p>
+不过，未来数天才是关键。政变企图被挫败后，不仅军界人士遭逮捕，而且有2700多名法官和检察官被抓。他们被控支持"居伦"（Fathullah Gülen）-运动。执政的"正义与发展党"将该运动定义为恐怖主义组织。埃尔多安早就严厉打击居伦运动成员，现在，他更可以在民主的外衣下公开下手了。</p>
+<p>
+这实在不乏讽刺意味：曾几何时，居伦助力正义与发展党，削弱军中世俗力量，而现在，根据土耳其当局的说法，居伦试图推翻政府。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19407876/18597174" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18597174_404,00.jpg" alt="Seda Serdar Kommentarbild App" title="本文作者Seda Serdar"></a>
+<p>本文作者Seda Serdar</p>
+</div>
+<p>讽刺意味儿更浓的是，这个弊端重重的土耳其政府现在居然摆出一副民主制最大支持者的姿态。它恐怕难以以此欺骗国际社会，但在内政上，这一姿态无疑会让埃尔多安获利。不仅是居伦的支持者，而且，当局的反对者也都有可能成为下一波逮捕浪潮的牺牲品。</p>
+<p>
+<b>居伦引渡问题</b></p>
+<p>
+现在，有两大问题摆在世人面前。其一，土耳其是否有能力强使居伦被引渡？美国方面的第一反应是拒绝。不过，埃尔多安不会就此作罢。他会坚持要求引渡。而且，安卡拉关于美国是此次未遂政变幕后推手的暗示，更无助于缓和这两个北约成员国之间本已紧张的关系。</p>
+<p>
+其二，失败的政变是否有助于使埃尔多安达到自己的目标：将土耳其转变为总统制国家？虽然政府总理伊尔迪里姆（Binali Yildirim）在政变发生前数天说过，不会安排提前议会选举，但现在，这一点有可能重新列入议事日程。对已倦于选举的民众和受到削弱的反对派来说，这可是一幅可怕的情景。</p>
+<p>
+过去几年里，土耳其一再经历艰难岁月。政变企图构成其中一环。但是，尽管流产，此次政变仍会给未来罩上长长阴影。</p>
+<p>
+<em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQyT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：倒拨表针，还是改革？</a>
 </h2>
 <p>
@@ -53,7 +90,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQuj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：埃尔多安不会是幕后黑手</a>
 </h2>
@@ -541,7 +578,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQTY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国再有警察遇袭身亡</a>
 </h2>
@@ -933,75 +970,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQBg?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯袭击案背景仍未明   警方拘留多人</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）据法国检查院通报，在调查导致致少８４人丧生、303人受伤的尼斯载重车袭击案中，警方周六（７月１６日）拘留了５人。</p>
-<p>
-检察院没有透露更多细节，没有说明拘留者是谁、出于何因。不过，警察圈内人士告知路透社，被拘留者均与袭击有密切关系。</p>
-<p>
-法新社此前援引司法圈内人士报道说，有４名与这名突尼斯驾车袭击者可能有联系的人被警方拘留。其中一名男子是昨天被捕的，其他３人则于周六早晨被警方带走。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19405236/19404801" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404801_404,00.jpg" alt="Frankreich Nizza Fahnen auf Halbmast nach Amokfahrt" title="降半旗致哀（2016.7.16）"></a>
-<p>降半旗致哀（2016.7.16）</p>
-</div> 
-<p>
-法新社报道说，袭击者的妻子仍被警方扣留。</p>
-<p>
-<b>继续调查背景</b></p>
-<p>
-调查人员仍在试图找到３１岁的布赫勒（Mohamed Lahouaiej- Bouhlel）周四深夜在尼斯驾车冲撞杀人的动机。</p>
-<p>
-周六早晨，圣战者武装"伊斯兰国"通过社交网站宣称对袭击行为负责。"伊斯兰国"在其声明中称，为响应打击在叙利亚和伊拉克与伊斯兰国作战的国家联盟公民的呼吁，它的一名"战士""实施了这一行动" 。不过，声明没有说出该袭击者的名字。声明的措辞也让人想到，袭击者可能是独立行动。声明未能显示伊斯兰国参与了"７．１４"袭击事件的策划。</p>
-<p>
-法国政府总理瓦尔斯谴责这是一起"极端伊斯兰"袭击事件，其他法国官员则质疑这么说是否操之过急。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19405236/19404822" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404822_404,00.jpg" alt="Mohamed Lahouaiej-Bouhlel Aufenthaltserlaubnis " title="袭击者身份证照"></a>
-<p>袭击者身份证照</p>
-</div>
-<p>布赫勒的父亲坚持说，他的儿子不信教。他在接受法新社采访时说，布赫勒"不祈祷、喝酒，甚至吸毒"。</p>
-<p>
-<b>安全内阁会议</b></p>
-<p>
-周六，法国国防部和情报部门领导人同总统奥朗德一起在巴黎就１８个月内在法国发生的这第３起大规模袭击事件举行磋商，讨论对策。</p>
-<p>
-中午时分，为期３天的国哀开始举行，法国全国静默１分钟。</p>
-<p>
-<b>尼斯海滨大道恢复开放</b></p>
-<p>
-周四夜间呈现血腥袭击场面的尼斯海滨大道恢复了公共交通。大道一侧摆放着大量悼念物。</p>
-<p>
-袭击事件中，至少有８４人丧生，其中有１０名儿童或青少年，他们当中有两名德国学生。另有５０名儿童受伤。据医院方面称，其中一些孩子生命垂危。</p>
-<p>
-<b>勒庞要求内政部长下台</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19405236/19402977" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19402977_404,00.jpg" alt="Frankreich Präsident Francois Hollande Pasteur Hospital Nizza " title="奥朗德总统亲赴尼斯医院（2016.7.15）"></a>
-<p>奥朗德总统亲赴尼斯医院（2016.7.15）</p>
-</div>
-<p>尼斯恐袭血案发生后，法国极右翼政党-国民阵线主席玛利·勒庞（Marine Le Pen）指控政府严重失职，要求内政部长辞职。</p>
-<p>
-据法新社报道，勒庞周六在巴黎附近的楠泰尔（Nanterre）举行的记者会上称，政府没有履行保护公民这一最重要职责。勒庞称，世上任何一个国家的内政部长，像卡赞诺夫（Bernard Cazeneuve，法国内政部长）这样，有18个月内250人丧生这一令人震惊"政绩"的，都会辞职。勒庞所说的这一数字指的是今年1月和去年11月在巴黎以及本周四在尼斯发生的恐袭事件导致的死亡人数之和。</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
