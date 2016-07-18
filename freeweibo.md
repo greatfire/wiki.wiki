@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM 回复@think_do_:老而不死是为贼，负隅顽抗思变天！ //@think_do_:应将这个狗汉奸绳之以法。<br><br>RE: #困兽尤斗！#<br><img src="http://ww2.sinaimg.cn/large/64815b7ajw1f5ybi9bwrgj20go0m8q45.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998686202288486" target="freeweibo-mirror">越来越多的爱国言论，充斥着对于生命的残忍、暴戾与冷血，也充斥…</a>
 </h2>
@@ -114,25 +114,25 @@
 </h2>
 <p>SPAM 太好了，又一个胜利，哈哈哈哈哈哈[哈哈][哈哈][哈哈][哈哈][哈哈]</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998672322760917" target="freeweibo-mirror">//@张鸣: 转发微博</a>
 </h2>
 <p>//@张鸣: 转发微博<br><br>RE: 说不出话来<br><img src="http://ww2.sinaimg.cn/large/abf3c072jw1f5ya2n98g3j20qo0zk76x.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998672029322395" target="freeweibo-mirror">SPAM 达喇嘛说，我不再转世了； 《言谎春秋》说，我停刊了…</a>
 </h2>
 <p>SPAM 达喇嘛说，我不再转世了； 《言谎春秋》说，我停刊了； 兔子说，想得美！<br><img src="http://ww2.sinaimg.cn/large/4a689cf8gw1f5ya7p1njgj20qo0zktbo.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998671978774513" target="freeweibo-mirror">SPAM 此事将写在历史上！</a>
 </h2>
 <p>SPAM 此事将写在历史上！<br><img src="http://ww4.sinaimg.cn/large/56facffcjw1f5ya8t8sw6j20qo0zkwhz.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p>
 <table>
     <tr>
