@@ -171,6 +171,76 @@ rechts
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JQfC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯杀手是否还有帮凶？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在发生导致至少84人死亡的尼斯恐袭事件后，法国警方正全力搜捕可能的幕后策划人。据法新社报道，至上周日（7月17日）晚，作案人-31岁的突尼斯裔法国公民布赫勒（Mohamed Lahouaiej-Bouhlel）的7名亲友被警察拘留；200多名调查人员参与调查布赫勒的SMS通信内容。</p>
+<p>
+上周四，法国国庆之夜，布赫勒驾驶一辆冷冻柜车在尼斯海滨大道横冲直撞2公里，造成惊天血案，后被警方击毙。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19406893" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19406893_404,00.jpg" alt="Frankreich Schweigeminute in Nizza" title="尼斯为遇难者静默"></a>
+<p>尼斯为遇难者静默</p>
+</div>
+<p>到目前为止的调查结果表明，作案人对在尼斯血腥行动事先作了周密安排。法新社援引调查人员报道说，布赫勒于7月4日就预订了后来作为杀人工具的那辆冷冻货柜车，并于7月11日取走该车；上周二和周三（7月12日、13日），他去作案地作了勘查。</p>
+<p>
+法新社报道说，在被拘留人士中有一对阿尔巴尼亚夫妻，其中，丈夫向布赫勒提供了一把口径7.65毫米手枪。布赫勒曾用这把手枪向警察射击；而在作案前不久，他还发送SMS，要求弄来更多武器。</p>
+<p>
+<b>全国哀悼</b></p>
+<p>
+从上周六起，法国为尼斯血案遇难者举行为期3天国哀。昨晚，1000多人参加了在巴黎圣母院举行的祈祷仪式。今天早晨，法国总统奥朗德主持召开安全内阁会议。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19407486" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19407486_404,00.jpg" alt="Frankreich Schweigeminute nach dem Anschlag in Nizza" title="瓦尔斯总理、摩纳哥阿尔贝二世在尼斯参加静默仪式（2016.7.18）"></a>
+<p>瓦尔斯总理、摩纳哥阿尔贝二世在尼斯参加静默仪式（2016.7.18）</p>
+</div>
+<p>今天中午12时，法国全国为遇难者静默。奥朗德总统和政府总理瓦尔斯分别在巴黎和尼斯参加。奥朗德总统在内政部长卡泽纳夫的陪同下，在内政部大院内与安全人员的代表一起致哀。瓦尔斯总理和摩纳哥大公阿尔贝二世一起，在尼斯与安全力量、消防队和其它救援人员的代表共同参加了致哀仪式。据报道，仪式进行前后，瓦尔斯总理遭到一些人嘘声抗议。法国民众中有不少人认为，当局没有尽责保护人民生命安全。反对派也以尼斯恐袭事件为契机，攻击现政府。右翼政党—国民阵线主席已要求内政部长卡泽纳夫引咎辞职。</p>
+<p>
+尼斯恐袭死亡数量还有可能增加。到昨天为止，300多名伤者中仍有18人生命垂危。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19407456" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19407456_404,00.jpg" alt="Frankreich Schweigeminute nach dem Anschlag in Nizza"></a>
+
+</div> 
+<p>
+法国政府总理瓦尔斯警告说，恐怖主义将长期左右人们的日常生活。瓦尔斯在接受《星期日报》（Le Journal du Dimanche）采访时表示，伊斯兰国是要摧毁西方民主制国家。</p>
+<p>
+作案人布赫勒最初被称并不信教，但根据上周末以来的调查结果，尼斯血案的伊斯兰背景越来越明显。法新社报道说，对多名被捕者的审问结果显示，布赫勒在较短时间内转向了极端伊斯兰。《巴黎人》报道说，布赫勒新近已不再喝酒。还有媒体报道说，作案前，布赫勒取净了账号上的钱，并将10万欧元汇给了在突尼斯的家人。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19407207" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19407207_404,00.jpg" alt="Frankreich Menschen trauern um die Opfer von Nizza"></a>
+
+</div> 
+<p>
+此人在突尼斯的警方和情报机构那里并无作为伊斯兰分子的档案记录。不过，接近"伊斯兰国"的Amak通讯社在上周六的报道中称布赫勒是伊斯兰国"战士"。</p>
+<p>
+有媒体报道说，天主教罗马教宗方济各愿会晤尼斯恐袭遇难者家属。报道称，"法国-意大利友协"主席昨天向意大利的安莎通讯社透露了这一消息。梵蒂冈方面目前尚未证实。昨天，方济各教宗在圣彼得广场祈祷仪式上为遇难者致了哀。</p>
+<p>
+尼斯血案的遇难者中也有不少外国人。到昨天为止，3名失踪的柏林女性的下落仍不明朗。德国外交部上周五晚间只证实，伤者中有一名德国人，但同时表示，死者中也非常可能会有德国公民。柏林今天举行宗教仪式，悼念尼斯恐袭案的遇难者。</p>
+
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQfC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯杀手是否还有帮手？</a>
 </h2>
 <p>
@@ -943,36 +1013,6 @@ rechts
 
 <p>
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQ1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国中餐馆：厨师与老板对簿公堂</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社消息，德国南部一家中餐馆的厨师和老板发生劳资纠纷，在德国兰茨胡特市地方法院对簿公堂。厨师指控餐馆老板拖欠其工资数月。该厨师控告说，在该中餐馆他每周至少工作66小时，每小时工资却只有2.27欧元。</p>
-<p>
-据报道，法院判决来自奥格斯堡县的中餐馆老板共犯有142次社保欺诈行为，证据确凿。由于被告在兰茨胡特在法院庭审时对案件供认不讳，因此行政法院一审做出的3年有期徒判决被改判为2年，缓期执行。同时，这位28岁的餐馆老板还被判决提供赔偿损失16万5000欧元。法院的判决开始具有法律效力。</p>
-<p>
-<b>劳资合同造假</b></p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404614/18011910" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18011910_401,00.jpg" alt="China Kochen in einem Restaurant in Hongkong" title="德国有些中餐馆厨师工资低劳动强度大"></a>
-<p>德国有些中餐馆厨师工资低劳动强度大</p>
-</div>
-<p>据称，该餐馆老板聘用厨师超过3年，但是没有按照规定为其交纳社会保险。法院发言人称，被告在完全知情的情况下，为厨师签署了工作时间和工资都有造假的劳资合同。</p>
-<p>
-由于签署的劳资合同规定，厨师只有在这位老板经营的2家中餐馆工作才有德国居留许可，因此他无法更换工作。除此之外，厨师的护照被老板扣留，他也无法返回中国。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
