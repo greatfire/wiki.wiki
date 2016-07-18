@@ -184,7 +184,7 @@
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQpf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陆克文有意角逐联合国秘书长  苦等提名</a>
 </h2>
@@ -340,7 +340,7 @@
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQgA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">盘点“后南海仲裁时代”</a>
 </h2>
