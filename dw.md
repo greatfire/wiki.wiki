@@ -17,6 +17,50 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQfk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建闽清"短命"代县长救灾不力遭停职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国官媒新华社报道称，"尼伯特"登陆福建后已减弱为热带低气压。受强台风影响，过去一周，福建闽东地区近万户房屋倒塌。</p>
+<p>
+闽清县是受灾最为严重的。据官方数据显示，当地73人死亡，17人失踪。截至发稿前，闽清县的电力、通讯和交通仍处瘫痪状态。</p>
+<p>
+报道还称，洪灾过后，闽清县委副书记、代县长黄诗杨和另外两名镇级官员因救灾不力被停职。</p>
+<p>
+消息一出，引发社交媒体一片嘘声。微博"头条新闻"发布相关消息后引发</p>
+<p>
+评论：有网民对代县长的停职和官方公布的死亡数据产生质疑。有网民问道，"代县长台风前一周左右才任命，怎么台风一走就停职了呢？"也有人问道，"停职就行了吗？因为个别人的原因死亡那么多人！还等着人复活，官复原职吗？"</p>
+<p>
+据公开资料显示，黄诗杨于今年7月起刚接手闽清县委副书记、代县长的职务。网民一方面怀疑这位代县长只是在替更高权力者"背黑锅"。另一方面认为，"官方目前该做的是澄清救灾不力的真相，公布死者名单。"</p>
+<p>
+评论中这样写道，"闽清县好几个受灾乡镇至今未恢复供水、别说冲洗淤泥，就连饮用水也提供不上，难道要我们喝受污染水么？"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407100/19381212" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19381212_401,00.jpg" alt="China Überschwemmungen in Liuzhou" title="6月底洪灾中的广西柳州"></a>
+<p>6月底洪灾中的广西柳州</p>
+</div> 
+<p>
+"尼伯特"的到来不仅"毁了"某些官员的官路，更毁了闽清县人的生活。然而，这并不是抗洪中第一次有领导干部被停职。早在2005年，就有广西梧州市水利局局长因抗洪不力被停职。中共当局更在国家媒体上用"洪灾是检验官员优劣的考试场"来提醒官员对洪灾问题不容小觑。</p>
+<p>
+官方报道显示，今年7月，安徽枞阳一干部为扩大影响擅自带领部队绕远路抗洪抢险被免职。还是今年7月，河南省新乡市延津县司寨乡党委书记汛期离岗饮酒被停职。又是今年7月，南京玄武区区委常委、副区长苏郑，水灾期间坐冲锋艇"摆拍"视察的照片引发网民愤怒。尽管官方事后各种辟谣，最终女官员苏郑确认离职。</p>
+<p>
+强台风"尼伯特"于7月9日登陆福建，约50万人已撤离。</p>
+<p>
+近年来，中国频繁发生洪灾。仅今年6月以来，长江流域就有4900万人受灾，超过230人遇难，数十人失踪。</p>
+
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQgA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">盘点“后南海仲裁时代”</a>
 </h2>
 <p>
@@ -75,7 +119,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅</i>！</p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQfQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其“严打”政变力量 大清洗继续</a>
 </h2>
@@ -125,7 +169,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQfC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯杀手是否还有帮手？</a>
 </h2>
@@ -187,7 +231,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国警察又遭枪杀  奥巴马再吁团结</a>
 </h2>
@@ -929,54 +973,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JPyO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”称对尼斯恐袭案负责</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）恐怖组织"伊斯兰国"的Amaq通讯社报道称，"伊斯兰国"对周四夜间在法国南部城市尼斯发生的恐怖袭击案负责。</p>
-<p>
-该组织在社交媒体Telegram上发布信息称："在法国尼斯开车冲向人群的那个人是伊斯兰国的一名战士。他用自己的行动对打击参与同伊斯兰国对抗的国家的平民这一呼吁做出了回应。"</p>
-<p>
-周四傍晚，突尼斯裔法国人布赫勒（Mohamed Lahouaiej-Bouhlel）租了一辆白色载重卡车并在晚些时间将车开到了尼斯著名景点盎格鲁海滨大道。当时有大约3万人聚集在那里观看法国国庆焰火盛会。布赫勒开着载重卡车冲向盎格鲁海滨大道上的人群。车行驶了两公里后，布哈勒被警方击毙。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404412/19404822" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19404822_404,00.jpg" alt="Mohamed Lahouaiej-Bouhlel Aufenthaltserlaubnis " title="作案人布赫勒身份证照片"></a>
-<p>作案人布赫勒身份证照片</p>
-</div> 
-<p>
-到目前为止，已经有84人在这场袭击案中丧生，200多人受伤，其中50人伤势严重。死者中包含很多儿童和青少年。</p>
-<p>
-在突尼斯生活的布赫勒的父亲周五接受法新社采访时说，他儿子"不做礼拜，不斋戒，喝酒吸毒。"</p>
-<p>
-他说，布赫勒在2002年到2004年间遇到一系列的问题，最终导致精神崩溃。"他（布赫勒）愤怒的时候大喊大叫，摔东西砸东西，"，"有个医生给他开了治疗抑郁症的药物"。</p>
-<p>
-英国《每日电讯报》报道称，布哈勒的一位表姐描述布赫勒的为人时说："他曾经殴打他的妻子，他就是个混蛋。"她说："他吃猪肉，磕药。根本不是穆斯林。"</p>
-<p>
-<strong>勒庞要求内政部长下台</strong></p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19404412/19403546" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19403546_404,00.jpg" alt="Frankreich Marion Le Pen bei der Messe im Nizzas Dom" title="勒庞在尼斯大教堂参加致哀仪式（2016.7.15）"></a>
-<p>勒庞在尼斯大教堂参加致哀仪式（2016.7.15）</p>
-</div>
-<p>尼斯恐袭血案发生翌日（7月16日），法国极右翼政党—国民阵线主席玛利·勒庞（Marine Le Pen）指控政府严重失职，要求内政部长辞职。</p>
-<p>
-据法新社报道，勒庞周六在巴黎附近的楠泰尔（Nanterre）举行的记者会上称，政府没有履行保护公民这一最重要职责。勒庞称，世上任何一个国家的内政部长，像卡赞诺夫（Bernard Cazeneuve，法国内政部长）这样，有18个月内250人丧生这一令人震惊“政绩”的，都会辞职。勒庞所说的这一数字指的是今年1月和去年11月在巴黎以及本周四在尼斯发生的恐袭事件导致的死亡人数之和。</p>
-
-<p>
-<i>使用我们的App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！ </i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
