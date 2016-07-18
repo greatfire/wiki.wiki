@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM [围观][阴险]</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998669651396469" target="freeweibo-mirror">SPAM [嘻嘻][阴险][阴险]</a>
 </h2>
