@@ -30,13 +30,13 @@
 </h2>
 <p>以大妈为主//@喷嚏网铂程:转发微博<br><br>RE: 看见郴州居然也抵制肯德基！我想说你怎么不把苹果给砸了！这根本不是爱国。。是在给国家抹黑好吗<br><img src="http://ww4.sinaimg.cn/large/af2d1dc5gw1f5xxgbk0jaj20zk0qogpp.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998591862976102" target="freeweibo-mirror">SPAM [笑cry] http://t.cn/Rt7YSG…</a>
 </h2>
 <p>SPAM [笑cry] http://t.cn/Rt7YSGM<br><br>RE: 坚决抵制KFC!将来开战美帝扔过来的每一发炮弹都有我们赞助的钱[怒]  270×390mm康颂专业素描纸#大尸凶的漫画#<br><img src="http://ww3.sinaimg.cn/large/767e4963jw1f5xb7xmz04j212e0qowly.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998591158970045" target="freeweibo-mirror">//@谷凯: //@彭园v://@sjkjk2131uusa…</a>
 </h2>
@@ -126,13 +126,13 @@
 </h2>
 <p>[哈哈][哈哈][哈哈]→_→//@水火相息:这在徐克的《智取威虎山》里也有表现。事后座山雕对出这主意的老三说：“一个字，你当时怎么没在下面，被他打死！”<br><br>RE: 【《林海雪原》情节摘要】杨子荣升任敌滨绥图佳保安第5旅上校团副之后，首次值日巡察威虎山暗堡工事。忽听枪声大作，有人高叫“共军来了”，只见一支队伍向山头冲来。杨子荣冷冷一笑，举枪就打，瞬间毙伤一片。躲在岩后偷窥的座山雕叫苦不迭，忙喊“停火”。原来，这群货全是伪装成解放军的土匪小喽罗<br><img src="http://ww1.sinaimg.cn/large/8b3902cagw1f5xx9ldttjj20k00zk0w2.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998576771947374" target="freeweibo-mirror">在大街上内急，为爱国拒美帝，我先找爱国贼们开的机关单位方便，…</a>
 </h2>
 <p>在大街上内急，为爱国拒美帝，我先找爱国贼们开的机关单位方便，常常碰壁、不得不上肯德基的卫生间，睁着眼睛被美帝笑话，请问爱国贼们，这事何以解决？<br><br>RE: 第一，拉这个横幅的人是一帮标准SB。第二，以为这个横幅在中国有代表性，宣扬中国爱国者都这模样的，是标准大SB。中国的肯德基至少上千家，就算拉横幅的人真是因为“爱国”干这事，它所显示的爱国者出精神病的概率，比骂“爱国贼”那帮人里出偏执狂的概率小多了。反对极端爱国主义和极端反爱国主义。<br><img src="http://ww4.sinaimg.cn/large/7697cf01jw1f5xxtjqiaij20k00bdwfz.jpg"></p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p>
 <table>
     <tr>
