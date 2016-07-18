@@ -30,7 +30,7 @@
 </h2>
 <p>辜负了习老生前的期望啊！[泪]<br><img src="http://ww2.sinaimg.cn/large/0062EKBRgw1f5ydujxx7fj30fu0gjjuc.jpg"></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998691402040416" target="freeweibo-mirror">SPAM 它说它爹最伟大，死鬼刘汉是傻瓜，一个亿打水漂，老婆…</a>
 </h2>
@@ -120,13 +120,13 @@
 </h2>
 <p>SPAM 富人移民的主要原因：救救孩子。 //@虫子在北京:一声长叹。此国天天大踏步倒车，从上到下各种low，诸位有能力还是移民，为了你们的下一代不在酱缸中长大。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998673257773297" target="freeweibo-mirror">SPAM 一声长叹。此国天天大踏步倒车，从上到下各种low，…</a>
 </h2>
 <p>SPAM 一声长叹。此国天天大踏步倒车，从上到下各种low，诸位有能力还是移民，为了你们的下一代不在酱缸中长大。</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998672910341662" target="freeweibo-mirror">SPAM 太好了，又一个胜利，哈哈哈哈哈哈[哈哈][哈哈][…</a>
 </h2>
