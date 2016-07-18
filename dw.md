@@ -79,7 +79,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQpZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戴立忍“忍了”or 北京的“统战”成功了？</a>
 </h2>
@@ -127,7 +127,7 @@
 
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQfk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建闽清"短命"代县长救灾不力遭停职</a>
 </h2>
