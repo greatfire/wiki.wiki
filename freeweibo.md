@@ -102,13 +102,13 @@
 </h2>
 <p>SPAM 富人移民的主要原因：救救孩子。 //@虫子在北京:一声长叹。此国天天大踏步倒车，从上到下各种low，诸位有能力还是移民，为了你们的下一代不在酱缸中长大。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998673257773297" target="freeweibo-mirror">SPAM 一声长叹。此国天天大踏步倒车，从上到下各种low，…</a>
 </h2>
 <p>SPAM 一声长叹。此国天天大踏步倒车，从上到下各种low，诸位有能力还是移民，为了你们的下一代不在酱缸中长大。</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3998672910341662" target="freeweibo-mirror">SPAM 太好了，又一个胜利，哈哈哈哈哈哈[哈哈][哈哈][…</a>
 </h2>
