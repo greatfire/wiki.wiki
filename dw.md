@@ -17,6 +17,170 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSIi?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡袭击案凶徒曾发自白视频</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）恐怖组织"伊斯兰国"（IS）的Amak通讯社在周二发布有关凶徒自白的视频。据德新社报道，行凶者在视频中承认自己是IS的"一名战士，将在德国开始神圣行动"。他在视频中指责"那些没有信仰的政府"，称"要遵循真主的意愿，在你们的家里对你们展开屠杀"。</p>
+<p>
+巴伐利亚内政部在周二晚间表示，该网络视频并非伪造，是真实的。</p>
+<p>
+据德国二台(ZDF)报道，调查人员开始对凶徒的身份表示怀疑，质疑他是否真来自阿富汗。在他的房间里，警方发现了巴基斯坦的文件。此外，在视频中此人使用普什图语，阿富汗和巴基斯坦都有地方使用该语言，然而凶徒的一些用词带有巴基斯坦口音。</p>
+<p>
+
+<a href="http://dw.com/zh/%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD%E5%AE%A3%E7%A7%B0%E5%AF%B9%E5%BE%B7%E7%81%AB%E8%BD%A6%E8%A2%AD%E5%87%BB%E4%BA%8B%E4%BB%B6%E8%B4%9F%E8%B4%A3/a-19409314">恐怖组织"伊斯兰国"此前已宣称</a>，对在德国维尔茨堡地区发生的袭击事件负责。该组织称，行凶者是"伊斯兰国"的战士。</p>
+<p>
+巴伐利亚内政部长海尔曼（Joachim Hermann）表示，警方在搜查这名难民的住所时发现了一面手绘的"伊斯兰国"旗帜。</p>
+<p>
+<b>事发经过</b></p>
+<p>
+当地时间周一（7月18日）晚9点，这名据称来自阿富汗的难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名香港乘客。另外还有一名乘客受轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
+<p>
+凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长表示，行凶者携带作案凶器跳下火车试图逃跑。在逃跑过程中， 他又在维尔茨堡附近的Heidingsfeld地区袭击了一名女性路人，而后被警方击毙。</p>
+<p>
+警方根据目击者的讲述，认为这桩凶杀案属于单人作案。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="阿富汗难民在德砍伤四名香港人" data-id="19409763" data-date="20160719" data-datetime="201607191228">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408879_303,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg" title="突发砍人事件">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>突发砍人事件</h2>
+<p>当地时间周一（7月18日）晚9点多，一名年轻男子在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名来自中国的游客，其中三名生命危在旦夕。事发当时在同一车厢的另外近20名名乘客虽然没有受伤，但是都受到严重惊吓。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409830_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="案发车厢">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>案发车厢</h2>
+<p>凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409044_303,00.jpg" alt="Deutschland Joachim Herrmann" title="官方公布凶手背景">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>官方公布凶手背景</h2>
+<p>图中的巴伐利亚州内政部长海尔曼（Joachim Hermann）介绍，行凶者是一名来自17岁的阿富汗青年。据警方掌握的信息，这名青年属于没有成年人陪同来到德国寻求庇护的未成年难民。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408993_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="受恐怖组织影响？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>受恐怖组织影响？</h2>
+<p>恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。目前警方仍在调查行凶者的作案动机。巴伐利亚州内政部长海尔曼强调，现在还没有迹象显示此人和极端组织有关联。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409829_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="香港一家人">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>香港一家人</h2>
+<p>香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。报道中称，香港驻柏林代表处代表已经前往医院看望了受伤港人。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409826_303,00.jpg" alt="Bayern Bahnhof Ochsenfurt Bahnsteig" title="令人惊讶">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>令人惊讶</h2>
+<p>巴伐利亚州内政部长还说，这名阿富汗年轻人曾住在奥森富尔特(Ochsenfurt) 的一个很好的收容所里，两周前，他搬去和寄宿家庭一起生活。维尔茨堡的相关部门介绍，只有努力进行融合的、在学校表现不错的未成年难民才会被奖励安排到寄宿家庭里。事发后，这名年轻人身边的人都表示异常惊讶，因为他们眼中他是个安静的人，没有任何极端化的迹象。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409345_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="搜寻更多线索">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>搜寻更多线索</h2>
+<p>警方目前在作案者的家中和案发地点的附近进行搜寻行动，希望能尽快掌握有关动机的线索。巴伐利亚州内政部长要求加强警备，但是他也强调不可能在每一节车厢安排一个警员，并没有针对这类行为的百分之百的安全措施。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<b>两名香港人伤势严重</b></p>
+<p>
+香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。目前两人情况危殆。</p>
+<p>
+报道中称，香港驻柏林代表处代表已前往医院看望了受伤港人。梁振英也发声明表示，对事件造成港人受伤表示难过，并对伤者及其家属致以慰问。</p>
+<p>
+据德新社报道，截至周二傍晚，两人仍然没有摆脱生命危险。维尔茨堡警方表示，伤势"很严重"。</p>
+<p>
+<b> "应是随机选择行凶目标"</b></p>
+<p>
+德国班贝格地区的最高监察官表示，该案至少是有"政治动机的"。这名难民青年在登上驶往维尔茨堡的火车时，就想好了"要向那些没有信仰的人复仇"。</p>
+<p>
+调查人员表示，这名青年在上周六得知，他在阿富汗的一名好友去世，这似乎成为了他作案的导火索。他曾拜托其父为他祈祷。从上周六到他作案前，他打了很多电话，目前警方正在对这些通话进行调查。</p>
+<p>
+据警方掌握的第一手信息显示，
+<a href="http://dw.com/zh/%E7%BB%B4%E5%B0%94%E8%8C%A8%E5%A0%A1%E7%81%AB%E8%BD%A6%E8%A2%AD%E5%87%BB%E6%A1%88%E8%A1%8C%E5%87%B6%E8%80%85%E6%8D%AE%E7%A7%B0%E6%80%A7%E6%A0%BC%E6%B8%A9%E5%92%8C/a-19410057">两年前，这名青年在没有成年人陪同的情况下来到德国寻求庇护</a>。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSId?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“这次所谓的政变帮了埃尔多安大忙”</a>
 </h2>
 <p>
@@ -72,7 +236,7 @@
 
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政变过后，土耳其大清洗不断升级</a>
 </h2>
@@ -430,7 +594,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《炎黄春秋》停刊:"玉碎"也要掷地有声</a>
 </h2>
@@ -1278,7 +1442,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">砍伤香港游客的阿富汗难民可能与极端组织有关</a>
 </h2>
@@ -1335,25 +1499,6 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRCc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾一游览车自撞起火 大量陆客伤亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据台湾公路总局通报的消息，发生事故的游览车属于台北市玫瑰石通运公司所有。出厂年份是2010年5月。</p>
-<p>
-台湾交通部观光局证实车上旅客是来自大陆辽宁的陆客团。</p>
-<p>
-桃园消防人员接警后赶到现场抢救，扑灭火势。警方目前正在调查罹难人数。目前有说法称，车上至少20人遇难。</p>
-<p>
-《中时电子报》报道称，事故发生时车上搭载了24名来自辽宁的游客。包括司机和导游在内的26人均未能从火灾中逃脱。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
