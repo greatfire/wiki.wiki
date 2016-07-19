@@ -1076,7 +1076,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRJ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美共和党党代会首日：状况频出 甚是凌乱</a>
 </h2>
