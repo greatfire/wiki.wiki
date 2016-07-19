@@ -17,6 +17,37 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”宣称对维尔茨堡火车砍人事件负责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美联社报道，周二，恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。</p>
+<p>
+巴伐利亚州内政部长海尔曼（Joachim Hermann）在接受德国电视二台晨间新闻节目采访时说，警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。</p>
+<p>
+此前也有报道称，一名目击证人表示，他听到行凶者作案时喊过"真主至大"。</p>
+<p>
+海尔曼说，在维尔茨堡区间火车上行凶的是一名17岁的来自阿富汗青年，此人之前并没有引起德国国家安全部门的注意。</p>
+<p>
+目前警方仍在调查行凶者的作案动机。</p>
+<p>
+当地时间周一（7月18日）晚9点多，这名阿富汗难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名乘客。另外还有一名乘客受到轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
+<p>
+香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。目前尚不清楚这4人是否是来德国旅游的游客。报道中称，香港驻柏林代表处代表已经前往医院看望了受伤港人。</p>
+<p>
+据警方掌握的第一手信息，两年前，这名行凶阿富汗青年在没有成年人陪同的情况下来到德国寻求庇护。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
+<p>
+凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
+<p>
+警方根据目击者的讲述认定这桩凶杀案属于单人作案。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRGG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜试射弹道导弹</a>
 </h2>
 <p>
@@ -50,7 +81,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 19分钟前</small>
+	<small> ============== 24分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">砍伤香港游客的阿富汗难民可能与极端组织有关</a>
 </h2>
@@ -831,75 +862,6 @@ rechts
 目前尚不清楚此次袭击事件是否与警方与黑人的矛盾以及达拉斯事件有关。在美国近期发生的一系列黑人死于警察暴力执法事件中，巴顿鲁日榜上有名。7月5日，该市37岁小贩斯特林（Alton Sterling）在一家便利店前兜售光碟时被两名白人警察打死。从目击者拍摄的视频可以看到，警察将斯特林按倒在地，旁边有人喊"他有枪"，然而在斯特林没有反抗余地的情况下，一名警察对准其头部开枪，造成其死亡。</p>
 <p>
 此后一天，明尼苏达州警察又开枪打伤一名被盘查的黑人司机，后者因受伤后失血过多死亡。这两起事件发生后，7月7日达拉斯市举行抗议警察枪杀黑人的活动过程中，一名枪手袭击警察，造成5名警员丧生。作案人是曾在阿富汗参战的退役黑人士兵，他在袭击前曾表示，要"杀死白人"。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQTB?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政变危机后，土耳其大清洗对准军界与司法</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E6%8C%87%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%98%AF%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98%E7%9A%84%E6%8E%A8%E6%89%8B/a-19405840" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其指责美国是未遂政变的推手</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土美关系进入高度紧张状态。安卡拉对华盛顿发出公开指责之后，奥巴马总统和克里国务卿均严词驳斥。美军轰炸IS的军机因土耳其关闭领空而无法起飞。 (17.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E6%94%BF%E5%8F%98%E6%94%BF%E5%85%9A%E7%BD%95%E8%A7%81%E5%9B%A2%E7%BB%93-%E9%80%AE%E6%8D%95%E8%A1%8C%E5%8A%A8%E7%BB%A7%E7%BB%AD/a-19405237" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土政变：政党罕见团结 逮捕行动继续 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其平日意见不合的四大政党罕见发表联合声明，谴责造成数百人死亡的未遂政变。该国当局发动进行大规模逮捕行动，对大批司法人员的解聘和逮捕尤受关注。 (16.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8C%BA%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89-%E5%90%81%E4%BE%9D%E6%B3%95%E8%A1%8C%E4%BA%8B/a-19404257" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">多国领导人：挺埃尔多安 吁依法行事</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其未遂军事政变震惊世界。包括德国和美国在内的土耳其北约盟友纷纷表态。多国政治家的第一反应就是对土耳其民主进程的担忧，并要求冲突各方保持镇静。 (16.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）土耳其未遂军事政变发生之后，安卡拉政府开始了大清洗行动。这一过程中，因斯里克基地的司令、空军准将厄肯（Bekir Ercan Van）因涉嫌参与政变而被捕。《明镜在线》此前报道，该国军事委员会成员、四星上将厄兹土克（Akin Öztürk）被警方带走，相关图片在土耳其媒体广泛传开。据CNN土耳其语节目报道，被捕的将军当中包括埃尔多安总统的最高军事顾问亚孜齐（Ali Yazici）。</p>
-<p>
-埃尔多安总统在伊斯坦布尔参加一个葬礼时称，要消灭导致这次严重事件、侵害国家肌体的"病毒"。</p>
-<p>
-政变爆发仅数小时后，土耳其政府便宣称政变失败，忠于国家的军队重新掌控了全国。土耳其官方消息，截至到周日，已有6000名涉嫌与政变有关的人士被捕，其中至少5名将军、29名上校被撤职。埃尔多安希望对军界进行一次"彻底大清洗"。他说，不排除议会就重新引入死刑展开辩论。</p>
-<p>
-埃尔多安的清洗行动并不仅限于土耳其军界。该国司法部长格兹达日（Bekir Bozdag）周日也宣布实施清扫行动。当地媒体称已向140名法官及检察官下达了逮捕令，指责他们的罪名是同恐怖主义组织有牵连。此前，土耳其国内已有约2700名法官被解职并拘留，其中包括该国宪法法院副主席、法官阿尔坦（Alparslan Altan）。</p>
-<p>
-周六夜间，土耳其军方的部分官兵试图发起政变。在首都安卡拉和大都市伊斯坦布尔几乎同时发生猛烈的枪战，据官方数据，265人丧生，其中161人为平民和忠于政府的士兵，104人为叛军，伤者达1440人。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19406321/19406257" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19406257_404,00.jpg" alt="Recep Tayyip Erdogan Türkei Istanbul "></a>
-
-</div> <p>
-<b>空军基地及领空重新开放</b></p>
-<p>
-土耳其未遂政变也将对美国主导的对所谓的"伊斯兰国"的空中打击一度造成严重影响。美国空袭的飞机主要来自土耳其的因斯里克（Incirlik）空军基地，军事政变发生后，土耳其立即关闭了从该地至叙利亚边境的领空，因而美军空军也无法从因斯里克基地起飞。周日从五角大楼传出消息，土耳其军方答应重新开放因斯里克军事基地以及飞往叙利亚方向的领空。该地也驻扎着250名德国士兵，德国空军从那里起飞执行侦察和空中加油的任务。</p>
-<p>
-土耳其同美国的关系在政变危机之后也变得更为紧张。安卡拉政府认为，该次政变的主要策划者是目前生活在美国的大教士葛兰（Fethullah Gulen）。土耳其总理耶尔德勒姆（Binali Yildirim）宣称，所有站在葛兰一边的国家都将被视为与土耳其宣战。埃尔多安总统也呼吁华盛顿引渡葛兰。对此克里表示，美国会协助将政变肇事者绳之以法，但在行动之前，必须要有证据。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
