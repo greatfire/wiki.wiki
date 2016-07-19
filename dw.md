@@ -120,7 +120,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRRR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者据称“性格温和”</a>
 </h2>
@@ -265,7 +265,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“绝对的安全是乌托邦式的幻想”</a>
 </h2>
@@ -694,7 +694,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">砍伤香港游客的阿富汗难民可能与极端组织有关</a>
 </h2>
@@ -812,7 +812,7 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRB3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗17岁难民在德国重伤4名香港人</a>
 </h2>
