@@ -17,6 +17,47 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRB3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗17岁难民在德国重伤4名香港人</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据维尔茨堡地方检察院通报的消息，除了身受重伤的4名乘客之外，还有一名乘客受到轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
+<p>
+《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。目前尚不清楚这4人是否是来德国旅游的游客。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19409041/19408879" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408879_401,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg"></a>
+
+</div> <p>
+巴伐利亚州内政部长海尔曼（Joachim Herrmann）说，在区间火车上行凶的是一名来自17岁的阿富汗青年。据警方掌握的第一手信息，这名青年属于没有成年人陪同来到德国寻求庇护的未成年难民。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
+<p>
+<b>警方调查行凶者是否带有伊斯兰背景</b></p>
+<p>
+据称，行凶者在作案时喊过"真主至大"，但是警方尚未核实这一消息的真实性。</p>
+<p>
+凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19409041/19408852" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408852_401,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg"></a>
+
+</div> <p>
+警方根据目击者的讲述认定这桩凶杀案属于单人作案。</p>
+<p>
+大约两个月前，慕尼黑附近地区的城铁上也曾发生过凶杀案件。一名27岁的青年捅死一名56岁的乘客，另外还有三人受伤。行凶者精神不正常，最终被送进精神病医院。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JQzt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯被指有组织使用兴奋剂</a>
 </h2>
 <p>
@@ -913,40 +954,6 @@ rechts
 政变爆发仅数小时后，土耳其政府便宣称政变失败。土耳其官方消息，截至到周日上午，已有近3000名叛军被捕，其中包括将军军衔，至少5名将军、29名上校被撤职，同时约2700名法官也被解职。埃尔多安希望对军界进行一次"彻底大清洗"。他说，不排除议会就重新引入死刑展开辩论。</p>
 <p>
 </p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JO59?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">荷兰首展梵高自杀"凶器"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"这把严重生锈的左轮小手枪来自一位私人收藏家"。周二（7月12日），阿姆斯特丹梵高博物馆就其主题为《疯狂的边缘》的展览介绍说，这是首次公开展示这把手枪。展览以画家梵高生前最后一年半的生活为主。</p>
-<p>
-1890年7月27日，梵高可能就是用这把手枪在法国瓦兹河畔奥维尔（ Auvers-sur-Oise）朝自己的胸口开了一枪，但受伤之后的梵高依然自行回到了位于巴黎附近画家村的旅馆，大约在30小时后，这位37岁的画家在弟弟提奥（Theo）的怀中去世。当时现场并未找到凶器。</p>
-<p>
-1960年左右，法国奥维尔的一个农民在其庄稼地里发现了一把生了锈的7毫米左轮手枪。那里也是梵高向自己开枪的地方。梵高博物馆介绍说，"从手枪的腐蚀程度来看，这把枪已在地下埋藏了50至60年。"</p>
-<p>
-这把左轮手枪的火力相对微弱也解释了，为什么子弹没有打进梵高的胸腔，而是被肋骨挡住。但据称后来子弹位置过深，取出子弹被认为是危险之举。最终梵高还是因枪伤死去。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19397143/19212589" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19212589_401,00.jpg" alt="Niederlande Amsterdam Besucher am Van Gogh Museum" title="荷兰梵高博物馆"></a>
-<p>荷兰梵高博物馆</p>
-</div> <p>
-<strong>梵高的左耳</strong></p>
-<p>
-展览中另一个引人注目的部分是梵高的医生菲利克斯·雷伊（Felix Rey）的一幅手绘图，上边是梵高割掉左耳的伤情图。梵高博物馆介绍说，绘图显示，梵高割掉了整个左耳，并不是像之前通行的说法，只割掉一小部分。</p>
-<p>
-展览主办方强调，梵高的艺术成就不能被视为是其身患疾病的结果，更为正确的理解是：梵高在生病的情况下，依然创作出了众多传世之作。本次展览于7月15日开幕，至9月25日结束。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
