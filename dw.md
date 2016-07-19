@@ -61,7 +61,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQsG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：政变带来的讽刺</a>
 </h2>
@@ -248,7 +248,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQpZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戴立忍“忍了”or 北京的“统战”成功了？</a>
 </h2>
@@ -296,7 +296,7 @@
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQfk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建闽清"短命"代县长救灾不力遭停职</a>
 </h2>
@@ -825,7 +825,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQM9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安全部门：尼斯恐袭凶手或被“闪电”洗脑</a>
 </h2>
