@@ -17,6 +17,36 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQx1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其德国游客淡定如常</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）谈到土耳其局势对旅游业的影响，全球最大旅游公司途易（Tui）的一位发言人说，"真的一切都很正常。"Thomas-Cook旅行社的一位发言人也表示，"从游客方面来看一切照常。"旅游经营公司一致表示，游客仍像往常一样，离开酒店参加各文物景点的游览观光。途易旅游公司的发言人说，和以往一样，每天都有数以百计的游客参加游览项目，要求更改日期或者取消预定游览项目只是"极个别"的情况。</p>
+<p>
+目前，仅途易旅游公司组织到土耳其度假的游客就达18000人。位于土耳其南部和西部地中海岸边的安塔利亚，博德鲁姆和伊兹密尔等地是最受游客欢迎的度假胜地。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19408171/19144652" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19144652_401,00.jpg" alt="Hafen von Alanya Türkei " title="土耳其局势没有给德国度假者造成影响"></a>
+<p>土耳其局势没有给德国度假者造成影响</p>
+</div> 
+<p>
+<b>数以万计的德国度假者</b></p>
+<p>
+Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约23000德国人在该旅游公司报名前往土耳其度假。上周六，数十名度假者甚至提前动身前往土耳其。</p>
+<p>
+土耳其大都市伊斯坦布尔和安卡拉距离沙滩有数百公里。鉴于土耳其的局势，德国外交部建议德国游客"在局势未彻底明了之前，要格外谨慎，尽量避免前往伊斯坦布尔和安卡拉旅行，尤其要避免前往人群密集的公共场所。该国其它地区，特别是地中海沿岸，目前尚没有发生特别事件。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 17分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRCc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾一游览车自撞起火 大量陆客伤亡</a>
 </h2>
 <p>
@@ -34,7 +64,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRCI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙仲裁后中国增强南海军事存在</a>
 </h2>
@@ -869,59 +899,6 @@ rechts
 社论认为，在美国亚太再平衡、日本新安保、南海风云起之际，台湾更应该以本有的战略位置，连结有利于捍卫国家安全的民主盟友，从而打开外交、经贸的新局面，包括新南向政策之推动。"两岸关系位阶高于外交"，证明严重损害台湾主权，对国计民生造成极大负面冲击，且不符当今的亚太国际战略变化，当然不能马规蔡随。"蔡政府不仅要清除国民党执政时给予北京的幻想，也要加强对国际社会表达清晰有力的国家论述"。</p>
 <p>
 <em>摘编自其它媒体，不代表德国之声观点</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQNv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">退欧大臣：新移民走人，老移民留下</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E6%96%B0%E9%A6%96%E7%9B%B8%E8%AF%B7%E7%BB%99%E6%88%91%E4%B8%80%E7%82%B9%E6%97%B6%E9%97%B4/a-19400181" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国新首相：请给我一点时间</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>刚刚上任的英国新首相梅在与德国总理默克尔通电话时表示，英国需要一些时间来准备即将开始的退欧谈判。她对法国总统奥朗德也进行了相似的表态。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%E4%B8%8A%E4%BB%BB-%E5%86%85%E9%98%81%E5%A4%A7%E6%8D%A2%E7%8F%AD/a-19398803" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国首相上任 内阁大换班</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>特雷莎·梅正式出任英国首相，欧、美、俄方面皆作出反应。新首相随即任命新的内阁成员,并新设“退欧大臣”。退欧领袖人物约翰逊出任英国外交大臣。 (13.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%80%81%E7%A7%BB%E6%B0%91%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%E6%96%B0%E7%A7%BB%E6%B0%91/a-19388887" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">老移民为何反对新移民？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>东欧人抢走了我们的工作！恰恰是很多在英国的移民持有这种看法。德国之声记者Jaafar Adbul Karim在英国脱欧共投后拜访了这些移民，这里是他此行后的内心感受。 (10.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）英国内阁新设立的退欧大臣戴维斯表示，已经生活在英国的约300万来自欧盟国家的移民不会遭到遣送的命运。他说，他会为已生活在英国的欧盟移民以及生活在欧洲大陆的英国公民寻求一个"慷慨的解决方案"。戴维斯还说，如果退欧前有大批移民抵达英国，那么"我们必须设定，某个日期前申请移民的人才能得到居留。"他认为有很多可能性，比如指定一个日期，之前抵英的人能够得到居留权。</p>
-<p>
-戴维斯是退欧阵营里的著名人士，这一点同新首相特雷莎·梅不同。退欧公投前，戴维斯一直在驳斥英国离开欧盟后经济将出现衰退的论调。周日，首相府发表一份声明，称澳大利亚总理特恩布尔（ Malcolm Turnbull）说将尽快同英国敲定建立双边自由贸易区的事宜。首相特雷莎·梅说，这是一个"鼓舞人心的消息"。首相府的声明中，英国方面强调伦敦希望近期内签署这一双边协议，但声明没有提及正式退欧前从法律角度而言英国不允许签署这类的协定。</p>
-<p>
-接受媒体采访时，戴维斯表示将在退欧谈判时坚持强硬立场，他批评了欧盟认为只有在正式退欧后才开启退欧谈判的主张。</p>
-<p>
-英国的移民问题一直是退欧阵营鼓动民众时的主打牌。英国选民中有相当部分对来自波兰以及罗马尼亚等国家的移民劳工充满了怨气。移民问题有可能成为退欧谈判的热点，一方面，伦敦希望保住进入欧洲市场的大门，另一方面，布鲁塞尔则强调，只有英国遵守欧盟4项原则的前提下，才能进入欧洲市场，而4项原则之一是伦敦必须尊重劳动力自由流动的原则。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
