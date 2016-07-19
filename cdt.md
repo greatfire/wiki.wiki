@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3otyfhltvb2vq.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,49 @@
                 <td></td>
                 
         
-        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%A0%B4%E7%A0%B4%E7%9A%84%E6%A1%A5%EF%BC%9A%E7%B2%BE%E8%87%B4%E7%9A%84%E7%88%B1%E5%9B%BD/" target="cdt-mirror">破破的桥：精致的爱国</a>
+</h2>
+<p><p>按以往的经验，反X情绪煽起来闹大以后（X可以是除俄国外任何国家），就该到降温时间了。原先搞煽动的帐号纷纷掉头维稳。</p>
+<p>这事应该蹭热点，但作为网络老手又非常厌倦。18年前，印尼排华，一批学生去了使馆区，当天晚上，政工干部把我等班长们叫过去，传达指示：爱国情绪值得肯定，但要理性爱国。什么是理性爱国？就是专心学习，专心工作。不要上街，政府会处理好这件事的。</p>
+<p>其实我知道他并不关心大家的学习，这学期我们有哪些课他都不知道。更不用说工作，谁失业了找他都没用。重点是后一句话，爱国有条隐蔽的红线，就是网 上嚷嚷可以，但绝不要当真了，玩真格的公共行动是不受欢迎的，那是僭越。我一直认为这条红线还是明说的好，并不是每个人理解力都很好，说实话，写煽动文章 相对容易，每回都能把大家挑逗得不要不要的，可到了降温的时候，文章就不好写了，很累，特考验写作功力。这很好理解，你吼着吼着突然怂掉了，让大声助威的 人怎么转弯？</p>
+<p>这几天降温文章集中发布，官方民间都有。我翻了少许，不够到位，还是老一套，比如围堵肯德基，很多人觉得不舒服，就污蔑这些年轻人是无脑闹事，这不 是事实。他们当然是有脑的。堵肯德基的门，拍摄就餐者，这并不是“热血上头”，他们在美国就不会这么做，因为警察会抓。他们围观拍照骚扰甚至砸玻璃，但并 不会砸掉自己拍照用的iPhone，有人用的是Android手机？那也没差，芯片是高通的操作系统是Google的，都是美国公司。</p>
+<p>还有很多公众号翻出当年用U型锁砸车的蔡洋，感慨他的无知和冲动。错啦，媒体没告诉你的是，那年西安反日上街砸车砸店放火，到处都是警车，而那些警 车全是日本车。“热血上头”的人群呼啦啦地绕过一辆接一辆日本产警车，就跟没看见一样，直奔市民的车和店而去。连韩国和香港的店都被连累砸了，警车没事 儿。你说蔡洋那么爱国，他会拿U型锁砸一辆丰田警车吗？我担保他不会，哪怕警车浑身上下写满了“日货”两个字，他也不会“无知和冲动”，如果是军车那就更 不会了，他只会说这军车省油又漂亮。</p>
+<p>我总是觉得，现在网上交流成本很高。一些人愿意看我的文章，是因为我说话直截了当。国家鼓励爱国，但这是有条件的。不要上街，万一忍不住了，别超过 三天，情况实在特殊的话，也千万别超过五天。老网民都知道，却不给新人传授经验，不好。爱国最推荐的方式就是在网上喷，用口水淹没敌人，比如荷兰海牙的仲 裁法院判了菲律宾递的案子，我们就喷死苹果和肯德基让他们见识一下。当然，口水到底有没有力量，除了要看攻击对象外，还要看权力愿不愿意出手。有共青团帮 忙发帖，赵薇就完蛋了。否则这些口水屁都不是，只能影响卖菲律宾香蕉的淘宝店主——放心，它们不会烂掉，只会换个产地标签卖给你们。同样的事情几个月前发 生在俄罗斯，禁止进口的土耳其水果，店主们换了个克罗地亚标签继续卖。</p>
+<p>现在真是内容创业的好时代。“一点都不能少”创造了微博转发记录，各路铁血帐号也蹭到了无数10万+。试想，几年前，anticnn还赚不到钱差点 关门呢。十几年前新疆划界时，你要想说什么“一点也不能少”，别说转发了，直接喝茶受教育去吧。要搁五十年前，送白龙尾岛加小半个北部湾，送白头山加鸭绿 江出海口的时候，你要是胆敢说什么“一点也不能少”，还不得牢底坐穿。我不愿意在此列举那少掉的一条条，一块块，一片片，很没意思，大家又不是不知道，只 是视而不见罢了。</p>
+<p>大家这两个月应该被朋友圈的新老谣言刷屏了吧：</p>
+<p>菲律宾急了，仲裁法院不敢判！</p>
+<p>六十多个国家支持中国立场！</p>
+<p>邓小平发话：菲律宾离中国也很近！</p>
+<p>中国发朋友圈，一点也不能少！俄国印度点赞！（这标题黑得都伸手不见五指了，可评论一片叫好）</p>
+<p>仲裁法庭法官居然全是日本人！</p>
+<p>不了解亚洲的欧洲法官能作出什么像样裁决？！</p>
+<p>腐败曝光，法官收了菲律宾的钱！</p>
+<p>中国南海演习，美国慌神了！</p>
+<p>激战告捷，中国击沉华盛顿号航母！</p>
+<p>……</p>
+<p>管理部门给网络和媒体立了很多规矩，什么造谣转500次拘留啊，造谣多了还拉上央视认罪呢。但所有人都明白，除了某些领域，其他地方随便怎么造谣都行。网民爽了，自己赚了，上头乐了，堪称人人得利。前几天网民造谣不力，官媒还得赤膊上阵。</p>
+<p>在这种日子，稍微像点样的自媒体都会对这个话题沉默，有些人养气功夫不好，修炼不够，比如我，前两天实在憋不住，说了两句。不是因为被这些信息骚扰。要避免这些信息对我来说很简单，把长辈们分个组，不看就行了。我不能忍受的是联合国中文官微在那里为这股潮流推波助澜：</p>
+<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/56fc0caagw1f5zh3pnijbj20gm0ejtc8.jpg?resize=551%2C482" alt="56fc0caagw1f5zh3pnijbj20gm0ejtc8" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/56fc0caagw1f5zh3pnijbj20gm0ejtc8.jpg?w=598 598w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/56fc0caagw1f5zh3pnijbj20gm0ejtc8.jpg?resize=300%2C262 300w" sizes="(max-width: 551px) 100vw, 551px" data-recalc-dims="1"><br>
+联合国中文官微的谣言</p>
+<p>对这条微博，我回复说：</p>
+<p>今天是中文网络污染史上值得纪念的一天。联合国中文微博控号者暗示称 1.常设仲裁法院不是正规国际机构。2.1899年建立的常设仲裁法院是1922年建立的常设国际法院外包出去的莆田系。3.1913年建成的和平宫是建设者们为了预知9年后成立的国际法院建造的。</p>
+<p>联合国中文微博这段话里有几个错误，仲裁法院权威不次于国际法院，“莆田系”来指代仲裁法院不妥。和平宫系为仲裁法院建造，而非国际法院。两者都是 “租客”，国际法院和仲裁法院一样，每年都须缴纳款项，而并非什么“捐款”。之后它又发了几条莫名其妙的微博，什么仲裁法院不隶属联合国，和国际法院无关 等等（都是完全没有靶子的废话）。然而这一系列的微博，用意很明显，就是贬低仲裁法院，由联合国中文官微发表，匪夷所思。</p>
+<p>我发表那几条回复之后，当然炸锅了。跑过来骂几句的可以理解。但有些人非得写长文，说什么莆田系不代表不正规无信誉云云，瞪大眼睛，愣是装作看不见 充斥着“野鸡法院”、“草台班子”、“冒牌机构”的各种评论与媒体报道。对此我只能摇头，有话不肯直说，交流成本太高。还有些人反驳说，关键问题不在于法 院有没有权威，而是它到底能不能判，判了有没有效力。这些问题我不愿回答，媒体上专家们说得云山雾绕的，不用去听，你拿着海洋法公约仔细读一遍，都有很明 确的答案，真正的问题是，你愿不愿意接受这些答案。我相信问这些问题的人连判决都没有看过，他们只对表态感兴趣。</p>
+<p>有人觉得真伪不重要，大家就是图个乐子，贬低敌人，相互打气。反正国际法是个“软法”，无强制力，不执行就是废纸一张，武力才是一切。这话有正确的 地方，置之不理别人拿你没办法，但并不意味着没有“成本”。与几十年前不同，时代已经变了，新的国际秩序和规范逐步形成，使用武力的代价越来越大。我可以 预言一下：中国依然会选择谈判，谈判结果与判决结果不会有多大差异。</p>
+<p>联合国的中国政府雇员们写个微博，改点网页，配合一下宣传，有什么看不惯的呢？因为信息污染。中文网络上的信息污染已经很严重了，人的正确判断，建 立在准确信息之上。无知只能导致被煽动时的极度自负，与被现实击碎时的极度自卑。这是中国几十年来吃过无数亏之后的金玉良言。以前，微博上还有各国严肃媒 体的中文版，给大家提供参考，现在删的删封的封，所剩无几。以前，凤凰卫视还能提供一些过线的资讯，现在已经自我审查到与其它门户与电视台毫无二致。原本 它们还能起到一些破除信息污染的作用，现在都被舆论一律的追求压倒了。现在，联合国的中方人员也这么干，中文网络还剩几分可信信息呢？</p>
+<p>目前的网络氛围，已经糟糕到连今日头条这个著名的谣言集散地的管理人员都发文表示担忧的地步。自媒体选择战场，不停投喂假消息，吸引那些期待天天被 假消息喂饱的粉丝，这些粉丝带来的利益又令自媒体欲罢不能，真消息不能报，怕触怒粉丝，假消息喂得越多越停不下来，如同吸毒一般。这深刻诠释了什么叫自欺 欺人、饮鸩止渴。有些人觉得，平头老百姓，信谣无所谓。只要能制定和执行国家政策的高层不信就行了嘛，他们还有内参呢。其实，正好相反，高层掌权者同样是 信息污染的重要受害者。这个今后再专文详述。</p>
+<p>《走向共和》中，慈禧看完义和团的神功表演，感慨“民气可用”。“刀枪不入是假的，可那一条条精壮的汉子是真的呀”。她完全没有预料到，满清官方提 携、鼓励与默许这群谣言神棍活动，会对社会造成有多大的危害。朝廷奏折是假的，社会舆论是假的，连人们的态度都是假的。个个喊着“扶清灭洋”，实则男盗女 娼。演习时刀枪不入，上阵一溃千里。汉子们再精壮又有什么用呢？在这个大舞台下，每个人都是精致的爱国者。</p>
+<hr><p><small>© 正能量 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%A0%B4%E7%A0%B4%E7%9A%84%E6%A1%A5%EF%BC%9A%E7%B2%BE%E8%87%B4%E7%9A%84%E7%88%B1%E5%9B%BD/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%89%E6%97%A8%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">奉旨爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%9C%E7%BD%91%EF%BD%9C%E5%82%85%E6%A1%93%EF%BC%9A%E8%A2%AB%E6%8A%9B%E5%BC%83%E7%9A%84%E7%88%B1%E5%9B%BD%E7%BE%A4%E4%BC%97/" target="cdt-mirror">东网｜傅桓：被抛弃的爱国群众</a>
 </h2>
 <p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x96pb2nfj20zk0qo0xx.jpg?resize=550%2C413" alt="6a80bfcdjw1f5x96pb2nfj20zk0qo0xx" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x96pb2nfj20zk0qo0xx.jpg?w=690 690w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x96pb2nfj20zk0qo0xx.jpg?resize=300%2C225 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
@@ -772,145 +812,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AE%B5%E5%AD%90
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%9C%89%E7%97%85%E8%A6%81%E8%AF%BB%E4%B9%A6-%E8%BF%99%E4%BA%9B%E4%BA%BA-%E7%88%B1%E5%9B%BD%E6%88%90%E8%B4%BC/" target="cdt-mirror">有病要读书 | 这些人 爱国成贼</a>
-</h2>
-<p><p>中国是惯有那种聪明的暴徒的。</p>
-<p>平日里，他们受惯上司老板或学校家长欺压，自卑怯懦，不敢稍有反抗。</p>
-<p>一旦有了朝廷暗示或默许，或受鼓惑的从众心理，纠集成众，便手持刀枪向羸弱的一方，假以虚妄的爱国口号，私刑暴力，无所不用其极。</p>
-<p>这样的暴徒，便是低配版爱国贼源源不断的生力军。</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640OBW3SG3B.jpg?resize=529%2C568" alt="640OBW3SG3B" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640OBW3SG3B.jpg?w=529 529w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640OBW3SG3B.jpg?resize=279%2C300 279w" sizes="(max-width: 529px) 100vw, 529px" data-recalc-dims="1"></p>
-<p>然而，低配版的爱国贼，平时散落社会各处，是跟我们一样的普通人，欲单独行“爱国”之实，是要受法律制裁的。</p>
-<p>便应运而生了一群高配版的爱国贼。他们利用忠君爱国，爱党爱人民的说教引导和控制着低配版的爱国贼。</p>
-<p>和平的时候，这些低配版爱国贼是他们牟利的工具；真要有了战乱，这些低配版的爱国贼便是他们的替死鬼。</p>
-<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640Q9CB49OF.jpg?resize=242%2C220" alt="640Q9CB49OF" data-recalc-dims="1"></p>
-<p>这样的例子，是很多的。在中国历史上，有义和团，红卫兵。在8年前，有围攻家乐福。在4年前，是钓鱼岛游行，砸了大批的日系车。不久前，是南海仲裁引发的一系列舆论。</p>
-<p>低配版的爱国贼一般据有如下特征，才会被高配版的爱国贼煽动，纠集起来的。</p>
-<p>1，无知</p>
-<p>没有基本的政治文化经济常识；情绪一上来，思维逻辑基本为零；对历史选择性了解，对现实选择性忽略，对国际关系国际形势一无所知。也闹了不少的笑话，比如，反法去砸了沃尔玛，背心写着抵制日货，脖子上却卦着佳能相机。</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6401JWIJ0VT.jpg?resize=421%2C394" alt="6401JWIJ0VT" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6401JWIJ0VT.jpg?w=421 421w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6401JWIJ0VT.jpg?resize=300%2C281 300w" sizes="(max-width: 421px) 100vw, 421px" data-recalc-dims="1"></p>
-<p>2，选择性</p>
-<p>只会选择最安全最无害的形式来爱国，来获得道德快感。这就是为什么他们一定要纠集成众才会“爱国”。比如钓鱼岛事件义愤填膺，撸起袖子就要去捐躯，路上遇见小偷偷包都不敢声张。</p>
-<p>3，双重标准</p>
-<p>爱国贼们永远立场先行，情感大于理智，站队高于道理，同样的事情，自己别人干，那是两回事，国内和国外干，又是两回事，双重标准用的无比娴熟。</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640DDDQZDGI.jpg?resize=500%2C333" alt="640DDDQZDGI" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640DDDQZDGI.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640DDDQZDGI.jpg?resize=300%2C200 300w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></p>
-<p>4，抱团</p>
-<p>爱国贼们其实是很胆小的生物，不过一旦他们处在群体中，就能让自己的情绪和暴戾十倍百倍的散发出来，融入群体让他们产生了一种很虚幻的“强大感”，法不责众，这个时候，人，就变成了动物。</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640PFB8HC2H.jpg?resize=500%2C375" alt="640PFB8HC2H" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640PFB8HC2H.jpg?w=576 576w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640PFB8HC2H.jpg?resize=300%2C225 300w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></p>
-<p>5，虚伪</p>
-<p>很多爱国贼不是蠢，是坏。喜欢全世界所有的穷国，喜欢朝鲜、喜欢恐怖分子。但绝不肯移民去这些国家。痛恨西方的那些帝国主义国家，提到就一副不共戴天的样子，满口民族大义，一肚子个人算计，虚伪得一塌糊涂，不得不上这个图，一个绝妙的例子。</p>
-<p>这是凤凰卫视在911发生十周年对中国民众的随机采访截图。</p>
-<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640VLHGUEKX.jpg?resize=440%2C2104" alt="640VLHGUEKX" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640VLHGUEKX.jpg?w=440 440w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640VLHGUEKX.jpg?resize=63%2C300 63w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640VLHGUEKX.jpg?resize=214%2C1024 214w" sizes="(max-width: 440px) 100vw, 440px" data-recalc-dims="1"></p>
-<p>6，惯用宏大叙事消灭个体自由，侵犯私人权利。</p>
-<p>在爱国贼眼里，个人自由，私有产权，在所谓的“国家民族大义”面前，就是个屁！</p>
-<p>7，情绪化</p>
-<p>极易被煽动，没有独立判别能力。很容易就成为了上位者手里的枪。</p>
-<p>那么高配版的爱国贼又有什么特征呢？</p>
-<p>广义上讲，在一切公众平台上高喊爱国口号的都是高配版的爱国贼。</p>
-<p>远的说有慈禧利用义和团，孙中山的爱国公债，近一点有高喊抗日而只为保存实力的各路军阀。</p>
-<p>看看现在这帮做爱国生意的高配版爱国贼们，无论是理论水平还是姿势水平跟前辈比，还真的是相差甚远。</p>
-<p>爱国不是美德，也不是义务。爱国只是一种出于自身利益考量而做出的理性选择，是一种自发的本能。非要把爱国扯上道德的，不是无知就是无耻。而动辄把爱国挂在嘴边的，不是在做生意就是想做生意。</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2EQf7.jpg?resize=500%2C889" alt="2EQf7" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2EQf7.jpg?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2EQf7.jpg?resize=169%2C300 169w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2EQf7.jpg?resize=576%2C1024 576w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></p>
-<p>比如现在的一些社交平台上的艺人，和营销号。</p>
-<p>总结他们的言论，一般具有但不限于以下特征：</p>
-<p>1.时常高喊爱国口号，生怕别人不知道自己“爱国。”</p>
-<p>2.喜欢给人扣“卖国贼”之类的帽子。</p>
-<p>3.以别人的的言论、爱好、交际、车型、立场、家庭成员、取向等作为是否爱国的判断标准。</p>
-<p>4.喜欢划阵营，占领“爱国”的道德制高点，坚守“反对我就是不爱国”的论调。</p>
-<p>成功例子则有《那年那兔那些事》的林超</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640AU8NC6EI.jpg?resize=550%2C322" alt="640AU8NC6EI" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640AU8NC6EI.jpg?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640AU8NC6EI.jpg?resize=300%2C176 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640AU8NC6EI.jpg?resize=80%2C48 80w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p>相较于其他高配版爱国贼只会假大空地威胁他人打嘴炮，林超是最接地气的，他不是第一个把腐萌文化融入爱国生意的，但却是他把腐萌爱国生意发扬光大的。</p>
-<p>林超抄袭了野风之狼的故事和小白兔爱喝大骨汤的设计，创造了爱国主义题材那兔系列漫画，借此快速吸纳粉丝。后推出了那兔动画和手游，依靠第一集的高点击量，冲上B站榜首，虽然那兔手游质量惨不忍睹，光荣登上过最奇葩手游榜，但这些都挡不住粉丝的情怀和热情。</p>
-<p>失败的例子则有黄安</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6402YQUZFB0.jpg?resize=500%2C542" alt="6402YQUZFB0" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6402YQUZFB0.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6402YQUZFB0.jpg?resize=277%2C300 277w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></p>
-<p>一个过气的艺人，也是一个精明的生意人，嗅到爱国这门生意的巨大利润，国内的低配爱国贼们又那么耿直，他们才不管你的歌唱的怎么样，你的戏演的怎么样，你的人品怎么样，只要你是爱国的。</p>
-<p>但由于理论水平太差，插入的姿势也是时机不对，才在微博喊几嗓子，就被人八出来曾经帮李登辉竞过选，帮陈水扁站过台，然后就没有然后了。</p>
-<p>一个最近的例子则是咪蒙</p>
-<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6400S8YELAD.jpg?resize=500%2C375" alt="6400S8YELAD" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6400S8YELAD.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6400S8YELAD.jpg?resize=300%2C225 300w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></p>
-<p>// <![CDATA[<br>
-window.__nonce_str = "MOONSAFE_NONCE_1468468812"<br>
-if (location.href.indexOf("safe=0") == -1 && window.__nonce_str && location.href.indexOf("http://")==0) {<br>
-	window.__moonsafe_csp_offset || (window.__moonsafe_csp_offset = 18);<br>
-	document.write('’);</p>
-<p>}<br>
-// ]]>// // // <![CDATA[<br>
-var MutationObserver = window.WebKitMutationObserver||window.MutationObserver||window.MozMutationObserver;<br>
-var isDangerSrc = function(src) {<br>
-    if(src) {<br>
-        var host = src.match(/http(?:s)?:\/\/([^\/]+?)(\/|$)/);<br>
-        if(host && !/qq\.com(\:8080)?$/.test(host[1]) && !/weishi\.com$/.test(host[1])) {<br>
-            return true;<br>
-        }<br>
-    }<br>
-    return false;<br>
-}<br>
-var ishttp = location.href.indexOf("http://")==0;<br>
-if (location.href.indexOf("safe=0") == -1 && ishttp && typeof MutationObserver === 'function' && location.host == 'mp.weixin.qq.com') {<br>
-    window.__observer_data = {count:0, exec_time: 0, list:[]};<br>
-    window.__observer = new MutationObserver(function(mutations) {<br>
-        // 统计触发的次数<br>
-        window.__observer_data.count++;<br>
-        var begin = new Date(), deleteNodes = [];<br>
-        mutations.forEach(function(mutation) {<br>
-            var nodes = mutation.addedNodes;<br>
-            for (var i = 0; i < nodes.length; i++) {<br>
-                var node = nodes[i];</p>
-<p>                if (node.tagName === 'SCRIPT') {<br>
-                    var scriptSrc = node.src;<br>
-                    if(isDangerSrc(scriptSrc)) {<br>
-                        window.__observer_data.list.push(scriptSrc);<br>
-                        deleteNodes.push(node);<br>
-                    }</p>
-<p>                }<br>
-            }<br>
-        });<br>
-        for(var i=0; i<deleteNodes.length; i++) {<br>
-            var node = deleteNodes[i];<br>
-            node.parentNode.removeChild(node);<br>
-        }<br>
-        window.__observer_data.exec_time += (new Date() – begin);<br>
-    });<br>
-    window.__observer.observe(document, {subtree: true, childList: true});<br>
-}<br>
-(function() {<br>
-    if (location.href.indexOf("safe=0") == -1 && Math.random()// “, “<“, “<", "&", "&", "¥", "¥"];<br>
-        if (encode) {<br>
-            replace.reverse();<br>
-        }<br>
-        for (var i=0,str=this;i< replace.length;i+= 2) {<br>
-             str=str.replace(new RegExp(replace[i],'g'),replace[i+1]);<br>
-        }<br>
-        return str;<br>
-    };</p>
-<p>    window.isInWeixinApp = function() {<br>
-        return /MicroMessenger/.test(navigator.userAgent);<br>
-    };</p>
-<p>    window.getQueryFromURL = function(url) {<br>
-        url = url || 'http://qq.com/s?a=b#rd';<br>
-        var query = url.split('?')[1].split('#')[0].split('&'),<br>
-            params = {};<br>
-        for (var i=0; i这些人，爱国成贼<!-- [if lt IE 9]>--></p>
-<p>// </p>
-<div>
-<div>
-<div>
-<div>
-<div>
-<p>本来在鸡汤领域混的风生水起的咪蒙，因太想抓热点，导致画风突变，刚刚骂了贱人，转眼自己就做了贱人。明明说过爱国不是一种单恋，而是一种兽交。却又写了《永远爱国，永远热泪盈眶》。详情可以参见公众号昨天推送的文章<a href="http://mp.weixin.qq.com/s?__biz=MzIzNzI1OTc0NA==&mid=2650097269&idx=1&sn=900e340865a828ab169543507c2638e5&scene=21#wechat_redirect" target="_blank">《咪蒙牌辣鸡汤：与其教育傻逼，还不如赚他点钱呢》</a>。</p>
-<p>真正的爱国者，不会把爱国当作自我炫耀的工具，这就好比孝顺父母的人不会出门见人就跟人炫耀自己的品德，这样是很无趣也很无理的。</p>
-<p>爱国的人，应该知道这个国家真的需要什么，缺少什么。民粹这一套东西在这个时代还被拿出来宣传是很可悲的，这些人不是坏就是蠢。</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%9C%89%E7%97%85%E8%A6%81%E8%AF%BB%E4%B9%A6-%E8%BF%99%E4%BA%9B%E4%BA%BA-%E7%88%B1%E5%9B%BD%E6%88%90%E8%B4%BC/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90/?category=18271" rel="tag">知识分子</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E7%94%B1%E6%B4%BE/?category=18271" rel="tag">自由派</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -922,7 +823,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dew9ckzjyt2gn.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3otyfhltvb2vq.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -932,5 +833,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
                 <td></td>
                 
         
-        <td><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
