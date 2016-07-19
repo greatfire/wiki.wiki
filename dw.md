@@ -91,7 +91,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”宣称对德火车袭击事件负责</a>
 </h2>
@@ -315,7 +315,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSCH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：没有别的爱，只有中共</a>
 </h2>
@@ -792,7 +792,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“绝对的安全是乌托邦式的幻想”</a>
 </h2>
@@ -1280,7 +1280,7 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRCc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾一游览车自撞起火 大量陆客伤亡</a>
 </h2>
