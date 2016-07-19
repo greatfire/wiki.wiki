@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2tnzki5qovk8o.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,34 @@
                 <td></td>
                 
         
-        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%9C%E7%BD%91%EF%BD%9C%E5%82%85%E6%A1%93%EF%BC%9A%E8%A2%AB%E6%8A%9B%E5%BC%83%E7%9A%84%E7%88%B1%E5%9B%BD%E7%BE%A4%E4%BC%97/" target="cdt-mirror">东网｜傅桓：被抛弃的爱国群众</a>
+</h2>
+<p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x96pb2nfj20zk0qo0xx.jpg?resize=550%2C413" alt="6a80bfcdjw1f5x96pb2nfj20zk0qo0xx" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x96pb2nfj20zk0qo0xx.jpg?w=690 690w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x96pb2nfj20zk0qo0xx.jpg?resize=300%2C225 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
+<p>截至18日晚间，大陆共有十一个城市抵制肯德基。像异见人士常做的那样，他们拉着爱国的横幅，围堵餐厅，滋扰食客。爱国群众与警察出现推搡，不服从驱赶。</p>
+<p>从网络空间蔓延到线下爱国，南海仲裁以来被放大的爱国声浪进入了微妙的阶段。那些在之前肯定甚至怂恿爱国分子围堵肯德基麦当劳的，从胡锡进到共青团中央，以及许多五毛大V，调转枪口，一致谴责抵制肯德基的爱国群众，痛骂他们。</p>
+<p>这是非常有意思的爱国反转剧。我们可以观察到，网上嘴炮爱国可以，可一旦爱国群众被点燃，到肯德基前宣示主权，这些始作俑者反而熄火了，这是怎么回事？</p>
+<p>概括起来说，是这些鼓动爱国的意见领袖们害怕了。他们生怕和爱国群众扯上关系，更惧怕舆论将他们看作发动抵制的领导者。说到底，是怕当局清算，所以切割爱国群众以自保。</p>
+<p>这帮口头爱国者活跃的地方是网络，但是经过半个多月的爱国鼓噪，他们在攻打赵薇之后，突然发现爱国形势超出了预期，超出了他们控制范围。更关键的是，当局并不鼓励这种爱国鼓动，反而不再默许，风向已经变了，不同往常。</p>
+<p>尤其是，当爱国群众走上街头后，他们的行为变成了准游行。对当局来说，群众聚集街头是很敏感的事情。除非当局亲自组织，控制节奏，否则绝对不会让街面上涌现大量人群。这是当局深为忌讳的地方，爱国派的鼓吹者没有料到这个情形。因此，他们必须要向后收缩。</p>
+<p>但是，向后收缩是有代价的。一个是之前的爱国鼓吹覆水难收，都在网络空间留下足够证据。二是推得太干净，以后就很难再在爱国议题上立足。所以，这是一个相当难堪的局面，爱国极左派既要看当局眼色，又要保持身段，姿势就很难看。甚至把爱国群众污蔑为公知发动的，这种顾头不顾腚的说辞很没有说服力，但符合他们的流氓习性。</p>
+<p>由此看来，有一些值得注意的问题，可以在本次所谓爱国行动中看出来。</p>
+<p>首先，在南海仲裁问题的舆论上，团中央为首的五毛阵营没有听招呼，而是继续用这个题材显示发动舆论战的能力，从而没能与党魁代表的政策及低调应对路线相一致，令后者相当被动，制造了外交问题的内政化的挑战。</p>
+<p>其次，线上爱国与线下爱国是根本不同的，即使是共青团中央也无法控制爱国形势的进程。这从一个侧面可以证实，团中央在舆论引导上无非是狐假虎威，其实并无足够杀伤力。人们之所以畏惧被指为不爱国，还是因为恐惧心态使然。</p>
+<p>再次，经过这么多年意识形态的精心及大胆培育，爱国群众的心理培植相当成功，但也导致另一个问题，那就是爱国群众不再仅仅听号令，有时也会擅自出场，不听从安排，不服从管制，变成街头上一股桀骜不驯的力量，进而挑战既有的维稳秩序。</p>
+<p>最后一点，被动员起来的群氓显示了某种不可控制的趋势与潜力，它是双刃剑。估计从警察在驱赶肯德基前的群众中，可以积蓄这种反向的认知，足够让当局起疑心和戒心。</p>
+<p>当然，当局豢养的爱国打手尚未露出真容，这次抵制肯德基事件只是崭露头角，但以当局学习维稳的能力来说，既要防止右，更要防止左，这个教训估计会在相当长时间内影响当局对意识形态的判断。从某种意义上说，共青团中央、胡锡进、五毛党之流“不可信”的印象，只怕已经建立起来，不断地在当局维稳格局中强化。</p>
+<p>总之，本次爱国行动的输家恰恰是那些在网上鼓动最厉害的极左势力。他们本想火中取栗，在爱国舆论中收割利益，但因为用力过猛，也因为爱国群众独自行动，打乱了整个美好设想，暴露了极左爱国派的深层用心。这等于是搬起石头砸自己的脚。</p>
+<hr><p><small>© 正能量 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%9C%E7%BD%91%EF%BD%9C%E5%82%85%E6%A1%93%EF%BC%9A%E8%A2%AB%E6%8A%9B%E5%BC%83%E7%9A%84%E7%88%B1%E5%9B%BD%E7%BE%A4%E4%BC%97/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%95%9C%E5%A4%96%EF%BD%9C%E6%88%91%E7%9A%84%E5%90%8D%E5%AD%97%E6%98%AF%E8%AD%A6%E9%95%BF%EF%BC%9A%E7%88%B1%E5%9B%BD%E8%80%85%E7%82%AE%E7%81%B0%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/" target="cdt-mirror">【麻辣总局】我的名字叫警长：爱国者炮灰使用指南</a>
 </h2>
 <p><p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640-2.jpg?resize=550%2C427" alt="640" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640-2.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640-2.jpg?resize=300%2C233 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><br>
@@ -886,114 +911,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%AF%B4%E4%B8%80%E4%B8%8D%E6%98%AF%E4%BA%8C-%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90/" target="cdt-mirror">说一不是二  | 杨争光：“知识分子”</a>
-</h2>
-<p><h2><img src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmibE0iaMDeU7oKCGD8DgNQX0ibM9ZF5FDO9KKvtCUAKROKQqWJ4tTq5T0w/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1" data-s="300,640" data-type="jpeg" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmibE0iaMDeU7oKCGD8DgNQX0ibM9ZF5FDO9KKvtCUAKROKQqWJ4tTq5T0w/0?wx_fmt=jpeg" data-ratio="1.2284172661870503" data-w=""></h2>
-<div>
-<p>1895年1月，德雷福斯被当众革除军职</p>
-<section><section><section><section><section><section><section><section><strong>题记：</strong></section><section> 这一篇文字，是阅读法国人雷吉斯·德布雷演讲记录稿后的所思与所想，和《孔子不是“丧家狗”》一样，是从笔记本里挪出来的，当然，做了一些修整。</section></section></section></section></section></section></section></section><section><section><section><section></section><section><section>壹</section></section><section></section></section></section></section><blockquote><p>知识分子有它的历史，但却是一个新词，它出现在法国，在1898年的德雷福斯案件期间《震旦报》的一篇宣言里——所谓德雷福斯案件，简单来说就是公开抗议一个无辜的人被宣判。</p>
-<p>——雷吉斯·德布雷</p></blockquote>
-<p>在西方，先有知识分子的存在和漫长的成长历史，后有其名。</p>
-<p>中国的政治史、思想史和文化史中，有这样的存在么？比如，苏格拉底式的人物及其作为？大概没有。</p>
-<p>中国式的知识分子应该是有的。比如：春秋战国时的诸子百家。那个时候，有中国式知识分子生存的土壤和空气。后来似乎没有了。有源头，却断流了，没有传承的历史——我说的是自由思想的精神传承。</p>
-<p>有的是“达则兼济天下，穷则独善其身”的“仁人”、“君子”。</p>
-<p>当然，这也是一种传承。</p>
-<p>“达则奴才，穷则精神自慰”是其另一种表述——这并不刻薄。</p>
-<p><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJDQzA1MTVGNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJDQzA1MTYwNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkNDMDUxNUQ2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkNDMDUxNUU2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6p+a6fAAAAD0lEQVR42mJ89/Y1QIABAAWXAsgVS/hWAAAAAElFTkSuQmCC" data-s="300,640" data-type="jpeg" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmdJBxRyAUXuKDxxBRiayUdMdCPjXPu0yEZy4OVMjMpShTTibgic26qF6icw/0?wx_fmt=jpeg" data-ratio="0.6816546762589928" data-w=""></p>
-<p>孔子周游列国</p>
-<section><section><section><section></section><section><section>贰</section></section><section></section></section></section></section><blockquote><p>具体来说，‘知识分子’这个新词是在政治对抗，对立的背景中出现的。</p>
-<p>——雷吉斯·德布雷</p></blockquote>
-<p>孔子终其毕生的努力，周游列国，不过是要寻找“主人”，做“家狗”。</p>
-<p><strong>“知识分子”是不惜甘做“野狗”的。</strong></p>
-<p><strong>没有完美无缺的秩序。面对现存秩序，“对抗”是“知识分子”的基本立场，但不是唯一的立场，比如：预警。</strong></p>
-<p><strong>“知识分子”，不管在体制内还是体制外，他不是现存秩序的“附庸”，更不是秩序中既得利益者的“共谋”，他是现有秩序的变量，“不稳定因素”。他的立足点是社会的公平和正义。是人类精神和道德的提升和进步。</strong></p>
-<p>孔子没找到主人，终于做先生,教学生了。</p>
-<section><section><section><section></section><section><section>叁</section></section><section></section></section></section></section><blockquote><p>知识分子和传统意义上的文人，哲人是不一样的，就像弗朗索瓦.于连说的，中国的道家，其实没有很多想法，不会表明态度。他们主要关注的是自然。而儒家意义上的文人，是服从于君主的权利，满足于君主的选择。和这种天人合一的官僚主义文人统治的传统比起来，欧洲的知识分子更多的是用笔和自己的思想进行干预，往往没有得到政府公开的许可，就像萨特说的，知识分子是管闲事的人。</p>
-<p>——雷吉斯·德布雷</p></blockquote>
-<p>中国的“仁人”、“君子”是官僚政治体制中人，或努力要成为官僚政治体制中人。被体制剔出去的，甘做“野狗”的少有。“处江湖之远则忧其君，居庙堂之高则忧其民”，是其自我贴金式的表述。其实是有牢骚的，不让做奴才之后的牢骚。从一部绵长的文学史中就可以看出，闪光的精神和才情大都是奴才的才情。</p>
-<p> </p>
-<p>萨特的“管闲事”和鲁迅所说的文人的“帮闲”和“帮忙”是不同质的。</p>
-<p>中国没有或少有“管闲事的人”。</p>
-<p>中国的读书人信的是“一心只读圣贤书”，因为“书中自有黄金屋，颜如玉”。有了黄金屋和颜如玉的时候，也就是体制中人，自家人了。</p>
-<p><strong>在相对健康的体制中，成为“自家人”不是问题。问题在于，成为自家人以后的丢失自己，或放弃自己，做奴才，当太监。</strong></p>
-<p>对于萨特所说的“闲事”，我们大多是“各人自扫门前雪，不管他人瓦上霜”。</p>
-<p><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJDQzA1MTVGNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJDQzA1MTYwNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkNDMDUxNUQ2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkNDMDUxNUU2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6p+a6fAAAAD0lEQVR42mJ89/Y1QIABAAWXAsgVS/hWAAAAAElFTkSuQmCC" data-s="300,640" data-type="jpeg" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmaseibn12vOUMQulRwsc0VXkRAf8Wc2pdXRYhnrYBCZJ8tJfMFPlNuXQ/0?wx_fmt=jpeg" data-ratio="0.6384892086330936" data-w=""></p>
-<p>读书，成为知识人，然后成为官僚，就是所谓的“修身齐家治国平天下”。这是中国读书人的基本路径，至今没有改道。</p>
-<p>而且，有丰厚牢固的民间基础。“公务员”成为求职热门，不仅是因为求职者，更在于求职者的父母。</p>
-<p>没有开放、自主的人民，就不可能有真正自主开放的社会和国度。</p>
-<p> </p>
-<p><strong>国家掌握了全部资源，知识分子就失去了生存的土壤。读书人的“独善其身”也实在是无奈的一种选择——但不能贴金。被迫选择并不丢人，丢人的是在自慰的同时，掩护“被迫”。</strong></p>
-<section><section><section><section></section><section><section>肆</section></section><section></section></section></section></section><blockquote><p>我们能够从历史中得到什么样的教训呢？就是知识分子与政治权力是一种反比例关系……在中国的国家政权最强的时候，知识分子就变成了臭老九。</p>
-<p>——雷吉斯·德布雷</p></blockquote>
-<p>在变成“臭老九”之前，几十万读书人已进了劳改农场，其中绝大多数不是“知识分子”，而是知识人，被误判了。</p>
-<p><strong>但读书人、“知识分子”变臭，是从这里开始的。先是“被臭”，然后是“自臭”，且不知其“臭”，或虽知其“臭”却按耐不住，一味的继续“臭”，于是就越来越“臭”。是人都知道的。</strong></p>
-<p><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJDQzA1MTVGNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJDQzA1MTYwNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkNDMDUxNUQ2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkNDMDUxNUU2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6p+a6fAAAAD0lEQVR42mJ89/Y1QIABAAWXAsgVS/hWAAAAAElFTkSuQmCC" data-s="300,640" data-type="jpeg" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmibUBFz3b2WGYjmR7vCOZOJA5RvFHr0Sdq1qN2ia7OTg0ZgLMcuHklDnA/0?wx_fmt=jpeg" data-ratio="0.658273381294964" data-w=""></p>
-<p>法国启蒙运动</p>
-<section><section><section><section></section><section><section>伍</section></section><section></section></section></section></section><blockquote><p>法国历史学家托克维尔在《旧制度与大革命》一书中……认为，当一个旧的政治制度和一个新的价值系统之间不兼容的时候，权力与权威相分离，社会就会进入有震荡强度的变革时期。</p>
-<p>我们注意到，往往都是知识分子发动并掀起革命，但不管是资产阶级革命或社会主义革命，这些革命者们马上就会回过头来攻击知识分子。</p>
-<p>——雷吉斯·德布雷</p></blockquote>
-<p>这是革命获得政权之后的需要，西方和中国是一样的。</p>
-<p>不一样的是，西方的革命在政权建立过程之后并未停止，“这些胜利的起义者，他们最初总是通过受到教育的人来进行整治反抗，但最终他们又会取消所有的知识反抗的可能性。这就是为什么革命进入第二阶段时，总是会要建立起一个法治国家，把国家建立在社会力量的公开和制衡的基础之上。”</p>
-<p>中国没有这样的革命的第二阶段。知识反抗的归宿是，要么被“招安”，要么被消灭。</p>
-<p><strong>强权需要的是拥护和维护，而不是“制衡”。也不允许“制衡”。</strong></p>
-<section><section><section><section></section><section><section>陆</section></section><section></section></section></section></section><blockquote><p>1919年的五四运动在中国确实是让传统的文人士大夫的变化，使他们成为西方意义上的知识分子。</p>
-<p>——雷吉斯·德布雷</p></blockquote>
-<p><strong>五四运动并没有在中国培育出知识分子阶层，也不可能培育出这样的阶层：</strong></p>
-<p><strong>1.</strong><strong>中国没有知识分子的传统和历史；</strong></p>
-<p><strong>2.</strong>没有知识分子成长的土壤。</p>
-<p><strong>但是，五四运动培育了中国的知识分子意识：</strong></p>
-<p><strong>1.社会批判意识。</strong></p>
-<p><strong>2.民主政治的理想。</strong></p>
-<p><strong>3.个性自由精神。</strong></p>
-<p><strong>还有，贡献了鲁迅</strong>——他从未妥协地，和刀剑与刀笔顽强对抗，把自己坚持到了生命的最后。</p>
-<p>就“知识分子”来说，鲁迅具有原型的意义——中国现代“知识分子”的原型。</p>
-<p><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJDQzA1MTVGNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJDQzA1MTYwNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkNDMDUxNUQ2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkNDMDUxNUU2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6p+a6fAAAAD0lEQVR42mJ89/Y1QIABAAWXAsgVS/hWAAAAAElFTkSuQmCC" data-s="300,640" data-type="jpeg" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmdb9CoBYFSyoHtho6KgibadB3V01QaVI6vibLZQ8J6d9ICcL3mD5xA0Yg/0?wx_fmt=jpeg" data-ratio="0.7338129496402878" data-w=""></p>
-<p>《五四运动前夕》（局部）</p>
-<p>鲁迅的存在，也证明了他所在时代相对的社会宽容。在此之后，中国再也没有过这样的宽容。</p>
-<p>鲁迅不应该是中国现代知识分子的绝唱，但迄今为止，他似乎还是绝唱，难有续响。</p>
-<p><strong>中国需要的是鲁迅，而不是孔子。</strong></p>
-<p><strong>孔子所有的“思想”精髓，中国几乎每一个乡村的聪明人都可以合盘托出，并能身体力行。但在鲁迅的世界里，已是常识的东西却需要在中国普及。</strong></p>
-<p>首先需要普及的是读书人、知识人、文化人！</p>
-<section><section><section><section></section><section><section>柒</section></section><section></section></section></section></section><p>“管闲事”和中国式知识分子没有好的缘分。</p>
-<p>“达则兼济天下，穷则独善其身”，是中国式知识分子所崇尚的立身行事的胸怀和境界，也是中国式知识分子的一种宿命性表达。</p>
-<p>达，居庙堂之高，在其位，要谋其政，要兼济天下，无暇顾及“闲事”。</p>
-<p>穷，处江湖之远，做假隐士，也叫社会贤达，要独善其身，管不了“闲事”。</p>
-<p>在穷与达之外，还有文革时张志新式的一种命运：割断喉管，被迫害致死。</p>
-<p><strong>“割断喉管”，在中国，对知识分子来说，具有其符号性和象征性意义。</strong></p>
-<section><section><section><section></section><section><section>捌</section></section><section></section></section></section></section><p>不管闲事，或不愿管闲事，是有理由的：</p>
-<p>“将来的历史会说话的”。“时间会证明的”。</p>
-<p>听起来似乎无可厚非，实则是逃避。是放弃。是对天赋权利的背叛。它已经损害了我们的精神品质。</p>
-<p><strong>放弃现在，何以有将来的历史？</strong></p>
-<p>而时间是无语的。</p>
-<p>时间也会“失语”。</p>
-<p><strong>不管是对政治、文化、艺术，还是对重大的社会事件，放弃对当下的判断和评判，是自私，也是堕落。</strong></p>
-<p>这种现实的造成，除了外在的迫压和自在的奴性，也与我们几千年重死人轻活人的脾性有关。</p>
-<p>在对原始经典的注解和挥发中不断建构和延续，是中西方思想史共有的现象，但风貌完全两样。</p>
-<p>西方思想史的每一个阶段，都有伟大的思想家兴风作浪，扩展视阈，开掘深度，提升高度，使他们和他们民族思想的历史波诡云谲，高潮迭起，群星闪耀。我们曾经有过自己的宇宙观。</p>
-<section><section><section><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJDQzA1MTVGNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJDQzA1MTYwNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkNDMDUxNUQ2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkNDMDUxNUU2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6p+a6fAAAAD0lEQVR42mJ89/Y1QIABAAWXAsgVS/hWAAAAAElFTkSuQmCC" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmDJPvKQBws30on66lFpHdnTvtgWwcMMIypxpAWnvkST6eHHQnHvQ1Rg/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="0.37222222222222223" data-w="540"></section></section><section><section><section><section>  老子          孔子          庄子</section></section></section></section><section><section><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJDQzA1MTVGNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJDQzA1MTYwNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkNDMDUxNUQ2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkNDMDUxNUU2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6p+a6fAAAAD0lEQVR42mJ89/Y1QIABAAWXAsgVS/hWAAAAAElFTkSuQmCC" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmUC2gtDUia3lqghUCc1XiauA5HCibT3bfVaxeXT2WVvqyRL3ricpdicpkZXA/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="0.412962962962963" data-w="540"></section></section><section><section><section><section>  苏格拉底           柏拉图         亚里士多德</section></section></section></section></section><p><strong>我们的起点并不矮于洋人，也有伟大的思想家和他们的典籍站立在我们思想历史的源头。我们也在注解和挥发中建构延续我们的历史。</strong></p>
-<p><strong>不同的是，在我们这里，源头的原型和原典是神化的，非人的。孔子到清代的时候，其头衔写成文字，足可以成为阅读和记忆的考题。</strong></p>
-<p><strong>几千年的历史，依然还是那几个人，除了原典，再无经典。</strong>书倒是写了不少，勉强能成为思想家的却寥若晨星，用手指头就可以数过来。如果细究起来，还都有近似犬儒的嫌疑。这就是我眼里的中国思想史的真相。它的高度依然是源头的高度。</p>
-<p>我们的思想在不断地萎缩。</p>
-<p>面对死人，面对当下，我们的膝盖骨都是软的。</p>
-<p>我们没有自塑的自信，没有自尊。我们也许有判断，却没有评判的勇气，更没有扩张的野心。</p>
-<p>扯这么远，不过是想说，<strong>严肃的判断和评判是不能完全交给时间的。更不能以各种各样的原因做借口，放弃判断和评判的权利。</strong></p>
-<p><strong>不负责任的应景是可耻的。</strong></p>
-<p><strong>放弃应有的评判同样可耻。</strong></p>
-<p><strong>补记：</strong></p>
-<p> </p>
-<p>查百度百科“知识分子”，是这么写的：</p>
-<blockquote><p>直至1921年中国共产党成立，在《中国共产党章程》上才正式用“知识分子”和“知识阶层”两词。1933年中国共产党在革命根据地的中央工农民主政府明确规定知识分子是一个社会阶层，属于“脑力劳动者”……从现阶段看以一般操作层面定义，只要具备大专学历及其以上者——本科、硕士、博士，即可视为“知识分子”。</p></blockquote>
-<section><section><section><section><section><section><section><section><section>本文插图来自网络，如有侵权，请联系后台或小编微信：luxiaoyaoao.</section></section></section></section></section></section></section></section></section><section><section><section><section><section><section><section><section><section><section><section><section>朋友有言：“沉默是最美的说”，是友善的忠告，也是对“说”的审美——“言而不说”为美。</section><section></section><section>然而，鲁迅有言：“沉默啊沉默，不在沉默中爆发，就在沉默中灭亡”，是主张有话还是“说”的好。</section><section></section><p>宁可不要“言而不说”的美，也不想“在沉默中爆发”，也不想“在沉默中灭亡”。</p>
-<section>所以做公众号。</section></section></section></section></section><section><section><section><section><section><img src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqm1k6cnKL6Ue2dObdXYIN9vdRguHX5ZsQmdLVXuCOvZglFeKQzmFQ7Jg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqm1k6cnKL6Ue2dObdXYIN9vdRguHX5ZsQmdLVXuCOvZglFeKQzmFQ7Jg/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="1" data-w="72"></section></section></section></section><section><section><section><section><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyBpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBXaW5kb3dzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkJDQzA1MTVGNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkJDQzA1MTYwNkE2MjExRTRBRjEzODVCM0Q0NEVFMjFBIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6QkNDMDUxNUQ2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6QkNDMDUxNUU2QTYyMTFFNEFGMTM4NUIzRDQ0RUUyMUEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz6p+a6fAAAAD0lEQVR42mJ89/Y1QIABAAWXAsgVS/hWAAAAAElFTkSuQmCC" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqm31JvEYnfHzbyGuWVI27yqWLEDKSpn5lMAF17Cjp0hRDMalIS6ebOyw/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="1" data-w="38"></section></section></section></section><section><section><section><section><img src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmXAiciaOnZu61nHoTF4e1bIXkqEJ3AZSPOS64gvQZl04FhibcRkia0XasmA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmXAiciaOnZu61nHoTF4e1bIXkqEJ3AZSPOS64gvQZl04FhibcRkia0XasmA/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="1.0526315789473684" data-w="38"></section></section></section></section><section><section><section><section><img src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmcTXTVia0jrBOibXoGXRZclMcTticGKS2T5DQcq7qVn07ibfMkmROsXDI0g/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmcTXTVia0jrBOibXoGXRZclMcTticGKS2T5DQcq7qVn07ibfMkmROsXDI0g/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="1" data-w="38"></section></section></section></section><section><section><section><section><img src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmicKMdBsBPVa0s6vGWeRB0IW95IXVDffsfFCkA6tKFIGJlvQ7FbJcxHg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmicKMdBsBPVa0s6vGWeRB0IW95IXVDffsfFCkA6tKFIGJlvQ7FbJcxHg/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="1" data-w="38"></section></section></section></section></section></section></section></section></section></section></section></section><hr><section><section><section><section><section><section><section><section><img src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmUGeS3LES3AWko2rTdAZAdmxSYMvloIsGq6ZZTZhoptRmaKWeksib3WA/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1" width="250" height="334" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqmUGeS3LES3AWko2rTdAZAdmxSYMvloIsGq6ZZTZhoptRmaKWeksib3WA/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="1.337837837837838" data-w="74"></section></section></section></section><section><section><section><section><section><section><section>杨争光说</section><section>微信：futuolangzi1957</section><section></section></section></section></section></section><section><section><section><img src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqm5TRsC5T0fBbR5ibbugFNbkvAylKsuZibWKyQwia2ibEnAlzBrTovAQEBPg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1" width="250" height="250" data-src="http://mmbiz.qpic.cn/mmbiz/93h1C2vZhYJBCZXnicFCvVJhxFgyMCHqm5TRsC5T0fBbR5ibbugFNbkvAylKsuZibWKyQwia2ibEnAlzBrTovAQEBPg/0?wx_fmt=jpeg" data-type="jpeg" data-ratio="1" data-w="204"></section></section></section></section></section><section><section><section><section><section><section><section>路尧 李岩 联合编辑</section><section>乐在奇中影视倾力支持</section></section></section></section></section><section><section><section><section><section>长按二维码关注</section></section></section></section></section></section></section><section><section><section><section></section></section></section></section><section><section><section><section>本公众号所有文字内容版权均属杨争光先生所有，刊发、转载等事宜，请联系小编微信：luxiaoyaoao。</section></section></section></section></section></section></section><section><section><section><section></section></section></section></section></section></div>
-<div></div>
-<hr><p><small>© 中国好网民 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%AF%B4%E4%B8%80%E4%B8%8D%E6%98%AF%E4%BA%8C-%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%94%E5%AD%90/?category=18271" rel="tag">孔子</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%A8%E4%BA%89%E5%85%89/?category=18271" rel="tag">杨争光</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90/?category=18271" rel="tag">知识分子</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%B2%81%E8%BF%85/?category=18271" rel="tag">鲁迅</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -1005,7 +922,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%94%E5%AD%90
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25q7jt91m0aw8.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3nw6kcmyopsns.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -1015,5 +932,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%94%E5%AD%90
                 <td></td>
                 
         
-        <td><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>

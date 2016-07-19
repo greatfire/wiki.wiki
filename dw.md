@@ -1018,7 +1018,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRHV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陆客团游览车死亡人数确认</a>
 </h2>
@@ -1223,7 +1223,7 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRCI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙仲裁后中国增强南海军事存在</a>
 </h2>
