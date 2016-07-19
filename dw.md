@@ -17,6 +17,40 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRU8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">原材料贸易之争：欧盟再将中国告上WTO</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德新社援引欧盟委员会公布的消息，此次欧盟申诉涉及的是中国对部分原材料的出口关税和限额，包括石墨、钴、铬、和镁。布鲁塞尔认为，中国的做法违反了国际贸易规则，以不正当方式使中国企业在竞争中获得优势。</p>
+<p>
+欧盟贸易委员马尔姆斯特伦（Cecilia Malmström）周二表示："我们不能袖手旁观、眼看着我们的制造商和消费者受到这种不公正做法的损害。"她补充说，世贸组织对中国设置出口限制作出的最近两次裁决已经明确显示，有关做法是不允许的。</p>
+<p>
+欧盟、美国和日本曾因中国限制稀土出口向世贸组织投诉。2012年和2014年，世贸组织两次作出中国违反国际贸易规则的裁定。稀土是生产电脑和电子通训设备必不可少的原材料。中国的稀土产量占全世界总产量的90%以上，垄断着全球稀土市场。</p>
+<p>
+根据世贸组织的程序，欧盟与中国必须先就争议进行协商。如果在60天内无法就解决方法达成一致，欧盟就有权要求世贸组织作出作出独立的裁决，认定中国的出口限制措施是否违反世贸组织的规则。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410224/19190753" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19190753_404,00.jpg" alt="Symbolbild China Mitgliedsstaat der WTO" title="欧盟忧虑中国廉价倾销危及欧洲就业市场"></a>
+<p>欧盟忧虑中国廉价倾销危及欧洲就业市场</p>
+</div> 
+<p>
+就在几天前，美国已向世贸组织就中国对9种原料征收出口关税提出申诉。中国商务部有关负责人对此表示，中方对相关原材料的出口关税管理措施是在面临日益严峻的资源和环境压力下，为实现可持续发展而对资源类产品进行的科学管理，是强化生态环境保护综合措施的组成部分，符合世贸规则的规定。</p>
+<p>
+围绕中国市场经济地位及向欧洲出口廉价钢材，中欧之间的贸易纠纷升级。今年5月，出于对廉价中国商品进口导致就业机会损失的忧虑，欧盟议会通过一份决议，反对将中国定义为市场经济。中国则警告这一态度将导致中欧双边经贸关系受损。</p>
+<p>
+作为全球第二大经济体的中国是欧盟第二大贸易伙伴，欧盟则是中国的最大贸易伙伴。双边日均贸易额超过10亿欧元。在13日于北京举行的欧盟-中国峰会上，双方宣布组建一个新的工作组，负责监督中国钢材定价以及对钢厂的补贴。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕应否恢复死刑    土耳其政坛爆发争议</a>
 </h2>
 <p>
@@ -1087,70 +1121,6 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 <i>克里斯蒂安·布拉克尔（</i><i>Kristian Brakel</i><i>）是伊斯兰文化学者，现任伯尔基金会（</i><i>Heinrich-Böll-Stiftung</i><i>）驻伊斯坦布尔办事处主任。</i></p>
 <p>
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQpf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陆克文有意角逐联合国秘书长  苦等提名</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）澳大利亚外长毕晓普（Julie Bishop）周一说，该国前总理陆克文请求政府提名其为联合国秘书长候选人。现任联合国秘书长潘基文为时5年的第二任期将在今年12月31日到期。毕晓普表示，对陆克文的提名将是澳大利亚周一成立的新一届内阁的任务。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%9C%E4%BA%9A%E4%B8%9C%E5%8D%97%E4%BA%9A%E7%9A%84%E5%AE%89%E5%85%A8%E9%97%AE%E9%A2%98/a-18485171" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">东亚东南亚的安全问题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>亚洲最著名安全会议—“香格里拉对话”5月29日起在新加坡举行。德国之声为您解释相关地区目前的安全问题。 (29.05.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E6%9D%83%E5%8A%9B%E6%9B%B4%E8%BF%AD/a-17074344" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">澳大利亚权力更迭</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>堪培拉权力更迭：托尼•阿博特领导的保守派反对党在本周六的大选中战胜了陆克文的工党，而澳大利亚政坛也开始从左向右转。对此中国方面作何反应？ (08.09.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-陆克文目前担任位于纽约的"亚洲社会政治研究所"的主任。他于2007年当选澳大利亚总理，但在2010年因自己所在的工党内部发生争斗而被迫下台。2013年陆克文成功复出，再次当选澳国总理，当地媒体称他为"重新回收的陆克文"。</p>
-<p>
-多月来，现年58岁的陆克文活跃于全球各地寻求对其角逐联合国最高职位的支持，不过澳大利亚外长毕晓普是首次官方证实了陆克文的竞选计划。</p>
-<p>
-陆克文是西方领导人中能说流利汉语的第一人。大学期间他主攻中国历史和文学，毕业后曾在台湾继续进修中文。后来以外交官身份长年在中国工作。2003年，时任中国国家主席的胡锦涛访问澳大利亚，陆克文同其用中文交谈。因为通晓中国文字和文化以及多年对中国政治的实际研究，陆克文反对"中国崩溃论"的种种预言，曾在一次研讨会上称此理论为"胡说八道"。</p>
-<p>
-在堪培拉政府内，陆克文是一名颇有争议的人物，由于他混乱而随意的领导作风，部分前任部长曾发誓不再同他继续合作。一些澳大利亚高层官员公开表达对陆克文角逐联合国秘书长的不满。移民部长达顿（ Peter Dutton）今年4月表示，"陆克文从不满足只掌管澳大利亚，他的理想是掌管全世界"。南澳自由党议员贝尔纳迪（Cory Bernardi）早些时候也警告毕晓普不要认可陆克文"这种行为异常、报复心重、情绪不稳、妄自尊大"的人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407715/19163763" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19163763_404,00.jpg" alt="UN Helen Clark" title="新西兰前总理克拉克"></a>
-<p>新西兰前总理克拉克</p>
-</div> 
-<p>
-今年4月陆克文接受印度媒体采访时虽有意低调回答了申请联合国秘书长的问题，但他没有反驳会去尝试竞争这一职位的说法。他说，"我自己的意见是，我们这回很可能选举一位来自东欧国家的联合国秘书长，而这一看法没有改变。"</p>
-<p>
-澳大利亚媒体周一报道，外交部告知政府，如果堪培拉对陆克文的提名不在7月底前做出，他在联合国申请秘书长一事的机会将受到威胁。但何去何从，澳大利亚外交部在周一没有答复媒体的询问。</p>
-<p>
-如果陆克文获得政府提名，陆克文将会与新西兰前总理克拉克（Helen Clark）展开竞逐。克拉克于今年稍早时候宣布参选联合国秘书长一职。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
