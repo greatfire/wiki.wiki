@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRNZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国火车发生行凶事件 社交媒体炸开锅</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国新闻杂志《明镜周刊》在线版Spiegel Online第一时间、且时时更新追踪报道维尔茨堡（Würzburg）火车行凶事件，值得注意的是，所有与此事件相关的报道或内容，都没有提供读者评论功能。遇到与难民潮、在德难民犯罪事件等话题的报道时，明镜在线也曾声明过，由于网友的评论中有太多人身攻击、暴力、煽动性言论，网站只得关闭评论和跟贴功能。<br><br>
+这一次维尔茨堡区间火车上发生的持刀和斧子砍人事件，就目前得知的信息，被警方击毙的嫌犯为17岁阿富汗难民，两年来生活在德国一个寄养家庭。警方在嫌犯住所房间内发现手绘极端组织“伊斯兰国”旗帜，“伊斯兰国”也称嫌犯是该组织的“战士”。砍人行凶共导致5人受伤，其中4人是来自香港的游客。<br><br>
+德国电视一台《每日新闻》节目（tagesschau.de）首页先允许读者直接在文章下评论，在7月19日11点12分，网管在页面上发表声明：“为了更好的归纳和呈现网友的评论，我们决定关闭这篇报道下面的评论功能。网友可以继续就这一话题在另辟的页面上评论。”<br><br>
+浏览读者《每日新闻》读者就维尔茨堡火车行凶事件的评论，可以看出，大部分人除了表示震惊以及对伤者的慰问之外，也认为这是极端组织“伊斯兰国”将在德国展开恐怖袭击的开端。网名HMaier的人说：“这就是人们一直担忧的在德国发生的‘伊斯兰国’袭击，而作案的恰巧是一位‘难民’。”</p>
+
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr">Tragisch und wir hoffen für die Verletzten. Wieso konnte der Angreifer nicht angriffsunfähig geschossen werden???? Fragen! <a href="https://twitter.com/hashtag/W%C3%BCrzburg?src=hash">#Würzburg</a> <a href="https://twitter.com/SZ">@SZ</a></p>— Renate Künast (@RenateKuenast) <a href="https://twitter.com/RenateKuenast/status/755165764060078081">2016年7月18日</a>
+</blockquote>
+
+</div>
+</div>
+
+<p>
+<em>居纳斯特的推文招来批评和讽刺</em></p>
+
+
+<p>
+Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些人的处境啊！估计现在这些人对于难民话题会另眼看待了。”<br><br>
+读者Alberich除了认为德国也处在恐怖威胁之外，不忘提及默克尔的难民政策也要对此负责：“德国终于也成了受恐怖威胁的国家，（很遗憾，不过也要感谢默克尔啊！）现在德国可以宣布进入紧急状态了，但是：谁来帮助我们呢？没人帮我们！因为默克尔的大开慈悲，我们自己要对此负责...”<br><br>
+网名Monalisa的读者则认为，媒体不该过度报道此类事件：“我特别不满媒体报道的这种不平衡性。这个17岁丧失理智的青年的行为，又将在德国媒体被炒好几天。这样的关注程度，当然会让其他人认为，只要他持刀刺伤几个人，就能成为英雄。在德国在恐怖袭击事件中身亡的几率几乎为零。在德国由于饮食不当、吸烟喝酒、交通事故死亡的几率则是高出几百万倍。”<br><br>
+在德语社交媒体，比如推特上，维尔茨堡#wuerzburg也成了19日当天的首要关键词。特别是此前德国在野党绿党著名政客、德国前农业和消费部长居纳斯特（Renate Künast）的一条质疑警方是否执法过度的推文，令其招来一片骂潮。居那斯特19日早上10点在推特上点评维尔茨堡火车行凶事件时写道：“令人悲哀，希望伤者度过这关。不过为什么袭击者直接被击毙，而不是被打伤、也就是令其没有攻击能力？？？？提问！”显然，居纳斯特质疑警方是否在追捕凶手时可以瞄准其他身体部位、而不是致命射击。这条推文很快得到维尔茨堡所在的德国巴伐利亚南部警署推特账号的回复，认为：“在现在这个时候发表此类推文，还带上4个问号，很不合适！”居纳斯特也反应迅速，回复说：“问号总比叹号好，不是么？同样感谢你们的迅速回推。”<br><br>
+想不到居纳斯特的推文以及对警方回复的跟贴，成了推特上网友议论的热点。绝大部分评论都是对居纳斯特的批评和冷嘲热讽。比如有网友说：“这真是典型的绿党政客，从来不为受害人想，而是站在凶手那边！”还有人不无讽刺的说：“是啊，居纳斯特女士，我也觉得警察应该先给凶手沏杯茶，然后坐下来和他慢慢讨论一番。祝好！吻你！”还有网友认为：“居纳斯特应该辞掉政治职务，该行当列车员，特别是在她自己遇到这种行凶事件时，旁边还没有警察出动。”此间，德国绿党现任议会党团主席格林-埃卡尔德（Katrin Göring-Eckardt）也在推特上表示：“我心系袭击事件的伤者。同时，我信任警方的工作，我们应该等更多调查信息出来再作评。”<br><br>
+根据目前得知的信息，事发火车紧急刹车后，持刀和斧子砍人的17岁凶手嫌犯下车逃跑，警察随即追捕，在追捕过程中，凶手嫌犯也试图攻击警方，警方随后开枪将其击毙。<br><br></p>
+<p>
+<br><em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br><br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRJ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美共和党党代会首日：状况频出 甚是凌乱</a>
 </h2>
 <p>
@@ -346,7 +384,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRGG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜试射弹道导弹</a>
 </h2>
@@ -973,76 +1011,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅</i>！</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQfC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯杀手是否还有帮凶？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在发生导致至少84人死亡的尼斯恐袭事件后，法国警方正全力搜捕可能的幕后策划人。据法新社报道，至上周日（7月17日）晚，作案人-31岁的突尼斯裔法国公民布赫勒（Mohamed Lahouaiej-Bouhlel）的7名亲友被警察拘留；200多名调查人员参与调查布赫勒的SMS通信内容。</p>
-<p>
-上周四，法国国庆之夜，布赫勒驾驶一辆冷冻柜车在尼斯海滨大道横冲直撞2公里，造成惊天血案，后被警方击毙。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19406893" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19406893_404,00.jpg" alt="Frankreich Schweigeminute in Nizza" title="尼斯为遇难者静默"></a>
-<p>尼斯为遇难者静默</p>
-</div>
-<p>到目前为止的调查结果表明，作案人对在尼斯血腥行动事先作了周密安排。法新社援引调查人员报道说，布赫勒于7月4日就预订了后来作为杀人工具的那辆冷冻货柜车，并于7月11日取走该车；上周二和周三（7月12日、13日），他去作案地作了勘查。</p>
-<p>
-法新社报道说，在被拘留人士中有一对阿尔巴尼亚夫妻，其中，丈夫向布赫勒提供了一把口径7.65毫米手枪。布赫勒曾用这把手枪向警察射击；而在作案前不久，他还发送SMS，要求弄来更多武器。</p>
-<p>
-<b>全国哀悼</b></p>
-<p>
-从上周六起，法国为尼斯血案遇难者举行为期3天国哀。昨晚，1000多人参加了在巴黎圣母院举行的祈祷仪式。今天早晨，法国总统奥朗德主持召开安全内阁会议。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19407486" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19407486_404,00.jpg" alt="Frankreich Schweigeminute nach dem Anschlag in Nizza" title="瓦尔斯总理、摩纳哥阿尔贝二世在尼斯参加静默仪式（2016.7.18）"></a>
-<p>瓦尔斯总理、摩纳哥阿尔贝二世在尼斯参加静默仪式（2016.7.18）</p>
-</div>
-<p>今天中午12时，法国全国为遇难者静默。奥朗德总统和政府总理瓦尔斯分别在巴黎和尼斯参加。奥朗德总统在内政部长卡泽纳夫的陪同下，在内政部大院内与安全人员的代表一起致哀。瓦尔斯总理和摩纳哥大公阿尔贝二世一起，在尼斯与安全力量、消防队和其它救援人员的代表共同参加了致哀仪式。据报道，仪式进行前后，瓦尔斯总理遭到一些人嘘声抗议。法国民众中有不少人认为，当局没有尽责保护人民生命安全。反对派也以尼斯恐袭事件为契机，攻击现政府。右翼政党—国民阵线主席已要求内政部长卡泽纳夫引咎辞职。</p>
-<p>
-尼斯恐袭死亡数量还有可能增加。到昨天为止，300多名伤者中仍有18人生命垂危。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19407456" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19407456_404,00.jpg" alt="Frankreich Schweigeminute nach dem Anschlag in Nizza"></a>
-
-</div> 
-<p>
-法国政府总理瓦尔斯警告说，恐怖主义将长期左右人们的日常生活。瓦尔斯在接受《星期日报》（Le Journal du Dimanche）采访时表示，伊斯兰国是要摧毁西方民主制国家。</p>
-<p>
-作案人布赫勒最初被称并不信教，但根据上周末以来的调查结果，尼斯血案的伊斯兰背景越来越明显。法新社报道说，对多名被捕者的审问结果显示，布赫勒在较短时间内转向了极端伊斯兰。《巴黎人》报道说，布赫勒新近已不再喝酒。还有媒体报道说，作案前，布赫勒取净了账号上的钱，并将10万欧元汇给了在突尼斯的家人。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19407207" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19407207_404,00.jpg" alt="Frankreich Menschen trauern um die Opfer von Nizza"></a>
-
-</div> 
-<p>
-此人在突尼斯的警方和情报机构那里并无作为伊斯兰分子的档案记录。不过，接近"伊斯兰国"的Amak通讯社在上周六的报道中称布赫勒是伊斯兰国"战士"。</p>
-<p>
-有媒体报道说，天主教罗马教宗方济各愿会晤尼斯恐袭遇难者家属。报道称，"法国-意大利友协"主席昨天向意大利的安莎通讯社透露了这一消息。梵蒂冈方面目前尚未证实。昨天，方济各教宗在圣彼得广场祈祷仪式上为遇难者致了哀。</p>
-<p>
-尼斯血案的遇难者中也有不少外国人。到昨天为止，3名失踪的柏林女性的下落仍不明朗。德国外交部上周五晚间只证实，伤者中有一名德国人，但同时表示，死者中也非常可能会有德国公民。柏林今天举行宗教仪式，悼念尼斯恐袭案的遇难者。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
