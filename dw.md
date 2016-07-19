@@ -49,7 +49,7 @@
 
 </p>
 <p>
-	<small> ============== 9分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕应否恢复死刑    土耳其政坛爆发争议</a>
 </h2>
@@ -669,7 +669,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRHV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陆客团游览车死亡人数确认</a>
 </h2>
