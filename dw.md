@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRCI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">海牙仲裁后中国增强南海军事存在</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国海事局18日发布消息称，7月19起，至21日在南海部分海域进行军事活动，禁止驶入。</p>
+<p>
+德新社指出，这一举动与专家的警告相吻合。专家此前预计北京将增加其在南中国海的军事存在，以示挑战。</p>
+<p>
+海牙常设仲裁庭对中菲南海争议作出裁决前，中国也在南海部分海域举行了
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BB%B2%E8%A3%81%E5%89%8D%E5%86%9B%E6%BC%94%E8%8F%B2%E5%BE%8B%E5%AE%BE%E6%B2%A1%E6%84%8F%E8%A7%81-%E8%B6%8A%E5%8D%97%E5%85%88%E6%8A%97%E8%AE%AE/a-19377924">为期一周的军事演习</a>。</p>
+<p>
+中国宣布最新军演的时间，正值美国海军作战部长理查德森（John Richardson）对中国进行为期三天的访问。中国官媒新华社报道称，中央军委委员、海军司令员吴胜利18日和理查德森举行会面时表示："我们绝不会让岛礁建设半途而废，南沙是中国的固有领土，在南沙岛礁进行必要的建设完全合情、合理、合法，不管是什么国家，还是什么人，施加什么压力，中方都会按计划推进并完成岛礁建设。"</p>
+<p>
+就最新军演，中新社援引中国海军军事学术研究所大校、研究员张军社指出，中国是在南海"家门口"进行军事活动，与某些国家不远万里派出航空母舰、轰炸机及战斗机到南海闹事完全不一样。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19409118/19389775" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19389775_401,00.jpg" alt="China Südchinesisches Meer - Manöver " title="南海仲裁结果公布前，中国也在南海部分海域举行军演"></a>
+<p>南海仲裁结果公布前，中国也在南海部分海域举行军演</p>
+</div> <p>
+另外据中国媒体报道，中国空军新闻发言人申进科18日宣布，中国空军近日组织了航空兵赴南海战巡，这次南海战巡，空军出动轰-6K飞机赴黄岩岛等岛礁附近空域进行了巡航。</p>
+<p>
+申进科介绍，中国空军航空兵此次赴南海例行性战巡，紧贴使命任务和实战准备，轰-6K和歼击机、侦察机、空中加油机等遂行战巡任务，以空中侦察、对抗空战和岛礁巡航为主要样式组织行动，达成了战巡目的。他表示："根据有效履行空军使命任务的需要，空军航空兵赴南海战 巡，将继续常态化进行。"</p>
+<p>
+申进科还强调，南海诸岛自古以来就是中国领土，中国在南海的主权和权益不容侵犯。"中国空军坚定不移捍卫国家主权、安全和海洋权益， 坚决维护地区和平稳定，应对各种威胁挑战。"</p>
+<p>
+位于海牙的常设仲裁庭于7月12日
+<a href="http://dw.com/zh/%E6%B5%B7%E7%89%99%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%97%E6%B5%B7%E4%B8%8D%E4%BA%AB%E6%9C%89%E5%8E%86%E5%8F%B2%E6%80%A7%E6%9D%83%E5%88%A9/a-19394901">裁决</a>，中国在南海的主权主张"没有法律基础"、中国在南海海域不享有"历史性权利"。中方称该判决"非法无效"，并表示，中国在南海的领土主权和海洋权益在任何情况下不受所谓菲律宾南海仲裁案裁决的影响，中国不接受任何基于该仲裁案裁决的主张和行动。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRB3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗17岁难民在德国重伤4名香港人</a>
 </h2>
 <p>
@@ -896,69 +936,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQLQ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其指责美国是未遂政变的推手</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其军事政变被镇压后，安卡拉同华盛顿的关系进入紧张状态。美国总统奥巴马呼吁土耳其政府保持克制态度，在处理政变的过程中，依法行事。据白宫消息，在一次高参电话会议上，奥巴马指出美国同土耳其面临共同的挑战。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E6%94%BF%E5%8F%98%E6%94%BF%E5%85%9A%E7%BD%95%E8%A7%81%E5%9B%A2%E7%BB%93-%E9%80%AE%E6%8D%95%E8%A1%8C%E5%8A%A8%E7%BB%A7%E7%BB%AD/a-19405237" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土政变：政党罕见团结 逮捕行动继续 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其平日意见不合的四大政党罕见发表联合声明，谴责造成数百人死亡的未遂政变。该国当局发动进行大规模逮捕行动，对大批司法人员的解聘和逮捕尤受关注。 (16.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8C%BA%E5%9F%83%E5%B0%94%E5%A4%9A%E5%AE%89-%E5%90%81%E4%BE%9D%E6%B3%95%E8%A1%8C%E4%BA%8B/a-19404257" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">多国领导人：挺埃尔多安 吁依法行事</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其未遂军事政变震惊世界。包括德国和美国在内的土耳其北约盟友纷纷表态。多国政治家的第一反应就是对土耳其民主进程的担忧，并要求冲突各方保持镇静。 (16.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/715%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98%E4%B8%BA%E4%BD%95%E5%8F%91%E7%94%9F%E5%90%8E%E7%BB%AD%E5%A6%82%E4%BD%95/a-19404746" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“7·15”军事政变：为何发生?后续如何?</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>上世纪80年代之前的30年里，土耳其几乎每十年都会发生一次军事政变，而且屡屡成功。而周五晚间爆发的最近一次尝试却在很短时间内便宣告失败。这次军事政变的诱因是什么？挫败政变之后的土耳其，又会迎来怎样的政治局面？ (16.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-同奥巴马相比，美国国务卿克里的言辞则更为明确。他向土耳其外长恰武什奥卢（Mevlut Cavosoglu）发出警告说，不要让土美关系受损。克里坚定地驳回了土耳其指责美国参与了未遂政变。美国国务院的声明写道："克里明确表示，美国将协助土耳其政府调查政变过程，而那些声称美国参与了未遂政变的公开暗示完全是不实之词，并对我们的双边关系造成负面影响。"</p>
-<p>
-未遂政变刚一发生，奥巴马和克里便发出声明予以谴责，并同时呼吁支持土耳其的民选政府。但土耳其劳动部长苏尔努（Sueleyman Soylu）稍后还是做出美国是此次未遂政变的幕后推手的公众暗示。</p>
-<p>
-安卡拉政府认为，该次政变的主要策划者是目前生活在美国的大教士葛兰（Fethullah Gulen）。土耳其总理耶尔德勒姆（Binali Yildirim）宣称，所有站在葛兰一边的国家都将被视为与土耳其宣战。埃尔多安总统也呼吁华盛顿引渡葛兰。对此克里表示，美国会协助将政变肇事者绳之以法，但在行动之前，必须要有证据。</p>
-<p>
-<b>土耳其关闭领空，美不得空袭IS</b></p>
-<p>
-土耳其未遂政变也将对美国主导的对所谓的"伊斯兰国"的空中打击造成严重影响。美国空袭的飞机主要来自土耳其的因斯里克（Incirlik），军事政变发生后，土耳其关闭了从该地至叙利亚边境的领空，因而美军空军也无法从因斯里克基地起飞。该地也驻扎着250名德国士兵，德国空军从那里起飞执行侦察和空中加油的任务。</p>
-<p>
-周六夜间，土耳其军方的部分官兵试图发生政变。在首都安卡拉和大都市伊斯坦布尔几乎同时发生猛烈的枪战，据官方数据，已有265人丧生，其中161人为平民和忠于政府的士兵，104人为叛军，伤者达1440人。</p>
-<p>
-政变爆发仅数小时后，土耳其政府便宣称政变失败。土耳其官方消息，截至到周日上午，已有近3000名叛军被捕，其中包括将军军衔，至少5名将军、29名上校被撤职，同时约2700名法官也被解职。埃尔多安希望对军界进行一次"彻底大清洗"。他说，不排除议会就重新引入死刑展开辩论。</p>
-<p>
-</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
