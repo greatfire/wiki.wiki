@@ -45,7 +45,7 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRCc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾一游览车自撞起火 大量陆客伤亡</a>
 </h2>
