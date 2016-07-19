@@ -17,6 +17,82 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政变过后，土耳其大清洗不断升级</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周五（７月１５日）至周六深夜，一些土耳其军人发动政变未遂。土耳其总统埃尔多安总统随后宣布，将严厉惩罚政变参与者，"清洗"军界，为此，不排除恢复死刑。</p>
+<p>
+作为进入现代文明国家行列的表现之一，土耳其于２００４年起取消死刑。该国现行宪法不列死刑。</p>
+<p>
+据安卡拉政府提供的数字，到目前为止，已有７５００多人被捕，其中包括高级军官，以检察官、律师和警官。此外，政府还解雇了内政部近９０００人，其中多为警员和宪兵。</p>
+<p>
+<strong>土耳其政坛爆发争议</strong></p>
+<p>
+安卡拉当局的严厉做法受到国际社会明确批评。联邦德国政府和欧盟呼吁埃尔多安政府保持克制；美国、北约以及联合国也敦促土耳其保障合宪秩序。对欧盟来说，死刑属于历史垃圾，一心想入盟的土耳其领导人竟要恢复死刑，实属匪夷所思。本周一召开的欧盟理事会外长会议上，欧盟外交委员莫盖里尼便明确表示，对欧盟和美国而言，土耳其国内保障基本人权和民主是重要的，发生未遂政变不应成为抽走国家法治结构的理由，而若恢复死刑，则土耳其便永远不能入盟。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409607" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409607_404,00.jpg" alt="Türkei Istanbul Putschversuch Erdogan im Interview bei CNN" title="埃尔多安接受CNN采访（2016.7.18）"></a>
+<p>埃尔多安接受CNN采访（2016.7.18）</p>
+</div> <p>
+土耳其国内，围绕是否应恢复死刑，也爆发激烈争议。多天来，响应埃尔多安总统号召上街声讨和反对政变的示威队伍中，要求恢复死刑的呼声不绝于耳。</p>
+<p>
+在野的极右翼政党民族行动党（MHP）许诺，如果恢复死刑，将提供支持。该党主席巴赫切里（Devlet Bahceli）今天（７月１９日）在安卡拉举行的本党议会党团会议上表示，如果执政的正义与发展党愿意这么做，那么，民族行动党也已作好了准备。他说，民族行动党不反对在发生政变、战争、或面对恐怖主义危险的情况下实施死刑。他表示，"政变者永远都不能再见到日光"。</p>
+<p>
+若得到民族行动党的支持，埃尔多安总统所在的正义与发展党将在议会拥有足够多数，表决通过关于将死刑重新入宪的全民公投议案。根据相关规定，公投中，只要获得简单多数，议案就被视为通过。埃尔多安已表示，他将以总统身份根据相关公投结果，签字修宪。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409247" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409247_404,00.jpg" alt="Türkei Ankara AKP Anhänger Jubel nach Putschversuch" title="一些民众在示威游行中提出恢复死刑要求"></a>
+<p>一些民众在示威游行中提出恢复死刑要求</p>
+</div> <p>
+政府总理耶尔德勒姆（Binali Yildirim）则警告不要再有关是否恢复死刑的讨论中过于匆忙做出决定。当然，他同时也表示，"我们不能置民众（要求恢复死刑）的呼声于不顾"。</p>
+<p>
+最大的在野党-共和人民党（CHP）议会党团副主席莱文特（Gök Levent）明确表示反对恢复死刑。亲库尔德的左翼政党-人民民主党（HDP ）也持反对立场。该党主席德米尔塔什（Selahattin Demirtas　）强调，尤其是对政变参与者来说，即使恢复死刑，也不能追加施用。</p>
+<p>
+耶尔德勒姆总理周二再度在是否应恢复死刑争议中表态。他警告不要在未遂政变后有"复仇情绪"。耶尔德勒姆在与共和人民党主席基里克达罗格卢（Kemal Kilicdaroglu）会晤后表示，复仇心理"是法治国家中不能接受的"，"今天，我们需要的是团结一致"。基里克达罗格卢在会晤时对围攻政变官兵行为感到忧虑。他指出，这些军人"只是奉令行事"。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409552" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409552_404,00.jpg" alt="Türkei Stimmung auf dem Taksim-Platz in Istanbul"></a>
+
+</div> <p>
+<strong>土耳其所有大学校长遭罢免</strong><br><br>
+据土耳其官媒报道，高等教育委员会勒令该国所有的大学校长、院长辞职，共计1577人。此前，土耳其教育部的15200名员工已经遭解雇，同样被炒鱿鱼的还有总理办公室的250余人。此外，土耳其军方、警察机关、司法机关以及其他政府部门也有数千人被停职或者拘留。<br><br>
+土耳其官方表示，已经展开对城乡教育机构人员的调查，怀疑他们与上周五试图推翻政府的政治运动相关联。这场失败的政变导致了232人丧生、几千人受伤。</p>
+<p>
+<strong>土耳其向美国发去四大卷宗“证据”</strong><br><br>
+埃尔多安坚称，策划政变的是目前生活在美国的大教士葛兰（Fethullah Gülen）。埃尔多安的发言人卡林（Ibrahim Kalin）周二（7月19日）称，正在准备向美国提交正式的引渡请求。他说，如果美国坚持把葛兰留在该国宾夕法尼亚州，那么土耳其人民将会相信，美国是在“保护这位教士”。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19413132" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19413132_404,00.jpg" alt="Türkei Fethullah Gülen in Pennsylvania" title="目前生活在美国的大教士葛兰被埃尔多安称为政变的策划者"></a>
+<p>目前生活在美国的大教士葛兰被埃尔多安称为政变的策划者</p>
+</div> <p>
+华盛顿表示，只有在安卡拉政府清晰证明葛兰参与政变的情况下，才会考虑引渡请求。</p>
+<p>
+安卡拉方面周二表示，已经向美国提供证实葛兰是政变幕后推手的证据。土耳其总理耶伊尔德勒姆（Binali Yildirim）称，发给了美国有关“引渡恐怖主义头子”葛兰的四大卷宗材料，并称“我们将呈现给他们的证据，比他们想要的还要多”。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”宣称对德火车袭击事件负责</a>
 </h2>
 <p>
@@ -1261,47 +1337,6 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRB3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗17岁难民在德国重伤4名香港人</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据维尔茨堡地方检察院通报的消息，除了身受重伤的4名乘客之外，还有一名乘客受到轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
-<p>
-《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。目前尚不清楚这4人是否是来德国旅游的游客。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19409041/19408879" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408879_401,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg"></a>
-
-</div> <p>
-巴伐利亚州内政部长海尔曼（Joachim Herrmann）说，在区间火车上行凶的是一名来自17岁的阿富汗青年。据警方掌握的第一手信息，这名青年属于没有成年人陪同来到德国寻求庇护的未成年难民。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
-<p>
-<b>警方调查行凶者是否带有伊斯兰背景</b></p>
-<p>
-据称，行凶者在作案时喊过"真主至大"，但是警方尚未核实这一消息的真实性。</p>
-<p>
-凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19409041/19408852" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408852_401,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg"></a>
-
-</div> <p>
-警方根据目击者的讲述认定这桩凶杀案属于单人作案。</p>
-<p>
-大约两个月前，慕尼黑附近地区的城铁上也曾发生过凶杀案件。一名27岁的青年捅死一名56岁的乘客，另外还有三人受伤。行凶者精神不正常，最终被送进精神病医院。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
