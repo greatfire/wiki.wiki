@@ -17,6 +17,245 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRJ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美共和党党代会首日：状况频出 甚是凌乱</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）当地时间7月18日至21日，美国共和党全国党代会在克利夫兰召开并将正式选出2016年美国大选的共和党总统和副总统候选人。纽约地产大亨特朗普打破传统，在被提名前出现在党代会上。在党代会上，特朗普向与会代表表示："我们将会赢得很漂亮"。</p>
+<p>
+特朗普曾将大部分墨西哥人称作"强奸犯"、并呼吁禁止穆斯林入境美国。对于这个林肯和罗斯福的政党将被一个这样的人领导，许多人愤怒不已。</p>
+<p>
+一个反特朗普阵营试图要求通过逐个州记名表决，阻止特朗普自动被提名为候选人。虽然最初看上去有足够签名支持进行记名表决，但是共和党领袖以快速口头表决的方式否决了试图阻挠特朗普提名的提案。特朗普的团队随后宣布"抵制特朗普（Dump Trump）"运动失败。</p>
+<p>
+包括布什家族、2012年的总统候选人罗姆尼（Mitt Romney）、主办州俄亥俄州州长卡西奇（John Kasich）等多名共和党重量极人物缺席党代会，突显党内矛盾。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="共和党召开党代会 安全保卫最高级别" data-id="19407161" data-date="20160718" data-datetime="201607181131">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408787_303,00.jpg" alt="Cleveland Parteitag der Republikaner" title="约2000名党代表齐聚克利夫兰">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>约2000名党代表齐聚克利夫兰</h2>
+<p>周一（7月18日）当天的主题是“让美国重新安全”，与特朗普“让美国重新强大”的口号遥相呼应。当地时间周二，党代表们将在党代会现场投票。按照议潮，本次党代会的高潮是特朗普周四的演讲。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405520_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Erhöhte Sicherheitsstufe" title="提高安全级别">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>提高安全级别</h2>
+<p>在克利夫兰速贷体育馆举行共和党党代会期间，警察的保安工作之严密、安全级别之高犹如举行总统就职典礼或者美式超级碗橄榄球决赛。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405522_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Vize Polizeichef" title="警察局副局长负责馆外安全">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>警察局副局长负责馆外安全</h2>
+<p>
+克利夫兰警察局副局长托姆巴（Edward Tomba）负责协调体育馆外的保安人员，其中包括500名当地警员和来自美国其它地方的安全力量。体育馆内的安全则由美国秘密情报局负责。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405526_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Zäune in Cleveland errichten" title="划分各种不同安全区域">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>划分各种不同安全区域</h2>
+<p>
+党代会期间，克利兰夫市区被栅栏分隔成各种不同的安全区：在2472名党代表可以出入的区域内设有一个可容纳15000名记者的媒体中心以及一个专为示威者划分的所谓“活动区”。特朗普的支持派和反对派都可以在这里举行示威。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405532_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Zäune in der Innenstadt nachts hochgezogen" title="连夜工作">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>连夜工作</h2>
+<p>
+为了避免白天影响交通，数百名工人在周末夜间争分夺秒地在市内迅速建立起安全护栏。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405533_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Fahrrandpolizei unterwegs" title="警察骑自行车巡逻">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>警察骑自行车巡逻</h2>
+<p>
+大约80名警察骑自行车在市内四处巡逻成为克利夫兰市的一道风景。当局的目的是一旦发生情况，特别是示威者未经允许在规定的区域以外上街游行时，能够迅速、灵活的做出反应。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405535_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Polizisten zeigen Präsenz" title="穿便衣或穿警服">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>穿便衣或穿警服</h2>
+<p>
+在市区内，警察不分昼夜、不论天气好坏日夜站岗巡逻。除此之外还有大批便衣警察维护治安。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405536_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Stadt erwartet Tausende von Demonstranten" title="预计数千人举行示威">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>预计数千人举行示威</h2>
+<p>
+究竟将有多少人举行示威，具体数字难以预测。但是，克利夫兰市政府做好了将有数千人，其中不乏暴力分子举行示威的准备。从理论上来说，警方具备每天逮捕高达上千人的行动能力。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405538_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Polizeitaktik - Deeskalieren" title="警方战略：避免冲突">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>警方战略：避免冲突</h2>
+<p>
+当下在美国很多地方警方与居民之间关系紧张。因此克利夫兰的政治家特意规定警方要避免与民众发生冲突。该图片显示：虽然警察身旁就是示威者，但是并没有对他们进行驱赶。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405530_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Zäune in Cleveland errichten" title="可笑的规定：不可带球可带枪">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>可笑的规定：不可带球可带枪</h2>
+<p>
+长久以来警察工会一直抱怨警察训练不足、装备不够。也有人指出，所规定的示威区域内虽然禁止携带鞭炮、刀子、防毒面具、瓶子和网球，但是却不禁止枪支注册者带枪。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405539_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Geheimdienst allgegenwärtig" title="到处是情报局特工">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>到处是情报局特工</h2>
+<p>在速贷体育馆内外，到处都有通常穿黑色衣服的美国秘密情报局特工。他们的主要任务是保护党代会代表、著名政治家、艺术家或者运动员在大会上发言时的安全。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405540_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Ausweiskontrolle" title="严格检查证件">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>共和党召开党代会 安全保卫最高级别</h4>
+<h2>严格检查证件</h2>
+<p>
+会场内将有上千志愿者维护会场秩序。只有事先注册登记者才能进入大会会场。
+</p>
+<p class="author">
+作者: Miodrag Soric/王凡
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> 
+<p>
+<b>涉嫌抄袭</b></p>
+<p>
+特朗普在会上向代表介绍自己的夫人梅拉尼娅（Melania Trump）说："女士们、先生们，我很荣幸向你们介绍美国下一位第一夫人。"</p>
+<p>
+这名前斯诺文尼亚模特发表的讲话提及其自己受到父母价值观的影响，包括工作伦理，她说："我们需要把这些价值观传到下一代，因为我们想让我们国家所有的孩子知道，唯一限制他们高度的是他们追求梦想及付出努力的程度。"</p>
+<p>
+但是观察人士很快发现，这段讲话和第一夫人米歇尔‧奥巴马2008年在丹佛的讲辞非常相似。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 23分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRHV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陆客团游览车死亡人数确认</a>
 </h2>
 <p>
@@ -795,68 +1034,6 @@ rechts
 </div> 
 <p>
 此人在突尼斯的警方和情报机构那里并无作为伊斯兰分子的档案记录。不过，接近"伊斯兰国"的Amak通讯社在上周六的报道中称布赫勒是伊斯兰国"战士"。</p>
-<p>
-有媒体报道说，天主教罗马教宗方济各愿会晤尼斯恐袭遇难者家属。报道称，"法国-意大利友协"主席昨天向意大利的安莎通讯社透露了这一消息。梵蒂冈方面目前尚未证实。昨天，方济各教宗在圣彼得广场祈祷仪式上为遇难者致了哀。</p>
-<p>
-尼斯血案的遇难者中也有不少外国人。到昨天为止，3名失踪的柏林女性的下落仍不明朗。德国外交部上周五晚间只证实，伤者中有一名德国人，但同时表示，死者中也非常可能会有德国公民。柏林今天举行宗教仪式，悼念尼斯恐袭案的遇难者。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQfC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯杀手是否还有帮手？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在发生导致至少84人死亡的尼斯恐袭事件后，法国警方正全力搜捕可能的幕后策划人。据法新社报道，至上周日（7月17日）晚，作案人-31岁的突尼斯裔法国公民布赫勒（Mohamed Lahouaiej-Bouhlel）的7名亲友被警察拘留；200多名调查人员参与调查布赫勒的SMS通信内容。</p>
-<p>
-上周四，法国国庆之夜，布赫勒驾驶一辆冷冻柜车在尼斯海滨大道横冲直撞2公里，造成惊天血案，后被警方击毙。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19406893" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19406893_404,00.jpg" alt="Frankreich Schweigeminute in Nizza" title="尼斯为遇难者静默"></a>
-<p>尼斯为遇难者静默</p>
-</div> 
-<p>
-到目前为止的调查结果表明，作案人对在尼斯血腥行动事先作了周密安排。法新社援引调查人员报道说，布赫勒于7月4日就预订了后来作为杀人工具的那辆冷冻货柜车，并于7月11日取走该车；上周二和周三（7月12日、13日），他去作案地作了勘查。</p>
-<p>
-法新社报道说，在被拘留人士中有一对阿尔巴尼亚夫妻，其中，丈夫向布赫勒提供了一把口径7.65毫米手枪。布赫勒曾用这把手枪向警察射击；而在作案前不久，他还发送SMS，要求弄来更多武器。</p>
-<p>
-<b>全国哀悼</b></p>
-<p>
-昨晚，1000多人参加了在巴黎圣母院举行的为尼斯血案遇难者祈祷仪式。今天早晨，法国总统奥朗德主持召开安全内阁会议。中午12时，法国全国为遇难者静默一分钟。</p>
-<p>
-尼斯恐袭死亡数量还有可能增加。到昨天为止，300多名伤者中仍有18人生命垂危。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19405438" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19405438_404,00.jpg" alt="Frankreich Nizza Trauer nach Amokfahrt Polizisten" title="警察静默致哀"></a>
-<p>警察静默致哀</p>
-</div>
-<p>法国政府总理瓦尔斯警告说，恐怖主义将长期左右人们的日常生活。瓦尔斯在接受《星期日报》（Le Journal du Dimanche）采访时表示，伊斯兰国是要摧毁西方民主制国家。</p>
-<p>
-作案人布赫勒最初被称并不信教，但根据上周末以来的调查结果，尼斯血案的伊斯兰背景越来越明显。法新社报道说，对多名被捕者的审问结果显示，布赫勒在较短时间内转向了极端伊斯兰。《巴黎人》报道说，布赫勒新近已不再喝酒。还有媒体报道说，作案前，</p>
-<p>
-布赫勒取净了账号上的钱，并将10万欧元汇给了在突尼斯的家人。</p>
-<p>
-此人在突尼斯的警方和情报机构那里并无作为伊斯兰分子的档案记录。不过，接近"伊斯兰国"的Amak通讯社在上周六的报道中称布赫勒是伊斯兰国"战士"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407066/19405464" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19405464_404,00.jpg" alt="Frankreich Nizza Trauer nach Amokfahrt" title="哀意无限"></a>
-<p>哀意无限</p>
-</div> 
 <p>
 有媒体报道说，天主教罗马教宗方济各愿会晤尼斯恐袭遇难者家属。报道称，"法国-意大利友协"主席昨天向意大利的安莎通讯社透露了这一消息。梵蒂冈方面目前尚未证实。昨天，方济各教宗在圣彼得广场祈祷仪式上为遇难者致了哀。</p>
 <p>
