@@ -179,7 +179,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSId?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：“这次所谓的政变帮了埃尔多安大忙”</a>
 </h2>
@@ -236,7 +236,7 @@
 
 </p>
 <p>
-	<small> ============== 28分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政变过后，土耳其大清洗不断升级</a>
 </h2>
@@ -536,7 +536,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSCH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：没有别的爱，只有中共</a>
 </h2>
@@ -1013,7 +1013,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“绝对的安全是乌托邦式的幻想”</a>
 </h2>
@@ -1471,7 +1471,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQx1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其德国游客淡定如常</a>
 </h2>
