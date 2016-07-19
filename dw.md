@@ -542,7 +542,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370空难事件部长级会晤突然推迟</a>
 </h2>
@@ -1155,7 +1155,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”宣称对维尔茨堡火车砍人事件负责</a>
 </h2>
