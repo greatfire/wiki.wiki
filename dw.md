@@ -17,6 +17,256 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370空难事件部长级会晤突然推迟</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）马航MH370航班客机"失联"2年后，马来西亚、澳大利亚和中国等相关国家交通部长原定今天（7月19日）在吉隆坡会商，就是否以及如何继续寻找据信坠海的该机残骸问题作出决定。到目前为止，相关搜寻行动均无结果。</p>
+<p>
+东道主马来西亚当局临时宣布，会谈推迟，但未说明原因。该国民航部门称，中国交通部长受阻未能成行，会商可能改在本周四进行。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19097518" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097518_404,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 " title="家属要求不放弃搜寻失踪飞机"></a>
+<p>家属要求不放弃搜寻失踪飞机</p>
+</div> 
+<p>
+2014年3月8日，一架MH370航班客机从雷达荧光屏上突然消失。机上载有239人，其中有153名中国乘客。事件发生2年后，虽经各相关国家和国际社会联手搜索，据信坠海的该机残骸迄今未能发现，"失联"事件继续成迷。</p>
+<p>
+以下是有关MH370客机空难事件的大事记：</p>
+<p>
+2014年</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19099613" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19099613_404,00.jpg" alt="China Peking Angehörige MH370 Absturz verlassen Büro von Malaysia Airlines " title="中国遇难者家属"></a>
+<p>中国遇难者家属</p>
+</div>
+<p>3月8日：0：41分，MH370班机波音777-200从吉隆坡国际机场起飞，目的地是北京。1：22分，飞机突然消失于雷达荧光屏。7：24分，马来西亚航空公司通报说，与MH370航班客机失去联系，正、副飞行员从未发出过出问题信号。随后，国际搜寻行动在越南沿海启动。当局排除恐怖袭击的可能性。</p>
+<p>
+3月11日/14日：危机指挥部决定将搜寻范围扩大至远离班机航线的马来西亚西海岸，集中于印度洋，据原定航线以西数百公里。</p>
+<p>
+3月15日：调查人员怀疑有人蓄意破坏，理由是，与地面最后一次联系后，该机转向飞行，长达数小时，通信系统极可能被人为关闭。</p>
+<p>
+3月24日：根据新的分析结果，飞机可能坠落于南印度洋海区。</p>
+<p>
+4月：一艘中国船只收到了某种"脉冲信号"；一天后，一艘澳大利亚船只在另一个海区也收到了无线电信号。不过，数天后，搜寻行动协调人表示，这些信号并非来自该波音飞机的黑匣子。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19097517" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097517_404,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 " title="家属手持遇难者画像参加悼念仪式"></a>
+<p>家属手持遇难者画像参加悼念仪式</p>
+</div> 
+
+<p>
+4月30日：空中搜寻终止。至此，共有来自26个国家的约60艘船只参与海上搜索。</p>
+<p>
+5月27日：调查机构公布卫星和飞机之间的原始数据交换记录。罹难者家属曾担心，当局可能向他们隐瞒信息。</p>
+<p>
+6月26日：澳大利亚运输安全署负责人在该国国会作证时表示，坠落前，MH370班机"极其可能"是由自动驾驶仪操控飞行的。</p>
+<p>
+8月28日：搜寻范围继续往南延伸。最新评估结果显示，飞机比迄今所估计的更早掉头南飞。</p>
+<p>
+8月29日：马航宣布，裁员30%，即6000人，公司收归国有。</p>
+<p>
+9月8日：在北京喇嘛庙举行的悼念仪式上发生混乱场面，数十名罹难者家属指控当局采取"漠不关心"态度。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19112633" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19112633_404,00.jpg" alt="Südafrika Fund Wrackteile Malaysia Airlines Flug MH370" title="南非沿海海域发现被认为是MH370的一块残骸"></a>
+<p>南非沿海海域发现被认为是MH370的一块残骸</p>
+</div> 
+<p>
+12月23日：到目前为止，印度洋6万平方公里的涉嫌坠落区海底有五分之一被搜索，但无结果，计划到2015年5月，完成对该海区的全部搜索。</p>
+<p>
+2015年</p>
+<p>
+7月29日：马来西亚当局宣布，在法国留望岛海滩上发现的一块约2米长残骸属于MH370。拉扎克总理说，"我们现在有了物理证据，说明，MH370的飞行悲剧性结束于南印度洋"。</p>
+<p>
+2016年</p>
+<p>
+3月2日：一名美国游客在莫桑比克海滩发现一块约1米长金属残片。马来西亚交通部长宣布，该残片极可能属于一架波音777。</p>
+<p>
+3月8日：MH370神秘失踪两周年之际，调查机构公布一份初步调查报告。该报告只有3页，未提及任何失事理论，也未提供有关那块迄今唯一被确认是MH370残骸的细节。罹难者家属强烈不满。</p>
+<p>
+3月22-29日：一周内，一名考古学家在南非海岸、一名游客在毛里求斯罗德里格岛海滩分别被认为有可能属于MH370的残片。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/18640942" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640942_404,00.jpg" alt="La Reunion Suche nach weiteren Wrackteilen Malaysia Airlines Flug MH370" title="法属留望岛上发现一块据信是MH370的残片"></a>
+<p>法属留望岛上发现一块据信是MH370的残片</p>
+</div> 
+<p>
+5月11日：德国海洋学者表示，他们估计，MH370在印度洋的坠落地点比迄今所猜想搜寻区更靠北。</p>
+<p>
+6月10日：一名美国业余探险人在马达加斯加海滩发现更多残片，澳大利亚运输署称，残片很可能来自MH370的一个座椅。</p>
+<p>
+6月25日：社交媒体上流传据称属于MH370的迄今所发现的最大残片的图片，据称，有人在坦桑尼亚北部沿海奔巴岛（Pemba）海滩上发现了该残片。不过，该残片是否来自MH370，迄无定论。</p>
+
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JRRR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者据称“性格温和”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴伐利亚州内政部长海尔曼（Joachim Herrmann）在州内阁会议结束后对外表示，到目前为止"没有迹象"显示出维尔茨堡火车袭击案行凶者同德国境内极端分子之间存在关联。</p>
+<p>
+周一（7月18日）晚9点多，一名来自阿富汗的17岁难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名乘客。另外还有一名乘客受到轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
+<p>
+行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
+<p>
+据行凶者周围熟悉他的人讲述，这名17岁的阿富汗青年平时"很安静"，"性格温和"。他只有在重要的穆斯林节日到来时才去清真寺做礼拜。</p>
+<p>
+巴伐利亚州内政部长海尔曼说，这名阿富汗青年有可能是在过去几周之内自己突然极端化了。警方在这名青年的住所找到一面手绘的"伊斯兰国"旗帜和一份用普什图语及阿拉伯语写成的手稿。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="阿富汗难民在德砍伤四名香港人" data-id="19409763" data-date="20160719" data-datetime="201607191228">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408879_303,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg" title="突发砍人事件">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>突发砍人事件</h2>
+<p>当地时间周一（7月18日）晚9点多，一名年轻男子在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名来自中国的游客，其中三名生命危在旦夕。事发当时在同一车厢的另外近20名名乘客虽然没有受伤，但是都受到严重惊吓。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409830_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="案发车厢">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>案发车厢</h2>
+<p>凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409044_303,00.jpg" alt="Deutschland Joachim Herrmann" title="官方公布凶手背景">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>官方公布凶手背景</h2>
+<p>图中的巴伐利亚州内政部长海尔曼（Joachim Hermann）介绍，行凶者是一名来自17岁的阿富汗青年。据警方掌握的信息，这名青年属于没有成年人陪同来到德国寻求庇护的未成年难民。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408993_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="受恐怖组织影响？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>受恐怖组织影响？</h2>
+<p>恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。目前警方仍在调查行凶者的作案动机。巴伐利亚州内政部长海尔曼强调，现在还没有迹象显示此人和极端组织有关联。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409829_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="香港一家人">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>香港一家人</h2>
+<p>香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。报道中称，香港驻柏林代表处代表已经前往医院看望了受伤港人。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409826_303,00.jpg" alt="Bayern Bahnhof Ochsenfurt Bahnsteig" title="令人惊讶">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>令人惊讶</h2>
+<p>巴伐利亚州内政部长还说，这名阿富汗年轻人曾住在奥森富尔特(Ochsenfurt) 的一个很好的收容所里，两周前，他搬去和寄宿家庭一起生活。维尔茨堡的相关部门介绍，只有努力进行融合的、在学校表现不错的未成年难民才会被奖励安排到寄宿家庭里。事发后，这名年轻人身边的人都表示异常惊讶，因为他们眼中他是个安静的人，没有任何极端化的迹象。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409345_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="搜寻更多线索">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>搜寻更多线索</h2>
+<p>警方目前在作案者的家中和案发地点的附近进行搜寻行动，希望能尽快掌握有关动机的线索。巴伐利亚州内政部长要求加强警备，但是他也强调不可能在每一节车厢安排一个警员，并没有针对这类行为的百分之百的安全措施。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+维尔茨堡火车袭击案发生时，有目击证人称，他听到行凶者高喊"安拉至大"。恐怖组织伊斯兰国宣称对这一袭击案负责。巴伐利亚刑事调查局没有对此发表评论。</p>
+<p>
+据天主教新闻通讯社报道，行凶的阿富汗青年入境德国后在南部城市帕绍登记。今年3月开始在位于维尔茨堡地区的小城镇奥格森福尔特居住。巴伐利亚州内政部长说，这名青年的居住条件相当不错。两周前他又转而搬进一个寄养家庭。</p>
+<p>
+巴伐利亚州社会部长米勒（Emilia Müller）说，这名17岁男子受到当地青少年福利救济部门的热情照管，他还完成了一个实习，而且很有可能在实习单位参加进一步的职业培训。</p>
+<p>
+巴伐利亚州内政部长海尔曼表示会加强内务安全，其中也包括"在公共场所增加警力"。但他也强调，即便是扩大安全警备，但是这种使用刀具、斧子等"日常用具"的袭击案也难以避免。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRP9?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“绝对的安全是乌托邦式的幻想”</a>
 </h2>
 <p>
@@ -317,7 +567,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRHV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陆客团游览车死亡人数确认</a>
 </h2>
@@ -882,110 +1132,6 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQfk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">福建闽清"短命"代县长救灾不力遭停职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国官媒新华社报道称，"尼伯特"登陆福建后已减弱为热带低气压。受强台风影响，过去一周，福建闽东地区近万户房屋倒塌。</p>
-<p>
-闽清县是受灾最为严重的。据官方数据显示，当地73人死亡，17人失踪。截至发稿前，闽清县的电力、通讯和交通仍处瘫痪状态。</p>
-<p>
-报道还称，洪灾过后，闽清县委副书记、代县长黄诗杨和另外两名镇级官员因救灾不力被停职。</p>
-<p>
-消息一出，引发社交媒体一片嘘声。微博"头条新闻"发布相关消息后引发</p>
-<p>
-评论：有网民对代县长的停职和官方公布的死亡数据产生质疑。有网民问道，"代县长台风前一周左右才任命，怎么台风一走就停职了呢？"也有人问道，"停职就行了吗？因为个别人的原因死亡那么多人！还等着人复活，官复原职吗？"</p>
-<p>
-据公开资料显示，黄诗杨于今年7月起刚接手闽清县委副书记、代县长的职务。网民一方面怀疑这位代县长只是在替更高权力者"背黑锅"。另一方面认为，"官方目前该做的是澄清救灾不力的真相，公布死者名单。"</p>
-<p>
-评论中这样写道，"闽清县好几个受灾乡镇至今未恢复供水、别说冲洗淤泥，就连饮用水也提供不上，难道要我们喝受污染水么？"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407100/19381212" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19381212_401,00.jpg" alt="China Überschwemmungen in Liuzhou" title="6月底洪灾中的广西柳州"></a>
-<p>6月底洪灾中的广西柳州</p>
-</div> 
-<p>
-"尼伯特"的到来不仅"毁了"某些官员的官路，更毁了闽清县人的生活。然而，这并不是抗洪中第一次有领导干部被停职。早在2005年，就有广西梧州市水利局局长因抗洪不力被停职。中共当局更在国家媒体上用"洪灾是检验官员优劣的考试场"来提醒官员对洪灾问题不容小觑。</p>
-<p>
-官方报道显示，今年7月，安徽枞阳一干部为扩大影响擅自带领部队绕远路抗洪抢险被免职。还是今年7月，河南省新乡市延津县司寨乡党委书记汛期离岗饮酒被停职。又是今年7月，南京玄武区区委常委、副区长苏郑，水灾期间坐冲锋艇"摆拍"视察的照片引发网民愤怒。尽管官方事后各种辟谣，最终女官员苏郑确认离职。</p>
-<p>
-强台风"尼伯特"于7月9日登陆福建，约50万人已撤离。</p>
-<p>
-近年来，中国频繁发生洪灾。仅今年6月以来，长江流域就有4900万人受灾，超过230人遇难，数十人失踪。</p>
-
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQgA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">盘点“后南海仲裁时代”</a>
-</h2>
-<p>
-
-<p>
-（德国之声中文网）海牙国际永久仲裁法庭对南中国海案作出裁决后，菲律宾总统杜特尔特表示，愿与中国对话，尝试解决海事争端。杜特尔特请求前总统拉莫斯赴中国开启对话。但88岁的拉莫斯表示自己年事已高，且有其它事务在身，可能无法承担此任。</p>
-<p>
-中国"对杜特尔特总统愿派特使来华对话表示欢迎"，但重申"不会承认和接受任何基于裁决的主张和行动"。中国副外长刘振民表示："经历这场仲裁案的风雨之后，雨过天晴，我们希望这一天很快到来。…中菲的合作会给两国人民、会给菲律宾人民带来实实在在的利益。"</p>
-<p>
-<b>菲律宾渔民"试水"未果返回</b></p>
-<p>
-裁决后，菲律宾渔民尝试进入斯卡伯勒浅滩（中国称黄岩岛），但受到中国海警船只的阻拦。视频显示，菲律宾渔船受到一艘白色的中国海警船只尾随，中方人员用扩音器要求菲律宾渔民立即离开该区域。</p>
-<p>
-中国外交部发言人陆慷表示："如果有任何人想拿这个仲裁的结果作为依据，采取挑衅中方利益的任何行动，中方肯定会坚决应对。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407126/19378719" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19378719_401,00.jpg" alt="Philippinen Rodrigo Roa Duterte Präsident " title="杜特尔特：愿与中国对话"></a>
-<p>杜特尔特：愿与中国对话</p>
-</div> 
-<p>
-<b>中国"有权利"在南海划防空识别区</b></p>
-<p>
-中国副外长刘振民答记者问时曾表示："至于中国会不会划设南海防空识别区，首先我要说清楚的是，中国有这个权利。…中国在东海划了，在南海是不是需要划，要根据我们受到威胁的程度。如果我们的安全受到威胁，当然有这个权利划。"</p>
-<p>
-<b>亚欧峰会未直接提及南中国海</b></p>
-<p>
-在乌兰巴托举行的亚欧峰会闭幕声明中称，各国领导人同意建立互信至关重要，保持克制，不使用或威胁使用武力，按照国际法、联合国公约和联合国海洋法公约的原则解决争端。</p>
-<p>
-欧盟理事会主席图斯克表示，与中方在此议题达成一致并不容易。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407126/19401568" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401568_401,00.jpg" alt="Mongolei ASEM Asien-Europa-Gipfel in Ulan Bator" title="亚欧峰会声明：保持克制，不使用及威胁使用武力"></a>
-<p>亚欧峰会声明：保持克制，不使用及威胁使用武力</p>
-</div> 
-<p>
-<b>中国海警举行军事训练</b></p>
-<p>
-中国海南海事局周一（7月18日）发布"南海部分海域军事训练航警"，将于7月19日-21日在相关水域范围内进行军事活动，禁止驶入。从凤凰网报道中提供的地图来看，该水域位于海南岛附近。</p>
-<p>
-<b>中国军方官员："航行自由是伪命题"</b></p>
-<p>
-中央军委联合参谋部副参谋长孙建国在北京举行的一次论坛上表示："南海航行自由什么时候受到影响过？过去没有，现在没有，将来我看只要没有人捣鬼也不会有问题。"</p>
-<p>
-孙建国称，这个近年来某些国家反复炒作的问题，完全是一个伪命题。"谁要破坏南海航行自由，中国第一个不答应。但中国一贯反对带有军事威胁性质的所谓军事航行自由，一贯反对挑战和不遵守国际海洋法的所谓军事航行自由。这种军事航行自由，对南海航行自由是破坏性的，有时甚至可能演变成灾难性的。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅</i>！</p>
 </p>
 <p>
 	<small> ============== 1天前</small>
