@@ -17,6 +17,177 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”宣称对德火车袭击事件负责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美联社报道，周二，恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。</p>
+<p>
+巴伐利亚州内政部长海尔曼（Joachim Hermann）在接受德国电视二台晨间新闻节目采访时说，警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。海尔曼说，行凶的是一名17岁的来自阿富汗青年，此人之前并没有引起德国国家安全部门的注意。</p>
+<p>
+有报道称，一名目击证人表示，他听到行凶者作案时喊过"真主至大"。</p>
+<p>
+德国科学与政治基金会恐怖主义问题专家施泰因贝格（Guido Steinberg）警告说，不要过快地将在维尔茨堡发生的火车袭击事件定性为“恐怖袭击”。</p>
+<p>
+他说，警方在行凶者的住所找到一面手绘的“伊斯兰国”旗，虽然这可能暗示了行凶者的部分作案动机，但这未必就是行凶者真实的作案理由。他指出，维尔茨堡发生的行凶事件首次牵扯到在德生活的难民。他表示，对这一案件的评价也将会产生政治影响。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="阿富汗难民在德砍伤四名香港人" data-id="19409763" data-date="20160719" data-datetime="201607191228">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408879_303,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg" title="突发砍人事件">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>突发砍人事件</h2>
+<p>当地时间周一（7月18日）晚9点多，一名年轻男子在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名来自中国的游客，其中三名生命危在旦夕。事发当时在同一车厢的另外近20名名乘客虽然没有受伤，但是都受到严重惊吓。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409830_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="案发车厢">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>案发车厢</h2>
+<p>凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409044_303,00.jpg" alt="Deutschland Joachim Herrmann" title="官方公布凶手背景">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>官方公布凶手背景</h2>
+<p>图中的巴伐利亚州内政部长海尔曼（Joachim Hermann）介绍，行凶者是一名来自17岁的阿富汗青年。据警方掌握的信息，这名青年属于没有成年人陪同来到德国寻求庇护的未成年难民。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408993_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="受恐怖组织影响？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>受恐怖组织影响？</h2>
+<p>恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。目前警方仍在调查行凶者的作案动机。巴伐利亚州内政部长海尔曼强调，现在还没有迹象显示此人和极端组织有关联。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409829_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="香港一家人">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>香港一家人</h2>
+<p>香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。报道中称，香港驻柏林代表处代表已经前往医院看望了受伤港人。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409826_303,00.jpg" alt="Bayern Bahnhof Ochsenfurt Bahnsteig" title="令人惊讶">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>令人惊讶</h2>
+<p>巴伐利亚州内政部长还说，这名阿富汗年轻人曾住在奥森富尔特(Ochsenfurt) 的一个很好的收容所里，两周前，他搬去和寄宿家庭一起生活。维尔茨堡的相关部门介绍，只有努力进行融合的、在学校表现不错的未成年难民才会被奖励安排到寄宿家庭里。事发后，这名年轻人身边的人都表示异常惊讶，因为他们眼中他是个安静的人，没有任何极端化的迹象。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409345_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="搜寻更多线索">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>阿富汗难民在德砍伤四名香港人</h4>
+<h2>搜寻更多线索</h2>
+<p>警方目前在作案者的家中和案发地点的附近进行搜寻行动，希望能尽快掌握有关动机的线索。巴伐利亚州内政部长要求加强警备，但是他也强调不可能在每一节车厢安排一个警员，并没有针对这类行为的百分之百的安全措施。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<strong>事发经过</strong></p>
+<p>
+当地时间周一（7月18日）晚9点多，这名阿富汗难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名香港乘客。另外还有一名乘客受轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
+<p>
+凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长表示，行凶者携带作案凶器跳下火车试图逃跑。在逃跑过程中， 他又在<span class="st">维尔茨堡附近的Heidingsfeld</span>地区袭击了一名女性路人，而后被警方击毙。</p>
+<p>
+警方根据目击者的讲述认定这桩凶杀案属于单人作案。</p>
+<p>
+<strong>两名香港人伤势严重</strong></p>
+<p>
+香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。目前两人情况危殆。</p>
+<p>
+报道中称，香港驻柏林代表处代表已前往医院看望了受伤港人。梁振英也发声明表示，对事件造成港人受伤表示难过，并对伤者及其家属致以慰问。</p>
+<p>
+据德新社报道，截至周二傍晚，两人仍然没有摆脱生命危险。维尔茨堡警方表示，伤势“很严重”。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19409314/19408992" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408992_401,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg"></a>
+
+</div> <p>
+<strong>“应是随机选择行凶目标</strong>”</p>
+<p>
+巴伐利亚州内政部长海尔曼在慕尼黑的新闻发布会上表示，目前没有迹象显示，行凶者与“伊斯兰国”有联系。海尔曼同时称，凶徒在行凶时应该是随机选择目标的。</p>
+<p>
+德国班贝格地区的最高监察官表示，该案至少是有“政治动机的”。这名阿富汗难民青年在登上驶往维尔茨堡的火车时，就想好了“要向那些没有信仰的人复仇”。</p>
+<p>
+调查人员表示，这名青年在上周六得知，他在阿富汗的一名好友去世，这似乎成为了他作案的导火索。他曾拜托其父为他祈祷。从上周六到他作案前，他打了很多电话，目前警方正在对这些通话进行调查。</p>
+<p>
+据警方掌握的第一手信息显示，两年前，这名行凶阿富汗青年在没有成年人陪同的情况下来到德国寻求庇护。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSCf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">陆客团事故使两岸旅游更困难</a>
 </h2>
 <p>
@@ -847,7 +1018,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRHV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陆客团游览车死亡人数确认</a>
 </h2>
@@ -1131,52 +1302,6 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQzt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">俄罗斯被指有组织使用兴奋剂</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)世界反兴奋剂机构的首席调查官麦克拉伦(Richard McLaren)周一在多伦多表示，长达97页的调查报告中罗列了大量证据证实，俄罗斯有关机构卷入了这场体育舞弊行为，这其中也包括俄罗斯体育部。</p>
-<p>
-麦克拉伦说，莫斯科反兴奋剂实验室中多年来经常会有阳性样本不翼而飞，以保护服用了兴奋剂的运动员。而俄罗斯体育部则积极参与了这些舞弊行为。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19408349/19408143" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408143_401,00.jpg" alt="Russland Moskau Anti-Doping Labor " title="莫斯科的兴奋剂测试中心"></a>
-<p>莫斯科的兴奋剂测试中心</p>
-</div> <p>
-麦克拉伦强调，本次对俄罗斯兴奋剂问题的调查是独立而透明的。来自加拿大的麦克拉伦是受WADA邀请从事本次调查的。</p>
-<p>
-国际田联（IAAF）在今年6月做出决定，维持对俄罗斯田协的禁赛处罚。俄罗斯田径队也因此无缘今年的巴西奥运会。</p>
-<p>
-俄罗斯有关当局长期姑息纵容服用兴奋剂的证据被披露以后，这一体育大国越来越有可能被禁止参加三周后即将开始的夏季奥运会。周一，国际反兴奋剂机构的麦克拉伦报告书在多伦多公布，报告书披露的内容震惊了整个世界体坛。<br><br>
-报告书指出，在2014年索契冬季奥运会期间，俄罗斯体育部“指挥、控制和监督了”涉及兴奋剂检查的舞弊行为。世界反兴奋剂机构要求取消俄罗斯参加里约奥运会的资格。<br><br>
-国际奥委会主席巴赫对报告书内容表示震惊，但尚未公布相应的制裁措施。巴赫在一份声明中表示：“报告书公布的调查结果是对体育和奥林匹克运动的前所未有的沉重打击，因此，国际奥委会会毫不犹豫地对相关个人和组织实施最严厉的制裁。”<br>
-据称，国际奥委会周二将召开电话会议作出初步决定，其中也可能会包含涉及里约奥运会的制裁决定。<br><br>
-国际反兴奋剂机构WADA已经开始发起舆论攻势。该机构发言人尼克尔斯Ben Nichols在推特上发文称：“国际反兴奋剂机构呼吁国际体育界，在包括里约热内卢奥运会在内的各项赛事中抵制俄罗斯运动员，直至该国做出改变为止。”<br><br>
-报告书本身并没有提出禁止俄罗斯运动员参赛的建议，但报告书披露的内容却让国际奥委会及其主席巴赫不得不尽快采取措施，毕竟国际反兴奋剂机构特约调查员理查德·麦克拉伦提供了不容置疑的证据。报告书中指出，兴奋剂舞弊行为也绝不仅限于索契冬季奥运会以及冬体运动员。“大多数冬季及夏季体育项目的运动员都通过这一舞弊手段获得了好处。舞弊行为的策划和执行至少从2011年底持续到2015年八月。”</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-7729/c-19408349/19408152" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408152_401,00.jpg" alt="Russland Olympia Sochi Putin " title="俄罗斯总统在观赏索契冬奥会"></a>
-<p>俄罗斯总统在观赏索契冬奥会</p>
-</div>
-<p><br><br>
-报告书中指出，俄罗斯体育部在情报部门FSB的协助下主要通过调换送检样本的方式进行作弊。麦克拉伦表示：“我对我们的调查结果绝对信服。我们有很多不容置疑的证据。”<br><br>
-德国反兴奋剂机构迅速做出了反应。该机构主席安德里亚·格茨曼表示：“德国反兴奋剂机构要求国际奥委会禁止俄罗斯运动员参加里约热内卢奥运会。”德国奥委会主席霍尔曼也表示：“谁公然践踏公平竞技的原则，谁就应当受到处罚。”</p>
-<p>
-俄罗斯总统普京周一表示，在WADA报告中被点名是“直接肇事者”的官员在调查期间将被停职，并要求WADA提供完整、客观的信息。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
