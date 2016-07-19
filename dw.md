@@ -104,7 +104,7 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRB3?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">阿富汗17岁难民在德国重伤4名香港人</a>
 </h2>
