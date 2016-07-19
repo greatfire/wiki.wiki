@@ -17,6 +17,74 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕应否恢复死刑    土耳其政坛爆发争议</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周五（７月１５日）至周六深夜，一些土耳其军人发动未遂军事政变，企图接管政权。埃尔多安总统随后宣布，将严厉惩罚政变参与者，并"清洗"军界，为此，不排除恢复死刑。</p>
+<p>
+作为进入现代文明国家行列的表现之一，土耳其于２００４年起取消死刑。该国现行宪法不列死刑。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409607" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409607_404,00.jpg" alt="Türkei Istanbul Putschversuch Erdogan im Interview bei CNN" title="埃尔多安接受CNN采访（2016.7.18）"></a>
+<p>埃尔多安接受CNN采访（2016.7.18）</p>
+</div>
+<p>据安卡拉政府提供的数字，到目前为止，已有７５００多人被捕，其中包括高级军官，以检察官、律师和警官。此外，政府还解雇了内政部近９０００人，其中多为警员和宪兵。</p>
+<p>
+安卡拉当局的严厉做法受到国际社会明确批评。联邦德国政府和欧盟呼吁埃尔多安政府保持克制；美国、北约以及联合国也敦促土耳其保障合宪秩序。对欧盟来说，死刑属于历史垃圾，一心想入盟的土耳其领导人竟要恢复死刑，实属匪夷所思。本周一召开的欧盟理事会外长会议上，欧盟外交委员莫盖里尼便明确表示，对欧盟和美国而言，土耳其国内保障基本人权和民主是重要的，发生未遂政变不应成为抽走国家法治结构的理由，而若恢复死刑，则土耳其便永远不能入盟。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409555" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409555_404,00.jpg" alt="Türkei Stimmung auf dem Taksim-Platz in Istanbul" title="众多土耳其公民响应埃尔多安总统号召上街示威"></a>
+<p>众多土耳其公民响应埃尔多安总统号召上街示威</p>
+</div>
+<p>土耳其国内，围绕是否应恢复死刑，也爆发激烈争议。多天来，响应埃尔多安总统号召上街声讨和反对政变的示威队伍中，要求恢复死刑的呼声不绝于耳。</p>
+<p>
+极右政党支持恢复死刑</p>
+<p>
+在野的极右翼政党民族行动党（MHP）许诺，如果恢复死刑，将提供支持。该党主席巴赫切里（Devlet Bahceli）今天（７月１９日）在安卡拉举行的本党议会党团会议上表示，如果执政的正义与发展党愿意这么做，那么，民族行动党也已作好了准备。他说，民族行动党不反对在发生政变、战争、或面对恐怖主义危险的情况下实施死刑。他表示，"政变者永远都不能再见到日光"。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409491" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409491_404,00.jpg" alt="Türkei Treffen Kemal Kilicdaroglu und Binali Yildirim in Ankara" title="土耳其总理耶尔德勒姆会晤在野的共和人民党主席基里达罗格卢（2016.7.19）"></a>
+<p>土耳其总理耶尔德勒姆会晤在野的共和人民党主席基里达罗格卢（2016.7.19）</p>
+</div> 
+<p>
+若得到民族行动党的支持，埃尔多安总统所在的正义与发展党将在议会拥有足够多数，表决通过关于将死刑重新入宪的全民公投议案。根据相关规定，公投中，只要获得简单多数，议案就被视为通过。埃尔多安已表示，他将以总统身份根据相关公投结果，签字修宪。</p>
+<p>
+反对声音</p>
+<p>
+政府总理耶尔德勒姆（Binali Yildirim）则警告不要再有关是否恢复死刑的讨论中过于匆忙做出决定。当然，他同时也表示，"我们不能置民众（要求恢复死刑）的呼声于不顾"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409247" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409247_404,00.jpg" alt="Türkei Ankara AKP Anhänger Jubel nach Putschversuch" title="一些民众在示威游行中提出恢复死刑要求"></a>
+<p>一些民众在示威游行中提出恢复死刑要求</p>
+</div>
+<p>最大的在野党-共和人民党（CHP）议会党团副主席莱文特（Gök Levent）明确表示反对恢复死刑。亲库尔德的左翼政党-人民民主党（HDP ）也持反对立场。该党主席德米尔塔什（Selahattin Demirtas　）强调，尤其是对政变参与者来说，即使恢复死刑，也不能追加施用。</p>
+<p>
+耶尔德勒姆总理周二再度在是否应恢复死刑争议中表态。他警告不要在未遂政变后有"复仇情绪"。耶尔德勒姆在与共和人民党主席基里克达罗格卢（Kemal Kilicdaroglu）会晤后表示，复仇心理"是法治国家中不能接受的"，"今天，我们需要的是团结一致"。基里克达罗格卢在会晤时对围攻政变官兵行为感到忧虑。他指出，这些军人"只是奉令行事"。</p>
+
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370空难事件部长级会晤突然推迟</a>
 </h2>
 <p>
@@ -120,7 +188,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRRR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者据称“性格温和”</a>
 </h2>
@@ -659,7 +727,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRGG?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">韩国称朝鲜试射弹道导弹</a>
 </h2>
@@ -1083,54 +1151,6 @@ Thomas Cook旅游公司的情况也和途易相仿。目前，总共有大约230
 
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JQpZ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">戴立忍“忍了”or 北京的“统战”成功了？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"小燕子"赵薇导演的新片《没有别的爱》未映先"红"。剧组因启用被指"政治不正确"的男主角戴立忍等演员，遭网民炮轰。在赵薇和戴立忍发表两份声明后，事件进入新一轮舆论风波。</p>
-<p>
-7月15日，《没有别的爱》剧组发声明称，换掉主角戴立忍，原因是在网民质疑的大是大非问题上，戴立忍的表态依旧十分模糊。声明就此前用人失察表示道歉。</p>
-<p>
-随后戴立忍发长达3000字文回应说，"自己并非台独分子。"他间接回应此前网民质疑其参加过各种所谓"台独"活动称，"在台湾参与公民运动是社会参与，并非政治行动，目的只是为减少弱势或不公不义事件的发生，并非参与特定的党派或支持。"</p>
-<p>
-多家台媒引述戴立忍的回应写道，"我关心的不是谁当选执政，而是政策是否顾及平民百姓……生活环境是否更加妥善？"</p>
-<p>
-戴立忍还说，不管太阳花学运、反课纲等社运均与台湾环保、教育息息相关。若因此造成不必要的误解，我必须深刻检讨。</p>
-<p>
-<b>"不可触碰的底线"</b></p>
-<p>
-在双方发表声明的当天，也惊动中共解放军下属《国防报》发表点评。文章称，使用参与"台独"活动的演员挑战了"不可触碰的底线"。文章不仅支持此前共青团中央对赵薇用角的"表态"，还提醒说，"不管是冠以"艺术"或是其它高大上的理由，或者为了"市场""票房"等实实在在的利益，一切伤害民族感情的行为都会受到清醒民众的反对抵制，进而更远离"艺术"和"票房"。"</p>
-<p>
-报道最后还强调爱国的重要性，认为爱国是最基本的伦理道德。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19407709/19388172" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19388172_401,00.jpg" alt="China Schauspielerin Zhao Wei " title="台湾媒体说，“我们没逼赵薇表态。”"></a>
-<p>台湾媒体说，“我们没逼赵薇表态。”</p>
-</div> 
-<p>
-<b>"不要拿艺人做要挟"</b></p>
-<p>
-而台湾高官和媒体人却有不同声音。台湾行政院长林全7月16日在回答记者提问的时候说: "演艺人员的工作，应该是尽量发挥他们的专业和表现，希望不要有任何政治上的考虑"，那一个演员参与什么政治？"林全希望这样的事件不会是常态。</p>
-<p>
-一向敢言的台湾媒体人陈沂为戴立忍鸣不平。戴立忍发表3000字回应后，陈沂在脸书上感言，"有时候道歉不是因为自己……"，"如果他真这么爱人民币，就不需要这么拼命保护弱势群体，还让自己贴上'台独'的标签。"</p>
-<p>
-另一位台湾资深媒体人冯贤贤在脸书上写道，"中国政府借着要挟台湾艺人，对台湾进行统战……台湾不能随着他们的拍子起舞。"</p>
-<p>
-截至目前，事件以戴立忍支持《没有别的爱》片方做出的换角决定暂告一段。</p>
-
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
