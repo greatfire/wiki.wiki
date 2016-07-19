@@ -68,7 +68,7 @@
 
 </p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSCH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">长平观察：没有别的爱，只有中共</a>
 </h2>
@@ -126,7 +126,7 @@
 
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《炎黄春秋》停刊:"玉碎"也要掷地有声</a>
 </h2>
@@ -847,7 +847,7 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRHV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陆客团游览车死亡人数确认</a>
 </h2>
