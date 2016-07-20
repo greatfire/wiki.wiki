@@ -444,7 +444,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSeY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“禁书”出版受重创 香港书业向北京低头？</a>
 </h2>
@@ -1194,7 +1194,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p>
 <table>
     <tr>
