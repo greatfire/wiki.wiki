@@ -56,7 +56,7 @@
 </h2>
 <p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
 <p>
-	<small> ============== 12天前</small>
+	<small> ============== 13天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
 </h2>
