@@ -30,7 +30,7 @@
 </h2>
 <p>SPAM //@法律人童朝平: 有这事？//@海之岸981206: //@上官记者关注:[围观]//@驱耄系列五:回复@酒心5798236680:别那么肯定，她的前任袁木，知道不？现在在哪？//@酒心5798236680:造谣！<br><br>RE: 求证！<br><img src="http://ww1.sinaimg.cn/large/006iVk0wjw1f5zga1viv1j30qd0zkjub.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3999227594139385" target="freeweibo-mirror">SPAM 有这事？//@海之岸981206: //@上官记者…</a>
 </h2>
@@ -108,7 +108,7 @@
 </h2>
 <p>砸完肯德基，这人又踩着电单车去搬砖了，怪不得有人说越穷越“爱国”了 http://t.cn/RtZcUVw</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3999099025593654" target="freeweibo-mirror">#吐槽曝料# 打砸是犯罪，为何不抓！[doge] http:…</a>
 </h2>
