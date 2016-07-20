@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25q7jt91m0aw8.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,39 @@
                 <td></td>
                 
         
-        <td><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E8%83%A1%E9%94%A1%E8%BF%9B%EF%BC%9A%E6%88%91%E4%B8%93%E9%97%A8%E4%B9%B0%E4%BA%86%E4%B8%80%E4%BB%BD%E8%82%AF%E5%BE%B7%E5%9F%BA%E5%90%83/" target="cdt-mirror">【图说天朝】胡锡进：我专门买了一份肯德基吃</a>
+</h2>
+<p><p>南海仲裁案之后，全国各地一些“爱国主义人士”号召抵制肯德基并采取了现实行动。19日，胡锡进在微博发表了对表达了他对这种“极端爱国主义”的反对，他表示自己并不认同“抵制肯德基”这样的爱国形式，与此同时也反对自由派网民对“真正爱国者”的攻击。但是，不知出于何种原因，这条微博随后消失了。</p>
+<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/hu.jpg?resize=543%2C404" alt="hu" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/hu.jpg?w=543 543w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/hu.jpg?resize=300%2C223 300w" sizes="(max-width: 543px) 100vw, 543px" data-recalc-dims="1"></p>
+<p>20日，胡锡进再度发表一张配图微博，声称自己今天“专门买了肯德基”，那是因为“这与爱不爱国无关”，当然，胡也再度强调了“请对爱国主义不顺眼的人勿指桑骂槐”。这条微博，导致了胡锡进同时受到了一些“左”的不满，以及“右”的讽刺……胡锡进再度转发了此条微博，并对他此前所谓的“极端爱国主义”人士做出了进一步的回应。</p>
+<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/100.jpg?resize=550%2C495" alt="100" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/100.jpg?w=591 591w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/100.jpg?resize=300%2C270 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
+<p><strong>以下内容为数字时代编辑摘自部分微博评论：</strong></p>
+<p>@ss895：不得不佩服胡编叼盘技能，上面风向一变，立马转向，哈哈，这嗅觉不得不佩服。</p>
+<p>@Nolan_Yang：这种民粹主义情绪还不是贵报潜移默化灌输的？</p>
+<p>@风之凡云：你们带领起来的青年党，标志不就是砸日本车和反美帝吗？现在又多了反菲律宾香蕉，越南龙利鱼，有时候目标还是法国家乐福。试问一下，这些人有多少是环球时报的读者，老胡你不会装作不知道吧？我们都是过来人，都经历过的，本也没啥，只是现在网络发达，信息聚焦放大能力强大罢了。</p>
+<p>@萌萌娘的曼特宁：那些在肯德基店前拉横幅的不都是环球，共青团的忠实粉丝吗？</p>
+<p>@上古轩辕：种什么花结什么果，贵报输出的价值观也不见得充满理性与独立见解，您又何必为这些不理性且反智主义的人惊讶？</p>
+<p>@李剪头：你怂恿的爱国青年闹大了，你又开始切割，补药碧莲。</p>
+<p>——————————</p>
+<p>@penandsalt20：所以找你的逻辑，反过来说，你吃肯德基你就爱国啊！有种你抗洪去啊！你捐款啊。吃吃吃你也就这点能耐了。</p>
+<p>@真意堂中国：在肯德基店前抗议，其实也就是民意对美国霸权主义不满情绪的释放，象征意义大于实际意义。你不赞同这种表达方式我可以理解，但故意挑这种时间去买还在微博上发出来，我对此不能理解：你这是要故意制造事端，与爱国情绪作对的节奏么？</p>
+<p>@_呆木木君：也别哗众取宠故意吃肯德基挑衅。</p>
+<p>@智能手机不智能：商女不知亡国恨，隔江犹唱后庭花！</p>
+<p>@小渔赐：吃不吃你随便，拿出来气爱国青年，我只能说，你还是回去多喝点你吗羊水，补补在出来。</p>
+<p>@-厮-跟的扑棱蛾017：国家遭受了屈辱，老百姓至深的感受到国家的屈辱也是自己的屈辱，这是最天然的爱国情绪。胡锡进是基于权力的傲慢在嘲笑和侮辱这种情绪的表达和释放，胡锡进这种人的内心极其肮脏丑恶的，多数坏人坏不到胡锡进这种程度！</p>
+<p>@ZLP影子：卖国贼，你是美国的走狗吗？</p>
+<p>@西风古道e：抵制肯德基，实为抵制美国等西方反华势力，是民众朴素的爱国主义的反应，是爱国情感水到渠成、顺其自然的宣泄。当前国际形势下，爱国主义不怕多，只怕少，让人担忧的是民众朴素的爱国情感才刚露头，就被扣上“爱国流氓”的帽子，被扼杀在摇蓝里，如此一来，以后谁还谈爱国？更无人敢实施爱国的行动了。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E8%83%A1%E9%94%A1%E8%BF%9B%EF%BC%9A%E6%88%91%E4%B8%93%E9%97%A8%E4%B9%B0%E4%BA%86%E4%B8%80%E4%BB%BD%E8%82%AF%E5%BE%B7%E5%9F%BA%E5%90%83/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2/?category=18271" rel="tag">中国教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91/?category=18271" rel="tag">公民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%A3%E4%BC%A0/?category=18271" rel="tag">宣传</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA/?category=18271" rel="tag">抵制肯德基</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%AF%E5%BE%B7%E5%9F%BA/?category=18271" rel="tag">肯德基</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E9%94%A1%E8%BF%9B/?category=18271" rel="tag">胡锡进</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA%E7%94%A9%E9%94%85%E6%97%B6%E9%97%B4%E7%BA%BF/" target="cdt-mirror">【立此存照】“抵制肯德基”甩锅时间线</a>
 </h2>
 <p><h2><span>7.13</span></h2>
@@ -355,7 +385,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BB%A5%E5%8F%B2
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%93%88%E4%BD%9B%E5%A5%B3%E7%94%9F%E8%AE%B8%E5%90%89%E5%A6%82/?category=18271" rel="tag">哈佛女生许吉如</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AE%B8%E5%90%89%E5%A6%82/?category=18271" rel="tag">许吉如</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%89%A5%E6%B4%8B%E8%91%B1-%E7%88%B1%E5%9B%BD%E9%9D%92%E5%B9%B4%E8%B5%B5%E5%A4%A7%E9%BE%99%E8%A2%AB%E6%89%93%E4%BA%8B%E4%BB%B6-%E6%B2%B3%E5%8C%97%E4%B9%90%E4%BA%AD%E6%8A%B5/" target="cdt-mirror">剥洋葱 | “爱国青年”赵大龙被打事件 河北乐亭抵制肯德基背后</a>
 </h2>
@@ -959,25 +989,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B8%9D%E5%90%A7
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%8B%B9%E6%9E%9C%E6%97%A5%E6%8A%A5%EF%BD%9C%E5%AD%94%E6%8D%B7%E7%94%9F%EF%BC%9A%E8%87%AA%E5%B7%B1%E7%BA%A6%E7%9A%84%E7%82%AE%EF%BC%8C%E4%B8%8D%E6%89%93%E6%98%AF%E5%AD%99%E5%AD%90%EF%BC%81/" target="cdt-mirror">苹果日报｜孔捷生：自己约的炮，不打是孙子！</a>
-</h2>
-<p><p>南海仲裁结果出来，中国官方不断宣称“支持中国南海立场”的国家名单哪里去了？最铁盟友俄罗斯声言严守中立，很离奇地被划入支持中方的越南，迅速表态完全支持国际法庭仲裁结果，更别提与之相关的南洋诸国了。</p>
-<p>天朝凭口头宣示和地图作业的拓疆开边，先不论其依据，单是所用话语就不是法理语言，譬如“自古以来”简直是文学语言。自古即何时为始？盘古开天地还是秦人越过五岭第一次望见南海？莫非南洋诸蕃自古以来就没有人类生存？</p>
-<p>强国副外长刘振民怒喷“这仲裁庭的5名法官是挣钱的，挣的是菲律宾的钱，可能还有别人给他们的钱，不清楚！不清楚！他们是有偿服务的。”简直是市井谩骂，法官分别来自加纳（首席法官）、波兰、荷兰、法国、德国，岂止没有日本人，连亚洲人都没有，他们都是法学专业人士，不涉政治。你可以说他们判错，但诬人受贿，那是将强国司法常态搬到海牙法院了。</p>
-<p>哪怕你是“一点也不能少”的点赞者，也应该从这轮载入史册的外交挫折里吸取惨痛教训。中方从起始就确定不接受、不参与、不承认、不执行的四不立场，其实是重蹈清朝老大帝国的传统，朕即天下换来了《南京条约》，这四不立场又招来了第二次鸦片战争。爱国发烧友称本朝旷古未有之强盛，不再受欺负了。莫非海牙国际法庭是欺负人的地方？中国既有理何不出庭应诉，如此尚未至于全盘皆输。</p>
-<p>又说到中共的“底线思维”，它从不接受任何国际法庭的审理和仲裁，除非这是仲裁别人的事；它还拒绝任何国际多边谈判，只肯进行双边谈判，当然别国之事不在此例。国际法庭有损党治主权，多边谈判剥夺中方终极拍板权。譬如周边宣称对南海海疆与岛礁有主权或专属经济区权利的菲律宾、越南、马来西亚、汶莱和印尼等国，欲与中国进行一篮子多边谈判，北京断无可能接受，宁愿一对一去谈，对内矢言“寸土不让”，实际上多让点利也无不可，只要宣传上模糊化，不让爱国臣民知道得太多就行了，就像江泽民时代的中俄边界密约。</p>
-<p>莫让爱国庸众泄底气</p>
-<p>南海国际仲裁的主要法律理据来自《联合国海洋法公约》，这恰恰是中国积极参与和推动订立的。该公约规定群岛的定义不得超过100至125海里，而南沙那些岛礁与环礁面积太小，相距太远，超过了100海里，根本称不上群岛。更不要说这些岛礁离中国南端大陆有800海里之遥！海洋法还规定落潮才露头的礁石暗沙均无领土权，故而曾母暗沙就用不上“自古以来”这口诀。按公约规定，连南沙西沙很多岛礁都不能达标。</p>
-<p>中方海洋法专家并非没有明白人，但当局断不能和天下子民说清楚。它需要赤胆忠心的庸众爱国，这正应验了中国社科院御用学者那句话：“盲目追求真相等于历史虚无主义”，真相若让民族主义者泄了底气，就不能成为其真相了，必须将之掩盖。</p>
-<p>中国从传统大陆国家走向海洋，本来是好事。但争取海权并不能仅靠金钱国力，背后要有法治、公平、责任等普世价值。如今一误再误，当局又去引燃民间民族主义野火，以固化政权向心力和合法性。北京明明在仲裁判决之前已知会美国表明会克制，如今又嘴炮不断，故作召回退役军人的姿态。这应了网民那句：自己约的炮，不打是孙子！<br><!-- "File Gallery" plugin says: - No attachments found for the following shortcode arguments: "{"link":"post"}" --></p>
-<hr><p><small>© 不转不是中国人 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%8B%B9%E6%9E%9C%E6%97%A5%E6%8A%A5%EF%BD%9C%E5%AD%94%E6%8D%B7%E7%94%9F%EF%BC%9A%E8%87%AA%E5%B7%B1%E7%BA%A6%E7%9A%84%E7%82%AE%EF%BC%8C%E4%B8%8D%E6%89%93%E6%98%AF%E5%AD%99%E5%AD%90%EF%BC%81/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/?category=18271" rel="tag">南海仲裁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%94%E6%8D%B7%E7%94%9F/?category=18271" rel="tag">孔捷生</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -989,7 +1000,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d33nkrvz012k0m.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -999,5 +1010,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
                 <td></td>
                 
         
-        <td><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/></td>    </tr>
 </table>
