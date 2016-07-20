@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d23aogqa1gwht.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://du1ux2871uqvu.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,180 @@
                 <td></td>
                 
         
-        <td><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA%E7%94%A9%E9%94%85%E6%97%B6%E9%97%B4%E7%BA%BF/" target="cdt-mirror">【立此存照】“抵制肯德基”甩锅时间线</a>
+</h2>
+<p><h2><span>7.13</span></h2>
+<p>中国社科院国家文化安全与意识形态建设研究中心副主任<span><strong>朱继东</strong></span>在新浪微博用iPhone 6 Plus号召网民抵制肯德基和麦当劳（原微博已删）：</p>
+<h3><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E6%9C%B1%E7%BB%A7%E4%B8%9C.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E6%9C%B1%E7%BB%A7%E4%B8%9C.jpg?resize=450%2C620" alt="朱继东" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?w=1565 1565w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?resize=218%2C300 218w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?resize=768%2C1059 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?resize=743%2C1024 743w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></h3>
+<h2><span>7.14</span></h2>
+<p><span><strong>共青团中央</strong></span>发表清华大学新闻学院教授、国际传播研究中心主任<a href="http://weibo.com/ttarticle/p/show?id=2309403997274060493474" target="_blank"><span><strong>李希光</strong></span>的文章</a>，称“资本集团渗透了几乎全部的网络媒体和有影响的传统主流媒体”：</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%84%E6%9C%AC%E6%B8%97%E9%80%8F_%E5%85%B1%E9%9D%92%E5%9B%A2.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%84%E6%9C%AC%E6%B8%97%E9%80%8F_%E5%85%B1%E9%9D%92%E5%9B%A2.jpg?resize=500%2C415" alt="资本渗透_共青团" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?w=1810 1810w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?resize=300%2C249 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?resize=768%2C637 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?resize=1024%2C850 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
+<h2><span>7.16</span></h2>
+<p>线下出现大量号召民众前往肯德基示威的信息后，<span><strong>共青团中央</strong></span>声称有“美粉公知”故意装成“极端爱国者”，给爱国主义抹黑：</p>
+<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%85.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%85.jpg?resize=500%2C503" alt="共青团甩锅" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?w=1806 1806w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=150%2C150 150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=298%2C300 298w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=768%2C772 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=1018%2C1024 1018w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=70%2C70 70w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
+<h2><span>7.17</span></h2>
+<p>各地出现大量“爱国人士”在肯德基示威的图片／视频后，<strong><span>共青团中央</span>再次撇清关系</strong>：</p>
+<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%852.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%852.jpg?resize=450%2C558" alt="共青团甩锅2" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?w=1806 1806w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?resize=242%2C300 242w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?resize=768%2C953 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?resize=826%2C1024 826w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
+<p>人民日报海外版旗下的新媒体账号<strong>@</strong><span><strong><span>侠客岛</span></strong></span> <a href="http://weibo.com/ttarticle/p/show?id=2309403998354773298121" target="_blank">发文</a>，<strong>称看了共青团中央转发的<span>李希光</span>文章后，“尴尬症都犯了”</strong>：</p>
+<div><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B1.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B1.jpg?resize=450%2C90" alt="侠客岛1" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?w=2150 2150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?resize=300%2C60 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?resize=768%2C153 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?resize=1024%2C204 1024w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?w=2000 2000w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a><p><span>截至发稿时，侠客岛微博文章阅读量已超已有136万；微博截图</span></p></div>
+<div><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B2.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B2.jpg?resize=500%2C256" alt="侠客岛2" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?w=2182 2182w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?resize=300%2C154 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?resize=768%2C394 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?resize=1024%2C525 1024w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?w=2000 2000w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a><p><span>李希光本人无微博账号，该文微博首发@紫网在线 是一个平日转发仅两位数的账号。该文是经共青团中央转发才扩大影响的。</span></p></div>
+<p><span><strong>共青团中央</strong></span>在微博暗示受到了误解、感到委屈：</p>
+<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E5%A7%94%E5%B1%88.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E5%A7%94%E5%B1%88.jpg?resize=500%2C346" alt="共青团委屈" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?w=2004 2004w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?resize=300%2C207 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?resize=768%2C531 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?resize=1024%2C708 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
+<h2><span>7.18</span></h2>
+<p>党报总编<span><strong>胡锡进</strong></span>在微博称，<strong>拉横幅抵制肯德基的人是“一帮标准SB”</strong>，此微博后被删除：</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%83%A1%E9%94%A1%E8%BF%9B.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%83%A1%E9%94%A1%E8%BF%9B.jpg?resize=500%2C439" alt="胡锡进" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?w=1576 1576w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?resize=300%2C263 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?resize=768%2C674 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?resize=1024%2C899 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
+<h2><span>7.19</span></h2>
+<p><span><strong>人民日报</strong></span>发文批抵制行为：</p>
+<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5.jpg?resize=500%2C438" alt="人民日报" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?w=1810 1810w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?resize=300%2C263 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?resize=768%2C673 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?resize=1024%2C897 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
+<p><strong><span>侠客岛</span>同时损了<span>朱继东</span>和<span>共青团中央</span></strong>（原微博已删）：</p>
+<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B%E7%94%A9%E9%94%85.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B%E7%94%A9%E9%94%85.jpg?resize=450%2C666" alt="侠客岛甩锅" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?w=1564 1564w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?resize=203%2C300 203w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?resize=768%2C1137 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?resize=692%2C1024 692w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
+<p>（本文将持续更新）</p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA%E7%94%A9%E9%94%85%E6%97%B6%E9%97%B4%E7%BA%BF/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5/?category=18271" rel="tag">人民日报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92%E5%9B%A2%E4%B8%AD%E5%A4%AE/?category=18271" rel="tag">共青团中央</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81/?category=18271" rel="tag">意识形态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%97%E8%84%91%E6%95%99%E8%82%B2/?category=18271" rel="tag">洗脑教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E5%B9%B2%E4%BA%94/?category=18271" rel="tag">自干五</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%86%8A%E9%98%BF%E5%A7%A8-%E9%95%BF%E6%B1%9F%E6%BC%82%E6%B5%8130%E5%B9%B4%EF%BC%9A%E8%A2%AB%E6%BF%80%E6%B5%81%E8%A3%B9%E6%8C%9F%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA/" target="cdt-mirror">熊阿姨 | 长江漂流30年：被激流裹挟的年轻人</a>
+</h2>
+<p><blockquote><p><strong>1986年的长江首次漂流，是轰动一时的时代探险，30年过去了，“长漂”这个词在媒体上已经越来越难寻觅了——长江骇人的激流、死去的11名队员、和战胜美国队的中国梦，如今只有40岁以上的中国人多多少少还记得，又正在他们的脑中渐渐湮没。</strong></p></blockquote>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/087%E7%A7%91%E6%BC%82%E9%98%9F%E5%9C%A8%E9%95%BF%E6%B1%9F%E4%B8%8A%E8%A1%A5%E6%8B%8D%E7%9A%84%E9%95%9C%E5%A4%B4.jpg?resize=600%2C399" alt="087科漂队在长江上补拍的镜头" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/087科漂队在长江上补拍的镜头.jpg?w=1535 1535w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/087科漂队在长江上补拍的镜头.jpg?resize=300%2C200 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/087科漂队在长江上补拍的镜头.jpg?resize=768%2C511 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/087科漂队在长江上补拍的镜头.jpg?resize=1024%2C682 1024w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"></p>
+<p>1.虎跳峡的僵持</p>
+<p>几年前，李大放带了一个旅行团去云南丽江的虎跳峡参观，他是四川中国青年旅行社海外部经理，平时自己很少带团出门。</p>
+<p>虎跳峡是国家AAAA级旅游景区，以山高谷深、雄奇险峻而闻名，成人门票65元。买票的时候，李大放悄悄问售票员：“我是1986年的长漂队员，能不能给我免一张票？”</p>
+<p>结果，一个团的票全都被免了。虎跳峡景区所有员工都知道，这个峡谷之所以全国闻名，起因就是1986年的那次长江漂流。</p>
+<p>时光推回到30年前，1986年9月初，虎跳峡。</p>
+<p>科漂队已经在这里滞留了16天，长江漂流已经进行了快3个月了，第一次在一个地方停留了这么长时间，此前一路顺着源头而下的新闻报道，如今都卡在了虎跳峡。</p>
+<p>这里是长江上游最危险的路段。虎跳峡全程16公里，落差207米，金沙江水在这里终年不停地沸腾奔流。科漂队几个月前曾来这里考察过，一名队员在枯水期时登上了江心的虎跳石，眼前的场景让他不寒而栗：“只觉得狂风吹动着身躯，水汽扑打着脸面，寒气夺人。站在上面往下看，流量达每秒500～2000立方米的金沙江巨流仅从这只有十余米宽的通道上倾泻而下，形成了巨大的瀑布，简直是不可思议，可谓是举世奇观。巨石以下，水雾蒸腾，泡沫满江，水声震耳欲聋，传至数里。在上面不一会儿，愈觉得害怕，赶紧撤离。”</p>
+<p>此时丰水期的虎跳峡只能更令人生畏：巨大的江水被虎跳石分成两股，呼啸而下，形成了两个十余米的跌水，激起的水柱浪花高达十几米——谁都能看出来，乘坐橡胶筏从这里冲下去，只有死路一条。<br>
+此前洛阳队用密封船放了一条狗下去，密封船在大浪中迅速消失，再浮出来，密封口早已被大浪敲开，船体撕出来两尺多长的口子，狗也不见了。这验证了科漂队之前的测估数据：在上虎跳峡及中虎跳峡的跌水瀑布处，密封船体表面所承受的打击和挤压力在每平方米7吨以上。</p>
+<p>7月27日在叶巴险滩群，就是因为密封船破裂，已经死了三名队员。更早之前已经有人临阵脱逃了，一名队员最早拉着队伍偷偷提前上了源头，遇到危险又最早独自退出了：“那么危险，不漂了，祖国人民会原谅我们的。”30岁的李大放进入金沙江后，每天下水也很害怕，他说“就跟打仗一样，发令枪响，所有人一起埋头向前冲。胆子都长在队友身上，大家都下水我就跟着下水，也不可能自己当逃兵，太丢脸了”。</p>
+<p>因为要实现“一寸不落漂流长江”的口号，虎跳峡不得不漂。有三名队员主动报了名，但更多的队员是沉默。科漂队在等新的特制密封船，也在僵持。</p>
+<p>媒体越聚越多，最后已经有四五十家媒体在这儿守着了，对长江漂流，媒体已经长篇累牍地报道了3个多月时间。这相当于一场20世纪80年代的真人秀，记者们当然希望这里有精彩的故事。“那就是写稿的作料了。”李大放说。</p>
+<p>所有人都在等，指挥部在等上级指示，队员们打牌，出去玩，回家探亲。又一次胶着的会议上，有一名记者讽刺队员们：“你们太撇了，都是瘪火药，你们不敢漂，我是记者我都敢漂。”</p>
+<p>李大放一下子被激怒了：“没有人上我要上！”</p>
+<p>“我当时年轻嘛，血气方刚，受不了被别人小看，之前都漂了那么长的路了，你还敢小看我们？”</p>
+<p>9月9日，密封船到了。9月11日中午临行前，指挥部当众念了李大放母亲的家书：</p>
+<p>如果你们信任我的儿子，把冲锋的任务交给他吧！如果他为国尽忠了，他哥哥已经做好了准备。尽管孩子是母亲所生，但他们是国家的，是祖国母亲的。当国家、民族大业需要他们、呼唤他们时，就让他们去吧！</p>
+<p>几天后的媒体报道里这样评价这封信：“生命、母爱，如果在民族大业面前，已不足轻重。”</p>
+<p>下水前，李大放把信要过来，第一眼就变了脸色，但什么都没说——他一看字迹就认出来了，这封信是他哥哥写的。</p>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785814.jpg?resize=450%2C611" alt="p35785814" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785814.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785814.jpg?resize=221%2C300 221w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>李大放旧照</p></div>
+<p>2.“最后的伟大征服”</p>
+<p>30年前的那场长江漂流，一共持续了5个月时间，中美队、洛阳队、科漂队三个队伍共有11名队员遇难。</p>
+<p>一切的缘起都是因为肯·沃伦，一名被中国媒体称为“世界漂流探险家”的人，1985年，他与国家体委下属的中国体育服务公司签订合同，要来中国做长江的首次漂流。</p>
+<p>美国人要首漂长江的消息，让20世纪80年代的中国人无法接受。西南交通大学电教室摄影师尧茂书发问：“漂流长江这条东方巨龙，为什么不能由‘龙的传人’首开序幕？”1985年，尧茂书为抢在美国人之前，自己独自从长江源头开始漂流，在进入金沙江后遇难。</p>
+<p>1985年9月5日，《四川日报》头版以《长歌祭壮士》一文高度赞扬了尧茂书的行为，作者戴善奎感叹道：“为理想千金一掷，终至献身，这是何等可贵的‘当代人品格’！”</p>
+<p>“那时候‘文革’刚刚结束，人们刚刚能吃饱肚子，整个社会长期僵化，各方面刚刚开始放松，肯定要反映在新闻媒体上，谁也没听说过这种英雄主义的故事。”赵坚和戴善奎是同事，当时他们都是《四川日报》的年轻记者，刚刚参加工作，正想写出一鸣惊人的大稿子。《四川日报》此时只有四个版，七八千万人的一个省就看这么几张版面，头版上的这篇文章，立刻引起了轩然大波。</p>
+<p>《长歌祭壮士》结尾的一句是：尧茂书在长江的浪头上“前赴”了，然而，他的浩气永存斯世。</p>
+<p>这一句引出了无数的“后继”者，全国各地的年轻人要求继续尧茂书的长漂，并且，必须要抢在美国人之前。</p>
+<p>事实上，肯·沃伦在探险界并没有什么名气，今日搜索他的英文信息，会发现几乎全都跟1986年的这次长江漂流相关。他在美国经营一个“肯·沃伦野外探险公司”，用当下的话语讲，肯·沃伦只是一个从事商业探险活动的美国中产阶级。</p>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E6%B2%83%E4%BC%A6.jpg?resize=500%2C334" alt="肯·沃伦" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/沃伦.jpg?w=500 500w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/沃伦.jpg?resize=300%2C200 300w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"><p>肯·沃伦</p></div>
+<p>30年前的美国，漂流已经是一项成熟的商业活动了。国家体委工作人员禇斯鸣在1985年去美国接受了肯·沃伦的漂流培训，他发现当时美国东部每年就有超过100万人次参加漂流活动，其中75%是有组织的。像肯·沃伦这样的商业公司会承包河段，“就像今天的北京汽车牌照一样，都是有配额的，比如一条河旺季时每天可以100人下水，几家公司分配这个名额。肯·沃伦属于这条河道的开拓者，等他老了，就可以把额度卖掉换作退休金。”</p>
+<p>肯·沃伦到长江漂流，一是为了探险，二是为了开发长江旅游，他如果成功漂完长江，今后就可以带美国人过来做商业探险，此次培训的中国队员未来能在旅游里帮他做桨手。</p>
+<p>同一条长江上，中美两方完全是在做不同时代的对话。</p>
+<p>因为呼声太踊跃，1986年4月21日，由中国科学院成都地理研究所牵头，在四川成都成立了中国长江科学考察漂流探险队（简称“科漂队”）。河南洛阳8名青年自发组织、自筹资金又组建了中国洛阳长江漂流探险队（简称“洛阳队”）。两支队伍都在肯·沃伦来华之前一个月，抢先在长江源头下了水。</p>
+<p>李大放是科漂队队员，他此前是四川德阳的一名中学历史老师，正打算要辞职，还没找到下家，看到招募赶紧报了名：“想借这个机会看看别人看不到的东西。”</p>
+<p>队伍里大多是在“文化大革命”中长大的青年工人，他是少见的大学生。整支队伍都笼罩在一种亢奋的爱国主义情怀之中，相比之下，李大放的目的显然不纯粹：“我出去募捐、跟别人宣传，也都是说中国的母亲河要由中国人第一个漂。我的动机太个人主义了，不能暴露出来，只能装在爱国主义的大口号下面。”</p>
+<p>1986年6月，长漂开始之后，中国的两支队伍每天都在抓紧时间赶进度，生怕被肯·沃伦超过。李大放到处转转的念头很快就落空了，他提了几次能不能上岸去周边转一转，说了几次，没人理会，也就不说了。</p>
+<p>也是因为赶进度，科漂队并没有留下什么视频资料，现在大家能搜到的漂流视频基本都是美方留下来的，这也是他们来中国的目的之一：中美队随队带了一个摄制组，拍摄探险和长江上游两岸的自然风光、民俗、文化，未来会制成两小时的专题片，卖给美国全国广播公司（ABC）。</p>
+<p>“就跟现在的制播分离一样。”禇斯鸣讲起昔日中美队的运作模式，已经能跟现在的中国产业一一对应上了。肯·沃伦夫妇是拉赞助的高手，那些被中国队羡慕的“价值10多万美元”的漂流船、全套高科技的装备，在妻子简·沃伦的书中都有赞助商明细：防水电台、相机防水罩、煎锅、睡袋，甚至是沿路“送给孩子的玩具”，都有不同的出处。其中“必胜客”的创始人之一鲍勃·齐斯霍姆（Bob Chisholm）还捐助了5000美元，交换条件是让肯·沃伦帮他弄一张西藏的狩猎许可证。</p>
+<p>中美队在7月21日下水，其中三名中国桨手前一年在美国接受了三个月的培训，漂流船怎么打气、保养、修补，日头太毒要放多少气，喝的水要用过滤器过滤，从碗到锅怎么一层层嵌套固定在船里节省空间，遇到大浪团队要配合，几个人划桨，几个人要赶紧过去压重……禇斯鸣出发之前没想过长漂的成功概率：他充分信任肯·沃伦的技术能力，二十出头的年轻人，不知道长江真实的面貌，也从未想过“死”这件事。</p>
+<p>沃伦夫妇却一直怀疑两支中国队草草上阵的安全性，为了抢进度，中方在最佳漂流期的前一个月匆匆下水。“我们理解，并且非常尊重中国人因为历史原因，在这件事上展示的爱国主义情怀。”但是在两位资深漂流运动从业者看来，“中国队成功的概率几乎等于零”。</p>
+<p>9月初，中国的两个队已经率先到了虎跳峡，此时中美队才刚刚进入金沙江。双方不知道彼此的确切位置，但禇斯鸣此前勘察过虎跳峡，水太大了，美国漂流通常急流按难度被分为“I”到“VI”级，在上游就已经出现过超出VI级的水域。</p>
+<p>美国队最终没有机会真正到虎跳峡去做决定，禇斯鸣现在判断，按照漂流运动的衡量标准，虎跳峡，美国人是不会漂的。</p>
+<p>洛阳队和科漂队的队员跟美方从始至终都没有直接接触，洛阳队王茂军的漂流日记中写道：“我们和他们比什么呢？比器材、设备，是天地之差；比资金，是乞丐与富翁；论经验，我们一点没有，无任何先例可循，每走一步，对我们来说都是创造。我们只能和他比勇气，比天时、地利、人和，要笨鸟先飞。”</p>
+<p>洛阳队已经确定了要先漂下去。《渡口日报》一位女记者劝王茂军：“不要被不负责任的记者们煽动，你们能过就过，不能过就绕着走，人们会理解的。”王茂军回答他，漂虎跳峡是自己情愿，如果死了，就死得其所。</p>
+<p>女记者拿了一个本子让洛阳队写几句话。王茂军提笔写下：“长江巨澜/积之于涓涓细流，中华振兴/有待于万千黎原。”</p>
+<p>王茂军也让女记者给她签个名，对方却只写了一句：“愿上帝保佑你们！”她告诉王茂军，自己没有豪言壮语，只能默默地祝福他们。</p>
+<p>王茂军当时就愣住了：“她走后，我又想了半天，是我太华而不实，尽喊空洞的口号，还是她世界观有问题？”</p>
+<p>3.中国式漂流船</p>
+<p>9月11日，1时35分，步话机传来指挥部下水命令，科漂队队员王岩、李大放乘坐“中华勇士号”红色飞碟式密封船，在欢呼声中向虎跳峡漂去。</p>
+<p>密封船最早是尧茂书的设想，他曾经想过把两条敞篷船扣在一起，人躺在里面漂流。肯·沃伦并没有这样的船，中美队队员张继跃这些年一直从事商业户外探险，他觉得密封船是个笑料：“所有玩漂流的都会问，这是什么啊？从行业角度是开玩笑的，这不是一个范畴里的东西。”</p>
+<p>人一旦进入密封船，就完全失去了对船体的操控。7月27日冲击叶巴滩时，密封船在跌水下不停打转，在船里的三个队员不知道外边发生了什么事，水在不停地绞，直到巨浪把密封船打烂了人才被冲出来。队员孔志毅已经被晃昏了，大家眼睁睁地看着他毫无知觉地消失在巨浪中，队员张军和杨洪林被江水吞噬，至今都没找到尸体。</p>
+<p>2时26分，李大放和队长王岩乘坐的密封船冲进上虎跳峡口，船舱内漆黑一团，只有一个手电照明，有一个对讲机跟外界联系，两个人共用一个用汽车内胎做的氧气袋。密封船从近8米高的虎跳石侧面跌下，顿时就像“进了洗衣机一样‘砰砰砰’地撞”。围观者看到小船几次陷入滚滚白浪，几秒钟后又冒头出来。密封船被翻倒、被撞击、被激流冲过了两道十几米的大跌水。捆在船外的汽车内胎被打掉了一个，舱门已经撕开了一个几厘米的口，水已经开始涌进来了，但好在，整个过程不到一分钟，冒险就结束了。</p>
+<p>“李大放、王岩被拉出舱口，李大放高呼：‘我们胜利了！’王岩壮志未酬地说：‘我还要冲满天星！’有记者和队友关心地问他：‘是否想到过死？’他说：‘想过是真的，不想才是假的。不能怕死，怕死就冲不出虎口。’”（资李申：《他们是怎样征服“上虎跳”的》，1986年9月27日，《科学报》1版）</p>
+<p>在后期进过密封船的科漂队员吉胡·阿莎，在自传里描述过对密封船真实的恐惧：“如果要说在长漂中最恐怖的时候，我可以说不是在水上，也不是在疫区，而是独自走进密封船的时候……全身蜷在橡胶味道之中，让我感受到了什么叫最恐怖——以至于我以后的噩梦环境都发生了我被活埋在黑暗之中。”</p>
+<p>李大放这30年里，反复有人问他当时到底怕不怕死：“漂的时候我心情非常平静，根本不去想可能一下就起不来。”他念念不忘的是记者骂他们“孬种”的刺激：“后来还有记者说，在密封船里面，懦夫和勇士都是一样的。但事实上就算给你密封船，你要有相当的胆量才敢进去。”</p>
+<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785884.jpg?resize=600%2C399" alt="成功漂流上虎跳峡后，李大放出密封舱" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785884.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785884.jpg?resize=300%2C200 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>成功漂流上虎跳峡后，李大放出密封舱</p></div>
+<p>李大放下水的前一天，9月10日，洛阳队已经抢先成功漂过了上虎跳。</p>
+<p>9月12日，洛阳队郎保洛、孙志岭两名队员冲击中虎跳，仓促准备的密封船被大浪打破，孙志岭遇难，郎保洛逃生上岸，被困在悬崖下的一处凹窝内。次日，24岁的记者万明在报道郎保洛被困事件时，发稿路上被山石砸中，当场身亡。</p>
+<p>4天后，9月16日，郎保洛被成功解救。一年后，在1987年的黄河漂流中，郎保洛等七名队员遇难身亡。</p>
+<p>就在营救郎保洛期间，肯·沃伦9月13日在巴塘宣布中美队解散：由于漂流到四川白玉县境内河段，遇到密布的险滩和特大的激流，船只损坏严重，无法按原计划抵达宜宾。</p>
+<p>早在8月3日，中美队一名随队记者大卫·夏普因为高原反应引起肺水肿，病逝于通天河河畔。“就是因为大卫的死，又听说中国两个队已经在下面死人了，所有人都开始害怕了。”这一点跟李大放一样，禇斯鸣在长江上没有跟队员讨论过怕死的事情：“这太私密了，你说的话是想影响别人，给自己加分的，人在这种状态下都是演员。”</p>
+<p>科漂队里，有人为了逃脱最危险的路段，把手包起来假装受伤，依然在积极地喊：“上！上！上！”——伤员是不可能上战场的，这跟战争时期是一个道理。中美队的反应是频繁出现的争吵，队员说肯·沃伦的领导能力有问题，说队员之间有性格冲突，指责摄制组不帮忙干活儿，互相怀疑对方偷吃食物……禇斯鸣知道，越来越激烈的争吵都是表象，所有人实际上都是怕死，想掩盖自己的恐惧。</p>
+<p>“大家来都是商业合作，是为了探险，没想把命搭上。”队伍已经分崩离析了，先有三名桨手和一名医生离队，又有三条船被激流划破无法修补。中美队最后弹尽粮绝，像个牛仔一样始终独来独往，不太会稳定队伍的肯·沃伦自己离开了队伍，中美队十几个人分成了三路，先后弃船求生。最终，三组人几天后居然同时在巴塘汇合，前后相差不到一小时。</p>
+<p>肯·沃伦知道丢盔卸甲的这支队伍无法继续漂流了：“现在我们都清楚了，我们对这条江的认识是远远不够的，在这条江上，不管什么人，单靠勇气、毅力、技术是不够的，要更多地认识它，了解它。另外，在不同的河段采用不同的漂流器材是十分重要的。”</p>
+<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786334.jpg?resize=600%2C400" alt="禇斯鸣" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786334.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786334.jpg?resize=300%2C200 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>禇斯鸣</p></div>
+<p>4.荣誉</p>
+<p>出了虎跳峡，一切就已经开始不同了。</p>
+<p>张国宪是中途加入科漂队的队员，他此前是成都印染厂的设计师，给科漂队设计了印有“中国”大字的队服，之前他以为漂流队的队员都是高高壮壮的，见面才发现：“撇得很，这群人能漂，我有啥不能的？”<br>
+但从长江上越往下走，这群在他眼中没什么出奇的队员们，在外界的形象越来越高大起来。</p>
+<p>沱沱河、通天河的藏民们很难理解这几支漂流队，洛阳队跟藏族工人费劲口舌，对方仍不明白漂流有什么意义。租汽车时，北京籍的个体户对花重金漂流十分不理解：“2万元买成肉，在家能吃几年！”最后谈妥价格，老司机还要吆喝一句：“我赔着本儿送你们去爱国。”</p>
+<p>在金沙江漂流时，西藏一侧的居民没有报纸、电台，更没有电视，李大放明显感觉到，巴塘县的迎接是上边安排的，政府人员都不怎么积极。“越是闭塞的地方对我们反应越是平淡。只有到了通讯发达、文明的地方，我们受到了盛大的欢迎。我们到的第一个大城市是渡口，万人空巷，确实可以那么讲。”</p>
+<p>渡口市，就是今天的攀枝花。张国宪上岸时，浑身脏兮兮，满脸都是大胡子，岸上迎接的学生们热情地冲过来，紧紧抱住他的两只胳膊，张国宪被架着一下子反应不过来。“他们看我都是一种崇拜的眼神，我都不明白他们在看啥子，看外星人吗？又不是从南极回来的。”</p>
+<p>科漂队漂过宜宾，之后的长江通航路线上已经没有什么难度了，所迎接的只有山呼海啸的欢迎。到南京时，欢迎仪式上前国家女排队员孙晋芳也出席了，她对科漂队说：“你们的成绩跟我们当年五连冠一样，都是壮举。”</p>
+<p>张国宪印象最深刻的是在重庆体院，队友们在主席台上声情并茂地做报告，他坐在观众席里跟运动员们聊天。“你们好了不起哦，好羡慕你哦！”邻座年轻的运动员看着张国宪，满眼都是真实的憧憬：“我们这一辈子可能都得不了冠军，你们几个月，就挣了这么大一个冠军！”</p>
+<p>“那个时候真的是举国狂欢，真把大家当作了胜利归来的壮士，把我们的虚荣心激起来了。”李大放这时已经彻底不能再讲自己“出来玩玩”的动机了，媒体已经把这件事塑造成了弘扬爱国主义、发扬民族精神的调子。“境界都是庞大的宣传机器造出来的，队员也体会到其中的好处，就勉为其难接受了嘛。”</p>
+<p>李大放做了大半年的报告会，北京、辽宁、天津、四川……各地巡回做报告。漂了下虎跳峡的队员杨欣，回到攀枝花电厂就涨了两级工资，被选为团中央“十二大”代表；科漂队队长王岩，漂了上中下虎跳峡，被推举参加了中央电视台国庆37周年联欢晚会。戴善奎因为200多篇关于长漂的连续报道引起全国反响，获“全国好新闻一等奖”和“全国五一劳动奖章”……</p>
+<p>等回到重庆老家，邻居见到李大放就叫：你娃儿还活着回来了嘛！李大放才知道，听说了虎跳峡的那封假家书，李妈妈把大儿子臭骂了一顿：“我二儿死了我就要找你算账！”</p>
+<p>“她怎么可能容忍自己儿子去死呢？”过了这么多年，李大放没跟哥哥说那封信的事。他不怨恨哥哥，在那种环境下，“哥哥也是受了舆论炽热的裹挟，并不知道真正身处其中的人是什么感受”。</p>
+<p>“我在巴塘时接到我哥的电话，你想想我哥费了多大劲，把电话从重庆摇到藏区，再摇到了乡上，你想想那得花了多大力气？”</p>
+<p>“我哥哥很激动，说全国都在关注你们！电话里叽里呱啦讲了很多大话。我当时听了心都凉了：你懂啥子？我这下水有可能就要死！”</p>
+<p>“但我当时又不好说这个。我哥哥是跟着报纸看热闹，占了一个山头又一个山头，觉得这个仗打得好！他没想到下面尸骨遍野。”李大放说。</p>
+<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785727.jpg?resize=600%2C378" alt="7月27日密封船叶巴遇险前的最后照片，船中三名队员全部遇难" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785727.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35785727.jpg?resize=300%2C189 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>7月27日密封船叶巴遇险前的最后照片，船中三名队员全部遇难</p></div>
+<p>5.假镜头</p>
+<p>2016年6月末，我跟李大放约在成都一家商场里见面。他个头不高，外表普通，坐在熙熙攘攘的咖啡馆里并不起眼，在这里讲30年前的长漂，聊着聊着总觉得有点尴尬，每一个词都跟周边的环境格格不入。</p>
+<p>李大放带我去了张国宪的工作室，长江漂流之后，李大放去了中青旅工作，张国宪先调到报社做摄影记者，又在90年代的下海大潮里，出来开了一家视觉设计公司。大多数科漂队的队员都换了工作，又多多少少跟长漂有关系。这些年媒体最常采访杨欣、杨勇、冯春三人，长漂后分别转行去做了非政府组织、民间地理科学家、职业漂流探险家，都在围绕着长江工作，他们夏天都不在成都，这正是出野外的时间段。</p>
+<p>还有一些人假托自己不在，事后我才知道，前几天刚刚有媒体采访冯春，“90后”的记者问了许多科漂队、洛阳队之间的竞争和矛盾。这些尖锐的问题让冯春很不满，在微信群里提醒大家，只接受正面报道，不要说负面内容。</p>
+<p>30年前的媒体宣传话语，已经给这场漂流定下了调子，就像杨欣在电话里对我讲的那样：“以国家为重、以民族为重，为了这些能献出生命的精神——现在我们缺少的就是这些东西。长漂最后的结果不在于技术，而在于精神，通过这个唤起一种精神、唤醒了一代人，给人感觉是只要我努力，就能获得成功。”</p>
+<p>年复一年，大家依旧延续着报告会上的说法，爱国主义、民族主义、怀念80年代。这30年里科漂队发出的声音最多，洛阳队几乎杳无音信：他们大多数主力队员都在1987年6月的黄河漂流里遇难了，7月国务院就颁布了《关于加强江河漂流活动管理的通知》，要求管理各种自发组织的漂流行为，“各新闻单位对未经批准的漂流探险活动，不得公开宣传报道”。</p>
+<p>死去的人更不会说话。那些在长江上消失的人，也永远地沉默了。</p>
+<p>张国宪前些年一直在照顾队员杨前明的母亲。1986年，杨前明是跟着好友张国宪一起参加科漂队的，出发前还有同事开玩笑：你去，去之前我们把追悼会先给你开了！</p>
+<p>杨前明死后，杨妈妈听说了这句玩笑，一直耿耿于怀。独子早逝，杨前明的父母离了婚，老妈妈沉浸在悲伤中一直出不来，去汶川县南部的映秀镇出了家。</p>
+<p>杨妈妈自己住在山上的一座小庙里，偶尔有游客会过来烧烧香。有一年，一群游客来烧香，其中一位女游客跟杨妈妈寒暄了几句，问老妈妈为何自己住在这里。</p>
+<p>杨妈妈告诉她：“我是成都的，我儿子1986年参加长漂死了，剩我一个人，就出家到这里来了。”</p>
+<p>女游客突然不吭声了，再一看，她已经满脸都是泪水。</p>
+<p>“杨妈妈也很惊奇，这个女娃娃怎么这么大反应？一问才知道，这个女的是王振的老婆，是跟杨前明同一条船出事的。”</p>
+<p>——1986年11月19日，科漂队大队伍已经漂到了南京，一路鲜花掌声马上就要胜利抵达上海了。队员杨前明、王建军、王振返回金沙江莫丁大滩补漂，以实现“一寸不落”的长漂诺言。船过莫丁大滩后，因水流湍急，无法靠岸，在继续下漂时，三人在扎木滩落水遇难，至今没找到遗体。</p>
+<p>“当时女孩已经怀起了娃娃，王振死了，她就把娃娃打了。”张国宪听到杨妈妈讲这个故事时，自己也听哭了，“我觉得这个事情多巧的。女游客喊她杨妈妈，还给她写信，后来也中断了联络。”</p>
+<p>2008年汶川地震，映秀灾情严重，山上的庙子整个垮了。杨妈妈当时在成都，幸运地躲过一劫，但寺庙里杨前明所有的遗物也随之消失了。受此打击，没过几年，杨妈妈就去世了。</p>
+<p>中美队的中国队员们这些年很少接受采访，他们在长漂这件事中一直是被忽略的角色，禇斯鸣、张继跃等人30年前后的想法没有多大区别：这就是一次商业合作，跟国家、跟荣誉没什么关系。禇斯鸣和科漂队、洛阳队从来没有来往，他觉得大家做的完全不是同一件事。</p>
+<p>禇斯鸣也怀疑科漂队是否真的“一寸不落”，公开的视频资料里科漂队有个最著名的镜头，是一条敞篷橡皮艇冲上浪巅，瞬间翻船，队员们在江水中游泳搏击。</p>
+<p>“那条船是个光板船，一点物资都没有，他们真正的补给到底是怎么运输的？而且那个浪实在太小了，这点技术都没有，后面到底是怎么漂的？”中美队经历的最危险的江段，肯·沃伦把四条18英尺长的漂流船扎到了一起，每条桨有14英尺长，合起来变成了一个10.8米×7.2米见方的菱形船队。就这样的大阵仗，“有的浪一下子就冲得立起来了，我抬头再一看，离浪尖还有船队这么长的距离。你说得有多凶险！”禇斯鸣在江上捡到过前面中国人队伍的塑料桨，不到两米长。“我说天呐，他们想凭这个东西漂长江一定要死人的。”</p>
+<p>听说几名中美队队员都提到了那个翻船的镜头，张国宪一下子笑了，他没想到中美队这么多年还在纠结这个。过了一会儿，他决定告诉我真相：那个镜头是假的。</p>
+<p>中国两支队伍在金沙江上基本没有视频资料，镜头是为了报道大家特意补拍的，所以船上没有物资，吃水浅，遇到小浪立刻就翻了，也好显示队员们艰苦拼搏的精神。</p>
+<p>“一寸不落是真的。”旁边的李大放说，随后他们也补充了一句，有时候浪太大，人被冲下水，下游在哪捡到船，就在哪里继续往下漂。“路太难走，也不可能再拖回去重漂了。”</p>
+<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786565.jpg?resize=600%2C400" alt="张国宪近照" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786565.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786565.jpg?resize=300%2C200 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>张国宪近照</p></div>
+<p>6.30年过去了</p>
+<p>30年之后，长江漂流在媒体上露面的次数越来越少了。“你为什么还写长漂？”每个采访对象一坐下来都要问这个问题，随后又是同样的一句话：“长漂不好写，故事太多了，你一篇文章写不完。”</p>
+<p>沃伦早在1989年就去世了，回到美国后，肯·沃伦因为大卫·夏普的死，和未完成的商业合同，陷入了不断的官司，最后自己的漂流公司也被迫破产。虽然官司都以他的获胜告终，但这个身高1.9米、体形强健的运动员长期处在心力交瘁之中，一个下午，在修剪草坪时，肯·沃伦因心脏病突发去世。</p>
+<p>长漂对这个时代有什么意义？</p>
+<p>对肯·沃伦来说，留下的意义只有悲剧。禇斯鸣已经到了肯·沃伦的年纪，他现在北京宋庄经营一个园区，看起来要比同龄人年轻许多，但因为高血压，每天要吃降压药。“我已经59岁了，哪能像沃伦一样再去冲击长江。”他觉得30年前的沃伦抗击的是命运，“小人物的无用挣扎，再努力，在自然面前也微不足道”。</p>
+<p>禇斯鸣说自己很少跟别人讲长漂的事，过去就过去了。回头加他的微信时，我发现他的微信号里包含着数字1986和单词rafter——“1986年的桨手”。</p>
+<p>张继跃在成都开了一家户外探险公司，这些年他一直在带国外旅行团到四川探险，其中也有漂流。现在看来，肯·沃伦那个漂完长江，再漂雅鲁藏布江，一路开通旅游到恒河的计划完全是天方夜谭：这条经过中印之间的线路，根本不会让外国人从这里顺流而下。</p>
+<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786573.jpg?resize=450%2C675" alt="张继跃" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786573.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/p35786573.jpg?resize=200%2C300 200w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>张继跃</p></div>
+<p>更何况，长江也变了。金沙江已经被水坝彻底改变了模样，叶巴大滩附近正在修水坝，过不了几年，第一次密封船事故的区域将会变成一片平湖。杨欣对长江源头的情况了解得更多：“长江漂流是历史上长江的第一次，也是最后一次，现在的长江已经不可能实现全程漂流了，因为层层水坝已经阻隔了长江。1986年的长漂已经成了千古绝唱。”</p>
+<p>科漂队现在有个微信群，一群平均年龄已经60岁的队员们经常在里面聊天。这支队伍的成员都有不同的来历，队员从一开始就有各种各样的分歧，整个长漂笼罩在英雄主义情怀下，很多冲突后来已经被抹平了。有几次提到当下的新闻热点，大家吵得不欢而散，后来就再也没人提了。</p>
+<p>科漂队员很多人取得了世俗意义上的成功，也有人一直在长漂的旧梦中走不出来。</p>
+<p>虎跳峡景区里现在还有一个小博物馆，正是那名最早离开长漂队伍的队员开的。这名队员后来又组织了珠江漂流、黄河漂流，但他始终也都不是主力队员，没有亲身经历过最危险的江段，其他队员最不能理解他，也不明白为什么都到了今天，这个人还在孜孜不倦做长漂这个工作。那个小博物馆孤零零地矗立在景区内，小馆长一直活在过去的岁月中。</p>
+<p>科漂队有一个更正式的博物馆，2013年6月，长江漂流纪念馆在成都大邑县建川博物馆内开馆。我去的时候正是盛夏，工作日来参观的游客不多，一小时内，只有几个小学生飞奔进来，转了一圈，不明所以地走了。</p>
+<p>玻璃柜里的橡皮筏已经落了厚厚的灰尘，纪念馆里的展品都是科漂队员们捐赠的，没有洛阳队和中美联合队的实物展品。</p>
+<p>征集展品时，大家跟李大放要那封虎跳峡家书，他一直到最后也没有拿出来。“信是假的，我怎么可能展览这个？”</p>
+<p>纪念馆仍然挂着一张照片，上面是在媒体的长枪短炮的簇拥中，一个男青年正在读着什么。图片说明是：冲击上虎跳峡前，科漂队现场指挥部的资李申向队员宣读李大放母亲的一封来信，信中母亲为儿子漂流鼓劲打气。</p>
+<p>（发表于《三联生活周刊》第29期）</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%86%8A%E9%98%BF%E5%A7%A8-%E9%95%BF%E6%B1%9F%E6%BC%82%E6%B5%8130%E5%B9%B4%EF%BC%9A%E8%A2%AB%E6%BF%80%E6%B5%81%E8%A3%B9%E6%8C%9F%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%A2%A6/?category=18271" rel="tag">中国梦</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E9%9D%92%E5%B9%B4/?category=18271" rel="tag">中国青年</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%A3%E4%BC%A0/?category=18271" rel="tag">宣传</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%A3%E4%BC%A0%E6%9C%BA%E5%99%A8/?category=18271" rel="tag">宣传机器</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AD%A3%E9%9D%A2%E6%8A%A5%E9%81%93/?category=18271" rel="tag">正面报道</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E7%B2%BE%E7%A5%9E/?category=18271" rel="tag">民族精神</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%BC%82%E6%B5%81/?category=18271" rel="tag">漂流</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%95%BF%E6%B1%9F%E6%BC%82%E6%B5%81/?category=18271" rel="tag">长江漂流</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9B%85%E9%B2%81%E8%97%8F%E5%B8%83%E6%B1%9F/?category=18271" rel="tag">雅鲁藏布江</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%AD%E7%BA%A2%E7%BD%91-%E3%80%90%E7%BB%84%E5%9B%BE%E3%80%91%E8%B0%81%E5%8F%82%E5%8A%A0%E4%BA%86%E5%8F%B6%E9%80%89%E5%AE%81%E7%9A%84%E9%81%97%E4%BD%93%E5%91%8A%E5%88%AB/" target="cdt-mirror">中红网 | 【组图】谁参加了叶选宁的遗体告别</a>
 </h2>
 <p><div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=600%2C388" alt="1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=300%2C194 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=230%2C150 230w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>2016年7月14日，叶选宁遗体告别在广州银河殡仪馆白云厅举行。（中红网李学叶摄）</p></div>
@@ -807,56 +978,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E5%90%8D%E5%AF%BC%E6%BC%94%E5%BC%A0%E8%89%BA%E8%B0%8B%E4%BB%A5%E6%97%A0%E6%88%BF%E6%88%B7%E8%BA%AB%E4%BB%BD%E7%94%B3%E8%AF%B7%E7%A6%8F/" target="cdt-mirror">自由亚洲｜名导演张艺谋以“无房户”身份申请福利房</a>
-</h2>
-<p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2013/12/%E8%89%BE%E7%89%B9%E6%92%AD%E6%8A%A5%EF%BC%9A%E6%9F%B4%E9%9D%99%E9%9D%A2%E5%AF%B9%E9%9D%A2%E9%87%87%E8%AE%BF%E5%BC%A0%E8%89%BA%E8%B0%8B.jpg?resize=428%2C4089" alt="艾特播报：柴静面对面采访张艺谋" data-recalc-dims="1"></p>
-<p>（图片来自网络）</p>
-<p>中国著名导演张艺谋，以广西电影集团“无房户”员工身份，向广西壮族自治区单位住房制度改革办公室申请，拟购进150平米的福利房。自治区相关办公室将该申请贴在内部公示板，结果被人上传到互联网。张艺谋因此再次遭到网民炮轰。</p>
-<p>数年前，曾经沸沸扬扬的“张艺谋超生事件”引发海内外舆论广泛关注。其后，张艺谋、陈婷夫妇接受新华社“中国网事”记者专访，确认超生属实、回应事件三大焦点并向社会公开致歉。之后，张艺谋缴纳社会抚养费为748万元，成为中国计划生育政策实施后，被征收社会抚养费单笔最高额人士。</p>
-<p>7月16日，网络上再传有关张艺谋的消息。一名知情人士曝出一张张艺谋申请全额集资建房的公示，称张艺谋也要集资买房。</p>
-<p>该份被公示的是广西壮族自治区直属单位住房制度改革委员会办公室给广西电影集团的一份公示函，公示函表示，该单位报来一位同志申请全额集资建房办证的资料，属于无房职工申请住房，为接受群众监督，请你单位张榜公示7天，公示日期从7月15日到21日。从文件上看，张艺谋的职称是“一级摄影师”，其妻子陈婷，工作单位是精英贰拾壹文化发展有限公司。拟购房面积为146平方米。</p>
-<p>据悉，虽然已是名满天下的电影导演，但张艺谋到目前为止，仍是广西电影集团的员工，职称是一级摄影师。从入行开始到现在，张艺谋的人事关系一直保留在广西。</p>
-<p>不少网民对张艺谋自称无房户无不表示质疑。手机用户“3565654043”称，要是个无房户，老婆能跟他结婚吗，谁信。国家的福利一点不肯放过。要知道张艺谋曾因为3子女被罚款748万，莫非是他吸取了非法超生的教训，直接按程序走？</p>
-<p>关注张艺谋的网民陈小姐7月18日接受自由亚洲电台采访时称，张艺谋是大名鼎鼎的导演，他的名字已成为中国电影界的知名品牌，冠上这个商标的产品，意味着增值：</p>
-<p>“怎么可能说他没有钱买房子，前一段时间网上就说他是乐视股东，乐视赚了很多钱。他是不是想享受一些福利，他生了三个孩子，北京有房子住的啊。他为什么说现在自己没房子，很可笑”。</p>
-<p>据报，两个月前，乐视影业以98亿元入股乐视网，张艺谋持有乐视影业1.44%股份，张在这次交易中拿到乐视网2亿元股票。另一位网民孙先生也不信张艺谋没房屋。他说：</p>
-<p>“这是假的吧，张艺谋不可能无房，说他没有房子那不是胡扯，或者说，他买了房子没有在自己的名下”。</p>
-<p>本台记者致电张艺谋的妻子陈婷所在的北京精英贰拾壹文化发展有限公司查询，接听电话的一位女士表示无法确定记者的身份，因此拒绝回答。</p>
-<p>记者：您是精英贰拾吗？</p>
-<p>回答：对，您是哪里？</p>
-<p>记者：我是记者，想问一下，你们是不是在广西登记买房子？</p>
-<p>回答：记者想问，对不起啊，我不太清楚，你打电话，你的身份我没有办法确定，而且我不是陈婷。</p>
-<p>2014年1月，张艺谋因为3子女被无锡市滨湖区人口和计划生育局征收计划外生育费及社会抚养费共计748万元。作为查处张艺谋夫妇违法生育的处罚。据称，当时不少香港和内地影星在位于滨湖区金城西路蠡湖大桥旁的太湖山庄置业，而入门价就要1200万到2000万元。无锡访民丁红芬对记者说：</p>
-<p>“调查他到底超生了几个孩子，我们无锡去调查的，无锡的报纸还登出来了，有别墅。就自在蠡湖桥旁边。你说他没有住房，人家要质疑，你说他有几十套住房，人家才信。他在掩人耳目，他在躲避什么”。</p>
-<p>网民“不离不弃”称，他在无锡的别墅几千万呢，非常漂亮喔！另一网民称，房子都在家人名下，在中国这种事情很多，一点不奇怪，申请保障房的一般都不是一般人。</p>
-<p>特约记者:乔龙 责编:石山/嘉华</p>
-<hr><p><small>© 呵呵复呵呵 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E5%90%8D%E5%AF%BC%E6%BC%94%E5%BC%A0%E8%89%BA%E8%B0%8B%E4%BB%A5%E6%97%A0%E6%88%BF%E6%88%B7%E8%BA%AB%E4%BB%BD%E7%94%B3%E8%AF%B7%E7%A6%8F/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%A0%E8%89%BA%E8%B0%8B/?category=18271" rel="tag">张艺谋</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91-145/" target="cdt-mirror">【河蟹档案】南海没打响，河北先跟肯德基干上了</a>
-</h2>
-<p><p><em><a href="https://freeweibo.com/"><img src="http://i1.wp.com/freeweibo.com/img/freeweibo.png?zoom=2&w=160" alt="自由微博" width="160" height="41"></a>以下被新浪审查删除的微博来自<a href="https://freeweibo.com/">自由微博网站</a>以及其他来源，数字时代编辑整理：</em></p>
-<p>*<a href="https://freeweibo.com/weibo/%40%E4%BE%9D%E7%84%B6%E9%A6%99%E6%B8%AFV">依然香港V</a>：南海没打响河北跟肯德基干上了。*//<a href="https://freeweibo.com/weibo/%40%E7%AB%B9%E7%BE%8A%E7%BE%8AS">竹羊羊S</a>：好吧，乐亭出名了。如此爱国，有必要么  <em>相关阅读｜《<a href="http://news.ifeng.com/opinion/fenghuanglun/183/1.shtml">凤凰论｜围堵肯德基，别将滋事当爱国</a>》</em><br><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-39.jpg?resize=408%2C725" alt="1" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-39.jpg?w=450 450w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-39.jpg?resize=169%2C300 169w" sizes="(max-width: 408px) 100vw, 408px" data-recalc-dims="1"><br><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-32.jpg?resize=406%2C2227" alt="1" data-recalc-dims="1"><br><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-35.jpg?resize=463%2C321" alt="1" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-35.jpg?w=1382 1382w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-35.jpg?resize=300%2C208 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-35.jpg?resize=768%2C533 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-35.jpg?resize=1024%2C711 1024w" sizes="(max-width: 463px) 100vw, 463px" data-recalc-dims="1"></p>
-<p></p><p><a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91-145/"><em>点击这里查看嵌入的视频。</em></a></p><br><a href="https://freeweibo.com/weibo/3998322044106568" target="/weibo/399">2016年07月17日</a>
-<p>*<a href="https://freeweibo.com/weibo/%40%E5%AA%92%E5%BE%8B%E5%9C%88">媒律圈</a>：胡锡进：拉这个横幅的人是一帮标准SB。<br><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-36.jpg?resize=419%2C744" alt="1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-36.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-36.jpg?resize=169%2C300 169w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-36.jpg?resize=577%2C1024 577w" sizes="(max-width: 419px) 100vw, 419px" data-recalc-dims="1"></p>
-<p></p><p><a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91-145/"><em>点击这里查看嵌入的视频。</em></a></p><br><a href="https://freeweibo.com/weibo/3998565313619794" target="/weibo/399">2016年07月18日</a>
-<p>*<a href="https://freeweibo.com/weibo/%40%E6%9D%8E%E6%96%B9%E5%B9%B3%E5%BE%8B%E5%B8%88">李方平律师</a>：【直隶青年继续抵制美日韩货】继河北乐亭之后，廊坊爱国青年开清一色国产车扬我国威。看到直隶青年如此爱国，共青团应该满意了吧！//*<a href="https://freeweibo.com/weibo/%40Angela%E8%82%96%E7%B4%A0-">Angela肖素-</a>：郴州也抵制肯德基！<br><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-34.jpg?resize=419%2C745" alt="1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-34.jpg?w=750 750w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-34.jpg?resize=169%2C300 169w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-34.jpg?resize=576%2C1024 576w" sizes="(max-width: 419px) 100vw, 419px" data-recalc-dims="1"><br><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/unnamed-file.jpg?resize=565%2C424" alt="`" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/unnamed-file.jpg?w=1280 1280w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/unnamed-file.jpg?resize=300%2C225 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/unnamed-file.jpg?resize=768%2C576 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/unnamed-file.jpg?resize=1024%2C768 1024w" sizes="(max-width: 565px) 100vw, 565px" data-recalc-dims="1"><br><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-37.jpg?resize=491%2C654" alt="1" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-37.jpg?w=720 720w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-37.jpg?resize=225%2C300 225w" sizes="(max-width: 491px) 100vw, 491px" data-recalc-dims="1"></p>
-<p></p><p><a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91-145/"><em>点击这里查看嵌入的视频。</em></a></p><br><a href="https://freeweibo.com/weibo/3998571394946484" target="/weibo/399">2016年07月18日</a>
-<p>*<a href="https://freeweibo.com/weibo/%40%E5%9C%B0%E4%B8%BB%E9%A5%BF%E5%93%AD%E4%BA%86">地主饿哭了</a>：求辟谣：是真的吗？<br><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-38.jpg?resize=526%2C423" alt="1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-38.jpg?w=725 725w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-38.jpg?resize=300%2C242 300w" sizes="(max-width: 526px) 100vw, 526px" data-recalc-dims="1"><br><a href="https://freeweibo.com/weibo/3998268301862594" target="/weibo/399">2016年07月17日</a></p>
-<p>*<a href="https://freeweibo.com/weibo/%40%E8%BF%B9%E7%BB%9D">迹绝</a>：局内人评论南海问题<br><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-33.jpg?resize=416%2C2018" alt="1" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-33.jpg?w=960 960w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-33.jpg?resize=62%2C300 62w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-33.jpg?resize=768%2C3726 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-33.jpg?resize=211%2C1024 211w" sizes="(max-width: 416px) 100vw, 416px" data-recalc-dims="1"><br><a href="https://freeweibo.com/weibo/3998246054954470" target="/weibo/399">2016年07月17日</a></p>
-<hr><p><small>© Tony Nima for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91-145/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%BB%E6%9D%83/?category=18271" rel="tag">主权</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%90%E4%BA%AD/?category=18271" rel="tag">乐亭</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7/?category=18271" rel="tag">南海</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BB%8A%E5%9D%8A/?category=18271" rel="tag">廊坊</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%A4%E9%9D%92/?category=18271" rel="tag">愤青</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B2%B3%E5%8C%97%E5%94%90%E5%B1%B1/?category=18271" rel="tag">河北唐山</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88/?category=18271" rel="tag">河蟹档案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%90%86%E6%80%A7%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">理性爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%AF%E5%BE%B7%E5%9F%BA/?category=18271" rel="tag">肯德基</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E9%94%A1%E8%BF%9B/?category=18271" rel="tag">胡锡进</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A2%AB%E5%88%A0%E5%BE%AE%E5%8D%9A/?category=18271" rel="tag">被删微博</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%83%B4%E5%B7%9E/?category=18271" rel="tag">郴州</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A2%86%E5%9C%9F%E4%BA%89%E8%AE%AE/?category=18271" rel="tag">领土争议</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -878,5 +999,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%BB%E6%9D%83
                 <td></td>
                 
         
-        <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
 </table>
