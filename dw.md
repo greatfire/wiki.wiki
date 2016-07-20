@@ -189,7 +189,7 @@
 
 </p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国新首相到访柏林</a>
 </h2>
@@ -866,7 +866,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者究竟是何许人也？</a>
 </h2>
@@ -901,7 +901,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRU8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟再度诉诸WTO  中国称自己未违规</a>
 </h2>
@@ -1144,7 +1144,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德南部火车袭击案男性伤者尚未脱离危险</a>
 </h2>
