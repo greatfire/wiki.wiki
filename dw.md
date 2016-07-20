@@ -17,6 +17,139 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSeh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会：市场经济地位不是关键</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据路透社报道，欧委会表示，即便在给予中国市场经济地位之后，仍将采取措施保护欧盟企业。欧委会副主席卡泰内恩（Jyrki Katainen）周三（7月20日）在布鲁塞尔表示，关键不在于是否承认中国的市场经济地位，而是"调整贸易保护工具，以适应产能过剩的现实和改变的法律环境"。最终的决定将在今年晚些时候作出。但欧委会一致认为，必须有贸易保护工具，同时履行在世贸组织的义务。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%86%8D%E5%BA%A6%E8%AF%89%E8%AF%B8wto-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E8%87%AA%E5%B7%B1%E6%9C%AA%E8%BF%9D%E8%A7%84/a-19410224" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟再度诉诸WTO 中国称自己未违规</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>针对欧盟在世贸组织（WTO）起诉中国原材料出口管理措施，中国国商务部条法司负责人表示遗憾的同时称，中方的措施符合WTO规则，将根据WTO争端解决程序妥善处理。 (20.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A6%81%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E7%A9%B6%E7%AB%9F%E6%9C%89%E5%95%A5%E7%94%A8/a-19397567" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国要“市场经济地位”究竟有啥用？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在中国看来，加入WTO15年后，获得市场经济地位应是水到渠成。但欧美不这么看。欧委会明文表示，关于该问题的讨论“与中国是不是市场经济体无关”。那么该讨论究竟关系着什么？ (13.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%BF%E8%AF%BA%E6%94%B9%E5%96%84%E5%B8%82%E5%9C%BA%E5%87%86%E5%85%A5%E5%A4%84%E7%90%86%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9/a-19397092" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京承诺：改善市场准入、处理产能过剩</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国市场改革、外企市场准入、钢铁业产能过剩都是本次中欧峰会的焦点问题。李克强周三在会上均有谈及，力求打消欧盟方面的顾虑。 (13.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%80%92%E4%BA%86%E5%92%8C%E5%8C%97%E4%BA%AC%E7%9A%84%E8%83%9C%E5%88%A9/a-19400633" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国人怒了和北京的胜利</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周四的德语媒体继续关注中国对南海仲裁的反应，并警告民族主义潮流不应泛滥，否则将对共产党不利。德语媒体还注意到，中国在南海争端中失利，隔日在其它领域又赢得一筹。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>争议的焦点之一是来自中国的钢铁产品。欧盟认为其钢铁工业受到压力，就业岗位受到威胁。</p>
+<p>
+2001年世贸组织吸收中国为成员国时，认定该国的价格并非由供求关系决定，而是由国家制定。因此，欧盟可对来自中国的廉价产品征收惩罚性关税。相关世贸组织规则历经15年后将于今年12月11日到期。</p>
+<p>
+欧盟贸易专员马尔姆斯特罗姆（Cecilia Malmstrom）周三表示，"贸易必须公平"，欧盟必须适应新的经济现实，制定相应的工具。</p>
+<p>
+据德新社报道，欧盟目前有两个名单，将各国分为市场经济体和非市场经济体。欧委会计划引入新的反倾销计算方法，可适用于任何第三国，只要是国家干预导致市场扭曲。马尔姆斯特罗姆表示，以此计算的反倾销关税大致与目前的水平相仿，与此同时也可让欧盟履行在世贸组织的责任。</p>
+<p>
+中国官方新华社7月19日转引《北京商报》文章称，与两月前欧美一致拒绝的强硬态度相比，由于近期中欧已就钢铁贸易等关键问题达成一定共识，再加上英国脱欧带来不确定因素，使得欧盟近期态度软化了很多。文章称，面对英国脱欧带来的不确定性，欧盟需要获得中方的支持，重振投资者对欧洲市场的信心。欧盟同样期待中国扩大对基础设施项目的投资。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JSeO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的控股超八成 库卡落入中国之手</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美的方面周三（7月20日）宣布，在上周五（7月15日）要约期截止之后，该公司已经收购库卡85.69%的股份。在今年6月中旬提出收购报价之前，美的已经掌握库卡13.51%的股份，当地该公司提出的目标是希望入股份额"超过30%"。</p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%B6%85%E9%A2%9D%E5%AE%8C%E6%88%90%E4%BB%BB%E5%8A%A1%E7%BE%8E%E7%9A%84%E6%8E%8C%E6%8F%A1%E5%BA%93%E5%8D%A1%E8%BF%9180%E8%82%A1%E4%BB%BD/a-19402869" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">超额完成任务！美的掌握库卡近80%股份</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E8%80%85%E5%9C%A8%E5%BE%B7%E6%94%B6%E8%B4%AD%E9%A2%9D%E6%BF%80%E5%A2%9E/a-19400276" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资者在德收购额激增</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国国内增长放缓，投资者加强在欧洲寻找有利可图的收购目标。特别是德国备受青睐。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E6%96%B9%E5%B9%B6%E8%B4%AD%E5%BA%93%E5%8D%A1%E8%A5%BF%E6%96%B9%E8%AD%A6%E8%A7%89/a-19399602" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方并购库卡　西方警觉</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国是全球硕果仅存的由政府指定经济战略的国家，并购德国机器人生产商库卡可谓最新明证。继美国之后，德国以及欧盟均在相关问题上倍加小心。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E4%B8%A4%E5%A4%A7%E8%82%A1%E4%B8%9C%E9%BD%90%E6%8A%9B%E5%94%AE-%E7%BE%8E%E7%9A%84%E6%94%B6%E8%B4%AD%E6%A1%88%E6%8E%A5%E8%BF%91%E5%B0%BE%E5%A3%B0/a-19378243" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡两大股东齐抛售 美的收购案接近尾声</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国投资者的报价太具诱惑力，股东向美的出售股份，挣得盆满钵满，谁能够抗拒？库卡两大股东抛售全部股份后，美的收购库卡的进程已不可逆转。 (05.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E5%A4%A7%E8%82%A1%E4%B8%9C%E5%90%91%E7%BE%8E%E7%9A%84%E5%87%BA%E5%94%AE251%E7%9A%84%E8%82%A1%E4%BB%BD/a-19374957" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡大股东向美的出售25.1%的股份</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国企业收购德国机器人制造商库卡股份的交易取得进一步进展。库卡大股东弗伊特（Voith）家族集团周日宣布，将向中国家电企业美的集团出售其持有的25.1%的股份。 (03.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>根据美的发布的消息，在周五要约期截止之前，共有72.18%的库卡股东选择转让股份，总额高达3400万欧元。</p>
+<p>
+没有接受报价的库卡股东现在还有第二次机会。在8月3日之前，他们依然可以将手中持有的股份出售给美的。美的提出的收购报价为每股115欧。按照这一报价，库卡公司的市值将达到46亿欧元。</p>
+<p>
+美的收购库卡一事在德国和欧盟都引起重视。人们担心对于未来具有重要意义的先进科技由此被转移到中国，从而导致敏感的客户数据落入他人之手。但是库卡寻找欧洲下家的尝试无果而终。</p>
+<p>
+库卡公司总裁劳伊特一再试图打消人们的疑虑，并指出同美的达成的投资协议对公司非常有利，美的在库卡的投资义务将持续到2023年，即7年半时间，而这类收购的一般投资期限则为3至5年。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSd8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瓦伦费尔茨杀婴母亲被判十四年监禁</a>
 </h2>
 <p>
@@ -52,7 +185,7 @@
 
 </p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德联邦女议员伪造履历被要求辞职</a>
 </h2>
@@ -977,253 +1110,6 @@ rechts
 <p>
 <b><i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></b></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">政变过后，土耳其大清洗不断升级</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周五（７月１５日）至周六深夜，一些土耳其军人发动政变未遂。土耳其总统埃尔多安总统随后宣布，将严厉惩罚政变参与者，"清洗"军界，为此，不排除恢复死刑。</p>
-<p>
-作为进入现代文明国家行列的表现之一，土耳其于２００４年起取消死刑。该国现行宪法不列死刑。</p>
-<p>
-据安卡拉政府提供的数字，到目前为止，已有７５００多人被捕，其中包括高级军官，以检察官、律师和警官。此外，政府还解雇了内政部近９０００人，其中多为警员和宪兵。</p>
-<p>
-<strong>土耳其政坛爆发争议</strong></p>
-<p>
-安卡拉当局的严厉做法受到国际社会明确批评。联邦德国政府和欧盟呼吁埃尔多安政府保持克制；美国、北约以及联合国也敦促土耳其保障合宪秩序。对欧盟来说，死刑属于历史垃圾，一心想入盟的土耳其领导人竟要恢复死刑，实属匪夷所思。本周一召开的欧盟理事会外长会议上，欧盟外交委员莫盖里尼便明确表示，对欧盟和美国而言，土耳其国内保障基本人权和民主是重要的，发生未遂政变不应成为抽走国家法治结构的理由，而若恢复死刑，则土耳其便永远不能入盟。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409607" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409607_404,00.jpg" alt="Türkei Istanbul Putschversuch Erdogan im Interview bei CNN" title="埃尔多安接受CNN采访（2016.7.18）"></a>
-<p>埃尔多安接受CNN采访（2016.7.18）</p>
-</div> <p>
-土耳其国内，围绕是否应恢复死刑，也爆发激烈争议。多天来，响应埃尔多安总统号召上街声讨和反对政变的示威队伍中，要求恢复死刑的呼声不绝于耳。</p>
-<p>
-在野的极右翼政党民族行动党（MHP）许诺，如果恢复死刑，将提供支持。该党主席巴赫切里（Devlet Bahceli）今天（７月１９日）在安卡拉举行的本党议会党团会议上表示，如果执政的正义与发展党愿意这么做，那么，民族行动党也已作好了准备。他说，民族行动党不反对在发生政变、战争、或面对恐怖主义危险的情况下实施死刑。他表示，"政变者永远都不能再见到日光"。</p>
-<p>
-若得到民族行动党的支持，埃尔多安总统所在的正义与发展党将在议会拥有足够多数，表决通过关于将死刑重新入宪的全民公投议案。根据相关规定，公投中，只要获得简单多数，议案就被视为通过。埃尔多安已表示，他将以总统身份根据相关公投结果，签字修宪。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409247" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409247_404,00.jpg" alt="Türkei Ankara AKP Anhänger Jubel nach Putschversuch" title="一些民众在示威游行中提出恢复死刑要求"></a>
-<p>一些民众在示威游行中提出恢复死刑要求</p>
-</div> <p>
-政府总理耶尔德勒姆（Binali Yildirim）则警告不要再有关是否恢复死刑的讨论中过于匆忙做出决定。当然，他同时也表示，"我们不能置民众（要求恢复死刑）的呼声于不顾"。</p>
-<p>
-最大的在野党-共和人民党（CHP）议会党团副主席莱文特（Gök Levent）明确表示反对恢复死刑。亲库尔德的左翼政党-人民民主党（HDP ）也持反对立场。该党主席德米尔塔什（Selahattin Demirtas　）强调，尤其是对政变参与者来说，即使恢复死刑，也不能追加施用。</p>
-<p>
-耶尔德勒姆总理周二再度在是否应恢复死刑争议中表态。他警告不要在未遂政变后有"复仇情绪"。耶尔德勒姆在与共和人民党主席基里克达罗格卢（Kemal Kilicdaroglu）会晤后表示，复仇心理"是法治国家中不能接受的"，"今天，我们需要的是团结一致"。基里克达罗格卢在会晤时对围攻政变官兵行为感到忧虑。他指出，这些军人"只是奉令行事"。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409552" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409552_404,00.jpg" alt="Türkei Stimmung auf dem Taksim-Platz in Istanbul"></a>
-
-</div> <p>
-<strong>土耳其所有大学校长遭罢免</strong><br><br>
-据土耳其官媒报道，高等教育委员会勒令该国所有的大学校长、院长辞职，共计1577人。此前，土耳其教育部的15200名员工已经遭解雇，同样被炒鱿鱼的还有总理办公室的250余人。此外，土耳其军方、警察机关、司法机关以及其他政府部门也有数千人被停职或者拘留。<br><br>
-土耳其官方表示，已经展开对城乡教育机构人员的调查，怀疑他们与上周五试图推翻政府的政治运动相关联。这场失败的政变导致了232人丧生、几千人受伤。</p>
-<p>
-<strong>土耳其向美国发去四大卷宗“证据”</strong><br><br>
-埃尔多安坚称，策划政变的是目前生活在美国的大教士葛兰（Fethullah Gülen）。埃尔多安的发言人卡林（Ibrahim Kalin）周二（7月19日）称，正在准备向美国提交正式的引渡请求。他说，如果美国坚持把葛兰留在该国宾夕法尼亚州，那么土耳其人民将会相信，美国是在“保护这位教士”。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19413132" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19413132_404,00.jpg" alt="Türkei Fethullah Gülen in Pennsylvania" title="目前生活在美国的大教士葛兰被埃尔多安称为政变的策划者"></a>
-<p>目前生活在美国的大教士葛兰被埃尔多安称为政变的策划者</p>
-</div> <p>
-华盛顿表示，只有在安卡拉政府清晰证明葛兰参与政变的情况下，才会考虑引渡请求。</p>
-<p>
-安卡拉方面周二表示，已经向美国提供证实葛兰是政变幕后推手的证据。土耳其总理耶伊尔德勒姆（Binali Yildirim）称，发给了美国有关“引渡恐怖主义头子”葛兰的四大卷宗材料，并称“我们将呈现给他们的证据，比他们想要的还要多”。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRFS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“伊斯兰国”宣称对德火车袭击事件负责</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据美联社报道，周二，恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。</p>
-<p>
-巴伐利亚州内政部长海尔曼（Joachim Hermann）在接受德国电视二台晨间新闻节目采访时说，警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。海尔曼说，行凶的是一名17岁的来自阿富汗青年，此人之前并没有引起德国国家安全部门的注意。</p>
-<p>
-有报道称，一名目击证人表示，他听到行凶者作案时喊过"真主至大"。</p>
-<p>
-德国科学与政治基金会恐怖主义问题专家施泰因贝格（Guido Steinberg）警告说，不要过快地将在维尔茨堡发生的火车袭击事件定性为“恐怖袭击”。</p>
-<p>
-他说，警方在行凶者的住所找到一面手绘的“伊斯兰国”旗，虽然这可能暗示了行凶者的部分作案动机，但这未必就是行凶者真实的作案理由。他指出，维尔茨堡发生的行凶事件首次牵扯到在德生活的难民。他表示，对这一案件的评价也将会产生政治影响。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="阿富汗难民在德砍伤四名香港人" data-id="19409763" data-date="20160719" data-datetime="201607191228">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408879_303,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg" title="突发砍人事件">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>突发砍人事件</h2>
-<p>当地时间周一（7月18日）晚9点多，一名年轻男子在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名来自中国的游客，其中三名生命危在旦夕。事发当时在同一车厢的另外近20名名乘客虽然没有受伤，但是都受到严重惊吓。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409830_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="案发车厢">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>案发车厢</h2>
-<p>凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409044_303,00.jpg" alt="Deutschland Joachim Herrmann" title="官方公布凶手背景">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>官方公布凶手背景</h2>
-<p>图中的巴伐利亚州内政部长海尔曼（Joachim Hermann）介绍，行凶者是一名来自17岁的阿富汗青年。据警方掌握的信息，这名青年属于没有成年人陪同来到德国寻求庇护的未成年难民。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408993_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="受恐怖组织影响？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>受恐怖组织影响？</h2>
-<p>恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。目前警方仍在调查行凶者的作案动机。巴伐利亚州内政部长海尔曼强调，现在还没有迹象显示此人和极端组织有关联。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409829_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="香港一家人">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>香港一家人</h2>
-<p>香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。报道中称，香港驻柏林代表处代表已经前往医院看望了受伤港人。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409826_303,00.jpg" alt="Bayern Bahnhof Ochsenfurt Bahnsteig" title="令人惊讶">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>令人惊讶</h2>
-<p>巴伐利亚州内政部长还说，这名阿富汗年轻人曾住在奥森富尔特(Ochsenfurt) 的一个很好的收容所里，两周前，他搬去和寄宿家庭一起生活。维尔茨堡的相关部门介绍，只有努力进行融合的、在学校表现不错的未成年难民才会被奖励安排到寄宿家庭里。事发后，这名年轻人身边的人都表示异常惊讶，因为他们眼中他是个安静的人，没有任何极端化的迹象。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409345_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="搜寻更多线索">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>搜寻更多线索</h2>
-<p>警方目前在作案者的家中和案发地点的附近进行搜寻行动，希望能尽快掌握有关动机的线索。巴伐利亚州内政部长要求加强警备，但是他也强调不可能在每一节车厢安排一个警员，并没有针对这类行为的百分之百的安全措施。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-<strong>事发经过</strong></p>
-<p>
-当地时间周一（7月18日）晚9点多，这名阿富汗难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名香港乘客。另外还有一名乘客受轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
-<p>
-凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长表示，行凶者携带作案凶器跳下火车试图逃跑。在逃跑过程中， 他又在<span class="st">维尔茨堡附近的Heidingsfeld</span>地区袭击了一名女性路人，而后被警方击毙。</p>
-<p>
-警方根据目击者的讲述认定这桩凶杀案属于单人作案。</p>
-<p>
-<strong>两名香港人伤势严重</strong></p>
-<p>
-香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。目前两人情况危殆。</p>
-<p>
-报道中称，香港驻柏林代表处代表已前往医院看望了受伤港人。梁振英也发声明表示，对事件造成港人受伤表示难过，并对伤者及其家属致以慰问。</p>
-<p>
-据德新社报道，截至周二傍晚，两人仍然没有摆脱生命危险。维尔茨堡警方表示，伤势“很严重”。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19409314/19408992" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408992_401,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg"></a>
-
-</div> <p>
-<strong>“应是随机选择行凶目标</strong>”</p>
-<p>
-巴伐利亚州内政部长海尔曼在慕尼黑的新闻发布会上表示，目前没有迹象显示，行凶者与“伊斯兰国”有联系。海尔曼同时称，凶徒在行凶时应该是随机选择目标的。</p>
-<p>
-德国班贝格地区的最高监察官表示，该案至少是有“政治动机的”。这名阿富汗难民青年在登上驶往维尔茨堡的火车时，就想好了“要向那些没有信仰的人复仇”。</p>
-<p>
-调查人员表示，这名青年在上周六得知，他在阿富汗的一名好友去世，这似乎成为了他作案的导火索。他曾拜托其父为他祈祷。从上周六到他作案前，他打了很多电话，目前警方正在对这些通话进行调查。</p>
-<p>
-据警方掌握的第一手信息显示，两年前，这名行凶阿富汗青年在没有成年人陪同的情况下来到德国寻求庇护。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
