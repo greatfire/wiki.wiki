@@ -17,6 +17,180 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSpw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英新首相访德："分手"后依旧是朋友</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在新闻发布会上，特里莎·梅表示："我认为，站在这里的两名女性非常重要，她们说：现在我们要开始工作了，我们希望英国和德国公民能得到最大的收益。"默克尔只用了一个词来表达对来客的好感"没错！"</p>
+<p>
+梅在发布会上公开表示，不会在2016年底前提出离开欧盟的要求。她说，英国退欧的准备过程需要"认真和细致的工作"。她还补充说到，英国愿同德国保持紧密的贸易、经济和安全联系，德国是英国"重要的合作伙伴和特殊的朋友。"</p>
+<p>
+默克尔展现了耐心，她说英国政府需要时间发展出一个谈判立场，这"完全可以理解"。而"英国在递交申请时能拥有一个明确的谈判态度符合所有相关方的利益。"</p>
+<p>
+同时她也再次强调，只有伦敦按照欧盟协定第50款递交申请后，才能启动
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E6%96%B0%E9%A6%96%E7%9B%B8%E8%AF%B7%E7%BB%99%E6%88%91%E4%B8%80%E7%82%B9%E6%97%B6%E9%97%B4/a-19400181">退欧谈判</a>。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col2">
+<div class="imgTeaserM slideshow noDim" data-title="人配衣服马配鞍-政治家的着装风格" data-id="19414490" data-date="20160720" data-datetime="201607201230">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18502066_302,00.jpg" alt="G7 Gipfel in Elmau Angela Merkel " title="默克尔的标准装-西服上衣">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>默克尔的标准装-西服上衣</h2>
+<p>安格拉·默克尔的穿着有着自己独特的风格。她在绝大部分场合都是西服上衣配长裤。上衣的颜色有时很鲜艳，有时候根据场合而定。但是“万变不离其宗”-她的“西服外套加长裤”几乎是她一成不变的标准装。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410404_302,00.jpg" alt="Großbritannien Theresa May Kleidung Overknees aus Lack" title="时尚耀眼">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>时尚耀眼</h2>
+<p>英国女首相特雷莎·梅在穿着方面比较开放和大胆。而且她也很注重图案和饰物的搭配。在公众场合她常常被视为时尚潮流的引领者。有些保守的英国人则认为她的穿着太“扎眼”。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410287_302,00.jpg" alt="Deutschland Angela Merkel bei den Bayreuther Festspielen" title="难得一见的装扮">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>难得一见的装扮</h2>
+<p>
+除了参加一年一度的拜伊洛特音乐节之外，默克尔总理很少穿晚礼服参加活动。2008年和2012年，默克尔曾两度身穿这件蓝绿色晚礼服走上红毯。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410310_302,00.jpg" alt="Großbritannien Theresa May Kleidung Leoparden Pumps" title="拜见女王穿的豹纹高跟鞋">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>拜见女王穿的豹纹高跟鞋</h2>
+<p>如果说西服外套是默克尔的标准装，那么时尚的鞋子则是英国女首相特雷莎·梅的最爱。她被女王接见时，穿的便是这双豹纹高跟鞋。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410252_302,00.jpg" alt="Großbritannien Theresa May Wellington Boots" title="党代会上穿高筒胶靴">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>党代会上穿高筒胶靴</h2>
+<p>裙子配胶皮靴-这种搭配很少见。特雷莎·梅的着装风格有时很新潮,但她就想以此表明：“我就是喜欢穿着打扮。”
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410354_302,00.jpg" alt="Deutschland Angela Merkel bei den Bayreuther Festspielen" title="逝去的年代">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>逝去的年代</h2>
+<p>
+默克尔留娃娃头发型的时代早已结束。她今日的发型设计出自著名发型师瓦尔茨（Udo Walz ）之手。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19377801_302,00.jpg" alt="Großbritannien Innenministerin Theresa May & Premierminister David Cameron" title="英式风格">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>英式风格</h2>
+<p>特雷莎·梅的服装并非全部太过于“时髦”。她也有缺乏线条的宽松服装，但不乏时尚。身穿大红连衣裙头戴典型英式帽子的女首相与其前任一起迈步行走的镜头显得既严肃又庄重。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410442_302,00.jpg" alt="Deutschland Bayreuth Festspiele 2011 Merkel" title="坚持自己的风格">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>人配衣服马配鞍-政治家的着装风格</h4>
+<h2>坚持自己的风格</h2>
+<p>对于德国总理默克尔而言，时尚在她的生活中仅占次要地位。她几乎在任何场合都身穿她的标准服装-西服上衣，甚至走红毯亦如此。她根据自己的品味，选定了自己的穿衣风格。
+</p>
+<p class="author">
+作者: Laura Bogner
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>默克尔和梅两人在本周三晚间之前还从未有过私人交集。不过媒体却将这两名女性政治人物做出比较，评点出她们的相同与相异之处。两人都是牧师的女儿，已婚但无子。英国首相特雷莎·梅爱穿引人注目的鞋子，默克尔则偏爱单色的上装。</p>
+<p>
+放眼国际政坛，像特雷莎·梅或是默克尔这样身居要职的女性凤毛鳞角。在双方会晤之前，联邦政府发言人赛博特表示，两人 的对话将"坦诚而自由"。</p>
+<p>
+虽然选择退出欧盟，英国新首相梅依然希望能与德国保持紧密的经济关系，她在发布会上表示："我们之间的关系当然会出现改变，但双方应继续保持着紧密的经济关系。"</p>
+<p>
+梅也在发布会上提到了移民这个英国退欧公投中的一个重要话题。梅认为她的职责包括对欧盟公民进入英国采取限制。默克尔说："现在我们聆听英国的意愿，然后会给出正式的回复。"</p>
+<p>
+梅的下一站是法国，周四（7月21日），她将在巴黎与法国总统奥朗得举行会晤。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国新首相到访柏林</a>
 </h2>
 <p>
@@ -608,7 +782,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSSv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特雷莎·梅将作客柏林总理府</a>
 </h2>
@@ -996,95 +1170,6 @@ rechts
 </p>
 <p>
 	<small> ============== 10小时前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">部长级会议周五举行 商议MH370搜寻工作未来</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）原定周二举行的三国部长会晤被推迟到了周五（7月22日），届时，中、马、澳三国交通部长将探讨深海搜寻MH370残骸的未来。</p>
-<p>
-以澳大利亚方面为首的搜寻队伍对航班可能的坠海地点、印度洋海底12万平方公里地带进行了搜寻，该搜寻工作预计在未来几周完成。三国表示，在获得有关失事地点的“可靠”新证据前，不会在澳大利亚以西的远洋继续扩大搜索范围。目前，搜索采用的是极其昂贵的高科技声纳探测技术。</p>
-<p>
-澳大利亚交通部长切斯特（Darren Chester）周三称，“这次搜寻在规模方面前所未有，是在世界最偏远的水域、以及一些极具挑战性的天气下进行的”。他表示，此次部长会面为总结、反思迄今所取得成绩，在接近完成12万公里海底搜索前探讨下一步计划提供了良机。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19097518" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19097518_401,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 " title="家属要求不放弃搜寻失踪飞机"></a>
-<p>家属要求不放弃搜寻失踪飞机</p>
-</div> <p>
-2014年3月8日，一架MH370航班客机从雷达荧光屏上突然消失。机上载有239人，其中有153名中国乘客。事件发生2年后，虽经各相关国家和国际社会联手搜索，据信坠海的该机残骸迄今未能发现，"失联"事件继续成迷。</p>
-<p>
-以下是有关MH370客机空难事件的大事记：</p>
-<p>
-2014年</p>
-<p>
-3月8日：0：41分，MH370班机波音777-200从吉隆坡国际机场起飞，目的地是北京。1：22分，飞机突然消失于雷达荧光屏。7：24分，马来西亚航空公司通报说，与MH370航班客机失去联系，正、副飞行员从未发出过出问题信号。随后，国际搜寻行动在越南沿海启动。当局排除恐怖袭击的可能性。</p>
-<p>
-3月11日/14日：危机指挥部决定将搜寻范围扩大至远离班机航线的马来西亚西海岸，集中于印度洋，据原定航线以西数百公里。</p>
-<p>
-3月15日：调查人员怀疑有人蓄意破坏，理由是，与地面最后一次联系后，该机转向飞行，长达数小时，通信系统极可能被人为关闭。</p>
-<p>
-3月24日：根据新的分析结果，飞机可能坠落于南印度洋海区。</p>
-<p>
-4月：一艘中国船只收到了某种"脉冲信号"；一天后，一艘澳大利亚船只在另一个海区也收到了无线电信号。不过，数天后，搜寻行动协调人表示，这些信号并非来自该波音飞机的黑匣子。</p>
-<p>
-4月30日：空中搜寻终止。至此，共有来自26个国家的约60艘船只参与海上搜索。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19097517" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097517_404,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 " title="家属手持遇难者画像参加悼念仪式"></a>
-<p>家属手持遇难者画像参加悼念仪式</p>
-</div> <p>
-5月27日：调查机构公布卫星和飞机之间的原始数据交换记录。罹难者家属曾担心，当局可能向他们隐瞒信息。</p>
-<p>
-6月26日：澳大利亚运输安全署负责人在该国国会作证时表示，坠落前，MH370班机"极其可能"是由自动驾驶仪操控飞行的。</p>
-<p>
-8月28日：搜寻范围继续往南延伸。最新评估结果显示，飞机比迄今所估计的更早掉头南飞。</p>
-<p>
-8月29日：马航宣布，裁员30%，即6000人，公司收归国有。</p>
-<p>
-9月8日：在北京喇嘛庙举行的悼念仪式上发生混乱场面，数十名罹难者家属指控当局采取"漠不关心"态度。</p>
-<p>
-12月23日：到目前为止，印度洋6万平方公里的涉嫌坠落区海底有五分之一被搜索，但无结果，计划到2015年5月，完成对该海区的全部搜索。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/18640942" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640942_404,00.jpg" alt="La Reunion Suche nach weiteren Wrackteilen Malaysia Airlines Flug MH370" title="法属留望岛上发现一块据信是MH370的残片"></a>
-<p>法属留望岛上发现一块据信是MH370的残片</p>
-</div> <p>
-2015年</p>
-<p>
-7月29日：马来西亚当局宣布，在法国留望岛海滩上发现的一块约2米长残骸属于MH370。拉扎克总理说，"我们现在有了物理证据，说明，MH370的飞行悲剧性结束于南印度洋"。</p>
-<p>
-2016年</p>
-<p>
-3月2日：一名美国游客在莫桑比克海滩发现一块约1米长金属残片。马来西亚交通部长宣布，该残片极可能属于一架波音777。</p>
-<p>
-3月8日：MH370神秘失踪两周年之际，调查机构公布一份初步调查报告。该报告只有3页，未提及任何失事理论，也未提供有关那块迄今唯一被确认是MH370残骸的细节。罹难者家属强烈不满。</p>
-<p>
-3月22-29日：一周内，一名考古学家在南非海岸、一名游客在毛里求斯罗德里格岛海滩分别被认为有可能属于MH370的残片。</p>
-<p>
-5月11日：德国海洋学者表示，他们估计，MH370在印度洋的坠落地点比迄今所猜想搜寻区更靠北。</p>
-<p>
-6月10日：一名美国业余探险人在马达加斯加海滩发现更多残片，澳大利亚运输署称，残片很可能来自MH370的一个座椅。</p>
-<p>
-6月25日：社交媒体上流传据称属于MH370的迄今所发现的最大残片的图片，据称，有人在坦桑尼亚北部沿海奔巴岛（Pemba）海滩上发现了该残片。不过，该残片是否来自MH370，迄无定论。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 11小时前</small>
 </p>
 <table>
     <tr>
