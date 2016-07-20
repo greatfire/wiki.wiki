@@ -63,7 +63,7 @@
 
 </p>
 <p>
-	<small> ============== 27分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德南部火车袭击案男性伤者尚未脱离危险</a>
 </h2>
