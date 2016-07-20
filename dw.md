@@ -328,7 +328,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSeO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的控股超八成 库卡落入中国之手</a>
 </h2>
@@ -396,7 +396,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSd8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瓦伦费尔茨杀婴母亲被判十四年监禁</a>
 </h2>
