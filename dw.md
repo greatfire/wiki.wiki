@@ -65,7 +65,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSpw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英新首相访德："分手"后依旧是朋友</a>
 </h2>
@@ -256,7 +256,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JShJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：避之不及的"梦想之地"</a>
 </h2>
@@ -674,7 +674,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德联邦女议员伪造履历被要求辞职</a>
 </h2>
