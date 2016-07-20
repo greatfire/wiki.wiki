@@ -17,6 +17,56 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSSv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特雷莎·梅将作客柏林总理府</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）7月20日傍晚特雷莎·梅（Theresa May）出现在柏林联邦总理府时，定将成为摄影记者和摄像师追逐的焦点。也会有不少记者的目光盯着她的鞋。自从这位女首相上任以来，她的时尚的穿着也引起德语媒体的注意。鉴于德国政客的着装通常都是黑、灰色的沉闷色调，这位女首相的时尚看来很受好评，至少她的豹纹高跟皮鞋受到人们的赞赏。此次她将穿什么样的皮鞋前来柏林，也引起人们的极大好奇 。</p>
+<p>
+<b>退盟日期不详</b></p>
+<p>
+6月底英国举行退盟公投之后，特雷莎·梅就一再强调"英国退盟"无论如何都将生效。为此她将坚决主张英国退盟的鲍里斯·约翰逊（Boris Johnson）纳入内阁，并任命一位欧盟的批评人士出任退盟事务协调员。梅表示，在退盟问题上，绝不考虑第二次全民公投。问题是她将何时递交退盟申请。有来自伦敦的消息称，英国将在2017年之前做出决定。英国人需要时间首先就谈判策略达成共识。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19413993/19378434" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19378434_404,00.jpg" alt="London Theresa May und ihre Schuhe" title="英国女首相特雷莎·梅穿着时尚"></a>
+<p>英国女首相特雷莎·梅穿着时尚</p>
+</div> 
+<p>
+默克尔总理则在联邦议院发表的一份政府声明中明确强调，退盟谈判没有挑挑拣拣的余地，而且只能在欧盟条约第50款，即申请退盟条款正式启动后才可开始退盟谈判。</p>
+<p>
+<b>在退盟方面开展合作</b></p>
+<p>
+特雷莎·梅访问柏林的消息和具体日程本周初才正式公布。这位英国新首相将在当地时间下午17：30分在柏林受到三军仪仗队的热烈欢迎。之后是与联邦总理默克尔会晤以及共进工作晚餐。按照日程安排，两位女总理将共同举行新闻发布会。联邦政府发言人塞伯特（Steffen Seibert）说，迄今默克尔与特雷莎·梅只是通过电话相识。现在双方将有机会进行"深入细致的交谈"。届时默克尔总理将阐明德国的立场。</p>
+<p>
+特雷莎·梅的一位发言人说，为应对全球化挑战开展两国间的合作以及共同为英国退盟进行准备也是英国首相此次访问柏林的议题之一。在伦敦，人们已经谈论未来将在这一问题上与德国进行合作。</p>
+<p>
+<b>特雷莎·梅- 冷静和务实</b></p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19413993/15672398" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15672398_404,00.jpg" alt="Bundeskanzleramt Berlin" title="德英两国女总理将在柏林总理府首次会晤"></a>
+<p>德英两国女总理将在柏林总理府首次会晤</p>
+</div>
+<p>据估计，在劳动力自由流动问题上特雷莎·梅和联邦总理默克尔存在意见分歧。在移民政策问题上，特雷莎·梅是著名的强硬派。她希望减少欧盟国家的移民数量，在她担任内政部长的6年间，她的这一立场就已经很明确。而联邦总理默克尔在这一问题上也豪不妥协，因为这是欧盟移民政策的一个基石。为了保障劳动力能够进入欧盟内部市场，非欧盟国家瑞士和挪威也不得不在劳动力自由流动问题上做出让步。</p>
+<p>
+此外，特雷莎·梅还宣布将以德国为榜样。未来英国也将成立有工人代表参加的公司监事会。德国媒体纷纷猜测默克尔与特雷莎·梅是否能够很好的相互理解。俩人都已年过60，并且都出自具有宗教背景的家庭。她们在大学学的也都是自然科学，同时都被视为是务实的女政治家。</p>
+<p>
+特雷莎·梅结束对柏林的访问之后，将继续前往法国访问。周四（7月21日），她将与法国总统奥朗德（Francois Hollande）会晤。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者究竟是何许人也？</a>
 </h2>
 <p>
@@ -50,7 +100,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRU8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟再度诉诸WTO  中国称自己未违规</a>
 </h2>
@@ -1272,151 +1322,6 @@ rechts
 <em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRRR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者据称“性格温和”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）巴伐利亚州内政部长海尔曼（Joachim Herrmann）在州内阁会议结束后对外表示，到目前为止"没有迹象"显示出维尔茨堡火车袭击案行凶者同德国境内极端分子之间存在关联。</p>
-<p>
-周一（7月18日）晚9点多，一名来自阿富汗的17岁难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名乘客。另外还有一名乘客受到轻伤。事发当时在同一车厢的另外14名乘客没有受伤，但是都受到严重惊吓。</p>
-<p>
-行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
-<p>
-据行凶者周围熟悉他的人讲述，这名17岁的阿富汗青年平时"很安静"，"性格温和"。他只有在重要的穆斯林节日到来时才去清真寺做礼拜。</p>
-<p>
-巴伐利亚州内政部长海尔曼说，这名阿富汗青年有可能是在过去几周之内自己突然极端化了。警方在这名青年的住所找到一面手绘的"伊斯兰国"旗帜和一份用普什图语及阿拉伯语写成的手稿。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="阿富汗难民在德砍伤四名香港人" data-id="19409763" data-date="20160719" data-datetime="201607191228">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408879_303,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg" title="突发砍人事件">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>突发砍人事件</h2>
-<p>当地时间周一（7月18日）晚9点多，一名年轻男子在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名来自中国的游客，其中三名生命危在旦夕。事发当时在同一车厢的另外近20名名乘客虽然没有受伤，但是都受到严重惊吓。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409830_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="案发车厢">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>案发车厢</h2>
-<p>凶杀案发生后，火车在维尔茨堡-海丁斯费尔德地区突然停车。巴伐利亚州内政部长对外通报消息时说，行凶者携带作案凶器跳下火车试图逃跑。附近的警察接警后在追捕的过程中，行凶者又试图向警察行凶，最终被击毙。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409044_303,00.jpg" alt="Deutschland Joachim Herrmann" title="官方公布凶手背景">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>官方公布凶手背景</h2>
-<p>图中的巴伐利亚州内政部长海尔曼（Joachim Hermann）介绍，行凶者是一名来自17岁的阿富汗青年。据警方掌握的信息，这名青年属于没有成年人陪同来到德国寻求庇护的未成年难民。他已经在维尔茨堡地区生活了一段时间。事发前他住在一个寄养家庭里。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408993_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="受恐怖组织影响？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>受恐怖组织影响？</h2>
-<p>恐怖组织“伊斯兰国”宣称对在维尔茨堡地区发生的阿富汗难民砍伤香港游客的事件负责。该组织称，行凶的阿富汗青年是“伊斯兰国”的战士。警方在搜查这名难民的住所时发现一面手绘的"伊斯兰国"旗帜。目前警方仍在调查行凶者的作案动机。巴伐利亚州内政部长海尔曼强调，现在还没有迹象显示此人和极端组织有关联。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409829_303,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Blutfleck " title="香港一家人">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>香港一家人</h2>
-<p>香港《南华早报》报道称，受重伤的4人来自同一家庭，分别为62岁的父亲、58岁的母亲、27岁的女儿和女儿31岁的男友。报道还称，这一家庭同行的17岁儿子没有受到伤害。文章中称，事发当时，62岁的父亲和女儿的男友曾试图制止行凶者施暴。报道中称，香港驻柏林代表处代表已经前往医院看望了受伤港人。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409826_303,00.jpg" alt="Bayern Bahnhof Ochsenfurt Bahnsteig" title="令人惊讶">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>令人惊讶</h2>
-<p>巴伐利亚州内政部长还说，这名阿富汗年轻人曾住在奥森富尔特(Ochsenfurt) 的一个很好的收容所里，两周前，他搬去和寄宿家庭一起生活。维尔茨堡的相关部门介绍，只有努力进行融合的、在学校表现不错的未成年难民才会被奖励安排到寄宿家庭里。事发后，这名年轻人身边的人都表示异常惊讶，因为他们眼中他是个安静的人，没有任何极端化的迹象。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409345_303,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg" title="搜寻更多线索">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>阿富汗难民在德砍伤四名香港人</h4>
-<h2>搜寻更多线索</h2>
-<p>警方目前在作案者的家中和案发地点的附近进行搜寻行动，希望能尽快掌握有关动机的线索。巴伐利亚州内政部长要求加强警备，但是他也强调不可能在每一节车厢安排一个警员，并没有针对这类行为的百分之百的安全措施。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-维尔茨堡火车袭击案发生时，有目击证人称，他听到行凶者高喊"安拉至大"。恐怖组织伊斯兰国宣称对这一袭击案负责。巴伐利亚刑事调查局没有对此发表评论。</p>
-<p>
-据天主教新闻通讯社报道，行凶的阿富汗青年入境德国后在南部城市帕绍登记。今年3月开始在位于维尔茨堡地区的小城镇奥格森福尔特居住。巴伐利亚州内政部长说，这名青年的居住条件相当不错。两周前他又转而搬进一个寄养家庭。</p>
-<p>
-巴伐利亚州社会部长米勒（Emilia Müller）说，这名17岁男子受到当地青少年福利救济部门的热情照管，他还完成了一个实习，而且很有可能在实习单位参加进一步的职业培训。</p>
-<p>
-巴伐利亚州内政部长海尔曼表示会加强内务安全，其中也包括"在公共场所增加警力"。但他也强调，即便是扩大安全警备，但是这种使用刀具、斧子等"日常用具"的袭击案也难以避免。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
