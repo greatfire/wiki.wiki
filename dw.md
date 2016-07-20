@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德联邦女议员伪造履历被要求辞职</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在《西德意志汇报》记者坚持不懈的追查下，联邦议院的社民党议员佩特拉·辛茨（Petra Hinz）终于承认，自己所公开的履历很大一部分并不属实。</p>
+<p>
+这位来自埃森的女议员通过律师表示，她不仅没有在大学读过法律专业，也没有通过国家考试，甚至没有参加获取大学入学资格的毕业考试（Abitur）。而这些不实信息都刊登在联邦议院官方网页及议会手册里有关辛茨的个人介绍中。</p>
+<p>
+律师的声明称，时隔多年，辛茨已经无法确认，当时是什么样的原因促使她在自己的学历上作假，并在此基础上进一步谎称其具有法律学历和相关的职业经历。</p>
+<p>
+现年54岁的辛茨2005年当选联邦议员。联邦议院官方网页上辛茨的个人简历显示，她1985到1995年间在大学攻读法律专业并通过了两次国家考试。此后作为自由职业者从事与法律有关的咨询工作。</p>
+<p>
+辛茨通过律师向她的工作人员、朋友、与她共事过的人和所有"信任过她的人"以及广大公众表示道歉。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19414440/19413430" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413430_401,00.jpg" alt="Deutschland Screenshot von SPD-Bundestagsabgeordnete Petra Hinz" title="德国联邦议院官方网页上辛茨的个人简介"></a>
+<p>德国联邦议院官方网页上辛茨的个人简介</p>
+</div> <p>
+辛茨原属的社民党埃森支部已对这一丑闻表态，要求辛茨立即放弃议员席位。埃森市社民党支部负责人、北威州司法部长库查蒂（Thomas Kutschaty）周三表示，他期待辛茨立即响应这一要求。他说："佩特拉·辛茨30年来一直在用虚假的履历欺骗我们，让所有人都极为震惊。"</p>
+<p>
+联邦议院社民党党团也要求辛茨做出一切努力，减少这一丑闻对社民党及其个人和周围同事的损害。该党议会事务负责人兰布莱希特（Christine Lambrecht）表示，将同辛茨谈话商讨下一步对策。兰布莱希特说，党团同仁对辛茨承认履历作假感到震惊和失望。"恰恰在社民党，我们看重的不是一个人的学历和文凭，而是他是否能赢得信任。"</p>
+<p>
+就在承认自己履历作假的前一天，辛茨刚刚宣布，不再参加明年9月的联邦议院选举。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSTm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国弃任2017欧盟轮值主席国</a>
 </h2>
 <p>
@@ -188,7 +223,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者究竟何许人也？</a>
 </h2>
@@ -1205,73 +1240,6 @@ rechts
 <p>
 <b>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</b></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">《炎黄春秋》停刊:"玉碎"也要掷地有声</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 93岁的杜导正通过其女儿杜莉对德国之声透露，杂志社的许多同事都表示"与杂志社共进退"。杜莉说，目前《炎黄春秋》处于"停刊不停社"的状态，已经委托律师对上级部门违反协议强行进行人事变更的行为提起法律诉讼。</p>
-<p>
-就在上周三(7月13日)，已创刊25年的《炎黄春秋》杂志社接到主管部门中国艺术研究院下达的关于该社领导班子职务聘任的通知：现任社长杜导正被解聘，副社长胡耀邦之子胡德华被撤换，总编徐庆全被降为副总编。中国艺术研究院称，按照中共中央组织部的规定，"在企业兼职的党政领导干部兼职连任不超过两届；兼职的任职年龄界限为70周岁。"</p>
-<p>
-杂志社总编徐庆全对德国之声表示，主管部门下达通知后，所采取的一系列措施已经导致杂志社无法正常工作。"他们修改了网站的后台密码，还待在我们的办公室里，我们无法正常运作。"</p>
-<p>
-副总编王彦君则向德国之声透露，上级部门7月15日起"派人24小时驻守我们的办公室，不肯离开"。他还强调，上级部门修改《炎黄春秋》杂志社网站后台密码的行为是非法的，"导致我们合法的杂志社经营者反而无法管理网站，这些行为都是成套、成系统的。"王彦君称，上级部门修改密码的手段是 "黑客一般的偷窃手法"。</p>
-<p>
-而受杂志社委托向中国艺术研究院发起诉讼的律师莫少平也对德国之声表示，撤换杂志社领导的人事变动，也恰恰选择在了社长杜导正因病住院、副社长胡德平身处国外期间。</p>
-<div class="picBox	full
-
-
-">
-
-<img border="0" src="http://dw.com/image/0,,17935312_7,00.jpg" alt="Screenshot YanHuang ChunQiu" title="杂志社网站的后台管理密码已经被上级主管部门强行修改"><p>杂志社网站的后台管理密码已经被上级主管部门强行修改</p>
-</div> 
-<p>
-<b>副总编：要对读者有个交代</b></p>
-<p>
-7月17日，《炎黄春秋》杂志社发布了一份由社长、法定代表人杜导正亲笔签名的停刊声明，指责上级部门中国艺术研究院违法单方面撕毁与杂志社签署的协议、改组杂志社领导机构，"严重侵犯了宪法第35条赋予公民的出版自由，违反了协议书中明确约定的我社人事、发稿和财务的自主权。……鉴于此，经炎黄春秋杂志社社委会讨论并一致决定，自即日起停刊。此后任何人以《炎黄春秋》名义发行的出版物均与本社无关。"</p>
-<p>
-王彦君对德国之声表示，作出这一声明，其实"并不是因为我们想停刊"，而是在"被剥夺了基本的编辑出版条件、处于事实上的停顿状态"之后，必须"对订户、对读者有一个交代"。他强调，如果"条件恢复，随时复刊"。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E6%8E%A5%E7%AE%A1-%E5%8E%9F%E6%9C%89%E9%A3%8E%E8%B2%8C%E5%88%A4%E6%AD%BB%E5%88%91/a-19402466" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》被接管 原有风貌判“死刑”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以刊载敢言文章著称、被视为带有自由派色彩的《炎黄春秋》杂志社接到主管部门人事任免通知。观察人士认为，这相当于杂志被官方全面接管，是中共对所谓“妄议中央”、“妄议历史”的媒体进行整肃的最新例子。 (15.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E8%BF%AB%E6%8D%A2%E5%A9%86%E5%AE%B6-%E6%9D%9C%E5%AF%BC%E6%AD%A3%E5%81%9A%E5%A5%BD%E5%81%9C%E5%88%8A%E5%87%86%E5%A4%87/a-17935271" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》被迫“换婆家” 杜导正：做好停刊准备</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以敢言知名的中国历史政论杂志《炎黄周刊》被当局要求改变主管机构，91岁高龄的社长杜导正担心，杂志独立性会因此受到影响。如果编辑方针无法得到坚持，将不排除停刊的可能。 (19.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-律师莫少平对德国之声表示，此案诉讼的主要内容，就是质疑中国艺术研究院的单方面人事决定是否有效。"他们单方面撕毁了确保杂志社自主运作的协议。但是从法律角度而言，这一人事变更还未生效。……哪怕是正常的交接，也必须要有审计等程序。而现在中国艺术研究院强行接管、强闯办公室、强行修改网站后台密码的行为，严重地讲，可以说是涉嫌聚众扰乱社会秩序，是触犯刑法的行为。"</p>
-<p>
-而杜导正女儿杜莉对德国之声透露，杜导正本人对恢复正常出版条件、杂志复刊"并不抱太大希望，毕竟现在言论管制如此收紧，正常复刊比较困难；但是无论如何也要发点声，'宁为玉碎、不为瓦全'也要有点声响。"</p>
-<p>
-杜莉还表示，其实杜导正此前也有过犹豫，"毕竟是25年来一手经营的杂志，难以割舍；但是大家一起分析后一致认为，现在不停刊，以后更被动，说不定到时连发声的机会都没有。"</p>
-
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
