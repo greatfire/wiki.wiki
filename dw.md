@@ -17,6 +17,129 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSTm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国弃任2017欧盟轮值主席国</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%89%B9%E9%9B%B7%E8%8E%8E%E6%A2%85%E5%B0%86%E4%BD%9C%E5%AE%A2%E6%9F%8F%E6%9E%97%E6%80%BB%E7%90%86%E5%BA%9C/a-19413993" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">特雷莎·梅将作客柏林总理府</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>这是新任英国女首相的首次出国访问：在被任命为英国首相一周后，特雷莎·梅便前往柏林拜访联邦总理默克尔，令柏林人感到高兴。
+(20.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%80%80%E6%AC%A7%E5%A4%A7%E8%87%A3%E6%96%B0%E7%A7%BB%E6%B0%91%E8%B5%B0%E4%BA%BA%E8%80%81%E7%A7%BB%E6%B0%91%E7%95%99%E4%B8%8B/a-19405995" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">退欧大臣：新移民走人，老移民留下</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>英国新退欧大臣戴维斯（David Davis）周日对英国媒体说，新到英国的欧盟移民可能会被遣返回乡，而生活在那里的老移民则可居留下去。 (17.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E6%96%B0%E9%A6%96%E7%9B%B8%E8%AF%B7%E7%BB%99%E6%88%91%E4%B8%80%E7%82%B9%E6%97%B6%E9%97%B4/a-19400181" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国新首相：请给我一点时间</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>刚刚上任的英国新首相梅在与德国总理默克尔通电话时表示，英国需要一些时间来准备即将开始的退欧谈判。她对法国总统奥朗德也进行了相似的表态。 (14.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）英国政府发言人周三（7月20日）在伦敦表示，首相特雷莎·梅已告知欧盟理事会主席图斯克此事，并表示英国将优先进行退出欧盟的谈判事宜。这名发言人还表示，首相梅向图斯克解释，英国必须首先对退盟谈判进行悉心准备，之后才能启动里斯本条约第50条。图斯克的发言人证实英国放弃接任轮值主席国。</p>
+<p>
+英国原定应于2017年下半年接替马耳他任欧盟轮值主席国，任期半年。2018年将轮到爱沙尼亚和保加利亚。此前曾有欧盟代表提议，由比利时临时代替英国接任2017年下半年的欧盟轮值主席国。因欧盟机构位于比利时首都布鲁塞尔，许多按规定在欧盟轮值主席国举行的会议，可以在布鲁塞尔举行，减少组织上的负担。任欧盟轮值主席国的国家可在任期内对欧盟的议事日程施加影响，与此同时也承担在各成员国之间协调、促进共识的任务。现任欧盟轮值主席国是斯洛伐克。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JSTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：在排斥外来和拒绝现实之间</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E5%B0%94%E8%8C%A8%E5%A0%A1%E7%81%AB%E8%BD%A6%E8%A2%AD%E5%87%BB%E6%A1%88%E8%A1%8C%E5%87%B6%E8%80%85%E7%A9%B6%E7%AB%9F%E4%BD%95%E8%AE%B8%E4%BA%BA%E4%B9%9F/a-19413941" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维尔茨堡火车袭击案行凶者究竟是何许人也？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维尔茨堡火车袭击案行凶者真实身份可能与其登记难民时的身份存在出入。德国联邦宪法保护局局长强调，不要对所有难民都产生怀疑。 (20.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%8D%97%E9%83%A8%E7%81%AB%E8%BD%A6%E8%A2%AD%E5%87%BB%E6%A1%88%E7%94%B7%E6%80%A7%E4%BC%A4%E8%80%85%E5%B0%9A%E6%9C%AA%E8%84%B1%E7%A6%BB%E5%8D%B1%E9%99%A9/a-19413743" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德南部火车袭击案男性伤者尚未脱离危险</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维尔茨堡火车袭击案受伤港人的家属已经抵达德国，并在香港入境处官员以及中国驻当地使馆人员的陪同下前往医院看望了受伤的亲属。据悉，两名男性伤者仍然在重症监护室，而两名女性伤者的伤势也相当严重。 (20.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E5%B0%94%E8%8C%A8%E5%A0%A1%E8%A2%AD%E5%87%BB%E6%A1%88%E5%87%B6%E5%BE%92%E6%9B%BE%E5%8F%91%E8%87%AA%E7%99%BD%E8%A7%86%E9%A2%91/a-19413360" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维尔茨堡袭击案凶徒曾发自白视频 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>恐怖组织“伊斯兰国”周二（7月19日）发布了维尔茨堡行凶者的自白视频。德国巴伐利亚州内政部证实了该视频的真实性，同时调查人员开始质疑该难民的真实身份。
+(19.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）恐怖主义本身有着清晰的定义，即"通过暴力行为系统性扩散害怕情绪以及畏惧心理"。</p>
+<p>
+按照这个定义，发生在维尔茨堡不远处的刀斧袭击案称不上标准的恐袭案。虽然人们目前已经获知，这名号称17岁的阿富汗男性给"伊斯兰国"的宣传分子发去了同"非穆斯林"进行暴力斗争的视频，不过，"伊斯兰国"即便事后称颂该凶杀事件，但该组织并没有给凶手下达指示，这一背景下，"系统性"这一恐怖行为的特征，是否存在呢？</p>
+<p>
+<b>媒体避免使用"恐袭"概念</b></p>
+<p>
+德国媒体至今基本一致地不把周一晚发生的暴力事件称为"恐袭"，而是"袭击"。后来有报道说这名男子的朋友在阿富汗死亡后，他可能在短短的数天里走上了极端化的道路，之后，媒体又将此次刀斧砍人案称之为"滥杀无辜"。</p>
+<p>
+媒体字面上苛求正确选择定义的做法不是没有问题：受众当中有很大一部份不再信奉这条逻辑。对普通民众而言，越发频繁的大小暴力袭击事件中，其凶手都毫无例外来自同一宗教的这一事实，本身就构成了某种逻辑，即它让我们不得不信。因此许多人平添了恐惧（恐怖行动就此达到了目的）：他们自己也有可能成为极端伊斯兰恐怖行动的受害者。</p>
+<p>
+在恐惧的氛围里，人们的行为将变得不理性，这一点在社交媒体反映得特别明显。维尔茨堡凶杀事件的第二天，社交媒体上许多发言将默克尔总理去年9月向难民敞开边界的决定，说成是所有罪孽的渊源。而没有人注意到，凶手其实于2015年6月已经来到德国申请避难。尼斯、巴黎以及布鲁塞尔发生的恐袭事件的凶手，无一例外都是法国公民或者比利时公民，换言之，问题早已在自己的家里形成。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19414044/18376369" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376369_404,00.jpg" alt="Steiner Felix Kommentarbild App"></a>
+
+</div> <p>
+<b>排斥所有穆斯林对融合于事无补</b></p>
+<p>
+无论人们对敞开边界持怎样的态度，排斥所有生活在这里的穆斯林违背一个自由公民共和国的基本原则。即便仅仅考虑国家安全的因素，促进这一人群融合德国社会也必须卓有成效，对他们排斥对于融合有百害而无一利。像这样的思考对社交网络而言可能过于复杂，那里，对"欢呼欢迎"的不屑，对"赠送泰迪熊"的嘲讽以及对"解体德国"的鄙视，让人亢奋不已。</p>
+<p>
+另一方面，政界的做法同样让人费解。死守"不允许出现的，就不能出现"的信条，只要有人指出凶手都来自同一宗教，这人就会被扣上"纳粹"的帽子，遭到棒喝。即使没有这么严重，至少也会被谴责为"加强右翼党派势力"。或者为凶手癫狂而问心有愧：这个年轻人在逃亡的路上精神受到刺激，因此他的行为是"乱杀无辜"，而不是有目的凶杀，也许之前对其进行治疗就不会酿成今天的杀人案了。德国普通民众对这类表白只能报以无可奈何的摇头叹息。</p>
+<p>
+凶犯被击毙不到两小时，前联邦部长、绿党籍政治家居纳斯特（Renate Künast）在推特上发声，她认为警察射杀了凶犯而不是活捉，是不明智之举。在不明细节、不了解警方执行任务的情况下，凶手成了受害者。网络上对居纳斯特的一片叫骂，她该领教了吧。</p>
+<p>
+在正式的媒体上，这样的发言最多出现在读者来信栏目或者读者评论的空间里，而在社交媒体，它们却满目皆是。自去年秋季以来，德国社会出现了分裂，其程度之深，为数十年来之罕见。德国人不愿想象造成多人死亡的大规模空袭案件，也不愿强调"团结一致使我们强大"的口号。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSSv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">特雷莎·梅将作客柏林总理府</a>
 </h2>
 <p>
@@ -63,6 +186,40 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JSS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者究竟何许人也？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）德国联邦宪法保护局局长马森（Hans-Georg Maaßen）对维尔茨堡火车袭击案中行凶者的真实身份表示怀疑。马森在接受德国电视二台晨间新闻节目采访时表示，有一些证据显示出这名男子在登记难民身份时可能使用的不是真实信息。但是他又表示，这类做法相当普遍，但是并不意味着这一袭击案件背后一定带有恐怖主义背景。</p>
+<p>
+昨天（7月19日），据德国电视二台报道称，调查人员开始对凶徒的身份表示怀疑，质疑他是否真来自阿富汗。在他的房间里，警方发现了巴基斯坦的文件。此外，在视频中此人使用普什图语，阿富汗和巴基斯坦都有地方使用该语言，然而凶徒的一些用词带有巴基斯坦口音。另外还有一些媒体报道称，这名行凶者在登记难民身份时可能隐瞒了自己的真实年龄。他的实际年龄可能要比17岁大。</p>
+<p>
+周一（7月18日）晚9点，一名据称来自阿富汗的17岁难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名香港乘客。另外还有一名乘客受轻伤。他在逃跑的过程中被警方击毙。</p>
+<p>
+调查人员猜测这名阿富汗青年同极端伊斯兰组织有关。昨天，恐怖组织"伊斯兰国"宣称对维尔茨堡火车袭击事件负责。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19413941/19408881" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408881_401,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg"></a>
+
+</div> <p>
+昨天，恐怖组织"伊斯兰国"的Amak通讯社发布有关这位阿富汗青年自拍的一段视频。据德新社报道，男子在视频中承认自己是"伊斯兰国"的"一名战士，将在德国开始神圣行动"。他在视频中指责"那些没有信仰的政府"，称"要遵循真主的意愿，在你们的家里对你们展开屠杀"。</p>
+<p>
+巴伐利亚内政部在周二晚间表示，该网络视频并非伪造，是真实的。</p>
+<p>
+负责对此案件进行调查的班贝格检察机构尚未对此间媒体报道的有关维尔茨堡火车袭击案中行凶者身份年龄作假等各类消息的真实性予以证实或者否定。</p>
+<p>
+德国联邦宪法保护局局长马森在接受采访时也强调，不要对所有难民都产生怀疑。他说，"伊斯兰国"正是想利用这种方式制造恐慌。他说，不是每个难民都是恐怖分子。只有少数恐怖分子混进了德国，而且也只有少数人变得极端化了。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1小时前</small>
@@ -1115,213 +1272,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRU8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">原材料贸易之争：欧盟再将中国告上WTO</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据德新社援引欧盟委员会公布的消息，此次欧盟申诉涉及的是中国对部分原材料的出口关税和限额，包括石墨、钴、铬、和镁。布鲁塞尔认为，中国的做法违反了国际贸易规则，以不正当方式使中国企业在竞争中获得优势。</p>
-<p>
-欧盟贸易委员马尔姆斯特伦（Cecilia Malmström）周二表示："我们不能袖手旁观、眼看着我们的制造商和消费者受到这种不公正做法的损害。"她补充说，世贸组织对中国设置出口限制作出的最近两次裁决已经明确显示，有关做法是不允许的。</p>
-<p>
-欧盟、美国和日本曾因中国限制稀土出口向世贸组织投诉。2012年和2014年，世贸组织两次作出中国违反国际贸易规则的裁定。稀土是生产电脑和电子通训设备必不可少的原材料。中国的稀土产量占全世界总产量的90%以上，垄断着全球稀土市场。</p>
-<p>
-根据世贸组织的程序，欧盟与中国必须先就争议进行协商。如果在60天内无法就解决方法达成一致，欧盟就有权要求世贸组织作出作出独立的裁决，认定中国的出口限制措施是否违反世贸组织的规则。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410224/19190753" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19190753_404,00.jpg" alt="Symbolbild China Mitgliedsstaat der WTO" title="欧盟忧虑中国廉价倾销危及欧洲就业市场"></a>
-<p>欧盟忧虑中国廉价倾销危及欧洲就业市场</p>
-</div> 
-<p>
-就在几天前，美国已向世贸组织就中国对9种原料征收出口关税提出申诉。中国商务部有关负责人对此表示，中方对相关原材料的出口关税管理措施是在面临日益严峻的资源和环境压力下，为实现可持续发展而对资源类产品进行的科学管理，是强化生态环境保护综合措施的组成部分，符合世贸规则的规定。</p>
-<p>
-围绕中国市场经济地位及向欧洲出口廉价钢材，中欧之间的贸易纠纷升级。今年5月，出于对廉价中国商品进口导致就业机会损失的忧虑，欧盟议会通过一份决议，反对将中国定义为市场经济。中国则警告这一态度将导致中欧双边经贸关系受损。</p>
-<p>
-作为全球第二大经济体的中国是欧盟第二大贸易伙伴，欧盟则是中国的最大贸易伙伴。双边日均贸易额超过10亿欧元。在13日于北京举行的欧盟-中国峰会上，双方宣布组建一个新的工作组，负责监督中国钢材定价以及对钢厂的补贴。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRR6?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">围绕应否恢复死刑    土耳其政坛爆发争议</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）上周五（７月１５日）至周六深夜，一些土耳其军人发动未遂军事政变，企图接管政权。埃尔多安总统随后宣布，将严厉惩罚政变参与者，并"清洗"军界，为此，不排除恢复死刑。</p>
-<p>
-作为进入现代文明国家行列的表现之一，土耳其于２００４年起取消死刑。该国现行宪法不列死刑。</p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409607" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409607_404,00.jpg" alt="Türkei Istanbul Putschversuch Erdogan im Interview bei CNN" title="埃尔多安接受CNN采访（2016.7.18）"></a>
-<p>埃尔多安接受CNN采访（2016.7.18）</p>
-</div>
-<p>据安卡拉政府提供的数字，到目前为止，已有７５００多人被捕，其中包括高级军官，以检察官、律师和警官。此外，政府还解雇了内政部近９０００人，其中多为警员和宪兵。</p>
-<p>
-安卡拉当局的严厉做法受到国际社会明确批评。联邦德国政府和欧盟呼吁埃尔多安政府保持克制；美国、北约以及联合国也敦促土耳其保障合宪秩序。对欧盟来说，死刑属于历史垃圾，一心想入盟的土耳其领导人竟要恢复死刑，实属匪夷所思。本周一召开的欧盟理事会外长会议上，欧盟外交委员莫盖里尼便明确表示，对欧盟和美国而言，土耳其国内保障基本人权和民主是重要的，发生未遂政变不应成为抽走国家法治结构的理由，而若恢复死刑，则土耳其便永远不能入盟。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409555" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409555_404,00.jpg" alt="Türkei Stimmung auf dem Taksim-Platz in Istanbul" title="众多土耳其公民响应埃尔多安总统号召上街示威"></a>
-<p>众多土耳其公民响应埃尔多安总统号召上街示威</p>
-</div>
-<p>土耳其国内，围绕是否应恢复死刑，也爆发激烈争议。多天来，响应埃尔多安总统号召上街声讨和反对政变的示威队伍中，要求恢复死刑的呼声不绝于耳。</p>
-<p>
-极右政党支持恢复死刑</p>
-<p>
-在野的极右翼政党民族行动党（MHP）许诺，如果恢复死刑，将提供支持。该党主席巴赫切里（Devlet Bahceli）今天（７月１９日）在安卡拉举行的本党议会党团会议上表示，如果执政的正义与发展党愿意这么做，那么，民族行动党也已作好了准备。他说，民族行动党不反对在发生政变、战争、或面对恐怖主义危险的情况下实施死刑。他表示，"政变者永远都不能再见到日光"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409491" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409491_404,00.jpg" alt="Türkei Treffen Kemal Kilicdaroglu und Binali Yildirim in Ankara" title="土耳其总理耶尔德勒姆会晤在野的共和人民党主席基里达罗格卢（2016.7.19）"></a>
-<p>土耳其总理耶尔德勒姆会晤在野的共和人民党主席基里达罗格卢（2016.7.19）</p>
-</div> 
-<p>
-若得到民族行动党的支持，埃尔多安总统所在的正义与发展党将在议会拥有足够多数，表决通过关于将死刑重新入宪的全民公投议案。根据相关规定，公投中，只要获得简单多数，议案就被视为通过。埃尔多安已表示，他将以总统身份根据相关公投结果，签字修宪。</p>
-<p>
-反对声音</p>
-<p>
-政府总理耶尔德勒姆（Binali Yildirim）则警告不要再有关是否恢复死刑的讨论中过于匆忙做出决定。当然，他同时也表示，"我们不能置民众（要求恢复死刑）的呼声于不顾"。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410036/19409247" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409247_404,00.jpg" alt="Türkei Ankara AKP Anhänger Jubel nach Putschversuch" title="一些民众在示威游行中提出恢复死刑要求"></a>
-<p>一些民众在示威游行中提出恢复死刑要求</p>
-</div>
-<p>最大的在野党-共和人民党（CHP）议会党团副主席莱文特（Gök Levent）明确表示反对恢复死刑。亲库尔德的左翼政党-人民民主党（HDP ）也持反对立场。该党主席德米尔塔什（Selahattin Demirtas　）强调，尤其是对政变参与者来说，即使恢复死刑，也不能追加施用。</p>
-<p>
-耶尔德勒姆总理周二再度在是否应恢复死刑争议中表态。他警告不要在未遂政变后有"复仇情绪"。耶尔德勒姆在与共和人民党主席基里克达罗格卢（Kemal Kilicdaroglu）会晤后表示，复仇心理"是法治国家中不能接受的"，"今天，我们需要的是团结一致"。基里克达罗格卢在会晤时对围攻政变官兵行为感到忧虑。他指出，这些军人"只是奉令行事"。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRRP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">马航MH370空难事件部长级会晤突然推迟</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）马航MH370航班客机"失联"2年后，马来西亚、澳大利亚和中国等相关国家交通部长原定今天（7月19日）在吉隆坡会商，就是否以及如何继续寻找据信坠海的该机残骸问题作出决定。到目前为止，相关搜寻行动均无结果。</p>
-<p>
-东道主马来西亚当局临时宣布，会谈推迟，但未说明原因。该国民航部门称，中国交通部长受阻未能成行，会商可能改在本周四进行。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19097518" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097518_404,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 " title="家属要求不放弃搜寻失踪飞机"></a>
-<p>家属要求不放弃搜寻失踪飞机</p>
-</div> 
-<p>
-2014年3月8日，一架MH370航班客机从雷达荧光屏上突然消失。机上载有239人，其中有153名中国乘客。事件发生2年后，虽经各相关国家和国际社会联手搜索，据信坠海的该机残骸迄今未能发现，"失联"事件继续成迷。</p>
-<p>
-以下是有关MH370客机空难事件的大事记：</p>
-<p>
-2014年</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19099613" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19099613_404,00.jpg" alt="China Peking Angehörige MH370 Absturz verlassen Büro von Malaysia Airlines " title="中国遇难者家属"></a>
-<p>中国遇难者家属</p>
-</div>
-<p>3月8日：0：41分，MH370班机波音777-200从吉隆坡国际机场起飞，目的地是北京。1：22分，飞机突然消失于雷达荧光屏。7：24分，马来西亚航空公司通报说，与MH370航班客机失去联系，正、副飞行员从未发出过出问题信号。随后，国际搜寻行动在越南沿海启动。当局排除恐怖袭击的可能性。</p>
-<p>
-3月11日/14日：危机指挥部决定将搜寻范围扩大至远离班机航线的马来西亚西海岸，集中于印度洋，据原定航线以西数百公里。</p>
-<p>
-3月15日：调查人员怀疑有人蓄意破坏，理由是，与地面最后一次联系后，该机转向飞行，长达数小时，通信系统极可能被人为关闭。</p>
-<p>
-3月24日：根据新的分析结果，飞机可能坠落于南印度洋海区。</p>
-<p>
-4月：一艘中国船只收到了某种"脉冲信号"；一天后，一艘澳大利亚船只在另一个海区也收到了无线电信号。不过，数天后，搜寻行动协调人表示，这些信号并非来自该波音飞机的黑匣子。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19097517" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19097517_404,00.jpg" alt="Malaysia Kuala Lumpur Gedenkfeier Verschwinden Flug MH370 " title="家属手持遇难者画像参加悼念仪式"></a>
-<p>家属手持遇难者画像参加悼念仪式</p>
-</div> 
-
-<p>
-4月30日：空中搜寻终止。至此，共有来自26个国家的约60艘船只参与海上搜索。</p>
-<p>
-5月27日：调查机构公布卫星和飞机之间的原始数据交换记录。罹难者家属曾担心，当局可能向他们隐瞒信息。</p>
-<p>
-6月26日：澳大利亚运输安全署负责人在该国国会作证时表示，坠落前，MH370班机"极其可能"是由自动驾驶仪操控飞行的。</p>
-<p>
-8月28日：搜寻范围继续往南延伸。最新评估结果显示，飞机比迄今所估计的更早掉头南飞。</p>
-<p>
-8月29日：马航宣布，裁员30%，即6000人，公司收归国有。</p>
-<p>
-9月8日：在北京喇嘛庙举行的悼念仪式上发生混乱场面，数十名罹难者家属指控当局采取"漠不关心"态度。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/19112633" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19112633_404,00.jpg" alt="Südafrika Fund Wrackteile Malaysia Airlines Flug MH370" title="南非沿海海域发现被认为是MH370的一块残骸"></a>
-<p>南非沿海海域发现被认为是MH370的一块残骸</p>
-</div> 
-<p>
-12月23日：到目前为止，印度洋6万平方公里的涉嫌坠落区海底有五分之一被搜索，但无结果，计划到2015年5月，完成对该海区的全部搜索。</p>
-<p>
-2015年</p>
-<p>
-7月29日：马来西亚当局宣布，在法国留望岛海滩上发现的一块约2米长残骸属于MH370。拉扎克总理说，"我们现在有了物理证据，说明，MH370的飞行悲剧性结束于南印度洋"。</p>
-<p>
-2016年</p>
-<p>
-3月2日：一名美国游客在莫桑比克海滩发现一块约1米长金属残片。马来西亚交通部长宣布，该残片极可能属于一架波音777。</p>
-<p>
-3月8日：MH370神秘失踪两周年之际，调查机构公布一份初步调查报告。该报告只有3页，未提及任何失事理论，也未提供有关那块迄今唯一被确认是MH370残骸的细节。罹难者家属强烈不满。</p>
-<p>
-3月22-29日：一周内，一名考古学家在南非海岸、一名游客在毛里求斯罗德里格岛海滩分别被认为有可能属于MH370的残片。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410055/18640942" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18640942_404,00.jpg" alt="La Reunion Suche nach weiteren Wrackteilen Malaysia Airlines Flug MH370" title="法属留望岛上发现一块据信是MH370的残片"></a>
-<p>法属留望岛上发现一块据信是MH370的残片</p>
-</div> 
-<p>
-5月11日：德国海洋学者表示，他们估计，MH370在印度洋的坠落地点比迄今所猜想搜寻区更靠北。</p>
-<p>
-6月10日：一名美国业余探险人在马达加斯加海滩发现更多残片，澳大利亚运输署称，残片很可能来自MH370的一个座椅。</p>
-<p>
-6月25日：社交媒体上流传据称属于MH370的迄今所发现的最大残片的图片，据称，有人在坦桑尼亚北部沿海奔巴岛（Pemba）海滩上发现了该残片。不过，该残片是否来自MH370，迄无定论。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
