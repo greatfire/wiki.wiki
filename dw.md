@@ -569,7 +569,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSeO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的控股超八成 库卡落入中国之手</a>
 </h2>
@@ -637,7 +637,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSd8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瓦伦费尔茨杀婴母亲被判十四年监禁</a>
 </h2>
@@ -985,7 +985,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSQp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港立法会选举设“防独软件”</a>
 </h2>
@@ -1028,7 +1028,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSRT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国的“惨淡景象”与“唯一的选择”特朗普</a>
 </h2>
