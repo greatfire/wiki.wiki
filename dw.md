@@ -17,6 +17,109 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSQp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">港立法会选举设“防独软件”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）上周末，香港下届立法会参选提名期正式开始。此次选举管理委员会要求参选者额外签署一份"确认书"、申明拥护香港是中国不可分离部分、香港直辖于中央政府，以及基本法任何修改不得与中国对香港既定方针政策有所抵触等《基本法》条文。</p>
+<p>
+据香港媒体报道，当天有近三分之一的参选人拒绝签署。泛民政党质疑"确认书"的法律效力，希望澄清有关做法的依据，甚至不排除提出司法覆核。选管会表示，不签署确认书不代表提名一定无效，但会要求参选人补交相关资料。</p>
+<p>
+19日，选管会主席冯骅会见泛民议员时表示，措施完全是基于法律和程序上的考虑，藉此确保提名程序可以顺利依法完成。他同时承认，确认书只是行政措施，以便选举主任决定是否信纳参选人真诚拥护《基本法》。不签署"确认书"不会令参选人丧失资格。但冯骅又表示，若声明不属真确，有关人士或会被检控。选管会将会向律政司寻求法律意见。</p>
+<p>
+<b>重申《基本法》内容</b></p>
+<p>
+香港政制及内地事务局副局长陈岳鹏强调，签署确认书只是依法办事，过程中不涉及政治审查。基本法委员会副主任梁爱诗表示，确认书是重申《基本法》条文的要求，看不到有违反、超越或抵触《基本法》的地方。</p>
+<p>
+清华大学法学院院长王振民对自由亚洲电台表示，港府提出"确认书"的要求合法。他认为港独意味着要建立独立国家，不承认香港特区的立法、行政和司法机关，反问若容许这些人参选立法会，逻辑上是否说得通？</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19413863/16228817" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,16228817_404,00.jpg" alt="Hongkong Parlamentswahlen" title="参选立法会面临更多限制（资料图片：香港街头竞选海报）"></a>
+<p>参选立法会面临更多限制（资料图片：香港街头竞选海报）</p>
+</div> 
+<p>
+一开始就表明不签署确认书的泛民主派立法会议员梁国雄形容，此一措施犹如让参选人士"头上悬着剑"，在程序上设立关卡，令某种政府不喜欢的人更难参选。</p>
+<p>
+《星岛日报》援引港府消息人士指，无论是否签署确认书，只要参选人有实际言行"鼓吹及推动港独"，选举主任在咨询法律意见后，即可能以参选人违反声明为由，宣布其提名无效。香港下届立法会选举将于今年9月4日举行。</p>
+<p>
+<b>"防独软件"画蛇添足？</b></p>
+<p>
+香港特首梁振英表示, 选举一定是依法办事, 体现香港法治要求。他重申, 根据基本法, 50年不变是指香港的资本主义制度及生活方式, 50年之后, 香港是国家不可分离部份的事实是不会改变。</p>
+<p>
+香港《信报》就此争论发表社评称，立法会选举设＂防独软件＂是画蛇添足。评论指出，确认书既然是重申《基本法》条文，与议员当选后的宣誓一致，理论上没有添加新的限制，那完全没有必要。这一做法，与其说是依法办事，不如说是特区政府向中央政府表达其政治正确的牌面动作，客观效果是难以阻止主张港独的人士＂入闸＂或＂出闸＂。但实际上对于独派和非独派皆没有约束力，签与不签不具备什么意义。</p>
+<p>
+香港民主党总干事，立法会候选人林卓廷在接受美国之音采访时说，如果是为了防范港独，"这其实是愚蠢的条款，这样新的限制反而会带来反面的效果，会让港独团体有更多的话柄。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JSRT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国的“惨淡景象”与“唯一的选择”特朗普</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）共和党人为何描绘出这样一幅惨淡的景象呢？是否真的如此呢？</p>
+<p>
+共和党全国委员会主席普里布斯（Reince Priebus）称，美国处于"困难时期"。其他人的措辞更为激烈。他们说，美国人生活在恐惧中。美国不再受到世界的尊重。</p>
+<p>
+阿拉巴马参议员塞申斯（Jeff Sessions）称，美国处于"经济灾难中"。艾奥瓦参议员恩斯特（Joni Ernst）称："盟国看到我们从世界领袖的位置上退缩。"</p>
+<p>
+<b>事实是否如此？</b></p>
+<p>
+美国的确经历一些困难，但比大多数国家都处境更好。甚至在恐怖袭击的风险上，美国遭受恐袭的可能性都远低于欧洲或者中东。</p>
+<p>
+今年5月，美国失业率降至2007年11月以来的最低水平。奥巴马总统2008年就职。其任内大部分时间里，经济在增长，但中产阶级受到冲击。家庭平均收入在增加，不过，其原因在于最富有的10%的美国家庭收入增加。</p>
+<p>
+尽管如此，美国的经济表现仍优于多数发达国家。去年，美国经济增长率为2.4%，相形之下，日本为0.5%，英国为2.2%，欧元区为1.7%。中国经济增长率高于美国，但美国要富有得多：去年的人均经济产出为56000美元，中国为7900美元。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19413903/19413437" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413437_401,00.jpg" alt="USA Nominierung von Donald Trump bei der Republikanischen Konvention in Cleveland" title="“让美国再次伟大”"></a>
+<p>“让美国再次伟大”</p>
+</div> 
+<p>
+<b>美国人怎么看？</b></p>
+<p>
+答案是复杂的。尽管2006年对奥巴马工作的认可度是积极的，但美国人仍十分焦虑。美联社新近的调查发现，五分之四的美国选民认为，美国走向错误的方向。坏消息也似乎连绵不断：奥兰多枪击案、警察遭枪杀、黑人死于警察暴力执法。</p>
+<p>
+<b>政治逻辑</b></p>
+<p>
+美国人的焦虑心理，或许帮助了特朗普的选战。</p>
+<p>
+通常，党代会的目的也是帮助候选人向平日不关注政治的美国人介绍自己。但特朗普已经是家喻户晓的人物，当然，要改变选民对他的观点，也更困难。与希拉里·克林顿不同：克林顿是在奥巴马执政的基础上继往开来，特朗普则塑造出不同于主流政客的形象。倘若美国选民真的认为，情况太糟了，美国必须有剧烈的改变，那他们很可能会选择这位口气强硬的亿万富翁。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19413903/19413423" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413423_401,00.jpg" alt="USA Nominierung von Donald Trump bei der Republikanischen Konvention in Cleveland" title="共和党党代会"></a>
+<p>共和党党代会</p>
+</div> 
+<p>
+<b>历史的比较</b></p>
+<p>
+同一政党执掌白宫两届任期后，通常会定性为执政失败。2008年就任总统时，奥巴马表示："我们那么热爱这个国家，不能让今后四年宛如昨夜的样子。"里根1980年任总统时，也是在一片经济与国际困境中。但奥巴马和里根的口号都是积极乐观的：奥巴马是"希望与改变"，里根是把美国建成"山巅上的光辉之城"。</p>
+<p>
+特朗普的语调则与尼克松有相像之处。尼克松就职时说，美国今天处在困难中，战争结束遥遥无期，经济失去控制。特朗普的口号"让美国再次伟大"听上去是乐观的。但言下之意是，现在的美国不再是胜利者。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSPd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">法国紧急状态再延六个月</a>
 </h2>
 <p>
@@ -1308,275 +1411,6 @@ Edel sei der Mensch写道：“这只是开端。想想当时在火车上那些�
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRJ4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美共和党党代会首日：状况频出 甚是凌乱</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）当地时间7月18日至21日，美国共和党全国党代会在克利夫兰召开并将正式选出2016年美国大选的共和党总统和副总统候选人。纽约地产大亨特朗普打破传统，在被提名前出现在党代会上。在党代会上，特朗普向与会代表表示："我们将会赢得很漂亮"。</p>
-<p>
-特朗普曾将大部分墨西哥人称作"强奸犯"、并呼吁禁止穆斯林入境美国。对于这个林肯和罗斯福的政党将被一个这样的人领导，许多人愤怒不已。</p>
-<p>
-一个反特朗普阵营试图要求通过逐个州记名表决，阻止特朗普自动被提名为候选人。虽然最初看上去有足够签名支持进行记名表决，但是共和党领袖以快速口头表决的方式否决了试图阻挠特朗普提名的提案。特朗普的团队随后宣布"抵制特朗普（Dump Trump）"运动失败。</p>
-<p>
-包括布什家族、2012年的总统候选人罗姆尼（Mitt Romney）、主办州俄亥俄州州长卡西奇（John Kasich）等多名共和党重量极人物缺席党代会，突显党内矛盾。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="共和党召开党代会 安全保卫最高级别" data-id="19407161" data-date="20160718" data-datetime="201607181131">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408787_303,00.jpg" alt="Cleveland Parteitag der Republikaner" title="约2000名党代表齐聚克利夫兰">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>约2000名党代表齐聚克利夫兰</h2>
-<p>周一（7月18日）当天的主题是“让美国重新安全”，与特朗普“让美国重新强大”的口号遥相呼应。当地时间周二，党代表们将在党代会现场投票。按照议潮，本次党代会的高潮是特朗普周四的演讲。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405520_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Erhöhte Sicherheitsstufe" title="提高安全级别">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>提高安全级别</h2>
-<p>在克利夫兰速贷体育馆举行共和党党代会期间，警察的保安工作之严密、安全级别之高犹如举行总统就职典礼或者美式超级碗橄榄球决赛。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405522_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Vize Polizeichef" title="警察局副局长负责馆外安全">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>警察局副局长负责馆外安全</h2>
-<p>
-克利夫兰警察局副局长托姆巴（Edward Tomba）负责协调体育馆外的保安人员，其中包括500名当地警员和来自美国其它地方的安全力量。体育馆内的安全则由美国秘密情报局负责。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405526_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Zäune in Cleveland errichten" title="划分各种不同安全区域">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>划分各种不同安全区域</h2>
-<p>
-党代会期间，克利兰夫市区被栅栏分隔成各种不同的安全区：在2472名党代表可以出入的区域内设有一个可容纳15000名记者的媒体中心以及一个专为示威者划分的所谓“活动区”。特朗普的支持派和反对派都可以在这里举行示威。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405532_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Zäune in der Innenstadt nachts hochgezogen" title="连夜工作">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>连夜工作</h2>
-<p>
-为了避免白天影响交通，数百名工人在周末夜间争分夺秒地在市内迅速建立起安全护栏。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405533_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Fahrrandpolizei unterwegs" title="警察骑自行车巡逻">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>警察骑自行车巡逻</h2>
-<p>
-大约80名警察骑自行车在市内四处巡逻成为克利夫兰市的一道风景。当局的目的是一旦发生情况，特别是示威者未经允许在规定的区域以外上街游行时，能够迅速、灵活的做出反应。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405535_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Polizisten zeigen Präsenz" title="穿便衣或穿警服">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>穿便衣或穿警服</h2>
-<p>
-在市区内，警察不分昼夜、不论天气好坏日夜站岗巡逻。除此之外还有大批便衣警察维护治安。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405536_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Stadt erwartet Tausende von Demonstranten" title="预计数千人举行示威">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>预计数千人举行示威</h2>
-<p>
-究竟将有多少人举行示威，具体数字难以预测。但是，克利夫兰市政府做好了将有数千人，其中不乏暴力分子举行示威的准备。从理论上来说，警方具备每天逮捕高达上千人的行动能力。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405538_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Polizeitaktik - Deeskalieren" title="警方战略：避免冲突">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>警方战略：避免冲突</h2>
-<p>
-当下在美国很多地方警方与居民之间关系紧张。因此克利夫兰的政治家特意规定警方要避免与民众发生冲突。该图片显示：虽然警察身旁就是示威者，但是并没有对他们进行驱赶。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405530_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Zäune in Cleveland errichten" title="可笑的规定：不可带球可带枪">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>可笑的规定：不可带球可带枪</h2>
-<p>
-长久以来警察工会一直抱怨警察训练不足、装备不够。也有人指出，所规定的示威区域内虽然禁止携带鞭炮、刀子、防毒面具、瓶子和网球，但是却不禁止枪支注册者带枪。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405539_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Geheimdienst allgegenwärtig" title="到处是情报局特工">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>到处是情报局特工</h2>
-<p>在速贷体育馆内外，到处都有通常穿黑色衣服的美国秘密情报局特工。他们的主要任务是保护党代会代表、著名政治家、艺术家或者运动员在大会上发言时的安全。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19405540_303,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ohio Ausweiskontrolle" title="严格检查证件">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>共和党召开党代会 安全保卫最高级别</h4>
-<h2>严格检查证件</h2>
-<p>
-会场内将有上千志愿者维护会场秩序。只有事先注册登记者才能进入大会会场。
-</p>
-<p class="author">
-作者: Miodrag Soric/王凡
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> 
-<p>
-<b>涉嫌抄袭</b></p>
-<p>
-特朗普在会上向代表介绍自己的夫人梅拉尼娅（Melania Trump）说："女士们、先生们，我很荣幸向你们介绍美国下一位第一夫人。"</p>
-<p>
-这名前斯诺文尼亚模特发表的讲话提及其自己受到父母价值观的影响，包括工作伦理，她说："我们需要把这些价值观传到下一代，因为我们想让我们国家所有的孩子知道，唯一限制他们高度的是他们追求梦想及付出努力的程度。"</p>
-<p>
-但是观察人士很快发现，这段讲话和第一夫人米歇尔‧奥巴马2008年在丹佛的讲辞非常相似。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRHV?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">台湾陆客团游览车死亡人数确认</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据台湾消防部门确认，出事的游览车上26人全部遇难。台湾中央社报道说，遇难者中包括大陆游客8男16女（另有说法为10男16女包含3名儿童），总共24人。另外，司机和导游也在火灾中罹难。</p>
-<p>
-台湾交通部观光局此前已经证实车上旅客是来自大陆辽宁的陆客团。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19409441/19409487" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409487_401,00.jpg" alt="Taiwan: Busunfall"></a>
-
-</div> <p>
-这一陆客团7月12日抵达台湾，按照行程安排，全团人员原本预计搭乘19日下午4点30分的航班离台返陆。不成想却发生如此意外。</p>
-<p>
-东森新闻报道称，由于火势大，车上人员几乎被烧成焦尸，身份难以辨识。台湾刑事局派出先前鉴定台铁爆炸案鉴识科长叶家瑜等7名专业人员到场协助辨识身份。</p>
-<p>
-中央社报道称，有目击者表示看到这辆游览车在行进间冒烟，随后自内车道切往外车道，撞上护栏后起火燃烧。救援人员发现的尸体多堆积在5排后的逃生门。</p>
-<p>
-台湾移民署表示，敬爱能够针对不行罹难陆客家属采取"随到随受理"的方式处理来台证申办事宜。</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
