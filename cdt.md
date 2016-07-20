@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,171 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%AD%E7%BA%A2%E7%BD%91-%E3%80%90%E7%BB%84%E5%9B%BE%E3%80%91%E8%B0%81%E5%8F%82%E5%8A%A0%E4%BA%86%E5%8F%B6%E9%80%89%E5%AE%81%E7%9A%84%E9%81%97%E4%BD%93%E5%91%8A%E5%88%AB/" target="cdt-mirror">中红网 | 【组图】谁参加了叶选宁的遗体告别</a>
+</h2>
+<p><div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=600%2C388" alt="1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=300%2C194 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=230%2C150 230w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>2016年7月14日，叶选宁遗体告别在广州银河殡仪馆白云厅举行。（中红网李学叶摄）</p></div>
+<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2.jpg?resize=600%2C397" alt="2" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>习近平、张德江、刘云山等送来花圈。（中红网李学叶摄）</p></div>
+<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3.jpg?resize=600%2C410" alt="3" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3.jpg?resize=300%2C205 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>李克强、俞正声、王岐山、江泽民等送来花圈。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/4.jpg?resize=600%2C428" alt="4" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/4.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/4.jpg?resize=300%2C214 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>张高丽、胡锦涛等送来花圈。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/5.jpg?resize=600%2C409" alt="5" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/5.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/5.jpg?resize=300%2C205 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>广东省有关领导同志、部队方面领导同志、全国人大有关领导同志等参加叶选宁遗体告别。右起：刘源、朱小丹、胡春华、吴昌德、刘亚洲、习远平、魏亮。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?resize=600%2C388" alt="6" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?resize=300%2C194 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?resize=230%2C150 230w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>广东省有关领导同志、部队方面领导同志、全国人大有关领导同志等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/7.jpg?resize=600%2C437" alt="7" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/7.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/7.jpg?resize=300%2C219 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新与叶选宁之妻钱铃戈握手问候。（中红网李学叶摄）</p></div>
+<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/8.jpg?resize=600%2C415" alt="8" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/8.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/8.jpg?resize=300%2C208 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新（左一）、杨尚昆之子杨邵明（右二）、粟裕之子粟戎生（左三）、王震之子王之（右一）等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9.jpg?resize=600%2C404" alt="9" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9.jpg?resize=300%2C202 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>董必武之女董良翬（左一）、女婿张力理（左二）与毛泽东侄子毛远新（右一）交谈。（中红网李学叶摄）</p></div>
+<p>中红网广东广州2016年7月16日电（李学叶）79岁的叶选宁7月10日1时10分在广州逝世。这则叶选宁离世的消息先是在几位熟悉他的革命后代的微信朋友圈传播，之后网络媒体陆续报道。</p>
+<p>7月14日，叶选宁遗体告别在广州银河殡仪馆白云厅举行，哪些人参加了叶选宁的遗体告别？</p>
+<p>14日上午9时左右，广州银河殡仪馆白云厅外站满了人，渐渐排起了长长的队伍，他们都是前来为叶选宁送别的。</p>
+<p>白云厅内叶选宁同志的遗像掩映在鲜花翠柏之中，遗像是那张叶选宁左手持烟斗的照片。一位前来参加遗体告别的朋友说，叶选宁爱收藏烟斗，我曾经也送给他烟斗。</p>
+<p>叶选宁同志的遗像两侧摆放着习近平、李克强、张德江、俞正声、刘云山、王岐山、张高丽七位中央政治局常委和原总书记江泽民、胡锦涛，现任中央政治局委员马凯、刘延东、许其亮、汪洋、范长龙、胡春华等，原总理李鹏、朱镕基、温家宝，以及退休常委李岚清、李瑞环、吴官正和老一辈无产阶级革命家习仲勋夫人齐心等送来的花圈。还有中央军委办公厅、军委政治工作部、海军、空军、广东省政府、广东省人大常委会等有关单位送来的花圈。</p>
+<p>10时左右，胡春华、朱小丹、黄龙云、王荣等广东省有关领导同志，吴昌德、刘亚洲、魏亮等部队方面领导同志，黄华华、欧广源、刘源、林树森等全国人大、全国政协有关方面领导同志和老同志李荣融、李灏来到遗体告别厅。</p>
+<p>他们在叶选宁同志的遗体前肃立默哀，向叶选宁同志的遗体三鞠躬，并与叶选宁之妻钱铃戈等亲属一一握手，表示慰问。</p>
+<p>参加遗体告别的人群中还有毛泽东侄子毛远新、毛泽东外孙孔继宁、杨尚昆之子杨邵明、习仲勋之子习远平、董必武之女董良翬、谢觉哉之子谢飘、贺龙之女贺晓明、粟裕之子粟戎生、王震之子王之、傅钟之子傅晓钟、郭沫若之女郭庶英等叶选宁生前好友和家乡代表。</p>
+<p>中国佛教协会副会长释永信也站在人群中。</p>
+<p>董必武之女董良翬说，跟选宁家是世交，我哥哥跟他也很熟悉，上学的时候他们在一起踢足球，但是由于身体原因他不能过来，我代表家人来吊唁。</p>
+<p>叶选宁1938年9月17日出生于香港，广东梅县雁洋人。幼儿时，母亲将他送回湖南湘乡荷塘乡外公家抚养。1950年3月随父母迁至北京，先后就读于北京师大附中二部、师大二附中、一零一中学。1956年7月应征入伍，并进入军委大连俄专学习俄文，准备派到乌克兰哈尔科夫炮兵雷达工程学院学习。1957年12月奉派考入哈尔滨军事工程学院，后转入同属国防科工委系统的北京工业学院学习。“文化大革命”期间，在一次往粉碎机里送料时，右臂不幸被卷入机器致伤残。</p>
+<p>右臂伤残后叶选宁练得一手左手书法。叶选宁生前在荣宝斋大厦举行习字展，自序中写道，我妈妈的一家，无论男女老幼，都写得一手好字。所以，我也喜欢写字，希望自己的字能写好。</p>
+<p>董良翬说：“在这批子弟里面作为书法来讲，他是首屈一指的，他是真正的写出艺术来的，他的最过人之处在于他是用左手写出来的，30几岁以后才开始左手写字，从左手开始写字变成书法家，这个难度实在是太大了。”</p>
+<p>叶选宁1983年12月任原总政治部某部副部长，1988年9月被授予少将军衔，1990年10月任原总政治部某部部长。1992年6月当选中国共产党第十四次全国代表大会代表，1993年2月当选中国人民政治协商会议第八届全国委员会委员，1998年3月当选中国人民政治协商会议第九届全国委员会常委。</p>
+<p>叶选宁是共产党优秀党员，忠诚的共产主义战士，军队优秀政治工作者。除此之外，有人还说革命后代也视叶选宁为精神领袖，但几位熟悉叶选宁的革命后代表示这样的说法不妥当。</p>
+<p>谢觉哉之子谢飘跟叶选宁在一零一中学是同学。谢飘说：“我们不是一个班级，但是那时候学生比较少，所以学校的学生都是同学，都比较熟悉，选宁这个人很聪明、有才气。”</p>
+<p>同为革命后代的吕彤羽也说，父亲吕正操将军曾开玩笑说选宁比鬼谷子还鬼，这是对他聪明和作用的恰当评价。</p>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/10.jpg?resize=600%2C397" alt="10" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/10.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/10.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>谢觉哉之子谢飘（右一）、粟裕之子粟戎生（左二）、王震之子王之（左一）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/11.jpg?resize=600%2C432" alt="11" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/11.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/11.jpg?resize=300%2C216 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>贺龙之女贺晓明（左）等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12.jpg?resize=600%2C397" alt="12" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>郭沫若之女郭庶英（左）与董必武之女董良翬（右）、女婿张力理（中）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/13.jpg?resize=600%2C464" alt="13" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/13.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/13.jpg?resize=300%2C232 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>叶选宁之妻钱铃戈（左）、叶剑英之女叶向真（右）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14.jpg?resize=600%2C397" alt="14" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新（左）、谢觉哉之子谢飘（右）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/15.jpg?resize=600%2C414" alt="15" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/15.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/15.jpg?resize=300%2C207 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>中国佛教协会副会长释永信等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/16.jpg?resize=600%2C405" alt="16" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/16.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/16.jpg?resize=300%2C203 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>左起：董良翬、张力理、谢飘、徐兰田、吴润泽、张晨光参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/17.jpg?resize=600%2C421" alt="17" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/17.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/17.jpg?resize=300%2C211 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新、山东樊明维参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%AD%E7%BA%A2%E7%BD%91-%E3%80%90%E7%BB%84%E5%9B%BE%E3%80%91%E8%B0%81%E5%8F%82%E5%8A%A0%E4%BA%86%E5%8F%B6%E9%80%89%E5%AE%81%E7%9A%84%E9%81%97%E4%BD%93%E5%91%8A%E5%88%AB/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A/?category=18271" rel="tag">中国共产党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B6%E9%80%89%E5%AE%81/?category=18271" rel="tag">叶选宁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%A2%E4%B8%89%E4%BB%A3/?category=18271" rel="tag">红三代</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%A2%E4%BA%8C%E4%BB%A3/?category=18271" rel="tag">红二代</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%A9%E5%91%BD%E5%90%8E%E4%BB%A3/?category=18271" rel="tag">革命后代</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 0分钟前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%91%A9%E8%80%B6%E5%A4%AB%E4%BA%BA-%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%E4%BB%A5%E5%8D%97%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%9B%BE%E4%BC%AF%E7%89%B9%E7%9A%84%E5%8D%8A%E7%94%9F/" target="cdt-mirror">摩耶夫人 | 喜马拉雅以南，一个图伯特的半生</a>
+</h2>
+<p><p>题记：这是一个精明勤勉的小人物，在大时代的涡轮里想尽办法自保生存，却不停地被卷入正在发生的历史的故事。</p>
+<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.57.37.png?resize=441%2C593" alt="Screen Shot 2016-07-19 at 下午8.57.37" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.57.37.png?w=441 441w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.57.37.png?resize=223%2C300 223w" sizes="(max-width: 441px) 100vw, 441px" data-recalc-dims="1"></p>
+<p>爷爷的骨灰从印度带回来半年了，按照规矩，等到春暖花开，大地解冻的时候洒回了他的家乡。</p>
+<p>他是最早一批到海外的藏人，他的一生随动荡的历史波折起伏，我想应该简单地把它记下来。</p>
+<p>他的祖上生活在卫藏地方，曾经是吐蕃军队首领和地方贵族，后奉命戍边辗转迁徙到了安多。这片土地从雍正年间到民国都叫巴燕，现在叫化隆，如今内地满大街的西北拉面馆基本都是化隆县的回民开的，这里甚至还有国际武器黑市上驰名的”化隆造”地下私枪作坊，秀丽的风景里隐藏着彪悍的民风。</p>
+<p>巴燕地方有17个民族杂居，回民最多，藏民村落亦自成一格，爷爷出生的时候，马步芳家族统治青海，到他上学，马氏强推汉化教育，要求藏民学童全部冠汉姓，于是老师拿着一本百家姓给班上的学生随机取姓，轮到爷爷时，得了一个”蔡”姓，于是乳名”多杰”的他从此变成”蔡多杰”，而且这个名字伴随了他一生。</p>
+<p>蔡多杰长相机灵，人也聪明，本身跟着村里的宁玛派喇嘛学习藏文经法，又在学校里学习汉文，汉藏语言都很熟练，年轻的时候已经掌握了宁玛派的全部教义，极善打卦，乡民们时常前来求占问卜，往往灵验者多，在村里是个小名气的瑜伽士。加上和其它藏区的单纯环境不同，巴燕地方到处是善于经商的回民和横行乡里的土匪，爷爷从小耳濡目染，学得一身察言观色能说会道的本事，在处理财务方面也早早展现出了天赋，十九、二十岁时就在县里的钱庄做了专员，活络的他还经营了一些借贷之类的金融业务。</p>
+<p>因为年纪轻轻就已经很受欢迎，加上赚钱不少，相貌算是英俊，嘴上功夫又相当厉害，于是四里八乡倾慕爷爷的少女还不少，他的风流本性从这个时候显露出来，撩拨了许多姑娘之后，与我奶奶结了婚。</p>
+<p>转眼到了四九年，共产党打掉了极其强硬的马家军，解放了青海，地处偏僻的巴燕人们不清楚新的朝代是怎么一回事，深感惶恐，纷纷谣传原来给国民党做事的人都要杀头，一时间不少人开始往外跑。爷爷比较冷静，他坚信无论哪路皇帝当朝，自己的那套生存哲学依然有效，留了下来，钱庄变成了合作社，他仍被委任为管钱的头。度过了惊慌的初期，他觉得一切又稳定了下来，没想到三反五反的风暴猝不及防地来了，他是解放前解放后都在银行做事的人，又经营过放贷的生意，首当其冲受到了冲击，一系列的批斗会接踵而来，老实巴交的乡民们下手极狠，心惊胆战的爷爷决定在被打残之前逃跑。</p>
+<p>这时候奶奶怀孕了，爷爷跟她商量，决定他先跑，出去避过风头再回来，因为不知道外面会更好还是更糟。奶奶似乎是个心很大的姑娘，现状也确实不好，同意了。爷爷这些年挣了不少钱，留在家里注定会被抄光，他全部带上，开始往拉萨跑。</p>
+<p>爷爷在路上度过艰苦的大半年时间，到了青海湖以上，纸币全成了废纸，全部扔在了河里，只剩背着的数袋沉甸甸的银圆，东躲西藏，居然安全抵达了拉萨。此时的拉萨仍然是噶厦政府统治的地盘，爷爷原本计划投奔的亲戚遍寻不得，他灵机一动，开始到各大寺院朝觐礼佛，然后提出供养布施，将自己带来的大洋倾囊捐出，一时间大施主的美名传遍拉萨城，借此，他迅速结交了三大寺的活佛堪布，继而认识了噶厦政府里面的官员，在布达拉宫见到了嘉瓦仁波切。</p>
+<p>这一年三反五反运动在全国逮捕了18万人，致死13万人。</p>
+<p>这一年我父亲出生。爷爷一走，我奶奶马上被她的小姑子赶出家门，奶奶大着肚子回到自己的娘家，在周围人复杂的眼光下独自生了这个男孩，那段日子应该是不堪回首的吧，可是我现在问她，她只习惯性地哈哈哈大笑，说记不清了。</p>
+<p>这时候爷爷在拉萨重新做起了生意，拉萨和印度之间的边境贸易很活跃，拉萨的贵族子弟去英国留学，用英语训练马匹，家家用英国产的烤面包炉子和留声机，印度是人和货物进出的必经之道。爷爷跟着马队来往于边境，靠认商店招牌和看货物标签，很快掌握了常用的英语，每次回到拉萨城里，又开始拿赚来的钱挥霍享受。这个时候拉萨来了很多康区过来的人，生活也相对安定，身边许多高大丰满的康巴美女和安多美女，他过得乐不思蜀。</p>
+<p>毛主席的代表已经在和嘉瓦仁波切接触，极力劝说西藏人民了解美好的社会主义前景，解放军也从昌都进来了。我爷爷听到风声，判断运动肯定要打到拉萨来，那么自己这个逃犯必死无疑。干脆跟着商贸马帮跑到了锡金住下来。</p>
+<p>原以为金钱用之不竭，没想到栽在了女人身上，钱财一夜之间被骗光，沦落到在街头卖香烟火柴，情状潦倒。此时一无所有的他才开始想回家了，但是一直从安多传来的消息都令他心惊胆战，有人说他的家人被诛连致死了，他开始考虑要不要冒死回去看看。</p>
+<p>巴燕变成了化隆回族自治县，我奶奶变成了一个年轻的单身妈妈，顶着逃犯妻子的名分。一个男孩成长的过程中，父亲的份量是不言而喻的，我父亲被所有的孩子欺负，而奶奶没有多少文化，他只有用自己的方式保护自己，故此，养成了怀疑、内向、不善分享的性格。</p>
+<p>他不知道，再过几年的反右斗争里，在青海湖边的一个五岁的小女孩，亲眼目睹了自己的父亲抹脖子自尽，因为她的刚烈的父亲再也不堪忍受被蒙冤批斗，这个小女孩也是在没有父亲的保护下艰难长大，她就是我的母亲。</p>
+<p>拉萨的形势令高层藏人左右观望，两位年轻的仁波切受邀去北京，去了解新中国的情况。另一些人开始向外寻找退路。负责外交的官员是嘉瓦仁波切的二哥嘉乐顿珠，亲美派，他在南京军官学校受的教育，读书的时候住在蒋介石家中，对共产党极其不信任。嘉乐顿珠一边与美国合作，和CIA训练康巴籍藏人，一边在印度考察。在噶伦堡，藏文纯熟、汉文流利，还会英语的二十九岁青年蔡多杰引起了他的注意，他派人调查蔡多杰的底细，如果蔡多杰不是共产党派来的卧底，嘉乐顿珠就决定委他重用。</p>
+<p>爷爷回家乡的计划被搁置了，他被劝说暂时留下来帮噶厦政府打理贸易上的事，其实就是在西藏境外做生意筹集日后所需要的资金，政治他并不懂太多，但商业是他得心应手的事情，他又重新生龙活虎起来，做的自然颇有声色。嘉乐顿珠们非常赞赏他，计划送他去台湾训练，以后负责噶厦政府的财政事务。</p>
+<p>可噶伦堡的藏人社区也是一个小江湖，爷爷信任的好朋友，也是他的生意伙伴，出于各种复杂的原因，向高层举报：蔡多杰是共产党。这下炸锅了，管着钱袋子的竟然是共产党，宁可信其有不可信其无，嘉乐顿珠只好痛下决心切割。爷爷懵了，本来是共产党的逃犯，现在百口莫辩，而且是最好的朋友背叛出卖，他感到心灰意冷，再也不想参与政治，只想远离这里的一切，和噶伦堡认识的潮汕商人去了加尔各答。</p>
+<p>加尔各答没有藏人，有许多广东过来的华侨，蔡多杰开始在餐馆里帮厨打工，后来一个广东梅县的老华侨把自己的女儿嫁给了他，同时接手的还有一家餐厅。</p>
+<p>此时的西藏已经巨变，在一个夜里，噶厦政府的高层拥着嘉瓦仁波切逃出拉萨，辗转到了印度，换了几次地方安顿下来，百废待兴，他们再次试图联系蔡多杰，他婉拒了。有意思的是，彼时流亡政府的总理（仲尤欠莫）名叫拉毛才让，人称白先生，是我母亲的舅爷爷，当时他们并不知道彼此的下一代会有交集，白先生到了印度没几年就去世了，这是后话。</p>
+<p>一直到1970年，我爷爷举家迁到新德里，在新德里开了一家中餐馆，渐渐地开到了三家，两家都在新德里的黄金地段，变成新德里名气最大的中国饭店，尤其是其中一家The House，中国驻印度大使馆的许多活动都选择在这里举行，深受华侨的欢迎。而一个小时车程之外的达兰萨拉，生活还是非常艰苦，不少藏族老乡来投奔爷爷，他都一一安排，没饭吃的给饭吃，没工做的找工做，年轻人他都想办法安排送去读书，一些在家乡非常贫困的底层青年通过他最后到了香港、美国、瑞士，很多还成为了大学生。爷爷成了海外最成功的藏人企业家之一，几乎所有在印度的藏人都知道他，尊敬他。</p>
+<p>现在回过来说说国内的情况，我父亲读书非常努力，出于对”不良出身”的恐惧，他的日记里满是对毛主席的虔诚和积极向组织交心，终于在文革结束时考上大学中文系，毕业后进入青海日报社做了一名记者，后来到了省广播电台、电视台，赶上了传统媒体最好的时代，成绩斐然。同样孤儿寡母长起来的母亲也是拼命向上挣扎，停课闹革命的时候考入毛纺厂当了电工，14岁开始养家，后来考上医学院，被分配到省卫生厅。一无所有的他们谨小慎微地打拼，都做到了厅局级干部。虽然他们的父亲都受到了很大的迫害，导致自己度过了不幸的童年和少年时代，但他们都申请入了党，并且极其珍惜，奋斗到了这个时代最成功的阶层。</p>
+<p>我爷爷于八十年代分别诞下一女一子，这个最小的叔叔只比我大几岁。也是从这个时候开始，中国改革开放，国外华侨纷纷回国探亲了，我爷爷开始和国内取得了联系，给我父亲寄来了他在印度的照片。从照片上看，他们住的是漂亮的彩色别墅，家里有小汽车，小孩穿着很神气的小西装，让当时国内的人还是很羡慕的。他叫我父亲去印度，去接手他的生意，或者先来看看，可父亲身为藏族党员干部，又是那样一个敏感的地方，即使是探亲旅游也存在着重重障碍，何况是去见一个素未谋面的父亲，这是断断不能想象的事。放弃现在的工作去接手做生意，更加不愿意。直至今日，父亲都没有去过印度。</p>
+<p>到了九零年代初，我爷爷终于第一次回来这阔别四十年的家乡，一个瘦瘦的老头，喝青稞酒要加冰块，吃拉面要给小费，带来的礼物是各种印度的金饰。家乡很多人受过他的恩惠，他回老家时受到了乡亲们隆重的欢迎。年轻时神机妙算的瑜伽士的名声还在，许多人还专程来请他打卦问卜，居然还很灵验。我爸爸陪着他从东到西，我奶奶居然也热情地接待了他，我不知道他们母子俩多年的怨恨是如何消解的，也不知道他回来以后有没有忏悔和道歉，他也没有像别人想象的带钱财来补偿我奶奶和父亲，只知道幼小的我对这个陌生的老头没有任何好感，因为他甚至还劝我妈妈再生一个儿子。</p>
+<p>后来他越来越老，人也不像年轻时那么爱挥霍了，而且挣得越多越吝啬，因为在印度生的两个孩子健康出现了问题，生活完全不能自理。而他的广东太太除了做家庭主妇没有其它的生存能力。即使他做的是大饭店的老板，也每天早早上班，亲自查账，完全不能退休。他开始频繁往国内打电话，没什么事情要讲，就是絮絮叨叨很早以前的事，哪里的山，哪里的树，哪里的庙之类。电话打得大家都不想接了。</p>
+<p>前年，85岁的他突然要回国一趟，我爸爸通知我也回来见见他。他已经老得听不大见了，装了一个最便宜的助听器，别人跟他说话非常费劲。他在爸爸的陪伴下再把巴燕的角角落落都走了个遍，每天兴奋地自言自语我们听不懂的话。奶奶冷静地说，他恐怕不行了。</p>
+<p>送他回印度前，我们在机场拍了张合影，看见他瘦瘦的身体裹着不合身的羽绒服，一个人蹒跚地走进安检厅，第一次觉得他可怜，我长久以来对他的不满和怨恨忽然变淡了。</p>
+<p>回去以后半年，我爷爷上班的时候突然中风倒地，昏迷一个月以后去世。</p>
+<p>至此，第一代海外藏人开始凋零。而更多的人，再也没能回来过，他们在翻越喜马拉雅的时候，没有想到这就是一生。</p>
+<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%91%A9%E8%80%B6%E5%A4%AB%E4%BA%BA-%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%E4%BB%A5%E5%8D%97%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%9B%BE%E4%BC%AF%E7%89%B9%E7%9A%84%E5%8D%8A%E7%94%9F/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BB%A5%E5%8F%B2%E4%B8%BA%E9%89%B4/?category=18271" rel="tag">以史为鉴</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BE%E4%BC%AF%E7%89%B9/?category=18271" rel="tag">图伯特</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F/?category=18271" rel="tag">少数民族</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B5%81%E4%BA%A1%E8%97%8F%E4%BA%BA/?category=18271" rel="tag">流亡藏人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%97%8F%E4%BA%BA/?category=18271" rel="tag">藏人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%97%8F%E6%97%8F/?category=18271" rel="tag">藏族</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A5%BF%E8%97%8F/?category=18271" rel="tag">西藏</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%80%E5%8F%AA%E5%8F%AB%E5%A4%A9%E7%9C%9F%E7%9A%84%E9%87%91%E6%AF%9B-%E6%88%91%E7%9C%BC%E4%B8%AD%E7%9A%84%E5%93%88%E4%BD%9B%E5%A5%B3%E5%AD%A9%E6%BC%94%E8%AE%B2%EF%BC%9A%E7%94%A8%E5%BF%83/" target="cdt-mirror">我眼中的哈佛女孩演讲：用心良苦的虚伪，精雕细琢的谄媚</a>
+</h2>
+<p><p>来源：微信公号欧亚粟米（JAL_oyasumi）</p>
+<p>作者： 一只叫天真的金毛</p>
+<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.41.31.png?resize=357%2C505" alt="在朋友圈和微博刷屏的图。（图片来源于@人民日报 微博）" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.41.31.png?w=357 357w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.41.31.png?resize=212%2C300 212w" sizes="(max-width: 357px) 100vw, 357px" data-recalc-dims="1"><p>在朋友圈和微博刷屏的图。（图片来源于@人民日报 微博）</p></div>
+<p>七月份，炎炎夏日，全国人民跟打了鸡血一样在朋友圈爱国。作为一名资深反贼，本着「不可同父母朋友谈政治」的想法，南海争端、赵薇还有戴立忍这些事情忍了好些天没说。但是看了朋友圈里转的这个哈佛许同学的演讲之后，我终于还是忍不住了。</p>
+<p>今天就得罪你们一下。</p>
+<p>视频如下，没有任何剪辑，你们先感受感受。</p>
+<p></p>
+<p><strong>体面的演讲者，有的话不能说</strong></p>
+<p>我不是演讲专家，但在说话这件事情上，还算有些自己的心得。</p>
+<p>关于最开始的一小段卖萌，比如「宝宝心里苦，但宝宝不说」，又或者「在线等，挺急的」，我想我就不用多吐槽了。<span>一个体面的演讲者，不说这么老旧而尴尬的段子，也不会谄媚地用这样的话来讨好观众。</span>反正在电脑前，我听得是挺难受的。</p>
+<p>希望你们的晚饭，都还好好地呆在你们的胃里。</p>
+<p>而我真正想吐槽的，是演讲中后段她所说的：</p>
+<blockquote><p>我能在课堂上永远有一丝话语权，因为他们觉得，中国很重要，中国学生的话，一定要听。</p></blockquote>
+<p>在下不才，也是在国外读过书的人。虽然不在哈佛大学这么厉害的地方，总归还算是一个过得去的学校。但在国外读书七年，<span><strong>从来没听过学生在课堂上话语权的来源，是基于国家实力的。</strong></span></p>
+<p>想象一下以下的画面：</p>
+<blockquote><p>「接下来到了发言环节。大家有什么想说的吗？」</p>
+<p>「我认为……」</p>
+<p>「对不起，那位来自巴基斯坦的同学，你们国家GDP不够，还是让来自中国的许同学先说吧。」</p>
+<p>「地球上只有一个中国。」</p>
+<p>「来自拥有核武器的中国的许同学回答得特别好，至于台湾同学的话，因为他们的导弹只能射自己的渔船，所以他们的话还是要存疑的。」</p></blockquote>
+<p>你们不觉得喜感吗？</p>
+<p>哈尔滨佛学院的僧人还未必会因为出身背景区别对待学生，哈佛肯尼迪学院尚不至于沦落至此吧？</p>
+<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.45.09.png?resize=491%2C367" alt="这是真实存在的学校……（图片来源于网络）" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.45.09.png?w=491 491w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.45.09.png?resize=300%2C224 300w" sizes="(max-width: 491px) 100vw, 491px" data-recalc-dims="1"><p>这是真实存在的学校……（图片来源于网络）</p></div>
+<p>善意地猜测，也许许同学想说的，是中国在国际事务上越来越活跃，因而在国际关系专业的课堂上，「中国」越来越成为一个避不开的话题，而作为班上的中国学生，可能也因为背景因素有更多发言的机会<span>（或者你可以简单地理解成其他的话题插不上话，但背诵祖国的政策还是做得到的）</span>。但是这和「中国学生的话一定要听」是同一回事吗？</p>
+<p>来自哈佛的许同学，不会分不清这两者的区别。只可惜，许同学和一堆官媒党媒，都没分清。</p>
+<p><strong><span>一个体面的演讲者，不应该在自己的演讲中做这种偷偷摸摸的小动作。</span></strong></p>
+<p><strong>面对现实世界里的中国，我们不能不更加真诚</strong></p>
+<p>让我们来谈谈许同学引以为豪的、强大中国赋予每一个公民的「安全感」。</p>
+<p>许同学说得好，国家层面的安全感，可以使人<span>「免受漂泊、免于恐惧」，意味着国民拥有「自由选择」的权利</span>。当下的中国，除非是<span>爱国小粉红</span>和毛左们成为国家领导，否则在可预见的未来里，和平确是可期的。免受战争的荼毒，这样的安全感，中国还是给得起的。</p>
+<p>可是，这样的我们，就真的可以免于恐惧了吗？</p>
+<p><strong>2016年6月，湖南老太龚某的房子遭强拆，二十多天后她的尸体在废墟堆中被发现；<br>
+2016年6月，深圳两名女性被警察强制传唤，被带上车后遭受警察辱骂：「今天就是你自己犯贱」「我怀疑你是个男的」；<br>
+2016年2月，企业家任志强批评中央政策，惨遭删号禁言；<br>
+2016年5月，人大硕士雷洋在警察执法过程中「非正常死亡」，警察于案发后让足疗店的女性上电视台指认雷洋嫖娼；<br>
+2010年5月，原河南省平舆县法院院长刘德山被控涉嫌「玩忽职守」，于看押期间遭遇刑讯逼供；<br>
+……</strong></p>
+<p>这个单子可以列很长，上至腰缠万贯的企业家，下至出门逛街的无辜女性，甚至是手握法律天平的法官，试问苍天饶过谁？</p>
+<p>哦，不，准确的说，是试问中央饶过谁？</p>
+<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.46.18.png?resize=571%2C202" alt="Screen Shot 2016-07-19 at 下午8.46.18" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.18.png?w=571 571w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.18.png?resize=300%2C106 300w" sizes="(max-width: 571px) 100vw, 571px" data-recalc-dims="1"></p>
+<p><strong><span>没有言论自由，没有把权力关进笼子的制度，没有法治，没有宪政，政府的权力如同一只猛兽，虎视眈眈地盯着你我。这样的我们，谈何「免于恐惧」？</span></strong></p>
+<p>是，你可能觉得做一个平平凡凡的普通小民，不问家国大事，不「妄议中央」，闷声发大财便能独善其身。只要国家不被入侵，就心满意足了。只要能填饱肚子，就是国家给予的最好馈赠。只要自己不多嘴，就不会有迫害发生，自己就能活得安全。</p>
+<p>可是，你难道就不曾有过疑问：<span><strong>我们唯有活得如此低声下气，才配拥有安全感吗？这廉价的安全感，真的值得你我心满意足并为之称颂吗？</strong></span></p>
+<p>更残酷的现实是，那两个逛街的女孩，那个被活埋的老太，<strong><span>这些平凡得如同你我的生命，也没能逃脱得了被权力暴虐的悲剧。</span></strong>他们是反贼吗？还是他们是间谍？平凡之人尚且不能长久拥有一点生存的自由，更何况那些为更多人自由而奔走的学者、律师？煽动颠覆国家政权罪的清单开出来，哪一寸不是渗着恐怖的血迹？</p>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.46.49.png?resize=446%2C288" alt="试问有几个人知道考拉的故事？（图片来源于网络）" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.49.png?w=446 446w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.49.png?resize=300%2C194 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.49.png?resize=230%2C150 230w" sizes="(max-width: 446px) 100vw, 446px" data-recalc-dims="1"><p>试问有几个人知道考拉的故事？（图片来源于网络）</p></div>
+<p>我们此刻的小确幸，面对国家暴力机器的时候脆弱得不能再脆弱。我们还拥有它，是因为暴力机器还没盯上你我，一旦机器启动，我们便无力抵抗，只能在车轮底下化作共和国宏伟叙事的一粒尘埃。<strong><span>主动权在它，不在我们。</span></strong></p>
+<p>然后许同学说</p>
+<blockquote><p><strong>你不必非得在别人的国土上，成为一个非常优秀的个体，才能够被尊重。你就踏踏实实地做一个哪怕普普通通的中国人，也会被善待。</strong></p></blockquote>
+<p>许同学，你说出这句话的时候，真是如此相信的吗？</p>
+<p><strong>若批评无自由，则赞美无意义</strong></p>
+<p>也许有人会说，起码中国不至于和叙利亚一样陷入战乱，这难道不好吗？</p>
+<p>我的回答是：这挺好。只是我想问，<span>仅仅是活得比叙利亚人民好，就值得我们无视掉其他的不义吗？</span></p>
+<p>为许同学辩护的人也许会说，她只是说出了中国政府做得好的地方，不意味着她赞同政府的其他行为。我理解这种辩解，但难以接受。<span><strong>因为在一个缺乏反对意见的舞台上，这种赤裸裸的赞美，就是对不义和不公的站台。</strong></span></p>
+<p>早些时候，这个节目的编导曾经联系过我，问我是否有兴趣参加这个节目。因为我是辩手出身，她建议我可以做一名「观点型选手」。只是在和编导沟通的过程当中，我的许多观点被告知<span>「不适合上电视」「可能播不了」「会被剪掉」</span>。我的编导极其耐心，前后与我沟通数次，试图挖掘出我愿意谈论、又适合上电视的观点和价值观，只是最终我们没能做到<span>（当然，最终没能上成节目，也有我自身能力的问题）</span>。</p>
+<p>许同学赞美国家的演讲可以在电视上顺利播出，有无数官媒党媒为其转发点赞，而我只是想对现状做一些批评，这样的企图却只能胎死腹中。「若批评无自由，则赞美无意义」，这句哲言早就对一边倒的歌功颂德做出了最精准的评判。如今有人拿着「许同学也有赞美国家和政府的权利」来为这个演讲辩解，未免过于虚伪。若是舞台上大家能自由发言，那叫观点的碰撞，<span><strong>若是只许赞美不许批评，那选择走上台唱赞歌的，就是选择为不公背书的立场。</strong></span></p>
+<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.48.10.png?resize=573%2C419" alt="Screen Shot 2016-07-19 at 下午8.48.10" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.48.10.png?w=573 573w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.48.10.png?resize=300%2C219 300w" sizes="(max-width: 573px) 100vw, 573px" data-recalc-dims="1"></p>
+<p>聪明如她，不会不懂这个道理；履历丰富如她，可选择的立场说辞亦有很多。最终她走上台，做出这个演讲，便是主动选择了粉饰太平的立场。不管有意、无意，结果便是如此。</p>
+<p>所以我，发自内心的讨厌这个演讲。</p>
+<p><strong>我所理解的「知识分子的责任」</strong></p>
+<p>几年前，我和我的父亲有过一次争论。我在吃饭时说起中国驻外使领馆的诸多不是（欢迎各位自行谷歌，海外的同胞可去当地使领馆亲身体验），他特别生气。我那年近六十的父亲认为，哪怕他们确实做得不好，也不应该如此批评，应该体谅。我明白这种「朴素」的立场，毕竟那个年代过来的人，「你们要体谅/理解政府」是常常听到的说辞。但是作为一个在国外接受教育、在西方社会生活过的我来说，这句话却无法成立。</p>
+<p><strong><span>政府是必要的「恶」，这是我所相信的「朴素」真理。</span></strong>国家的成立，是为了确保人民的自由之权利得以更好实施，所以我们愿意渡让一部分权利、授予政府进行统治的权力。倘若政府的所做作为偏离了这最初的目的，我们便要批评它、督促它，确保我们的政府行走在正确的道路上。</p>
+<p>一个普通人，可以不去细思政府运作背后的道理，不用去理解政治的道德，但一个知识分子，却不得不对政府时刻保持警惕。被滥用的权力必然导致灾难的发生，所以不仅要有限制政府权力的制度，也要有人时刻盯着权力的运用与实施。<span><strong>如果连知识分子们都对政府谄媚、大唱颂歌，对政府的过失或暴行睁一只眼闭一只眼、包容了事，那我们要怎么期待所谓政治清明、国家繁荣？</strong></span></p>
+<p>许同学一路从南外走到清华走到哈佛，是这个国家最幸运的1%。我也还算幸运，一路从一个农村小学走到南半球最古老的大学。相比那些苦苦挣扎在生存线上的同胞，我们有机会读这么多书、见识一个更辽阔的世界，便有了更大的能力可以去做一些他们完成不了的事。虽然我离「知识分子」四个字还有十万八千里的距离，但这不妨碍我以此要求自己。</p>
+<p><span>人活一生，我希望可以更有挑战一些、也更有担当一些。</span></p>
+<p>写这么多，不是要用道德绑架许同学，逼迫她同意我的观点，<span><strong>毕竟这种野蛮的要挟是爱国小粉红们的专利，我做不来这么下作的事情。</strong></span>我只是讨厌这演讲里散发出来的谄媚气息，不愿意对这种声音坐视不理。百无一用是书生，既然我上不了电视去当反贼，那就用笔下文章战斗吧。</p>
+<p>苟利国家生死以，岂因祸福避趋之。</p>
+<p>I’m 亦可赛艇!</p>
+<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%80%E5%8F%AA%E5%8F%AB%E5%A4%A9%E7%9C%9F%E7%9A%84%E9%87%91%E6%AF%9B-%E6%88%91%E7%9C%BC%E4%B8%AD%E7%9A%84%E5%93%88%E4%BD%9B%E5%A5%B3%E5%AD%A9%E6%BC%94%E8%AE%B2%EF%BC%9A%E7%94%A8%E5%BF%83/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%93%88%E4%BD%9B%E5%A5%B3%E7%94%9F%E8%AE%B8%E5%90%89%E5%A6%82/?category=18271" rel="tag">哈佛女生许吉如</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AE%B8%E5%90%89%E5%A6%82/?category=18271" rel="tag">许吉如</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%89%A5%E6%B4%8B%E8%91%B1-%E7%88%B1%E5%9B%BD%E9%9D%92%E5%B9%B4%E8%B5%B5%E5%A4%A7%E9%BE%99%E8%A2%AB%E6%89%93%E4%BA%8B%E4%BB%B6-%E6%B2%B3%E5%8C%97%E4%B9%90%E4%BA%AD%E6%8A%B5/" target="cdt-mirror">剥洋葱 | “爱国青年”赵大龙被打事件 河北乐亭抵制肯德基背后</a>
 </h2>
 <p><div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?resize=550%2C359" alt="19日一早，乐亭肯德基门庭冷落。新京报记者杨静茹 摄" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?resize=300%2C196 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?resize=230%2C150 230w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>19日一早，乐亭肯德基门庭冷落。新京报记者杨静茹 摄</p></div>
@@ -695,155 +857,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%BB%E6%9D%83
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%B9%B3%E8%AF%B4-%E8%83%A1%E5%90%8C%E5%8F%B0%E5%A6%B9%E5%AE%AB%E9%93%83%E8%B5%B0%E4%BA%86-%E5%8F%88%E6%98%AF%E5%9B%A0%E4%B8%BA%E6%8A%91%E9%83%81%E7%97%87/" target="cdt-mirror">平说 | “胡同台妹”宫铃走了 又是因为抑郁症</a>
-</h2>
-<p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6407WXOBAAW.jpg?resize=403%2C413" alt="6407WXOBAAW" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6407WXOBAAW.jpg?w=403 403w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6407WXOBAAW.jpg?resize=293%2C300 293w" sizes="(max-width: 403px) 100vw, 403px" data-recalc-dims="1"></p>
-<p>宫铃走了，通知关心她的亲友。</p>
-<p>她是台湾人，祖籍安徽，网名胡同台妹。作为宝岛资深媒体人，她先后从事广播、报纸、电视与网络媒体，专职采访台湾时政与两岸新闻。</p>
-<p>2005年，她报道中国 “两会”，获得国务院总理的提问机会；任凤凰网台湾事务总监时，策划并执行大陆网民对话马英九，是两岸交流史上前所未有的历史性标志事件。</p>
-<p>2008年伊始，她以“胡同台妹”为网名，深入接触大陆互联网，被《南方人物周刊》称为“大陆互联网上走得最远的台湾人”。</p>
-<p>她说：“二元对立思维产生不了民主人格。为何古代有大义灭亲思想，让你忠于君王，不要忠于你的亲。要先爱朝廷、爱民族，你连你自己都不爱了，还爱民族？我都不信。”</p>
-<p>因为抑郁症，宫铃在今天凌晨离世，这是她在脸书上留下的最后文字——</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/64083TZ3TBZ.jpg?resize=450%2C1940" alt="64083TZ3TBZ" data-recalc-dims="1"></p>
-<p>我跟宫铃认识多年，她是我走近台湾、认识台湾的一扇落地窗。</p>
-<p>在这里，另选辑两篇她的博文，以作纪念——</p>
-<p><strong>思想的审判</strong></p>
-<p>人性当中，似乎都有探知对方内心的欲望，因此情人之间最喜欢私语的是：“你/妳爱不爱我？”</p>
-<p>爱，是内心的运作，看不见、抓不到，因此情人间就会以看得到的“行为”来论证对方的心，试图论证爱的存在。</p>
-<p>其实，这种以外显行为试图论证内心思想的企图，并不仅仅存在于情人之间。政府对于人民、普通人对于名人、也都存在这种现象，而且往往光论证还不够，控制欲望强烈者，甚至会希望操控对方的心，甚至为对方的心做个审判。</p>
-<p>在台湾转型过程中，爱台湾，就是这种情形。透过一个人的省籍、行为、语言乃至立场、批判或支持的政治人物，去论证一个人是否爱台湾。因此，1949年以后才到台湾的外省族群，对于台湾的爱肯定不如移居台湾十几代的本省人，到大陆做生意的台商，肯定比不上与台湾同甘共苦共存亡的商人，主张两岸交流经贸开放的政治人物，肯定比不上抗拒与大陆一切接触的政治人物。</p>
-<p>大陆朋友作为旁观者，经常跟我说，“你们台湾人这样想真可笑”，确实，我也同感可笑，而且感到可笑的台湾人也越来越多，旁观者清，这一点毋庸置疑。</p>
-<p>然而如果换我提问你，大陆本身有没有这种以外显行为试图论证人心，审判人心并定罪的情况呢？不说过去，就看目前所在的这个时代。</p>
-<p>这次，换作旁观者的我，看到的也不少。</p>
-<p>例如，批评政府、对政府有所不满的，就是不爱国，还有可能是汉奸。例如，不认可你意见的就是五毛。例如，口才不好的，其文章就是代笔。例如，对于比较知名的弱者公开寄予同情，就是作秀。</p>
-<p>一如我前面提到的爱台湾这件事，对于一个外省人而言，在台湾这片土地上生活几十年，他说他很爱台湾，质疑者说，你掏心挖肺给我看，假设可以，掏出心挖出肺了，发现，没有爱的踪影，难道换成本省人掏心挖肺就能看到爱了？</p>
-<p>同样，批判政府，是否就意味着不爱国？这是一种思想审判的标准，如果你承认世界是多元的，那么会不会有另一片土地上的某个人认为，批判政府在思想审判标准上来说，意味着爱国？</p>
-<p>我们无法以外显行为证明一个人的爱与不爱，扩大来说，我们同样无法以外显行为去论证一个人曾经有或没有过哪个念头，而根据国外心理学家的统计，一个人一天平均大约有几亿个念头闪过，你自己都无法掌握这几亿个念头，况乎外人？</p>
-<p>人的大脑是如此复杂且神秘，我们可以在梦中飞，在想象中飘忽游移，但现实世界里我们做不到。又或是我们没有想过可以举起几十公斤的重物，但在突遇急难时，我们做到了。又或是过去自己从来没有关注过某个弱势群体，无论是病人、无论是各种原因造成的贫穷与被迫害，但因为某个弱势者因于机缘而声名大噪，抓取了我的关注，我予以同情与帮助，这就意味我是想要做秀？</p>
-<p>又或是，某个人口才不好、学历不佳、人际交往隐晦，因此证明他的脑袋中不曾有过这样或那样的文思？总的来说，观察我们自己，行为与思想中间是否存有等号？</p>
-<p>当然，以台湾的情况来说，仍有许多人怀疑着另一群人不爱台湾，这是台湾社会本身的悲哀，但至少无法以此定罪。如果你觉得这是台湾社会的愚昧，那么当我反过来对你有这些那些的提问时，你又如何看待自己的愚昧呢？</p>
-<p>如同一个男人，最痛恨自己女友动辄怀疑自己的感情，自己的心，认为这是女人的无知愚昧，那么这些男人有不少（当然不是全部），时不时在公共舆论中，或左或右的挞伐，或真或伪的揣度，这又是为了什么？</p>
-<p>如果，你觉得自己的思想与政治立场应该是隐私，无需要表态表忠，又为什么你总是要对他人的观点立场时刻保持着审判的心？</p>
-<p>人类世界的复杂，皆由此而生。</p>
-<p><strong>台湾人关心大陆事务的权利</strong></p>
-<p>台湾艺人伊能静在微博上力挺南周新年献词遭删改引发的抗议事件，导致伊能静的微博遭到禁言，甚至被有关单位“面谈”。</p>
-<p>在这个事件中有两个较为显著的争论点，第一，身为台湾人她是否有权对大陆内部事务发表看法？第二，她的身份是否适合对这类事件表达意见？</p>
-<p>坦白说，如果真正追崇言论自由，以上两个争论点都是伪命题，而笔者身为台湾人长期关注大陆事务，也经常被网友斥责“妳这个台湾人凭什么管我们的事？”因此，这些问题似乎在目前的时空环境下，仍有讨论必要。</p>
-<p>在台湾，对于选举罢免等公民权利的法律规定，只要身为公民，并在某地居住达六个月以上，就有权利参与该地选举。假设这个概念可以延伸，那么伊能静在大陆居住早已超过六个月，虽然在大陆并没有明显的公民法律概念，但我相信，伊能静在大陆缴税、置产、工作，这些都促使她会自然而然地关心这个社会、这片土地。</p>
-<p>况且，只要是持台胞证出入大陆，都必须经过“中国公民”的海关关口，也就是说，在公权力的认定上，台胞被大陆方面认定为中国公民，那么，台湾身份显然不是伊能静在这一事件上发表看法与立场的障碍。</p>
-<p>再者，国台办在例行记者会上对于伊能静事件的说法是，欢迎台湾同胞到大陆发展，但必须遵守大陆的法令法规。众所皆知，事件最后，大陆方面并没有作出非常明确的裁决，抗议者迄今没有受到任何法律的裁处，宣传部门相关人员也没有因此负责下台，而根据广东省的调停结果来看，此事似乎停留在编辑流程的纠纷，因此国台办以台湾同胞应遵守大陆法令法规的解释，明显与事实结果关系不大。</p>
-<p>那么身为艺人，伊能静是不是不该干涉像南周这样的纷争中呢？甚至有不少人以其家世背景或是过往私事质疑她有无讨论此事的资格。</p>
-<p>首先，这一事件的纷争关键在于言论自由，很明显，伊能静认为人们应该有言论自由，而根据前面所提，持台胞证出入大陆的台湾人都必须经过“中国公民”的海关通道，那么只要是公民对于这个社会里的公共事务发表看法，是合情合理的，只要她没有在法律上被褫夺公权，什么职业、什么过往都不应该剥夺她的发言权利。</p>
-<p>其实，笔者认为，此次伊能静事件最大的意义在于，过去在大陆发展的台湾人对于大陆事务大多采取回避、淡漠的态度，反观大陆人对于台湾政坛张口闭口关注、批评，形成极大落差。从胡锦涛总书记以来，两岸关系有了极为重大的进展，对于台湾，大陆人越发的关切与熟悉，但在台湾，台湾人对于大陆事务除了经济，其他一切都显得非常冷漠，而这一点也是大陆对台部门最为伤脑筋的工作范畴。</p>
-<p>要知道，就人性而言，人们只会关注自己的事，也就是说，当台湾人认同了大陆社会也是“自己的”，自然会开始关注大陆社会的种种一切。</p>
-<p>无论诸如南周这类事件的关注否在大陆有关部门的期待之内，但这是两岸交流的必然结果，两岸官民应该都以一种更健康的心态来面对，而不是将之视为洪水猛兽，以一句台湾人应该遵守大陆的法令法规为由，而将台湾人的关心拒之于千里之外。</p>
-<p>宫铃所著《从台北到北京：胡同台妹眼中的大陆》已出版多年，可通过此书了解她对两岸事务的观察</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%B9%B3%E8%AF%B4-%E8%83%A1%E5%90%8C%E5%8F%B0%E5%A6%B9%E5%AE%AB%E9%93%83%E8%B5%B0%E4%BA%86-%E5%8F%88%E6%98%AF%E5%9B%A0%E4%B8%BA%E6%8A%91%E9%83%81%E7%97%87/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%A4%E5%B2%B8%E5%85%B3%E7%B3%BB/?category=18271" rel="tag">两岸关系</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91/?category=18271" rel="tag">中国公民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E5%85%B1%E4%BA%8B%E5%8A%A1/?category=18271" rel="tag">公共事务</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E5%85%B1%E8%88%86%E8%AE%BA/?category=18271" rel="tag">公共舆论</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%9D%83%E5%8A%9B/?category=18271" rel="tag">公权力</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91%E6%9D%83%E5%88%A9/?category=18271" rel="tag">公民权利</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B0%E6%B9%BE%E4%BA%BA/?category=18271" rel="tag">台湾人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A7%E9%99%86%E4%BA%BA/?category=18271" rel="tag">大陆人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E5%AA%92%E4%BD%93/?category=18271" rel="tag">网络媒体</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%87%E4%B8%89%E5%A8%83-%E5%B7%A6%E7%BF%BC%E4%BA%BA%E7%89%A9%E5%BF%97%E4%B9%8B%E8%87%AA%E8%B4%A1%E4%B8%89%E6%9D%B0%E4%B9%8B%E5%B0%8F%E5%B9%B3%E8%B5%9E/" target="cdt-mirror">文三娃 | 左翼人物志之自贡三杰之小平赞</a>
-</h2>
-<p><p><strong>网络上甘岭前侯任参谋长 敬奉</strong></p>
-<p>长鱼侯者，蜀中才子周小平，本朝钦点文状元也。</p>
-<p>2015年初斩获国际殊荣，当选美国《外交政策》杂志2014年度中美关系缔造者50强之一。</p>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578afee368ccc.png?resize=450%2C799" alt="578afee368ccc" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578afee368ccc.png?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578afee368ccc.png?resize=169%2C300 169w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578afee368ccc.png?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>《外交》杂志给予长鱼侯极高评价</p></div>
-<p>FP外交杂志是美帝国主义控制下的著名反动媒体，但根本无法抵御这股来自东方的魅力。</p>
-<p>周侯为祖国人民赢得的外交荣誉，堪比当年的 Premier Chow.</p>
-<p>获奖词热情洋溢地写到：Zhou Xiaoping has never visited the United States, but that hasn’t stopped him from documenting its many internal problems, both real and imagined, for a Chinese audience.</p>
-<p>大意是：尽管长鱼侯从来没去过美国，但这毫不妨碍他对美国各种社会问题的观察、记录和评论，有问题要批，没问题？ 一定会创造问题继续批。</p>
-<p>我想FP的这句评语应该能挂在侯爷的中堂之上。</p>
-<p><strong>Strong on emotion, often short on facts</strong></p>
-<p>虽然没有插队的经验，但长鱼侯去西藏参军，花千芳回老家养鸡，还都是十来岁的中学生。村头、部队、养鸡场，能看的书不多，但“缺什么就爱补什么”，这也是一带一花最终被总舵主任命为文艺界分舵主的历史原因。</p>
-<p>正如歌中唱到：撒魂踢注diang 气昏扣趴biang 爱平加A赢。</p>
-<p>加油，小平。</p>
-<p>这几年，长鱼侯忙碌的身影，几乎投射到了神州大地的每一个角落。</p>
-<p>民间有赋：</p>
-<p>上志复兴，欲揽天下珍奇。百官用命，于东海觅得玉面长鱼，惊言不负时代，自豢自养，咸淡皆宜。又闻辽东捷报，野生奇葩，竟千日芳菲不谢。祥瑞晋京，万人空巷，争睹国器。自此中南殿，左花右鱼，帝祥后慈。</p>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578affeb30b2d.jpg?resize=550%2C365" alt="周小平为河南各界群众做报告" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578affeb30b2d.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578affeb30b2d.jpg?resize=300%2C199 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>周小平为河南各界群众做报告</p></div>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b00409df98.jpg?resize=450%2C800" alt="周小平亲切慰问陕西省宣传战线的工作者" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b00409df98.jpg?w=540 540w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b00409df98.jpg?resize=169%2C300 169w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>周小平亲切慰问陕西省宣传战线的工作者</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b006cdacd3.jpg?resize=450%2C522" alt="中国青年网呼吁给周小平更大担当" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b006cdacd3.jpg?w=1080 1080w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b006cdacd3.jpg?resize=259%2C300 259w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b006cdacd3.jpg?resize=768%2C891 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b006cdacd3.jpg?resize=883%2C1024 883w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>中国青年网呼吁给周小平更大担当</p></div>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b00829c976.png?resize=450%2C799" alt="首都政界力挺国家“一带一花”（Belt-flower Initiative) 文化战略" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b00829c976.png?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b00829c976.png?resize=169%2C300 169w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b00829c976.png?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>首都政界力挺国家“一带一花”（Belt-flower Initiative) 文化战略</p></div>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0130cd8c8.png?resize=450%2C799" alt="首都官方权威发布周小平关于国际形势的重要讲话" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0130cd8c8.png?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0130cd8c8.png?resize=169%2C300 169w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0130cd8c8.png?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>首都官方权威发布周小平关于国际形势的重要讲话</p></div>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b017a4a3cf.jpg?resize=550%2C396" alt="周小平通过新华网发表重要讲话" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b017a4a3cf.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b017a4a3cf.jpg?resize=300%2C216 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>周小平通过新华网发表重要讲话</p></div>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b01bcaf15d.jpg?resize=550%2C366" alt="578b01bcaf15d" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b01bcaf15d.jpg?w=800 800w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b01bcaf15d.jpg?resize=300%2C200 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b01bcaf15d.jpg?resize=768%2C512 768w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>周小平在中国石油大学（华东）给大学生做《在互联网时代如何做独立思考》讲座。</p></div>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b02258f708.jpg?resize=450%2C409" alt="厦门大学热切期盼周小平先生为该校学生灌输正能量" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b02258f708.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b02258f708.jpg?resize=300%2C273 300w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>厦门大学热切期盼周小平先生为该校学生灌输正能量</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b02e5e76dc.jpg?resize=450%2C800" alt="中国矿业大学（徐州校区）学生会精心准备周老师的大驾光临" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b02e5e76dc.jpg?w=540 540w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b02e5e76dc.jpg?resize=169%2C300 169w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>中国矿业大学（徐州校区）学生会精心准备周老师的大驾光临</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b03a1b3db3.png?resize=450%2C799" alt="周小平远赴云南边陲指导网络宣传工作" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b03a1b3db3.png?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b03a1b3db3.png?resize=169%2C300 169w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b03a1b3db3.png?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>周小平远赴云南边陲指导网络宣传工作</p></div>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b03b342dc1.jpg?resize=550%2C309" alt="昆明群众自发迎接中央领导周小平同志" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b03b342dc1.jpg?w=599 599w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b03b342dc1.jpg?resize=300%2C168 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>昆明群众自发迎接中央领导周小平同志</p></div>
-<p>回顾至此，我不得不插播两段关于长鱼的知识。</p>
-<p>据史书记载：</p>
-<p>卿本布衣，农耕于蜀乡。偶赴东洋，于舟山获秘笈，解千年驭海之惑。持玉带面圣，大大悦，竟于百官前，获封长鱼侯。</p>
-<p>在2015年民间举办的一次“国鱼”评选活动中，这种包括内地网友都喜闻乐见的海洋生物，获得了极高的荣誉（该评选活动或因没在有关部门备案，最后被叫停了）。</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0472bbc97.png?resize=450%2C799" alt="578b0472bbc97" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0472bbc97.png?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0472bbc97.png?resize=169%2C300 169w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0472bbc97.png?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></p>
-<p>继续回顾我老乡奔忙的闪亮人生吧。</p>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b07e45cc10.png?resize=450%2C799" alt="578b07e45cc10" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b07e45cc10.png?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b07e45cc10.png?resize=169%2C300 169w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b07e45cc10.png?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"><p>周小平同志奔赴大凉山地区进行思想扶贫</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0819d806b.jpg?resize=550%2C367" alt="周小平视察老家自贡的盐业历史博物馆" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0819d806b.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/578b0819d806b.jpg?resize=300%2C200 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>周小平视察老家自贡的盐业历史博物馆</p></div>
-<p>自贡“80后”网络作家周小平回故乡 – 自贡新闻 – 自贡网 – 自贡新闻网</p>
-<p>http://www.zgm.cn/html/a/2015/0215/91461.html</p>
-<p>周小平被誉为自贡三杰之首。（注：周小平、郭敬明和胡淑芬）</p>
-<p>来自四川的网友 @wentommy 感慨：中国梦形象代言人的海选，终于锁定了周小平。据悉他的竞选口号征服了井盐界和海盐界：我是自贡人，也是舟山人，我为自己带盐。</p>
-<p>巴蜀大地，从古至今，一直杰人辈出。</p>
-<p>在解决港台问题上，广安小平提出过“一国两制”的设想，50年不变；自贡小平则与时俱进，提出了“一国一制”的指导思想，全面解放香港，应只争朝夕。</p>
-<p>周小平同志在2016年初D吧出征FB的伟大青年运动中，向台湾伪当局给出了为期三年的投诚通知。</p>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14687301406038.jpg?resize=525%2C249" alt="周小平同志指出：中央巡视组将进驻台湾省。-2019年3月20日" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14687301406038.jpg?w=525 525w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14687301406038.jpg?resize=300%2C142 300w" sizes="(max-width: 525px) 100vw, 525px" data-recalc-dims="1"><p>周小平同志指出：中央巡视组将进驻台湾省。-2019年3月20日</p></div>
-<p>台海观察家普遍认为，除了是首届华人港督热门人选外，周小平很可能会兼任首届台督。</p>
-<p>2015年年底，团派重要组织——民族复兴青年文化促进会（复青会）领导出访南朝鲜，里面有复青会会长、多位全国青联常委等，周小平仅是复青会执行会长、全国青联委员，在该团成员的级别序列中，前三都排不进。</p>
-<p>但中青网以《周小平带团访问韩国国会》为标题做了大规模报道，看了该报道的篇幅、措辞、以及照片的选用，作为一名老资格的前新闻工作者，我可以负责任地告诉大家，这是接近了东亚第一大国最高领导人的报道规格。</p>
-<p>周小平带团访问韩国国会 李锡云议长接见(图)_新闻频道_中国青年网</p>
-<p>http://news.youth.cn/gj/201511/t20151130_7363892.htm</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14687302512907.jpg?resize=450%2C799" alt="14687302512907" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14687302512907.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14687302512907.jpg?resize=169%2C300 169w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14687302512907.jpg?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></p>
-<p>试问：那些认为周小平同志需要十年才能入常的，不觉得你们自己太保守了么？</p>
-<p><img src="https://i0.wp.com/images.blogchina.com/artpic_upload_v5/578b12c37b944.jpg" alt="" data-recalc-dims="1"></p>
-<hr><p><small>© 五月三十五日 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%87%E4%B8%89%E5%A8%83-%E5%B7%A6%E7%BF%BC%E4%BA%BA%E7%89%A9%E5%BF%97%E4%B9%8B%E8%87%AA%E8%B4%A1%E4%B8%89%E6%9D%B0%E4%B9%8B%E5%B0%8F%E5%B9%B3%E8%B5%9E/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8A%E7%94%98%E5%B2%AD/?category=18271" rel="tag">上甘岭</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E9%9D%92%E5%B9%B4/?category=18271" rel="tag">中国青年</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%A4%AE%E5%B7%A1%E8%A7%86%E7%BB%84/?category=18271" rel="tag">中央巡视组</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%91%A8%E5%B0%8F%E5%B9%B3/?category=18271" rel="tag">周小平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%AD%A3%E8%83%BD%E9%87%8F/?category=18271" rel="tag">正能量</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E4%B8%8A%E7%94%98%E5%B2%AD/?category=18271" rel="tag">网络上甘岭</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E7%BB%9C%E5%AE%A3%E4%BC%A0/?category=18271" rel="tag">网络宣传</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E5%B9%B2%E4%BA%94/?category=18271" rel="tag">自干五</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E8%B4%A1%E4%BA%BA/?category=18271" rel="tag">自贡人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%8A%B1%E5%8D%83%E8%8A%B3/?category=18271" rel="tag">花千芳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%83%AD%E6%95%AC%E6%98%8E/?category=18271" rel="tag">郭敬明</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5-%E4%B8%AD%E5%9B%BD%E4%BA%8C%E5%AD%A3%E5%BA%A6gdp%E6%95%B0%E6%8D%AE%E8%83%8C%E5%90%8E%E7%9A%84%E5%A4%9A%E9%87%8D%E4%BF%A1%E6%81%AF/" target="cdt-mirror">纽约时报 | 中国二季度GDP数据背后的多重信息</a>
-</h2>
-<p><div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/00chinagdp01-articleLarge.jpg?resize=550%2C367" alt="北京一辆公交车上的乘客。中国正在向民众保证，经济正在朝正确的方向发展。" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/00chinagdp01-articleLarge.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/00chinagdp01-articleLarge.jpg?resize=300%2C200 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>北京一辆公交车上的乘客。中国正在向民众保证，经济正在朝正确的方向发展。</p></div>
-<p>上周五，中国通报了二季度的经济增长数据。由于中国是全球经济增长的主要推动力，它们是全世界最受关注的数据之一。但众所周知，中国公布的数据比较可疑。以下是读者应该从周五公布的数据背后看到的信息。</p>
-<p><strong>中国昭告世界：一切正常</strong></p>
-<p>中国二季度国内生产总值同比增长6.7%。</p>
-<p>周五公布的数据显示没必要恐慌。中国的经济在放缓，但速度合理且平稳，与北京的预期完全相符。这个数字与一季度持平，仍是令其他国家忌妒的增长速度。</p>
-<p>当然，中国大事宣扬的GDP数据是最不值得信任的经济指标之一。有名的事例是，现任总理李克强曾说GDP是“人造”数据。一些经济专家称，真实的增长速度远低于公布的数字。</p>
-<p>稍微拉近距离观察，中国的放缓显然是不平衡的。一些领域遭受重创，如采矿和制造业。另一些行业，如电子商务和非传统金融，相对而言是亮点，而一些大城市的房地产市场则充满泡沫。</p>
-<p>中国房地产市场复苏——暂时是这样</p>
-<p>中国上半年的房地产市场投资同比增加6.1%，而1至5月份的增速为7%。</p>
-<p>6月的小幅回落是一个警告，表明在中国房地产市场重现的势头非常不均衡。</p>
-<p>房地产市场的复苏无疑正在帮助支撑全国的增长。中国大致四分之一的经济活动和房地产有关。去年，房地产市场的衰退打击了中国的增长数据，因为投资者担心未售房屋供大于求，特别是较小的城市，于是将资金投入股市。</p>
-<p>这些担忧似乎已一扫而空。随着建筑商变得更加乐观，开发商拿地热情恢复。这也有利于地方政府，它们的开支有相当一部分来自卖地的收入。新住宅销量和开发商的开工项目数量也强势反弹。</p>
-<p>问题是，房地产市场复苏的可持续性怎么样。深圳和上海等富裕城市的房价上涨速度，让人想起了另一个时代的网络公司股票。如果房地产市场成为中国的另一个泡沫，那么它可能无助于抵消中国众多工厂的急剧放缓。</p>
-<p><strong>工厂依然举步维艰</strong></p>
-<p>中国6月的工业生产同比增长6.2%，比5月份加快0.2个百分点。</p>
-<p>中国的很多传统重工业领域依然举步维艰，这正在拖累整体经济。尽管6月的数据出现了小幅上升，但工业生产数据表明，中国持续了六年的制造业减速仍看不到触底的迹象。</p>
-<p>中国的僵尸工厂——很多属于国有或获得了国家的支持——依然在大量生产无人购买的商品。海外需求疲软是另一个问题，今年出口依然在收缩。</p>
-<p>可能会有苦尽甘来的时候。如果能重获定价权，工厂可能会得到极大的提振。工厂定价数据表明，在苦熬了四年后，通货紧缩似乎终于开始减缓。</p>
-<p>但更大的希望是，消费需求能取代传统工业，成为中国经济的主要推动力。</p>
-<p><strong>消费者正在休息吗？</strong></p>
-<p>6月，中国零售额同比增加10.6%。</p>
-<p>乍一看，中国消费者的确表现得像是购买力在增加，因为6月的数据同5月的相比有所改善。但一旦排除了节假日等季节性扭曲因素，5月的数据是自2003年急性非典型性肺炎(SARS)爆发以来最低的。</p>
-<p>看好中国的人往往会把电子商务扩张迅速作为中国最亮的增长点之一。周五公布的数据显示，上半年在线销售额增加27%。但这依然远低于一年前的增长速度。看空中国的人则认为，在线购物平台只是在蚕食传统百货商店的销售额。</p>
-<p><strong>政府开支救场</strong></p>
-<p>上半年，政府固定资产投资增加23.5%，民间投资增速降至2.8%。</p>
-<p>曾是中国最大的投资增长引擎的民间投资急剧下滑。这本来会严重影响就业、工资和整体经济的稳定性。但政府大举介入，增加政府投资。</p>
-<p>然而，多个迹象表明，因为新建的基础设施工程和其他项目不能产生过去几年那样的经济回报，北京正在收紧开支。此外，这种投资增长是受了一股愈演愈烈的信贷狂潮的推动。新增银行贷款今年急速增加，让人愈发担心中国在未来会因此受到痛苦的惩罚。</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BA%BD%E7%BA%A6%E6%97%B6%E6%8A%A5-%E4%B8%AD%E5%9B%BD%E4%BA%8C%E5%AD%A3%E5%BA%A6gdp%E6%95%B0%E6%8D%AE%E8%83%8C%E5%90%8E%E7%9A%84%E5%A4%9A%E9%87%8D%E4%BF%A1%E6%81%AF/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/gdp/?category=18271" rel="tag">GDP</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/?category=18271" rel="tag">中国经济</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9C%B0%E6%96%B9%E6%94%BF%E5%BA%9C/?category=18271" rel="tag">地方政府</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD/?category=18271" rel="tag">基础设施</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%88%BF%E4%BB%B7/?category=18271" rel="tag">房价</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%88%BF%E5%9C%B0%E4%BA%A7/?category=18271" rel="tag">房地产</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF/?category=18271" rel="tag">经济增长</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%8F%E6%B5%8E%E6%8C%87%E6%A0%87/?category=18271" rel="tag">经济指标</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%87%91%E8%9E%8D/?category=18271" rel="tag">金融</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%93%B6%E8%A1%8C/?category=18271" rel="tag">银行</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%93%B6%E8%A1%8C%E8%B4%B7%E6%AC%BE/?category=18271" rel="tag">银行贷款</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -855,7 +868,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/gdp/?category=1827
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -865,5 +878,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/gdp/?category=1827
                 <td></td>
                 
         
-        <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
