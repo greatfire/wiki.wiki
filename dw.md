@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JTwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：不出预料的裁决</a>
+</h2>
+<p>
+<p>
+<strong>德国之声：请问你们对今天裁判结果有甚麽看法</strong><strong>? </strong><strong>现在心情如何</strong><strong>?</strong></p>
+<p>
+罗冠聪：判决前对各方面的结果都作了预测及评估。因此今天是抱着平常心去面对裁决。反倒昨晚却很晚才休息，因为晚上接到冯敬恩(港大学生会前会长因为今年一月二十六日参与围堵校委会会议行动，在周三晚九时被警方拘捕) 被捕的消息, 于是跑去声援。其实, 由参与社运一天开始, 已经作了最坏地步的心理准备，即可能有一天要入狱。坦白说, 由检控到今天裁决, 压力也真不少, 因为要面对身边家人朋友的担忧, 他们担心我订罪记录（俗称留桉底）, 担心我前途等…。我惟有盼望他们能多谅解。</p>
+<p>
+周永康：我也有心理准备会罪成的。我的心情完全可以用愉快去形容。因为这个桉件本来在去年六月审理，一直拖到现在, 终于有一个结果,，身边一直担忧着我的人, 对我来说形成一股力压力，今天的结果起码是一个交待。对于留有案底，其实也没有什么忧虑, 因为这是一个政治案件，因政治案件被迫留有案底, 相信大家也明白是怎么一回事，将来找工作也不会到政府或公营机构去了, 所以不会影响人生的路向。</p>
+<p>
+<strong>德国之声：预计</strong><strong>8</strong><strong>月</strong><strong>15</strong><strong>日的判刑会重吗</strong><strong>? </strong><strong>有机会被判入狱吗</strong><strong>? </strong><strong>会否考虑上诉</strong><strong>?</strong></p>
+<p>
+周永康：我的看法是，这个其实是政治问题，政治的败坏，政府的失当，却委托法庭去按程式处理。如果判刑很重, 如被判入狱一段长时间, 其实变相帮了民主派9月份立法会选举中起了助选的推动作用; 而判入狱短时间也没此必要吧, 再加上没有前案例参考, 所以判入狱的机会可能不会太大。到8月15日正式判刑, 会再和律师商量, 是否作出上诉。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19419679/18195486" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18195486_404,00.jpg" alt="Hongkong Proteste 16.01.2015" title="黄雨伞成为香港公民运动的标志"></a>
+<p>黄雨伞成为香港公民运动的标志</p>
+</div> <p>
+<strong>德国之声：罗冠聪</strong><strong>, </strong><strong>你已经报名参选</strong><strong>9</strong><strong>月份立法会选举</strong><strong>, </strong><strong>今次判刑对你参选会否造成影响</strong><strong>?</strong></p>
+<p>
+罗冠聪：其实这个案件本来是去年六月中审理的，但一些推延到今天。早前考虑出选, 是基于民主运动一个新的一个转向，也是自己对社运的抱负与承担。因此。8月15日的判刑, 如刑期影响到参选工作及资格，就一定申请上诉。判刑并不会阻此我对推动民主运动的决心。</p>
+<p>
+<strong>德国之声：周永康</strong><strong>, </strong><strong>你</strong><strong>9</strong><strong>月份便前往英国继续攻读硕士课程</strong><strong>, </strong><strong>判刑会否影响你学业</strong><strong>?</strong></p>
+<p>
+周永康：如果判社会服务令或感化令等，会有一定完成年期，我应该隔几个月便会回香港的, 因此我相信, 法庭判刑也会考虑具体执行的操作问题。</p>
+<p>
+<strong>德国之声：将来完成学业后</strong><strong>, </strong><strong>还会重投或积极与社运吗</strong><strong>?</strong></p>
+<p>
+周永康：短期内, 对社会政治议题，我还是会关注及倡议的。未来对整个香港政制，我仍然会持续留心观察，发表意见的。</p>
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JTpu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一万五千名抗争者</a>
 </h2>
 <p>
@@ -173,7 +211,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTG0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁后 北京展现灵活迹象？</a>
 </h2>
@@ -214,7 +252,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTEC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉嫌参与尼斯案５人接受庭审</a>
 </h2>
@@ -300,7 +338,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JT9L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：伊斯兰化“孤狼”危险性究竟有多大？</a>
 </h2>
@@ -1304,43 +1342,6 @@ rechts
 题目为"多特蒙德中国行 小将金特尔缺席"（ BVB hebt ohne Ginter zur China-Tour ab）的文章指出，对多特蒙德队营销总监克拉默（Carsten Cramer）来说，比赛并不是唯一重要的事情："不仅对德甲来说亚洲是紧要的市场，对多特蒙德队来说这里也十分重要，我们已将这个地区定义为目标市场。"长年活跃在亚洲地区的两大赞助商赢创工业集团（Evonik）和彪马（Puma）将会给这支球队提供这方面的协助。</p>
 <p>
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德联邦女议员因伪造履历辞职</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在《西德意志汇报》记者坚持不懈的追查下，联邦议院的社民党议员佩特拉·辛茨（Petra Hinz）终于承认，自己所公开的履历很大一部分并不属实。</p>
-<p>
-辛茨于周三下午通过律师表示，已向联邦议长拉莫特通告辞职一事，只待找到合适的日期正式声明辞去议员一职。</p>
-<p>
-丑闻曝光后，辛茨面临了来自党内的巨大压力。她原属的社民党埃森支部对这一丑闻表态，要求辛茨立即放弃议员席位。埃森市社民党支部负责人、北威州司法部长库查蒂（Thomas Kutschaty）周三表示，他期待辛茨立即响应这一要求。他说："佩特拉·辛茨30年来一直在用虚假的履历欺骗我们，让所有人都极为震惊。"</p>
-<p>
-联 邦议院社民党党团也要求辛茨做出一切努力，减少这一丑闻对社民党及其个人和周围同事的损害。该党议会事务负责人兰布莱希特（Christine Lambrecht）表示，将同辛茨谈话商讨下一步对策。兰布莱希特说，党团同仁对辛茨承认履历作假感到震惊和失望。"恰恰在社民党，我们看重的不是一个 人的学历和文凭，而是他是否能赢得信任。"</p>
-<p>
-此前，辛茨通过律师表示，她不仅没有在大学读过法律专业，也没有通过国家考试，甚至没有参加获取大学入学资格的毕业考试（Abitur）。而这些不实信息都刊登在联邦议院官方网页及议会手册里有关辛茨的个人介绍中。</p>
-<p>
-律师的声明称，时隔多年，辛茨已经无法确认，当时是什么样的原因促使她在自己的学历上作假，并在此基础上进一步谎称其具有法律学历和相关的职业经历。</p>
-<p>
-现年54岁的辛茨2005年当选联邦议员。联邦议院官方网页上辛茨的个人简历显示，她1985到1995年间在大学攻读法律专业并通过了两次国家考试。此后作为自由职业者从事与法律有关的咨询工作。</p>
-<p>
-辛茨通过律师向她的工作人员、朋友、与她共事过的人和所有"信任过她的人"以及广大公众表示道歉。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19414440/19413430" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413430_401,00.jpg" alt="Deutschland Screenshot von SPD-Bundestagsabgeordnete Petra Hinz" title="德国联邦议院官方网页上辛茨的个人简介"></a>
-<p>德国联邦议院官方网页上辛茨的个人简介</p>
-</div> <p>
-就在承认自己履历作假的前一天，辛茨刚刚宣布，不再参加明年9月的联邦议院选举。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
