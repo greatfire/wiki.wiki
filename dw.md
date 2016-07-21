@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JTy1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">紧急状态令后土耳其再公布新举措</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）土耳其议会通过了该国总统埃尔多安提出的为期3个月的紧急状态令。土耳其议会议长卡赫拉曼（Ismail Kahraman)表示，550名议员中有346人对紧急状态令表示赞成，其中包括反对党议员。执政党正义发展党（AKP）占有317个议席。</p>
+<p>
+逾6万土耳其公务人员被停职或被逮捕，该国政局依旧动荡。在宣布了紧急状态令后，土耳其政府宣布暂时中止欧洲人权公约。欧洲人权公约的一名发言人在斯特拉斯堡委证实，安卡拉根据人权公约第15条向欧洲委员会秘书长告知了这个消息。</p>
+<p>
+巴黎系列恐袭后，法国也曾暂停欧洲人权公约的部分条款。这份公约的第15条允许缔约国在战时或其他威胁到国家存亡的重大紧急状态，并且该国的局势绝对有必要采取这种措施的情况下，可以暂时中止权利。</p>
+<p>
+奥地利外长奥地利外长库尔茨（Sebastian Kurz）召见土耳其大使，请其告知土耳其的发展。比利时也同样召见了土耳其大使，因为他曾指责一名议员与土耳其政变有关联。</p>
+<p>
+德新社指出，虽然实施了紧急状态令，伊斯坦布尔看上去与往日并无两样。街道上没有增现安全力量。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19419765/19414795" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19414795_404,00.jpg" alt="Türkei - Nationaler Sicherheitsrat trifft sich unter Präsident Erdogan" title="大多数德国人认为应结束与土耳其的入盟谈判"></a>
+<p>大多数德国人认为应结束与土耳其的入盟谈判</p>
+</div>
+<p>在紧急状态下，埃尔多安能够在很大程度上通过政令施政。他的命令具有法律效力。他可以向部门施令，实施宵禁、禁止集会或是审查媒体报道。虽然这些指令还需议会的通过，不过因为AKP议员占据多数，因此得到通过属意料之中。</p>
+<p>
+埃尔多安的紧急状态令招致了来自欧盟的批评。不过这名土耳其总统发出反驳，表示，有欧盟国家在形势不如土耳其紧急的情况下实施了紧急状态令，对这些国家举措态度沉默的人"全然没有权利批评土耳其"</p>
+<p>
+上周五晚间，土耳其部分军人发动政变未遂后，该国出现了大规模、广泛地解职、逮捕等"清洗行动"。大多数德国人因此认为应结束与土耳其的入盟谈判。德国民调机构Emnid受《焦点》杂志委托进行的调查显示，75%的被访人认为应中止与安卡拉的入盟谈判。</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JTwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：不出预料的裁决</a>
 </h2>
 <p>
@@ -1192,157 +1227,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JShJ?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：避之不及的"梦想之地"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"许多中国人这个礼拜三知道了维尔茨堡市在哪里：火车上被阿富汗难民严重砍伤的4名乘客来自香港，远在德国的这起袭击案也因此牵动了中国民众的目光。"《法兰克福汇报》本周三（7月20日）发表的一篇文章开篇这样写道。</p>
-<p>
-作者接着写道，这起事件在中国引起了广泛的讨论，许多人对赴欧洲旅游的安全性提出质疑。有网友在新浪微博写道："自从难民潮涌向欧洲，我觉得恐怖不会停止……法国，德国--将来欧洲各地都将出现恐袭。"</p>
-<p>
-作者Hendrik Ankenbrand指出，昨天公布的一份关于中国人境外旅游的调查显示，在未来欧洲将会流失更多游客："全球酒店预订网站Hotels.com发布《中国游客境外旅游调查报告》（Chinese International Travel Monitor 2016）显示，中国游客选择出游目的地考虑的首要因素就是安全。18%的被访者认为，目的地国是否有偷窃、抢劫或者是恐袭危险十分重要。"</p>
-
-<div class="col2">
-<div class="group">
-
-<div class="standaloneWrap">
-
-<div class="imgTeaserM video" data-media-id="19410368">
-<div class="mediaItem" data-media-id="19410368">
-
-<input type="hidden" name="player_type" value="video"><input type="hidden" name="stream_file" value="1"><input type="hidden" name="is_old" value="false"><input type="hidden" name="file_name" value="vdt_zh/2016/bchi160719_002_attacke_01v_sd"><input type="hidden" name="file_duration" value="111"><input type="hidden" name="display_date" value=""><input type="hidden" name="media_title" value="17岁阿富汗难民在德行凶"><input type="hidden" name="media_id" value="19410368"><input type="hidden" name="linked_title" value=""><input type="hidden" name="preview_image" value="https://tvdownloaddw-a.akamaihd.net/stills/images/vdt_zh/2016/bchi160719_002_attacke_01v.jpg"><div class="teaserImg">
-<a href="javascript:void(0);" accesskey="v" class="videoAnker" rel="nofollow">
-<div class="videoContainer" rel="dynamic videoData for javascript"></div>
-</a>
-
-<div class="customPlayBtn">
-<div class="playBtnImgBox"></div>
-<span class="playBtnText">观看视频</span>
-<span class="right">01:51</span>
-</div>
-
-</div>
-
-<div class="teaserContentWrap share" style="display:none;">
-<div class="buttons">
-<span class="button right closeShare"></span>
-</div>
-<div class="shareInfo">
-<h4>分享</h4>
-<h2>17岁阿富汗难民在德行凶</h2>
-<p>
-<span dir="ltr">
-<a dir="ltr" class="icon fb" target="new" rel="nofollow" href="http://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fwww.dw.com%2Fp%2F1JRWS%3Ffb" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'facebook')">Facebook</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon twitter" target="new" rel="nofollow" href="https://twitter.com/intent/tweet?source=webclient&text=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6+http%3A%2F%2Fdw.com%2Fp%2F1JRWS%3Ftw&via=dw_chinese" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'twitter')">推特</a>
-</span>
-<span dir="ltr">
-<a dir="ltr" class="icon google" target="new" rel="nofollow" href="https://plus.google.com/share?hl=zh&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-google%252B-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'google')">Google+</a>
-</span>
-
-<span dir="ltr" class="share_whatsapp" style="display: none;">
-<a dir="ltr" class="icon share whatsapp" target="new" rel="nofollow" href="whatsapp://send?text=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%20-%20%7B2%7D%20http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Whatsapp-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'whatsapp')">Whatsapp</a>
-</span>
-
-<script type="text/javascript">
-$(document).ready(function(){
-if (typeof WURFL === 'object') {
-if ((WURFL.is_mobile && WURFL.complete_device_name.indexOf('Apple') !== -1) || (WURFL.is_mobile && navigator.userAgent.indexOf('Android') !== -1)) {
-$('.share_whatsapp').show();
-}
-}
-});
-</script><span dir="ltr" class="share_tumblr">
-<a dir="ltr" class="icon share tumblr" target="new" rel="nofollow" href="http://www.tumblr.com/share/link?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Tumblr-sharing&name=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6&description=%7B2%7D" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'tumblr')">Tumblr</a>
-</span>
-
-
-
-<span dir="ltr" class="share_qzone">
-<a dir="ltr" class="icon share qzone" target="new" rel="nofollow" href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Qzone-sharing" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'qzone')">Qzone</a>
-</span>
-
-
-
-<span dir="ltr" class="share_weibo">
-<a dir="ltr" class="icon share weibo" target="new" rel="nofollow" href="http://service.weibo.com/share/share.php?url=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Weibo-sharing&title=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'weibo')">Weibo</a>
-</span>
-
-
-
-<span dir="ltr" class="share_renren">
-<a dir="ltr" class="icon share renren" target="new" rel="nofollow" href="http://share.renren.com/share/buttonshare.do?link=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Renren-sharing&title=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'renren')">Renren</a>
-</span>
-
-
-
-<span dir="ltr" class="share_douban">
-<a dir="ltr" class="icon share douban" target="new" rel="nofollow" href="http://www.douban.com/recommend/?url=%7Bhttp%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Douban-sharing%7D&title=%7B17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%7D&v=1&r=1" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'douban')">Douban</a>
-</span>
-
-
-
-<span dir="ltr" class="share_kaixin">
-<a dir="ltr" class="icon share kaixin" target="new" rel="nofollow" href="http://www.kaixin001.com/repaste/share.php?rurl=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Kaixin-sharing&title=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'kaixin')">Kaixin</a>
-</span>
-
-
-
-<span dir="ltr" class="share_digg">
-<a dir="ltr" class="icon share digg" target="new" rel="nofollow" href="http://digg.com/submit?phase=2&url=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Digg-sharing&title=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'digg')">Digg</a>
-</span>
-
-
-
-<span dir="ltr" class="share_newsvine">
-<a dir="ltr" class="icon share newsvine" target="new" rel="nofollow" href="http://www.newsvine.com/_wine/save?popoff=1&u=http%3A%2F%2Fwww.dw.com%2Fzh%2F17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6%2Fav-19410368%3Fmaca%3Dzh-Newsvine-sharing&tags=&blurb=17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6" onclick="DWDE.socialMediaTagging.executeAtInternetTracking('4', '17%E5%B2%81%E9%98%BF%E5%AF%8C%E6%B1%97%E9%9A%BE%E6%B0%91%E5%9C%A8%E5%BE%B7%E8%A1%8C%E5%87%B6', '19410368', '18', 'newsvine')">Newsvine</a>
-</span>
-
-
-</p>
-<p><strong>固定链接</strong> http://dw.com/p/1JRWS</p>
-</div>
-</div>
-<div class="teaserContentWrap information">
-<h2>17岁阿富汗难民在德行凶</h2>
-</div>
-</div>
-</div>
-
-</div>
-
-</div>
-</div>
-<p>有网友发出不要去欧洲旅游的警告，还有网民在尼斯恐袭后写道："对我来说，原本尼斯是全球最值得去的地方之一。这场恐怖袭击打乱了我的假期安排。"</p>
-<p>
-题目为"中国对赴欧洲旅游愈发担忧"（In China wächst die Angst vor Reisen nach Europa）的文章指出，迄今为止，欧洲是中国人的梦想之地："一提到欧洲，许多中国人眼前便浮现出英国、德国和法国的浪漫古堡。对环境恶化的中国来说，欧洲意味着优美的自然风景。此外，欧洲也是购买奢侈品的好去处。"</p>
-<p>
-文章接着话锋一转："巴黎、布鲁塞尔、尼斯、德国种种恐怖袭击的新闻，尤其是可看到出现坦克的伊斯坦布尔街头照片，就连国际化的中国年轻人也突然将欧洲视为一个危险的地方。"</p>
-<p>
-作者在文章末尾写道："从希腊债务危机开始时，中国的许多观察人士就将欧盟视为一个失败的项目。去年德国艾伯特基金会（Friedrich-Ebert-Stiftung）在上海组织了一次中德专家讨论会，讨论的内容是，中国如何从欧洲、尤其从德国二战后的缓和政策中借鉴经验处理中日之间的紧张关系。不过中方团队向欧洲政治专家提出的第一个问题与日本全然无关，而是关系到德国：欧洲项目失败什么时候将成定局。"</p>
-<p>
-德甲劲旅访华</p>
-<p>
-而体育杂志《踢球者》则关注到"多特蒙德"的中国之行。文章写道："本周三晚上，多特蒙德队将开启今年第二次亚洲之行。22岁的后卫金特尔（Matthias Ginter）因病不得不临时取消此行。"</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19414885/19202213" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19202213_404,00.jpg" alt="Deutschland DFB Pokal Halbfinale Hertha gegen BVB"></a>
-
-</div>
-<p>作者接着简单介绍了一下球队的行程："这支德甲劲旅将在中国参加2016国际冠军杯中国赛，与两个英超俱乐部举行比赛。他们将在上海与曼联一决胜负，之后将会在回程的前一天，7月28日在深圳大战曼城。"</p>
-<p>
-题目为"多特蒙德中国行 小将金特尔缺席"（ BVB hebt ohne Ginter zur China-Tour ab）的文章指出，对多特蒙德队营销总监克拉默（Carsten Cramer）来说，比赛并不是唯一重要的事情："不仅对德甲来说亚洲是紧要的市场，对多特蒙德队来说这里也十分重要，我们已将这个地区定义为目标市场。"长年活跃在亚洲地区的两大赞助商赢创工业集团（Evonik）和彪马（Puma）将会给这支球队提供这方面的协助。</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
