@@ -17,6 +17,145 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSzt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华北暴雨 北京一日两次拉响橙色预警</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国民政部周四（7月21日）公布的数字，近日北方各省的暴雨已造成至少75人死亡或失踪。今年上半年，洪水灾害在全国已造成576人死亡或失踪。</p>
+<p>
+据新华社报道，本轮强降雨过程导致河北、山西、山东、河南、陕西、甘肃６省３５市１３１个县（市、区）１７３．１万人受灾， ６．８万人紧急转移安置，农作物受灾面积９５．６千公顷，其中绝收３．７千公顷；直接经济损失８．４亿元。</p>
+<p>
+法新社报道，暴雨还使中部地区多条河流的水位上涨，威胁到堤坝安全。政府已动员军队和重型设备加固、修补堤坝。</p>
+<p>
+中国国家主席习近平周三强调，当前防汛抗洪抢险救灾形势非常严峻、任务非常繁重。他要求各有关地区、部门密切配合、通力合作，做好防汛抗洪抢险救灾工作。对工作失职造成重大人员伤亡和财产损失的要依法追责。</p>
+<p>
+２０日，北京遭遇今年入汛以来最大暴雨袭击。当局先后两次提高预警级别至暴雨橙色预警。至２０日下午，受强降雨影响，北京的公交、地铁、航班、列车均不同程度受到影响。中心城区一度断路１７条，地铁４号线、大兴线等部分站点停运。据法新社报道，北京有数百个航班及列车车次因恶劣天气被取消。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="北方暴雨，处处“看海”" data-id="19413792" data-date="20160720" data-datetime="201607200942">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413764_303,00.jpg" alt="China Überschwemmung in Peking" title=" “帝都”看海">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>北方暴雨，处处“看海”</h4>
+<h2> “帝都”看海</h2>
+<p>周一（7月19日）北京天降大雨，中央气象台发布蓝色预警。周二更是升级发布暴雨橙色预警信号。据报道，20日，北京南站的京津城际列车全部停售车票。首都机场取消195架次班航班。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413777_303,00.jpg" alt="China Überschwemmung in Peking" title="隧道积水">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>北方暴雨，处处“看海”</h4>
+<h2>隧道积水</h2>
+<p>大雨导致北京多个隧道出现积水，其中也包括西客站隧道。在中国大陆，暴雨预警信号分四级，分别以蓝色、黄色、橙色、红色表示，其中红色预警信号为最高级。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" border="0" src="http://dw.com/image/0,,19413761_7,00.jpg" alt="China Überschwemmung in Yuncheng" title="入汛以来的最强降雨">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>北方暴雨，处处“看海”</h4>
+<h2>入汛以来的最强降雨</h2>
+<p>除了北京外，山西、河南、河北、山东等地也迎来大范围暴雨或大暴雨天气。这是2016年入夏以来，华北、黄淮等地出现的最强降雨。图为山西省会太原。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413748_303,00.jpg" alt="China Überschwemmung in Taiyuan" title="城区变“海洋”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>北方暴雨，处处“看海”</h4>
+<h2>城区变“海洋”</h2>
+<p>在山西省的太原、运城（图）等地，一些路段出现严重积水，远看上去，似乎城区变成了海洋。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413745_303,00.jpg" alt="China Überschwemmung in Handan" title="汽车变“小船”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>北方暴雨，处处“看海”</h4>
+<h2>汽车变“小船”</h2>
+<p>河北邯郸（图）周二清晨发布了暴雨红色预警，汽车被泡、房屋被淹。据中国媒体报道，截至下午17时，邯郸部分地区降雨量超200毫米。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413740_303,00.jpg" alt="China Überschwemmung in Peking" title="“看海”也是警示">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>北方暴雨，处处“看海”</h4>
+<h2>“看海”也是警示</h2>
+<p>面对暴雨，很多民众保持了乐观态度，称欢迎来“看海”。同时也有声音质疑城市的排水系统，称老百姓站在窗口就能看海，是一种警示。</p>
+<p class="author">
+作者: 王凡
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> 
+<p>
+<b>看故宫与"看海"</b></p>
+<p>
+面对道路积水、城市被淹，北京居民戏称为"看海"。一些网友在此对北京对降水天气的承受能力发出感叹："一场雨瘫痪了一座城市，这座城市叫首都。""一场暴雨，就能让一个城市的排水系统彻底瘫痪。跟某些国家牛逼的地下管道排水系统比起来，我们总是不能防患于未然。"</p>
+<p>
+同时一组北京故宫在雨后的照片在网上被广为转载，图片显示占地面积巨大、建筑院落繁多的皇家宫殿建筑群没有积水。这也让网友大呼："如今科技如此发达，连几百年前的排水系统都无法超越！"</p>
+<p>
+也有外地网民揶揄北京人："你这才下多久，这样大的雨，武汉下了快一个月。知道武汉雨有多大，看还有没有人喷武汉，这帝都排水系统可比武汉不差吧，办了奥运会的地方。下暴雨照样淹成狗。"</p>
+<p>
+为缓解险情开闸泄洪的做法也受到质疑："北方的暴雨虽然已经停止了，到时上游的水库还在泄洪，为了保天津，保石家庄，就要牺牲这些以土地为生的农民，宁晋的洪水灾情依然严峻，河水猛涨，我们的家园依旧处在危险之中，要怪就怪自己是农民，不然也不会什么危险都由我们承担。"</p>
+<p>
+也有人在寻找深层次的原因："泄洪区本来就不应该有人住的，可是当地政府监管不利，总有人在国家划定的泄洪区定居下来甚至建工厂和经济区，也没有人去阻止，最后要开闸泄洪，责任也不知道算谁头上了。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSyq?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">巴伐利亚州内政部长呼吁加强边境检查</a>
 </h2>
 <p>
@@ -86,7 +225,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSqI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府对土耳其政局表示忧虑</a>
 </h2>
@@ -1097,66 +1236,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSRT?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国的“惨淡景象”与“唯一的选择”特朗普</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）共和党人为何描绘出这样一幅惨淡的景象呢？是否真的如此呢？</p>
-<p>
-共和党全国委员会主席普里布斯（Reince Priebus）称，美国处于"困难时期"。其他人的措辞更为激烈。他们说，美国人生活在恐惧中。美国不再受到世界的尊重。</p>
-<p>
-阿拉巴马参议员塞申斯（Jeff Sessions）称，美国处于"经济灾难中"。艾奥瓦参议员恩斯特（Joni Ernst）称："盟国看到我们从世界领袖的位置上退缩。"</p>
-<p>
-<b>事实是否如此？</b></p>
-<p>
-美国的确经历一些困难，但比大多数国家都处境更好。甚至在恐怖袭击的风险上，美国遭受恐袭的可能性都远低于欧洲或者中东。</p>
-<p>
-今年5月，美国失业率降至2007年11月以来的最低水平。奥巴马总统2008年就职。其任内大部分时间里，经济在增长，但中产阶级受到冲击。家庭平均收入在增加，不过，其原因在于最富有的10%的美国家庭收入增加。</p>
-<p>
-尽管如此，美国的经济表现仍优于多数发达国家。去年，美国经济增长率为2.4%，相形之下，日本为0.5%，英国为2.2%，欧元区为1.7%。中国经济增长率高于美国，但美国要富有得多：去年的人均经济产出为56000美元，中国为7900美元。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19413903/19413437" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413437_401,00.jpg" alt="USA Nominierung von Donald Trump bei der Republikanischen Konvention in Cleveland" title="“让美国再次伟大”"></a>
-<p>“让美国再次伟大”</p>
-</div> 
-<p>
-<b>美国人怎么看？</b></p>
-<p>
-答案是复杂的。尽管2006年对奥巴马工作的认可度是积极的，但美国人仍十分焦虑。美联社新近的调查发现，五分之四的美国选民认为，美国走向错误的方向。坏消息也似乎连绵不断：奥兰多枪击案、警察遭枪杀、黑人死于警察暴力执法。</p>
-<p>
-<b>政治逻辑</b></p>
-<p>
-美国人的焦虑心理，或许帮助了特朗普的选战。</p>
-<p>
-通常，党代会的目的也是帮助候选人向平日不关注政治的美国人介绍自己。但特朗普已经是家喻户晓的人物，当然，要改变选民对他的观点，也更困难。与希拉里·克林顿不同：克林顿是在奥巴马执政的基础上继往开来，特朗普则塑造出不同于主流政客的形象。倘若美国选民真的认为，情况太糟了，美国必须有剧烈的改变，那他们很可能会选择这位口气强硬的亿万富翁。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19413903/19413423" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413423_401,00.jpg" alt="USA Nominierung von Donald Trump bei der Republikanischen Konvention in Cleveland" title="共和党党代会"></a>
-<p>共和党党代会</p>
-</div> 
-<p>
-<b>历史的比较</b></p>
-<p>
-同一政党执掌白宫两届任期后，通常会定性为执政失败。2008年就任总统时，奥巴马表示："我们那么热爱这个国家，不能让今后四年宛如昨夜的样子。"里根1980年任总统时，也是在一片经济与国际困境中。但奥巴马和里根的口号都是积极乐观的：奥巴马是"希望与改变"，里根是把美国建成"山巅上的光辉之城"。</p>
-<p>
-特朗普的语调则与尼克松有相像之处。尼克松就职时说，美国今天处在困难中，战争结束遥遥无期，经济失去控制。特朗普的口号"让美国再次伟大"听上去是乐观的。但言下之意是，现在的美国不再是胜利者。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
