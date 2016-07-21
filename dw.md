@@ -17,6 +17,38 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德火车袭击案两伤者仍有危险但“总体稳定”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）维尔茨堡大学医院周四（7月21日）向外界告知，火车袭击案四名受害者中的两人仍有生命危险，但状况“总体稳定”。第三名受害者的状况已于周三稳定下来，脱离生命危险。第四名受害者仅在此前短时间内有过生命危险。据德新社消息，仍有生命危险的两人是这个香港家庭中62岁的父亲和女儿30岁的男友。医院方面表示，两人中有一人的状况“谨慎乐观”。此外，在袭击案中受伤的一名51岁女性路人也在维尔茨堡接受治疗，也已脱离生命危险。<br><br>
+这个家庭中26岁的女儿迄今在纽伦堡医院接受治疗，将于周四或周五转院至维尔茨堡，以便与家人团聚。这个家庭的多名亲属已从香港赶至维尔茨堡大学医院。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19413743/19409342" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409342_401,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg"></a>
+
+</div>
+<p><br><br>
+此前据香港《经济日报》报道，周一（7月18日）晚间在德国南部维尔茨堡地区区间火车上被一名 难民严重砍伤的香港游客一家姓邱。没有跟随家人赴德旅行的邱家长女Sylvia及女婿，在袭击案中受伤严重的邱家女儿男友的家人已经到达德国南部。<br><br>
+据周三的信息，受伤的4人分别被送往3家医院抢救。两名男性伤者头部都存在严重出血的问题，情况危殆。女性伤者虽无生命危险，但伤势也相当严重。<br><br>
+邱家随同旅行的17岁儿子身体无恙，但是因为目睹家人遭袭的一幕，情绪尚未得到平复。<br><br>
+《经济日报》报道称，邱姓一家人在英国出席了亲友的婚礼后前往德国旅游，不料在德国南部乘坐火车时遭袭。据报道，邱父和小女儿的男友一同奋力抵抗，试图制服歹徒。在打斗的过程中，两人头部、颈部、腹部及手臂均被砍伤，血流如注。<br><br>
+行凶的难民逃跑时被警方击毙。<br><br>
+周二（7月19日），香港行政长官梁振英对维尔茨堡火车袭击事件表示谴责。据香港特别行政区政府发表的新闻公报中所述，行政长官对事件造成港人受伤表示难过，并对伤者及家属致以慰问。<br><br>
+德国总理默克尔周三在柏林对袭击发出谴责，称这是“不可思议的残酷行为”。她也对警方致谢，感谢他们“竭尽全力阻止更多的人受到伤害。”<br><br>
+她也向受害者表示慰问：“我们真心希望他们能早日恢复健康。”</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JT3X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">共和党党内之争：克鲁兹拒绝支持特朗普</a>
 </h2>
 <p>
@@ -468,7 +500,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其宣布实施为期3个月的紧急状态</a>
 </h2>
@@ -1247,79 +1279,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSTk?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：在排斥外来和拒绝现实之间</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E5%B0%94%E8%8C%A8%E5%A0%A1%E7%81%AB%E8%BD%A6%E8%A2%AD%E5%87%BB%E6%A1%88%E8%A1%8C%E5%87%B6%E8%80%85%E7%A9%B6%E7%AB%9F%E4%BD%95%E8%AE%B8%E4%BA%BA%E4%B9%9F/a-19413941" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维尔茨堡火车袭击案行凶者究竟是何许人也？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>维尔茨堡火车袭击案行凶者真实身份可能与其登记难民时的身份存在出入。德国联邦宪法保护局局长强调，不要对所有难民都产生怀疑。 (20.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E5%8D%97%E9%83%A8%E7%81%AB%E8%BD%A6%E8%A2%AD%E5%87%BB%E6%A1%88%E7%94%B7%E6%80%A7%E4%BC%A4%E8%80%85%E5%B0%9A%E6%9C%AA%E8%84%B1%E7%A6%BB%E5%8D%B1%E9%99%A9/a-19413743" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德南部火车袭击案男性伤者尚未脱离危险</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>维尔茨堡火车袭击案受伤港人的家属已经抵达德国，并在香港入境处官员以及中国驻当地使馆人员的陪同下前往医院看望了受伤的亲属。据悉，两名男性伤者仍然在重症监护室，而两名女性伤者的伤势也相当严重。 (20.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BB%B4%E5%B0%94%E8%8C%A8%E5%A0%A1%E8%A2%AD%E5%87%BB%E6%A1%88%E5%87%B6%E5%BE%92%E6%9B%BE%E5%8F%91%E8%87%AA%E7%99%BD%E8%A7%86%E9%A2%91/a-19413360" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维尔茨堡袭击案凶徒曾发自白视频 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>恐怖组织“伊斯兰国”周二（7月19日）发布了维尔茨堡行凶者的自白视频。德国巴伐利亚州内政部证实了该视频的真实性，同时调查人员开始质疑该难民的真实身份。
-(19.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）恐怖主义本身有着清晰的定义，即"通过暴力行为系统性扩散害怕情绪以及畏惧心理"。</p>
-<p>
-按照这个定义，发生在维尔茨堡不远处的刀斧袭击案称不上标准的恐袭案。虽然人们目前已经获知，这名号称17岁的阿富汗男性给"伊斯兰国"的宣传分子发去了同"非穆斯林"进行暴力斗争的视频，不过，"伊斯兰国"即便事后称颂该凶杀事件，但该组织并没有给凶手下达指示，这一背景下，"系统性"这一恐怖行为的特征，是否存在呢？</p>
-<p>
-<b>媒体避免使用"恐袭"概念</b></p>
-<p>
-德国媒体至今基本一致地不把周一晚发生的暴力事件称为"恐袭"，而是"袭击"。后来有报道说这名男子的朋友在阿富汗死亡后，他可能在短短的数天里走上了极端化的道路，之后，媒体又将此次刀斧砍人案称之为"滥杀无辜"。</p>
-<p>
-媒体字面上苛求正确选择定义的做法不是没有问题：受众当中有很大一部份不再信奉这条逻辑。对普通民众而言，越发频繁的大小暴力袭击事件中，其凶手都毫无例外来自同一宗教的这一事实，本身就构成了某种逻辑，即它让我们不得不信。因此许多人平添了恐惧（恐怖行动就此达到了目的）：他们自己也有可能成为极端伊斯兰恐怖行动的受害者。</p>
-<p>
-在恐惧的氛围里，人们的行为将变得不理性，这一点在社交媒体反映得特别明显。维尔茨堡凶杀事件的第二天，社交媒体上许多发言将默克尔总理去年9月向难民敞开边界的决定，说成是所有罪孽的渊源。而没有人注意到，凶手其实于2015年6月已经来到德国申请避难。尼斯、巴黎以及布鲁塞尔发生的恐袭事件的凶手，无一例外都是法国公民或者比利时公民，换言之，问题早已在自己的家里形成。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101358/c-19414044/18376369" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18376369_404,00.jpg" alt="Steiner Felix Kommentarbild App"></a>
-
-</div> <p>
-<b>排斥所有穆斯林对融合于事无补</b></p>
-<p>
-无论人们对敞开边界持怎样的态度，排斥所有生活在这里的穆斯林违背一个自由公民共和国的基本原则。即便仅仅考虑国家安全的因素，促进这一人群融合德国社会也必须卓有成效，对他们排斥对于融合有百害而无一利。像这样的思考对社交网络而言可能过于复杂，那里，对"欢呼欢迎"的不屑，对"赠送泰迪熊"的嘲讽以及对"解体德国"的鄙视，让人亢奋不已。</p>
-<p>
-另一方面，政界的做法同样让人费解。死守"不允许出现的，就不能出现"的信条，只要有人指出凶手都来自同一宗教，这人就会被扣上"纳粹"的帽子，遭到棒喝。即使没有这么严重，至少也会被谴责为"加强右翼党派势力"。或者为凶手癫狂而问心有愧：这个年轻人在逃亡的路上精神受到刺激，因此他的行为是"乱杀无辜"，而不是有目的凶杀，也许之前对其进行治疗就不会酿成今天的杀人案了。德国普通民众对这类表白只能报以无可奈何的摇头叹息。</p>
-<p>
-凶犯被击毙不到两小时，前联邦部长、绿党籍政治家居纳斯特（Renate Künast）在推特上发声，她认为警察射杀了凶犯而不是活捉，是不明智之举。在不明细节、不了解警方执行任务的情况下，凶手成了受害者。网络上对居纳斯特的一片叫骂，她该领教了吧。</p>
-<p>
-在正式的媒体上，这样的发言最多出现在读者来信栏目或者读者评论的空间里，而在社交媒体，它们却满目皆是。自去年秋季以来，德国社会出现了分裂，其程度之深，为数十年来之罕见。德国人不愿想象造成多人死亡的大规模空袭案件，也不愿强调"团结一致使我们强大"的口号。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
 </p>
 <p>
