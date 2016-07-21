@@ -24,7 +24,7 @@
 </h2>
 <p>//@斯韦爵://@蜀黍30:转发微博<br><br>RE: 不知道真假。就算是真的，我看也不过是一条经常当前锋的走狗，这次替主子当了一回背黑锅的断后总兵。<br><img src="http://ww2.sinaimg.cn/large/006unzuUgw1f61u6q9zo9j30bj0d0gnb.jpg"></p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3999794731131692" target="freeweibo-mirror">SPAM 你“饭上”他们了吗？</a>
 </h2>
@@ -66,7 +66,7 @@
 </h2>
 <p>SPAM 经常飞的人都知道累积里程很重要，但这里面有许多隐藏的窍门，知道的人可以迅速涨里程，合理使用规则很必要！艾马，刚看到的这文儿可长知识了…</p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/3999693002109522" target="freeweibo-mirror">SPAM 真够奇葩的了</a>
 </h2>
