@@ -17,6 +17,49 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JT99?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京：共和党莫对中国说三道四</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国共和党代表大会通过的2016年纲领中，涉及与中国有关的问题，多有对北京的指责。 文件中指中国对整个南中国海提出"荒谬的主权要求"，称中共在西藏和新疆继续实行"文化灭绝"政策。</p>
+<p>
+在经济领域，这份共和党文件指责中国"操纵汇率、窃取我们的技术，在一个建立在剽窃基础上的国民经济里，知识产权和版权遭到蔑视。"</p>
+<p>
+有中国网民悉数了共和党文件中所有有关中国的部分，总结称这份最新通过的党纲中，共有21次提到中国（China）这个词，里面"几乎没一句好话"。</p>
+<p>
+中国官方对此也作出回应。外交部发言人陆慷7月20日在例行记者会上，呼吁"有关党派停止无端指责中国、干涉中国内政，多做促进中美互信与合作的事。"他在回答美国共和党新党纲中涉华内容的问题时说："美国无论哪个党派，都应该客观、理性看待中国的发展，正确认识中美关系有关问题。"这是特朗普被共和党正式提名为总统候选人后北京的首次表态。 </p>
+<p>
+此前，特朗普就因其对中国"出言不逊"引发关注。据美国之音报道，特朗普6月28日在宾夕法尼亚州的一次演讲中，提到中国12次。他指责中国操纵汇率、窃取美国商业秘密等"非法行为"。特朗普誓言把中国列为汇率操纵国，并在美国和世贸组织提出针对北京的贸易诉讼。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416611/19416169" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19416169_404,00.jpg" alt="USA Donald Trumps Gestik" title="特朗普的“出言不逊”中国人看在眼里"></a>
+<p>特朗普的“出言不逊”中国人看在眼里</p>
+</div> 
+<p>
+<b>共和党"变脸"？</b></p>
+<p>
+法新社报道分析称，美国和中国分别是全球第一和第二大经济体，相互间贸易关系极为紧密。但在安全和人权领域，两国的立场分歧严重，关系紧张。</p>
+<p>
+中国舆论以往对预计将成为美国民主党总统候选人的希拉里·克林顿持怀疑态度，后者一贯批评中国的法治人权记录。去年中国当局逮捕多名女权活动人士后，克林顿称此举"厚颜无耻"。 </p>
+<p>
+在担任国务卿期间，克林顿强调关注美国在亚洲的新角色，在中国也被视为是为了抑制中国在这一地区影响力的不断增强。 </p>
+<p>
+与此相对，由于共和党传统上更关注经济贸易，加上尼克松任期内与中国实现关系正常化的渊源，共和党被认为更愿意同中国搞好关系。 </p>
+<p>
+但特朗普在竞选中，却把"批中国"作为自己的标志性立场之一，他称中国通过不公平贸易"强奸"美国，还说计划要对中国商品征收45%的惩罚性关税。 </p>
+<p>
+有报道称，今年4月，中国财长楼继伟称特朗普属于"不理性的一类人"，暗示北京对他主导下的共和党的对华发声感到不满。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i> </p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德火车袭击案两伤者仍有危险但“总体稳定”</a>
 </h2>
 <p>
@@ -1225,56 +1268,6 @@ rechts
 联邦议院社民党党团也要求辛茨做出一切努力，减少这一丑闻对社民党及其个人和周围同事的损害。该党议会事务负责人兰布莱希特（Christine Lambrecht）表示，将同辛茨谈话商讨下一步对策。兰布莱希特说，党团同仁对辛茨承认履历作假感到震惊和失望。"恰恰在社民党，我们看重的不是一个人的学历和文凭，而是他是否能赢得信任。"</p>
 <p>
 就在承认自己履历作假的前一天，辛茨刚刚宣布，不再参加明年9月的联邦议院选举。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSTm?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国弃任2017欧盟轮值主席国</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%89%B9%E9%9B%B7%E8%8E%8E%E6%A2%85%E5%B0%86%E4%BD%9C%E5%AE%A2%E6%9F%8F%E6%9E%97%E6%80%BB%E7%90%86%E5%BA%9C/a-19413993" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">特雷莎·梅将作客柏林总理府</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>这是新任英国女首相的首次出国访问：在被任命为英国首相一周后，特雷莎·梅便前往柏林拜访联邦总理默克尔，令柏林人感到高兴。
-(20.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%80%80%E6%AC%A7%E5%A4%A7%E8%87%A3%E6%96%B0%E7%A7%BB%E6%B0%91%E8%B5%B0%E4%BA%BA%E8%80%81%E7%A7%BB%E6%B0%91%E7%95%99%E4%B8%8B/a-19405995" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">退欧大臣：新移民走人，老移民留下</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>英国新退欧大臣戴维斯（David Davis）周日对英国媒体说，新到英国的欧盟移民可能会被遣返回乡，而生活在那里的老移民则可居留下去。 (17.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E6%96%B0%E9%A6%96%E7%9B%B8%E8%AF%B7%E7%BB%99%E6%88%91%E4%B8%80%E7%82%B9%E6%97%B6%E9%97%B4/a-19400181" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">英国新首相：请给我一点时间</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>刚刚上任的英国新首相梅在与德国总理默克尔通电话时表示，英国需要一些时间来准备即将开始的退欧谈判。她对法国总统奥朗德也进行了相似的表态。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）英国政府发言人周三（7月20日）在伦敦表示，首相特雷莎·梅已告知欧盟理事会主席图斯克此事，并表示英国将优先进行退出欧盟的谈判事宜。这名发言人还表示，首相梅向图斯克解释，英国必须首先对退盟谈判进行悉心准备，之后才能启动里斯本条约第50条。图斯克的发言人证实英国放弃接任轮值主席国。</p>
-<p>
-英国原定应于2017年下半年接替马耳他任欧盟轮值主席国，任期半年。2018年将轮到爱沙尼亚和保加利亚。此前曾有欧盟代表提议，由比利时临时代替英国接任2017年下半年的欧盟轮值主席国。因欧盟机构位于比利时首都布鲁塞尔，许多按规定在欧盟轮值主席国举行的会议，可以在布鲁塞尔举行，减少组织上的负担。任欧盟轮值主席国的国家可在任期内对欧盟的议事日程施加影响，与此同时也承担在各成员国之间协调、促进共识的任务。现任欧盟轮值主席国是斯洛伐克。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
