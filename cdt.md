@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,39 @@
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E4%B8%93%E8%AE%BF%E6%9D%9C%E5%AF%BC%E6%AD%A3%EF%BC%9A%E4%B8%8D%E8%83%BD%E9%87%8D%E8%B9%88%E3%80%8A%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB%E3%80%8B%E7%9A%84/" target="cdt-mirror">德国之声｜专访杜导正：不能重蹈《南方周末》的覆辙</a>
+</h2>
+<p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/019416921_30300.jpg?resize=549%2C309" alt="0,,19416921_303,00" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/019416921_30300.jpg?w=700 700w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/019416921_30300.jpg?resize=300%2C169 300w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"><br>
+杜导正（摄于2016年7月19日）</p>
+<p>《炎黄春秋》杂志被上级部门强行接管，原杂志社团队发布停刊声明。这背后有着怎样的故事？这本历经25年坎坷的“敢言”杂志，将来又会有着怎样的命运？93岁的社长、老共产党员杜导正有话要说。</p>
+<p>德国之声：关于《炎黄春秋》杂志的停刊声明，您以及您的同事这两天都反复在说“宁为玉碎、不为瓦全”。为什么要说“玉碎”？</p>
+<p>杜导正：“宁为玉碎、不为瓦全”，这是杂志社内部，以及参与我们写作、编辑、支持我们的老学者、老干部的共同一致声音。先前还曾有过不同的声音，有部分人认为，留得青山在，不怕没柴烧，采取妥协让步的方法，保留住杂志，继续发表我们应该发表的东西。过去多次都是这样的。这一次我作为一个老同志，觉得有点奇怪、有点突然。本来我们运作的还很正常，和我们的领导部门艺术研究院的关系处理的还可以。差不多一年半来，有分歧大家就慢慢讨论、彼此协商、彼此让步，就这样办得还不错。杂志内容、风格也没有发生什么变化，作者、读者以及艺术研究院也都比较满意。</p>
+<p>我一个多月前老伴去世，心情很悲痛，血压两百多，所以6月13日我就住院去了。但是，他们来了个突然袭击，让我们措手不及。这种态度和做法，我觉得很不成体统。所以我也反复说，这就和文化大革命给我的感觉一样。办公室里在正常地工作，突然几个人冲进来，不讲道理，要求你停止工作，还占领你这个地方。所以我实在是没法接受这种情况。然后大家商量了之后，意见一致，认为既然他们要硬来接管，做法又那么野蛮霸道，好比文化大革命，那么我们老同志对此不能接受，感觉受到了侮辱，侵犯了我们最基本的权利。既然大家已经没有退路，那就兵来将挡、水来土掩，以硬碰硬。所以我们最后提出来“宁为玉碎、不为瓦全”。没有妥协的余地，自然就只好“玉碎”了。我们杂志的许多老作者、老学者，都支持我们这样做，一致叫好。</p>
+<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/017935312_700.jpg?resize=549%2C240" alt="0,,17935312_7,00" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/017935312_700.jpg?w=1024 1024w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/017935312_700.jpg?resize=300%2C131 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/017935312_700.jpg?resize=768%2C336 768w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"></p>
+<p>德国之声：这本杂志25年来离不开这些老作者、老学者。那您是不是认为，《炎黄春秋》杂志现在遇到了创刊以来最为困难的时刻？</p>
+<p>杜导正：我个人感觉，这一次来势汹汹，尤其是这一次对方的态度、方法、语言、手段，为25年来从未有过。可以说是最严厉、手段最卑劣的一次。作为一个都快93岁的人，我一听到这个事情，我都发了脾气。我在电话里面和他们说了6个字：“我愤怒、我抗议”。我是老共产党员，我们党里的同志怎么能这样搞呢！这毫无道理，我不能接受。这个事情至今已经八、九天了，对方不讲道理、也不讲法律，就是简单地下命令、采取一些违法的手段。根本不给商量的余地。而原本我们和艺术研究院的关系是有协议书的。我们原先是中华炎黄研究会领导《炎黄春秋》杂志，而现在的领导部门是文化部下属的事业单位艺术研究院。我们从创刊至今25年来，没有向国家要过一文钱。完全就是老干部、老学者有表达自己心声的需求。在这样的条件下，在老干部的支持下，我们办了这本杂志。办得好好的，却有上面某些部门强制性地要我们转移到事业单位下去。然后我们就按照法律，提请行政复议。官司一直打到了新闻出版广电总局。当时的形势是，我们可能会获胜。但是，艺术研究院以及新闻出版总署那边几个领导反复和我谈话，表示“这个事情可以商量、你们挂到艺术研究院下面会更好”。他们讲了许多很好听的话，但我和他们说：“你们这样光私下里许诺不行，得要有个文字的东西。”所以就有了一份把《炎黄春秋》杂志社由炎黄文化研究会转入艺术研究院的正式协议书。这份文件经历了1个多月的谈判，经历了多次来回修改，最后两家都盖了大公章，这可是有法律约束力的。协议书不可以单方面撕毁。可是，这次他们就通知了我们一句话：该协议从某日起失效。这种做法很可笑，完全没有法律知识。</p>
+<p>他们完全不给你商量的余地和时间。上午新闻出版总署和我谈，说离退休干部70岁以后不能在别的单位里担任领导职务，要求我从杂志社里退出来。刚刚通知完，过了几个钟头就派人来了杂志社要求接管。接管的人还很快把自己的行李带来，一直到今天，他们好几个人不分昼夜占领我们的办公室，搞得杂志社内部瘫痪了。我们一本正规的、合法的、各方反映都比较好的杂志，怎么就像文化大革命一样，一家伙就从内部瘫痪了呢！现在大部分人都无法上班了，只留一两人守在里面对付他们。这种做法，实在是太不讲道理、太不守法律、太无法无天。所以，杂志社同事以及社委会的领导成员只有依法行事。他们乱来，而我们按照法律规矩来搞，所以就提起诉讼。现在就看法院是否受理诉讼。接受的话，大家就能讲法律。而如果别的地方插入政治干扰，法院不受理，那我们就依法向更高级别的法院起诉。</p>
+<p>我原来一直以为，内部矛盾应当内部协商解决，25年来大体都是这么走过来的。我之前一直和我们的同事说，不要接受媒体的采访，不要透露内部的事情。毕竟这是共产党内部的东西么，党和国家现在也有很多困难，我们就不要给中央增加麻烦了，于是我们就不对外说话。这是为了保留一个比较和气、适合将来谈判的环境。但是现在他们这么搞，把人逼到了死角，所以我最终也同意了大家的两条意见，一个是起诉，还有一个就是对境内外媒体如实地讲述事实。最近几天来，已经有几十家单位采访了我们。</p>
+<p>德国之声：那这25年来，您对这本杂志最得意的是哪一方面？</p>
+<p>杜导正：这本杂志讲了中国知识分子、离退休高级干部对现实问题以及历史问题的一些实话。当今有许多中国的报刊不能讲、不敢讲、或者故意不讲一些话，只有我们这本杂志老老实实地讲了一些中国现代史、尤其是党史里的重大事件。这还是比较客观和科学的，当然我们也有过一些失误。</p>
+<p>整体来说，我们能够在杂志上看到一些真实的历史、真实的人物、真实的事件。而在推动国家与民族的进步方面，我则概括了8个字：“市场经济、民主法治”。这是中国当前和未来相当长时期内的唯一出路。近年来，在《炎黄春秋》杂志上有许多大知识分子进行了大胆的探讨。而习近平同志也反复讲到过要宽容不同意见。他的父亲习仲勋同志是我的老上级，和我比较熟，他曾经多次提出要制订一部《保护不同意见法》。在这一方面，我觉得《炎黄春秋》可能是全国那么多媒体当中做得最成功的。原来，广州还有一份《南方周末》，北京还有一份百年潮。这几年来，这两份报刊被他们接管以后，已经变味了；该说的老实话不说了，该探讨的东西也不讲了。这样搞下去，这两份报刊就没有什么影响了。我感到得意的是，《炎黄春秋》在这方面起了一个好的作用，中央的一些领导同志也是对此予以肯定和表扬的。所以习仲勋才给我写了“炎黄春秋办得不错”这八个字。</p>
+<p>除了这一点，《炎黄春秋》还帮助党和政府团结了成百上千的高级知识分子、党内外高级干部。他们在别处不愿意说的话，在我们这里能够敞开了谈。他们有时会有不同意见，有些意见还会是错误的，但是连毛泽东都讲过“百花齐放、百家争鸣”么。他们讲出这些不同意见，对我们党的形象也是有好处的，能够体现出这个政权并非是完全专制、独裁的。</p>
+<p>还有一条，也让我很得意：25年来，我们没有向党和政府要过一文钱。我想这些年来这样的媒体，全国几乎一家都没有，我们可以说是独此一家。我们就是凭借说老实话、追求民主科学，从而得到了大家的支持。我们又几乎不搞什么广告经营，就是靠发行来获得收入。开始是发行几千份，现在我们的发行量已经达到了每月19万册多。杂志价格低，但是发行数量大，所以足够养活我们十来个人。对于中国媒体圈而言，这也是具有榜样性、探索性的，理应受到中央的大表扬、特表扬。</p>
+<p>德国之声：您说到习仲勋曾给杂志社写了“炎黄春秋办得不错”这八个字。而习近平前两年也曾对杂志有过正面评价。从这两点来看，您认为《炎黄春秋》渡过此次危机、重新复刊的希望有多大？</p>
+<p>杜导正：习仲勋同志在去世前，对《炎黄春秋》都是完全肯定的。而习近平同志呢，我过去和他没有什么直接的接触。他上台这几年来，说了很多好话，也做了一些好事。但是所谓他肯定《炎黄春秋》的话，都只是一些传说。比如，习近平说对《炎黄春秋》“不要封杀、但要疏导”–这是传说，我没有看到过文字的东西。至于他是不是肯定《炎黄春秋》，我可就不了解了。</p>
+<p>结合最近四、五年的情况来看，至少在这次事件以前，他对我们还是比较宽容的。但是这一次，到底是什么人搞的，还这么来势汹汹、不讲道理？在这种情况下，加上现在中国的整体经济形势、政治形势、文化形势都不太好，因此《炎黄春秋》是否能够复刊就很难说。而我为什么现在急于发表停刊声明呢？我最担心的就是重蹈《百年潮》、《南方周末》的覆辙。前者经历了人事改组以后，就和其他报纸一模一样、仿佛一个模子出来似的。而《南方周末》现在也没什么影响了，都变成了中宣部的同一口径、同一调子。这样下去，全中国就只需要办一份《人民日报》就行了。这样对党和国家不好，对社会进步事业尤其不好。</p>
+<p>从我个人而言，我93岁了，总希望将来能够复刊、办得更好。但如果《炎黄春秋》也被统一了口径，那还办它干什么？这只会污辱《炎黄春秋》的名誉。我们担心他们还用我们的名义发表千篇一律的东西，把《炎黄春秋》的名声搞坏。所以我们要发布停刊声明。</p>
+<hr><p><small>© 不转不是中国人 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E4%B8%93%E8%AE%BF%E6%9D%9C%E5%AF%BC%E6%AD%A3%EF%BC%9A%E4%B8%8D%E8%83%BD%E9%87%8D%E8%B9%88%E3%80%8A%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB%E3%80%8B%E7%9A%84/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E6%94%B9%E7%BB%84%E9%A3%8E%E6%B3%A2/?category=18271" rel="tag">2016炎黄春秋改组风波</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%9C%E5%AF%BC%E6%AD%A3/?category=18271" rel="tag">杜导正</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B/?category=18271" rel="tag">炎黄春秋</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E6%88%91%E4%BB%AC%E5%B0%B1%E6%B4%BB%E8%AF%A5%E5%86%85%E5%9C%B0%E5%8C%96%E4%BA%86%EF%BC%9F/" target="cdt-mirror">【网络民议】我们就活该内地化了？</a>
 </h2>
 <p><p><strong><a href="http://www.jiemian.com/article/755620.html" target="_blank">界面｜香港中联办主任张晓明：中央政府绝无意使香港内地化</a></strong></p>
@@ -775,52 +805,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%B0%8F
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%80%E5%88%87%E7%88%B1%E5%9B%BD%E8%A1%8C%E4%B8%BA%EF%BC%8C%E9%83%BD%E8%A6%81%E6%8E%A5%E5%8F%97%E6%B3%95%E5%BE%8B%E6%A3%80%E9%AA%8C/" target="cdt-mirror">精读党报｜一切爱国行为，都要接受法律检验</a>
-</h2>
-<p><p>【编者注】微信公号原文已被和谐。以下内容来自<a href="http://chuansong.me/" target="_blank">传送门</a>。</p>
-<p><em><strong>作者：杜宝俊</strong></em></p>
-<p>最近，由南海问题处发，裹挟赵薇事件，一场“爱国运动”从互联网上已经蔓延到了线下。7月17日河北省乐亭县“爱国群众”线下围堵肯德基的行动，已经多点开花。</p>
-<p>据精读党报掌握到的信息，江苏省扬州市、河北省廊坊市、湖南省郴州市、河南省濮阳市等地亦发生围堵肯德基事件。</p>
-<p>从情感上，“爱国群众”捍卫领土和“一中原则”的热情可以理解。</p>
-<p>大陆民众无法接受有“台独”立场的台湾演员，这无可厚非。</p>
-<p>在四五线的地级市，没有美国大使馆，也没有美国领事馆，肯德基作为美国文化的标志性象征<small>（麦当劳就没有这个“政治地位”）</small>，“爱国群众”选择不吃肯德基，在不干扰营业的前提下，在门口喊几嗓子口号，这种朴素的爱国情感，也能够理解。</p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image4.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image4.jpg?resize=450%2C289" alt="image4" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image4.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image4.jpg?resize=300%2C193 300w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
-<p>至于一些“爱国者”们砸碎自己的苹果手机，烧掉自己的NB运动鞋，扔掉自己的耐克运动衫，拔掉自己的网线，我们除了说一声“可惜”，刻薄一点的再嘀咕一声“真蠢”之外，还真无法干涉人家的这种自由。</p>
-<p>但是，一些行为明显越界了。</p>
-<p>互联网上，有人凭空指证赵薇是一个新加坡人；有人造谣一个普通手势是什么“共济会”标志性手势；有人声称赵薇及背后的资本集团控制了中国媒体；更还有子虚乌有的“万惠事件”……</p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image3.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image3.jpg?resize=450%2C246" alt="image3" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image3.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image3.jpg?resize=300%2C164 300w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
-<p>以上种种，已经完全超出了言论自由的范围，已经构成了对他人的诽谤，造成了社会的对立和撕裂，其负面影响，不容低估。</p>
-<p>更让人莫名惊诧的是，像“共青团中央”这样的大V账号，也不负责任转发那些虚假、错误言论。无论主观动机如何，客观上都起到了推波助澜作用。</p>
-<p><strong>境外有人造谣武汉市委书记阮成发被抓，武汉网警出来辟谣，以正视听；</strong></p>
-<p><strong>境内有人造谣一个中国演员是外国人，还勾结莫名其妙的“共济会”，怎么就没有人给她以正视听呢？</strong></p>
-<p>至于线下的，从网上流传的照片和视频片段看，大量“爱国群众”闯入肯德基店内，高呼口号，围堵食客，已经严重干扰了肯德基正常合法的营业活动，也侵犯了食客的权利。</p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image2.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image2.jpg?resize=500%2C190" alt="image2" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image2.jpg?w=1280 1280w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image2.jpg?resize=300%2C114 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image2.jpg?resize=768%2C292 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image2.jpg?resize=1024%2C390 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
-<p>城管哪儿去了？警察哪儿去了？</p>
-<p>肯德基进入中国，已经快30年了。1987年第一家店在北京前门开业，还曾经是中国改革开放的标志性事件。习近平总书记上任以来，但凡是个国际场合，都要强调，中国开放的大门永远不会关上。</p>
-<p>作为一家合法经营的连锁餐饮企业，肯德基无论是食品安全、店内卫生、服务态度，直到今天仍然优于不少本土餐馆。</p>
-<p>不说上下游产业带来的机会，单单是全国肯德基门店，就提供了数万的就业岗位。</p>
-<p>别说这样一家优秀企业，任何一家合法经营的企业，我们的政府都有责任，保护它正常经营。</p>
-<p><strong>我们都知道，在中国，游行是要向公安局申请并获批准的，即使是经批准的游行，一不能破坏社会秩序，二不能破坏公私财物，三不能侵害他人身体。</strong></p>
-<p>2012年9月，河南“爱国”青年蔡洋，在西安“反日游行”中，持U型锁砸穿日系车主李建利颅骨，以故意伤害罪，领刑十年，就是殷鉴。</p>
-<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image.jpg?resize=350%2C522" alt="image" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image.jpg?w=408 408w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/image.jpg?resize=201%2C300 201w" sizes="(max-width: 350px) 100vw, 350px" data-recalc-dims="1"></a></p>
-<p>在多地出现干扰肯德基营业的聚集事件中，目前没有证据显示这些游行示威经过了警方批准。目前的事态，已经干扰了市场主体的合法经营。一些乱象，已经引发了社会的担忧，甚至恐慌。担忧什么？担忧规则破窗，担忧法治不彰，担忧社会失序。</p>
-<p>今年是WG爆发50周年，在有关部门看来，对WG的担忧纯属多余，因为中国正在进行全面改革，领导人无论走到哪儿，讲的都是改革，都是开放。</p>
-<p>但最近这股“爱国运动”中出现的非理性行为，以及政府职能部门的缺位，已然再次触发这种忧虑，忧虑很多来自企业界、来自知识界，他们是最敏感的一群人，必须引起重视。</p>
-<p>精读党报也欣慰看到，一些主流媒体相继发出了声音：</p>
-<p>人民日报海外版旗下的“侠客岛”首先就赵薇事件发声，指出这是“以抵制外敌入侵的名义，抵制同胞”。</p>
-<p>新华网也澄清了苹果手机输入法“击沉中国”的真相。</p>
-<p>澎湃发表了社论，《爱国不应该折腾自己人》。</p>
-<p>凤凰网发表评论，《围堵肯德基，别将滋事当爱国》。</p>
-<p><strong>但这些还不够，主流媒体固然要在“澄清谬误，明辨是非”上，拿出进一步的作为。但职能部门，更应该用保护官员名誉权的标准保护每一个人，不独赵薇；用保护政府机关的措施保护每一家合法企业，不独肯德基。</strong></p>
-<p>无论线上还是线下，无论以什么名义，任何突破法律底线的行为，都应该受到制止。一切爱国行为，都要接受法律的检验。</p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%80%E5%88%87%E7%88%B1%E5%9B%BD%E8%A1%8C%E4%B8%BA%EF%BC%8C%E9%83%BD%E8%A6%81%E6%8E%A5%E5%8F%97%E6%B3%95%E5%BE%8B%E6%A3%80%E9%AA%8C/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92%E5%9B%A2%E4%B8%AD%E5%A4%AE/?category=18271" rel="tag">共青团中央</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%97%E8%84%91%E6%95%99%E8%82%B2/?category=18271" rel="tag">洗脑教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E8%96%87/?category=18271" rel="tag">赵薇事件</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -842,5 +826,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92
                 <td></td>
                 
         
-        <td><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d2tnzki5qovk8o.cloudfront.net">https://d2tnzki5qovk8o.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
