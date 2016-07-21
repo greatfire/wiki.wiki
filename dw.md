@@ -64,7 +64,7 @@
 <i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JT99?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">北京：共和党莫对中国说三道四</a>
 </h2>
@@ -300,7 +300,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JT2Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上诉失败 俄田径选手无缘里约奥运</a>
 </h2>
@@ -383,7 +383,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JT0c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平要求“坚决抵御非法宗教渗透”</a>
 </h2>
