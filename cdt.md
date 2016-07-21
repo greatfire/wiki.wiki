@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,95 @@
                 <td></td>
                 
         
-        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E6%88%91%E4%BB%AC%E5%B0%B1%E6%B4%BB%E8%AF%A5%E5%86%85%E5%9C%B0%E5%8C%96%E4%BA%86%EF%BC%9F/" target="cdt-mirror">【网络民议】我们就活该内地化了？</a>
+</h2>
+<p><p><strong><a href="http://www.jiemian.com/article/755620.html" target="_blank">界面｜香港中联办主任张晓明：中央政府绝无意使香港内地化</a></strong></p>
+<blockquote><p>张晓明在香港同胞庆祝中华人民共和国成立67周年筹委会成立大会上的致辞片段：</p>
+<p>从中央政府来说，对这个问题的回答是十分明确的，也是一以贯之的，就是要建设一个在“一国两制”下“港人治港”、高度自治并保持长期繁荣稳定的香港。换句话说，就是真心诚意地希望香港在“一国两制”之下保持原有的社会制度、生活方式和各种优势，使生活在香港的广大市民安居乐业，日子越过越好。<strong>中央政府绝无意使香港内地化，变为另一个上海或另一个广州、深圳。</strong>全面准确地理解和贯彻“一国两制”方针，必须把坚持“一国”原则和尊重“两制”差异有机统一起来，把维护中央的权力和保障香港特别行政区的高度自治权有机统一起来，把维护国家主权、安全、发展利益和保持香港长期繁荣稳定有机统一起来，大家都必须遵守一些政治底线和法律底线。如果允许以“港独”为宗旨的组织登记注册，允许公然宣扬“港独”主张的人大行其道，允许他们把参与立法会选举变成一个大肆鼓吹“港独”言论、从事推动“港独”活动的过程，甚至允许这样的“港独”分子堂而皇之地进入中华人民共和国香港特别行政区的立法机关，这符合“一国两制”吗？符合基本法吗？符合法治原则吗？这给香港社会什么导向？要把香港引向什么样的发展方向？对香港是福还是祸？我想这不仅仅是一个法律技术层面的问题，而是大是大非问题，是原则和底线问题，是事关香港发展大方向的问题，是值得所有真心为香港好的人深思和警醒的。</p></blockquote>
+<div><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%A6%99%E6%B8%AF%E6%98%8E%E5%A4%A9%E4%BC%9A%E6%9B%B4%E5%A5%BD.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%A6%99%E6%B8%AF%E6%98%8E%E5%A4%A9%E4%BC%9A%E6%9B%B4%E5%A5%BD.jpg?resize=550%2C366" alt="香港明天会更好" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/香港明天会更好.jpg?w=940 940w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/香港明天会更好.jpg?resize=300%2C200 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/香港明天会更好.jpg?resize=768%2C511 768w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a><p><span>中新网图片</span></p></div>
+<p><strong> 以下评论由数字时代编辑收集自新浪微博：</strong></p>
+<p><a href="http://weibo.com/n/%E9%98%BF%E4%B8%81?from=feed&loc=at" target="_blank">@阿丁</a>:汉语的魅力又出来了，那内地化是好呢还是不好呢？<img title="[挖鼻]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]" data-recalc-dims="1"></p>
+<p><strong>@号账性次一：如果内地化是中性词，表态岂不就是多此一举？如果内地化是褒义词，不让香港受惠是何居心？如果内地化是贬义词，那就既伤害了内地人民的感情又做实了香港人民的担忧。</strong></p>
+<p>@张凯律师：为什么不内地化?让他们继续生活在水深火热中吗?赶快用我们最优越制度改造他们。让他们抄党章。</p>
+<p>@大蚂蚁飞呀飞：难道香港人不是中国人么？为什么不让他们享受内地优越的社会制度！</p>
+<p>@微果甜酸：蒙牛在面对香港媒体的新闻发布会上这样说… 蒙牛:我们发到香港的产品和出口的产品是一样的，保证比内地（大陆）的产品质量更好、更安全……</p>
+<p><a href="http://weibo.com/1661822094" target="_blank">@郁侬</a>：<img title="[嘻嘻]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/tootha_org.gif" alt="[嘻嘻]" data-recalc-dims="1">宇宙真理、三个自信这么好的东西不给香港百姓？显得我们内地好自私哦</p>
+<p><strong>@paris糊涂虫:哈哈我们就活该内地化了？</strong></p>
+<p>@回归初心爱子怡：哈哈哈哈，这是官方为了安抚香港的发言，这是自己承认内地化是不好的，那么一直很内地化的内地岂不是一直很不好，官方自己承认内地人民生活在水深火热之中。</p>
+<p>@zhexen：这话几个意思？这中联办主任是反贼吧？</p>
+<p>@导演李军林：看来已经承认内地不行啊。</p>
+<p>@人间士多：内地化就是视你等民众为贱奴，而贱奴们还开心地哈哈大笑！</p>
+<p><a href="http://weibo.com/1663730753" target="_blank">@脑胖</a>：内地体制如此优越，如果不能惠及香港，那么我们要解放香港干什么？！这个人一定是脑子卡壳了！<img title="[哼]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/49/hatea_org.gif" alt="[哼]" data-recalc-dims="1"><img title="[哼]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/49/hatea_org.gif" alt="[哼]" data-recalc-dims="1"></p>
+<p><strong>@雾里看海2000：只要讲道理，伟光正立马破产。</strong></p>
+<p><strong>@咪鸠魔魔：因为已经内地化了，钦点特首不就是例子么？驻港部队司令检阅警察部队不是例子么？特（首的私）事特办不是例子么？</strong></p>
+<p><a href="http://weibo.com/1752930492" target="_blank">@强人係我</a>：关键是这种说话出自一个诚信早已破产的机构的人嘴里，信不信由你<img title="[酷]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/40/cool_org.gif" alt="[酷]" data-recalc-dims="1"></p>
+<p><a href="http://weibo.com/3826656984" target="_blank">@老处男孩</a>：HK总督张大人<img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1">HK巡抚梁大人<img title="[doge]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/b6/doge_org.gif" alt="[doge]" data-recalc-dims="1"></p>
+<p><a href="http://weibo.com/n/%E4%BC%A4%E5%BF%83%E5%AE%A2%E9%98%BF%E5%8F%917?from=feed&loc=at" target="_blank">@伤心客阿发7</a>: <img title="[哈哈]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/6a/laugh.gif" alt="[哈哈]" data-recalc-dims="1">欺人的谎言里往往会潜溢出真相来，这令钻痔体制里的官佬们搁发炎讲猾中防不胜防叫苦不迭。比如张厮这句【中央绝无意把香港内地化】，敢问“……内地化”是个什么“化”涅？<img title="[哈哈]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/6a/laugh.gif" alt="[哈哈]" data-recalc-dims="1">敬请答来<img title="[哈哈]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/6a/laugh.gif" alt="[哈哈]" data-recalc-dims="1"></p>
+<p>@badanwy：内地优越性这么巨大都从三个自信涨到四个自信了，内地化是进步啊为啥不搞？为啥不愿意进步？</p>
+<p><a href="http://weibo.com/1002772842" target="_blank">@我的幸福生活6276</a>：<img title="[吐]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/9e/t_org.gif" alt="[吐]" data-recalc-dims="1">诅咒发誓有毛用，反正俺不信<img title="[哈哈]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/6a/laugh.gif" alt="[哈哈]" data-recalc-dims="1"></p>
+<p>@六合屯：张晓明对港人说，你们认为中央不宽容，你们不都活得好好的吗</p>
+<p>@KuZala_斋心：“无意内地化”那就是意味着“内地化跟我半毛钱关系都没有咯”~~~~~~HK内地化是HK自愿的</p>
+<p>@人本-求是君：呵呵，专制说辞难免逻辑漏洞。</p>
+<p>@陽光蜜瓜奶：講真啊，中共說的話我一個字都不信</p>
+<p><strong>@后觉茶:“放心吧香港，不会有那样的坏事”。“十万块就可以移民台湾哪有那样的好事”</strong></p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E6%88%91%E4%BB%AC%E5%B0%B1%E6%B4%BB%E8%AF%A5%E5%86%85%E5%9C%B0%E5%8C%96%E4%BA%86%EF%BC%9F/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%85%9A%E4%B8%93%E5%88%B6/?category=18271" rel="tag">一党专制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%9B%BD%E4%B8%A4%E5%88%B6/?category=18271" rel="tag">一国两制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E8%81%94%E5%8A%9E/?category=18271" rel="tag">中联办</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9F%BA%E6%9C%AC%E6%B3%95/?category=18271" rel="tag">基本法</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%A0%E6%99%93%E6%98%8E/?category=18271" rel="tag">张晓明</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A6%99%E6%B8%AF%E6%99%AE%E9%80%89/?category=18271" rel="tag">香港普选</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E4%B8%AD%E5%85%B1%E7%BB%9F%E6%88%98%E9%83%A8%E6%B6%89%E5%AB%8C%E6%9A%97%E4%B8%AD%E6%93%8D%E6%8E%A7%E9%A6%99%E6%B8%AF%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE/" target="cdt-mirror">自由亚洲｜中共统战部涉嫌暗中操控香港议会选举</a>
+</h2>
+<p><div><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab57ea39-d909-4121-b812-784eb92fdcc0.jpeg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab57ea39-d909-4121-b812-784eb92fdcc0.jpeg?resize=585%2C329" alt="中共统战部涉嫌暗中操作香港议会选举。（陈槃提供）" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab57ea39-d909-4121-b812-784eb92fdcc0.jpeg?w=622 622w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab57ea39-d909-4121-b812-784eb92fdcc0.jpeg?resize=300%2C169 300w" sizes="(max-width: 585px) 100vw, 585px" data-recalc-dims="1"></a><p><span>中共统战部涉嫌暗中操作香港议会选举。（陈槃提供）</span></p></div>
+<p>近日，香港区域法院审理一宗选举舞弊案件。涉案嫌犯被指受中资公司及大陆财团指使，在去年7月向多名伞后组织和本土派人士提供高达20万港元利益，诱使他们参选区议会选举，以达到与民主派人士抢票，令其落选的目的。该案中资老板被指疑是中共统战部人士。</p>
+<p>有关的案情介绍指，首被告网台Our TV主持郑永健在去年7月，涉嫌主动接触及约见青年新政召集人梁颂恒等人，表示有大陆背景人士或财团希望资助他们参选，并表示在去年区议会选举中的指定选区参选。他们只要在选举中获得最少200票，不论输赢，都可获15至20万资助。</p>
+<p>郑永健及另二位被告，因此被控7项选举舞弊及1项串谋舞弊罪。</p>
+<p>熟悉中国事务的时评家程翔表示，中共统战部利用各种名目成立社团组织，介入香港选举由来已久。</p>
+<p>时评家程翔：九七以后像这类组织多如牛毛，去社团登记查一下你就知道，很多奇奇怪怪的组织成立了。成立了之后，组织可以联系一批群众，需要的时候这帮组织就可以动员他的群众去投票，去做些什么事情。这些组织有行业的、有街坊的、有专业团体的、有各式各样地区的。</p>
+<p>程翔分析说，去年，香港民主派多位重量级元老在区议会选举中落败，便是中共分薄民主派票数的典型例子。</p>
+<p>时评家程翔：专门就是要抢某人的票，使得他不能当选，这个已经是明白的策略了。你比如说去年这个区议会选举，不是有几个很资深的议员，在区议会选举的时候呢，给借票借到，就变成差少数票就落败了，这个也是他们用来打击的泛民势力的策略。</p>
+<p>他不排除这种手段在9月的立法会选举中再现。</p>
+<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E4%B8%AD%E5%85%B1%E7%BB%9F%E6%88%98%E9%83%A8%E6%B6%89%E5%AB%8C%E6%9A%97%E4%B8%AD%E6%93%8D%E6%8E%A7%E9%A6%99%E6%B8%AF%E8%AE%AE%E4%BC%9A%E9%80%89%E4%B8%BE/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%9B%BD%E4%B8%A4%E5%88%B6/?category=18271" rel="tag">一国两制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E8%81%94%E5%8A%9E/?category=18271" rel="tag">中联办</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%9F%E6%88%98%E9%83%A8/?category=18271" rel="tag">统战部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A6%99%E6%B8%AF/?category=18271" rel="tag">香港</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A6%99%E6%B8%AF%E6%99%AE%E9%80%89/?category=18271" rel="tag">香港普选</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%A7%86%E7%89%A9%E5%A6%82%E7%9D%B9%EF%BD%9C%E4%B8%BA%E4%BB%80%E4%B9%88%E3%80%8A%E8%B5%B5%E7%B4%AB%E9%98%B3%E6%96%87%E9%9B%86%E3%80%8B9%E6%88%90%E5%86%85%E5%AE%B9%E6%9C%AA%E5%8F%91%E8%A1%A8%E8%BF%87/" target="cdt-mirror">视物如睹｜为什么《赵紫阳文集》9成内容未发表过？</a>
+</h2>
+<p><p><strong>来自微信公号：视物如睹（ID: Seeing-as）</strong></p>
+<div><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%B5%E7%B4%AB%E9%98%B3%E6%96%87%E9%9B%86.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%B5%E7%B4%AB%E9%98%B3%E6%96%87%E9%9B%86.jpg?resize=525%2C350" alt="赵紫阳文集" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/赵紫阳文集.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/赵紫阳文集.jpg?resize=300%2C200 300w" sizes="(max-width: 525px) 100vw, 525px" data-recalc-dims="1"></a><p><span>出版社网站图片</span></p></div>
+<p>近日，《赵紫阳文集》（1980-1989）由香港中文大学出版社出版。媒体报道称，文集原稿由赵氏家人交给出版社，由赵的三名老部下收集整理。出版社专门设立了网站（点击阅读原文），提供了文集的4卷目录和书影等资料。</p>
+<p>多家媒体报道称，文集90%内容是首次公开。</p>
+<p>为什么呢，因为有这么一个通知：</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%B5%E7%B4%AB%E9%98%B3%E9%80%9A%E7%9F%A51.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%B5%E7%B4%AB%E9%98%B3%E9%80%9A%E7%9F%A51.jpg?resize=500%2C666" alt="赵紫阳通知1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/赵紫阳通知1.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/赵紫阳通知1.jpg?resize=225%2C300 225w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a><br><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%B5%E7%B4%AB%E9%98%B3%E9%80%9A%E7%9F%A52.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%B5%E7%B4%AB%E9%98%B3%E9%80%9A%E7%9F%A52.jpg?resize=500%2C666" alt="赵紫阳通知2" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/赵紫阳通知2.jpg?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/赵紫阳通知2.jpg?resize=225%2C300 225w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a><br><small>来源：中国ISBN中心《新闻出版工作文件选编》（1988-1989），ISBN：7507600041</small></p>
+<h3><span><strong>关于处理涉及赵紫阳同志的图书的通知</strong></span></h3>
+<p><small>新闻出版署 ・ 1989年8月7日 ・（89） 新出明电字第64号</small></p>
+<p>最近，不少出版单位询问涉及赵紫阳同志的图书如何处理。根据中国共产党第十三届四中全会精神，通知如下：</p>
+<p>一、赵紫阳同志的报告、讲话，除党代会报告、政府工作报告目前暂不动之外，已出单行本的停止发行，今后不再单独出版，各类年鉴、期刊、图书也不要再收入。赵紫阳同志的党代会报告、政府工作报告，今后不再单独出版。已出版的收有赵紫阳同志职务作品的文件汇编目前暂不动。今后编印文件汇编，属于赵紫阳同志的重要职务作品，确有需要编入的，经过严格选择，报中央宣传部审批后可以编入。</p>
+<p>二、在制的或重印、再版的引有赵紫阳同志讲话、文章的图书，凡属没有重大价值的图书应停止印制。确有重大价值的图书应作认真的技术处理：引用的一般讲话、文章予以撤除；引用的党代会、政府报告工作等重要职务作品可以保留，但不再保留个人署名。已出版发行的此类图书，如果引用的讲话、文章有原则错误，立即停止出售和陈列。</p>
+<p>三、国内外作者撰写的已出版发行的赵紫阳同志传记类图书，如《赵紫阳传》、《赵紫阳——从地方干部到总理》等，立即停止出售和陈列，存书销毁，经济损失由出版社负担。在制的此类图书一律停止印刷，纸型和已印出的书页应予销毁。此类选题一律撤销，今后不要再安排出版。</p>
+<p>四、各类书刊今后一律不再刊登赵紫阳同志的照片（含赵紫阳同志占主要位置的合影）。重印、再版的图书，收有赵紫阳同志照片的一律撤除。</p>
+<p>五、已经印制成书的中小学课本、大中专教材，收有赵紫阳同志的照片，或引用他的文章讲话没有原则错误的，为了保证课前到书，暂不作处理。再印时去掉。</p>
+<p>各有关的出版单位、发行单位接到本通知后应立即认真检查有关情况，按本通知要求处理好存在的各种问题，并于8月20日以前将贯彻执行的情况报告我署。各省、自治区、直辖市新闻出版局要对本地出版单位、发行单位贯彻执行本通知进行督促检查，并于8月25日前向我署写出综合性简要报告。</p>
+<p>主送：各省、自治区、直辖市新闻出版局，各有关出版、期刊社，新华书店总店、中国印刷公司</p>
+<p>抄报：中央宣传思想工作领导小组，中央宣传部，国务院办公厅，解放军总政治部，国家教委</p>
+<p>抄送：中国图书进出口总公司、中国国际图书贸易总公司、中国出版对外贸易总公司、中国版本图书馆</p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%A7%86%E7%89%A9%E5%A6%82%E7%9D%B9%EF%BD%9C%E4%B8%BA%E4%BB%80%E4%B9%88%E3%80%8A%E8%B5%B5%E7%B4%AB%E9%98%B3%E6%96%87%E9%9B%86%E3%80%8B9%E6%88%90%E5%86%85%E5%AE%B9%E6%9C%AA%E5%8F%91%E8%A1%A8%E8%BF%87/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3%E9%83%A8/?category=18271" rel="tag">中宣部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AD%E5%9B%9B%E9%95%87%E5%8E%8B/?category=18271" rel="tag">六四镇压</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E5%AE%B6%E6%96%B0%E9%97%BB%E5%87%BA%E7%89%88%E6%80%BB%E7%BD%B2/?category=18271" rel="tag">国家新闻出版总署</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81/?category=18271" rel="tag">意识形态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8/?category=18271" rel="tag">真理部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E7%B4%AB%E9%98%B3/?category=18271" rel="tag">赵紫阳</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%98%8E%E9%95%9C%E6%96%B0%E9%97%BB-%E8%85%BE%E8%AE%AF%E7%BD%91%E9%81%AD%E6%95%B4%E8%82%83-%E7%AE%A1%E7%90%86%E6%9D%83%E7%94%B1%E6%B7%B1%E5%9C%B3%E7%A7%BB%E4%BA%A4%E5%8C%97%E4%BA%AC/" target="cdt-mirror">明镜新闻 | 腾讯网遭整肃 管理权由深圳移交北京</a>
 </h2>
 <p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?resize=550%2C334" alt="57334542" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?w=700 700w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?resize=300%2C182 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?resize=80%2C48 80w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
@@ -62,7 +148,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%B2%E5%87%BB%E5%85%AC%E6%B0%91%E5%B9%BF%E5%9C%BA/?category=18271" rel="tag">冲击公民广场</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%A0%E9%A2%86%E4%B8%AD%E7%8E%AF/?category=18271" rel="tag">占领中环</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%91%A8%E6%B0%B8%E5%BA%B7/?category=18271" rel="tag">周永康</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%A6%E6%B0%91%E6%80%9D%E6%BD%AE/?category=18271" rel="tag">学民思潮</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E4%B8%BB%E6%B4%BE/?category=18271" rel="tag">民主派</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E4%B8%BB%E6%B4%BE%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">民主派人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%97%E5%86%A0%E8%81%AA/?category=18271" rel="tag">罗冠聪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%9E%E6%B3%95%E9%9B%86%E4%BC%9A%E7%BD%AA/?category=18271" rel="tag">非法集会罪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%BB%84%E4%B9%8B%E9%94%8B/?category=18271" rel="tag">黄之锋</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%94%90%E6%98%A0%E7%BA%A2-hpv%E5%BB%B6%E8%AF%AF10%E5%B9%B4%E5%8F%8D%E6%98%A0%E4%BA%86%E8%8D%AF%E7%9B%91%E9%83%A8%E9%97%A8%E7%9A%84%E5%A4%B1%E8%81%8C/" target="cdt-mirror">唐映红 | HPV延误10年反映了药监部门的失职</a>
 </h2>
@@ -735,74 +821,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-40/" target="cdt-mirror">【真理部】非法集会游行信息</a>
-</h2>
-<p><p>重申对<a href="http://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E6%B2%B3%E8%9F%B9%E6%A1%A3%E6%A1%88%E3%80%91-145/" target="_blank">近期有关非法集会游行信息</a>不炒作，不传播。注意删除煽动性信息。</p>
-<p>【“真理部”是网民对中国共产党中央委员会宣传部和其下属的各省宣传部，以及国务院新闻办公室，互联网信息办公室，中央文明办，国家新闻出版广电总局，文化部等一系列言论出版审查机构的总称。】</p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg"><img title="zhenlibu" src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?resize=550%2C120" alt="" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?w=550 550w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?resize=300%2C65 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
-<hr><p><small>© Xiao Qiang for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-40/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/?category=18271" rel="tag">南海仲裁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E5%86%B2%E7%AA%81/?category=18271" rel="tag">南海冲突</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8%E6%8C%87%E4%BB%A4/?category=18271" rel="tag">真理部指令</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%BE%9B%E5%8F%AF%EF%BD%9C%E6%95%99%E8%82%B2%E4%B8%8D%E6%98%AF%E4%B8%BA%E4%BA%86%E5%9F%B9%E5%85%BB%E7%B2%BE%E8%87%B4%E7%9A%84%E5%A5%B4%E6%89%8D%E5%92%8C%E6%B5%81%E6%B0%93/" target="cdt-mirror">辛可｜教育不是为了培养精致的奴才和流氓</a>
-</h2>
-<p><p>高考结束了，几家欢喜几家愁，我也赶来凑个热闹，谈谈中国的教育问题。大概是教过书的缘故，我对谈论教育问题特别上瘾，即便已离开讲台多年，在滚滚红尘里混得面目全非。</p>
-<p>大家都说，中国的教育很烂。这个结论没有任何问题，而且不是一般的烂，特别是高等教育，基本上像个笑话。至于烂的原因，人云亦云。我的看法是，中国教育从根上就烂掉了，教育的目的根本是错误的。用时髦的话说，就是方向性错误。方向错了，遑论其他。病状集中表现在如下方面：</p>
-<p><strong>一是假大空的教育目的</strong></p>
-<p>在中国的学校教育中，动不动提出要培养某某接班人（其实根本无班可接，那不过是少数人的自留地），或跨这样那样的人才，就不怕跨太大把裤裆裂了。这些提法其实都是出于政治目的，不是教育，更是教化，不是培养人，而是制造听话的工具。即便如此，用尽了力气和手段，搞得大家疲惫不堪，效果也很有限，因为这些提法对于一般国民，特别青少年来说太空洞了，说了等于没说。</p>
-<p>过于形而上学的东西，不是学生这个年龄的人所能理解的，包括所谓爱国主义、民族主义的概念。前苏联天天年年讲了70多年，等国家解体的时候，似乎没有一点正面的影响。不是前苏联的国民把这些形而上学的东西忘掉了，而是根本就没往心里去。在天朝，人从娘胎里爬出来就反复接受“忠孝节义”的思想驯化，个个把四书五经三纲五常背得滚瓜烂熟，可正到了关键时刻，根本就不管用。蒙古人来了，男人给蒙古的强盗当奴才，女人陪蒙古人睡；满洲人来了，男人又给满洲的强盗当奴才，女人又爬上人家的土炕，如此而已。更可悲的是，对着新的主子，又祭出忠孝节义那一套，不以为耻反以为荣。</p>
-<p><strong>二是极端实用化的目的</strong></p>
-<p>所谓学而优则仕，中国向来把教育当做升官发财的门路。现在很多老师也是如此教导他的学生。在这方面，干得最彻底的是宋真宗，他为此写过一首油乎乎的《劝学诗》：<br>
-富家不用买良田，书中自有千钟粟。<br>
-安房不用架高梁，书中自有黄金屋。<br>
-娶妻莫恨无良媒，书中自有颜如玉。<br>
-出门莫恨无人随，书中车马多如簇。<br>
-男儿欲遂平生志，六经勤向窗前读。</p>
-<p>这就是最典型的教育实用主义者的嘴脸。现在有一种很流行的观点，就是新读书无用论，认为大学毕业找不到工作，或不能升官发财，那读书还有什么用，教育还有什么用？意思很明白，教育的价值就是给大家准备饭碗，大学毕业了就可以端着饭碗出去过上好日子。其实有没有饭碗，日子是不是过得好，那是你走向社会后努力的结果，学校只能教给你基本的东西而已。</p>
-<p>极端实用主义导致教育偏离了正确轨道，因为教育本身不是创造饭碗的，大家非要端着饭碗出来，结果谁都不满意，动不动弥漫起读书无用论的气氛，也就在所难免。爱因斯坦曾说过“我确实相信：在我们的教育中，往往只是为着实用和实际的目的，过分强调单纯智育的态度，已经直接导致对伦理教育的损害。”很显然，我们的情况比爱因斯坦担心的更严重。</p>
-<p><strong>三是极端工业化的目的</strong></p>
-<p>很多人认为，教育就应该是工业生产链条上的一环，教育的价值要通过生产效率来衡量。很多企业抱怨，中国培养的大学生都是废物，根本缺乏科研和工作能力。是啊，老板们说的没错，他们本来就接受了最基本的知识和训练，当然没有实际工作能力。他们要有实际工作能力，还需要利用其掌握的基础知识，在工作实践中不断摸索吗。谁他妈生下来就会跑啊，你不能说他在娘肚子里长了腿，出来就应该跑马拉松吧，你自己就那么有种吗？</p>
-<p>如果按照有些人的理论，中国的大学专门培养废物的话，那全世界所有的大学培养的都是废物，包括哈佛、牛津这些世界上最出名的大学。他们培养的大学生也没有实际工作能力啊。为了迎合社会上这种无理要求，很多大学基本上变成了技术培训班。这方面我们有着深刻的经验教训，所谓的工农兵大学就是典型。他们今天种种不着调的表现，已充分说明了这种教育模式的水准，根本就是胡闹嘛！就算其中不乏优秀者，那也是社会实践的结果。</p>
-<p><strong>四是过于精英化的目的</strong></p>
-<p>“万般皆下品，唯有读书高”，这是前人对读书的定位，后来有段时间，读书人被整得灰头土脸，变成了臭老九。但在大部分时间里，教育被定义为培养人才与社会精英的机器，尤其是许多著名大学，如北大、清华等等，都以培养社会精英自居。如果真能培养出来，也不错啊，问题是即便如北大清华，也不能直接把社会精英培养出来，倒是从未名湖清华园里走出了不少精致的奴才与流氓，个个自以为貂蝉西施，其实不过无盐东施而已。</p>
-<p>人才始终是通过社会实践锻炼出来的。再说了，我们搞全人类规模最大的教育，如果只是为了培养几个精英（就算真能培养出来），花这么多钱是不是有病？无论中小学，还是大学，根本就不应该以精英培养为目的，而是国民的基本素质教育。因为深受精英化教育的毒害，结果导致教育资源分配极为不平衡。一方面，国家为培养社会精英使劲砸钱，搞出来一堆精致的唯利是图的奴才和流氓；另一方面，为社会培养优秀劳动者的学校，因为不够精英，经常青黄不接、度日维艰。</p>
-<p>爱因斯坦算得上人才或精英吧，当然了，如果在中国他未必能够达标，因为做奴才不是他的长项。他讲过一句很有水平的话：“学校的目标始终应当是：青年人在离开学校时，是作为一个和谐的人，而不是作为一个专家。”希望这句话对那些大搞精英教育的病夫有所帮助。</p>
-<p>要治中国教育的病，首先就要纠正教育的错误目的，不解决这个问题，其他的都是扯淡。教育的根本目的是遵照人类的基本价值，培养人格健全的现代公民。先把大家培养成人，然后再谈人才。现在的情况正好相反，满大街所谓人才，但没几个像样的人。如果我们用国民的血汗钱，培养出的是精致的奴才和流氓，这种教育的意义到底何在？</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%BE%9B%E5%8F%AF%EF%BD%9C%E6%95%99%E8%82%B2%E4%B8%8D%E6%98%AF%E4%B8%BA%E4%BA%86%E5%9F%B9%E5%85%BB%E7%B2%BE%E8%87%B4%E7%9A%84%E5%A5%B4%E6%89%8D%E5%92%8C%E6%B5%81%E6%B0%93/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2/?category=18271" rel="tag">中国教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91/?category=18271" rel="tag">公民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9F%A5%E8%AF%86%E5%88%86%E5%AD%90/?category=18271" rel="tag">知识分子</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A4%BE%E4%BC%9A%E7%B2%BE%E8%8B%B1/?category=18271" rel="tag">社会精英</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%B2%BE%E8%8B%B1%E6%95%99%E8%82%B2/?category=18271" rel="tag">精英教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%B4%A0%E8%B4%A8/?category=18271" rel="tag">素质</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%B4%A0%E8%B4%A8%E6%95%99%E8%82%B2/?category=18271" rel="tag">素质教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E7%94%B1%E6%B4%BE/?category=18271" rel="tag">自由派</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E7%88%B1%E5%9B%BD%E5%A7%BF%E5%8A%BF%E5%A4%AA%E5%A4%9A-%E5%9B%BD%E5%AE%B6%E6%89%BF%E5%8F%97%E4%B8%8D%E8%B5%B7%E4%BA%86/" target="cdt-mirror">【立此存照】爱国姿势太多 国家承受不起了</a>
-</h2>
-<p><p>@cctvWeb：借爱国贼势炒作的鸡贼公司 杭州比纳</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/CnsqCXLUIAAYdxB.jpg?resize=576%2C586" alt="CnsqCXLUIAAYdxB" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/CnsqCXLUIAAYdxB.jpg?w=576 576w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/CnsqCXLUIAAYdxB.jpg?resize=295%2C300 295w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/CnsqCXLUIAAYdxB.jpg?resize=70%2C70 70w" sizes="(max-width: 576px) 100vw, 576px" data-recalc-dims="1"></p>
-<p>@茶如人生9：出差坐飞机不得坐波音飞机，只能选择运七，联系业务不能用互联网，只能用书信，否则开除。</p>
-<p>@S丶YY丶：这样的公司不待也罢。</p>
-<p>@ZHAOKUNYI_：这是一个已经疯狂的公司。</p>
-<p>@szshu：买7被开除，公司违法劳动法，要n+1赔偿员工，这个要赞！</p>
-<p>@ln_bo: 遇上这样的傻逼老板，还是赶快辞职吧！</p>
-<p>——————————————————</p>
-<p>@李方平律师：【福建日报业委会呼吁抵制美、日、菲货】福建日报业主的爱国壮举，河北乐亭爱国青年身体力行之！训练宪法权利，不打人就是好事！</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x94gxhrcj20jy0zktcc-1.jpg?resize=450%2C802" alt="6a80bfcdjw1f5x94gxhrcj20jy0zktcc" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x94gxhrcj20jy0zktcc-1.jpg?w=690 690w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x94gxhrcj20jy0zktcc-1.jpg?resize=168%2C300 168w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6a80bfcdjw1f5x94gxhrcj20jy0zktcc-1.jpg?resize=574%2C1024 574w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></p>
-<p>@贝尔盟：先抵制蠢货吧，一步一步来。</p>
-<p>@朝吟暮醉：不明所以。</p>
-<p>@山顶的小顽石：福建日报的福利房吗？</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E7%88%B1%E5%9B%BD%E5%A7%BF%E5%8A%BF%E5%A4%AA%E5%A4%9A-%E5%9B%BD%E5%AE%B6%E6%89%BF%E5%8F%97%E4%B8%8D%E8%B5%B7%E4%BA%86/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -814,7 +832,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3l3lkinz3f56t.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -824,5 +842,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
 </table>
