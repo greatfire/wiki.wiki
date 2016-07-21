@@ -17,6 +17,200 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JT2A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国资金外流第二季度收窄明显</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在人民币汇率仍持续疲软的背景下，外流资金降低令人关注。王春英说，今年上半年跨境资金流出的压力逐步缓解。虽然银行结售汇总体上仍呈逆差，但幅度降低。2016年一季度逆差为1248亿美元，二季度逆差大幅收窄至490亿美元。月度数据显示的结果更为明显，即逆差由1月份的544亿美元，逐步回落到5、6月份的125亿和128亿美元。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E5%AE%B6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%B5%B0%E5%8A%BF%E7%A8%B3-%E4%BB%A3%E4%BB%B7%E5%A4%A7/a-19402919" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专家：中国经济走势稳 代价大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界第二大经济体中国新的经济增长数字表现稳健。但经济学家警告：太多的国有企业只有依靠贷款才能存活——这给银行带来严重后果。 (15.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%8C%E5%AD%A3%E5%BA%A6gdp%E6%96%99%E7%A8%B3%E4%B8%AD%E6%9C%89%E9%99%8D-%E4%B8%8B%E8%A1%8C%E5%8E%8B%E5%8A%9B%E4%B8%8D%E5%87%8F/a-19392777" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国二季度GDP料稳中有降 下行压力不减</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国第二季度经济数据本周即将公布，经济增速尤受外界关注。不论增速与上一季度相比持平或是略降，可以肯定的是，中国经济的下行压力仍然较大。 (11.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BE%8E%E9%87%91%E8%9E%8D%E4%B8%9A%E5%8D%8F%E4%BC%9A%E4%B8%AD%E5%9B%BD%E8%B5%84%E6%9C%AC%E5%A4%96%E6%B5%81%E8%A7%84%E6%A8%A1%E4%B8%8B%E9%99%8D/a-19214197" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美金融业协会：中国资本外流规模下降</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>总部位于美国华盛顿的国际金融研究所最新公布的报告预测，中国资金外流总量在过去的时间里有所下降。在经济发展缓慢，人民币贬值预期持续存在的情况下，大量资本外逃的格局没有形成。 (26.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+2015年，中国的银行结售汇逆差总额为4659亿美元。2015年一季度逆差914亿美元，二季度逆差收窄至139亿美元，三季度逆差扩大至1961亿美元，四季度逆差回落至1644亿美元。如果将逆差数据进行年度比较，上升的趋势仍非常明显。换言之，中国资金外流环比正在收窄，但同比却在上扬。</p>
+<p>
+由经济结构转型导致的经济增长放缓的背景下，前几年资金外流的现象很严重。而经济下行的压力也让人民币汇率持续下降，对人民币资产的投资缺乏吸引力。</p>
+<p>
+政府为控制资金外流加强了管制措施，其中包括自2016年1月1日起，中国境内银联人民币卡每卡每年在境外累计取现不得超过等值10万元人民币， 相当于15000美元。</p>
+<p>
+王春英认为， 离岸资金主要基于中国企业扩大海外投资，而不是"外国资本流出中国"。</p>
+<p>
+去年8月中国意外贬值人民币，一个星期内元相对美元贬值了近5%。这一举措普遍被专家看作是对该国出口工业的提振之举。</p>
+<p>
+去年中国GDP增长率为6.9%，近25年来最低。今年上半年的同类数字为6.7%。</p>
+<p>
+数月来，中国的国家外汇储备持续萎缩，但到今年6月意外增加了130亿美元，增长至32100亿美元，不过即便如此，同最高峰的2014年的4万亿相比，仍有很大差距。</p>
+
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JT1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">真爱国还是耍流氓？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国官媒"人民网"21日报道援引河南省濮阳市公安局官方微信平台消息报道称，当地3人组织围堵肯德基被警方行政拘留。文章介绍，7月19日，多名网民非法围堵肯德基联华店、黄河路店，致使两店无法正常营业，其行为已扰乱单位生产经营秩序。公安机关分别给予三名活动组织者超过十天的拘留处罚。</p>
+<p>
+这篇报道被各家媒体广泛转载，引起网民热烈讨论。从社交媒体和文章下的评论不难看出，大多数网民为警方的决定点赞叫好："支持警方，严惩寻衅滋事的爱国贼"。</p>
+<p>
+但也有人抗议说："爱国倒受拘留？这样处置不能服众" 。</p>
+<p>
+<b>"打着爱国的旗号"</b></p>
+<p>
+将围堵快餐店行为称作"爱国"的网民也受到其他网民的围攻："啪啪啪，爱国贼们这脸打的疼不？" "爱国，从抵制蠢货做起！""这种东西，只要官方稍有态度，爱国贼们就立马四散溃逃。"</p>
+<p>
+有人直接指出："奉旨愤怒与屁滚尿流通常是先后出现的。"还有人打比方形容说："把慈禧重用义和团和后来无情的抛弃义和团又重新演绎了一遍！"</p>
+<p>
+媒体报道中称三名组织者年龄分别是33、36和41。有网民立即质疑："三四十岁不用上班养家？说他不拿群众演员的工资 我是不信的！"</p>
+<p>
+河南省濮阳市公安局的决定也受到其他地方的警方认可，新浪认证为"甘肃公安交警"的微博账号表示："你自己可以不吃，但不得以违法行为骚扰、阻止他人正常工作与生活。违反法律法规，破坏社会秩序的行为，绝不是爱国行为，突破法律底线，就可能被公安机关依法打击！"</p>
+<p>
+不少网民把围堵快餐店、损害公/私物品、滋扰谩骂顾客等行为总结为打着爱国旗号耍流氓，让人不禁想起英国著名作家和评论家约翰逊（Samuel Johnson）的一句名言"爱国主义是流氓的最后庇护所）（Patriotism is the last refuge of a scoundrel）"。</p>
+<p>
+也有人总结说："如果认真做一个社会调查，我相信支持抵制肯德基的人数微乎其微，绝大多数都是头脑正常的普通人。但在网络这个舆论场，极端化的行为往往更引人注目。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416146/19416166" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19416166_401,00.jpg" alt="China Protest KFC " title="官媒也强调要理性爱国"></a>
+<p>官媒也强调要理性爱国</p>
+</div> 
+<p>
+<b>官媒谈爱国</b></p>
+<p>
+《环球日报》19日发表评论称："当爱国在短时间里成为舆论的主基调时，原本相对复杂的舆论力量会针对爱国出现未必准确的站队，'爱国''不爱国'就会被简单化、标签化。""比如少数人抵制乐亭肯德基的行为显然是错误的，它甚至不合乎当下社会的基本逻辑，它是不是自发的，有没有什么特别力量在利用它恶搞，都值得怀疑。但是一些舆论断言它对当前的爱国主义具有代表性，并且进行面向全社会的控诉和批判，这同样过激。"</p>
+<p>
+《人民日报》20日则采取劝阻的态度指出："尊重法律、尊重他人的合法权利，爱国的激情才不会成为"糊涂的爱"，导致盲目的冲动和偏激的行动，演变成同胞之间的相互争斗。"" 如果只满足于呈现爱国的姿态，甚至以为只要'爱国'就能为所欲为，不惜伤害同胞利益、损毁公共财产、破坏社会秩序，这不是爱国，而是害国。这样的'爱国行为'，不仅不会达到预期的效果，相反会给我们的社会和国家带来伤害。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JT2Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上诉失败 俄田径选手无缘里约奥运</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%A2%AB%E6%8C%87%E6%9C%89%E7%BB%84%E7%BB%87%E4%BD%BF%E7%94%A8%E5%85%B4%E5%A5%8B%E5%89%82/a-19408349" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯被指有组织使用兴奋剂</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E9%98%9F%E7%BB%A7%E7%BB%AD%E8%A2%AB%E7%A6%81%E8%B5%9B-%E6%97%A0%E7%BC%98%E9%87%8C%E7%BA%A6%E5%A5%A5%E8%BF%90%E4%BC%9A/a-19339046" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯田径队继续被禁赛 无缘里约奥运会</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>国际田联（IAAF）本周五做出决定，维持对俄罗斯田协的禁赛处罚。这也意味着俄罗斯田径队将无缘即将到来的巴西奥运会。 (17.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%93%E5%9D%9B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB-%E8%8E%8E%E6%8B%89%E6%B3%A2%E5%A8%83%E4%B9%9F%E6%9C%AA%E8%83%BD%E5%B9%B8%E5%85%8D/a-19100447" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国电视台再次爆料俄罗斯田径领域的兴奋剂丑闻，其运动员参加巴西奥运会的前景堪忧。与此同时，前世界头号种子选手、俄罗斯网球美女莎拉波娃也因未能通过药检而可能面临1年禁赛。 (08.03.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E9%81%AD%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E4%B8%A5%E5%8E%89%E5%88%B6%E8%A3%81%E5%85%A8%E9%9D%A2%E7%A6%81%E8%B5%9B/a-18849925" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯遭国际田联严厉制裁全面禁赛</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>因涉嫌“系统性”使用兴奋剂的俄罗斯田协被国际田联暂时取消会员资格并禁止其运动员参加国际赛事，包括2016年里约热内卢奥运会。
+(14.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%8B%E4%BB%A4%E8%B0%83%E6%9F%A5%E5%85%B4%E5%A5%8B%E5%89%82%E6%8C%87%E6%8E%A7-%E4%BF%84%E9%80%89%E6%89%8B%E5%89%8D%E9%80%94%E9%9A%BE%E5%8D%9C/a-18845412" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京下令调查兴奋剂指控 俄选手前途难卜</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>俄总统普京下令展开兴奋剂调查。世界反兴奋剂机构独立调查小组本周早些时候发布的报告指出，俄罗斯运动员在赛事中系统性服用兴奋剂，且受到国家支持。事件曝光后，俄选手或面临禁赛，国际田联周五将开会就此进行讨论。 (12.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E8%BF%90%E5%8A%A8%E5%91%98%E9%9D%A2%E4%B8%B4%E5%85%A8%E7%90%83%E7%A6%81%E8%B5%9B%E5%8F%AF%E8%83%BD/a-18837544" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯田径运动员面临全球禁赛可能</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界反兴奋剂机构（WADA）建议国际田径联和会对俄罗斯运动员进行全球禁赛，并对5人进行终生禁赛。 (09.11.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E5%A4%A7%E6%89%B9%E8%BF%90%E5%8A%A8%E5%91%98%E5%BC%82%E5%B8%B8%E8%A1%80%E6%A3%80%E6%8A%A5%E5%91%8A%E9%81%AD%E6%B3%84%E9%9C%B2/a-18622822" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际田联大批运动员"异常"血检报告遭泄露</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>德国电视台播出的一纪录片爆出世界田径运动管理机构"国际田径联合会"涉嫌大规模使用禁药丑闻，大批运动员的验血报告被曝光。 (02.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）外界普遍认为，国际体育仲裁法庭（CAS）的本次判决对于国际奥委会是否全面禁止俄罗斯选手参加里约奥运具有指标意义。国际奥委会此前已经表示，预计在下周二（7月26日）作出最终决定。</p>
+<p>
+2015年11月13日，国际田联对俄罗斯田径协会发出禁令，禁止该国68名田径选手参加将在8月5日至8月21日举行的里约热内卢奥运会，理由是该国出现大规模兴奋剂丑闻。这一禁令在今年6月17日再次得到国际田联代表大会的确认。只有那些可以证明自己生活在国外，没有受到俄罗斯兴奋剂体系影响的该国运动员才能免受禁令影响。</p>
+<p>
+迄今为止，只有生活在美国的跳远运动员克里什娜（Darja Klischina）和揭发兴奋剂丑闻的"污点证人"、800米选手斯蒂潘诺娃（Julija Stepanowa）得到"特赦"。</p>
+<p>
+包括奥运撑杆跳冠军伊辛巴耶娃（Jelena Issinbajewa）在内的其他俄罗斯田径运动员全部被禁止参与2016年奥运会。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JT0c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平要求“坚决抵御非法宗教渗透”</a>
 </h2>
 <p>
@@ -224,7 +418,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其宣布实施为期3个月的紧急状态</a>
 </h2>
@@ -1126,109 +1320,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者究竟何许人也？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦宪法保护局局长马森（Hans-Georg Maaßen）对维尔茨堡火车袭击案中行凶者的真实身份表示怀疑。马森在接受德国电视二台晨间新闻节目采访时表示，有一些证据显示出这名男子在登记难民身份时可能使用的不是真实信息。但是他又表示，这类做法相当普遍，但是并不意味着这一袭击案件背后一定带有恐怖主义背景。</p>
-<p>
-昨天（7月19日），据德国电视二台报道称，调查人员开始对凶徒的身份表示怀疑，质疑他是否真来自阿富汗。在他的房间里，警方发现了巴基斯坦的文件。此外，在视频中此人使用普什图语，阿富汗和巴基斯坦都有地方使用该语言，然而凶徒的一些用词带有巴基斯坦口音。另外还有一些媒体报道称，这名行凶者在登记难民身份时可能隐瞒了自己的真实年龄。他的实际年龄可能要比17岁大。</p>
-<p>
-周一（7月18日）晚9点，一名据称来自阿富汗的17岁难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名香港乘客。另外还有一名乘客受轻伤。他在逃跑的过程中被警方击毙。</p>
-<p>
-调查人员猜测这名阿富汗青年同极端伊斯兰组织有关。昨天，恐怖组织"伊斯兰国"宣称对维尔茨堡火车袭击事件负责。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19413941/19408881" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408881_401,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg"></a>
-
-</div> <p>
-昨天，恐怖组织"伊斯兰国"的Amak通讯社发布有关这位阿富汗青年自拍的一段视频。据德新社报道，男子在视频中承认自己是"伊斯兰国"的"一名战士，将在德国开始神圣行动"。他在视频中指责"那些没有信仰的政府"，称"要遵循真主的意愿，在你们的家里对你们展开屠杀"。</p>
-<p>
-巴伐利亚内政部在周二晚间表示，该网络视频并非伪造，是真实的。</p>
-<p>
-负责对此案件进行调查的班贝格检察机构尚未对此间媒体报道的有关维尔茨堡火车袭击案中行凶者身份年龄作假等各类消息的真实性予以证实或者否定。</p>
-<p>
-德国联邦宪法保护局局长马森在接受采访时也强调，不要对所有难民都产生怀疑。他说，"伊斯兰国"正是想利用这种方式制造恐慌。他说，不是每个难民都是恐怖分子。只有少数恐怖分子混进了德国，而且也只有少数人变得极端化了。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSS5?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">维尔茨堡火车袭击案行凶者究竟是何许人也？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）德国联邦宪法保护局局长马森（Hans-Georg Maaßen）对维尔茨堡火车袭击案中行凶者的真实身份表示怀疑。马森在接受德国电视二台晨间新闻节目采访时表示，有一些证据显示出这名男子在登记难民身份时可能使用的不是真实信息。但是他又表示，这类做法相当普遍，但是并不意味着这一袭击案件背后一定带有恐怖主义背景。</p>
-<p>
-昨天（7月19日），据德国电视二台报道称，调查人员开始对凶徒的身份表示怀疑，质疑他是否真来自阿富汗。在他的房间里，警方发现了巴基斯坦的文件。此外，在视频中此人使用普什图语，阿富汗和巴基斯坦都有地方使用该语言，然而凶徒的一些用词带有巴基斯坦口音。另外还有一些媒体报道称，这名行凶者在登记难民身份时可能隐瞒了自己的真实年龄。他的实际年龄可能要比17岁大。</p>
-<p>
-周一（7月18日）晚9点，一名据称来自阿富汗的17岁难民在德国南部维尔茨堡地区的一辆区间火车上用斧头和刀具严重砍伤4名香港乘客。另外还有一名乘客受轻伤。他在逃跑的过程中被警方击毙。</p>
-<p>
-调查人员猜测这名阿富汗青年同极端伊斯兰组织有关。昨天，恐怖组织"伊斯兰国"宣称对维尔茨堡火车袭击事件负责。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19413941/19408881" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19408881_401,00.jpg" alt="Schwerverletzte bei Attacke in Zug bei Würzburg"></a>
-
-</div> 
-<p>
-昨天，恐怖组织"伊斯兰国"的Amak通讯社发布有关这位阿富汗青年自拍的一段视频。据德新社报道，男子在视频中承认自己是"伊斯兰国"的"一名战士，将在德国开始神圣行动"。他在视频中指责"那些没有信仰的政府"，称"要遵循真主的意愿，在你们的家里对你们展开屠杀"。</p>
-<p>
-巴伐利亚内政部在周二晚间表示，该网络视频并非伪造，是真实的。</p>
-<p>
-负责对此案件进行调查的班贝格检察机构尚未对此间媒体报道的有关维尔茨堡火车袭击案中行凶者身份年龄作假等各类消息的真实性予以证实或者否定。</p>
-<p>
-德国联邦宪法保护局局长马森在接受采访时也强调，不要对所有难民都产生怀疑。他说，"伊斯兰国"正是想利用这种方式制造恐慌。他说，不是每个难民都是恐怖分子。只有少数恐怖分子混进了德国，而且也只有少数人变得极端化了。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JRU8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧盟再度诉诸WTO  中国称自己未违规</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）欧盟周二（7月19日）就中国对锑、铬、钴、铜、钽和锡等11种原材料的出口关税和出口配额及相关管理措施提起世贸组织争端解决机制下的磋商请求。布鲁塞尔认为，中国的做法与中国加入世贸组织相关承诺不符，违反国际贸易规则，以不正当方式使中国企业在竞争中获得优势。<br><br>
-中国商务部当天援引该部条约法律司负责人称，中方已经收到欧方提出的磋商请求，对此表示遗憾，并指出“中方一贯尊重世贸组织规则，中方对相关原材料的出口关税和出口配额及相关管理措施是出于保护资源和环境的需要，是强化生态环境保护综合措施的组成部分，符合世贸组织规则。”</p>
-<p>
-欧盟贸易委员马尔姆斯特伦（Cecilia Malmström）周二表示："我们不能袖手旁观、眼看着我们的制造商和消费者受到这种不公正做法的损害。"她补充说，世贸组织对中国设置出口限制作出的最近两次裁决已经明确显示，有关做法是不允许的。</p>
-<p>
-欧盟、美国和日本曾因中国限制稀土出口向世贸组织投诉。2012年和2014年，世贸组织两次作出中国违反国际贸易规则的裁定。稀土是生产电脑和电子通训设备必不可少的原材料。中国的稀土产量占全世界总产量的90%以上，垄断着全球稀土市场。</p>
-<p>
-根据世贸组织的程序，欧盟与中国必须先就争议进行协商。如果在60天内无法就解决方法达成一致，欧盟就有权要求世贸组织作出作出独立的裁决，认定中国的出口限制措施是否违反世贸组织的规则。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19410224/19190753" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19190753_401,00.jpg" alt="Symbolbild China Mitgliedsstaat der WTO" title="欧盟忧虑中国廉价倾销危及欧洲就业市场"></a>
-<p>欧盟忧虑中国廉价倾销危及欧洲就业市场</p>
-</div> <p>
-就在几天前，美国已向世贸组织就中国对9种原料征收出口关税提出申诉。中国商务部有关负责人对此表示，中方对相关原材料的出口关税管理措施是在面临日益严峻的资源和环境压力下，为实现可持续发展而对资源类产品进行的科学管理，是强化生态环境保护综合措施的组成部分，符合世贸规则的规定。</p>
-<p>
-围绕中国市场经济地位及向欧洲出口廉价钢材，中欧之间的贸易纠纷升级。今年5月，出于对廉价中国商品进口导致就业机会损失的忧虑，欧盟议会通过一份决议，反对将中国定义为市场经济。中国则警告这一态度将导致中欧双边经贸关系受损。</p>
-<p>
-作为全球第二大经济体的中国是欧盟第二大贸易伙伴，欧盟则是中国的最大贸易伙伴。双边日均贸易额超过10亿欧元。在13日于北京举行的欧盟-中国峰会上，双方宣布组建一个新的工作组，负责监督中国钢材定价以及对钢厂的补贴。</p>
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 
 </p>
 <p>
