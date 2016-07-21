@@ -17,6 +17,249 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JTDW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访杜导正：不能重蹈《南方周末》的覆辙</a>
+</h2>
+<p>
+<p>
+<b>德国之声</b><b>: </b><b>关于《炎黄春秋》杂志的停刊声明，您以及您的同事这两天都反复在说"宁为玉碎、不为瓦全"。为什么要说"玉碎"？</b></p>
+<p>
+杜导正："宁为玉碎、不为瓦全"，这是杂志社内部，以及参与我们写作、编辑、支持我们的老学者、老干部的共同一致声音。先前还曾有过不同的声音，有部分人认为，留得青山在，不怕没柴烧，采取妥协让步的方法，保留住杂志，继续发表我们应该发表的东西。过去多次都是这样的。这一次我作为一个老同志，觉得有点奇怪、有点突然。本来我们运作的还很正常，和我们的领导部门艺术研究院的关系处理的还可以。差不多一年半来，有分歧大家就慢慢讨论、彼此协商、彼此让步，就这样办得还不错。杂志内容、风格也没有发生什么变化，作者、读者以及艺术研究院也都比较满意。</p>
+<p>
+我一个多月前老伴去世，心情很悲痛，血压两百多，所以6月13日我就住院去了。但是，他们来了个突然袭击，让我们措手不及。这种态度和做法，我觉得很不成体统。所以我也反复说，这就和文化大革命给我的感觉一样。办公室里在正常地工作，突然几个人冲进来，不讲道理，要求你停止工作，还占领你这个地方。所以我实在是没法接受这种情况。然后大家商量了之后，意见一致，认为既然他们要硬来
+<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E6%8E%A5%E7%AE%A1-%E5%8E%9F%E6%9C%89%E9%A3%8E%E8%B2%8C%E5%88%A4%E6%AD%BB%E5%88%91/a-19402466">接管</a>，做法又那么野蛮霸道，好比文化大革命，那么我们老同志对此不能接受，感觉受到了侮辱，侵犯了我们最基本的权利。既然大家已经没有退路，那就兵来将挡、水来土掩，以硬碰硬。所以我们最后提出来"宁为玉碎、不为瓦全"。没有妥协的余地，自然就只好"
+<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%81%9C%E5%88%8A%E7%8E%89%E7%A2%8E%E4%B9%9F%E8%A6%81%E6%8E%B7%E5%9C%B0%E6%9C%89%E5%A3%B0/a-19410596">玉碎</a>"了。我们杂志的许多老作者、老学者，都支持我们这样做，一致叫好。</p>
+<div class="picBox	full
+
+
+">
+
+<img border="0" src="http://dw.com/image/0,,17935312_7,00.jpg" alt="Screenshot YanHuang ChunQiu" title="杂志社网站截图（2014年9月）。目前，网站的后台管理密码已经被上级主管部门强行修改"><p>杂志社网站截图（2014年9月）。目前，网站的后台管理密码已经被上级主管部门强行修改</p>
+</div> 
+<p>
+<b>德国之声</b><b>: </b><b>这本杂志</b><b>25</b><b>年来离不开这些老作者、老学者。那您是不是认为，《炎黄春秋》杂志现在遇到了创刊以来最为困难的时刻？</b></p>
+<p>
+杜导正：我个人感觉，这一次来势汹汹，尤其是这一次对方的态度、方法、语言、手段，为25年来从未有过。可以说是最严厉、 手段最卑劣的一次。作为一个都快93岁的人，我一听到这个事情，我都发了脾气。我在电话里面和他们说了6个字："我愤怒、我抗议"。我是老共产党员，我们党里的同志怎么能这样搞呢！这毫无道理，我不能接受。这个事情至今已经八、九天了，对方不讲道理、也不讲法律，就是简单地下命令、采取一些违法的手段。根本不给商量的余地。而原本我们和艺术研究院的关系是有协议书的。我们原先是中华炎黄研究会领导《炎黄春秋》杂志，而现在的领导部门是文化部下属的事业单位艺术研究院。我们从创刊至今25年来，没有向国家要过一文钱。完全就是老干部、老学者有表达自己心声的需求。在这样的条件下，在老干部的支持下，我们办了这本杂志。办得好好的，却有上面某些部门强制性地
+<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E8%BF%AB%E6%8D%A2%E5%A9%86%E5%AE%B6-%E6%9D%9C%E5%AF%BC%E6%AD%A3%E5%81%9A%E5%A5%BD%E5%81%9C%E5%88%8A%E5%87%86%E5%A4%87/a-17935271">要我们转移到事业单位下去</a>。然后我们就按照法律，提请行政复议。官司一直打到了新闻出版广电总局。当时的形势是，我们可能会获胜。但是，艺术研究院以及新闻出版总署那边几个领导反复和我谈话，表示"这个事情可以商量、你们挂到艺术研究院下面会更好"。他们讲了许多很好听的话，但我和他们说："你们这样光私下里许诺不行，得要有个文字的东西。"所以就有了一份把《炎黄春秋》杂志社由炎黄文化研究会转入艺术研究院的正式协议书。这份文件经历了1个多月的谈判，经历了多次来回修改，最后两家都盖了大公章，这可是有法律约束力的。协议书不可以单方面撕毁。可是，这次他们就通知了我们一句话：该协议从某日起失效。这种做法很可笑，完全没有法律知识。</p>
+<p>
+他们完全不给你商量的余地和时间。上午新闻出版总署和我谈，说离退休干部70岁以后不能在别的单位里担任领导职务，要求我从杂志社里退出来。刚刚通知完，过了几个钟头就派人来了杂志社要求接管。接管的人还很快把自己的行李带来，一直到今天，他们好几个人不分昼夜占领我们的办公室，搞得杂志社内部瘫痪了。我们一本正规的、合法的、各方反映都比较好的杂志，怎么就像文化大革命一样，一家伙就从内部瘫痪了呢！ 现在大部分人都无法上班了，只留一两人守在里面对付他们。这种做法，实在是太不讲道理、太不守法律、太无法无天。所以，杂志社同事以及社委会的领导成员只有依法行事。他们乱来，而我们按照法律规矩来搞，所以就提起诉讼。现在就看法院是否受理诉讼。接受的话，大家就能讲法律。而如果别的地方插入政治干扰，法院不受理，那我们就依法向更高级别的法院起诉。</p>
+<p>
+我原来一直以为，内部矛盾应当内部协商解决，25年来大体都是这么走过来的。我之前一直和我们的同事说，不要接受媒体的采访，不要透露内部的事情。毕竟这是共产党内部的东西么，党和国家现在也有很多困难，我们就不要给中央增加麻烦了，于是我们就不对外说话。这是为了保留一个比较和气、适合将来谈判的环境。但是现在他们这么搞，把人逼到了死角，所以我最终也同意了大家的两条意见，一个是起诉，还有一个就是对境内外媒体如实地讲述事实。最近几天来，已经有几十家单位采访了我们。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,3878947_4,00.jpg" alt="Der 85jährige Xie Tao, der frühere Vizerektor der Pekinger Volksuniversität" title="2007年第2期杂志中，前中国人民大学副校长谢韬的《民主社会主义模式与中国前途》一文曾引起了海内外的广泛讨论"><p>2007年第2期杂志中，前中国人民大学副校长谢韬的《民主社会主义模式与中国前途》一文曾引起了海内外的广泛讨论</p>
+</div> 
+<p>
+<b>德国之声</b><b>: </b><b>那这</b><b>25</b><b>年来，您对这本杂志最得意的是哪一方面？</b></p>
+<p>
+杜导正：这本杂志讲了中国知识分子、离退休高级干部对现实问题以及历史问题的一些实话。当今有许多中国的报刊不能讲、不敢讲、或者故意不讲一些话，只有我们这本杂志老老实实地讲了一些中国现代史、尤其是党史里的重大事件。这还是比较客观和科学的，当然我们也有过一些失误。</p>
+<p>
+整体来说，我们能够在杂志上看到一些真实的历史、真实的人物、真实的事件。而在推动国家与民族的进步方面，我则概括了8个字："市场经济、民主法治"。这是中国当前和未来相当长时期内的唯一出路。近年来，在《炎黄春秋》杂志上有许多大知识分子进行了大胆的探讨。而习近平同志也反复讲到过要宽容不同意见。他的父亲习仲勋同志是我的老上级，和我比较熟，他曾经多次提出要制订一部《保护不同意见法》。在这一方面，我觉得《炎黄春秋》可能是全国那么多媒体当中做得最成功的。原来，广州还有一份《南方周末》，北京还有一份百年潮。这几年来，这两份报刊被他们接管以后，已经变味了；该说的老实话不说了，该探讨的东西也不讲了。这样搞下去，这两份报刊就没有什么影响了。我感到得意的是，《炎黄春秋》在这方面起了一个好的作用，中央的一些领导同志也是对此予以肯定和表扬的。所以习仲勋才给我写了"炎黄春秋办得不错"这八个字。</p>
+<p>
+除了这一点，《炎黄春秋》还帮助党和政府团结了成百上千的高级知识分子、党内外高级干部。他们在别处不愿意说的话，在我们这里能够敞开了谈。他们有时会有不同意见，有些意见还会是错误的，但是连毛泽东都讲过"百花齐放、百家争鸣"么。他们讲出这些不同意见，对我们党的形象也是有好处的，能够体现出这个政权并非是完全专制、独裁的。</p>
+<p>
+还有一条，也让我很得意：25年来，我们没有向党和政府要过一文钱。我想这些年来这样的媒体，全国几乎一家都没有，我们可以说是独此一家。我们就是凭借说老实话、追求民主科学，从而得到了大家的支持。我们又几乎不搞什么广告经营，就是靠发行来获得收入。开始是发行几千份，现在我们的发行量已经达到了每月19万册多。杂志价格低，但是发行数量大，所以足够养活我们十来个人。对于中国媒体圈而言，这也是具有榜样性、探索性的，理应受到中央的大表扬、特表扬。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416882/19416923" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19416923_401,00.jpg" alt="Du Daozheng" title="杜导正：再这么下去，全中国就只需要办一份《人民日报》就行了！"></a>
+<p>杜导正：再这么下去，全中国就只需要办一份《人民日报》就行了！</p>
+</div> 
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%81%9C%E5%88%8A%E7%8E%89%E7%A2%8E%E4%B9%9F%E8%A6%81%E6%8E%B7%E5%9C%B0%E6%9C%89%E5%A3%B0/a-19410596" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》停刊:"玉碎"也要掷地有声</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>素以“敢言”著称的《炎黄春秋》杂志社上周遭到上级部门强行接管后，本周一，杂志社发布了由社长杜导正亲笔签字的停刊声明。杜导正认为，在这一时刻，“无论如何也要发点声”。 (19.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E6%8E%A5%E7%AE%A1-%E5%8E%9F%E6%9C%89%E9%A3%8E%E8%B2%8C%E5%88%A4%E6%AD%BB%E5%88%91/a-19402466" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》被接管 原有风貌判“死刑”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以刊载敢言文章著称、被视为带有自由派色彩的《炎黄春秋》杂志社接到主管部门人事任免通知。观察人士认为，这相当于杂志被官方全面接管，是中共对所谓“妄议中央”、“妄议历史”的媒体进行整肃的最新例子。 (15.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E8%BF%AB%E6%8D%A2%E5%A9%86%E5%AE%B6-%E6%9D%9C%E5%AF%BC%E6%AD%A3%E5%81%9A%E5%A5%BD%E5%81%9C%E5%88%8A%E5%87%86%E5%A4%87/a-17935271" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》被迫“换婆家” 杜导正：做好停刊准备</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以敢言知名的中国历史政论杂志《炎黄周刊》被当局要求改变主管机构，91岁高龄的社长杜导正担心，杂志独立性会因此受到影响。如果编辑方针无法得到坚持，将不排除停刊的可能。 (19.09.2014)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E7%AC%AC%E5%8D%81%E6%AC%A1%E9%81%AD%E5%BD%93%E5%B1%80%E4%B8%8B%E4%BB%A4%E6%95%B4%E8%82%83/a-6259266" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》第十次遭当局下令整肃</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据香港媒体报道，以刊载有关中共党史敏感事件评论与时评文章著称的中国大陆月刊《炎黄春秋》近日再次被中宣部要求改变舆论导向，更换杂志社高层人事。现任社长、87岁的前国家新闻出版署署长杜导正表示绝不会因中宣部的插手而退下。 (23.11.2010)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%A7%A6%E7%A2%B0%E6%95%8F%E6%84%9F%E8%AF%9D%E9%A2%98-%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E5%A7%94%E5%A9%89%E6%96%BD%E5%8E%8B/a-3849134" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">触碰敏感话题 《炎黄春秋》被“委婉”施压</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>以直书历史，敢言著称的炎黄春秋杂志经常刊登一些触及中国政治历史敏感话题的文章，因此而多次传出遭到官方打压的消息。今年九月份，该杂志刊登了一篇有关中共前领导人赵紫阳的历史回忆记录，据说引起争议，甚至传言相关部门要对杂志领导层进行整顿。 (07.12.2008)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+<b>德国之声</b><b>: </b><b>您说到习仲勋曾给杂志社写了"炎黄春秋办得不错"这八个字。而习近平前两年也曾对杂志有过正面评价。从这两点来看，您认为《炎黄春秋》渡过此次危机、重新复刊的希望有多大？</b></p>
+<p>
+杜导正：习仲勋同志在去世前，对《炎黄春秋》都是完全肯定的。而习近平同志呢，我过去和他没有什么直接的接触。他上台这几年来，说了很多好话，也做了一些好事。但是所谓他肯定《炎黄春秋》的话，都只是一些传说。比如，习近平说对《炎黄春秋》"不要封杀、但要疏导"--这是传说，我没有看到过文字的东西。至于他是不是肯定《炎黄春秋》，我可就不了解了。</p>
+<p>
+结合最近四、五年的情况来看，至少在这次事件以前，他对我们还是比较宽容的。但是这一次，到底是什么人搞的，还这么来势汹汹、不讲道理？在这种情况下，加上现在中国的整体经济形势、政治形势、文化形势都不太好，因此《炎黄春秋》是否能够复刊就很难说。而我为什么现在急于发表停刊声明呢？我最担心的就是重蹈《百年潮》、《南方周末》的覆辙。前者经历了人事改组以后，就和其他报纸一模一样、仿佛一个模子出来似的。而《南方周末》现在也没什么影响了，都变成了中宣部的同一口径、同一调子。这样下去，全中国就只需要办一份《人民日报》就行了。这样对党和国家不好，对社会进步事业尤其不好。</p>
+<p>
+从我个人而言，我93岁了，总希望将来能够复刊、办得更好。但如果《炎黄春秋》也被统一了口径，那还办它干什么？这只会污辱《炎黄春秋》的名誉。我们担心他们还用我们的名义发表千篇一律的东西，把《炎黄春秋》的名声搞坏。所以我们要发布停刊声明。</p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JTG0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">南海仲裁后 北京展现灵活迹象？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）南中国海仲裁后三天，中国国务委员杨洁篪"全面阐述中方有关立场主张"。他表示，中国愿与直接当事国"积极商谈争议解决前的临时安排"。杨洁篪没有透露临时安排的具体内容，但表示"包括在南海相关海域进行共同开发，实现互利共赢"。</p>
+<p>
+南京大学南海研究协同创新中心执行主任朱锋向美联社表示，将临时安排作为一项政策提出，还是首次。他表示，在联合国海洋法公约框架下，这样的临时安排可包括石油开发、渔业及旅游业等。</p>
+<p>
+据环球网报道，7月13日，中国外交部副部长刘振民在回答"中国是否愿与其他国家一起分享南海资源"这一问题时表示："针对南海周边国家，当年中国是最早向菲律宾提出的要就南海争议搁置争议共同开发，中国这个政策没有变，有关中菲之间的合作是阿基诺三世政府提起仲裁中断了。"</p>
+<p>
+刘振民表示："无论渔业的合作也好、油气资源合作也好，中国与南海周边国家是可以达成协议的，我们有这个信心，这是中国政府的一贯立场，我们 也有这个信心。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19417036/19389772" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19389772_401,00.jpg" alt="China Südchinesisches Meer - US-Satellitenbild Spratly Inseln" title="美国卫星图片显示北京在南中国海填海造地"></a>
+<p>美国卫星图片显示北京在南中国海填海造地</p>
+</div> 
+<p>
+中国南海研究院研究员陈相秒向美联社表示，问题是，根据裁决，中国仅拥有南海的一小部分，在此基础上，其它声索方会不愿寻求共同开发。</p>
+<p>
+美国布鲁金斯研究所郭晨熹博士（Dr. Lynn Kuok）向美联社表示，北京表示愿商谈临时安排，带来希望，但外界的信任度很低，北京必须尽快显示诚意。</p>
+<p>
+越南边境委员会前主任陈功轴（Tran Cong Truc）表示："北京只是想把无争议的区域变成有争议的区域。"</p>
+<p>
+分析认为，仲裁结果是中国对南中国海没有历史权利，这让北京几乎没有谈判的砝码。</p>
+<p>
+北京宣称"不会承认和接受任何基于裁决的主张和行动"。菲律宾外长亚赛（Perfecto Yasay）本周表示，马尼拉拒绝在此基础上谈判。</p>
+<p>
+中国外交部就此回应说："中国有向古话，'东隅已逝，桑榆非晚'，意思是只要及时补救，终归还来得及。中方希望菲方尽快走出仲裁迷途，改弦易辙，与中方相向而行。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JTEC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉嫌参与尼斯案５人接受庭审</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）突尼斯人布哈勒（Mohamed Lahouaiej Bouhlel）开重型卡车撞死84人一案中，法庭庭审与案件有关的4男1女。他们的年龄在22岁和40岁之间。 </p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81%E5%86%8D%E5%BB%B6%E5%85%AD%E4%B8%AA%E6%9C%88/a-19413789" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国紧急状态再延六个月</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尼斯恐怖袭击后，法国国民议会表决通过法案，将全国紧急状态延长半年。这一决定是社会党领导的政府向在野党妥协的结果。 (20.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B0%BC%E6%96%AF%E6%9D%80%E6%89%8B%E6%98%AF%E5%90%A6%E8%BF%98%E6%9C%89%E5%B8%AE%E5%87%B6/a-19407066" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尼斯杀手是否还有帮凶？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尼斯恐袭作案人是"独狼"，还是有帮凶？法国有关方面正全力调查。众多迹象显示，血案有着伊斯兰主义背景。
+(18.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E5%85%A8%E9%83%A8%E9%97%A8%E5%B0%BC%E6%96%AF%E6%81%90%E8%A2%AD%E5%87%B6%E6%89%8B%E6%88%96%E8%A2%AB%E9%97%AA%E7%94%B5%E6%B4%97%E8%84%91/a-19405885" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安全部门：尼斯恐袭凶手或被“闪电”洗脑</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>法国警方周日又逮捕了两名与尼斯袭击案犯有关的人士。安全部门透露，凶手可能是在短时间里受到极端思想的蛊惑，成为一名伊斯兰主义恐怖分子的。 (17.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+他们当中，一名是同布哈勒相识了很长一段时间的男子，年龄40岁，还有一人来自阿尔巴尼亚，38岁。后者同其女友一道被捕，原因是涉嫌向凶手布哈勒提供了一把自动手枪。第4人现年22岁，布哈勒行凶前不久曾给他发过短信。第5人同布哈勒联系过武器的事情。</p>
+<p>
+同布哈勒一样，上法庭的这5人在恐怖袭击之前都不曾受到法国情报部门的注意。</p>
+<p>
+与此同时，法国国会和参议院将通过法案延长国内的紧急状态。紧急状态之下，警方可以无需检察官的批准搜查住家、最长可软禁嫌疑人6月之久。这是去年11月巴黎恐袭案发生之后第4次延长紧急状态。去年的巴黎血案造成130人死亡。</p>
+<p>
+周三，国会还表决允许警方在没有检察院同意的情况下搜查行李以及交通车辆，允许警方搜缴电脑数据以及移动电话。国会还表决了简化手续，便于关闭那些呼吁暴力和仇恨的机构。</p>
+<p>
+<b>"伊斯兰国"：更多地袭击法国</b></p>
+<p>
+"伊斯兰国"曾声称，突尼斯籍的布哈勒是他们的"战士"，但警方调查显示，他直到最近才表现出对圣战的兴趣，没有证据显示布哈勒是在以"伊斯兰国"的名义从事恐怖活动。</p>
+<p>
+周三，"伊斯兰国"在网上发布了一个很可能在伊拉克拍摄的视频，两名说法语的圣战斗士威胁说，将在法国发动更多的恐怖袭击。</p>
+<p>
+本周早些时候，法国总理瓦尔斯（Manuel Valls）警告道，法国恐面临更多的袭击，危险一方面来自那些从中东圣战返乡的极端主义者，另一方面是受到互联网宣传鼓动从而走上极端道路的那些人。</p>
+<p>
+尼斯恐袭案发生后，政府不得不面对民众对"安全漏洞"的指责，作为对此的回应，法国政府呼吁预备兵加入到志愿保安的行列。</p>
+<p>
+法国的预备兵可以是警方、军队以及民兵机构的便衣志愿者，他们可以被调遣执行特殊任务。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416924/19410363" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19410363_404,00.jpg" alt="Frankreich Premierminister Valls mit Innenminister Cazeneuve nach Kabinettssitzung" title="法国面对更多袭击，总理瓦尔斯急需对策"></a>
+<p>法国面对更多袭击，总理瓦尔斯急需对策</p>
+</div> 
+<p>
+<b>尼斯恐袭没有引发"团结"效果</b></p>
+<p>
+法国明年面临大选，去年年初血洗《查理周刊》案发生后全国表现出的超党派的团结一致目前基本烟消云散。</p>
+<p>
+法国政府为自己的反恐行为辩护并指出，已经出台了一系列新的反恐法以及调集军队在街道上巡逻。但最近一个国会调查委员会认为，新的反恐法律对国家安全只具备了"有限的影响"。</p>
+<p>
+周四，《解放报》报道，布哈勒在尼斯海滨大道开始行凶的那个路段，只停留了一辆城市警车。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JT9L?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：伊斯兰化“孤狼”危险性究竟有多大？</a>
 </h2>
 <p>
@@ -139,7 +382,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JT3X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">共和党党内之争：克鲁兹拒绝支持特朗普</a>
 </h2>
@@ -630,7 +873,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSqI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府对土耳其政局表示忧虑</a>
 </h2>
@@ -1117,176 +1360,6 @@ rechts
 
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSeh?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">欧委会：市场经济地位不是关键</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据路透社报道，欧委会表示，即便在给予中国市场经济地位之后，仍将采取措施保护欧盟企业。欧委会副主席卡泰内恩（Jyrki Katainen）周三（7月20日）在布鲁塞尔表示，关键不在于是否承认中国的市场经济地位，而是"调整贸易保护工具，以适应产能过剩的现实和改变的法律环境"。最终的决定将在今年晚些时候作出。但欧委会一致认为，必须有贸易保护工具，同时履行在世贸组织的义务。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%86%8D%E5%BA%A6%E8%AF%89%E8%AF%B8wto-%E4%B8%AD%E5%9B%BD%E7%A7%B0%E8%87%AA%E5%B7%B1%E6%9C%AA%E8%BF%9D%E8%A7%84/a-19410224" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟再度诉诸WTO 中国称自己未违规</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>针对欧盟在世贸组织（WTO）起诉中国原材料出口管理措施，中国国商务部条法司负责人表示遗憾的同时称，中方的措施符合WTO规则，将根据WTO争端解决程序妥善处理。 (20.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E8%A6%81%E5%B8%82%E5%9C%BA%E7%BB%8F%E6%B5%8E%E5%9C%B0%E4%BD%8D%E7%A9%B6%E7%AB%9F%E6%9C%89%E5%95%A5%E7%94%A8/a-19397567" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国要“市场经济地位”究竟有啥用？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在中国看来，加入WTO15年后，获得市场经济地位应是水到渠成。但欧美不这么看。欧委会明文表示，关于该问题的讨论“与中国是不是市场经济体无关”。那么该讨论究竟关系着什么？ (13.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E6%89%BF%E8%AF%BA%E6%94%B9%E5%96%84%E5%B8%82%E5%9C%BA%E5%87%86%E5%85%A5%E5%A4%84%E7%90%86%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9/a-19397092" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京承诺：改善市场准入、处理产能过剩</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国市场改革、外企市场准入、钢铁业产能过剩都是本次中欧峰会的焦点问题。李克强周三在会上均有谈及，力求打消欧盟方面的顾虑。 (13.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%80%92%E4%BA%86%E5%92%8C%E5%8C%97%E4%BA%AC%E7%9A%84%E8%83%9C%E5%88%A9/a-19400633" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：中国人怒了和北京的胜利</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周四的德语媒体继续关注中国对南海仲裁的反应，并警告民族主义潮流不应泛滥，否则将对共产党不利。德语媒体还注意到，中国在南海争端中失利，隔日在其它领域又赢得一筹。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>争议的焦点之一是来自中国的钢铁产品。欧盟认为其钢铁工业受到压力，就业岗位受到威胁。</p>
-<p>
-2001年世贸组织吸收中国为成员国时，认定该国的价格并非由供求关系决定，而是由国家制定。因此，欧盟可对来自中国的廉价产品征收惩罚性关税。相关世贸组织规则历经15年后将于今年12月11日到期。</p>
-<p>
-欧盟贸易专员马尔姆斯特罗姆（Cecilia Malmstrom）周三表示，"贸易必须公平"，欧盟必须适应新的经济现实，制定相应的工具。</p>
-<p>
-据德新社报道，欧盟目前有两个名单，将各国分为市场经济体和非市场经济体。欧委会计划引入新的反倾销计算方法，可适用于任何第三国，只要是国家干预导致市场扭曲。马尔姆斯特罗姆表示，以此计算的反倾销关税大致与目前的水平相仿，与此同时也可让欧盟履行在世贸组织的责任。</p>
-<p>
-中国官方新华社7月19日转引《北京商报》文章称，与两月前欧美一致拒绝的强硬态度相比，由于近期中欧已就钢铁贸易等关键问题达成一定共识，再加上英国脱欧带来不确定因素，使得欧盟近期态度软化了很多。文章称，面对英国脱欧带来的不确定性，欧盟需要获得中方的支持，重振投资者对欧洲市场的信心。欧盟同样期待中国扩大对基础设施项目的投资。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSeO?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美的控股超八成 库卡落入中国之手</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美的方面周三（7月20日）宣布，在上周五（7月15日）要约期截止之后，该公司已经收购库卡85.69%的股份。在今年6月中旬提出收购报价之前，美的已经掌握库卡13.51%的股份，当地该公司提出的目标是希望入股份额"超过30%"。</p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%B6%85%E9%A2%9D%E5%AE%8C%E6%88%90%E4%BB%BB%E5%8A%A1%E7%BE%8E%E7%9A%84%E6%8E%8C%E6%8F%A1%E5%BA%93%E5%8D%A1%E8%BF%9180%E8%82%A1%E4%BB%BD/a-19402869" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">超额完成任务！美的掌握库卡近80%股份</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%8A%95%E8%B5%84%E8%80%85%E5%9C%A8%E5%BE%B7%E6%94%B6%E8%B4%AD%E9%A2%9D%E6%BF%80%E5%A2%9E/a-19400276" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国投资者在德收购额激增</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国国内增长放缓，投资者加强在欧洲寻找有利可图的收购目标。特别是德国备受青睐。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E6%96%B9%E5%B9%B6%E8%B4%AD%E5%BA%93%E5%8D%A1%E8%A5%BF%E6%96%B9%E8%AD%A6%E8%A7%89/a-19399602" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中方并购库卡　西方警觉</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国是全球硕果仅存的由政府指定经济战略的国家，并购德国机器人生产商库卡可谓最新明证。继美国之后，德国以及欧盟均在相关问题上倍加小心。 (14.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E4%B8%A4%E5%A4%A7%E8%82%A1%E4%B8%9C%E9%BD%90%E6%8A%9B%E5%94%AE-%E7%BE%8E%E7%9A%84%E6%94%B6%E8%B4%AD%E6%A1%88%E6%8E%A5%E8%BF%91%E5%B0%BE%E5%A3%B0/a-19378243" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡两大股东齐抛售 美的收购案接近尾声</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国投资者的报价太具诱惑力，股东向美的出售股份，挣得盆满钵满，谁能够抗拒？库卡两大股东抛售全部股份后，美的收购库卡的进程已不可逆转。 (05.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BA%93%E5%8D%A1%E5%A4%A7%E8%82%A1%E4%B8%9C%E5%90%91%E7%BE%8E%E7%9A%84%E5%87%BA%E5%94%AE251%E7%9A%84%E8%82%A1%E4%BB%BD/a-19374957" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">库卡大股东向美的出售25.1%的股份</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国企业收购德国机器人制造商库卡股份的交易取得进一步进展。库卡大股东弗伊特（Voith）家族集团周日宣布，将向中国家电企业美的集团出售其持有的25.1%的股份。 (03.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>根据美的发布的消息，在周五要约期截止之前，共有72.18%的库卡股东选择转让股份，总额高达3400万欧元。</p>
-<p>
-没有接受报价的库卡股东现在还有第二次机会。在8月3日之前，他们依然可以将手中持有的股份出售给美的。美的提出的收购报价为每股115欧。按照这一报价，库卡公司的市值将达到46亿欧元。</p>
-<p>
-美的收购库卡一事在德国和欧盟都引起重视。人们担心对于未来具有重要意义的先进科技由此被转移到中国，从而导致敏感的客户数据落入他人之手。但是库卡寻找欧洲下家的尝试无果而终。</p>
-<p>
-库卡公司总裁劳伊特一再试图打消人们的疑虑，并指出同美的达成的投资协议对公司非常有利，美的在库卡的投资义务将持续到2023年，即7年半时间，而这类收购的一般投资期限则为3至5年。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSd8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">瓦伦费尔茨杀婴母亲被判十四年监禁</a>
-</h2>
-<p>
-<p>
-(德国之声中文网）科堡法庭今天作出判决，瓦伦费尔茨八名死婴的母亲四宗杀人罪罪名成立，判处14年监禁。这名女子被控多年来杀死自己的多名婴儿。被控同谋杀人的丈夫则被法庭当庭释放。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19414626/19394781" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19394781_401,00.jpg" alt="Deutschland Dunkle Wolken auf Wallenfels" title="瓦伦费尔茨本是一个只有三千人口的宁静小城"></a>
-<p>瓦伦费尔茨本是一个只有三千人口的宁静小城</p>
-</div> 
-<p>
-去年11月，调查人员在这对夫妇位于瓦伦费尔茨的住家内发现八具死婴尸体。其中一名婴儿出生时显然已经死亡，另有三名婴儿尸体去年被发现时尸况已经很差，以至于无法准确判定死亡原因。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19414626/18847497" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18847497_401,00.jpg" alt="Deutschland Bayern Kinderleichen in Wallenfels entdeckt" title="调查人员在杀婴现场取证"></a>
-<p>调查人员在杀婴现场取证</p>
-</div> 
-<p>
-检察机构曾要求以四宗杀人罪以及罪行严重判处这名45岁的妇女终身监禁。</p>
-<p>
-主审法官说："对这样一起案件进行法庭审理，就会有很多人会说，这样一名恶魔母亲必须永远被关在监狱里。但是我们必须首先试图理解这位母亲的行为，这并不是说要为她辩解，而是试图去理解她的行为。"只有这样才能做出司法判决，让当事人承担应当承担的责任。</p>
-<p>
-<i> 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
