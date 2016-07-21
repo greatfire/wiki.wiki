@@ -239,7 +239,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSmf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英国新首相到访柏林</a>
 </h2>
@@ -407,7 +407,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSa8?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德联邦女议员因伪造履历辞职</a>
 </h2>
