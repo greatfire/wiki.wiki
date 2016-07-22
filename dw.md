@@ -100,7 +100,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 14分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JU74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林祖恋因受贿被正式批捕</a>
 </h2>
@@ -203,7 +203,7 @@
 
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JU20?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">正式接受提名的特朗普主张"美国主义"</a>
 </h2>
