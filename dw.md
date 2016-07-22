@@ -17,6 +17,441 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUKp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两届奥运兴奋剂复查 45例违禁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）在2008年北京奥运会和2012年伦敦奥运会上，运动员们的尿样被冷藏保存，以便今后进行复检。而周五（7月22日）公布的第二批复查结果显示，有45个尿样测试曾阳性反应。</p>
+<p>
+迄今为止，国际奥委会共对这两届奥运会的1234份尿样进行了
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A5%A5%E8%BF%90%E8%8D%AF%E6%A3%80%E5%A4%8D%E6%9F%A5-31%E5%90%8D%E8%BF%90%E5%8A%A8%E5%91%98%E4%B8%8D%E5%90%88%E6%A0%BC/a-19264113">复检</a>，共有98份呈阳性反应。国际奥委会主席、德国人巴赫（Thomas Bach）就此表示："最新的复查行动再次显示国际奥委会为打击兴奋剂所作出的努力。"</p>
+<p>
+<b>23名北京奥运奖牌获得者"落马"</b></p>
+<p>
+这次复查阳性的尿样中，30份取自北京奥运会参赛选手，其中23人获得了奖牌。违禁现象共涉及四个项目，八个国家。另外12个违禁案例来自伦敦奥运会，涉及两个项目，九个国家。国际奥委会没有公布名单，但相关选手及其所属国家的奥委会已经得到通知，制裁措施可以立即启动。</p>
+<p>
+国际奥委会宣布，今年里约热内卢奥运会之后将继续对北京奥运和伦敦奥运的留存尿样进行复查。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="服用兴奋剂的荒诞借口" data-id="19106829" data-date="20160311" data-datetime="201603111542">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19100540_303,00.jpg" alt="Maria Scharapowa Tennis " title="网球明星莎拉波娃：没有看到名单">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>网球明星莎拉波娃：没有看到名单</h2>
+<p>网球明星莎拉波娃（Maria Scharapowa）说， “从2006年开始，我就服用这种药，”但是她拒绝透露作为一名身强力壮的运动员服用一种心脏病药物的原因。2016年初，心脏病药物米屈肼（Meldonium） 被列入兴奋剂类药物的名单。莎拉波娃的解释是：“我没有看过名单。”然而，运动员无知并不意味着免受处罚。 </p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16081619_303,00.jpg" alt="Olympische Momente Galerie" title="林福德·克里斯蒂：因为吃鳄梨">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>林福德·克里斯蒂：因为吃鳄梨</h2>
+<p> 林福德·克里斯蒂（Linford Christie 左2）1999年39岁时因被发现服用兴奋剂而断送了其体育生涯。这位1992年的奥运冠军被检测出诺龙（Nandrolon ）成分。他的解释很有意思：没服用兴奋剂，而是只吃了鳄梨。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17358582_303,00.jpg" alt="Johann Mühlegg Olympische Spiele Salt Lake City 2002" title="约翰·米勒克：特殊的饮食">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>约翰·米勒克：特殊的饮食</h2>
+<p>在2002年冬季奥运会上，德国越野滑雪运动员米雷克（Johann Mühlegg）夺取了三枚金牌。之后因与德国滑雪俱乐部发生纠纷而“转会”西班牙。他在被发现服用兴奋剂（Epo）后表示：“我在最近5天里进行特殊的饮食限制，只服用蛋白质和碳水化合物。”
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16300613_303,00.jpg" alt="Radrennsport - Lance Armstrong" title=" 弗洛伊德·兰迪斯：喝了太多威士忌">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2> 弗洛伊德·兰迪斯：喝了太多威士忌</h2>
+<p>
+美国自行车健将阿姆斯特朗（Lance Armstrong）退役之后，其队友兰迪斯（ Floyd Landis）突然一鸣惊人，赢得2006年环法自行车赛冠军。但不久他便被披露药检阳性而被取消冠军资格。当时他解释说是因为喝了太多威士忌，最后不得不承认服用了兴奋剂。 </p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17100809_303,00.jpg" alt="Champions League - VSC Debrecen - AC Florenz" title="阿德里安·穆图：只为提高性能力 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>阿德里安·穆图：只为提高性能力 </h2>
+<p>
+切尔西的前国脚2004年被发现服用可卡因，对此他的解释是：“我只是为了提高我的性能力”。为此他付出的代价是被罚款1720万欧元。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16990743_303,00.jpg" alt="Martina Hingis Schweiz Tennis Tennisspielerin" title="玛蒂娜·辛吉斯：果汁被放药">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>玛蒂娜·辛吉斯：果汁被放药</h2>
+<p>2007年，网球名将 玛蒂娜·辛吉斯（ Martina Hingis）在匆忙召开的新闻发布会上宣布因腰痛退出网坛。在当年的温布尔登网球锦标赛上她被检测出可卡因成分。辛吉斯认为有人对她阴谋陷害：“有人在我喝的果汁中放了药物。”
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19102308_303,00.jpg" alt="Raimondas Rumsas Radsport " title="莱蒙达斯·鲁姆萨斯：丈母娘的兴奋剂">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>莱蒙达斯·鲁姆萨斯：丈母娘的兴奋剂</h2>
+<p>立陶宛车手莱蒙达斯·鲁姆萨斯（Raimundas Rumsas）夺得环法自行车赛季军，完全出人意料之外。但就在比赛结束之际，他的妻子因被发现在车中携带大量禁药在法国海关被捕。夫妇二人声称这些药物是为患病的鲁姆萨斯丈母娘而购。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,17007648_303,00.jpg" alt="Dieter Baumann" title="迪特尔·鲍曼：牙膏的原因 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>迪特尔·鲍曼：牙膏的原因 </h2>
+<p>德国长跑名将迪特尔·鲍曼（Dieter Baumann）荣获1992年巴塞罗那奥运500米冠军。1999年他被检测出服用兴奋剂。鲍曼的解释是牙膏被掺入兴奋剂。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16530180_303,00.jpg" alt="Tyler Hamilton" title="泰勒·汉密尔顿：原因来自胎死腹中的双胞胎 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>泰勒·汉密尔顿：原因来自胎死腹中的双胞胎 </h2>
+<p>美国自行车手泰勒·汉密尔顿（Tyler Hamilton）获得2004年奥运会金牌。但之后爆出血检呈阳性的丑闻。他对此的解释颇为荒诞： “我体内的阳性血细胞来自死于腹中的双胞胎的干细胞。”后来汉密尔顿对服用兴奋剂供认不讳。 </p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19101733_303,00.jpg" alt="Bob Lenny Paul " title="莱尼·保罗：牛肉含激素 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>服用兴奋剂的荒诞借口</h4>
+<h2>莱尼·保罗：牛肉含激素 </h2>
+<p>1997年，英国山坡冰道雪橇运动员莱尼·保罗（Lenny Paul）被发现体内含有很高的兴奋剂成分。对于这一检测结果他的解释是：“我吃了意大利肉酱面，用的是服用了激素的牛肉。”
+</p>
+<p class="author">
+作者: Joscha Weber
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> 
+
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JUKH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美高官访华      离不开南海议题</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）赖斯（Susan Rice）接受路透社采访时表示，即便华盛顿力求控制情况，美国军队仍将会继续在南中国海"巡航、飞跃和执行任务"。中国一再发出警告，称这种巡逻行动可能会以"灾难"收尾。</p>
+<p>
+离奥巴马离任还有不到半年的时间，赖斯计划于7月24至7月27访华，任务包括继续维系两个全球最大经济体的关系。她补充表示"我会推动双方的合作。"</p>
+<p>
+7月12日，位于海牙的常设仲裁庭作出裁决，中国在南海的主权主张"没有法律基础"、中国在南海海域不享有"历史性权利"。中方对此判决感到恼火，称该判决"非法无效"。</p>
+<p>
+当记者问到赖斯此行将会向中国释放何种信息时，她表示："在过去几个星期，我多次与中国方面进行了沟通，我们对彼此的观点十分了解。我们将敦促相关各方保持克制。"</p>
+<p>
+中国期间她将访问北京和上海，几乎同一时期，美国国务卿将访问菲律宾和老挝，克里预计将重申美国对菲律宾的安全承诺，安抚这两个东南亚伙伴。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col2">
+<div class="imgTeaserM slideshow noDim" data-title="中国南海“微整形”工程 效果清晰可见" data-id="18560709" data-date="20150703" data-datetime="201507031657">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18558429_302,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="接近完工">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>接近完工</h2>
+<p>今年6月28日拍摄的卫星图像显示，中国在存在主权争议的永暑礁（Fiery Cross Riff）修建的一条3000米长的飞机跑道修建已经进入尾声。理论上，该跑道足以满足空客A380机型的起降。与7个月之前的卫星图像比较，中国在南中国海人工岛屿的建造速度惊人。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18270381_302,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="岛上设施">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>岛上设施</h2>
+<p>这张卫星图片是去年11月拍摄的，人们可以看到岛上正在进行建造工程。据悉，岛屿上已经设有一个直升机停机坪，一个300米长的码头，还有面积大到足以停靠军队油轮的海港。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18558433_302,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="赤瓜礁">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>赤瓜礁</h2>
+<p>中国在争议海域填的首个海造地工程之一就是在赤瓜礁（South Johnson Reef）进行的。赤瓜礁由中国实际控制。这张最近拍摄的图片可以看到，岛上北端一座雷达塔的修建接近完工。华盛顿战略与国际研究中心下属机构亚洲海事透明倡议（AMTI）表示，岛屿中心位置可能修建了一座大型的多层军事基地。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18389801_302,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="军事基地？">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>军事基地？</h2>
+<p>自从今年年初，在斯普拉特利群岛（Spratly Islands，中国称为南沙群岛)之内的美济礁（Mischief Reef）附近，中国也开始大兴土木。专家推测，美济礁未来可能会成为中方的海军军事基地。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17993844_302,00.jpg" alt="EINSCHRÄNKUNG Projekt IHS Jane’s " title="飞速建设">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>飞速建设</h2>
+<p>南熏礁（Gaven-Riff）的人工岛工程始于2014年，施工速度很快，已经填海造出11.4万平方米土地。对比2014年3月的左图和2014年8月的右图，一座人工新岛赫然成形。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18270389_302,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="防空塔">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>防空塔</h2>
+<p>根据亚洲海事透明倡议，自2003年起，中国就在南熏礁部署了军力。专家们表示，岛上主广场上似乎建立一个防空塔。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18270391_302,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="如何造岛">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>如何造岛</h2>
+<p>扩张岛礁的基本流程是从海底疏浚砂石，倒在浅滩上，砂会聚集至高水位线以上，之前岸床或者岛礁的位置就被隐藏起来。然后用推土机等工具将砂子弄平。建造完想要的土地面积后，岛屿周边工人要建立壁垒，防止侵蚀和风暴潮。之后就开始建造各种设施。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,15847554_302,00.jpg" alt="Karte Südchinesisches Meer Chinesisch" title="“沙土长城”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>“沙土长城”</h2>
+<p>中国对南中国海上约90%的区域提出领土要求，而菲律宾、越南、马来西亚、文莱等国也对这块资源丰富的水域提出主权要求。南中国海是重要的世界贸易航运通道，每年都有价值约5万亿美元的货物经由该海域运往全球各地。中国的填海造地被美国军方称为“沙土长城”工程，美国对建造人工岛屿的意图表示严重关切。北京认为，其对南中国海拥有“历史性权利”。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,18491654_302,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国的担忧">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>美国的担忧</h2>
+<p>华盛顿担心，中国在南中国海地区军事层面的努力会削弱美国在太平洋地区的海军和经济力量。美国考虑派遣美国军机和军舰进入南中国海新造岛礁12海里内海域。华盛顿一再向北京和其他在争议海域进行填海的国家结束工程，但北京对此表示拒绝。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="460" height="259" border="0" src="http://dw.com/image/0,,17081533_302,00.jpg" alt="Thunfischschwarm" title="生态影响 ">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>中国南海“微整形”工程 效果清晰可见</h4>
+<h2>生态影响 </h2>
+<p>菲律宾政府表示，中国的人工造岛活动对南中国海的“生物多样性和生态平衡造成不可逆转的广泛破坏”。并且，珊瑚礁系统因此遭到破坏，导致周边沿海国家每年蒙受1亿美元的经济损失。</p>
+<p class="author">
+作者: Gabriel Domínguez
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div>
+<p>中国措辞尖锐的回应了海牙裁决，不过有美国高级官员表示："到目前为止还没有出现过激行动，华盛顿希望能够回避对抗。"</p>
+<p>
+另外一名美国高层人士表示："我们无意作出让事态升级的举动。同时，我们认为，（他们）中国不会认为做出挑衅举动是明智之举。"</p>
+<p>
+尽管有这样的观点，但就在南海裁决公布之后，就有两架中国民用飞机飞往南海两座人工岛以示抗议。</p>
+<p>
+北京指责美国每年平均货运量价值5万亿美元的海上商道挑起事端。</p>
+<p>
+有美国官员透露，预计赖斯此行将于中国国家主席习近平举行会面。双方讨论的话题包括朝鲜、经济问题和人权。另外，奥巴马将会在9月前往中国参加二十国集团领导人峰会，她也将为这位美国总统的来访做前期准备。</p>
+<p>
+随着南中国海问题日益突出，赖斯表示，美国和中国应"谨慎仔细地处理双方的分歧。"</p>
+<p>
+使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
+<p>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
+
+</p>
+<p>
+	<small> ============== 24分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JTDY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未谈难民危机</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）中国行为艺术家艾未未表示未来仍将继续关注全球化的难民危机。他在接受柏林《每日镜报》采访时表示，"我们去过柏林，希腊的莱斯沃斯岛和伊多梅尼岛，土叙边界，最后还去过以色列，加沙河西岸以及加沙地带。"今后一段时间，现年58岁的艾未未还将同其团队一道前往伊拉克，叙利亚以及非洲国家，继续从艺术角度关注逃难和移民这一话题。</p>
+<p>
+这位来自中国的反对派艺术家同其工作人员及学生们一道，实地对数百人进行了访谈。"这些人当中包括政治家，神职人员，蛇头，盗墓者，总之，能碰到什么人，就和什么人交谈。"艾未未形容一些难民营的状况令人难以想象："难民营的生活好比监狱一样。唯一不同的是，这些人是半自愿地来到欧洲，如果能把这种处境下的出逃说成是自愿的话。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416884/19126335" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19126335_401,00.jpg" alt="Griechenland Idomeni Ai Weiwei im Flüchtlingslager" title="艾未未在希腊难民营"></a>
+<p>艾未未在希腊难民营</p>
+</div> 
+<p>
+艾未未说，当然欧洲不可能接纳所有的难民，满足他们的愿望。但他同时也表示，很多难民的期望值并不很高："教育，就业和安全感。这些要求并不高，但和他们所处的现实却相差甚远。"艾未未目前在柏林艺术大学担任客座教授。</p>
+<p>
+艾未未在采访中表示，他六岁时就开始思考，什么是艺术，一个事物何时开始成为艺术。此外，难民问题则是伴随他很久的话题，他对难民问题的了解主要基于共产党统治下的中国以及他的家庭。他说："我成长的过程中，我们曾经是难民，我父亲曾经流亡巴黎。所有这些都使我对难民问题有了了解。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416884/19053957" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19053957_401,00.jpg" alt="Ai Weiwei's Safe Passage " title="用救生衣搭建的“纪念碑”"></a>
+<p>用救生衣搭建的“纪念碑”</p>
+</div> 
+<p>
+艾未未在过去几个月当中，在不同国家发起了一系列艺术项目，目的是唤起人们对难民问题的关注。今年年初，他用数千件来自希腊莱斯沃斯岛的橘黄色救生衣搭建了一座临时性的纪念碑，悼念那些逃难过程中被淹死的难民。</p>
+<p>
+</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 25分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUI0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德火车袭击案仍有一伤者未脱离生命危险</a>
 </h2>
 <p>
@@ -68,7 +503,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUH4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点： 风险伙伴土耳其</a>
 </h2>
@@ -571,7 +1006,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTy1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">紧急状态令后土耳其再公布新举措</a>
 </h2>
@@ -1051,167 +1486,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JT3X?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">共和党党内之争：克鲁兹拒绝支持特朗普</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在共和党党代会上特朗普面临尴尬的境况：在初选中败在他手下的竞选对手克鲁兹（Ted Cruz）在克利夫兰的党代会上拒绝对他表示支持。之后大多数与会代表愤怒起哄。在竞选进入白热化阶段之际，共和党人再次暴露出其一盘散沙的状况。</p>
-<p>
-克鲁兹没有像人们所期待的那样，对正式提名的总统候选人给予支持，而是要求所有共和党人在9月的大选中"凭良心"投票。这位极端保守派参议员呼吁与会代表投票选举一位令他们信任以及捍卫自由和尊重宪法的总统候选人。</p>
-<p>
-<b>"拥有爱心而非愤慨"</b></p>
-<p>
-克鲁兹不点名的指责地产大亨特朗普浮躁。他说："我们需要的是能够在共同价值观的基础上坚持团结原则，拥有爱心而非时常发飚的领导人。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416263/19415669" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19415669_404,00.jpg" alt="USA Parteitag der Republikaner in Cleveland Ted Cruz" title="特朗普竞选对手克鲁兹未能获得党内提名"></a>
-<p>特朗普竞选对手克鲁兹未能获得党内提名</p>
-</div> <p>
-克鲁兹讲话结束之际，恰逢特朗普走进会议大厅并向其支持者表示问候，会场内的紧张气氛因此被推向高潮。之后这位商人在推特上发表短消息说，他已经在2小时前就看到了克鲁兹讲话的全文。他说："尽管如此，我还是让他发了言。"他说，整个事情"没什么大不了的。"</p>
-<p>
-克鲁兹和特朗普在选战中激烈竞争，不惜进行人身攻击相互诋毁。特朗普甚至也对克鲁兹的夫人进行挖苦讽刺。如果特朗普此次败给民主党人克林顿，克鲁兹有可能成为2020年总统大选的候选人。然而很多共和党人认为他的发言使其自毁声誉。</p>
-<p>
-<b>"永远不会投这个人的票"</b></p>
-<p>
-来自密歇根州的一位49岁代表巴尔克马（Mary Balkema）说："我们确实期待他坚定地支持总统候选人。" 但是自从克鲁兹上台发言后，她表示"永远不会再投这个人的票。"</p>
-<p>
-来自俄亥俄州的一位18岁共和党成员斯瓦茨（Byron Swartz）说，参议员克鲁兹此次"彻底丢脸。"</p>
-<p>
-在此之前，共和党党代会上就抗议和纠纷不断。特朗普夫人梅拉妮亚（MelaniaTrump）的演讲被指抄袭奥巴马夫人米歇尔。特朗普的竞选团队最初对此予以否认，但是之后梅拉妮亚的演讲稿撰人又表示认错。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416263/19405141" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19405141_404,00.jpg" alt="US Wahlen Mike Pence als Trump's Vizepräsidentenvizekandidat" title="共和党正式提名的两位总统和副总统候选人特朗普与潘斯"></a>
-<p>共和党正式提名的两位总统和副总统候选人特朗普与潘斯</p>
-</div>
-<p>现在，麦克·潘斯（ Mike Pence）被正式任命为共和党副总统候选人。这位印第安纳州州长已经接受了党内提名。潘斯决心以前总统里根为榜样致力于党内团结。</p>
-<p>
-共和党党代会上发生纠纷，会场之外也不平静。党代会期间，特朗普的反对派在克利夫兰与警方发生暴力冲突，导致2名警察受伤，18名闹事者被逮捕。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JT2A?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国资金外流第二季度收窄明显</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在人民币汇率仍持续疲软的背景下，外流资金降低令人关注。王春英说，今年上半年跨境资金流出的压力逐步缓解。虽然银行结售汇总体上仍呈逆差，但幅度降低。2016年一季度逆差为1248亿美元，二季度逆差大幅收窄至490亿美元。月度数据显示的结果更为明显，即逆差由1月份的544亿美元，逐步回落到5、6月份的125亿和128亿美元。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E5%AE%B6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%B5%B0%E5%8A%BF%E7%A8%B3-%E4%BB%A3%E4%BB%B7%E5%A4%A7/a-19402919" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专家：中国经济走势稳 代价大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界第二大经济体中国新的经济增长数字表现稳健。但经济学家警告：太多的国有企业只有依靠贷款才能存活——这给银行带来严重后果。 (15.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E4%BA%8C%E5%AD%A3%E5%BA%A6gdp%E6%96%99%E7%A8%B3%E4%B8%AD%E6%9C%89%E9%99%8D-%E4%B8%8B%E8%A1%8C%E5%8E%8B%E5%8A%9B%E4%B8%8D%E5%87%8F/a-19392777" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国二季度GDP料稳中有降 下行压力不减</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国第二季度经济数据本周即将公布，经济增速尤受外界关注。不论增速与上一季度相比持平或是略降，可以肯定的是，中国经济的下行压力仍然较大。 (11.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%BE%8E%E9%87%91%E8%9E%8D%E4%B8%9A%E5%8D%8F%E4%BC%9A%E4%B8%AD%E5%9B%BD%E8%B5%84%E6%9C%AC%E5%A4%96%E6%B5%81%E8%A7%84%E6%A8%A1%E4%B8%8B%E9%99%8D/a-19214197" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">美金融业协会：中国资本外流规模下降</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>总部位于美国华盛顿的国际金融研究所最新公布的报告预测，中国资金外流总量在过去的时间里有所下降。在经济发展缓慢，人民币贬值预期持续存在的情况下，大量资本外逃的格局没有形成。 (26.04.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-2015年，中国的银行结售汇逆差总额为4659亿美元。2015年一季度逆差914亿美元，二季度逆差收窄至139亿美元，三季度逆差扩大至1961亿美元，四季度逆差回落至1644亿美元。如果将逆差数据进行年度比较，上升的趋势仍非常明显。换言之，中国资金外流环比正在收窄，但同比却在上扬。</p>
-<p>
-由经济结构转型导致的经济增长放缓的背景下，前几年资金外流的现象很严重。而经济下行的压力也让人民币汇率持续下降，对人民币资产的投资缺乏吸引力。</p>
-<p>
-政府为控制资金外流加强了管制措施，其中包括自2016年1月1日起，中国境内银联人民币卡每卡每年在境外累计取现不得超过等值10万元人民币， 相当于15000美元。</p>
-<p>
-王春英认为， 离岸资金主要基于中国企业扩大海外投资，而不是"外国资本流出中国"。</p>
-<p>
-去年8月中国意外贬值人民币，一个星期内元相对美元贬值了近5%。这一举措普遍被专家看作是对该国出口工业的提振之举。</p>
-<p>
-去年中国GDP增长率为6.9%，近25年来最低。今年上半年的同类数字为6.7%。</p>
-<p>
-数月来，中国的国家外汇储备持续萎缩，但到今年6月意外增加了130亿美元，增长至32100亿美元，不过即便如此，同最高峰的2014年的4万亿相比，仍有很大差距。</p>
-
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JT1e?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">真爱国还是耍流氓？</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国官媒"人民网"21日报道援引河南省濮阳市公安局官方微信平台消息报道称，当地3人组织围堵肯德基被警方行政拘留。文章介绍，7月19日，多名网民非法围堵肯德基联华店、黄河路店，致使两店无法正常营业，其行为已扰乱单位生产经营秩序。公安机关分别给予三名活动组织者超过十天的拘留处罚。</p>
-<p>
-这篇报道被各家媒体广泛转载，引起网民热烈讨论。从社交媒体和文章下的评论不难看出，大多数网民为警方的决定点赞叫好："支持警方，严惩寻衅滋事的爱国贼"。</p>
-<p>
-但也有人抗议说："爱国倒受拘留？这样处置不能服众" 。</p>
-<p>
-<b>"打着爱国的旗号"</b></p>
-<p>
-将围堵快餐店行为称作"爱国"的网民也受到其他网民的围攻："啪啪啪，爱国贼们这脸打的疼不？" "爱国，从抵制蠢货做起！""这种东西，只要官方稍有态度，爱国贼们就立马四散溃逃。"</p>
-<p>
-有人直接指出："奉旨愤怒与屁滚尿流通常是先后出现的。"还有人打比方形容说："把慈禧重用义和团和后来无情的抛弃义和团又重新演绎了一遍！"</p>
-<p>
-媒体报道中称三名组织者年龄分别是33、36和41。有网民立即质疑："三四十岁不用上班养家？说他不拿群众演员的工资 我是不信的！"</p>
-<p>
-河南省濮阳市公安局的决定也受到其他地方的警方认可，新浪认证为"甘肃公安交警"的微博账号表示："你自己可以不吃，但不得以违法行为骚扰、阻止他人正常工作与生活。违反法律法规，破坏社会秩序的行为，绝不是爱国行为，突破法律底线，就可能被公安机关依法打击！"</p>
-<p>
-不少网民把围堵快餐店、损害公/私物品、滋扰谩骂顾客等行为总结为打着爱国旗号耍流氓，让人不禁想起英国著名作家和评论家约翰逊（Samuel Johnson）的一句名言"爱国主义是流氓的最后庇护所）（Patriotism is the last refuge of a scoundrel）"。</p>
-<p>
-也有人总结说："如果认真做一个社会调查，我相信支持抵制肯德基的人数微乎其微，绝大多数都是头脑正常的普通人。但在网络这个舆论场，极端化的行为往往更引人注目。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416146/19416166" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19416166_401,00.jpg" alt="China Protest KFC " title="官媒也强调要理性爱国"></a>
-<p>官媒也强调要理性爱国</p>
-</div> 
-<p>
-<b>官媒谈爱国</b></p>
-<p>
-《环球日报》19日发表评论称："当爱国在短时间里成为舆论的主基调时，原本相对复杂的舆论力量会针对爱国出现未必准确的站队，'爱国''不爱国'就会被简单化、标签化。""比如少数人抵制乐亭肯德基的行为显然是错误的，它甚至不合乎当下社会的基本逻辑，它是不是自发的，有没有什么特别力量在利用它恶搞，都值得怀疑。但是一些舆论断言它对当前的爱国主义具有代表性，并且进行面向全社会的控诉和批判，这同样过激。"</p>
-<p>
-《人民日报》20日则采取劝阻的态度指出："尊重法律、尊重他人的合法权利，爱国的激情才不会成为"糊涂的爱"，导致盲目的冲动和偏激的行动，演变成同胞之间的相互争斗。"" 如果只满足于呈现爱国的姿态，甚至以为只要'爱国'就能为所欲为，不惜伤害同胞利益、损毁公共财产、破坏社会秩序，这不是爱国，而是害国。这样的'爱国行为'，不仅不会达到预期的效果，相反会给我们的社会和国家带来伤害。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
