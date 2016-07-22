@@ -17,6 +17,223 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUH4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点： 风险伙伴土耳其</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）北京行动慢半拍：土耳其发生政变企图翌日，北京才作出表态。外交部发言人陆慷说，望土耳其政府能尽快重新控制局势。这可是一个在情况显示它非常可能实现的时候才表达的愿望。它也是一个符合自己利益的愿望。若政变成功，北京多年来扩建双边关系的努力很可能受到威胁，因为，中国主席习近平和土耳其总统埃尔多安之间关系可谓融洽。</p>
+<p>
+对中国而言，土耳其在两个层面上都重要：作为欧洲和中亚之间的桥梁，它一方面对新丝绸之路项目有战略上的重要意义。数月来，中国人在古丝绸之路沿线多国那里寻求伙伴、投下巨资。另一方面，在北京的经济计划中，伊斯坦布尔位居要津。以此而言，北京大举投资土耳其基本设施，以求获得长期保险入口、为本国商品获得安全中转枢纽， 便不足怪了。</p>
+
+<p>
+<b>重要枢纽</b></p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19420946/18561289" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="本文作者"></a>
+<p>本文作者</p>
+</div>
+<p>还在2014年，中国一个合股集团便承担了安卡拉和伊斯坦布尔之间的41亿美元铁路项目融资。至2023年，土耳其境内还将投入另外450亿美元，铺设1万公里高铁线路。其中很大部分据称将由中国企业承建。在本年度20国峰会之前，两国能源部长刚在北京会了面，达成一项核交易，根据该交易，两国将在开发核技术领域方面密切合作，并双双从中受益。中国向土耳其方面介绍本国的研究进展情况，以便使自己下一步便能在土耳其建造核电站。欧盟中唯一尚在建造核电站的法国则两手空空。在列车技术上，中国也。</p>
+<p>
+除经济角度外，土耳其还尤其在地缘战略上对中国意义重大。土耳其不仅是中亚和欧洲之间的一个枢纽，也是通往中东的枢纽。不过，在政治上，安卡拉和北京之间的关系复杂。因为，埃尔多安感到自己有责任保护被视为属于突厥族的受到北京严控的维吾尔人。北京指控在维族人聚居的新疆自治区存在分离主义运动和恐怖主义，反过来，很多维族人则抱怨中国当局实行文化、政治和宗教迫害。</p>
+<p>
+信任感受挫</p>
+<p>
+与此同时，土耳其自身又是伊斯兰国的受害者。伊斯兰国恐怖分子也混入维吾尔人中。中国亦被伊斯兰国列入恐袭名单。去年，埃尔多安在北京访问时许诺，他和他的政府不会允许在土境内发生有损于中国的任何行为。然而，北京眼下自然会发问，若自己的军队也起而反抗，此人之诺言价值几何？言及稳定，埃尔多安本人还有多少意义？中国人对埃尔多安的信任感开始动摇了。一个孤注一掷的人，毕竟不合中国人的口味。北京会更为小心。</p>
+
+
+<p>
+<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
+</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JUGW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯案凶犯不孤单 5名嫌疑人正式被拘</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）法新社援引检察官周五报道，警方已对尼斯案的5名参与协助的嫌犯下了逮捕令。其中3人涉嫌协助恐怖袭击，还有两人涉嫌为凶犯布哈勒购置了武器。7月14日法国国庆当日，布哈勒驾驶一辆租来的载重货车冲进庆祝的人群，造成84人死亡，布哈勒本人被警察击毙。布哈勒作案时使用的正是嫌犯提供的武器。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B6%89%E5%AB%8C%E5%8F%82%E4%B8%8E%E5%B0%BC%E6%96%AF%E6%A1%88%EF%BC%95%E4%BA%BA%E6%8E%A5%E5%8F%97%E5%BA%AD%E5%AE%A1/a-19416924" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">涉嫌参与尼斯案５人接受庭审</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>法国今天开庭审理尼斯恐袭案中同凶手布哈勒有关的人员。与此同时，法国恐袭之后通常出现的超党派团结已不复存在。 (21.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81%E5%86%8D%E5%BB%B6%E5%85%AD%E4%B8%AA%E6%9C%88/a-19413789" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国紧急状态再延六个月</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尼斯恐怖袭击后，法国国民议会表决通过法案，将全国紧急状态延长半年。这一决定是社会党领导的政府向在野党妥协的结果。 (20.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%B0%BC%E6%96%AF%E6%9D%80%E6%89%8B%E6%98%AF%E5%90%A6%E8%BF%98%E6%9C%89%E5%B8%AE%E5%87%B6/a-19407066" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尼斯杀手是否还有帮凶？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尼斯恐袭作案人是"独狼"，还是有帮凶？法国有关方面正全力调查。众多迹象显示，血案有着伊斯兰主义背景。
+(18.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+根据目前警方的调查结果，布哈勒筹备恐袭花了数月之久的时间，直到计划成熟。法国负责反恐的检察官默林（François Molins）周四说，以上结论是在对凶犯和嫌疑犯的通信记录和图片分析之后得出的。</p>
+<p>
+在布哈勒的一个手机里，存有2015年尼斯海滨大道焰火晚会以及音乐会的照片，照片的镜头对准了观众人群。手机里还存有一篇报纸上发表的文章，报道一名男子驱车撞向一个坐满顾客的餐馆露台。</p>
+<p>
+而迄今为止对这名恐怖分子的说法是，他在短短数天里策划了恐袭。</p>
+<p>
+对5名嫌疑犯的调查显示，尼斯血案发生后，他们之间进行了密切交流。对尼斯市的视频监视，以及手机里的图片和指纹的分析后，检察官通报说，37岁的突尼斯人和40岁的突尼斯裔法国人在尼斯恐袭前同布哈勒一同查看了那辆租来的作案大卡车，但检察官没有对作案动机作进一步说明。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="尼斯恐怖之夜—法新社记者的亲身经历" data-id="19401557" data-date="20160715" data-datetime="201607150854">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401207_303,00.jpg" alt="Frankreich Anschlag LKW rast in Nizza in Menschenmenge" title="那辆载重车">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>那辆载重车</h2>
+<p>挡风玻璃上满布洞眼：凶手驾驶的那辆载重车。根据到目前为止的报道，车上发现了这名31岁作案者的身份证。此人是具有突尼斯移民背景的法国公民。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401329_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="震惊">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>震惊</h2>
+<p>袭击事件发生后的最初数小时，蓝色海岸（Cote d'Azur）的这座美丽城市的街上一片混乱。施救人员照看幸存者和遇难者亲人；当局致力于摸清情况。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401325_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="首条报道—23时刚过">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>首条报道—23时刚过</h2>
+<p>当通讯社援引地方报纸《尼斯马丁》（Nice Martin）发出以下报道时，23点刚过：一辆载重车冲入人群。随后数小时，来自法国的特急报道接踵而至。第二天1点时分，当局已宣布死者数量达60。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401328_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="幸免于难">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>幸免于难</h2>
+<p>谁是作案人？谁是受害者？一名幸存者举起臂膀示意，他同袭击行为无关。到目前为止，警方相信，作案人是单枪匹马。不过，直至了解到有关载重车上这名男子的更多情况，还会延续一段时间。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401335_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="至少84人死亡">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>至少84人死亡</h2>
+<p>抢救人员眼前呈现的是一幅幅可怖场景。大街上到处是非死即伤的受害人。及至黎明，众多伤者仍生命垂危。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401322_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="原为节庆烟花盛会而来">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>原为节庆烟花盛会而来</h2>
+<p>摄影记者阿什本意是来报道国庆之夜的焰火盛会的。通讯社收到的他发来的照片均为当夜喜庆场面。但，很快，主题变了。
+</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401326_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="“我们身处一场战争中”">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
+<h2>“我们身处一场战争中”</h2>
+<p>警察和军队先后出现在尼斯街头。谁要是一时还未意识到局势的严峻性的话，那么，在内政部长卡赞诺夫早晨5时刚过所做的首次表态后就该清楚了：“我们处在同恐怖分子的战争中”。</p>
+<p class="author">
+作者: Marko Langer
+</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+在布哈勒的手机里，人们还找到一名嫌疑者写给他的短信，信中后者表达了对血洗讽刺漫画杂志《查理周刊》的支持。</p>
+<p>
+尼斯恐袭案一周后，法国议会批准将该国紧急状态延长至2017年初。面对人们"出事地点警力不足"的指责，法国内政部长卡泽纳夫（Bernard Cazeneuve）下令进行内部调查，反对党在多个场合表示对官方给出的尼斯警力数字予以怀疑。法国全国最高警长下周将出示调查报告。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
+阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JU9S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：敌人面前才有的团结</a>
 </h2>
 <p>
@@ -141,7 +358,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JU74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林祖恋因受贿被正式批捕</a>
 </h2>
@@ -1025,182 +1242,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JT0c?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">习近平要求“坚决抵御非法宗教渗透”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国有约2100万穆斯林，包括生活在暴力事件多发的新疆的维吾尔人、多数高度汉化的回族等少数族群。</p>
-<p>
-中国宪法保护宗教自由。但人权组织批评特别是穆斯林参加宗教活动受到限制。中国政府强烈反驳这样的说法。</p>
-<p>
-宁夏有约240万穆斯林，大多数是回族。据中国官方新华社7月20日报道，习近平考察宁夏期间，于7月19日参观了银川市一座清真寺。报道称，习近平听了该寺"在信众中宣讲伊斯兰教爱国爱教的精神、积极引领信众参与社会建设、为维护当地和谐稳定发挥积极作用的介绍，习近平称赞他们做得好"。</p>
-<p>
-习近平表示："无论是本土宗教还是外来宗教，都深深嵌入拥有5000多年历史的中华文明，深深融入我们的社会生活。要积极引导宗教与社会主义社会相适应，支持我国宗教坚持中国化方向。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416082/19416144" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19416144_401,00.jpg" alt="Chinas Präsident XI Jinping besucht Moschee in Yinchuan, Ningxia Hui" title="习近平在银川一座清真寺"></a>
-<p>习近平在银川一座清真寺</p>
-</div> 
-<p>
-习近平还表示，宁夏信仰伊斯兰教群众比较集中，做好民族工作和宗教工作非常重要。他强调，要"坚决抵御非法宗教渗透活动，促进宗教和顺、社会和谐"。</p>
-<p>
-共青团中央主办的中国青年网7月20日就习近平参观清真寺发表评论称："爱国爱教，这是一个信徒的本分，也是身为中华人民共和国公民的本分；'既念好古兰经，又念好致富经'，'为国家发展营造和谐的环境'，这不仅应是伊斯兰教界人士的使命和责任，更应是全体信教群众所共同追求的价值。"</p>
-<p>
-这篇评论还写道："受世界大局势的影响，在我国，青年人接受极端思想的情况同样严重，'三股势力'自80年代起就把渗透的主要对象对准青少年，并为此制定了一系列计划、方针……同时，'三股势力'始终把各级各类学校作为渗透的重点，近年来宗教极端思想的寒流正在加快向校园渗透，严重干扰了青少年树立正确的世界观……不论中外，青少年都正成为宗教极端思想最大的牺牲品。"</p>
-<p>
-另据中新社报道，7月20日至21日，来自中国、俄罗斯、哈萨克斯坦、塔吉克斯坦、吉尔吉斯斯坦、乌兹别克斯坦的伊斯兰教界人士、专家学者和政府官员等近百名代表参加在乌鲁木齐举行的研讨会，"共话中道思想，抵制极端主义"。报道称，中国伊斯兰教经学院副院长从恩霖阿訇认为，中国伊斯兰教独具特色的教育，对于避免极端主义起到了保障作用。中国伊斯兰教协会会长陈广元阿訇表示，要防止青年一代受不良思想影响，甚至被极端主义蒙蔽和利用。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSzt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">华北暴雨 北京一日两次拉响橙色预警</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据中国民政部周四（7月21日）公布的数字，近日北方各省的暴雨已造成至少75人死亡或失踪。今年上半年，洪水灾害在全国已造成576人死亡或失踪。</p>
-<p>
-据新华社报道，本轮强降雨过程导致河北、山西、山东、河南、陕西、甘肃６省３５市１３１个县（市、区）１７３．１万人受灾， ６．８万人紧急转移安置，农作物受灾面积９５．６千公顷，其中绝收３．７千公顷；直接经济损失８．４亿元。</p>
-<p>
-法新社报道，暴雨还使中部地区多条河流的水位上涨，威胁到堤坝安全。政府已动员军队和重型设备加固、修补堤坝。</p>
-<p>
-中国国家主席习近平周三强调，当前防汛抗洪抢险救灾形势非常严峻、任务非常繁重。他要求各有关地区、部门密切配合、通力合作，做好防汛抗洪抢险救灾工作。对工作失职造成重大人员伤亡和财产损失的要依法追责。</p>
-<p>
-２０日，北京遭遇今年入汛以来最大暴雨袭击。当局先后两次提高预警级别至暴雨橙色预警。至２０日下午，受强降雨影响，北京的公交、地铁、航班、列车均不同程度受到影响。中心城区一度断路１７条，地铁４号线、大兴线等部分站点停运。据法新社报道，北京有数百个航班及列车车次因恶劣天气被取消。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="北方暴雨，处处“看海”" data-id="19413792" data-date="20160720" data-datetime="201607200942">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413764_303,00.jpg" alt="China Überschwemmung in Peking" title=" “帝都”看海">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>北方暴雨，处处“看海”</h4>
-<h2> “帝都”看海</h2>
-<p>周一（7月19日）北京天降大雨，中央气象台发布蓝色预警。周二更是升级发布暴雨橙色预警信号。据报道，20日，北京南站的京津城际列车全部停售车票。首都机场取消195架次班航班。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413777_303,00.jpg" alt="China Überschwemmung in Peking" title="隧道积水">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>北方暴雨，处处“看海”</h4>
-<h2>隧道积水</h2>
-<p>大雨导致北京多个隧道出现积水，其中也包括西客站隧道。在中国大陆，暴雨预警信号分四级，分别以蓝色、黄色、橙色、红色表示，其中红色预警信号为最高级。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" border="0" src="http://dw.com/image/0,,19413761_7,00.jpg" alt="China Überschwemmung in Yuncheng" title="入汛以来的最强降雨">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>北方暴雨，处处“看海”</h4>
-<h2>入汛以来的最强降雨</h2>
-<p>除了北京外，山西、河南、河北、山东等地也迎来大范围暴雨或大暴雨天气。这是2016年入夏以来，华北、黄淮等地出现的最强降雨。图为山西省会太原。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413748_303,00.jpg" alt="China Überschwemmung in Taiyuan" title="城区变“海洋”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>北方暴雨，处处“看海”</h4>
-<h2>城区变“海洋”</h2>
-<p>在山西省的太原、运城（图）等地，一些路段出现严重积水，远看上去，似乎城区变成了海洋。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413745_303,00.jpg" alt="China Überschwemmung in Handan" title="汽车变“小船”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>北方暴雨，处处“看海”</h4>
-<h2>汽车变“小船”</h2>
-<p>河北邯郸（图）周二清晨发布了暴雨红色预警，汽车被泡、房屋被淹。据中国媒体报道，截至下午17时，邯郸部分地区降雨量超200毫米。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413740_303,00.jpg" alt="China Überschwemmung in Peking" title="“看海”也是警示">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>北方暴雨，处处“看海”</h4>
-<h2>“看海”也是警示</h2>
-<p>面对暴雨，很多民众保持了乐观态度，称欢迎来“看海”。同时也有声音质疑城市的排水系统，称老百姓站在窗口就能看海，是一种警示。</p>
-<p class="author">
-作者: 王凡
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> 
-<p>
-<b>看故宫与"看海"</b></p>
-<p>
-面对道路积水、城市被淹，北京居民戏称为"看海"。一些网友在此对北京对降水天气的承受能力发出感叹："一场雨瘫痪了一座城市，这座城市叫首都。""一场暴雨，就能让一个城市的排水系统彻底瘫痪。跟某些国家牛逼的地下管道排水系统比起来，我们总是不能防患于未然。"</p>
-<p>
-同时一组北京故宫在雨后的照片在网上被广为转载，图片显示占地面积巨大、建筑院落繁多的皇家宫殿建筑群没有积水。这也让网友大呼："如今科技如此发达，连几百年前的排水系统都无法超越！"</p>
-<p>
-也有外地网民揶揄北京人："你这才下多久，这样大的雨，武汉下了快一个月。知道武汉雨有多大，看还有没有人喷武汉，这帝都排水系统可比武汉不差吧，办了奥运会的地方。下暴雨照样淹成狗。"</p>
-<p>
-为缓解险情开闸泄洪的做法也受到质疑："北方的暴雨虽然已经停止了，到时上游的水库还在泄洪，为了保天津，保石家庄，就要牺牲这些以土地为生的农民，宁晋的洪水灾情依然严峻，河水猛涨，我们的家园依旧处在危险之中，要怪就怪自己是农民，不然也不会什么危险都由我们承担。"</p>
-<p>
-也有人在寻找深层次的原因："泄洪区本来就不应该有人住的，可是当地政府监管不利，总有人在国家划定的泄洪区定居下来甚至建工厂和经济区，也没有人去阻止，最后要开闸泄洪，责任也不知道算谁头上了。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
