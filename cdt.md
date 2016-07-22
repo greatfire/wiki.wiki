@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3otyfhltvb2vq.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,70 @@
                 <td></td>
                 
         
-        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3%EF%BD%9C-%E4%BD%95%E6%B8%85%E6%B6%9F-%E6%98%AF%E8%B0%81%E5%BD%93%E5%B9%B4%E5%8A%9B%E4%B8%BB200%E6%B5%B7%E9%87%8C%E7%BB%8F%E6%B5%8E%E4%B8%93%E5%B1%9E%E5%8C%BA/" target="cdt-mirror">美国之音｜ 何清涟: 是谁当年力主200海里经济专属区？</a>
+</h2>
+<p><p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/B6142535-58FE-4C06-91F3-9637AA64FDBC_w987_r1_s.jpg?resize=550%2C309" alt="B6142535-58FE-4C06-91F3-9637AA64FDBC_w987_r1_s" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/B6142535-58FE-4C06-91F3-9637AA64FDBC_w987_r1_s.jpg?w=987 987w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/B6142535-58FE-4C06-91F3-9637AA64FDBC_w987_r1_s.jpg?resize=300%2C169 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/B6142535-58FE-4C06-91F3-9637AA64FDBC_w987_r1_s.jpg?resize=768%2C432 768w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
+<div>
+<div>
+<div>
+<div>
+<p>2015年4月，美国和菲律宾在斯卡伯勒浅滩（中国所说的黄岩岛）举行联合军事演习。（资料照片）</p>
+</div>
+</div>
+<div>
+<div>分享</div>
+</div>
+</div>
+</div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<div>
+<p><strong>编者按：这是何清涟为美国之音撰写的评论文章。这篇特约评论不代表美国之音的观点。转载者请注明来自美国之音或者</strong><strong>VOA。</strong></p>
+<p>这次中菲南海仲裁案结果的颁布，虽然并未改变南海局势，但中国却大失形象分。中国方面有不少文章分析“菲律宾南海仲裁案由何而来”，都只模糊地提到“菲律宾执意单方面提起南海仲裁案，实质目的是通过仲裁这种手段将其非法侵占的中国南沙岛礁据为己有，从法律上否定中国的领土主权和海洋权益”，但对引起这次仲裁的黄岩岛冲突却避而不谈。</p>
+<p>讳莫如深自有原因。200海里经济专属区这个坑原本是中国政府当年自己挖的。</p>
+<p><strong>黄岩岛归属菲律宾，原本是中国赋权</strong></p>
+<p>黄岩岛是南中国海的中沙群岛涨潮时唯一露出水面的岛礁，该岛距西沙群岛约340海里，离海南岛约500海里，距菲律宾苏比克港约100海里；欧美人称其为“斯卡伯勒浅滩（Scarborough Shoal）”，1950年代驻菲苏比克湾的美国军队将黄岩岛开辟成为靶场，1980年后菲律宾政府将黄岩岛划在其200海里专属经济区内。如果想看黄岩岛实况，CCTV系列片《南海纪行》第三集重点介绍了该岛状况。</p>
+<p>中国对黄岩岛的领土主权要求源自“先发现”，1977-1978年，中国科学院南海海洋研究所科研队两度登岛进行考察。1990年3月31日，中国在黄岩岛上安置了主权标志。</p>
+<p>2012年中国众多渔船进入该岛海域，成功将菲律宾军队驱退，从此黄岩岛归中国事实控制。</p>
+<p>但是，按照中国参与制订的《联合国海洋法公约》，菲律宾有权将其划归该国经济专属区，而中国的先发现权与“自古以来”却不被承认。</p>
+<p>历史有时候会嘲笑人类：某个族群或国家现在面临的坑，其实是自己当年挖的，因为历经十年马拉松讨论后出炉的《联合国海洋法公约》，其中最重要的200海里经济专属区划分，乃是中国当年加入联合国之后，以发展中国家领袖身份高调反霸权主义取得的一项重要成果。</p>
+<p><strong>《联合国海洋法公约》制订之时未考虑南海问题</strong></p>
+<p>自1973年开始，联合国曾召开三次海洋法会议，并于1982年第三次会议决议通过《海洋法公约》，其时正逢中国初入联合国，急欲一展发展中国家领袖的大国锋芒。</p>
+<p>新华社旗下的《瞭望东方周刊》于2012年12月刊发一篇《我国参与联合国海洋法公约谈判始末》，文中介绍：第三次联合国海洋法会议全部共11期，中国由一位国务院领导牵头，成立了中央层面的谈判领导小组，外交部、国家地质局以及当时归属国家地质局的国家海洋局、海军等单位联合组成中国代表团，参加第三次联合国海洋法会议。</p>
+<p>整个会议期间，中国与日本之间就大陆架划界有过正面争论，但如今成为东南亚国家冲突的南海问题，在当时却未成为会议热点。据中国代表陈德恭回忆，“比如‘九段线’问题，现在很多人认为它与公约的内容冲突，但当时没有什么国家提出过这个问题，也没有反对意见，甚至还有东南亚国家表示支持。”与南海有关的事情只有1974年第二期会议上，南越代表就西沙、南沙群岛有过主权主张的发言，中国代表柴树藩用“完全是颠倒黑白的无耻谰言”加以驳斥。当时中国关注的重点就是关于200海里经济专属区的划分。</p>
+<p>如今中国主张有领土主权的黄岩岛，距菲律宾苏比克港却只有约100海里，按《海洋法公约》，该岛就在菲律宾的经济专属区之内。按道理说，黄岩岛的存在，中方代表团成员当初应该都知道。</p>
+<p>有件往事今天的中国年轻人不知道，但1980年代 已经成年的中国人不会忘记，菲律宾总统马科斯及他那风情万种的夫人是“中国人民的好朋友”，毛泽东的座上宾。这位总统1965年-1986年在任，其时正逢中国在《联合国海洋法公约》上反霸权（1973-1982年）。按照中共外交惯例，当然不会与这位好朋友去计较什么领土，这类故事太多了，比如毛泽东一声命令就送了白龙尾岛给号称“同志加兄弟”的越南（1957年），平白将十一段线抹去了两段，成了九段。</p>
+<p><strong>200</strong><strong>海里：是中国带头反霸权主义的成果</strong></p>
+<p>当时制订《海洋法公约》时，对于领海宽度有3海里到200海里12种主张，但中国却力主200海里经济专属区的划分规则。为什么中国独独钟情这一主张？《谈判始末》一文写得非常清楚，当时新入联合国的中国是抱着反霸权主义、为发展中国家争取利益的态度去参会的。对于专属经济区的争执，成为中国为代表的反霸权主义的关键一役，因为“海洋大国认为它应该是公海的一部分，并一度希望用200海里经济区的‘优先权’取代发展中沿海国对专属经济区的‘主权权利’”。</p>
+<p>据中国代表团的几位成员回忆，在发展中国家内部，分为沿海国、内陆国和群岛国家，以及海岸线短、面临窄海的地理不利国家等不同群体。在当时的200海里经济专属区划分上，中国是这一主张的坚决支持者，特别是对渔业的保护。中国代表团曾主张在公约中明确规定：沿海国在专属经济区内有权管制外国军事活动和军事设施，从而保证其渔业和海底勘测活动的安全。在1986年《渔业法》、1998年《专属经济区和大陆架》等相关法律中，中国政府强调了捍卫专属经济区内渔业资源的态度，同时也表示尊重他国在自己专属经济区的权利。所有这些，都成为今天中国与菲律宾等邻国海域冲突中，对中国方面不利的国际法律规定，因为黄岩岛离中国的任何一个主权岛屿的距离，都远比菲律宾苏比克港口的100海里要远得多。</p>
+<p><strong>中国代表自称当年参会时考虑不够长远</strong></p>
+<p>中国之所以要坚决支持200海里，则完全是基于当时的利益考量。中国代表团成员陈德恭在《联合国海洋法公约》相关法律制定中扮演了重要角色，他向记者解释说：“那时候，中国的渔业水平还不足以开发近海资源。……中国渔民从事大规模远洋捕捞是十几年之后的事。”</p>
+<p>曾先后担任代表团副团长、团长的凌青在其回忆录《从延安到联合国：凌青外交生涯》中谈到，由于中国坚持支持200海里的主张，会上曾有一个小的发达国家给他一份材料，详细计算了建立200海里经济区后各国的利益分配，得利最多的是美、苏、日、英等海洋大国以及海岸线长的发展中国家。这个小国是想提醒中国不要那样无条件而且强烈地支持200海里。但凌青说，当时支持200海里海洋权同反霸权相关联。那时中国与拉美国家建交，都对这一问题明确表态，“我自己也觉得支持是天经地义的事。”</p>
+<p>凌青还谈到，当时，中国在这个问题上处于两难境地。如果支持200海里经济专属区，有损中国在东海、黄海的利益；如果不支持，不仅得罪不少发展中国家，也伤及不少经济利益。但现在看来，只强调200海里经济区具有反对超级大国霸权的一面，“同时也是各国对海洋资源占有权进行重新分配的一面。我们的认识显然不够全面”。</p>
+<p>事到如今，承认“认识不够全面”已经无济于事，况且这些事情并非外交代表团的责任。从1973年到1982年这十年，中国主管外事工作的主要是周恩来与邓小平。周恩来是个小心谨慎之人，他对代表团的指示当然是以满足毛争当世界领袖的愿望为优先考量，带领发展中国家反霸权远比区区小岛重要。1982年签约之时，邓小平也想不到今后中国会有“崛起”的一天，更想不到中国会与东南亚地区的众多“兄弟国家”陆续反目。</p>
+<p>今天的国际秩序是美国在二战之后主导建构并加以维护，奉行道义原则成为主流，因此，弱势国家可以依靠条约体系讲道理，获得一定程度的保护。但是，中国却是一个信奉实力原则的国度，弱势时会奉行“韬光养晦”策略，利用规则来保护自身利益；一旦认为自身变得强大，中国就希望改写规则，比如从2011年开始，将外交原则“融入国际社会”变成了“主导国际规则的制订”。《联合国海洋公约》就是中国处于弱势之时，在发展中国家的支持下，为兄弟国家争取利益，与西方国家谈判妥协折冲的产物。当中国“崛起”之后，认为国际间实力对比发生变化，就开始对国际秩序发起冲击，所谓“规则”之类，在中国政府眼中，是用得着就是规则，用不着时可以搁置不问，与其对待本国法律的态度如出一辙。</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<hr><p><small>© 偏听则明 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3%EF%BD%9C-%E4%BD%95%E6%B8%85%E6%B6%9F-%E6%98%AF%E8%B0%81%E5%BD%93%E5%B9%B4%E5%8A%9B%E4%B8%BB200%E6%B5%B7%E9%87%8C%E7%BB%8F%E6%B5%8E%E4%B8%93%E5%B1%9E%E5%8C%BA/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%95%E6%B8%85%E6%B6%9F/?category=18271" rel="tag">何清涟</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/?category=18271" rel="tag">南海仲裁</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%BE%B7%E5%9B%BD%E4%B9%8B%E5%A3%B0%EF%BD%9C%E4%B8%93%E8%AE%BF%E6%9D%9C%E5%AF%BC%E6%AD%A3%EF%BC%9A%E4%B8%8D%E8%83%BD%E9%87%8D%E8%B9%88%E3%80%8A%E5%8D%97%E6%96%B9%E5%91%A8%E6%9C%AB%E3%80%8B%E7%9A%84/" target="cdt-mirror">德国之声｜专访杜导正：不能重蹈《南方周末》的覆辙</a>
 </h2>
 <p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/019416921_30300.jpg?resize=549%2C309" alt="0,,19416921_303,00" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/019416921_30300.jpg?w=700 700w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/019416921_30300.jpg?resize=300%2C169 300w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"><br>
@@ -777,34 +838,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%A3%E8%A2%8B
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E9%81%93%E6%AD%89%E5%A4%A7%E8%B5%9B%E8%84%B8%E4%B9%A6%E9%A3%8E%E9%9D%A1-%E4%B8%A4%E5%B2%B8%E7%BD%91%E6%B0%91%E5%86%8D%E6%8E%80%E5%98%B4/" target="cdt-mirror">美国之音 |  “道歉大赛”脸书风靡 两岸网民再掀嘴仗</a>
-</h2>
-<p><p>台湾活动人士王奕凯等人于上周六在社交网络“脸书”上发起了名为“第一届向中国道歉大赛”的活动。这一活动在脸书上吸引了上万人关注，很多来自台湾和香港等地的网民在脸书上用戏谑讽刺的言语向中国“道歉”，以此表达他们对于中国的种种不满。</p>
-<p>有网民发布“道歉”说他不理解中国的民主，还表示这肯定是因为他不够聪明。</p>
-<p>另一名网民在脸书上道歉说：“我一直告知外国朋友台湾是独立的民主国家，还不断主张台湾中国，一边一国，实在抱歉”。</p>
-<p>还有网友表示“道歉”，称她买东西刻意避开中国制品，因为担心会买到“会爆炸的电子产品”，还担心会“不知吃了什么元素周期表里的东西”。</p>
-<p>其它一些网民表示“道歉”的内容还包括使用繁体字而不是简体字，电脑里没有安装防火墙不用“翻墙”就能上脸书这样的网站，以及不买中国的山寨品牌等等。</p>
-<p>这一活动为期两周。有媒体报道，获得“点赞”次数最多的“道歉”将赢得此次大赛。</p>
-<p>在这次比赛之前，中国大陆掀起了一系列道歉风波。从今年1月开始，香港艺人王喜、台湾艺人周子瑜、戴立忍、日本艺人水原希子因被中国网民抨击有侮辱已故领导人、辱华或是支持台独等言论先后发表公开道歉和澄清。</p>
-<p>而针对“第一届向中国道歉大赛”，有人在中国的社交媒体微博上发起了“第一届向台湾省道歉大赛”，还有人在脸书上发起了“第一届不接受道歉大赛”，以此作为回击。</p>
-<p>据英国广播公司的报道，有网民为没有落入电信诈骗的圈套而道歉。还有大陆网民讥笑台独梦破灭。</p>
-<p>这已经不是两岸网民第一次在社交媒体上展开唇枪舌剑了。此前中国百度知名贴吧“李毅吧”（又名“帝吧”）在今年1月在线发起了所谓的“帝吧出征”活动，组织大批大陆网民翻墙上“蔡英文Tsai Ing-wen”的脸书主页以及“三立新闻”等媒体的主页上发表反对台湾独立等言论，并与一些有不同看法的网民舌战。</p>
-<p>部分推特上的道歉大赛内容：</p>
-<blockquote><p>@figarotwo：對不起，我入境深圳跟外國人走同一條通道 #第一屆向中國道歉大賽</p>
-<p>@GYTV：我就是这届人民，很不行，对不起。 #第一屆向中國道歉大賽</p>
-<p>@Peilun0912：我很高興自己是臺灣人，而不是中國人，真對不起。 #第一屆向中國道歉大賽</p>
-<p>@MyDF：微博被销号，这一次新浪没有直接删除帖子，也没有因为“不实信息”而使用信用扣分规则，直接封帐号，给出的理由是“经核实由于此微博出现发布有害信息等违规行为”。我原以为信息只有真实或不真实的区别，“有害信息”这个指控让我得到了升华，在此向新浪道歉，伤害到你们了。 #第一屆向中國道歉大賽</p>
-<p>@MyDF：中国共产党是中国人民的选择，中国人民素质低，我知道错了。 #第一屆向中國道歉大賽</p>
-<p>@jimmy_su：明明是一個中國，賣東西到祖國還要付國際運費報關被抽關稅，肯定是一小撮台獨份子害祖國不要我們了。 #第一屆向中國道歉大賽</p>
-<p>@shangguanluan：但凡“是中国人就转”的文章，我都没有转；但凡“是中国人就抵制苹果/芒果/香蕉”的，我都不抵制（干嘛都跟水果过不去，爱国成本真低）……可是，我都仍然是中国人，感觉被骗了。而且，因此，很遗憾没法参加第一届向中国道歉大赛。</p></blockquote>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E9%81%93%E6%AD%89%E5%A4%A7%E8%B5%9B%E8%84%B8%E4%B9%A6%E9%A3%8E%E9%9D%A1-%E4%B8%A4%E5%B2%B8%E7%BD%91%E6%B0%91%E5%86%8D%E6%8E%80%E5%98%B4/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%B0%8F%E6%92%AE/?category=18271" rel="tag">一小撮</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E4%BA%BA/?category=18271" rel="tag">中国人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A/?category=18271" rel="tag">中国共产党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/?category=18271" rel="tag">中国大陆</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E7%BD%91%E6%B0%91/?category=18271" rel="tag">中国网民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B0%E6%B9%BE%E8%89%BA%E4%BA%BA/?category=18271" rel="tag">台湾艺人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B0%E7%8B%AC/?category=18271" rel="tag">台独</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%90%91%E4%B8%AD%E5%9B%BD%E9%81%93%E6%AD%89/?category=18271" rel="tag">向中国道歉</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%89%E5%AE%B3%E4%BF%A1%E6%81%AF/?category=18271" rel="tag">有害信息</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93/?category=18271" rel="tag">社交媒体</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A4%BE%E4%BA%A4%E7%BD%91%E7%BB%9C/?category=18271" rel="tag">社交网络</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -816,7 +849,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%B0%8F
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -826,5 +859,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%B0%8F
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/></td>    </tr>
 </table>
