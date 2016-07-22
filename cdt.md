@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,200 @@
                 <td></td>
                 
         
-        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E8%94%A1%E8%8B%B1%E6%96%87%EF%BC%9A%E4%B8%8D%E4%BC%9A%E8%BF%9D%E8%83%8C%E6%B0%91%E6%84%8F%E6%8E%A5%E5%8F%97%E5%AF%B9%E5%B2%B8%E7%9A%84%E6%9D%A1%E4%BB%B6/" target="cdt-mirror">美国之音 | 蔡英文：不会违背民意接受对岸的条件</a>
+</h2>
+<p><div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s.jpg?resize=610%2C436" alt="3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s.jpg?w=610 610w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s.jpg?resize=300%2C214 300w" sizes="(max-width: 610px) 100vw, 610px" data-recalc-dims="1"><p>台湾总统蔡英文7月21日在总统府接受了华盛顿邮报资深副主编韦茅斯的专访（台湾总统府提供）</p></div>
+<p>台湾总统蔡英文7月21日在台北的总统府接受了美国《华盛顿邮报》资深副主编莱利·韦茅斯(Lally Weymouth)的专访，就两岸、美台关系以及最近的南中国海争端等议题发表了看法。蔡英文表示，是否接受“九二共识”要取决于民意。她还呼吁中国国家主席习近平的两岸政策要有更大弹性。</p>
+<p>这是蔡英文自今年5月20日就任台湾总统以来首次接受外媒的专访。专访的内容由《华盛顿邮报》以文字形式全文刊登。</p>
+<p>“九二共识”</p>
+<p>蔡英文表示，期待中国最高领导人习近平在处理两岸关系上能够有更大的弹性，同时能够充分意识到台湾作为一个民主社会，其政治领导人要必须要尊重民意。在回答习近平给她限期接受“九二共识”的问题时，蔡英文表示，不大可能违反民意去接受条件。她说：“……台湾已经是一个非常，民意的走向其实非常重要，所以设定期限，要求台湾政府违反民意去承受一些对方的条件，其实可能性是不大的”。</p>
+<p>两岸关系</p>
+<p>蔡英文表示，自己在就职时已经尽了最大的力量，力求缩小两岸立场的差距，也认为中国大陆方面能够认识到她所释放出的善意。她说，自台湾新政府上台以来，民进党政府非常谨慎地处理与中国大陆的关系，除了采取不挑衅的态度和防范意外事件的发生以外，也希望能够通过信息的交流建立起双方的互信。</p>
+<p>统独问题</p>
+<p>在被问到当台湾的年轻一代更认同自己为“台湾人”而非“中国人”、更倾向于让台湾走向独立，作为总统如何做到让自己的选民满意，但同时又要兼顾保持两岸关系的稳定时，蔡英文没有直接回答，仅说：“不同世代和不同族群对中国大陆会有不同的看法。但是，有一件事情，他们的意见一致，那就是民主。”</p>
+<p>但蔡英文表示，台湾有完整的政府和民主机制，也有军队，因此在她自己和绝大多数台湾人来看，台湾“确实是一个国家”。她还表示，台湾没有被国际社会承认是不公平的，而自己作为台湾总统，只能在美国过境48小时的待遇也是不公平的。</p>
+<p>美台关系</p>
+<p>在美台关系方面，蔡英文表示，无论是共和党的川普还是民主党的希拉里·克林顿当选下任美国总统，都希望能够在目前的关系基础上发展更紧密的互惠关系。她也表示，希望在军事方面，包括水面舰艇和潜艇、放空还有网络安全领域迫切希望美方支持。</p>
+<p>南中国海争端</p>
+<p>蔡英文也重申了台湾政府拒绝接受南中国海仲裁案的立场。她表示，台湾不接受该仲裁的原因有三：第一是台湾作为利益相关方没有被邀请参加仲裁程序；第二，台湾被称为Taiwan Authority of China（中国台湾当局），不能接受；第三，台湾实际控制的太平岛被裁定为“礁”，违反台湾方面长期的主张。</p>
+<p>蔡英文也借此表达了台湾政府在南中国海争端中的四点立场。第一，争端应依据国际法，包括《联合国海洋法公约》和平解决；第二，台湾应变纳入多边争端解决机制；第三，相关国家有义务维护南中国海的飞行与航行自由；第四，台湾主张“搁置争议，共同开发”的方式来处理争议。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E8%94%A1%E8%8B%B1%E6%96%87%EF%BC%9A%E4%B8%8D%E4%BC%9A%E8%BF%9D%E8%83%8C%E6%B0%91%E6%84%8F%E6%8E%A5%E5%8F%97%E5%AF%B9%E5%B2%B8%E7%9A%84%E6%9D%A1%E4%BB%B6/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%A4%E5%B2%B8%E5%85%B3%E7%B3%BB/?category=18271" rel="tag">两岸关系</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86/?category=18271" rel="tag">中国大陆</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%9D%E4%BA%8C%E5%85%B1%E8%AF%86/?category=18271" rel="tag">九二共识</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B0%E6%B9%BE/?category=18271" rel="tag">台湾</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B0%E6%B9%BE%E6%80%BB%E7%BB%9F/?category=18271" rel="tag">台湾总统</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B0%E6%B9%BE%E6%94%BF%E5%BA%9C/?category=18271" rel="tag">台湾政府</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E4%B8%BB%E7%A4%BE%E4%BC%9A/?category=18271" rel="tag">民主社会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E8%BF%9B%E5%85%9A/?category=18271" rel="tag">民进党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%94%A1%E8%8B%B1%E6%96%87/?category=18271" rel="tag">蔡英文</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%A3%8E%E4%BC%A0%E5%AA%92%EF%BD%9C%E8%94%A1%E8%8B%B1%E6%96%87%E6%97%A5%E5%89%8D%E6%8E%A5%E5%8F%97%E3%80%8A%E8%8F%AF%E7%9B%9B%E9%A0%93%E9%83%B5%E5%A0%B1%E3%80%8B%E5%B0%88%E8%A8%AA%E3%80%82%EF%BC%88/" target="cdt-mirror">风传媒｜蔡英文日前接受《華盛頓郵報》專訪全文</a>
+</h2>
+<p><p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/104320799.jpg?resize=550%2C393" alt="104320799" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/104320799.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/104320799.jpg?resize=300%2C215 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
+<p>台湾总统蔡英文7月21日在台北的总统府接受了美国《华盛顿邮报》资深副主编莱利·韦茅斯(Lally Weymouth)的专访，就两岸、美台关系以及最近的南中国海争端等议题发表了看法。</p>
+<p>（中央社记者叶素萍台北22日电）总统蔡英文日前接受美国华盛顿邮报（The Washington Post）专访，谈及九二共识、两岸关係、南海仲裁与中国大陆领导人习近平等议题，总统府今天公布访谈全文。</p>
+<blockquote><p>访谈全文如下：</p>
+<p>问：您对习近平的印象如何？</p>
+<p>总统：就像我在CSIS讲过的，对于习近平主席能够勇敢地採取措施进行反贪腐的这件事情，我觉得在中国大陆发展的进程上，这是很重要的一件事情，我也非常期待他在处理两岸关係上面，能够有更大的弹性，也能够充分认知台湾是一个民主的社会。总统也好，或者政治领导人的决定，是必须要依循民意，所以我也希望他能够体认到台湾是一个民主社会，民意的走向其实是非常重要的。</p>
+<p>问：有些学者说，习近平设定了要您同意92共识之期限，这个正确吗？</p>
+<p>总统：两岸的问题很多人都很关注，很多人都有他们自己的观察，不过我相信，习近平主席做为一个国家的领导人，他应该有能力能够综合所有的情势，来做一个很好的决定，做一个正确的决定。尤其是台湾已经是一个非常民主的地方，民意的走向其实非常重要，所以设定期限，要求台湾政府违反民意去承受一些对方的条件，其实可能性是不大的，我也相信他们应该会有这样的认知。</p>
+<p>问：自您5月下旬就职以来，陆方已经切断台湾与中国大陆之间正式沟通管道，您打算如何处理日常与北京间的关係？</p>
+<p>总统：我们双方之间沟通的管道其实是很多元的，尤其是在这几十年来的发展，双方的交流其实非常多元而且频繁，在交往的过程中，其实也产生很多互相沟通的模式，这些沟通不只是在官方的层次，还包括每一个不同层级，还有民间的沟通，都在整个两岸之间沟通的这种结构裡面。我们双方之间立场上的差异，其实在我520的就职演讲裡面，我也尽了最大的力量，来让双方的立场可以缩小差距，我也相信在某种程度，中国大陆方面也会认知到520讲话裡面的善意。</p>
+<p>问：但看来似并非如此。中国大陆国务院台湾办公室表示，您的就职演说是「一个未完成的答卷」，迄今并无公开的迹象显示他们肯定您的立场。而您身为总统，是否和中国大陆政府的对口有接触？</p>
+<p>总统：就像我讲的，现在所暂停的是两会的管道、陆委会与国台办的管道，这在官方的意义或许是存在的，但问题是长久以来，双方之间管道确实是很多元的，现在看到的两会，也就是海基会与海协会两会的沟通体制，只是整个多元管道中间的一部分。当我讲到多元，其实它是有多层次的面向，不仅是政府在交流的过程中，很多政府机关跟他们在中国大陆的对口，也都有一定程度相互通讯息与交换意见的机制。I’m saying different levels of the government have different ways of communicating with their counterparts in China.（我政府各层级都有和中国大陆对口机构联繫的管道）我不能在这个阶段进入太多细节。</p>
+<p>问：您认为您有在缩小台湾与中华人民共和国之间的隔阂吗？</p>
+<p>总统：这段时间以来，我们都非常谨慎处理与中国大陆的关係，我们除了不採取挑衅的态度，防止意外的发生之外，也希望透过资讯的交流，能够建立起双方的互信。</p>
+<p>问：您代表许多较偏向认同「台湾人」，而不是「中国人」的台湾年轻一代，他们比老一辈更支持独立。身为总统，您要如何维持两岸关係的稳定，但同时也要让年轻的选民满意，您如何取得平衡？</p>
+<p>总统：It is a fact that different generations, and different people of different ethnic origins, they have different views on China. But they all agree on one thing: that is democracy.（事实上不同世代和不同族群的民众对中国大陆会有不同的看法。但是，有一件事情，他们的意见一致，那就是民主。）</p>
+<p>问：美国自1979年之后改承认「中华人民共和国」（首都在北京）代表「中国」，而将中华民国的台湾（首都在台北）视为一个「实体」（entity），您觉得这是公平的吗？</p>
+<p>总统：我想我不太清楚美国在讲这个字－ “entity”的时候，它的意思是什麽，但是这个 “entity＂有很多可以诠释的空间。以台湾来讲，我们有一个完整的政府跟民主的机制，我们有军队，我们是一个可以为自己做决定的国家。所以，或许美国或者其他国家有不同的想法或是不同的角度，但从我们来看，其实绝大多数的台湾人觉得我们确实是一个国家。</p>
+<p>问：没有被国际社会承认，您是否觉得不公平？</p>
+<p>总统：It is indeed unfair。（这确实是不太公平）</p>
+<p>问：美国读者与我都难以理解，身为台湾总统，您只被允许在美过境停留48小时。</p>
+<p>总统：It is indeed. （的确如此。）</p>
+<p>问：有报导指出，来自中国大陆的观光客减少了，这会伤害台湾的观光产业吗？</p>
+<p>总统：我们是看到有一些在量上面的减少，但是整体而言，对我们观光产业有多大的冲击，我们还在评估当中。不过整体来说，我们也希望我们观光客的来源是多元的。所以，我们也会持续强化对于其他来源观光客的争取，而且我们的观光产业可以发展出适应不同来源的观光客，能够更多元，而且更能够适应不同的观光客。</p>
+<p>问：中国大陆如果执意的话，可能会对台湾施加更多压力，他们会威胁破坏你们与邦交国的关係并吓跑他们，您会担心这个吗？</p>
+<p>总统：关于经济的手段，我不是指他们（中国大陆）现在正在做，但如果他们用经济手段加压力的话，其实中国大陆也应该想像他们要付出的代价，就是今天中国大陆可以这样对台湾的话，它也可以对其他周边的国家。所以，我相信很多周边的国家都会很仔细地观察中国大陆会不会对台湾以经济的手段来加压，中国大陆如果要成为一个在这个区域是受尊敬的国家，我相信他们会小心地考虑这件事。</p>
+<p>问：所以您认为台湾与邦交国的关係会继续维持吗？</p>
+<p>总统：我们会尽力维持我们的邦交国，也希望跟我们邦交国发展出一种互惠的关係，也就是在经济发展、社会发展、文化及教育上的交流都能持续强化，让他们真心感受到与中华民国维持邦交是一件有意义且有助益的事情。</p>
+<p>问：您的前任马总统曾计画向美国购买66架F16战机，儘管有47位美国参议员致函支持，但最后都没有结果，您会继续提出此项请求吗？</p>
+<p>总统：我们会持续评估国防的需求，持续向美国提出军事合作计画，所以这些方面我们会持续与美方来进行沟通，同时也会对防卫需求做更准确的评估。在这个阶段，我们的需求主要还是在水面舰、潜艇、防空系统及网路安全，这些方面我们有比较强的需求。</p>
+<p>问：马前总统之前也希望向美国购买柴电潜舰，但未竟其功，您会再重覆此诉求吗？</p>
+<p>总统：In three areas our needs are more urgent, there are surface ships and submarines, air-defense and cyber-security areas. In submarines, we are trying to develop our own, to develop indigenous capabilities.（在三个领域，我们的需求较急迫，如水面舰和潜水艇、空防和网路安全领域。在潜水艇方面，我们正尝试着开发自己的潜艇，发展本国的能力。）</p>
+<p>问：美国总统候选人柯琳顿（Hillary Clinton）与川普（Donald Trump），哪一位当选对台湾比较好？</p>
+<p>总统：作为一个其他国家政府的领导人，我们不方便对美国总统选举做过多的评论。不过我们也希望，无论哪一位当选美国总统，我们都能够持续现在的关係，而且在现在的关係上，发展下一阶段更紧密且互惠的关係。</p>
+<p>问：您施政的焦点是内政，像是提高薪资以及增加休假的时间，但是目前台湾经济成长率低于1%，您如何在增强经济发展的同时，亦增加社会福利呢？</p>
+<p>总统：我想这些事情，不是一个药方可以解决所有问题，其实台湾的经济需要做结构性的调整。也就是我们新的经济发展模式是走向以创新研发来让我国的产业可以进到下一个阶段、下一个时代。这跟以往我们以製造、效率，也就是成本驱动的成长模式是不一样。因此我国在下一个世代的经济产业规划上非常强调创新与研发，而台湾刚好是一个适合创新与研发的地方，因为我们有很多好的产业基础，也有很多好的研发人才。因此只要我国在这裡着力够深，我们会用几个主要的产业来带动整个台湾产业的转型，而这几个主要的产业包括生技、绿能、智慧机械、IOT的产业及国防产业。</p>
+<p>问：中国大陆不是你们第一大贸易伙伴吗？</p>
+<p>总统：到现在为止还是，但问题是因为两方的经济互补性已经开始在降低、而竞争性已经在加强，所以我们对于双方的经济与贸易关係必须做一个重新检讨，务必要使双方的经贸关係是一个相辅相成且互利的关係，而不是一个过度竞争的情况。 The two economies in the past had a high degree of complementarity, and since we had the ability to organize a manufacturing process, and then we move our manufacturing to the ability to China to make best use of their labor. And now the situation is very different. I mean, the labor cost is increasing and China has their own capability.（过去两岸经济有高度的互补性，而我们拥有製造业能力，并转往对岸，善用他们的劳力。而今非昔比，对岸劳力成本增加，且已具备製造能力了。）</p>
+<p>问：所以中国大陆变成台湾的竞争对手？</p>
+<p>总统：They are more and more our competitors.（他们越来越是我们的竞争对手了。）</p>
+<p>问：我看到您对海牙常设仲裁庭有关南海仲裁结果表示失望，该仲裁将台湾声索的太平岛认定为「礁」，而非「岛屿」，因此不能享有200浬专属经济海域，您会遵守仲裁庭的判断吗？</p>
+<p>总统：我们已经公开声明，这个仲裁的决定有损于台湾的利益，所以我们不能够接受，我们也认为这个裁判对台湾没有法律约束力。主要有几个原因，第一个是因为我们是一个重要的利益相关方，但是我们没有被邀请参与整个仲裁的程序。第二，我们对于被称为「The Taiwan Authority of China」不能接受。第三，在这个地区，我们拥有主权的太平岛，在裁决中被认为是一个「礁」而不是「岛」，这是违反我们长期以来的主张，我们也认为它确实是一个岛。在这裡我想利用这个机会，把台湾政府对南海争端的立场做一个说明。第一，当然是有关南海争端应该依据国际法与海洋法，包括《联合国海洋法公约》，用和平的方式来解决。第二，我们主张台湾应该要纳入多边争端解决的机制。第三，在这个地区的相关国家有义务维护南海的航行与飞越自由。第四，中华民国主张以「搁置争议、共同开发」的方式处理南海争议。我们期待相关国家能秉持相同方式进行协商，来和平解决这个争端。</p>
+<p>问：您是亚洲地区首位并非出自于政治世家的女性总统，您如何做到的？</p>
+<p>总统：我觉得我的出现其实跟台湾的民主发展很有关係，也就是说，台湾民主发展的过程是一个渐进、由下而上的过程。所以台湾的新世代领导人其实都来自民间或是跟基层有比较强的连结的政党。</p>
+<p>问：在男性主导的社会裡，女性要爬升到领导人的地位一定很难。</p>
+<p>总统：Yes to a certain extent, but I think the society and our democracy is mature enough to appreciate the value of the individual politicians. They place emphasis on the quality and the value of individual politicians rather than their gender. So of course, some people will find it fashionable to find a woman leader, but I think the reason why people chose me as leader of this country was because of my policy, my values, suit the needs of Taiwan today.（某种程度上是，但我认为我们的社会和民主已够成熟，能欣赏个别政治人物的价值。他们重视个别政治人物的品质和价值胜过性别。所以，当然，某些人会觉得找个女性领导人很时尚，但我觉得人民选我当这个国家的领导人，是因为我的政策、我的价值符合现今的台湾需要。）</p>
+<p>Meaning that we represent people who want to have change in this society, after years and decades this place has been dominated by a single party, with the exception of 2000-2008, but over the last few decades, all dominated by the KMT. The whole social structure and values were shaped by this regime, KMT government, over the years. But people now realize that we’re in a different situation now, we want to move forward, we have to restructure ourselves, and redefine the current values. So they want the place to be more democratic. They want this place to place more emphasis on human rights and transparency, in terms of government decision-making and public participation in the government’s decision-making process. And essentially people want to participate, they want to have a voice in the major decisions of the government. So this is somehow different from the way the government conducted business since the days when this place was an authoritarian place.（我们代表社会上渴望改变的人民。这片土地除了2000年到2008年以外，数十年来均被单一政党，即国民党所主导，整个社会结构及价值都由这个政权形塑而成。如今人民了解我们的环境已经不同，我们想要向前行，我们想要进行重整，重行定义目前的价值。人民想要更为民主的环境，在政府决策过程中，民众能参与官方决策，并更重视人权及透明度。本质上来说，人民想要在政府重大决策中，能参与其中并发声。这与过去这片土地是威权统治、由政府主导的情境，有些许不同。）</p>
+<p>问：国民党长期进行军事统治？</p>
+<p>总统：So the expectation of the people is very different. They want democracy, they want public participation, they want transparency, they want to have fair elections, they want to have sound judicial system, not too much interfered by politics. They want to have an effective judicial system to settle whatever disputes that people may have in their daily lives so they want to have a good social safety net to protect them in case they fell in a very competitive society. （现在人民的期待有很大的不同，他们想要民主、民众参与的机会与透明度，以及公平的选举；他们想要有完善的司法体制，不要有太多的政治干预；他们想要有效的司法体制，以处理日常生活遇到的争议，拥有妥善的安全网来保障他们，以防在竞争剧烈的社会中陷入困顿。）</p></blockquote>
+<hr><p><small>© 朝阳区群众 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%A3%8E%E4%BC%A0%E5%AA%92%EF%BD%9C%E8%94%A1%E8%8B%B1%E6%96%87%E6%97%A5%E5%89%8D%E6%8E%A5%E5%8F%97%E3%80%8A%E8%8F%AF%E7%9B%9B%E9%A0%93%E9%83%B5%E5%A0%B1%E3%80%8B%E5%B0%88%E8%A8%AA%E3%80%82%EF%BC%88/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E8%94%A1%E8%8B%B1%E6%96%87/?category=18271" rel="tag">蔡英文</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E6%9D%AD%E5%B7%9E%E4%B8%BA%E7%A6%81%E5%BF%AB%E9%80%92%E8%BE%9F%E8%B0%A3-%E7%BD%91%E6%B0%91%EF%BC%9A%E5%88%B0%E5%BA%95%E8%B0%81/" target="cdt-mirror">【网络民议】杭州为“禁快递”辟谣 网民：到底谁在造谣？</a>
+</h2>
+<p><div><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%81%9C%E5%B7%A5%E5%81%9C%E4%BA%A7%E6%9C%8D%E5%8A%A1g20.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%81%9C%E5%B7%A5%E5%81%9C%E4%BA%A7%E6%9C%8D%E5%8A%A1g20.jpg?resize=400%2C533" alt="停工停产服务g20" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/停工停产服务g20.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/停工停产服务g20.jpg?resize=225%2C300 225w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></a><p><span>网络图片</span></p></div>
+<p>杭州近日高调辟谣，<a href="http://nb.ifeng.com/a/20160722/4785833_0.shtml" target="_blank">称“杭州近期不能收寄快递”是谣言，但寄件要实名登记并过安检</a>：</p>
+<blockquote><p>杭州市邮政管理局负责人介绍，目前杭州的快递收寄业务总体正常，零散件业务相对影响较大，但不存在不能寄快件的问题，网上出现的快递只出不进和出也不能出都系不实传言。</p>
+<p>快递能寄：但要查身份证、安检和开箱检查</p>
+<p>快递只出不进是谣言：但包裹可能会延误</p>
+<p>快递实名登记：寄件不带身份证将被拒收</p>
+<p>为何不上门收件？：这是快递企业自身管理措施</p>
+<p>[…]据介绍，眼下部分快递企业对业务员能否严格执行安全查验制度缺乏信心，对交寄物品的安全性无法准确把握，于是“一刀切”不收液体和粉末等物品，这些只是一些企业的个别行为。</p></blockquote>
+<p>但从相关评论可以看出，绝大多数微博用户都反映<strong>除了邮政，私营快递公司基本拒收本地个人散件</strong>。偶有同意接受的快递公司，也会提出各种限制，比如要求客户需从派出所开证明。而邮政的EMS也有许多限制，比如奶粉／护肤品等都无法寄出，且EMS的价格一直偏高，比平日里使用的快递公司昂贵许多。许多网民对杭州当局的所谓“辟谣”表示不满，不少人抱怨杭州为G20峰会采取的种种措施已经严重影响了人们的日常生活。</p>
+<p><strong>以下评论由数字时代编辑收集自新浪微博：</strong></p>
+<p><a href="http://weibo.com/2947928127" target="_blank">@桂圆红枣小丸子</a>：呵呵 我楼下的自助快递箱上面贴着7月1号起不接受寄件<img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"><img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"><img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"></p>
+<p>@YoonJae-TV5XQ恩恩：什么狗屁新闻，杭州奶粉护肤品都不能寄，只有顺丰还能邮寄个别东西，其他快递都不收件了好吗，运气不好液体的还会被销毁，妈的，连个医院开出的药单都不给邮寄</p>
+<p><a href="http://weibo.com/3172877955" target="_blank">@墨明棋妙风别雨</a>：亲测寄不了散件了<img title="[拜拜]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/70/88_org.gif" alt="[拜拜]" data-recalc-dims="1">坐标古荡</p>
+<p>@晨曦vsli：哈哈，这个谣辟的，应该是反过来辟下谣，该说杭州快递收寄件正常是谣言</p>
+<p>@我是你婷哥你爱我吗：根本不收件好吗，电话打去说门店也不行，找别的快递公司吧，我也是醉了，杭州人这两个紧急事都不能办了，是不是都得自己坐高铁送来送去了啊，搞得节奏都乱了，都是什么鬼啊</p>
+<p>@Agirls521：确实应该辟谣，不是八月份开始的，从六月份起都开始拒收了，采访的都是领导，肯定不会说拒收呀，有本事来江干区参访一下，深入下线了解，才是最真实的新闻报道，。</p>
+<p>@小饭流水记：我今天去顺丰都寄不了！辟个什么谣哦！</p>
+<p>@竞走的无花果：到底谁在造谣？一帮坐办公室的别在那乘空调乱说。前几天我打快递公司电话，告诉我不接单，后来直接打的业务员说接。</p>
+<p>@四月夏如歌：其他是不是谣言我不知道，不过我们那边区，四通都不揽散件了（有长期合作的公司件可能还是收的）。顺丰还可以发货，但是手续很麻烦。前天特地问快递小哥，小哥说8月下旬起，可能点顺丰也会停。本人亲历。其他区不清楚。</p>
+<p>@尚和嘴公雷脸毛：警察钓鱼执法，我问了几家快递都是不敢收，问为什么，说怕吃牢饭，这是能寄？</p>
+<p>@XXXXXL诚：放他妈狗屁，除了EMS其他所有快递都不收。摆谱给谁看？</p>
+<p>@April_Li_：噢 我知道了 其实是官方没明文规定不让寄 只是快递公司胆子小不敢寄了呗 黑锅让公司承担 牛逼 厉害 智慧吖</p>
+<p>@ai呈枫晚：真恶心，明里说可以寄快递，暗里就在那里逮，逮到一个就抓起来，就让公司把人开除了！</p>
+<p>@GaWu：反正我们公司合作的申通已经通知8月二十多号到9月几号休息了，休息两个星期，不收件了，做电商的苦逼了</p>
+<p>@Mini-crab：作为一名昨天刚刚被韵达拒绝寄件到杭州的普通市民，表示现在的报纸根本不调查没权威。</p>
+<p>@沫小七是小魔女：呵呵，派出所都对酒店前台进行钓鱼执法，快递不能寄有什么好稀奇的</p>
+<p>@crazy疯狂橙子：放屁 明明现在个人邮件全都不接了还睁着眼睛说瞎话</p>
+<p>@achubc：文章不用看，看评论就知道了，这下弄巧成拙，我外地的都知道杭州不能寄快递了。</p>
+<p><strong>@邑涵：这么多人都在经历的事情，还好意思辟谣，是怕官方的公信力损失得还不够吗？</strong></p>
+<p>@示儿_：我要寄东西给同学，顺丰小哥说不收，不收，不收…我的眼泪都要掉下来了</p>
+<p>@励志绝不是荔枝：说的好听，我的煤气罐都被拿走一个月了，有些工厂也放假了，足浴店老早都全部关门了，不关门的还遭到威胁呢！放了这么多人一毛钱都没补</p>
+<p>@孙小狗_：G20已经严重影响了生活</p>
+<p>@老鼠大哥72：是真是假，反正我等老百姓想寄快递，快递公司都不收，快递员说他们不是不想挣这个钱，但单子被查的话，取消营业网点资格</p>
+<p>@落落不减肥：前几天一个快递问了很多家都不收，最后德邦收了………第二天拿回来了……顺便退钱了！</p>
+<p>@荷塘夜色2012：本人网购了一件衣服，上个礼拜终于到货，结果要退，问遍所有快递公司，都不能寄，只有顺丰说只要去派出所开个证明，还是可以寄的，然后我就跑到派出所，结果民警说现在不能开证明了，白跑一趟，最后还是跑到邮局窗口寄的，拿着本人身份证，不过贵很多。说起来都是泪啊</p>
+<p><strong><a href="http://weibo.com/2042392683" target="_blank">@枯树上的一只小昏鸦</a>：<img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"><img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"><img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1"><img title="[微笑]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/5c/huanglianwx_org.gif" alt="[微笑]" data-recalc-dims="1">你说是该信人们的真实体验呢，还是信你的权威解答？</strong></p>
+<p>@可爱又迷人的火箭队长：杭州的宝宝真的好可怜，突然之间就不能随便下单了，天知道买的东西快递能不能进得来，g20什么的，真坑！</p>
+<div><a href="http://weibo.com/5845545132" target="_blank">@呆逼妹yEcho</a>：呵呵，我想说真的是够了，开个会就这么兴师动众的，劳命伤财，大三学生，之前就因为g20，开始整治卫生，本来准备留校考研，呵呵一脸，直接封校，是碍着你们了还是怕我们闹事，这么多已经严重影响生活了。想说g20之后呢，还不是原来怎么也怎样。<img title="[哼]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/49/hatea_org.gif" alt="[哼]" data-recalc-dims="1"><img title="[哼]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/49/hatea_org.gif" alt="[哼]" data-recalc-dims="1"></div>
+<p><a title="苏拉是白话的苏拉" href="http://weibo.com/tongmengblog" target="_blank">@苏拉是白话的苏拉 </a>：<img src="https://i2.wp.com/img.t.sinajs.cn/t3/style/images/common/face/emimage/ee8192.png?resize=20%2C20" px data-recalc-dims="1">牌挂起来，大楼除大门外出入口全关闭，外卖快递都进不来…进地铁要查身份证……物流几近关闭…….杭州差不多要封城了<a href="http://huati.weibo.com/k/G20%E5%B3%B0%E4%BC%9A%E5%9C%A8%E6%9D%AD%E5%B7%9E?from=526" target="_blank">#G20峰会在杭州#</a><br><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6c1805a0gw1f62fszb8v2j20qo0qogqz.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6c1805a0gw1f62fszb8v2j20qo0qogqz.jpg?resize=400%2C400" alt="6c1805a0gw1f62fszb8v2j20qo0qogqz" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6c1805a0gw1f62fszb8v2j20qo0qogqz.jpg?w=440 440w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6c1805a0gw1f62fszb8v2j20qo0qogqz.jpg?resize=150%2C150 150w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6c1805a0gw1f62fszb8v2j20qo0qogqz.jpg?resize=300%2C300 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6c1805a0gw1f62fszb8v2j20qo0qogqz.jpg?resize=70%2C70 70w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></a></p>
+<p>@桂圆-est-fruit：快递不能发，去哪里都得带身份证，带个水还要喝一口证明没毒……感觉无法活在杭州了！<br><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/800cab62jw1f62fr0q3ljj20ku112jx6.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/800cab62jw1f62fr0q3ljj20ku112jx6.jpg?resize=350%2C623" alt="800cab62jw1f62fr0q3ljj20ku112jx6" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/800cab62jw1f62fr0q3ljj20ku112jx6.jpg?w=440 440w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/800cab62jw1f62fr0q3ljj20ku112jx6.jpg?resize=169%2C300 169w" sizes="(max-width: 350px) 100vw, 350px" data-recalc-dims="1"></a></p>
+<p>@菲菲啊菲菲啊：明天我准备直播发邮件 不知道会不会红</p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E6%9D%AD%E5%B7%9E%E4%B8%BA%E7%A6%81%E5%BF%AB%E9%80%92%E8%BE%9F%E8%B0%A3-%E7%BD%91%E6%B0%91%EF%BC%9A%E5%88%B0%E5%BA%95%E8%B0%81/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/g20%E5%B3%B0%E4%BC%9A/?category=18271" rel="tag">G20峰会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%9E%E5%90%8D%E5%88%B6/?category=18271" rel="tag">实名制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BF%AB%E9%80%92/?category=18271" rel="tag">快递</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%AD%E5%B7%9Eg20/?category=18271" rel="tag">杭州G20</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%AB%AF%E4%BC%A0%E5%AA%92-%E4%B8%A5%E8%94%B7%EF%BC%9A%E7%88%B1%E5%9B%BD%E5%B0%8F%E7%B2%89%E7%BA%A2%E3%80%81%E7%B2%89%E4%B8%9D%E6%88%98%E4%BA%89%E4%B8%8E%E5%A4%A9%E6%9C%9D%E4%B8%BB%E4%B9%89/" target="cdt-mirror">端传媒 | 严蔷：爱国小粉红、粉丝战争与天朝主义赛博格</a>
+</h2>
+<p><div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/757d849548944bcdbf19fbb4a5fd0417.jpg?resize=600%2C400" alt="epa02553085 The shadow of tennis player Li Na of China is seen through the Chinese flag she holds on the eve of her women singles final against Kim Clijsters of Belgium at the Australian Open Grand Slam tennis tournament in Melbourne, Australia, 28 January 2011. Li Na is the first Chinese player to reach a tennis grand slam final.  EPA/BARBARA WALTON" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/757d849548944bcdbf19fbb4a5fd0417.jpg?w=1080 1080w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/757d849548944bcdbf19fbb4a5fd0417.jpg?resize=300%2C200 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/757d849548944bcdbf19fbb4a5fd0417.jpg?resize=768%2C512 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/757d849548944bcdbf19fbb4a5fd0417.jpg?resize=1024%2C683 1024w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>今天的情境也许已足够颠倒马克思的名言：粉红赛博格不需要别人来表述，她（他）们只能自己表述自己。摄：BARBARA WALTON/EPA/imaginechina</p></div>
+<p>随着“抵制肯德基”逐渐变为一场闹剧，由南海仲裁，和“抵制台独艺人戴立忍”所引发的连串网络民族主义热潮，似乎终于要慢慢冷却。</p>
+<p>风暴起源于 4月25日，赵薇公布电影新作《没有别的爱》的主演名单。随即有网友指出，其中的戴立忍为“台独分子”。不过，舆论升温缓慢。直到 6月27日，这一指控才因为赵薇贴出与戴立忍的合照，在新浪微博上引发战火。有人以戴立忍支持太阳花、反课纲运动，而认定其为台独。戴则在 6月30日贴出<a href="http://login.sina.com.cn/sso/login.php?url=http://photo.weibo.com/1775466497/wbphotos/large/mid/3992171865100067/pid/69d37801gw1f5djpsv1hej20m80vgn2n&_rand=1469126805.9401&gateway=1&service=vphoto&entry=vphoto&useticket=0&returntype=META&sudaref=&_client_version=0.6.22">声明</a>为自己辩护。与此同时，赵薇和《没有别的爱》的团队，也尝试为他澄清。</p>
+<p>骂战持续数日，并在7月6日随着<a href="http://www.weibo.com/u/3937348351">共青团中央</a>的微博介入而升级。当天，共青团中央发表<a href="http://www.weibo.com/3937348351/DDzbvqZzF?type=comment#_0">微博文章</a>，支持抵制戴立忍。文章随即被新浪微博删除，之后又得到恢复。新浪后来<a href="http://login.sina.com.cn/sso/login.php?url=http://weibo.com/1934183965/DEkO08VZS?type=comment&_rand=1469126862.5046&gateway=1&service=miniblog&entry=miniblog&useticket=1&returntype=META&_client_version=0.6.23">解释</a>：删帖是因为文章内容包含“多个涉及法轮功的敏感词汇”，所以被系统自动抓取删贴。</p>
+<p>共青团中央的文章被删，尽管是审查机制的乌龙，却仍引起网民大哗。他们以为，是赵薇团队的公关买通了新浪删帖。舆论矛头很快从戴立忍指向了“赵薇背后的”公关运作和资本。</p>
+<p>“警惕资本控制舆论”很快成为微博热门词。在微博、微信等平台上，声讨赵薇、戴立忍和资本控制的声音，与批判“脑残民族主义”和小粉红（指<a href="https://theinitium.com/article/20160203-mainland-little-pink/">新一代网络爱国者</a>）的文章交火不断。而到了7月19日，《人民日报》旗下的微博“侠客岛”，借<a href="http://www.weibo.com/5476386628/DFyTS4tOX?type=comment">抨击“不吃肯德基就是爱国”</a>，炮轰共青团中央和其他看似“官方”的民族主义账号，整个事件显得更加扑朔迷离。</p>
+<p>到 7月20日为止，新浪微博仍然弥漫着火药余味。而其中最红火的概念，莫过于借戴立忍事件重新登场的“民族主义小粉红”。在自由派知识分子乃至一些官方媒体眼中，这些被称为“小粉红”的年轻人幼稚而无知、盲目偏信，可谓是被民族主义洗脑的新一代暴民。</p>
+<p>然而这种扁平化批评，一方面遮蔽了网络民族主义的复杂世界，另一方面无视小粉红们生根的社会土壤，无视了她（他）们的欲望、血气与行动背后，也有并非不可理喻的现实根基。更重要的是，她（他）们的“小粉红”身份，到底由谁，如何来表述？</p>
+<p><strong>晋江小粉红与微博小粉红</strong></p>
+<p>今年一月翻墙而出脸书洗版蔡英文的大陆网民，让“小粉红”变得街知巷闻。小粉红一词，起源于“晋江文学城论坛”的“<a href="http://bbs.jjwxc.net/board.php?board=2&page=1">网友留言区</a>”（也被称为“兔区”）。晋江论坛本身没有政治立场，是连载网络小说的“晋江文学城”的附属平台。其成员，几乎九成都是35岁以下年轻女性，且按照<a href="http://xinbotianxia588.pw/?jinjiang/wx/634358.html">数据</a>，多是生活条件较为优越的一线城市居民。如果翻阅晋江“兔区”的讨论版，会发现这里的网民，不但不会像你想象中那么“愚昧无知”，反而常常有犀利论述，和微博上席卷而来的“爱国小粉红”完全不同。</p>
+<p>比如，在一篇讨论改革开放的帖子中，晋江网民们激烈辩论邓小平对80年代政治经济的影响。尽管身为“小粉红”，她们都觉得改革开放带来了今天的“美好生活”，认同当今来之不易的“经济繁荣”。然而对照搬政府宣传，颂扬邓开启改革开放英明领导的言论，却有不少人质疑。有人说，把改革开放的成果归于邓的领导，忽略了陈云、李先念等人在团队中的作用；也有人说，邓的改革开放，根本就没有“总设计师”这一头衔所说的那么明智，反而是误打误撞，多次险入歧途；还有人说，80年代社会根本不像今天看来那么美好，社会治安糟糕带来了“严打”，而领导人子弟官商勾结的“<a href="https://zh.wikipedia.org/zh-hk/%E5%AE%98%E5%80%92">官倒</a>”，引发了八九六四的抗议学潮。</p>
+<p>晋江小粉红们清楚六四，毫不避讳；这也许令自由派人士惊讶。她们在讨论邓小平时贬多于褒。其中最不屑的一点，便是邓对学生的开枪镇压。讨论中，当有人主张六四是外国煽动，便有很多人都跳出来，指责这种说法缺少依据，也忽略了贪污腐败等现实问题。</p>
+<p>厌恶邓的风格却又拥抱当今体制，让我们很难归纳晋江网民们的政见。</p>
+<p>而针对戴立忍所引发的一系列话题，“晋江小粉红”和“微博小粉红”的态度，就更显不同身份背景带来的差距。在前者看来，鄙视“台独艺人”，声讨并抵制他们固然重要，但“资本控制舆论”的说法相当无厘头；而共青团中央在其中扮演的角色，仍然令她们满腹狐疑。</p>
+<p>晋江小粉红中不乏“克里姆林宫学”的深度爱好者，她们对“半羽”（晋江专用的习近平绰号）和其他中共领导内斗的猜测，不逊于资深的铜锣湾书店会员。而“团派和习派大战”之类的风传，也足以让她们看不起共青团中央在微博上不断搅动的风浪。</p>
+<p>今年一月份的脸书大战之后，共青团中央刊出一篇题为《<a href="http://www.weibo.com/ttarticle/p/show?id=2309403935584040182300">小粉红是谁</a>》的文章，以极其“直男癌”（男沙猪）的口吻，把小粉红们描述为柔弱无知，一心爱国的“萌萌哒”少女形象，其中写到：“小粉红是我们的女儿，我们的妹妹，我们暗恋的隔壁班女孩。”此文一出，晋江论坛上一片声讨。“直男癌”的骂声也不绝于耳，甚至不少人嘲讽说，此文应该发去《环球时报》。可见，传统“洗脑”文宣，乃至共青团微博的新媒体战略，都没有打动她们的理由。</p>
+<p>与之相比，微博小粉红们则是另一番模样。</p>
+<p>熟习网络生态的人，不可能不知道新浪的自动筛查，也不会不了解，“爱国言论”被删除只是网络控制机制的副产品。然而在赵薇vs共青团的混战中，恰恰是共青团微博遭遇删帖，真正升级了战火。帖文被删，很多人都开始惊呼“资本控制舆论”。可以想见：这些“小粉红”中，平时混迹于微博，熟悉网络空间的资深网民，恐怕不多。</p>
+<p>而微博上的新小粉红们，又操持着各自迥异的政治态度。粗略分来，也许可以算作两类：一是中国语境下的“左派”（如<a href="http://www.guancha.cn/">观察者网</a>）信徒，她（他）们循着中国传统左派“反资本反帝国主义”的话语，把新浪删帖视为资本-媒体对党-国家宣传的强烈压制，或者把戴立忍事件看作提出“反资”口号的绝佳机会。</p>
+<p>另一些，则是“不问政治”的年轻人，按照我的观察，她（他）们中的很多人，可能都来自二三线院校，和晋江小粉红们的社会地位颇有差距，出生时间也多半是90年代后期。这些人也许刚刚开始享受学期结束后的暑假生活。在她（他）们的微博上，一边是吃喝玩乐和追星追剧的分享，另一边则是转发共青团和其他高举民族大义的文章。</p>
+<blockquote><p>把“晋江小粉红”和“微博小粉红”对比起来，其实还只是粗糙分类，就足以凸显“小粉红”这标签底下的异质。我们若是仔细深究，一定又能分出更多类别。当小粉红们呈现出不同面孔，当她（他）们来自于中国的不同阶级、年龄段、性别和社会地位时，将其视为一整群狂热的民众并加以批评，恐怕是过于简化。而如果细究小粉红的动员模式，我们更是很难得出“政府洗脑”和“没有思想”这样的简单定论。</p></blockquote>
+<p><strong>粉丝战争与政治：祖国作为偶像</strong></p>
+<p>在晋江“兔区”里，网民们关注当红艺人的颜值，讨论男男相恋的“耽美”小说，深究某人是否是“名媛”、“渣男”或“绿茶婊”；在微博上，新加入战团的小粉红痴迷韩国明星、帅气“欧巴”的贴文。两边的人又都同时表现出热爱祖国、声讨赵薇。这些娱乐生活，看似和她（他）们凌厉的政治骂战冲动相距甚远，却并行不悖。但也许，小粉红们在网络上爆发出的威力，正是源于“娱乐”和“政治”这两个看似不相干的领域的结合。</p>
+<p>在我的朋友中，不少人把脸书洗版和围攻赵薇，当成是一场“所有人对所有人的战争”：在这场战争里，人们互相攻击、揭发，寻找敌人，成为一个相对于正常社会的“例外”，其中人人自危。正是这样，才会有人把小粉红（无论哪种）说成是“文革再临”，亦或是“<a href="https://www.letscorp.net/archives/107671">互联网时代的叫魂</a>”。共青团的说词也一再出现“战争”的比喻，不过此时小粉红们则是“离开自己的小生活，投入民族大义”的青年表率。</p>
+<p>其实无论是“文革再临”还是“挺身卫国”，都无视了这样一个事实：晋江论坛或微博上的小粉红们，其日常生活就算没有政治风波，也早已内设某种“战争”了。</p>
+<p>这些女性为主的年轻人，在网络空间中阅读小说，追逐明星，混杂地展示自己的欲望与想象。按照 Cornel Sandvoss 在 <em><a href="http://www.polity.co.uk/book.asp?ref=0745629725">Fan: The Mirror of Consumption</a></em> 中的说法，现代人必须证明自我的能力，而现代社会又无法给予每个人证明的机会，于是我们内化了名人与明星的特质，让他们成为我们自己在想象中的一部分。通过追捧和抬高他们，得到自我的确证。</p>
+<p>在这种自我确证需求之下，年轻人们按照各自追捧的明星组成“粉丝（fans）团”。势均力敌的明星的粉丝们，往往互相攻击、挑战，在网络投票，人气炒作中相互竞争，攀比。她们的组织极富军事隐喻——要成为粉丝团成员，需要经过“鉴粉”的程序——看看你是否为敌对的明星点过赞，是否赞够了我方的“爱豆”（idol），加入粉丝团之后，又要频繁参与“作战”。而这些粉丝团，又常常因为对“爱豆”的不同理解，而分成多个立场与派系互相攻讦。晋江“兔区”的讨论版上最多见的，并不是讨论我们惯常理解的“政治”，而是这类主题。</p>
+<p>有人曾经贴图，指出小粉红中，有人因为过去曾点赞赵薇而被开除资格。这其实同粉丝团的“鉴粉”过程别无二致。更有小粉红在讨论时说：共青团在微博上的宣传策略——如发布表情包、卖萌等等，和粉丝团战斗中的动员模式如出一辙。联想到前几年火及一时的“<a href="https://www.youtube.com/watch?v=OXPA1FbDmdQ">小学生粉丝世纪骂战</a>”。</p>
+<blockquote><p>许我们可以说，在“民族主义小粉红”眼里，国家只不过是另一个偶像——“祖国才是大本命”。爱国，也许就是爱诸多爱豆偶像之中，更为大义凛然的那一个。而国家，则必须像一个伟大的偶像一样，和同样强大的对方偶像对垒，敌人越强，对垒越激烈，越证明自己选择偶像的正确。</p></blockquote>
+<p>这也是为什么中菲南海仲裁必须解释为中美对战，也是为什么小粉红们要新选择外交部长王毅，作为<a href="http://www.aoweibang.com/view/33599193/">新一轮追捧的偶像</a>──毕竟国家无法真正成为具体人格化的爱豆偶像，无法拥有长相、语言、神态等等随时可以想象把玩的特质。</p>
+<p>当我们指责小粉红们<a href="https://mp.weixin.qq.com/s?__biz=MjM5NzYzNzI5NA==&mid=2650360596&idx=1&sn=9b6a84991ef9d9e942dd95ff08cc1bc5&scene=1&srcid=07158jBpbq1VKyvs4TokDTuZ&key=77421cf58af4a65304d51112389162e2dd9accdc3f524b4f87200fcd968fbac5d8bdf38edd35515f80e0ddddf5ec294e&ascene=0&uin=MjM0OTk5MzA0OQ==&devicetype=iMac%20MacBookPro11,1%20OSX%20OSX%2010.11.4%20build%2815E65%29&version=11020201&pass_ticket=nZG28s08MPnn7qf%2B71uVITCvf3IE0Acv0HjZxXF7d37tccu0wDOH/QcUYj7T0UZc">把网络生态变成了“法西斯”</a>的时候，是看到了粉红浪潮扑向我们自以为平静祥和的生活，带来了紧急而例外的战争状态。可是对小粉红们，这只不过是日常生活的延续——她（他）们的日常网络生活，就是一场又一场的，无休止的偶像战争。而参与政治，只不过是她（他）们冲出平日的粉丝“部落”，把日常生活的战争组织，延伸到了我们更为可见的层面。又或者，把我们的生活世界，也变成了偶像战争的新战场。</p>
+<p>于是我们发现，在小粉红身上，娱乐和政治，日常生活和战争间的界线，随著网络空间和政治舆论的界线，一起取消了。她（他）们以自己的方式，阐释了福柯在《必须保卫社会》（<em>The Society Must Be Defended</em>）中对克劳塞维茨（Clausewitz）的颠倒：不是战争是政治的延续，而是政治是战争的延伸——只不过，这里的战争，首先发生在 TFboys 和 EXO 的粉丝之间，发生在胡歌和王凯的粉丝之间。之后它才越过边界，渗入我们理所当然的“政治生活”。</p>
+<p>也许，无论是哪种小粉红，都似乎隐隐地趋向于<a href="http://www.jstor.org/stable/656538">人类学家笔下大众媒体时代的赛博格</a>（Cyborg）定义。在这个时代，媒介赋予了个人无穷的想象力，物的世界并入人体，手机与电子产品成为器官，人成为了和符号网络、机器、电路无限连接，合而为一的新造物──赛博格。赛博格们没有固定的身份，不服从与宏大的叙事结构，可以在不断链接、断裂、流变的当代世界中，切换各种各样的想象身份。</p>
+<p>小粉红，也许正是这个时代里的某种赛博格幻觉，她（他）们的生活围绕着偶像战争展开，充满了丰富的，甚至在传统看来“逾矩”的（物欲以及性欲的）想象。她们不断切换欲望对象，切换展示空间，也不断在网络空间，通过数位的连接，在资本的不同节点、不同边界和不同人爆发战争。而当她（他）们把战争的注意力，转移到我们传统认定的民族主义战场时，我们就看到了小粉红——但这些我们眼里的“小粉红”，其实不如说是“天朝主义粉红赛博格”──某种似乎接近赛博格理想，却又与之不同的东西。</p>
+<p><strong>从文化革命，到天朝主义粉红赛博格</strong></p>
+<p>90年代的中国，曾上映一部成为一整代儿童梦魇的电影──《<a href="http://baike.baidu.com/subview/885368/5126024.htm">疯狂的兔子</a>》。影片中，外星人用光盘发布一款游戏，玩过的人都着了魔，喊着“疯狂的兔子”到处破坏，整个社会陷入彻底的混乱之中。有人解释：这部电影反映了那时人们对文革仍然存有的恐惧——担心秩序的崩溃，担心人性的疯狂。</p>
+<p>而今天，随着国族主义动漫《<a href="https://zh.wikipedia.org/zh-hk/%E9%82%A3%E5%B9%B4%E9%82%A3%E5%85%94%E9%82%A3%E4%BA%9B%E4%BA%8B">那年那兔那些事</a>》的走红，兔子带上了天朝主义的新面具，这只“疯狂的兔子”，带来形形色色的小粉红，再一次让中国知识分子感受到了这种“文革临场”的焦虑。这也是为什么戴立忍事件之后，许多知识人都站出来，抨击他们眼中的小粉红与疯狂的“民族主义”，恨不能除之而后快。以至于看到党报批评小粉红的迹象，也有人破天荒为之叫好。这些对小粉红批判，和常见的文革批判同出一枝：疯狂的政府煽动了无知的民众，疯狂的民众摧毁了赖以为生的秩序。</p>
+<p>可这种批判，是否真能反映小粉红的问题所在？</p>
+<p>在今年一月“脸书洗版”发生之后，我曾经写过一篇<a href="https://theinitium.com/article/20160125-opinion-china-taiwan-facebook-fatherhood-family-yanqiang/">评论文章</a>，把小粉红的诞生归因于中国社会的父权家庭秩序。之后有晋江网民批评说：“我们管自己叫爸爸，不是屈服于父权，而是自我的 empowerment，通过调侃来瓦解父权，给自己赋权。”</p>
+<p>我承认这一批评恰恰到位。在粉红赛博格看来，知识分子的批判，预设了她（他）们是被洗脑，被玩弄，被操纵的对象。可无论如何，在这个张扬个性的年代，没有人会觉得自己被人操控，被人摆弄，每个人都一定，也必须认为自己是命运的主宰。知识分子如此，粉红赛博格也更不会例外。</p>
+<p>研究文革的学者吴一庆曾经在<a href="http://www.hup.harvard.edu/catalog.php?isbn=9780674728790">著作</a>中提到，1976年之后，被文革锁定为打击对象的知识分子，和同被打击的党国官僚，结成了政治同盟。他们通过清算内战状态，恢复稳定和发展的秩序。而晋江小粉红和微博小粉红们，恰恰从两个端点上，对这一后毛泽东时代的基本秩序嗤之以鼻：她（他）们鄙视知识分子的说教，也鄙视知识分子对她们世界的无知；同时，她们的日常生活实践，已经在秩序井然的世界现实外，在赛博空间中，维持了无休无止的粉丝战争。从这点看来，粉红赛博格以吊诡的姿态，虚拟地站在了后毛时代中国权威与秩序的对立面上。</p>
+<p>知识分子们也许会不无恐惧地看到：左翼最想要的颠覆力量，与自由派最想要的“人格独立”，其实都在粉红赛博格身上“实现”了。但随之也实现了他们各自最害怕的东西：粉红赛博格们的战争，是娱乐产业一轮轮挑起的永恒循环──赛博格的幻觉在资本世界中才得以延续；而她（他）们挑战权威、反知识分子的态度，恰恰让她（他）们对打击知识分子的威权政体抱有暧昧。</p>
+<blockquote><p>粉红赛博格们甚至可以是现实秩序的最佳维护者。因为赛博格身份自由，可以在现实和虚拟之间转换，不断把国家从现实实体转换为虚拟偶像。而这个过程中，党国的暴力机构和一切现实结构，几乎毫发无损。左翼知识分子笔下，流动身份带来解放力量的后现代想象，似乎在这里遭遇了最大的嘲讽：中国最接近（解放意义上）赛博格能动性的人，却也同时恰恰是最具保守维稳力量的，复制著资本-国家结构的“粉红赛博格”。</p></blockquote>
+<p>今天的情境也许已足够颠倒马克思的名言：粉红赛博格不需要别人来表述，她（他）们只能自己表述自己。当我们套用文革批判，用无脑和“洗脑”来讥讽她（他）们的时候，也许并不会意识到：我们自己也是粉红赛博格社会机器的一员，而这台机器不仅仅发动在现实中，也发动在网络空间和生活的方方面面。它也必须借助现有的一切结构——性别、阶级、族群、政治权力和资本，以产生最大化的效力。</p>
+<p>而假如我们继续把粉红赛博格们视为另一个星球的人，到头来，那将是我们用自己的手，把自己提到空中的一场自我安慰。</p>
+<p><strong>（严蔷，人类学学徒，暂居香港。“粉字的研究”小组对本文亦有贡献。）</strong></p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%AB%AF%E4%BC%A0%E5%AA%92-%E4%B8%A5%E8%94%B7%EF%BC%9A%E7%88%B1%E5%9B%BD%E5%B0%8F%E7%B2%89%E7%BA%A2%E3%80%81%E7%B2%89%E4%B8%9D%E6%88%98%E4%BA%89%E4%B8%8E%E5%A4%A9%E6%9C%9D%E4%B8%BB%E4%B9%89/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%92%E8%81%94%E7%BD%91%E6%97%B6%E4%BB%A3%E7%9A%84%E5%8F%AB%E9%AD%82/?category=18271" rel="tag">互联网时代的叫魂</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%81%B6%E5%83%8F%E6%88%98%E4%BA%89/?category=18271" rel="tag">偶像战争</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92%E5%9B%A2/?category=18271" rel="tag">共青团</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92%E5%9B%A2%E4%B8%AD%E5%A4%AE/?category=18271" rel="tag">共青团中央</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/?category=18271" rel="tag">南海仲裁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E6%B2%BB%E6%80%81%E5%BA%A6/?category=18271" rel="tag">政治态度</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%83%E5%8A%9B/?category=18271" rel="tag">权力</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%97%E8%84%91/?category=18271" rel="tag">洗脑</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A7%82%E5%AF%9F%E8%80%85%E7%BD%91/?category=18271" rel="tag">观察者网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%A3%E5%B9%B4%E9%82%A3%E5%85%94/?category=18271" rel="tag">那年那兔</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%AD%A3%E4%B9%89%E5%A5%B3%E7%A5%9E-%E4%BA%BA%E7%89%A9%E5%BF%97%EF%BC%9A%E8%BA%AB%E4%BD%93%E5%8A%9B%E8%A1%8C%E7%9A%84%E5%AE%AA%E6%B3%95%E4%BA%BA-%E5%BC%A0%E5%8D%83%E5%B8%86/" target="cdt-mirror">正义女神 | 人物志：身体力行的宪法人——张千帆</a>
 </h2>
 <p><p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6407VKRW8RG.jpg?resize=400%2C599" alt="6407VKRW8RG" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6407VKRW8RG.jpg?w=400 400w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6407VKRW8RG.jpg?resize=200%2C300 200w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></p>
@@ -709,246 +900,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%91%A9%E8%80%B6%E5%A4%AB%E4%BA%BA-%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%E4%BB%A5%E5%8D%97%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%9B%BE%E4%BC%AF%E7%89%B9%E7%9A%84%E5%8D%8A%E7%94%9F/" target="cdt-mirror">摩耶夫人 | 喜马拉雅以南，一个图伯特的半生</a>
-</h2>
-<p><p>题记：这是一个精明勤勉的小人物，在大时代的涡轮里想尽办法自保生存，却不停地被卷入正在发生的历史的故事。</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.57.37.png?resize=441%2C593" alt="Screen Shot 2016-07-19 at 下午8.57.37" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.57.37.png?w=441 441w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.57.37.png?resize=223%2C300 223w" sizes="(max-width: 441px) 100vw, 441px" data-recalc-dims="1"></p>
-<p>爷爷的骨灰从印度带回来半年了，按照规矩，等到春暖花开，大地解冻的时候洒回了他的家乡。</p>
-<p>他是最早一批到海外的藏人，他的一生随动荡的历史波折起伏，我想应该简单地把它记下来。</p>
-<p>他的祖上生活在卫藏地方，曾经是吐蕃军队首领和地方贵族，后奉命戍边辗转迁徙到了安多。这片土地从雍正年间到民国都叫巴燕，现在叫化隆，如今内地满大街的西北拉面馆基本都是化隆县的回民开的，这里甚至还有国际武器黑市上驰名的”化隆造”地下私枪作坊，秀丽的风景里隐藏着彪悍的民风。</p>
-<p>巴燕地方有17个民族杂居，回民最多，藏民村落亦自成一格，爷爷出生的时候，马步芳家族统治青海，到他上学，马氏强推汉化教育，要求藏民学童全部冠汉姓，于是老师拿着一本百家姓给班上的学生随机取姓，轮到爷爷时，得了一个”蔡”姓，于是乳名”多杰”的他从此变成”蔡多杰”，而且这个名字伴随了他一生。</p>
-<p>蔡多杰长相机灵，人也聪明，本身跟着村里的宁玛派喇嘛学习藏文经法，又在学校里学习汉文，汉藏语言都很熟练，年轻的时候已经掌握了宁玛派的全部教义，极善打卦，乡民们时常前来求占问卜，往往灵验者多，在村里是个小名气的瑜伽士。加上和其它藏区的单纯环境不同，巴燕地方到处是善于经商的回民和横行乡里的土匪，爷爷从小耳濡目染，学得一身察言观色能说会道的本事，在处理财务方面也早早展现出了天赋，十九、二十岁时就在县里的钱庄做了专员，活络的他还经营了一些借贷之类的金融业务。</p>
-<p>因为年纪轻轻就已经很受欢迎，加上赚钱不少，相貌算是英俊，嘴上功夫又相当厉害，于是四里八乡倾慕爷爷的少女还不少，他的风流本性从这个时候显露出来，撩拨了许多姑娘之后，与我奶奶结了婚。</p>
-<p>转眼到了四九年，共产党打掉了极其强硬的马家军，解放了青海，地处偏僻的巴燕人们不清楚新的朝代是怎么一回事，深感惶恐，纷纷谣传原来给国民党做事的人都要杀头，一时间不少人开始往外跑。爷爷比较冷静，他坚信无论哪路皇帝当朝，自己的那套生存哲学依然有效，留了下来，钱庄变成了合作社，他仍被委任为管钱的头。度过了惊慌的初期，他觉得一切又稳定了下来，没想到三反五反的风暴猝不及防地来了，他是解放前解放后都在银行做事的人，又经营过放贷的生意，首当其冲受到了冲击，一系列的批斗会接踵而来，老实巴交的乡民们下手极狠，心惊胆战的爷爷决定在被打残之前逃跑。</p>
-<p>这时候奶奶怀孕了，爷爷跟她商量，决定他先跑，出去避过风头再回来，因为不知道外面会更好还是更糟。奶奶似乎是个心很大的姑娘，现状也确实不好，同意了。爷爷这些年挣了不少钱，留在家里注定会被抄光，他全部带上，开始往拉萨跑。</p>
-<p>爷爷在路上度过艰苦的大半年时间，到了青海湖以上，纸币全成了废纸，全部扔在了河里，只剩背着的数袋沉甸甸的银圆，东躲西藏，居然安全抵达了拉萨。此时的拉萨仍然是噶厦政府统治的地盘，爷爷原本计划投奔的亲戚遍寻不得，他灵机一动，开始到各大寺院朝觐礼佛，然后提出供养布施，将自己带来的大洋倾囊捐出，一时间大施主的美名传遍拉萨城，借此，他迅速结交了三大寺的活佛堪布，继而认识了噶厦政府里面的官员，在布达拉宫见到了嘉瓦仁波切。</p>
-<p>这一年三反五反运动在全国逮捕了18万人，致死13万人。</p>
-<p>这一年我父亲出生。爷爷一走，我奶奶马上被她的小姑子赶出家门，奶奶大着肚子回到自己的娘家，在周围人复杂的眼光下独自生了这个男孩，那段日子应该是不堪回首的吧，可是我现在问她，她只习惯性地哈哈哈大笑，说记不清了。</p>
-<p>这时候爷爷在拉萨重新做起了生意，拉萨和印度之间的边境贸易很活跃，拉萨的贵族子弟去英国留学，用英语训练马匹，家家用英国产的烤面包炉子和留声机，印度是人和货物进出的必经之道。爷爷跟着马队来往于边境，靠认商店招牌和看货物标签，很快掌握了常用的英语，每次回到拉萨城里，又开始拿赚来的钱挥霍享受。这个时候拉萨来了很多康区过来的人，生活也相对安定，身边许多高大丰满的康巴美女和安多美女，他过得乐不思蜀。</p>
-<p>毛主席的代表已经在和嘉瓦仁波切接触，极力劝说西藏人民了解美好的社会主义前景，解放军也从昌都进来了。我爷爷听到风声，判断运动肯定要打到拉萨来，那么自己这个逃犯必死无疑。干脆跟着商贸马帮跑到了锡金住下来。</p>
-<p>原以为金钱用之不竭，没想到栽在了女人身上，钱财一夜之间被骗光，沦落到在街头卖香烟火柴，情状潦倒。此时一无所有的他才开始想回家了，但是一直从安多传来的消息都令他心惊胆战，有人说他的家人被诛连致死了，他开始考虑要不要冒死回去看看。</p>
-<p>巴燕变成了化隆回族自治县，我奶奶变成了一个年轻的单身妈妈，顶着逃犯妻子的名分。一个男孩成长的过程中，父亲的份量是不言而喻的，我父亲被所有的孩子欺负，而奶奶没有多少文化，他只有用自己的方式保护自己，故此，养成了怀疑、内向、不善分享的性格。</p>
-<p>他不知道，再过几年的反右斗争里，在青海湖边的一个五岁的小女孩，亲眼目睹了自己的父亲抹脖子自尽，因为她的刚烈的父亲再也不堪忍受被蒙冤批斗，这个小女孩也是在没有父亲的保护下艰难长大，她就是我的母亲。</p>
-<p>拉萨的形势令高层藏人左右观望，两位年轻的仁波切受邀去北京，去了解新中国的情况。另一些人开始向外寻找退路。负责外交的官员是嘉瓦仁波切的二哥嘉乐顿珠，亲美派，他在南京军官学校受的教育，读书的时候住在蒋介石家中，对共产党极其不信任。嘉乐顿珠一边与美国合作，和CIA训练康巴籍藏人，一边在印度考察。在噶伦堡，藏文纯熟、汉文流利，还会英语的二十九岁青年蔡多杰引起了他的注意，他派人调查蔡多杰的底细，如果蔡多杰不是共产党派来的卧底，嘉乐顿珠就决定委他重用。</p>
-<p>爷爷回家乡的计划被搁置了，他被劝说暂时留下来帮噶厦政府打理贸易上的事，其实就是在西藏境外做生意筹集日后所需要的资金，政治他并不懂太多，但商业是他得心应手的事情，他又重新生龙活虎起来，做的自然颇有声色。嘉乐顿珠们非常赞赏他，计划送他去台湾训练，以后负责噶厦政府的财政事务。</p>
-<p>可噶伦堡的藏人社区也是一个小江湖，爷爷信任的好朋友，也是他的生意伙伴，出于各种复杂的原因，向高层举报：蔡多杰是共产党。这下炸锅了，管着钱袋子的竟然是共产党，宁可信其有不可信其无，嘉乐顿珠只好痛下决心切割。爷爷懵了，本来是共产党的逃犯，现在百口莫辩，而且是最好的朋友背叛出卖，他感到心灰意冷，再也不想参与政治，只想远离这里的一切，和噶伦堡认识的潮汕商人去了加尔各答。</p>
-<p>加尔各答没有藏人，有许多广东过来的华侨，蔡多杰开始在餐馆里帮厨打工，后来一个广东梅县的老华侨把自己的女儿嫁给了他，同时接手的还有一家餐厅。</p>
-<p>此时的西藏已经巨变，在一个夜里，噶厦政府的高层拥着嘉瓦仁波切逃出拉萨，辗转到了印度，换了几次地方安顿下来，百废待兴，他们再次试图联系蔡多杰，他婉拒了。有意思的是，彼时流亡政府的总理（仲尤欠莫）名叫拉毛才让，人称白先生，是我母亲的舅爷爷，当时他们并不知道彼此的下一代会有交集，白先生到了印度没几年就去世了，这是后话。</p>
-<p>一直到1970年，我爷爷举家迁到新德里，在新德里开了一家中餐馆，渐渐地开到了三家，两家都在新德里的黄金地段，变成新德里名气最大的中国饭店，尤其是其中一家The House，中国驻印度大使馆的许多活动都选择在这里举行，深受华侨的欢迎。而一个小时车程之外的达兰萨拉，生活还是非常艰苦，不少藏族老乡来投奔爷爷，他都一一安排，没饭吃的给饭吃，没工做的找工做，年轻人他都想办法安排送去读书，一些在家乡非常贫困的底层青年通过他最后到了香港、美国、瑞士，很多还成为了大学生。爷爷成了海外最成功的藏人企业家之一，几乎所有在印度的藏人都知道他，尊敬他。</p>
-<p>现在回过来说说国内的情况，我父亲读书非常努力，出于对”不良出身”的恐惧，他的日记里满是对毛主席的虔诚和积极向组织交心，终于在文革结束时考上大学中文系，毕业后进入青海日报社做了一名记者，后来到了省广播电台、电视台，赶上了传统媒体最好的时代，成绩斐然。同样孤儿寡母长起来的母亲也是拼命向上挣扎，停课闹革命的时候考入毛纺厂当了电工，14岁开始养家，后来考上医学院，被分配到省卫生厅。一无所有的他们谨小慎微地打拼，都做到了厅局级干部。虽然他们的父亲都受到了很大的迫害，导致自己度过了不幸的童年和少年时代，但他们都申请入了党，并且极其珍惜，奋斗到了这个时代最成功的阶层。</p>
-<p>我爷爷于八十年代分别诞下一女一子，这个最小的叔叔只比我大几岁。也是从这个时候开始，中国改革开放，国外华侨纷纷回国探亲了，我爷爷开始和国内取得了联系，给我父亲寄来了他在印度的照片。从照片上看，他们住的是漂亮的彩色别墅，家里有小汽车，小孩穿着很神气的小西装，让当时国内的人还是很羡慕的。他叫我父亲去印度，去接手他的生意，或者先来看看，可父亲身为藏族党员干部，又是那样一个敏感的地方，即使是探亲旅游也存在着重重障碍，何况是去见一个素未谋面的父亲，这是断断不能想象的事。放弃现在的工作去接手做生意，更加不愿意。直至今日，父亲都没有去过印度。</p>
-<p>到了九零年代初，我爷爷终于第一次回来这阔别四十年的家乡，一个瘦瘦的老头，喝青稞酒要加冰块，吃拉面要给小费，带来的礼物是各种印度的金饰。家乡很多人受过他的恩惠，他回老家时受到了乡亲们隆重的欢迎。年轻时神机妙算的瑜伽士的名声还在，许多人还专程来请他打卦问卜，居然还很灵验。我爸爸陪着他从东到西，我奶奶居然也热情地接待了他，我不知道他们母子俩多年的怨恨是如何消解的，也不知道他回来以后有没有忏悔和道歉，他也没有像别人想象的带钱财来补偿我奶奶和父亲，只知道幼小的我对这个陌生的老头没有任何好感，因为他甚至还劝我妈妈再生一个儿子。</p>
-<p>后来他越来越老，人也不像年轻时那么爱挥霍了，而且挣得越多越吝啬，因为在印度生的两个孩子健康出现了问题，生活完全不能自理。而他的广东太太除了做家庭主妇没有其它的生存能力。即使他做的是大饭店的老板，也每天早早上班，亲自查账，完全不能退休。他开始频繁往国内打电话，没什么事情要讲，就是絮絮叨叨很早以前的事，哪里的山，哪里的树，哪里的庙之类。电话打得大家都不想接了。</p>
-<p>前年，85岁的他突然要回国一趟，我爸爸通知我也回来见见他。他已经老得听不大见了，装了一个最便宜的助听器，别人跟他说话非常费劲。他在爸爸的陪伴下再把巴燕的角角落落都走了个遍，每天兴奋地自言自语我们听不懂的话。奶奶冷静地说，他恐怕不行了。</p>
-<p>送他回印度前，我们在机场拍了张合影，看见他瘦瘦的身体裹着不合身的羽绒服，一个人蹒跚地走进安检厅，第一次觉得他可怜，我长久以来对他的不满和怨恨忽然变淡了。</p>
-<p>回去以后半年，我爷爷上班的时候突然中风倒地，昏迷一个月以后去世。</p>
-<p>至此，第一代海外藏人开始凋零。而更多的人，再也没能回来过，他们在翻越喜马拉雅的时候，没有想到这就是一生。</p>
-<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%91%A9%E8%80%B6%E5%A4%AB%E4%BA%BA-%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%E4%BB%A5%E5%8D%97%EF%BC%8C%E4%B8%80%E4%B8%AA%E5%9B%BE%E4%BC%AF%E7%89%B9%E7%9A%84%E5%8D%8A%E7%94%9F/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BB%A5%E5%8F%B2%E4%B8%BA%E9%89%B4/?category=18271" rel="tag">以史为鉴</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BE%E4%BC%AF%E7%89%B9/?category=18271" rel="tag">图伯特</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F/?category=18271" rel="tag">少数民族</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B5%81%E4%BA%A1%E8%97%8F%E4%BA%BA/?category=18271" rel="tag">流亡藏人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%97%8F%E4%BA%BA/?category=18271" rel="tag">藏人</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%97%8F%E6%97%8F/?category=18271" rel="tag">藏族</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A5%BF%E8%97%8F/?category=18271" rel="tag">西藏</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%80%E5%8F%AA%E5%8F%AB%E5%A4%A9%E7%9C%9F%E7%9A%84%E9%87%91%E6%AF%9B-%E6%88%91%E7%9C%BC%E4%B8%AD%E7%9A%84%E5%93%88%E4%BD%9B%E5%A5%B3%E5%AD%A9%E6%BC%94%E8%AE%B2%EF%BC%9A%E7%94%A8%E5%BF%83/" target="cdt-mirror">我眼中的哈佛女孩演讲：用心良苦的虚伪，精雕细琢的谄媚</a>
-</h2>
-<p><p>来源：微信公号欧亚粟米（JAL_oyasumi）</p>
-<p>作者： 一只叫天真的金毛</p>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.41.31.png?resize=357%2C505" alt="在朋友圈和微博刷屏的图。（图片来源于@人民日报 微博）" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.41.31.png?w=357 357w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.41.31.png?resize=212%2C300 212w" sizes="(max-width: 357px) 100vw, 357px" data-recalc-dims="1"><p>在朋友圈和微博刷屏的图。（图片来源于@人民日报 微博）</p></div>
-<p>七月份，炎炎夏日，全国人民跟打了鸡血一样在朋友圈爱国。作为一名资深反贼，本着「不可同父母朋友谈政治」的想法，南海争端、赵薇还有戴立忍这些事情忍了好些天没说。但是看了朋友圈里转的这个哈佛许同学的演讲之后，我终于还是忍不住了。</p>
-<p>今天就得罪你们一下。</p>
-<p>视频如下，没有任何剪辑，你们先感受感受。</p>
-<p></p>
-<p><strong>体面的演讲者，有的话不能说</strong></p>
-<p>我不是演讲专家，但在说话这件事情上，还算有些自己的心得。</p>
-<p>关于最开始的一小段卖萌，比如「宝宝心里苦，但宝宝不说」，又或者「在线等，挺急的」，我想我就不用多吐槽了。<span>一个体面的演讲者，不说这么老旧而尴尬的段子，也不会谄媚地用这样的话来讨好观众。</span>反正在电脑前，我听得是挺难受的。</p>
-<p>希望你们的晚饭，都还好好地呆在你们的胃里。</p>
-<p>而我真正想吐槽的，是演讲中后段她所说的：</p>
-<blockquote><p>我能在课堂上永远有一丝话语权，因为他们觉得，中国很重要，中国学生的话，一定要听。</p></blockquote>
-<p>在下不才，也是在国外读过书的人。虽然不在哈佛大学这么厉害的地方，总归还算是一个过得去的学校。但在国外读书七年，<span><strong>从来没听过学生在课堂上话语权的来源，是基于国家实力的。</strong></span></p>
-<p>想象一下以下的画面：</p>
-<blockquote><p>「接下来到了发言环节。大家有什么想说的吗？」</p>
-<p>「我认为……」</p>
-<p>「对不起，那位来自巴基斯坦的同学，你们国家GDP不够，还是让来自中国的许同学先说吧。」</p>
-<p>「地球上只有一个中国。」</p>
-<p>「来自拥有核武器的中国的许同学回答得特别好，至于台湾同学的话，因为他们的导弹只能射自己的渔船，所以他们的话还是要存疑的。」</p></blockquote>
-<p>你们不觉得喜感吗？</p>
-<p>哈尔滨佛学院的僧人还未必会因为出身背景区别对待学生，哈佛肯尼迪学院尚不至于沦落至此吧？</p>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.45.09.png?resize=491%2C367" alt="这是真实存在的学校……（图片来源于网络）" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.45.09.png?w=491 491w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.45.09.png?resize=300%2C224 300w" sizes="(max-width: 491px) 100vw, 491px" data-recalc-dims="1"><p>这是真实存在的学校……（图片来源于网络）</p></div>
-<p>善意地猜测，也许许同学想说的，是中国在国际事务上越来越活跃，因而在国际关系专业的课堂上，「中国」越来越成为一个避不开的话题，而作为班上的中国学生，可能也因为背景因素有更多发言的机会<span>（或者你可以简单地理解成其他的话题插不上话，但背诵祖国的政策还是做得到的）</span>。但是这和「中国学生的话一定要听」是同一回事吗？</p>
-<p>来自哈佛的许同学，不会分不清这两者的区别。只可惜，许同学和一堆官媒党媒，都没分清。</p>
-<p><strong><span>一个体面的演讲者，不应该在自己的演讲中做这种偷偷摸摸的小动作。</span></strong></p>
-<p><strong>面对现实世界里的中国，我们不能不更加真诚</strong></p>
-<p>让我们来谈谈许同学引以为豪的、强大中国赋予每一个公民的「安全感」。</p>
-<p>许同学说得好，国家层面的安全感，可以使人<span>「免受漂泊、免于恐惧」，意味着国民拥有「自由选择」的权利</span>。当下的中国，除非是<span>爱国小粉红</span>和毛左们成为国家领导，否则在可预见的未来里，和平确是可期的。免受战争的荼毒，这样的安全感，中国还是给得起的。</p>
-<p>可是，这样的我们，就真的可以免于恐惧了吗？</p>
-<p><strong>2016年6月，湖南老太龚某的房子遭强拆，二十多天后她的尸体在废墟堆中被发现；<br>
-2016年6月，深圳两名女性被警察强制传唤，被带上车后遭受警察辱骂：「今天就是你自己犯贱」「我怀疑你是个男的」；<br>
-2016年2月，企业家任志强批评中央政策，惨遭删号禁言；<br>
-2016年5月，人大硕士雷洋在警察执法过程中「非正常死亡」，警察于案发后让足疗店的女性上电视台指认雷洋嫖娼；<br>
-2010年5月，原河南省平舆县法院院长刘德山被控涉嫌「玩忽职守」，于看押期间遭遇刑讯逼供；<br>
-……</strong></p>
-<p>这个单子可以列很长，上至腰缠万贯的企业家，下至出门逛街的无辜女性，甚至是手握法律天平的法官，试问苍天饶过谁？</p>
-<p>哦，不，准确的说，是试问中央饶过谁？</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.46.18.png?resize=571%2C202" alt="Screen Shot 2016-07-19 at 下午8.46.18" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.18.png?w=571 571w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.18.png?resize=300%2C106 300w" sizes="(max-width: 571px) 100vw, 571px" data-recalc-dims="1"></p>
-<p><strong><span>没有言论自由，没有把权力关进笼子的制度，没有法治，没有宪政，政府的权力如同一只猛兽，虎视眈眈地盯着你我。这样的我们，谈何「免于恐惧」？</span></strong></p>
-<p>是，你可能觉得做一个平平凡凡的普通小民，不问家国大事，不「妄议中央」，闷声发大财便能独善其身。只要国家不被入侵，就心满意足了。只要能填饱肚子，就是国家给予的最好馈赠。只要自己不多嘴，就不会有迫害发生，自己就能活得安全。</p>
-<p>可是，你难道就不曾有过疑问：<span><strong>我们唯有活得如此低声下气，才配拥有安全感吗？这廉价的安全感，真的值得你我心满意足并为之称颂吗？</strong></span></p>
-<p>更残酷的现实是，那两个逛街的女孩，那个被活埋的老太，<strong><span>这些平凡得如同你我的生命，也没能逃脱得了被权力暴虐的悲剧。</span></strong>他们是反贼吗？还是他们是间谍？平凡之人尚且不能长久拥有一点生存的自由，更何况那些为更多人自由而奔走的学者、律师？煽动颠覆国家政权罪的清单开出来，哪一寸不是渗着恐怖的血迹？</p>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.46.49.png?resize=446%2C288" alt="试问有几个人知道考拉的故事？（图片来源于网络）" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.49.png?w=446 446w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.49.png?resize=300%2C194 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.46.49.png?resize=230%2C150 230w" sizes="(max-width: 446px) 100vw, 446px" data-recalc-dims="1"><p>试问有几个人知道考拉的故事？（图片来源于网络）</p></div>
-<p>我们此刻的小确幸，面对国家暴力机器的时候脆弱得不能再脆弱。我们还拥有它，是因为暴力机器还没盯上你我，一旦机器启动，我们便无力抵抗，只能在车轮底下化作共和国宏伟叙事的一粒尘埃。<strong><span>主动权在它，不在我们。</span></strong></p>
-<p>然后许同学说</p>
-<blockquote><p><strong>你不必非得在别人的国土上，成为一个非常优秀的个体，才能够被尊重。你就踏踏实实地做一个哪怕普普通通的中国人，也会被善待。</strong></p></blockquote>
-<p>许同学，你说出这句话的时候，真是如此相信的吗？</p>
-<p><strong>若批评无自由，则赞美无意义</strong></p>
-<p>也许有人会说，起码中国不至于和叙利亚一样陷入战乱，这难道不好吗？</p>
-<p>我的回答是：这挺好。只是我想问，<span>仅仅是活得比叙利亚人民好，就值得我们无视掉其他的不义吗？</span></p>
-<p>为许同学辩护的人也许会说，她只是说出了中国政府做得好的地方，不意味着她赞同政府的其他行为。我理解这种辩解，但难以接受。<span><strong>因为在一个缺乏反对意见的舞台上，这种赤裸裸的赞美，就是对不义和不公的站台。</strong></span></p>
-<p>早些时候，这个节目的编导曾经联系过我，问我是否有兴趣参加这个节目。因为我是辩手出身，她建议我可以做一名「观点型选手」。只是在和编导沟通的过程当中，我的许多观点被告知<span>「不适合上电视」「可能播不了」「会被剪掉」</span>。我的编导极其耐心，前后与我沟通数次，试图挖掘出我愿意谈论、又适合上电视的观点和价值观，只是最终我们没能做到<span>（当然，最终没能上成节目，也有我自身能力的问题）</span>。</p>
-<p>许同学赞美国家的演讲可以在电视上顺利播出，有无数官媒党媒为其转发点赞，而我只是想对现状做一些批评，这样的企图却只能胎死腹中。「若批评无自由，则赞美无意义」，这句哲言早就对一边倒的歌功颂德做出了最精准的评判。如今有人拿着「许同学也有赞美国家和政府的权利」来为这个演讲辩解，未免过于虚伪。若是舞台上大家能自由发言，那叫观点的碰撞，<span><strong>若是只许赞美不许批评，那选择走上台唱赞歌的，就是选择为不公背书的立场。</strong></span></p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-%E4%B8%8B%E5%8D%888.48.10.png?resize=573%2C419" alt="Screen Shot 2016-07-19 at 下午8.48.10" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.48.10.png?w=573 573w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-19-at-下午8.48.10.png?resize=300%2C219 300w" sizes="(max-width: 573px) 100vw, 573px" data-recalc-dims="1"></p>
-<p>聪明如她，不会不懂这个道理；履历丰富如她，可选择的立场说辞亦有很多。最终她走上台，做出这个演讲，便是主动选择了粉饰太平的立场。不管有意、无意，结果便是如此。</p>
-<p>所以我，发自内心的讨厌这个演讲。</p>
-<p><strong>我所理解的「知识分子的责任」</strong></p>
-<p>几年前，我和我的父亲有过一次争论。我在吃饭时说起中国驻外使领馆的诸多不是（欢迎各位自行谷歌，海外的同胞可去当地使领馆亲身体验），他特别生气。我那年近六十的父亲认为，哪怕他们确实做得不好，也不应该如此批评，应该体谅。我明白这种「朴素」的立场，毕竟那个年代过来的人，「你们要体谅/理解政府」是常常听到的说辞。但是作为一个在国外接受教育、在西方社会生活过的我来说，这句话却无法成立。</p>
-<p><strong><span>政府是必要的「恶」，这是我所相信的「朴素」真理。</span></strong>国家的成立，是为了确保人民的自由之权利得以更好实施，所以我们愿意渡让一部分权利、授予政府进行统治的权力。倘若政府的所做作为偏离了这最初的目的，我们便要批评它、督促它，确保我们的政府行走在正确的道路上。</p>
-<p>一个普通人，可以不去细思政府运作背后的道理，不用去理解政治的道德，但一个知识分子，却不得不对政府时刻保持警惕。被滥用的权力必然导致灾难的发生，所以不仅要有限制政府权力的制度，也要有人时刻盯着权力的运用与实施。<span><strong>如果连知识分子们都对政府谄媚、大唱颂歌，对政府的过失或暴行睁一只眼闭一只眼、包容了事，那我们要怎么期待所谓政治清明、国家繁荣？</strong></span></p>
-<p>许同学一路从南外走到清华走到哈佛，是这个国家最幸运的1%。我也还算幸运，一路从一个农村小学走到南半球最古老的大学。相比那些苦苦挣扎在生存线上的同胞，我们有机会读这么多书、见识一个更辽阔的世界，便有了更大的能力可以去做一些他们完成不了的事。虽然我离「知识分子」四个字还有十万八千里的距离，但这不妨碍我以此要求自己。</p>
-<p><span>人活一生，我希望可以更有挑战一些、也更有担当一些。</span></p>
-<p>写这么多，不是要用道德绑架许同学，逼迫她同意我的观点，<span><strong>毕竟这种野蛮的要挟是爱国小粉红们的专利，我做不来这么下作的事情。</strong></span>我只是讨厌这演讲里散发出来的谄媚气息，不愿意对这种声音坐视不理。百无一用是书生，既然我上不了电视去当反贼，那就用笔下文章战斗吧。</p>
-<p>苟利国家生死以，岂因祸福避趋之。</p>
-<p>I’m 亦可赛艇!</p>
-<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%80%E5%8F%AA%E5%8F%AB%E5%A4%A9%E7%9C%9F%E7%9A%84%E9%87%91%E6%AF%9B-%E6%88%91%E7%9C%BC%E4%B8%AD%E7%9A%84%E5%93%88%E4%BD%9B%E5%A5%B3%E5%AD%A9%E6%BC%94%E8%AE%B2%EF%BC%9A%E7%94%A8%E5%BF%83/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%93%88%E4%BD%9B%E5%A5%B3%E7%94%9F%E8%AE%B8%E5%90%89%E5%A6%82/?category=18271" rel="tag">哈佛女生许吉如</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AE%B8%E5%90%89%E5%A6%82/?category=18271" rel="tag">许吉如</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%89%A5%E6%B4%8B%E8%91%B1-%E7%88%B1%E5%9B%BD%E9%9D%92%E5%B9%B4%E8%B5%B5%E5%A4%A7%E9%BE%99%E8%A2%AB%E6%89%93%E4%BA%8B%E4%BB%B6-%E6%B2%B3%E5%8C%97%E4%B9%90%E4%BA%AD%E6%8A%B5/" target="cdt-mirror">剥洋葱 | “爱国青年”赵大龙被打事件 河北乐亭抵制肯德基背后</a>
-</h2>
-<p><div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?resize=550%2C359" alt="19日一早，乐亭肯德基门庭冷落。新京报记者杨静茹 摄" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?resize=300%2C196 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640BM9UCIUN.jpg?resize=230%2C150 230w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>19日一早，乐亭肯德基门庭冷落。新京报记者杨静茹 摄</p></div>
-<p>文｜新京报记者唐爱琳 杨静茹 实习生付子洋 宋佳<br>
-编辑 | 苏晓明</p>
-<p>►“想起来就生气，我就是他们的牺牲品。”</p>
-<p>坐在北京西站的地上，提起在肯德基门口拉横幅的人群，赵大龙难掩气愤。他的嘴角还肿着，左眼仍有青紫，右手手臂内侧有一块不大不小的乌青。</p>
-<p>7月17日上午，河北唐山乐亭县有部分民众围堵肯德基店，并打出横幅“你吃的是美国的肯德基，丢的是咱老祖宗的脸”。</p>
-<p>随后，赵大龙连发了两条视频质疑此行为，认为爱国要理性，视频里，他不断对那些围堵者说着脏话。很快，他就被几个人打了，赵大龙认出，其中三个就是围堵肯德基的人。</p>
-<p>其中打人者之一李亮（化名）在接受剥洋葱采访时承认，他们去了三四个人，“就是肢体接触，打了两巴掌两拳头，心里有数，觉得比较遗憾。”警方找他谈了话，对他进行了批评教育。</p>
-<p>39岁的李亮也是此次乐亭抵制肯德基事件的最先发起者。</p>
-<p>他说，他做这件事，一不为了出名，二不为了利益，只是为了呼吁呼吁大伙有爱国的意识，没有任何组织参与进来。“没想到能有这么大的轰动。”</p>
-<p>据媒体报道，包括湖南长沙、郴州、浙江杭州、浦江县、江苏扬州、连云港、泗洪、山东临沂、安徽滁州、广德、宁国等，全国至少11个市县发生了抵制肯德基事件。</p>
-<p><strong>拉国旗、唱国歌、砸手机</strong></p>
-<p>一个网络上广为流传的视频中，一名河北口音的男子在肯德基门前拦住了三名青年男子，问三人是否知道南海裁决案，一名白衣少年点头后，这位男子随后表示肯德基是美国货，吃肯德基就是给美国“造炮弹”，劝三名青年“像个中国老爷们儿”，这三名青年面面相觑，最终在其劝说下转身离开。</p>
-<p>视频中劝说青年男子离去的人便是李亮。</p>
-<p>他向剥洋葱介绍，7月16日，抵制肯德基活动的只有他自己，他在肯德基门口劝顾客——“能不吃就别吃了。”</p>
-<p>但后来，越来越多的人进入了队伍。“他们买了国旗，唱国歌。”李亮也拉出了那个“你吃的是美国的肯德基，丢的是咱老祖宗的脸”的横幅。</p>
-<p>多名目击者告诉剥洋葱，17号，人多起来，门口插了三面大国旗，好多人手里拿着小国旗，“五六十个人的样子，一直站到路边，好多路过的人在那边看，拍照。” 年轻人也有，上岁数的人也有，还有一个参加过抗美援朝的70岁的老人在讲抗美援朝的事儿。</p>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640YP1Z4TD9.jpg?resize=550%2C434" alt="乐亭肯德基门店远景。新京报记者杨静茹 摄" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640YP1Z4TD9.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640YP1Z4TD9.jpg?resize=300%2C237 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>乐亭肯德基门店远景。新京报记者杨静茹 摄</p></div>
-<p>抵制者打着横幅标语，响应的人们都在横幅上签名写字，“横幅上名字都签满了”。直到晚上十点多人才都散去。</p>
-<p>“现场并没有暴力行为，只唱了国歌。”肯德基对面一家小卖部的店员说。</p>
-<p>李亮说，当时现场有几个年轻人，把自己的苹果手机拿过来砸了。</p>
-<p>17日下午，肯德基关门歇业，18日正常营业。</p>
-<p>18号上午，还有人零零散散的聚在门口，到下午，人陆续离开。</p>
-<p>“我一直对肯德基比较反感，我认为肯德基是比较有代表性的。”李亮说，他们都是最平凡的老百姓，他发起这个事情，完全出于爱国热情，“中国人很多时候，可以说比较麻木，没有人站出来说话。”</p>
-<p>李亮觉得自己没有违反治安管理条例，没有引起社会骚乱，是理性的爱国。</p>
-<p><strong>“人人当梁山好汉，那社会就坏了”</strong></p>
-<p>17日下午，一则视频在网上流传。视频中，赵大龙被人按在地上，脸紧紧贴在泥地上，一个穿着黑灰色T恤的男子将赵大龙的脸强行扭向“摄像机”。</p>
-<p>赵大龙一直没有说话，也没有反抗。</p>
-<p>当天下午2点，赵大龙突然接到一个电话，约他去村里一座桥边。对方没有说明缘由，只告诉他：“你来了就知道了”。</p>
-<p>赵大龙搭朋友的车前往。他一下车，就被从另外两辆车中出来的五六个人（人数双方说法不一，李亮称共4人）围住。动手前，他们只问了一句：“你是赵大龙吗？”</p>
-<p>赵大龙想逃，对方一下按住了赵大龙的脖子。紧接着他遭受了拳打脚踢，还有一位女性用高跟鞋踹他。赵大龙的手机也被对方拿出，删去了所有的微信聊天和视频记录后，摔在田里。</p>
-<p>整个过程持续了约20分钟。“我不能反抗，不然让人家看笑话，两个爱国的人在斗”，赵大龙对剥洋葱说，他觉得这是法治社会，打人者会受到应有的法律制裁。</p>
-<p>结束后，打人者开着两辆车离开。拥有一家修车铺的赵大龙清楚地记得，是两辆日本丰田车。</p>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640Z5ORHV50.jpg?resize=550%2C413" alt="赵大龙在北京西客站候车，他将搭车去往兰州。新京报记者唐爱琳 摄" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640Z5ORHV50.jpg?w=640 640w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640Z5ORHV50.jpg?resize=300%2C225 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>赵大龙在北京西客站候车，他将搭车去往兰州。新京报记者唐爱琳 摄</p></div>
-<p>赵大龙捡起地上的手机擦干净，发现还能用，便报了警，去派出所做了笔录。</p>
-<p>赵大龙向警察申辩，“我只是骂非理性爱国的行为，没有指名道姓，也没有违法，不过是看不过去发了两句牢骚。”</p>
-<p>17日上午，在修车铺闲来无事的赵大龙在微信群看到了围堵肯德基的视频，赵大龙很激动，觉得这样的行为有些无理取闹。</p>
-<p>“这简直给乐亭丢脸，到底是真爱国还是假爱国。”</p>
-<p>赵大龙拿起手机自己也录了一段，视频里，他裸着上半身，情绪激动，不断骂着脏话，为了对视频内容负责，还强调了自己是“姚家房子赵大龙”并说，“你找我就中了”。<br>
-赵大龙解释说，自己正直，情绪激动，文化水平不高难免语言粗糙。</p>
-<p>李亮对剥洋葱说，他在网上看到了赵大龙发的视频，非常气愤，他便召集人去了赵大龙的村子，把赵大龙约出，打了他。</p>
-<p>接受采访时，赵大龙仍有些激动，他觉得如果根据是否吃肯德基来评价爱国与否，那他一定是最爱国的。<br>
-活到35岁了，赵大龙从没有吃过肯德基，也不清楚里面究竟卖些什么，不过他相信，肯德基在中国已经本土化了。</p>
-<p>“你要相信国家，相信领导人，这样做只能制造麻烦。如果人人都不理性，当梁山好汉，那社会就坏了。爱国无罪不能成为违法行为的借口。”</p>
-<p>赵大龙认为，围堵行为本身是违法的。不过如果有合法的抵制活动，他也愿意参加。</p>
-<p>“爱国是把自己的事情做好，把孩子教育好。国外有肯德基，我们可以自己创一个品牌。”</p>
-<p>他没有觉得发视频有何不妥，自认为一向耿直的赵大龙从来都是“看到不中的事就会说”。他也评价自己，正直、爱讲理。</p>
-<p>录完骂人的视频，他还录了一段，号召抵制美国货和日本货。“我也是一个有热血的中国人，外国人欺负咱们，我也会出去，抛头颅洒热血。”</p>
-<p><strong>爱国者赵大龙</strong></p>
-<p>赵大龙的家——姚家房子村距离乐亭县城五公里左右，一条运载货物的省道将村子分成东西两半，马路斜对过是赵大龙去年新开的汽车修理部。</p>
-<p>赵大龙出生在一个农民家庭，父亲当过兵，每天晚上都会看新闻联播。赵大龙也常跟父亲一起看，他喜欢看军事和国际新闻。</p>
-<p>受父亲影响，他曾报名服兵役，“保家卫国”。“男子汉不当兵，那人生还是个啥？”可是因为人中的位置有一道天生的伤疤，赵大龙被告知体检不合格，五官不正。</p>
-<p>赵大龙自小学五年级肄业便学做电焊，19岁那年打架，被以入室抢劫罪判刑了14年。之后在监狱里，减刑三次，坐了10年牢。出狱后，凭借监狱里习得的维修技能，赵大龙在村里开了修车铺。</p>
-<p>他总说，这10年他接受了党的教育。</p>
-<p>“思想上、对党的认识上，还有以后的人生，都有很大的触动。” 赵大龙对剥洋葱说。</p>
-<p>2008年北京奥运会，监狱组织学习观看。“我们的国家有那么大的力量”，赵大龙觉得非常振奋：“我虽然犯了罪，但我还是个中国人。”</p>
-<p>出狱后不久，他在网上看了电影《建党伟业》，电影结束时，他感动哭了。“那么多人为党牺牲，建党多么不容易。”他还喜欢看《南京！南京！》，《历史转折中的邓小平》，最喜欢的是一部讲述知青爱情故事的电影。</p>
-<p>艰难环境中的知青求学让赵大龙感慨：“应该好好上学，为国家出一份力，做有意义的事。可是自己没好好上学，成为了党的负担，现在接受了党的教育。”</p>
-<p>最近一次阅兵上的老兵和老共产党员，赵大龙心想“当不了兵，如果可以去边防我也会去守”；他也经常看中国长征火箭的发射，看到第一节火箭分离，总会感到振奋。</p>
-<p>姚元（化名）是赵大龙的发小，姚元印象里，赵大龙不是一个喜欢谈论政治的人，但是正直豪爽，比较有正义感，所以这次才会在网上公布自己的信息。</p>
-<p><strong>“一时爱国有什么难，关键要一辈子爱国”</strong></p>
-<p>李亮叫人打完赵大龙，回家洗了个澡，又回到肯德基门口。</p>
-<p>警方找他谈话，他认识到这件事是错误的。但他坚持认为，这不是个人恩怨，是“大非面前，肯定不能含糊。”</p>
-<p>7月17日在甘肃兰州打工的姚元看到了赵大龙被打的视频，内心很不平：“他说理性爱国，我觉得有一定道理，这添乱不是爱国。”</p>
-<p>17日晚上，姚元给赵大龙打电话，邀请他到西宁、甘肃住几天，“让他出来散散心吧。”</p>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640S407IWI6.jpg?resize=550%2C413" alt="640S407IWI6" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640S407IWI6.jpg?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640S407IWI6.jpg?resize=300%2C225 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>赵大龙的家。新京报记者杨静茹 摄</p></div>
-<p>赵大龙担心会被打人者报复，加之正好有朋友邀请，赵大龙决定出门散散心。临走前，他把妻子和2岁的女儿托付给亲戚照看。19日下午，他搭乘火车前往大西北。</p>
-<p>想起那群围堵肯德基的人，赵大龙还是很激动，他无法相信那群看热闹的人不知道围堵行为是违法的。</p>
-<p>但李亮并觉得违法，他觉得这是一次爱国宣传，而且觉得参与者行为比较理智。</p>
-<p>另外一位参与者向剥洋葱表达了同样的观点。他说，“每个人的想法都不一样，人人都有爱国的心，但是别人有别人爱国的方式，我有我爱国的方式。”</p>
-<p>这位参与者27岁，是李亮的好友，他也表示，此次活动没有策划和预谋。他回忆，当天下午有一个女士非常想吃的肯德基，来扯横幅，很多人就说她是汉奸，她就走了。</p>
-<p>“居然要我这个只受了党十年教育的人，来教导那些一辈子受党教育的。” 赵大龙对剥洋葱说，“一时爱国有什么难，关键要一辈子爱国。”</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%89%A5%E6%B4%8B%E8%91%B1-%E7%88%B1%E5%9B%BD%E9%9D%92%E5%B9%B4%E8%B5%B5%E5%A4%A7%E9%BE%99%E8%A2%AB%E6%89%93%E4%BA%8B%E4%BB%B6-%E6%B2%B3%E5%8C%97%E4%B9%90%E4%BA%AD%E6%8A%B5/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2/?category=18271" rel="tag">中国教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91/?category=18271" rel="tag">公民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%AF%E5%BE%B7%E5%9F%BA/?category=18271" rel="tag">肯德基</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%A0%B4%E7%A0%B4%E7%9A%84%E6%A1%A5%EF%BC%9A%E7%B2%BE%E8%87%B4%E7%9A%84%E7%88%B1%E5%9B%BD/" target="cdt-mirror">破破的桥：精致的爱国</a>
-</h2>
-<p><p>按以往的经验，反X情绪煽起来闹大以后（X可以是除俄国外任何国家），就该到降温时间了。原先搞煽动的帐号纷纷掉头维稳。</p>
-<p>这事应该蹭热点，但作为网络老手又非常厌倦。18年前，印尼排华，一批学生去了使馆区，当天晚上，政工干部把我等班长们叫过去，传达指示：爱国情绪值得肯定，但要理性爱国。什么是理性爱国？就是专心学习，专心工作。不要上街，政府会处理好这件事的。</p>
-<p>其实我知道他并不关心大家的学习，这学期我们有哪些课他都不知道。更不用说工作，谁失业了找他都没用。重点是后一句话，爱国有条隐蔽的红线，就是网 上嚷嚷可以，但绝不要当真了，玩真格的公共行动是不受欢迎的，那是僭越。我一直认为这条红线还是明说的好，并不是每个人理解力都很好，说实话，写煽动文章 相对容易，每回都能把大家挑逗得不要不要的，可到了降温的时候，文章就不好写了，很累，特考验写作功力。这很好理解，你吼着吼着突然怂掉了，让大声助威的 人怎么转弯？</p>
-<p>这几天降温文章集中发布，官方民间都有。我翻了少许，不够到位，还是老一套，比如围堵肯德基，很多人觉得不舒服，就污蔑这些年轻人是无脑闹事，这不 是事实。他们当然是有脑的。堵肯德基的门，拍摄就餐者，这并不是“热血上头”，他们在美国就不会这么做，因为警察会抓。他们围观拍照骚扰甚至砸玻璃，但并 不会砸掉自己拍照用的iPhone，有人用的是Android手机？那也没差，芯片是高通的操作系统是Google的，都是美国公司。</p>
-<p>还有很多公众号翻出当年用U型锁砸车的蔡洋，感慨他的无知和冲动。错啦，媒体没告诉你的是，那年西安反日上街砸车砸店放火，到处都是警车，而那些警 车全是日本车。“热血上头”的人群呼啦啦地绕过一辆接一辆日本产警车，就跟没看见一样，直奔市民的车和店而去。连韩国和香港的店都被连累砸了，警车没事 儿。你说蔡洋那么爱国，他会拿U型锁砸一辆丰田警车吗？我担保他不会，哪怕警车浑身上下写满了“日货”两个字，他也不会“无知和冲动”，如果是军车那就更 不会了，他只会说这军车省油又漂亮。</p>
-<p>我总是觉得，现在网上交流成本很高。一些人愿意看我的文章，是因为我说话直截了当。国家鼓励爱国，但这是有条件的。不要上街，万一忍不住了，别超过 三天，情况实在特殊的话，也千万别超过五天。老网民都知道，却不给新人传授经验，不好。爱国最推荐的方式就是在网上喷，用口水淹没敌人，比如荷兰海牙的仲 裁法院判了菲律宾递的案子，我们就喷死苹果和肯德基让他们见识一下。当然，口水到底有没有力量，除了要看攻击对象外，还要看权力愿不愿意出手。有共青团帮 忙发帖，赵薇就完蛋了。否则这些口水屁都不是，只能影响卖菲律宾香蕉的淘宝店主——放心，它们不会烂掉，只会换个产地标签卖给你们。同样的事情几个月前发 生在俄罗斯，禁止进口的土耳其水果，店主们换了个克罗地亚标签继续卖。</p>
-<p>现在真是内容创业的好时代。“一点都不能少”创造了微博转发记录，各路铁血帐号也蹭到了无数10万+。试想，几年前，anticnn还赚不到钱差点 关门呢。十几年前新疆划界时，你要想说什么“一点也不能少”，别说转发了，直接喝茶受教育去吧。要搁五十年前，送白龙尾岛加小半个北部湾，送白头山加鸭绿 江出海口的时候，你要是胆敢说什么“一点也不能少”，还不得牢底坐穿。我不愿意在此列举那少掉的一条条，一块块，一片片，很没意思，大家又不是不知道，只 是视而不见罢了。</p>
-<p>大家这两个月应该被朋友圈的新老谣言刷屏了吧：</p>
-<p>菲律宾急了，仲裁法院不敢判！</p>
-<p>六十多个国家支持中国立场！</p>
-<p>邓小平发话：菲律宾离中国也很近！</p>
-<p>中国发朋友圈，一点也不能少！俄国印度点赞！（这标题黑得都伸手不见五指了，可评论一片叫好）</p>
-<p>仲裁法庭法官居然全是日本人！</p>
-<p>不了解亚洲的欧洲法官能作出什么像样裁决？！</p>
-<p>腐败曝光，法官收了菲律宾的钱！</p>
-<p>中国南海演习，美国慌神了！</p>
-<p>激战告捷，中国击沉华盛顿号航母！</p>
-<p>……</p>
-<p>管理部门给网络和媒体立了很多规矩，什么造谣转500次拘留啊，造谣多了还拉上央视认罪呢。但所有人都明白，除了某些领域，其他地方随便怎么造谣都行。网民爽了，自己赚了，上头乐了，堪称人人得利。前几天网民造谣不力，官媒还得赤膊上阵。</p>
-<p>在这种日子，稍微像点样的自媒体都会对这个话题沉默，有些人养气功夫不好，修炼不够，比如我，前两天实在憋不住，说了两句。不是因为被这些信息骚扰。要避免这些信息对我来说很简单，把长辈们分个组，不看就行了。我不能忍受的是联合国中文官微在那里为这股潮流推波助澜：</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/56fc0caagw1f5zh3pnijbj20gm0ejtc8.jpg?resize=551%2C482" alt="56fc0caagw1f5zh3pnijbj20gm0ejtc8" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/56fc0caagw1f5zh3pnijbj20gm0ejtc8.jpg?w=598 598w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/56fc0caagw1f5zh3pnijbj20gm0ejtc8.jpg?resize=300%2C262 300w" sizes="(max-width: 551px) 100vw, 551px" data-recalc-dims="1"><br>
-联合国中文官微的谣言</p>
-<p>对这条微博，我回复说：</p>
-<p>今天是中文网络污染史上值得纪念的一天。联合国中文微博控号者暗示称 1.常设仲裁法院不是正规国际机构。2.1899年建立的常设仲裁法院是1922年建立的常设国际法院外包出去的莆田系。3.1913年建成的和平宫是建设者们为了预知9年后成立的国际法院建造的。</p>
-<p>联合国中文微博这段话里有几个错误，仲裁法院权威不次于国际法院，“莆田系”来指代仲裁法院不妥。和平宫系为仲裁法院建造，而非国际法院。两者都是 “租客”，国际法院和仲裁法院一样，每年都须缴纳款项，而并非什么“捐款”。之后它又发了几条莫名其妙的微博，什么仲裁法院不隶属联合国，和国际法院无关 等等（都是完全没有靶子的废话）。然而这一系列的微博，用意很明显，就是贬低仲裁法院，由联合国中文官微发表，匪夷所思。</p>
-<p>我发表那几条回复之后，当然炸锅了。跑过来骂几句的可以理解。但有些人非得写长文，说什么莆田系不代表不正规无信誉云云，瞪大眼睛，愣是装作看不见 充斥着“野鸡法院”、“草台班子”、“冒牌机构”的各种评论与媒体报道。对此我只能摇头，有话不肯直说，交流成本太高。还有些人反驳说，关键问题不在于法 院有没有权威，而是它到底能不能判，判了有没有效力。这些问题我不愿回答，媒体上专家们说得云山雾绕的，不用去听，你拿着海洋法公约仔细读一遍，都有很明 确的答案，真正的问题是，你愿不愿意接受这些答案。我相信问这些问题的人连判决都没有看过，他们只对表态感兴趣。</p>
-<p>有人觉得真伪不重要，大家就是图个乐子，贬低敌人，相互打气。反正国际法是个“软法”，无强制力，不执行就是废纸一张，武力才是一切。这话有正确的 地方，置之不理别人拿你没办法，但并不意味着没有“成本”。与几十年前不同，时代已经变了，新的国际秩序和规范逐步形成，使用武力的代价越来越大。我可以 预言一下：中国依然会选择谈判，谈判结果与判决结果不会有多大差异。</p>
-<p>联合国的中国政府雇员们写个微博，改点网页，配合一下宣传，有什么看不惯的呢？因为信息污染。中文网络上的信息污染已经很严重了，人的正确判断，建 立在准确信息之上。无知只能导致被煽动时的极度自负，与被现实击碎时的极度自卑。这是中国几十年来吃过无数亏之后的金玉良言。以前，微博上还有各国严肃媒 体的中文版，给大家提供参考，现在删的删封的封，所剩无几。以前，凤凰卫视还能提供一些过线的资讯，现在已经自我审查到与其它门户与电视台毫无二致。原本 它们还能起到一些破除信息污染的作用，现在都被舆论一律的追求压倒了。现在，联合国的中方人员也这么干，中文网络还剩几分可信信息呢？</p>
-<p>目前的网络氛围，已经糟糕到连今日头条这个著名的谣言集散地的管理人员都发文表示担忧的地步。自媒体选择战场，不停投喂假消息，吸引那些期待天天被 假消息喂饱的粉丝，这些粉丝带来的利益又令自媒体欲罢不能，真消息不能报，怕触怒粉丝，假消息喂得越多越停不下来，如同吸毒一般。这深刻诠释了什么叫自欺 欺人、饮鸩止渴。有些人觉得，平头老百姓，信谣无所谓。只要能制定和执行国家政策的高层不信就行了嘛，他们还有内参呢。其实，正好相反，高层掌权者同样是 信息污染的重要受害者。这个今后再专文详述。</p>
-<p>《走向共和》中，慈禧看完义和团的神功表演，感慨“民气可用”。“刀枪不入是假的，可那一条条精壮的汉子是真的呀”。她完全没有预料到，满清官方提 携、鼓励与默许这群谣言神棍活动，会对社会造成有多大的危害。朝廷奏折是假的，社会舆论是假的，连人们的态度都是假的。个个喊着“扶清灭洋”，实则男盗女 娼。演习时刀枪不入，上阵一溃千里。汉子们再精壮又有什么用呢？在这个大舞台下，每个人都是精致的爱国者。</p>
-<hr><p><small>© 正能量 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a>, get_post_time('Y'). |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%A0%B4%E7%A0%B4%E7%9A%84%E6%A1%A5%EF%BC%9A%E7%B2%BE%E8%87%B4%E7%9A%84%E7%88%B1%E5%9B%BD/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%89%E6%97%A8%E7%88%B1%E5%9B%BD/?category=18271" rel="tag">奉旨爱国</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -960,7 +911,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%89%E6%97%A8
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3nw6kcmyopsns.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -970,5 +921,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%89%E6%97%A8
                 <td></td>
                 
         
-        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
 </table>
