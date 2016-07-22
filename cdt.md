@@ -21,9 +21,37 @@
                 <td></td>
                 
         
-        <td><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%AD%E6%96%B0%E7%BD%91-%E6%B5%99%E6%B1%9F%E4%B8%80%E7%BD%91%E6%B0%91%E4%BC%A0%E6%92%AD%E6%B6%89g20%E6%9D%AD%E5%B7%9E%E5%B3%B0%E4%BC%9A%E8%B0%A3%E8%A8%80%E5%B7%B2%E8%A2%AB%E8%AD%A6%E6%96%B9/" target="cdt-mirror">中新网 | 浙江一网民传播涉G20杭州峰会谣言被警方查处</a>
+</h2>
+<p><p>中新网台州7月20日电(记者 何蒋勇)20日，记者从浙江省台州市椒江区公安分局获悉，7月19日，椒江一网民因在网络上制造传播涉G20杭州峰会的虚假信息，在网络上造成恶劣影响被该局查处。</p>
+<p>7月10日9时54分，椒江网民郭某以网名“瓶子”在其QQ空间发表了题为《杭州，为你羞耻》的文章，其中多处失实，如“安保民警补贴十万元”“政府项目抛弃招投标的法律程序”等均为子虚乌有，捏造数据、散布谣言。</p>
+<p>文章发布后，迅速在QQ空间、微信朋友圈等渠道传播，阅读量高达6万。郭某意识到事态的严重性，随即自行删除了QQ空间的文章，但在网上已经造成了恶劣影响。</p>
+<p>椒江公安分局发现此情况后，迅速介入调查。郭某承认《杭州，为你羞耻》为其原创所发，并对自己一时糊涂发布谣言的行为感到万分后悔。</p>
+<p>目前，郭某因虚构事实扰乱公共秩序，根据《中华人民共和国治安管理处罚法》的规定，被处以行政拘留十日的处罚。(完)</p>
+<p><strong>以下为该帖全文：</strong></p>
+<p>杭州，为你羞耻</p>
+<p>今年没有去过美丽的杭州，但常常听到杭州的新闻。要举办G20峰会了，所有街道全部翻建了，屋顶全部亮化了，商店全部美化了。还有更加惊人的，政府给会场周边每户一万元，叫他们会议期间都出去旅游；想必周边单位一律放假，学校一律停课。</p>
+<p>消息不断传来。有在杭州做生意的老乡，回家了，因为会场周边所有商场市场都要关门，方圆几十公里的企业工厂都早早停工。全省各地大量的警力于7月初就调集到杭州，听说每个参加保卫的警察会补贴十万元，简直不敢相信。当然，杭州是不能随便进去了。还有很多事情，我们不得而知。</p>
+<p>听到的每个工程的花费金额，都是天文数字，足以让人瞠目结舌，动辄几千万，几个亿。杭州有钱，中国真有钱。杭州真漂亮，漂亮得满城脂粉，浓妆艳抹，挤眉弄眼。中国有钱，有钱得让人零度心寒，让人要破口大骂。据说一共预算1600亿元，而2015年杭州市财政收入仅有2238.75亿元，浙江省也只有4810亿元。不禁要问，这么多钱，是否可以直接再造一个杭州？为这几天的会议，花去杭州市一年财政收入的70%，是否值得，是否应该？</p>
+<p>特权，在中国从来不是新鲜事。但大家在习以为常的同时，总是心存质疑。全国节假日放假一天，都要国务院发文件，春节也只放三天，现在倒好，一放就是十天左右。一有巨大灾难，便要全国各地捐款，还要设立5.15慈善日，每年强制性捐款，现在倒好，一掷几千亿元。中国为官者一向花公款如流水，这次更加堂而皇之，变本加厉。听说为了赶进度，好多项目完全抛弃了招投标的法律程序，这是多么草率，简直是不负责任，胡作非为，这将滋生多大的贪污腐败，是否有人在担心秋后算帐？谁有这样的特权，谁赋予了如此特权，任意凌驾于法律之上，完全无视纳税人的存在？</p>
+<p>为什么就不能办一场常态的大会？非要如此的兴师动众，倾其所有？本届国家领导人不是大力倡导勤俭节约吗？杭州这种做法不是南辕北辙、背道而驰吗？杭州到底怕什么？求什么？又掩盖什么？好比一个纯情秀丽的女子，好端端被整成了搔首弄姿的风尘女郎；一个人声鼎沸的繁华都市，好端端被整成了一座空城。素颜怎么了？杭州的素颜，人间天堂，举世无双，是全国人的骄傲，难道还不够美吗？还不够自信吗？实在是小题大作，弄巧成拙。</p>
+<p>杭州一片崭新，是好事吗？看到的，只是人为恶俗矫情的修饰；失去的，恰恰是一座城市的历史和文化；装扮的，只是肤浅的媚俗；丢掉的，恰恰是深厚的底蕴。周边好大范围都人去屋空，冷清寂寥，只有一批一批的警察，老外会不会被吓到？世界会不会惊讶？如果国际友人想逛一下商场，买一件精美礼物，尝一回特色小吃，和中国百姓聊一聊天，如何才能实现愿望？</p>
+<p>都说为了形象，形象如果没有真实，失去自然，还有意义吗？都说为了安全，难道周边居民和商家都是恐怖分子的嫌疑吗？有的地方学校里每个教室都要安上监控，这和G20有一毛关系吗？社会治安有这么恐怖吗？执政者就这么不踏实吗？</p>
+<p>如果一场大会的举办，都要以扰民为代价，或者直接以国际会议的名义，粗暴蛮横地扰民，完全打乱大家正常的工作生活，改变每天正常的社会秩序，那么大会没有开始，就已经失败了。有一句从小教育的话，祖国的利益高于一切，其实这句话隐含了另一句，即平民的利益一文不值。这是一个城市的悲哀，更是一个国家的悲哀。</p>
+<p>足够底气的人，不必在听说客人要来之时惊慌。内心真诚的人，不必在客人到来之前伪装。朋友相待的人，不必先于客人赶走自己的家人。草木皆兵，风声鹤唳，再戴上涂脂抹粉的面具，这哪里是什么待客之道，这分明是如临大敌。</p>
+<p>杭州，你为什么就不能以素颜，以平常心，坦坦荡荡地迎接世界？</p>
+<p>（注：本文批评的并不只有杭州！！！！是整个风气）</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%AD%E6%96%B0%E7%BD%91-%E6%B5%99%E6%B1%9F%E4%B8%80%E7%BD%91%E6%B0%91%E4%BC%A0%E6%92%AD%E6%B6%89g20%E6%9D%AD%E5%B7%9E%E5%B3%B0%E4%BC%9A%E8%B0%A3%E8%A8%80%E5%B7%B2%E8%A2%AB%E8%AD%A6%E6%96%B9/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/g20%E5%B3%B0%E4%BC%9A/?category=18271" rel="tag">G20峰会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%9E%E5%90%8D%E5%88%B6/?category=18271" rel="tag">实名制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BF%AB%E9%80%92/?category=18271" rel="tag">快递</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%AD%E5%B7%9Eg20/?category=18271" rel="tag">杭州G20</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3-%E8%94%A1%E8%8B%B1%E6%96%87%EF%BC%9A%E4%B8%8D%E4%BC%9A%E8%BF%9D%E8%83%8C%E6%B0%91%E6%84%8F%E6%8E%A5%E5%8F%97%E5%AF%B9%E5%B2%B8%E7%9A%84%E6%9D%A1%E4%BB%B6/" target="cdt-mirror">美国之音 | 蔡英文：不会违背民意接受对岸的条件</a>
 </h2>
 <p><div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s.jpg?resize=610%2C436" alt="3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s.jpg?w=610 610w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3B88CE27-C775-4922-8374-FC6287E6DBC7_w610_r0_s.jpg?resize=300%2C214 300w" sizes="(max-width: 610px) 100vw, 610px" data-recalc-dims="1"><p>台湾总统蔡英文7月21日在总统府接受了华盛顿邮报资深副主编韦茅斯的专访（台湾总统府提供）</p></div>
@@ -312,7 +340,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%AE%AA%E6%B3%95/?category=18271" rel="tag">中国宪法</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E7%A4%BE%E4%BC%9A/?category=18271" rel="tag">中国社会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BC%A0%E7%BB%9F/?category=18271" rel="tag">传统</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BD%93%E5%88%B6/?category=18271" rel="tag">体制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BF%A1%E4%BB%B0/?category=18271" rel="tag">信仰</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91%E6%9D%83%E5%88%A9/?category=18271" rel="tag">公民权利</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%B6%E5%BA%A6%E5%BB%BA%E8%AE%BE/?category=18271" rel="tag">制度建设</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%A6%E8%80%85/?category=18271" rel="tag">学者</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%AA%E6%94%BF/?category=18271" rel="tag">宪政</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%A0%E5%8D%83%E5%B8%86/?category=18271" rel="tag">张千帆</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/?category=18271" rel="tag">新闻自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%83%E5%88%A9%E6%84%8F%E8%AF%86/?category=18271" rel="tag">权利意识</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%83%E5%88%A9%E8%AF%9D%E8%AF%AD/?category=18271" rel="tag">权利话语</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E7%94%B1%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">自由主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%95%A6%E4%BC%A6%E6%94%BF%E7%BB%8F%E5%AD%A6%E9%99%A2%EF%BD%9C%E7%BB%9F%E6%B2%BB%E8%80%85%E4%BD%95%E6%97%B6%E6%94%BE%E5%BC%83%E6%9D%83%E5%8A%9B%EF%BC%9F/" target="cdt-mirror">敦伦政经学院｜统治者何时放弃权力？</a>
 </h2>
@@ -856,50 +884,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%AD%E7%BA%A2%E7%BD%91-%E3%80%90%E7%BB%84%E5%9B%BE%E3%80%91%E8%B0%81%E5%8F%82%E5%8A%A0%E4%BA%86%E5%8F%B6%E9%80%89%E5%AE%81%E7%9A%84%E9%81%97%E4%BD%93%E5%91%8A%E5%88%AB/" target="cdt-mirror">中红网 | 【组图】谁参加了叶选宁的遗体告别</a>
-</h2>
-<p><div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=600%2C388" alt="1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=300%2C194 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1-41.jpg?resize=230%2C150 230w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>2016年7月14日，叶选宁遗体告别在广州银河殡仪馆白云厅举行。（中红网李学叶摄）</p></div>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2.jpg?resize=600%2C397" alt="2" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/2.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>习近平、张德江、刘云山等送来花圈。（中红网李学叶摄）</p></div>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3.jpg?resize=600%2C410" alt="3" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3.jpg?resize=300%2C205 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>李克强、俞正声、王岐山、江泽民等送来花圈。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/4.jpg?resize=600%2C428" alt="4" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/4.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/4.jpg?resize=300%2C214 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>张高丽、胡锦涛等送来花圈。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/5.jpg?resize=600%2C409" alt="5" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/5.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/5.jpg?resize=300%2C205 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>广东省有关领导同志、部队方面领导同志、全国人大有关领导同志等参加叶选宁遗体告别。右起：刘源、朱小丹、胡春华、吴昌德、刘亚洲、习远平、魏亮。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?resize=600%2C388" alt="6" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?resize=300%2C194 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/6.jpg?resize=230%2C150 230w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>广东省有关领导同志、部队方面领导同志、全国人大有关领导同志等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/7.jpg?resize=600%2C437" alt="7" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/7.jpg?w=600 600w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/7.jpg?resize=300%2C219 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新与叶选宁之妻钱铃戈握手问候。（中红网李学叶摄）</p></div>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/8.jpg?resize=600%2C415" alt="8" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/8.jpg?w=600 600w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/8.jpg?resize=300%2C208 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新（左一）、杨尚昆之子杨邵明（右二）、粟裕之子粟戎生（左三）、王震之子王之（右一）等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9.jpg?resize=600%2C404" alt="9" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9.jpg?resize=300%2C202 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>董必武之女董良翬（左一）、女婿张力理（左二）与毛泽东侄子毛远新（右一）交谈。（中红网李学叶摄）</p></div>
-<p>中红网广东广州2016年7月16日电（李学叶）79岁的叶选宁7月10日1时10分在广州逝世。这则叶选宁离世的消息先是在几位熟悉他的革命后代的微信朋友圈传播，之后网络媒体陆续报道。</p>
-<p>7月14日，叶选宁遗体告别在广州银河殡仪馆白云厅举行，哪些人参加了叶选宁的遗体告别？</p>
-<p>14日上午9时左右，广州银河殡仪馆白云厅外站满了人，渐渐排起了长长的队伍，他们都是前来为叶选宁送别的。</p>
-<p>白云厅内叶选宁同志的遗像掩映在鲜花翠柏之中，遗像是那张叶选宁左手持烟斗的照片。一位前来参加遗体告别的朋友说，叶选宁爱收藏烟斗，我曾经也送给他烟斗。</p>
-<p>叶选宁同志的遗像两侧摆放着习近平、李克强、张德江、俞正声、刘云山、王岐山、张高丽七位中央政治局常委和原总书记江泽民、胡锦涛，现任中央政治局委员马凯、刘延东、许其亮、汪洋、范长龙、胡春华等，原总理李鹏、朱镕基、温家宝，以及退休常委李岚清、李瑞环、吴官正和老一辈无产阶级革命家习仲勋夫人齐心等送来的花圈。还有中央军委办公厅、军委政治工作部、海军、空军、广东省政府、广东省人大常委会等有关单位送来的花圈。</p>
-<p>10时左右，胡春华、朱小丹、黄龙云、王荣等广东省有关领导同志，吴昌德、刘亚洲、魏亮等部队方面领导同志，黄华华、欧广源、刘源、林树森等全国人大、全国政协有关方面领导同志和老同志李荣融、李灏来到遗体告别厅。</p>
-<p>他们在叶选宁同志的遗体前肃立默哀，向叶选宁同志的遗体三鞠躬，并与叶选宁之妻钱铃戈等亲属一一握手，表示慰问。</p>
-<p>参加遗体告别的人群中还有毛泽东侄子毛远新、毛泽东外孙孔继宁、杨尚昆之子杨邵明、习仲勋之子习远平、董必武之女董良翬、谢觉哉之子谢飘、贺龙之女贺晓明、粟裕之子粟戎生、王震之子王之、傅钟之子傅晓钟、郭沫若之女郭庶英等叶选宁生前好友和家乡代表。</p>
-<p>中国佛教协会副会长释永信也站在人群中。</p>
-<p>董必武之女董良翬说，跟选宁家是世交，我哥哥跟他也很熟悉，上学的时候他们在一起踢足球，但是由于身体原因他不能过来，我代表家人来吊唁。</p>
-<p>叶选宁1938年9月17日出生于香港，广东梅县雁洋人。幼儿时，母亲将他送回湖南湘乡荷塘乡外公家抚养。1950年3月随父母迁至北京，先后就读于北京师大附中二部、师大二附中、一零一中学。1956年7月应征入伍，并进入军委大连俄专学习俄文，准备派到乌克兰哈尔科夫炮兵雷达工程学院学习。1957年12月奉派考入哈尔滨军事工程学院，后转入同属国防科工委系统的北京工业学院学习。“文化大革命”期间，在一次往粉碎机里送料时，右臂不幸被卷入机器致伤残。</p>
-<p>右臂伤残后叶选宁练得一手左手书法。叶选宁生前在荣宝斋大厦举行习字展，自序中写道，我妈妈的一家，无论男女老幼，都写得一手好字。所以，我也喜欢写字，希望自己的字能写好。</p>
-<p>董良翬说：“在这批子弟里面作为书法来讲，他是首屈一指的，他是真正的写出艺术来的，他的最过人之处在于他是用左手写出来的，30几岁以后才开始左手写字，从左手开始写字变成书法家，这个难度实在是太大了。”</p>
-<p>叶选宁1983年12月任原总政治部某部副部长，1988年9月被授予少将军衔，1990年10月任原总政治部某部部长。1992年6月当选中国共产党第十四次全国代表大会代表，1993年2月当选中国人民政治协商会议第八届全国委员会委员，1998年3月当选中国人民政治协商会议第九届全国委员会常委。</p>
-<p>叶选宁是共产党优秀党员，忠诚的共产主义战士，军队优秀政治工作者。除此之外，有人还说革命后代也视叶选宁为精神领袖，但几位熟悉叶选宁的革命后代表示这样的说法不妥当。</p>
-<p>谢觉哉之子谢飘跟叶选宁在一零一中学是同学。谢飘说：“我们不是一个班级，但是那时候学生比较少，所以学校的学生都是同学，都比较熟悉，选宁这个人很聪明、有才气。”</p>
-<p>同为革命后代的吕彤羽也说，父亲吕正操将军曾开玩笑说选宁比鬼谷子还鬼，这是对他聪明和作用的恰当评价。</p>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/10.jpg?resize=600%2C397" alt="10" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/10.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/10.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>谢觉哉之子谢飘（右一）、粟裕之子粟戎生（左二）、王震之子王之（左一）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/11.jpg?resize=600%2C432" alt="11" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/11.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/11.jpg?resize=300%2C216 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>贺龙之女贺晓明（左）等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12.jpg?resize=600%2C397" alt="12" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>郭沫若之女郭庶英（左）与董必武之女董良翬（右）、女婿张力理（中）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/13.jpg?resize=600%2C464" alt="13" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/13.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/13.jpg?resize=300%2C232 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>叶选宁之妻钱铃戈（左）、叶剑英之女叶向真（右）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14.jpg?resize=600%2C397" alt="14" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/14.jpg?resize=300%2C199 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新（左）、谢觉哉之子谢飘（右）参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/15.jpg?resize=600%2C414" alt="15" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/15.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/15.jpg?resize=300%2C207 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>中国佛教协会副会长释永信等参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/16.jpg?resize=600%2C405" alt="16" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/16.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/16.jpg?resize=300%2C203 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>左起：董良翬、张力理、谢飘、徐兰田、吴润泽、张晨光参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/17.jpg?resize=600%2C421" alt="17" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/17.jpg?w=600 600w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/17.jpg?resize=300%2C211 300w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>毛泽东侄子毛远新、山东樊明维参加叶选宁遗体告别。（中红网李学叶摄）</p></div>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E4%B8%AD%E7%BA%A2%E7%BD%91-%E3%80%90%E7%BB%84%E5%9B%BE%E3%80%91%E8%B0%81%E5%8F%82%E5%8A%A0%E4%BA%86%E5%8F%B6%E9%80%89%E5%AE%81%E7%9A%84%E9%81%97%E4%BD%93%E5%91%8A%E5%88%AB/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A/?category=18271" rel="tag">中国共产党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B6%E9%80%89%E5%AE%81/?category=18271" rel="tag">叶选宁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%A2%E4%B8%89%E4%BB%A3/?category=18271" rel="tag">红三代</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BA%A2%E4%BA%8C%E4%BB%A3/?category=18271" rel="tag">红二代</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%A9%E5%91%BD%E5%90%8E%E4%BB%A3/?category=18271" rel="tag">革命后代</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -911,7 +895,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1rajlu05raxl4.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -921,5 +905,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
 </table>
