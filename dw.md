@@ -41,7 +41,7 @@
 
 </p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUVR?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">挪威悼念五年前恐袭遇难者</a>
 </h2>
@@ -628,7 +628,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUH4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点： 风险伙伴土耳其</a>
 </h2>
