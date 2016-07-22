@@ -17,6 +17,46 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JU22?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共加紧“强拆”？色达佛学院僧舍遭毁</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）总部设在伦敦的自由西藏（Free Tibet）周四（7月21日）报告称，四川省甘孜藏族自治州色达县当地政府领导的一个工作组已开始对该县洛若乡一个藏传佛学院僧舍区的拆迁行动，并于当天早上将僧舍区内的修行者逐出。</p>
+<p>
+有多个西藏流亡团体表示，中共当局早在上月就曾下达一个针对色达县洛若乡喇荣五明佛学院的"整顿清理"告示，要求在2017年10月前将学院僧众人数控制在5000左右。至今年11月前还将开除2000多名学员，其中包括僧尼和居士。当局给出的理由是学院人满为患。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19420014/18822976" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18822976_401,00.jpg" alt="Tibet Buddhistisches Lehrinstitut Larung Wuming" title="资料图片：学院的僧众"></a>
+<p>资料图片：学院的僧众</p>
+</div> <p>
+成立于1980年的喇荣五明佛学院吸引成千上万僧尼在这里进行长期和短期学习。整个僧舍区是一片褐红色的小木屋。学员就居住在这里。</p>
+<p>
+实际上，早在2001年中共当局就开始拆除学院的部分僧舍，当时曾有两千多间僧舍遭拆。甚至早在1999年，政府就下达过相关"治理整顿"文件。</p>
+<p>
+自由亚洲电台引述藏人作家唯色的一个采访称，2001年的那次拆迁持续了一周多。当时，解放军进驻学院附近的乡村。拆除僧舍时，工作组和干部们播放流行歌曲。与此对应的是悲痛的尼姑跪在一旁痛哭。据称，当时还有一名尼姑自杀。</p>
+<p>
+预计未来几年喇荣五明佛学院遭遇的"拆除减员"情况还将更为严重。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19420014/18825589" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,18825589_401,00.jpg" alt="Tibet Buddhistisches Lehrinstitut Larung Wuming" title="资料图片：洛若乡位于海拔四千米的地方。去距离此地最近的大城市也要一天的时间。 "></a>
+<p>资料图片：洛若乡位于海拔四千米的地方。去距离此地最近的大城市也要一天的时间。 </p>
+</div> <p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JU20?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">正式接受提名的特朗普主张"美国主义"</a>
 </h2>
 <p>
@@ -72,7 +112,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTy1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">紧急状态令后土耳其再公布新举措</a>
 </h2>
@@ -107,7 +147,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：不出预料的裁决</a>
 </h2>
@@ -1096,180 +1136,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSpw?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">英新首相访德："分手"后依旧是朋友</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在新闻发布会上，特里莎·梅表示："我认为，站在这里的两名女性非常重要，她们说：现在我们要开始工作了，我们希望英国和德国公民能得到最大的收益。"默克尔只用了一个词来表达对来客的好感"没错！"</p>
-<p>
-梅在发布会上公开表示，不会在2016年底前提出离开欧盟的要求。她说，英国退欧的准备过程需要"认真和细致的工作"。她还补充说到，英国愿同德国保持紧密的贸易、经济和安全联系，德国是英国"重要的合作伙伴和特殊的朋友。"</p>
-<p>
-默克尔展现了耐心，她说英国政府需要时间发展出一个谈判立场，这"完全可以理解"。而"英国在递交申请时能拥有一个明确的谈判态度符合所有相关方的利益。"</p>
-<p>
-同时她也再次强调，只有伦敦按照欧盟协定第50款递交申请后，才能启动
-<a href="http://dw.com/zh/%E8%8B%B1%E5%9B%BD%E6%96%B0%E9%A6%96%E7%9B%B8%E8%AF%B7%E7%BB%99%E6%88%91%E4%B8%80%E7%82%B9%E6%97%B6%E9%97%B4/a-19400181">退欧谈判</a>。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2">
-<div class="imgTeaserM slideshow noDim" data-title="人配衣服马配鞍-政治家的着装风格" data-id="19414490" data-date="20160720" data-datetime="201607201230">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18502066_302,00.jpg" alt="G7 Gipfel in Elmau Angela Merkel " title="默克尔的标准装-西服上衣">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>默克尔的标准装-西服上衣</h2>
-<p>安格拉·默克尔的穿着有着自己独特的风格。她在绝大部分场合都是西服上衣配长裤。上衣的颜色有时很鲜艳，有时候根据场合而定。但是“万变不离其宗”-她的“西服外套加长裤”几乎是她一成不变的标准装。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410404_302,00.jpg" alt="Großbritannien Theresa May Kleidung Overknees aus Lack" title="时尚耀眼">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>时尚耀眼</h2>
-<p>英国女首相特雷莎·梅在穿着方面比较开放和大胆。而且她也很注重图案和饰物的搭配。在公众场合她常常被视为时尚潮流的引领者。有些保守的英国人则认为她的穿着太“扎眼”。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410287_302,00.jpg" alt="Deutschland Angela Merkel bei den Bayreuther Festspielen" title="难得一见的装扮">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>难得一见的装扮</h2>
-<p>
-除了参加一年一度的拜伊洛特音乐节之外，默克尔总理很少穿晚礼服参加活动。2008年和2012年，默克尔曾两度身穿这件蓝绿色晚礼服走上红毯。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410310_302,00.jpg" alt="Großbritannien Theresa May Kleidung Leoparden Pumps" title="拜见女王穿的豹纹高跟鞋">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>拜见女王穿的豹纹高跟鞋</h2>
-<p>如果说西服外套是默克尔的标准装，那么时尚的鞋子则是英国女首相特雷莎·梅的最爱。她被女王接见时，穿的便是这双豹纹高跟鞋。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410252_302,00.jpg" alt="Großbritannien Theresa May Wellington Boots" title="党代会上穿高筒胶靴">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>党代会上穿高筒胶靴</h2>
-<p>裙子配胶皮靴-这种搭配很少见。特雷莎·梅的着装风格有时很新潮,但她就想以此表明：“我就是喜欢穿着打扮。”
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410354_302,00.jpg" alt="Deutschland Angela Merkel bei den Bayreuther Festspielen" title="逝去的年代">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>逝去的年代</h2>
-<p>
-默克尔留娃娃头发型的时代早已结束。她今日的发型设计出自著名发型师瓦尔茨（Udo Walz ）之手。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19377801_302,00.jpg" alt="Großbritannien Innenministerin Theresa May & Premierminister David Cameron" title="英式风格">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>英式风格</h2>
-<p>特雷莎·梅的服装并非全部太过于“时髦”。她也有缺乏线条的宽松服装，但不乏时尚。身穿大红连衣裙头戴典型英式帽子的女首相与其前任一起迈步行走的镜头显得既严肃又庄重。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,19410442_302,00.jpg" alt="Deutschland Bayreuth Festspiele 2011 Merkel" title="坚持自己的风格">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>人配衣服马配鞍-政治家的着装风格</h4>
-<h2>坚持自己的风格</h2>
-<p>对于德国总理默克尔而言，时尚在她的生活中仅占次要地位。她几乎在任何场合都身穿她的标准服装-西服上衣，甚至走红毯亦如此。她根据自己的品味，选定了自己的穿衣风格。
-</p>
-<p class="author">
-作者: Laura Bogner
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>默克尔和梅两人在本周三晚间之前还从未有过私人交集。不过媒体却将这两名女性政治人物做出比较，评点出她们的相同与相异之处。两人都是牧师的女儿，已婚但无子。英国首相特雷莎·梅爱穿引人注目的鞋子，默克尔则偏爱单色的上装。</p>
-<p>
-放眼国际政坛，像特雷莎·梅或是默克尔这样身居要职的女性凤毛鳞角。在双方会晤之前，联邦政府发言人赛博特表示，两人 的对话将"坦诚而自由"。</p>
-<p>
-虽然选择退出欧盟，英国新首相梅依然希望能与德国保持紧密的经济关系，她在发布会上表示："我们之间的关系当然会出现改变，但双方应继续保持着紧密的经济关系。"</p>
-<p>
-梅也在发布会上提到了移民这个英国退欧公投中的一个重要话题。梅认为她的职责包括对欧盟公民进入英国采取限制。默克尔说："现在我们聆听英国的意愿，然后会给出正式的回复。"</p>
-<p>
-梅的下一站是法国，周四（7月21日），她将在巴黎与法国总统奥朗得举行会晤。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
