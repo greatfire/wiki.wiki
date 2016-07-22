@@ -508,7 +508,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTDY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未谈难民危机</a>
 </h2>
@@ -549,7 +549,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUI0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德火车袭击案仍有一伤者未脱离生命危险</a>
 </h2>
