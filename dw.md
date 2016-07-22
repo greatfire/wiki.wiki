@@ -17,6 +17,83 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUR1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：受中国人尊敬的德国财长</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 德国《商报》将目光投向了本周六即将在成都召开的G20财长峰会。该报以“受欢迎的朔伊布勒先生”为题刊文指出，在中国，德国财长朔伊布勒被视作经济政策领域的盟友。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/g20%E8%B4%A2%E9%95%BF%E4%BC%9A%E8%AE%AE%E4%B8%8A%E6%B5%B7%E5%BC%80%E5%B9%95-%E5%BE%B7%E8%B4%A2%E9%95%BF%E7%AB%8B%E6%8C%BA%E4%B8%AD%E5%9B%BD%E6%94%B9%E9%9D%A9/a-19076418" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20财长会议上海开幕 德财长立挺中国改革</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>G20国集团财长和央行行长会议正式开幕之际，德国财长朔伊布勒再次向举债刺激经济增长的财政政策说“不”，并大力肯定中国的改革政策。面对中国经济和金融市场的挑战，中方高层代表的态度也较为乐观。 (26.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/g20%E5%85%AC%E6%8A%A5%E7%94%A8%E4%B8%80%E5%88%87%E6%94%BF%E7%AD%96%E6%8E%AA%E6%96%BD%E6%8B%BC%E7%BB%8F%E6%B5%8E/a-19079120" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">G20公报:用一切政策措施拼经济</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>持续两天的G20国集团财长和央行行长会议在上海落幕。彭博社周六（2月27日）对G20会议公报的相关报道称，仅靠货币政策不能实现平衡增长，全球20个重要经济体同意，使用一切可能的政策工具，提振疲软的经济增长。 (27.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/16%E5%9C%86%E6%A1%8C%E5%AF%B9%E8%AF%9D-%E6%9D%8E%E5%85%8B%E5%BC%BA%E5%91%BC%E5%90%81%E5%8D%8F%E8%B0%83%E7%BB%8F%E6%B5%8E%E6%94%BF%E7%AD%96/a-19420419" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">“1+6”圆桌对话 李克强呼吁协调经济政策</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国总理李克强与世界银行、国际货币基金组织、世贸组织等六大国际组织的负责人举行会议，据称尚属首次。有分析认为，北京希望扩大在多边国际组织中的影响力。 (22.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+"在G20集团中，朔伊布勒(Wolfgang Schäuble)找到了一个新的、强大的盟友：中国。德中两国具有相似的利益。复旦大学经济学院副院长孙立坚相信，中国与德国都是贸易与工业大国，因此有着类似的经济政策。不论是在北京，还是在柏林，人们都认为货币政策手段已经到头了，现在只有靠结构转型才能推动全球经济。"</p>
+<p>
+"在G20集团中，德中两国都有意巩固这一立场。今年和明年，中国与德国先后担任G20主席国，因此这是一个好机会。一德国政府圈内人士透露，目前对华合作势头'非常好'。"</p>
+<p>
+文章接着指出，在经济结构转型方面，中国财长楼继伟与朔伊布勒事实上已经成为了盟友。"对于中国财长而言，财政纪律、长期改革是核心议题。他也反复表达了他对朔伊布勒的尊敬。楼继伟曾说：'德国经济在全球金融危机之后依然强健，仍然是欧洲的增长引擎。德国重视结构改革、创新、效率，让德国经济获益匪浅。'"</p>
+<p>
+"朔伊布勒的年纪以及经验也让他在中国更受尊敬。中国人还注意到，朔伊布勒访华时，不会以就民主问题进行说教。他认为，公式化的批评并不能达到其目的。德国财长当然知道中国的问题，因此他会强调法治国家的重要性，并尤其突出法治对经济发展的作用。而让朔伊布勒不得不忌惮的，是中国的巨大规模。他清楚中国对德国的重要性。因此，朔伊布勒从一开始就有意利用中德两国先后担任G20轮值主席的良机，拓展双方的工作关系。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19421563/16306657" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,16306657_401,00.jpg" alt="China Jüdisches Shanghai" title="在中国的犹太文化痕迹，并不仅限于上海、哈尔滨
+(上海犹太难民纪念馆，摄于2012年)"></a>
+<p>在中国的犹太文化痕迹，并不仅限于上海、哈尔滨
+(上海犹太难民纪念馆，摄于2012年)</p>
+</div> <p>
+
+<a href="http://www.nzz.ch/feuilleton/schauplatz/judendiskriminierung-in-der-chinesischen-provinz-kuschen-in-kaifeng-ld.106946" rel="nofollow" target="external" class="icon external">瑞士《新苏黎世报》则关注了河南开封地区犹太人后代的命运</a>。作者注意到，去年夏天之前，开封当地政府还在希望当地的犹太人后代能够吸引更多的海内外游客，但是之后风向突变，当局开始采取压制策略。</p>
+<p>
+"自去年夏天以来，外国旅行团(通常都是犹太人背景的游客)就不再被允许到访开封。这座城市中据说生活着约500~1000名犹太人后代，这里的犹太人社区历史上最多时曾有过5000人。此外，历史古迹犹太净身池也被混凝土封闭；而在开封博物馆里，著名的犹太石碑也不再向游客开放。"</p>
+<p>
+文章接着问道，究竟是什么造成了风向突变？"为什么当地政府会认为有必要采取这样严厉的措施、甚至还对这些犹太人后代严加监视？为什么要限制他们与外国人的接触？原因可能是多方面的，其中一个重要原因就是西方媒体愈发对'开封犹太人'感兴趣。"</p>
+<p>
+"那些对犹太文化感兴趣的游客，早已将上海以及哈尔滨看作必备景点。纳粹德国时期，上海被视作犹太难民的避风港；哈尔滨当年则是俄国犹太人的聚居地。而对开封感兴趣的，则主要是对历史有兴趣的人。对于普通游客而言，开封已经找不到什么犹太文化的痕迹。"</p>
+<p>
+"一方面，更多游客意味着更多收入。另一方面，游客多了，问问题的人也会变多，还会有一些批判性的问题出现。中国政府不喜欢外国炒作宗教议题，也不是一天两天的事了。中国当局会将这看作干涉内政的行为。"</p>
+<p>
+除了西方媒体对"开封犹太人"兴趣日增，文章还猜测了一些其他可能导致北京突然收紧管制的原因。作者提到，近期，一名开封犹太人后代在美国申请政治避难，称中国存在宗教压迫现象，这可能刺激北京作出了强烈的反应。而另一个原因则可能是中共内部的路线斗争，作者指出，对外国一直持不信任态度的党内保守派一直坚称，所谓开封犹太人其实都是汉族人。</p>
+<p>
+"持这一观点的其实也不只是中共内部的保守派。首任以色列驻华大使苏赋特(Zev Suffot)就曾在1992年于访问河南时指出：'认为他们是犹太人的说法是毫无根据的；这些人同犹太教没有关系'。但是，有一点必须明确：外人没有资格评判一个团体是否维持了传统身份、或者是否已被同化。就算这一话题和宗教没有关系，外人也依然没有资格去评判。"</p>
+<p>
+<i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
+</p>
+<p>
+	<small> ============== 13分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUKp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两届奥运兴奋剂复查 45例违禁</a>
 </h2>
 <p>
@@ -1454,38 +1531,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i> </p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSOt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德火车袭击案两伤者仍有危险但“总体稳定”</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）维尔茨堡大学医院周四（7月21日）向外界告知，火车袭击案四名受害者中的两人仍有生命危险，但状况“总体稳定”。第三名受害者的状况已于周三稳定下来，脱离生命危险。第四名受害者仅在此前短时间内有过生命危险。据德新社消息，仍有生命危险的两人是这个香港家庭中62岁的父亲和女儿30岁的男友。医院方面表示，两人中有一人的状况“谨慎乐观”。此外，在袭击案中受伤的一名51岁女性路人也在维尔茨堡接受治疗，也已脱离生命危险。<br><br>
-这个家庭中26岁的女儿迄今在纽伦堡医院接受治疗，将于周四或周五转院至维尔茨堡，以便与家人团聚。这个家庭的多名亲属已从香港赶至维尔茨堡大学医院。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19413743/19409342" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409342_401,00.jpg" alt="Deutschland Attacke in Regionalzug bei Würzburg"></a>
-
-</div>
-<p><br><br>
-此前据香港《经济日报》报道，周一（7月18日）晚间在德国南部维尔茨堡地区区间火车上被一名 难民严重砍伤的香港游客一家姓邱。没有跟随家人赴德旅行的邱家长女Sylvia及女婿，在袭击案中受伤严重的邱家女儿男友的家人已经到达德国南部。<br><br>
-据周三的信息，受伤的4人分别被送往3家医院抢救。两名男性伤者头部都存在严重出血的问题，情况危殆。女性伤者虽无生命危险，但伤势也相当严重。<br><br>
-邱家随同旅行的17岁儿子身体无恙，但是因为目睹家人遭袭的一幕，情绪尚未得到平复。<br><br>
-《经济日报》报道称，邱姓一家人在英国出席了亲友的婚礼后前往德国旅游，不料在德国南部乘坐火车时遭袭。据报道，邱父和小女儿的男友一同奋力抵抗，试图制服歹徒。在打斗的过程中，两人头部、颈部、腹部及手臂均被砍伤，血流如注。<br><br>
-行凶的难民逃跑时被警方击毙。<br><br>
-周二（7月19日），香港行政长官梁振英对维尔茨堡火车袭击事件表示谴责。据香港特别行政区政府发表的新闻公报中所述，行政长官对事件造成港人受伤表示难过，并对伤者及家属致以慰问。<br><br>
-德国总理默克尔周三在柏林对袭击发出谴责，称这是“不可思议的残酷行为”。她也对警方致谢，感谢他们“竭尽全力阻止更多的人受到伤害。”<br><br>
-她也向受害者表示慰问：“我们真心希望他们能早日恢复健康。”</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
