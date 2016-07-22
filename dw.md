@@ -17,6 +17,59 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUI0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德火车袭击案仍有一伤者未脱离生命危险</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据法新社报道，维尔茨堡火车袭击案中，目前有一名伤者仍有生命危险。维尔茨堡大学医院周五（7月22日）宣布，这名男子目前处于人工昏迷状态，但其健康状况有改善并稳定下来。</p>
+<p>
+据德国"焦点"期刊报道，联邦刑事局警告存在再次发生火车袭击案的可能。报道称，火车这种交通工具存在发生袭击事件的"高风险"。</p>
+<p>
+联邦刑事局同时也预期，德国的极右翼势力将"加强"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19421004/19414221" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19414221_401,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Symbolbild" title="联邦刑事局警告存在再次发生火车袭击案的可能"></a>
+<p>联邦刑事局警告存在再次发生火车袭击案的可能</p>
+</div> 
+<p>
+据德新社报道，德国内政部发言人周五表示，根据目前掌握的信息，这名17岁男性去年抵达德国后，接受过警察的安全核查。德国警方于2015年6月29日3时55分将其资料记录在案。当时，他与一群人越过德国与奥地利边界。联邦警察将他临时拘留后，在帕绍市对他进行了审查，他涉嫌无护照未经允许入境德国。他所提供的个人信息及指纹输入了国家数据库，未获得比照结果。</p>
+<p>
+此前《法兰克福汇报》曾报道称，袭击者的指纹仅被采集过一次，是去年6月在匈牙利，被录入欧洲指纹数据库Eurodac。按照规定，难民进入德国时，须采集个人数据并与警方数据库相比照。在随后的申请避难程序中，还要再次确定申请者身份，并进行安全审查。报道称，这名男子的身份在德国从未受到过审核。</p>
+<p>
+德国政府发言人塞伯特（Steffen Seibert）再次对袭击案表示震惊，并祝愿受害者一家人康复。他说，每个人都应当知道，德国安全机构正在尽一切努力，以提前发现极端化的行为，尽管如此，仍无法确保整个国家都永不再发生这样的事件。</p>
+<p>
+德国明镜周刊报道称，袭击者可能曾试图掩盖痕迹。报道称，安全力量查获的袭击者的手机Sim卡和存储卡都受到损坏，安全部门圈中消息称，袭击者本人对手机进行了破坏。此外，调查人员还认定有两个Facebook页面为这名17岁男性所有。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19421004/19413343" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413343_401,00.jpg" alt="Bekennervideo Mutmaßlicher Attentäter von Würzburg" title="德国媒体报道，这名袭击者可能曾蓄意破坏手机中的资料"></a>
+<p>德国媒体报道，这名袭击者可能曾蓄意破坏手机中的资料</p>
+</div> 
+<p>
+据《南华早报》网报道，目前仍在昏迷中的31岁男子欧阳志坚的胞妹欧阳美芬在维尔茨堡表示，哥哥的右脑受到严重创伤，此外还有颅骨折。医生已手术移除骨碎片。</p>
+<p>
+欧阳美芬表示，欧阳志坚与其27岁女友邱晓桐原计划前往英国参加邱晓桐姐姐的婚礼。婚礼前，一行5人在德国旅行，遭遇袭击。</p>
+<p>
+欧阳美芬表示，袭击者首先用斧头攻击邱晓桐及其58岁的母亲。邱晓桐的父亲62岁的邱树平以及欧阳志坚用身体保护二人。</p>
+<p>
+欧阳美芬表示，父亲已于两年前过世，身为工程师的哥哥是家中的顶梁柱。</p>
+<p>
+邱晓桐的胞姊Silvia Yau向《南华早报》表示，他们面临沉重的经济负担。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 30分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUH4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点： 风险伙伴土耳其</a>
 </h2>
 <p>
@@ -49,7 +102,7 @@
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUGW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯案凶犯不孤单 5名嫌疑人正式被拘</a>
 </h2>
@@ -232,7 +285,7 @@
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JU9S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">评论：敌人面前才有的团结</a>
 </h2>
@@ -421,7 +474,7 @@
 
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JU22?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共加紧“强拆”？色达佛学院僧舍遭毁</a>
 </h2>
@@ -1158,89 +1211,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JT2Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">上诉失败 俄田径选手无缘里约奥运</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E8%A2%AB%E6%8C%87%E6%9C%89%E7%BB%84%E7%BB%87%E4%BD%BF%E7%94%A8%E5%85%B4%E5%A5%8B%E5%89%82/a-19408349" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯被指有组织使用兴奋剂</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E9%98%9F%E7%BB%A7%E7%BB%AD%E8%A2%AB%E7%A6%81%E8%B5%9B-%E6%97%A0%E7%BC%98%E9%87%8C%E7%BA%A6%E5%A5%A5%E8%BF%90%E4%BC%9A/a-19339046" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯田径队继续被禁赛 无缘里约奥运会</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>国际田联（IAAF）本周五做出决定，维持对俄罗斯田协的禁赛处罚。这也意味着俄罗斯田径队将无缘即将到来的巴西奥运会。 (17.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E4%BD%93%E5%9D%9B%E4%B8%91%E9%97%BB%E7%BC%A0%E8%BA%AB-%E8%8E%8E%E6%8B%89%E6%B3%A2%E5%A8%83%E4%B9%9F%E6%9C%AA%E8%83%BD%E5%B9%B8%E5%85%8D/a-19100447" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯体坛丑闻缠身 莎拉波娃也未能幸免 </h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国电视台再次爆料俄罗斯田径领域的兴奋剂丑闻，其运动员参加巴西奥运会的前景堪忧。与此同时，前世界头号种子选手、俄罗斯网球美女莎拉波娃也因未能通过药检而可能面临1年禁赛。 (08.03.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E9%81%AD%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E4%B8%A5%E5%8E%89%E5%88%B6%E8%A3%81%E5%85%A8%E9%9D%A2%E7%A6%81%E8%B5%9B/a-18849925" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯遭国际田联严厉制裁全面禁赛</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>因涉嫌“系统性”使用兴奋剂的俄罗斯田协被国际田联暂时取消会员资格并禁止其运动员参加国际赛事，包括2016年里约热内卢奥运会。
-(14.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%99%AE%E4%BA%AC%E4%B8%8B%E4%BB%A4%E8%B0%83%E6%9F%A5%E5%85%B4%E5%A5%8B%E5%89%82%E6%8C%87%E6%8E%A7-%E4%BF%84%E9%80%89%E6%89%8B%E5%89%8D%E9%80%94%E9%9A%BE%E5%8D%9C/a-18845412" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">普京下令调查兴奋剂指控 俄选手前途难卜</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>俄总统普京下令展开兴奋剂调查。世界反兴奋剂机构独立调查小组本周早些时候发布的报告指出，俄罗斯运动员在赛事中系统性服用兴奋剂，且受到国家支持。事件曝光后，俄选手或面临禁赛，国际田联周五将开会就此进行讨论。 (12.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%BF%84%E7%BD%97%E6%96%AF%E7%94%B0%E5%BE%84%E8%BF%90%E5%8A%A8%E5%91%98%E9%9D%A2%E4%B8%B4%E5%85%A8%E7%90%83%E7%A6%81%E8%B5%9B%E5%8F%AF%E8%83%BD/a-18837544" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">俄罗斯田径运动员面临全球禁赛可能</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界反兴奋剂机构（WADA）建议国际田径联和会对俄罗斯运动员进行全球禁赛，并对5人进行终生禁赛。 (09.11.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9B%BD%E9%99%85%E7%94%B0%E8%81%94%E5%A4%A7%E6%89%B9%E8%BF%90%E5%8A%A8%E5%91%98%E5%BC%82%E5%B8%B8%E8%A1%80%E6%A3%80%E6%8A%A5%E5%91%8A%E9%81%AD%E6%B3%84%E9%9C%B2/a-18622822" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">国际田联大批运动员"异常"血检报告遭泄露</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>德国电视台播出的一纪录片爆出世界田径运动管理机构"国际田径联合会"涉嫌大规模使用禁药丑闻，大批运动员的验血报告被曝光。 (02.08.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）外界普遍认为，国际体育仲裁法庭（CAS）的本次判决对于国际奥委会是否全面禁止俄罗斯选手参加里约奥运具有指标意义。国际奥委会此前已经表示，预计在下周二（7月26日）作出最终决定。</p>
-<p>
-2015年11月13日，国际田联对俄罗斯田径协会发出禁令，禁止该国68名田径选手参加将在8月5日至8月21日举行的里约热内卢奥运会，理由是该国出现大规模兴奋剂丑闻。这一禁令在今年6月17日再次得到国际田联代表大会的确认。只有那些可以证明自己生活在国外，没有受到俄罗斯兴奋剂体系影响的该国运动员才能免受禁令影响。</p>
-<p>
-迄今为止，只有生活在美国的跳远运动员克里什娜（Darja Klischina）和揭发兴奋剂丑闻的"污点证人"、800米选手斯蒂潘诺娃（Julija Stepanowa）得到"特赦"。</p>
-<p>
-包括奥运撑杆跳冠军伊辛巴耶娃（Jelena Issinbajewa）在内的其他俄罗斯田径运动员全部被禁止参与2016年奥运会。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
