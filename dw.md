@@ -17,6 +17,89 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUYc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其继续强硬"清洗" 吊销1万本护照</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)本周五，土耳其当局继续其强硬的全面"清洗"行动。总统埃尔多安当天宣布，每年的7月15日为"殉难者纪念日"。他说："今后几代人都会铭记7月15日民主抵抗的英雄，不论他们是平民，还是警察，或是军人。"</p>
+<p>
+埃尔多安强调，必须继续和"土耳其历史上最卑鄙、最狡诈的政变"作斗争。他呼吁，全国各大城市应当继续开展被当局称作为"守护民主"的集会活动，"公民们应当占领市中心的广场，直到我们的国家彻底渡过这一艰难的时刻。"</p>
+<p>
+土耳其总理耶尔德勒姆(Binali Yildirim)则表示，当局现在并没有报复试图发动政变的人。他说"土耳其是法治国家，不会出于复仇而进行行动。政变者做过的事，土耳其政府不会做。"同时，耶尔德勒姆也强硬地表示，对每一滴流出的血，都将进行相应的清算。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422034/17757290" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,17757290_404,00.jpg" alt="Symbolbild Doppelte Staatsbürgerschaft"></a>
+
+</div> <p>
+<b>欧盟无力指责</b></p>
+<p>
+欧盟方面现在有些进退失据。欧盟委员会指责土耳其大规模开除公务员、清算高校教师等行为"不可接受"，并强调欧盟将"非常仔细、充满忧虑地"关注土耳其进入紧急状态后的事态发展。此外，欧盟委员会还呼吁土耳其当局"在任何情况下都应尊重法治、人权、基本自由权利"。但是，布鲁塞尔对土耳其当局的施压方式目前也仅限于口头呼吁，欧盟方面并不清楚自己究竟应当怎样继续和土耳其打交道。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81%E4%BB%A4%E5%90%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%86%8D%E5%85%AC%E5%B8%83%E6%96%B0%E4%B8%BE%E6%8E%AA/a-19419765" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">紧急状态令后土耳其再公布新举措</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其政府在发布紧急状态令后宣布，暂时中止欧洲人权公约。根据一项民调，大多数德国人认为应中止与安卡拉的入盟谈判。 (21.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%AE%A3%E5%B8%83%E5%AE%9E%E6%96%BD%E4%B8%BA%E6%9C%9F3%E4%B8%AA%E6%9C%88%E7%9A%84%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81/a-19415704" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其宣布实施为期3个月的紧急状态</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>短短几天的时间，土耳其全国被逮捕人数超过8500名，大量公务员遭解聘。外界认为，土耳其总统埃尔多安正在通过3个月的紧急状态加快国内的“大清洗”。 (21.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%94%BF%E5%8F%98%E8%BF%87%E5%90%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%A4%A7%E6%B8%85%E6%B4%97%E4%B8%8D%E6%96%AD%E5%8D%87%E7%BA%A7/a-19410036" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政变过后，土耳其大清洗不断升级</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>埃尔多安视"7.1５"军事政变未遂是"上帝的礼物"，是进一步巩固并扩展自己权力的良机。多天来，他对军队、司法系统和教育系统展开大清洗，恢复死刑也迅速成为引发激烈争议的政坛议题。此外，安卡拉也要求美国引渡大教士葛兰。 (19.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E7%90%86%E4%BA%8B%E4%BC%9A%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%BF%A7%E8%99%91%E5%9C%9F%E8%80%B3%E5%85%B6%E6%94%BF%E5%B1%80/a-19408243" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟理事会外长会议忧虑土耳其政局</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其国内局势成为周一欧盟理事会外长会议主导议题。欧盟忧虑土耳其当局在未遂军事政变后借机扩权，践踏法制与民主。力推"英国退盟"的鲍里斯·约翰逊首次以外交大臣身份与会，引人关注。 (18.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%A5%E6%89%93%E6%94%BF%E5%8F%98%E5%8A%9B%E9%87%8F-%E5%A4%A7%E6%B8%85%E6%B4%97%E7%BB%A7%E7%BB%AD/a-19407080" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其“严打”政变力量 大清洗继续</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>土耳其未遂政变失败后，安卡拉当局继续对涉嫌支持者进行搜捕和清洗，多名军队高级将领已经被捕。欧盟国家对安卡拉的“严打”及恢复死刑的计划表示担忧。 (18.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+根据土耳其当局的官方数据，未遂政变后，全国已经有约1.04万人被捕，其中4060人被正式逮捕。随着土耳其政府宣布全国进入为期3个月的紧急状态，公职人员的出境旅行也受到了更为严格的看管。按照最新规定，土耳其公职人员必须在边境口岸出示单位开具的证明，否则不得离境。土耳其官方通讯社报道称，公职人员的配偶以及子女也受这一规定的约束。非公职人员出境也必须出示文件，证明其并无任何公职。</p>
+<p>
+土耳其内政部周五还吊销了约1万本护照。内政部长阿拉(Efkan Ala)对媒体表示，这1万人大都和上周五的未遂政变有牵连，存在外逃的可能。</p>
+<p>
+与土耳其接壤的保加利亚现在则担心会面临难民潮。该国总理鲍里索夫（Boris Borissow）批评说："欧盟与土耳其的难民问题协议，几乎就没怎么有效执行。"此外，申请前往欧盟国家政治避难的土耳其公民数量也有可能上升；2015年，德国移民与难民局总共批准了1767名土耳其公民在德政治避难的请求，其中大多是库尔德人。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑惊现枪击案 凶手依然在逃</a>
 </h2>
 <p>
@@ -63,7 +146,7 @@
 
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUR1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：受中国人尊敬的德国财长</a>
 </h2>
@@ -140,7 +223,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUKp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两届奥运兴奋剂复查 45例违禁</a>
 </h2>
@@ -1401,92 +1484,6 @@ rechts
 
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JTEC?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">涉嫌参与尼斯案５人接受庭审</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）突尼斯人布哈勒（Mohamed Lahouaiej Bouhlel）开重型卡车撞死84人一案中，法庭庭审与案件有关的4男1女。他们的年龄在22岁和40岁之间。 </p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81%E5%86%8D%E5%BB%B6%E5%85%AD%E4%B8%AA%E6%9C%88/a-19413789" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国紧急状态再延六个月</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尼斯恐怖袭击后，法国国民议会表决通过法案，将全国紧急状态延长半年。这一决定是社会党领导的政府向在野党妥协的结果。 (20.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B0%BC%E6%96%AF%E6%9D%80%E6%89%8B%E6%98%AF%E5%90%A6%E8%BF%98%E6%9C%89%E5%B8%AE%E5%87%B6/a-19407066" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尼斯杀手是否还有帮凶？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尼斯恐袭作案人是"独狼"，还是有帮凶？法国有关方面正全力调查。众多迹象显示，血案有着伊斯兰主义背景。
-(18.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%89%E5%85%A8%E9%83%A8%E9%97%A8%E5%B0%BC%E6%96%AF%E6%81%90%E8%A2%AD%E5%87%B6%E6%89%8B%E6%88%96%E8%A2%AB%E9%97%AA%E7%94%B5%E6%B4%97%E8%84%91/a-19405885" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安全部门：尼斯恐袭凶手或被“闪电”洗脑</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法国警方周日又逮捕了两名与尼斯袭击案犯有关的人士。安全部门透露，凶手可能是在短时间里受到极端思想的蛊惑，成为一名伊斯兰主义恐怖分子的。 (17.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-他们当中，一名是同布哈勒相识了很长一段时间的男子，年龄40岁，还有一人来自阿尔巴尼亚，38岁。后者同其女友一道被捕，原因是涉嫌向凶手布哈勒提供了一把自动手枪。第4人现年22岁，布哈勒行凶前不久曾给他发过短信。第5人同布哈勒联系过武器的事情。</p>
-<p>
-同布哈勒一样，上法庭的这5人在恐怖袭击之前都不曾受到法国情报部门的注意。</p>
-<p>
-与此同时，法国国会和参议院将通过法案延长国内的紧急状态。紧急状态之下，警方可以无需检察官的批准搜查住家、最长可软禁嫌疑人6月之久。这是去年11月巴黎恐袭案发生之后第4次延长紧急状态。去年的巴黎血案造成130人死亡。</p>
-<p>
-周三，国会还表决允许警方在没有检察院同意的情况下搜查行李以及交通车辆，允许警方搜缴电脑数据以及移动电话。国会还表决了简化手续，便于关闭那些呼吁暴力和仇恨的机构。</p>
-<p>
-<b>"伊斯兰国"：更多地袭击法国</b></p>
-<p>
-"伊斯兰国"曾声称，突尼斯籍的布哈勒是他们的"战士"，但警方调查显示，他直到最近才表现出对圣战的兴趣，没有证据显示布哈勒是在以"伊斯兰国"的名义从事恐怖活动。</p>
-<p>
-周三，"伊斯兰国"在网上发布了一个很可能在伊拉克拍摄的视频，两名说法语的圣战斗士威胁说，将在法国发动更多的恐怖袭击。</p>
-<p>
-本周早些时候，法国总理瓦尔斯（Manuel Valls）警告道，法国恐面临更多的袭击，危险一方面来自那些从中东圣战返乡的极端主义者，另一方面是受到互联网宣传鼓动从而走上极端道路的那些人。</p>
-<p>
-尼斯恐袭案发生后，政府不得不面对民众对"安全漏洞"的指责，作为对此的回应，法国政府呼吁预备兵加入到志愿保安的行列。</p>
-<p>
-法国的预备兵可以是警方、军队以及民兵机构的便衣志愿者，他们可以被调遣执行特殊任务。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416924/19410363" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19410363_404,00.jpg" alt="Frankreich Premierminister Valls mit Innenminister Cazeneuve nach Kabinettssitzung" title="法国面对更多袭击，总理瓦尔斯急需对策"></a>
-<p>法国面对更多袭击，总理瓦尔斯急需对策</p>
-</div> 
-<p>
-<b>尼斯恐袭没有引发"团结"效果</b></p>
-<p>
-法国明年面临大选，去年年初血洗《查理周刊》案发生后全国表现出的超党派的团结一致目前基本烟消云散。</p>
-<p>
-法国政府为自己的反恐行为辩护并指出，已经出台了一系列新的反恐法以及调集军队在街道上巡逻。但最近一个国会调查委员会认为，新的反恐法律对国家安全只具备了"有限的影响"。</p>
-<p>
-周四，《解放报》报道，布哈勒在尼斯海滨大道开始行凶的那个路段，只停留了一辆城市警车。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
