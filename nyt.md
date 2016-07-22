@@ -136,15 +136,15 @@
 <p>
 	<small> ============== 15天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">布莱尔如何兜售战争</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">布莱尔如何���售战争</a>
 </h2>
 <p>英国伊战报告揭露了布莱尔政府如何合谋兜售了一场不必要的战争，但伊拉克民众遭受的苦难和损失鲜被提及，也没有建议对他们道歉或赔偿。                Bill Bragg                                本周三，调查英国在2003年伊拉克战争中行为的特别报告终于在推迟多年之后问世。这项调查由曾担任高层公务员的约翰·齐尔考特(John Chilcot)牵头进行，审阅了数千份文档并采访了上百名目击者，最终报告的篇幅超过了两百万单词。文中得出的结论清晰无误。以首相托尼·布莱尔(Tony Blair)为首的英国政府夸大了开战的理由，并在尚未穷尽其他选择的情况下决定...</p>
 <p>
 	<small> ============== 15天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160709/taiwan-typhoon-nepartak/" target="nyt-mirror">超强台风在台湾致2人死亡，正向大陆逼近</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/opinion/20160707/chilcot-report-how-tony-blair-sold-the-war/" target="nyt-mirror">布莱尔如何兜售战争</a>
 </h2>
-<p>台风“尼伯特”强力掠过台湾，造成至少两人死亡，72人受伤。中国气象局提醒，该台风可能于周六早间登陆福建，为已遭受数日强降雨和洪水侵袭的福建、浙江带来新的威胁。                Agence France-Presse — Getty Images                周五，台湾台东的一条街在台风尼伯特肆虐过后。                香港——据台湾官方称，超强台风周五强力掠过台湾，造成至少两人死亡，72人受伤。台风随后向中国大陆逼近。此次的“尼伯特”台风是太平洋西北部今年形成的首个台风。它为岛内带来强降雨和强风，迫使学校和政府部门关闭。视频显示的破坏性场面中，建...</p>
+<p>英国伊战报告揭露了布莱尔政府如何合谋兜售了一场不必要的战争，但伊拉克民众遭受的苦难和损失鲜被提及，也没有建议对他们道歉或赔偿。                Bill Bragg                                本周三，调查英国在2003年伊拉克战争中行为的特别报告终于在推迟多年之后问世。这项调查由曾担任高层公务员的约翰·齐尔考特(John Chilcot)牵头进行，审阅了数千份文档并采访了上百名目击者，最终报告的篇幅超过了两百万单词。文中得出的结论清晰无误。以首相托尼·布莱尔(Tony Blair)为首的英国政府夸大了开战的理由，并在尚未穷尽其他选择的情况下决定...</p>
 <p>
 	<small> ============== 15天前</small>
 </p>
