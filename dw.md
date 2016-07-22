@@ -92,7 +92,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 23分钟前</small>
+	<small> ============== 28分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUKp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两届奥运兴奋剂复查 45例违禁</a>
 </h2>
@@ -1083,7 +1083,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 10小时前</small>
+	<small> ============== 11小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTy1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">紧急状态令后土耳其再公布新举措</a>
 </h2>
