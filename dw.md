@@ -17,6 +17,69 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JU74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林祖恋因受贿被正式批捕</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）前乌坎村村委会主任林祖恋因涉嫌受贿周五被正式拘捕。中新网报道，"7月21日，经汕尾市人民检察院审查，依法对陆丰市人民检察院立案侦查的东海镇乌坎村原党总支书记、村委会主任林祖恋，以涉嫌受贿罪决定逮捕。案件正在进一步侦查中。"</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%9E%97%E7%A5%96%E6%81%8B%E5%AE%B6%E5%B1%9E%E6%8B%92%E7%BB%9D%E5%AE%98%E6%96%B9%E6%8C%87%E5%AE%9A%E5%BE%8B%E5%B8%88/a-19381867" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林祖恋家属拒绝官方指定律师</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>前乌坎村委会主任林祖恋被警方带走数周后，执法机关为他指定了律师，但林祖恋的家属不服，认为林案不在"法律援助"范畴。 (06.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%8C%E5%9D%8E%E4%B8%80%E5%9B%BD%E4%B8%A4%E5%88%B6%E7%9A%84%E5%A2%83%E5%86%85%E8%AF%95%E9%AA%8C/a-19345844" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：乌坎，“一国两制”的境内试验</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中国当局轻易夷平乌坎这块“历史丰碑”。时评人长平认为，这个境内试验的悲剧结局证明，整体专制之下，局部民主难有容身之地。 (21.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B9%8C%E5%9D%8E%E6%9D%91%E6%B0%91%E6%AC%B2%E4%B8%8A%E8%AE%BF-%E5%AE%98%E6%96%B9%E5%85%AC%E5%B8%83%E6%9E%97%E7%A5%96%E6%81%8B%E8%AE%A4%E7%BD%AA%E8%A7%86%E9%A2%91/a-19344118" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌坎村民欲上访 官方公布林祖恋认罪视频</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>广东乌坎村村民周一发起游行，并拟于周二上访。中国官方在此时公布了林祖恋接受审讯的画面，称林“主动供认收受巨额贿赂”。此外，汕尾市政府对部分“境外媒体”提出点名批评，称其在乌坎进行煽动、策划、导演。
+(21.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+
+<p>
+林祖恋6月中旬被捕前，担任广东汕尾陆丰市乌坎村党委书记、村委会主任。2011年因土地征收问题，当地民众自发组织了大规模抗议活动，曾引起国内外媒体的高度关注。第二年年初，林祖恋被村民一人一票推选为村委会主任。</p>
+<p>
+但将近5年来，乌坎征收土地的问题并没有得到解决。今年6月，林祖恋发表公开信呼吁将举行大型土地流失的追讨活动，行动之前，林祖恋被警方带走，数天后，汕尾检察院播放了"认罪视频"，林祖恋承认在工程项目以及采购项目中收取回扣，并愿意如实"坦白交待"。</p>
+<p>
+据新华社周四晚些时候的报道，汕尾陆丰市检察院称，林祖恋已在视频里承认了自2012年以来接受的主要贿赂。</p>
+<p>
+林祖恋的妻子杨珍对路透社说，警察于6月18日凌晨冲进他们的住宅并逮捕了她的丈夫，此后至今，林祖恋一直处在关押的状态。林祖恋亲属聘请的两名律师也被当局拒绝，因此，林案至今是否使用了官方指定律师，目前还不清楚。</p>
+<p>
+林祖恋不是乌坎村因受贿被抓的第一人。2014年两名村委会副主任因收受贿赂分别被判处2年和4年的有期徒刑。另一名村委会领导已逃到美国并在那里申请了政治避难，他对路透社表示，避难的原因是担心安全以及"政治迫害"。村民还告诉媒体，另两名村委已辞职，一名会计已得到抓捕警告。</p>
+<p>
+汕尾陆丰市政府在一份写给路透社的声明中说，在乌坎村委会主任林祖恋一案中，"没有发现任何不公正的的威逼以及惩罚行为"，也没有违背村民的权利和利益。</p>
+
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JU22?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共加紧“强拆”？色达佛学院僧舍遭毁</a>
 </h2>
 <p>
@@ -1086,56 +1149,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSqI?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国政府对土耳其政局表示忧虑</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其政府对涉嫌支持未遂政变群体的打压令德国政府深表忧虑。联邦政府发言人赛博特（Steffen Seibert）周三在柏林表示，"每天都有新的有违背法治国家原则的新措施出台。"他说，土耳其当局对未遂政变所做出的反映完全是不成比例的。周三，土耳其总统埃尔多安在安卡拉主持了国家安全委员会特别会议，决定采取更强力的措施打击流亡宗教人士葛兰所代表的势力。埃尔多安指责葛兰是本次部分军人发动未遂政变的幕后主使，并要求美国将葛兰引渡回土耳其。</p>
-<p>
-<strong>“清洗”还将继续</strong></p>
-<p>
-周三晚间，土耳其内阁会议结束后，政府预计将会发表一份声明。埃尔多安此前表示，这将是一个"至关重要的决议。"土耳其官方通讯社援引副总理努雷丁·查内科里（Nurettin Canikli）报道称，土耳其不会实施"紧急状态"，目前采取的一系列新措施是为了更有效地"清洗"葛兰势力及其支持者。所有措施都会在法治框架下进行。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19415442/19413547" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413547_401,00.jpg" alt="Türkei AKP Anhänger Nationalismus Frauen" title="支持埃尔多安的民众集会"></a>
-<p>支持埃尔多安的民众集会</p>
-</div> <p>
-造成260多人丧生的未遂政变被平息之后，土耳其政府采取强力措施镇压涉嫌支持葛兰的势力。数万名公职人员被解聘，8500多人被逮捕。24家电视台和广播电台被控拥有葛兰背景被取消播放许可。</p>
-<p>
-<strong>上千名校长系主任被“获准辞职”</strong></p>
-<p>
-德国教育部长约翰娜·万卡（Johanna Wanka）批评说：解聘15000名教师以及要求1500多位系主任和大学校长辞职的决定，"是在没有具体证据，也没有对当事人展开问讯的情况下做出的。"万卡说，上述决定有悖法治国家原则。她认为："民主制度得以运行的一个重要基础是，拥有一个包容不同意见的教育系统。"</p>
-<p>
-土耳其教育理事会周二敦促全国范围内，1577名系主任和大学校长主动辞职。而据土耳其文«Hürriyet»报周三报道，迄今为止上述人等已经全部提交辞呈，教育理事会也接受了他们的辞职申请。国有电视台TRT报道称，教育部已经着手开始关闭626家教育机构，其中包括524所私立学校。葛兰曾在土耳其教育体制内拥有巨大影响力，目前，这种影响力尚存几何就不得而知了。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19415442/17724725" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17724725_401,00.jpg" alt="Afrika-Strategie des Bildungsministeriums" title="德国教育部长万卡"></a>
-<p>德国教育部长万卡</p>
-</div> <p>
-评级公司标准普尔则将土耳其信用度从迄今为止的BB+降至BB，至此本已处于"垃圾级"的信誉度再度雪上加霜。标准普尔解释降级理由时称，未遂政变发生后该国政治环境进一步两极分化，该国将长期面临政治不稳定因素。</p>
-<p>
-土耳其当局封锁了解密网站Wikileaks,据称该网站公布了土耳其执政党正义与发展党的邮件。该网站称，这些邮件包括从2010年至2016年7月6日的295000份电子邮件，提供邮件者也不属于政变阵营。上述邮件具有多大的震撼力目前尚不清楚。</p>
-<p>
-<strong>反对派处境危险</strong></p>
-<p>
-德国土耳其裔联邦议员吉雅·皮尔（Ziya Pir）表示，亲库尔德人民民主党HDP的支持者们已经陷入性命堪忧的境地。"他们很担心被人私设公堂施以酷刑。因为针对反对派的仇恨已经被极大地煽动了起来。"皮尔表示，对于挫败政变企图他表示赞赏。"但遗憾的是，我们现在正在经历一场来自民间的逆向政变。"他警告说："目前的局势正在被利用，以便打着镇压政变者的旗号对所有反对派力量采取行动。"土耳其政府则对上述指控予以坚决否认。</p>
-<p>
-德国国家足球队球员马里奥·葛梅兹（Mario Gomez)通过网络宣布他将离开他效力的土耳其顶级俱乐部伊斯坦布尔Besiktas俱乐部。他在周三发表的声明中称："选择离开的唯一理由就是政治局势。让我决定离开土耳其的既不是体育原因，也不是其他原因。唯一原因是过去几天里这里发生的可怕事情。"</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
