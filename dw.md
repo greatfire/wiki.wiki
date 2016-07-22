@@ -17,6 +17,91 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JU8Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“1+6”圆桌对话 李克强呼吁协调经济政策</a>
+</h2>
+<p>
+
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E5%AE%B6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%B5%B0%E5%8A%BF%E7%A8%B3-%E4%BB%A3%E4%BB%B7%E5%A4%A7/a-19402919" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专家：中国经济走势稳 代价大</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>世界第二大经济体中国新的经济增长数字表现稳健。但经济学家警告：太多的国有企业只有依靠贷款才能存活——这给银行带来严重后果。 (15.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%94%B1%E4%B8%8D%E8%A1%B0%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/a-19377180" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：唱不衰的中国经济</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>周一的德语媒体，再次将目光投向了中国经济的产业结构转型，以及德中贸易围绕中国市场经营环境的一些争议。 (04.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%A2%E5%BA%A7%E8%AF%84%E8%AE%BA%E4%B8%AD%E6%AC%A7%E5%90%88%E4%BD%9C%E8%B0%81%E8%B5%A2%E8%B0%81%E8%BE%93/a-19385698" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">客座评论：中欧合作，谁赢谁输？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>中欧峰会下周开幕。在英国脱欧的背景下，欧盟未来的不确定性会给中欧合作也带来一丝寒意。现在的中国和欧洲，似乎都处在一个相对困难的境地，从来没有像现在这样彼此需要。中欧合作的前景如何？其基础又在哪里？ (10.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%BA%A6%E6%95%8C%E4%BA%A6%E5%8F%8B%E7%9A%84%E6%AC%A7%E4%B8%AD%E4%B8%8E%E7%BD%97%E6%9B%BC%E6%AD%BB/a-19362640" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：亦敌亦友的欧中与“罗曼死”</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>欧洲与中国之间的关系是合作与竞争并存，德国《商报》披露，布鲁塞尔正在酝酿应对中国企业在欧并购热潮，讨论是否将某些具有战略意义的领域纳入保护伞之下。而Lady Gaga会见达赖喇嘛惹怒北京的话题也引起了德语媒体的注意。 (28.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>（德国之声中文网）本周五（7月22日）在北京举行的"1+6"圆桌对话上，李克强呼吁加强经济政策的协调。他表示，有使用政策工具空间的国家应考虑扩大政府开支。他同时呼吁改革金融与劳工市场。</p>
+<p>
+李克强说，地缘政治风险增加，不确定性和不稳定因素增多，各国应共同合作，推动世界经济复苏。</p>
+<p>
+李克强表示，尽管面临强大的下行压力，但中国经济"长期向好的基本面没有改变"。中国政府负债率不高，政府将加大对"影子银行"的治理，监督地方政府的财政。</p>
+<p>
+李克强表示，在英国退欧造成金融动荡的背景下，中国将继续推行人民币汇率的市场化改革。中国将保持人民币汇率的基本稳定，不会加入贸易战、货币战。</p>
+<p>
+李克强与六个国际组织的负责人共同出席新闻简报会并作出上述表态。这六个国际组织包括：世界银行、国际货币基金组织、世贸组织、国际劳工组织、经济合作与发展组织、金融稳定理事会。</p>
+<p>
+据中国官方新华社报道，此次"1+6"圆桌对话会主题是："全球经济形势和挑战"与"中国经济转型中的增长新动能"。《南华早报》网报道说，这一对话尚属首次，突显北京希望扩大在多边国际组织中的影响力。本周六，20国集团（G20）财长与央行行长会议将在成都举行。中国今年担任G20主席国。</p>
+<p>
+美国财长雅各布·卢周四表示，G20财长无须采取类似2008-2009年全球金融危机期间的大规模经济刺激措施。</p>
+<p>
+路透社分析说，与许多发达经济体不同，中国仍有采取财政和货币政策措施的充分空间。但有担心认为，刺激措施不足以弥补疲弱的需求，从而让中国陷入"流动性陷阱"。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19420419/19401468" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401468_401,00.jpg" alt="China Baustelle" title="今年前两季度中国经济增长率均为6.7%，国际货币基金组织上调对中国全年经济预测至6.6%（图为年初北京金融区的建筑工地）"></a>
+<p>今年前两季度中国经济增长率均为6.7%，国际货币基金组织上调对中国全年经济预测至6.6%（图为年初北京金融区的建筑工地）</p>
+</div> 
+<p>
+今年第二季度，中国经济增速比预期略快。政府开支和房地产市场的回升促进了工业生产，但民间投资增速下滑，今年下半年预计经济增长势头将有所减弱。</p>
+<p>
+第二季度中国经济同比增长6.7%，与第一季度持平。但民营经济动力不足、房地产市场出现疲弱迹象，都显示，政府今年可能要采取额外的刺激措施，以实现6.5-7%的经济增长目标。</p>
+<p>
+投资者担心，在英国退欧的影响下，中国经济增长下滑的趋势或加强，从而对全球经济带来更大的不确定性。</p>
+<p>
+国际货币基金组织总干事拉加德呼吁欧盟尽快解决英国退欧事宜。该组织周二下调对全球经济今明两年的经济增长率预测，同时对中国今年增长率的预测上调0.1%，至6.6%。</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JU74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林祖恋因受贿被正式批捕</a>
 </h2>
 <p>
@@ -175,7 +260,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTy1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">紧急状态令后土耳其再公布新举措</a>
 </h2>
@@ -1104,44 +1189,6 @@ rechts
 联邦总理默克尔周三在接待到访的英国首相特里莎·梅期间表示："（火车袭击事件中的）行凶者身份问题以及作案动机与背景还有待调查与澄清。"</p>
 <p>
 德国联邦内政部长德迈齐埃表示，在打击极端主义的问题上，移民政策的作用极其重要。本周四，他在接受德国电视二台晨间新闻节目采访时说："好的移民政策同时也是一种安全政策和措施。"他说，虽然目前还不清楚维尔茨堡火车袭击案中的行凶者是如何变得极端化的，但是除了警察和司法部门的工作，"好的移民工作"可以阻止一些人变得极端化。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JSuW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其宣布实施为期3个月的紧急状态</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周三（7月20日）土耳其国家安全委员会召开会议之后，稍晚些时间土耳其总统埃尔多安（Recep Tayyip Erdogan）对外宣布，土耳其进入为期3个月的紧急状态。他表示，为了尽快"清除所有与军事政变有关的因素"，这一决定十分必要。他还强调，军事政变的尝试"恐怕还没有结束"，仍然有可能"存在新的（政变）计划"。</p>
-<p>
-此前埃尔多安就已经一再对来自欧盟国家的批评予以驳斥。他在接受半岛电视台专访时说："如果欧盟尊重民主，那么它也应该尊重土耳其。"他还在采访中表示，会坚持民主制和议会制。</p>
-<p>
-德国外长施泰因迈尔呼吁土耳其将紧急状态限制在尽可能短的时间内。他在访问华盛顿期间表示，任何其它的做法都会撕裂这个国家，并且从内到外消弱土耳其。</p>
-<p>
-<b>葛兰的退休金被取消</b></p>
-<p>
-土耳其总统埃尔多安在接受半岛电视台采访时说："恐怖主义组织试图利用一小部分人控制大多数人。"他直接指出恐怖分子就是目前生活在美国宾夕法尼亚州的土耳其宗教学者法图拉·葛兰（Fethullah Gülen）以及葛兰在土耳其国内的追随者。</p>
-<p>
-葛兰否认自己是土耳其军事政变的幕后指使者。土耳其方面已经向美国递交了几份据称可以证明葛兰策划并指使土耳其军人发动政变的证据文件。另外土耳其方面还采取了一项象征性的措施以示对葛兰的惩罚--取消了他每个月约合380欧元的退休金。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19415704/19415511" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19415511_401,00.jpg" alt="Türkei Anhänger Erdogan"></a>
-
-</div> <p>
-上周五，土耳其部分军人发动的政变未遂，此后几天土耳其全国已经有约6万名公务员遭免职或逮捕。这些人都被指是葛兰运动的支持者。埃尔多安表示，逮捕行动和对公务员的免职仍会继续执行。</p>
-<p>
-<b>高校内的"清洗"</b></p>
-<p>
-土耳其教育理事会周二敦促全国范围内，1577名系主任和大学校长主动辞职。而据土耳其文《Hürriyet》报周三报道，迄今为止上述人等已经全部提交辞呈，教育理事会也接受了他们的辞职申请。国有电视台TRT报道称，教育部已经着手开始关闭626家教育机构，其中包括524所私立学校。葛兰曾在土耳其教育体制内拥有巨大影响力，目前，这种影响力尚存几何就不得而知了。</p>
-<p>
-上周五晚间，土耳其部分军人发动政变未遂。据土耳其官方公布的消息，在这场政变中至少290人死亡，其中至少有190人是平民和警察，其他死者都被归为政变参与者。另外还有至少1400人在政变中受伤。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
