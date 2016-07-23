@@ -17,6 +17,198 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUlK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案："凶手没有政治作案动机"</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周六（7月23日）中午，慕尼黑警察局局长胡贝尔托斯·安德烈（Hubertus Andrä）、慕尼黑检察院发言人托马斯·施泰因克劳斯-科赫（Thomas Steinkraus-Koch）以及巴伐利亚州刑侦局局长罗伯特·海姆贝格（Robert Heimberbger）召开新闻发布会，就此前一天发生的枪击事件以及随后的调查工作做出说明。在此过程中，他们回答了一些外界普遍关心的问题。</p>
+<p>
+<b>枪手的作案动机究竟是什么？</b></p>
+<p>
+调查机构在周六对凶手与其父母同住的公寓进行了搜索，并取得大量证据材料。检方表示，在凶手的住处没有发现与伊斯兰极端主义或恐怖组织"伊斯兰国"有关的物品。由此推断，这起案件应是典型的"滥杀无辜事件"（Amoklauf），没有政治背景。</p>
+<p>
+据称，凶手拥有许多与"滥杀无辜事件"相关的材料和书籍。此外，有证据表明，凶手生前曾因为精神抑郁而接受治疗。警方同时表示，凶手选择在7月22日作案"显然"受到挪威布雷维克枪杀案的影响。五年前，布雷维克在于特岛枪杀77人。</p>
+<p>
+此前也有报道称，这名18岁的伊朗移民后代热衷于电脑第一人称射击游戏（俗称"杀人游戏"），并且崇拜"温嫩顿枪击案"的作案凶手。</p>
+<p>
+2009年3月11日，德国巴符州小城温嫩顿发生校园枪击事件，一名17岁少年开枪打死15人后自杀身亡。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422822/19422326" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_401,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑警察局长安德烈（图中）召开新闻发布会"></a>
+<p>慕尼黑警察局长安德烈（图中）召开新闻发布会</p>
+</div> <p>
+<b>凶手是什么人，是否独自作案？</b></p>
+<p>
+凶手为18岁的伊朗裔德国人，目前在学校就读。他在慕尼黑出生长大，没有难民背景。检方同时表示没有迹象显示，还有其他作案人员。</p>
+<p>
+<b>枪杀案的受害者是什么人？</b></p>
+<p>
+慕尼黑警察局局长安德烈表示，本次枪击事件的遇难者几乎都是青少年，9人中有8人年龄在14岁到20岁之间，其余一名遇难者45岁。他们均来自慕尼黑或周边地区，没有外来人员或游客。死者中有三名女性。在事发地点麦当劳餐厅内外，以及奥林匹克购物中心内均发现遇难者尸体。</p>
+<p>
+安德烈表示既无法证实，也无法否认，凶手是否有针对性地射杀青年人。此前曾有消息称，凶手入侵他人脸书帐户，并向青少年发送活动邀请，借此诱使他们前往案发现场。检方正在对此进行调查。</p>
+<p>
+<b>凶手持有的是何种武器？</b></p>
+<p>
+巴伐利亚州刑侦局负责人海姆贝格表示，凶手用来做案的是一把非法持有的9毫米口径手枪。他拥有300多发子弹，自杀时手枪弹夹和背包里还有子弹。</p>
+<p>
+<b>凶手如何身亡？</b></p>
+<p>
+检方表示，案发之后确实有便衣警员发现凶手，并向其开枪。但此后对凶手的尸检结果显示，警员当时并未击中目标。凶手身上的唯一枪伤位于头部左侧，鉴于凶手是左撇子，有理由认定他是开枪自杀。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422564_303,00.jpg" alt="Deutschland Deutsche und europäische Flagge auf Halbmast in Berlin" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>周六，联邦内政部长德梅齐埃下令全德境内下半旗，为慕尼黑枪击案受害者致哀。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422511_303,00.jpg" alt="Deutschland Tödliche Schießerei in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>事发地点慕尼黑奥林匹克购物中心附近也有民众自发为遇难者举行哀悼活动。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 27分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUlK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：“凶手没有政治作案动机”</a>
 </h2>
 <p>
@@ -207,7 +399,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSz2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">创伤与彷徨—逃亡德国的未成年难民</a>
 </h2>
@@ -1859,59 +2051,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUI0?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德火车袭击案仍有一伤者未脱离生命危险</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据法新社报道，维尔茨堡火车袭击案中，目前有一名伤者仍有生命危险。维尔茨堡大学医院周五（7月22日）宣布，这名男子目前处于人工昏迷状态，但其健康状况有改善并稳定下来。</p>
-<p>
-据德国"焦点"期刊报道，联邦刑事局警告存在再次发生火车袭击案的可能。报道称，火车这种交通工具存在发生袭击事件的"高风险"。</p>
-<p>
-联邦刑事局同时也预期，德国的极右翼势力将"加强"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19421004/19414221" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19414221_401,00.jpg" alt="Bayern Attacke in Regionalzug bei Würzburg-Heidingsfeld Symbolbild" title="联邦刑事局警告存在再次发生火车袭击案的可能"></a>
-<p>联邦刑事局警告存在再次发生火车袭击案的可能</p>
-</div> 
-<p>
-据德新社报道，德国内政部发言人周五表示，根据目前掌握的信息，这名17岁男性去年抵达德国后，接受过警察的安全核查。德国警方于2015年6月29日3时55分将其资料记录在案。当时，他与一群人越过德国与奥地利边界。联邦警察将他临时拘留后，在帕绍市对他进行了审查，他涉嫌无护照未经允许入境德国。他所提供的个人信息及指纹输入了国家数据库，未获得比照结果。</p>
-<p>
-此前《法兰克福汇报》曾报道称，袭击者的指纹仅被采集过一次，是去年6月在匈牙利，被录入欧洲指纹数据库Eurodac。按照规定，难民进入德国时，须采集个人数据并与警方数据库相比照。在随后的申请避难程序中，还要再次确定申请者身份，并进行安全审查。报道称，这名男子的身份在德国从未受到过审核。</p>
-<p>
-德国政府发言人塞伯特（Steffen Seibert）再次对袭击案表示震惊，并祝愿受害者一家人康复。他说，每个人都应当知道，德国安全机构正在尽一切努力，以提前发现极端化的行为，尽管如此，仍无法确保整个国家都永不再发生这样的事件。</p>
-<p>
-德国明镜周刊报道称，袭击者可能曾试图掩盖痕迹。报道称，安全力量查获的袭击者的手机Sim卡和存储卡都受到损坏，安全部门圈中消息称，袭击者本人对手机进行了破坏。此外，调查人员还认定有两个Facebook页面为这名17岁男性所有。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19421004/19413343" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19413343_401,00.jpg" alt="Bekennervideo Mutmaßlicher Attentäter von Würzburg" title="德国媒体报道，这名袭击者可能曾蓄意破坏手机中的资料"></a>
-<p>德国媒体报道，这名袭击者可能曾蓄意破坏手机中的资料</p>
-</div> 
-<p>
-据《南华早报》网报道，目前仍在昏迷中的31岁男子欧阳志坚的胞妹欧阳美芬在维尔茨堡表示，哥哥的右脑受到严重创伤，此外还有颅骨折。医生已手术移除骨碎片。</p>
-<p>
-欧阳美芬表示，欧阳志坚与其27岁女友邱晓桐原计划前往英国参加邱晓桐姐姐的婚礼。婚礼前，一行5人在德国旅行，遭遇袭击。</p>
-<p>
-欧阳美芬表示，袭击者首先用斧头攻击邱晓桐及其58岁的母亲。邱晓桐的父亲62岁的邱树平以及欧阳志坚用身体保护二人。</p>
-<p>
-欧阳美芬表示，父亲已于两年前过世，身为工程师的哥哥是家中的顶梁柱。</p>
-<p>
-邱晓桐的胞姊Silvia Yau向《南华早报》表示，他们面临沉重的经济负担。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
