@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1nfzinqpp07se.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://du1ux2871uqvu.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,138 @@
                 <td></td>
                 
         
-        <td><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%82%A2%E5%8F%B0%E5%A4%A7%E8%B4%A4%E6%9D%91%E7%9A%84%E4%BA%BA%E7%A5%B8/" target="cdt-mirror">精读党报｜邢台大贤村的人祸</a>
+</h2>
+<p><p>北京的雨，7月21日早上就停了。这个城市的官员和民众都庆幸，尽管有点狼狈，但没有像4年前那样死伤惨重。</p>
+<p>但京畿之地河北，却出现了重大人员伤亡。距离北京400公里的邢台市，其惨烈状况，却又是以群体性事件——愤怒的灾民围堵高速和国道——为人所知。</p>
+<p>22日晚，社交媒体上流传的照片，河北省邢台市开发区东汪镇大贤村，一个个幼小的身体，伏尸在污浊的泥水中，令人心碎。</p>
+<p>新京报在该村核实了9名遇难者，包括5名10岁以下的儿童，3名65岁以上的老人，还有一名21岁男青年，他是残疾人。9名遇难者都是弱势人群。</p>
+<p>这个村的村民，愤怒聚集的原因有两点：</p>
+<p>一是事前政府没有及时转移；二是事后瞒报灾情，救灾不力。</p>
+<p>关于第一点，从新京报的报道能得到印证：大贤村村支书在20日凌晨1:50接到通知“洪水要来”，他再用大喇叭通知村民时，张二强的一双儿女（姐姐10岁，弟弟6岁）已被冲走，此时是凌晨2点。</p>
+<div><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B01.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B01.jpg?resize=400%2C522" alt="邢台1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台1.jpg?w=400 400w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台1.jpg?resize=230%2C300 230w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></a><p><span>张二强的一双儿女遇难。</span></p></div>
+<p>另一位父亲张苏辉，也提到，7月20日凌晨两点突然“爆发山洪”，自己3岁女儿被冲走（证实遇难）。</p>
+<div><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B02.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B02.jpg?resize=400%2C370" alt="邢台2" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台2.jpg?w=500 500w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台2.jpg?resize=300%2C277 300w" sizes="(max-width: 400px) 100vw, 400px" data-recalc-dims="1"></a><p><span>张苏辉的3岁女儿张梓阳确认遇难。</span></p></div>
+<p>也就是说，从接获通知，到洪水袭来，留给村支书的只有10分钟时间，让他转移上千名村民，显然是不够的。</p>
+<p>第二点，则是大贤村的受灾情况，特别是死亡人数，没有及时被反映到新闻中（这个可能是灾情上报——统计——发布有时间差的原因）。由于灾后抚恤、救助不力，骤失亲人的村民，以群体聚集的方式，要把灾情反映出去。</p>
+<p>事实上，也正因为他们的聚集，特别是邢台开发区官员和村民“互跪”的视频，让邢台的灾情，在事发60多个小时后，进入主流媒体视线。（7月20日凌晨2时洪水袭击大贤村，舆情发酵和主流媒体关注是在7月22日晚上）</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B03.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B03.jpg?resize=450%2C361" alt="邢台3" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台3.jpg?w=538 538w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台3.jpg?resize=300%2C240 300w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
+<p>但这里，有一个焦点问题，即袭击大贤村的洪水，到底从哪儿来的。一些村民认为，是上游朱庄水库泄洪，没有及时通知转移造成的。邢台当地的“掌中新邢台”则称，“大贤村上游根本就没有水库”。</p>
+<p>杜宝俊查了下地图，并咨询了当地人，发现流经大贤村的七里河，上游有野沟门水库、朱庄水库、东川口水库三个水库。</p>
+<div><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B04.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B04.jpg?resize=550%2C303" alt="邢台4" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台4.jpg?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台4.jpg?resize=300%2C165 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a><p><span>圆圈中即为水库，从上到下依次是野沟门水库、东川口水库和朱庄水库。其中野沟门水库提闸放水，流入了朱庄水库。袭击大贤村的洪水，来自东川口。</span></p></div>
+<p>七里河有明河暗河，在地图上查不到完整的河道。但这些水库里的水，泄洪时是能够流入七里河的。比如2014年《牛城晚报》（邢台当地媒体）报道：</p>
+<blockquote><p>野沟门水库、东川口水库联合调度提闸放水，在接下来约一个半月的时间内，1500万立方米的库水将流入七里河，补给地下水。</p></blockquote>
+<p>7月19日，河北普降暴雨，根据邢台市防汛抗旱指挥部的消息，当天17时30分左右，野沟门水库开始提闸放水，<strong>野沟门水库放的水将沿河流至朱庄水库</strong>。</p>
+<p>指挥部预计，7月20日<strong>凌晨3时，朱庄水库达到汛限水位，水库开始放水泄洪。</strong>要求“各县防办立即通知水库下游河道沿岸群众、施工单位迅速撤离”</p>
+<p>问题是，朱庄水库是凌晨3点泄洪，但洪水袭击大贤村是凌晨2点。一些村民怀疑泄洪时间提前，真是这样吗？</p>
+<p>我们看看邢台市水利专家张英林的说法，他介绍说，袭击大贤村的洪水有两路，一路来自东川口水库，这个小水库距离大贤村40公里，是开敞式水库，泄洪不能控制，库容满了就会往外流。</p>
+<p>7月20日凌晨2时，东川口水库满了——入库382立方米/秒，出库382立方米/秒，洪水沿着七里河滚滚向下，在途中，又汇合了多条小河沟，等到邢台市区西边的邢左公路大桥时，流量已经在500立方米/秒以上。在玉带桥，又承接了邢台市西部南石门流域的洪水，两路汇合达到580立方米/秒，形成了大洪水。</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B05.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B05.jpg?resize=550%2C286" alt="邢台5" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台5.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台5.jpg?resize=300%2C156 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
+<p>要命的是，流经大贤村时，河道迅速收窄，正常通过能力只有40立方米/秒，于是洪水漫过河堤决口，包括大贤村在内的12个村进水。</p>
+<p>七里河在邢台市区，10年前进行过治理改造，引朱庄水库的水，建成了七里河景观带，其中就包括加宽河道，当地媒体曾用“壮阔”形容水面。但出了邢台市区，在大贤村马上收窄。</p>
+<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B06.png"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B06.png?resize=550%2C385" alt="邢台6" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台6.png?w=595 595w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台6.png?resize=300%2C210 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
+<p>根据新京报实地探访，大贤桥下还在修热力管道，部分河道被占。</p>
+<p>但问题是，从7月18日开始，邢台市气象局连发4道暴雨预警，7月19日下午2点，升级为红色。</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B07.png"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E9%82%A2%E5%8F%B07.png?resize=550%2C158" alt="邢台7" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台7.png?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/邢台7.png?resize=300%2C86 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
+<p>该市防汛抗旱指挥部也预判，7月20日3时，较大的朱庄水库都会达到汛限水位，需要开闸泄洪，难道就没有人注意东川口水库的情况吗？就没有人注意到作为行洪河道的七里河，在大贤桥下突然变窄，是一个明显不过的隐患点吗？</p>
+<p>退一万步说，即使朱庄水库泄洪提前了1小时，袭击大贤村的洪水来自朱庄水库，这也不合逻辑——试想如果你是一个下游居民，提前接到通知，夜里3点上游水库泄洪，你会什么时候收拾细软转移？会拖到凌晨2点50吗？凌晨2点你还会在家里睡觉吗？</p>
+<p><strong>唯一的解释，没有人提前通知他们转移，更不用说组织转移了。</strong></p>
+<p>邢台市防洪抗旱指挥部19日曾发出一份通知，要求：</p>
+<blockquote><p>各山区县市进一步加强水库监测预警，落实水库责任人，<strong>特别是小水库和坑塘</strong>，责任人要全员到岗，及时<strong>做好水库运行监测和记录</strong>，一旦出现险情，及时上报。</p>
+<p>各县市区要加强河道管理，特别是西部山区水库上游河道、平原地区临西县、清河县、南宫市、新河县、宁晋县等，要密切关注河道行洪情况，<strong>一旦开始行洪，要在河道与道路交叉口、河道险工险段，安排专人值守</strong>。</p>
+<p>市防洪抗旱指挥部还要求各县市区<strong>重点关注低洼地带、危房、河道在建工程等容易出险地段</strong>，安排专人再次进行梳理检查，及时排查安全隐患。</p></blockquote>
+<p>这份通知，通知到谁了，怎么落实的，有必要查一查了。因为做到任何一条，大贤村的悲剧都可以避免。</p>
+<p>说这么多，基本可以确定：</p>
+<p>一，7月19日-20日的暴雨，在邢台市（乃至河北省）造成了极其严重的伤亡，其中包括很多老人和儿童——他们是农村的留守人群，也是弱势群体，应对灾难的能力低下。</p>
+<p>二，当地职能部门，无论是灾前防范还是灾后应对，都存在不到位的地方，这种不到位，已经激发了群体性事件。</p>
+<p>精读党报曾推送过温家宝1998年的抗洪故事，当时，面对长江洪水，在决定炸堤分洪时，温家宝首要考量是分洪区的内的群众必须完全转移，“就是下了分洪命令，也得等48小时，让群众跑出来才好。”为此，温家宝还深夜实地探访分洪区，就是要看是不是还有人滞留。</p>
+<p>7月20日，正在宁夏考察的习近平，专门就做好防汛抗洪工作发表讲话，要求<strong>把确保人民群众生命安全放在首位</strong>。“要及时组织危险区域人员转移……<strong>特别是要落实好孤寡老人、留守儿童转移避险措施。</strong>”</p>
+<p>令人痛心的是，大贤村丧生洪水的，除了老人，就是儿童。</p>
+<p>精读党报获知，国家减灾委、民政部已经派出工作组赶赴河北灾区。我们认为，一方面，救灾是当务之急；另一方面，对于出现群死群伤的地方，不能完全诿过于老天爷，必须认真调查，对人祸成分，明确责任人，依法依规追究。</p>
+<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%82%A2%E5%8F%B0%E5%A4%A7%E8%B4%A4%E6%9D%91%E7%9A%84%E4%BA%BA%E7%A5%B8/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9C%B0%E6%96%B9%E6%94%BF%E5%BA%9C/?category=18271" rel="tag">地方政府</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E8%AE%BA%E6%8E%A7%E5%88%B6/?category=18271" rel="tag">舆论控制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%A2%E5%8F%B0/?category=18271" rel="tag">邢台</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9B%86%E4%BC%9A%E8%87%AA%E7%94%B1/?category=18271" rel="tag">集会自由</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E9%9D%9E%E6%96%B0%E9%97%BB%E5%88%9B%E5%8A%9E%E4%BA%BA%E5%8D%A2%E6%98%B1%E5%AE%87%E8%A2%AB%E6%89%B9%E6%8D%95/" target="cdt-mirror">自由亚洲｜非新闻创办人卢昱宇被批捕</a>
+</h2>
+<p><div><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%8D%A2%E6%98%B1%E5%AE%87%E5%92%8C%E6%9D%8E%E5%A9%B7%E7%8E%89.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%8D%A2%E6%98%B1%E5%AE%87%E5%92%8C%E6%9D%8E%E5%A9%B7%E7%8E%89.jpg?resize=550%2C393" alt="云南大理当局2016年7月21日通知律师，“非新闻”创办人卢昱宇被正式批捕，其女友李婷玉（左）暂未知是否同被批捕。（北风推持） " srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/卢昱宇和李婷玉.jpg?w=620 620w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/卢昱宇和李婷玉.jpg?resize=300%2C214 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a><p><span>云南大理当局2016年7月21日通知律师，“非新闻”创办人卢昱宇被正式批捕，其女友李婷玉（左）暂未知是否同被批捕。（北风推持）</span></p></div>
+<blockquote><p><strong>相关专题</strong>：<a href="http://chinadigitaltimes.net/chinese/tag/%E5%8D%A2%E6%98%B1%E5%AE%87/" target="_blank">卢昱宇</a></p></blockquote>
+<p>备受关注的“非新闻”推特创办人卢昱宇的代理律师萧云阳证实，卢昱宇被云南大理检察院以“涉嫌寻衅滋事罪”逮捕。6月15日与卢昱宇一同被拘捕的他的女友李婷玉是否也被批捕，目前尚不得知。</p>
+<p>独立媒体人、“非新闻”创办人卢昱宇，因转发中国各地群体事件和维权消息，6月15日被云南大理警方带走后以“涉嫌寻衅滋事罪”刑事拘留，同时被捕的还有卢昱宇的女友李婷玉。卢昱宇的代理律师萧云阳7月22日告诉自由亚洲电台，他接到大理市检察院电话通知称，卢昱宇被正式批捕：</p>
+<p>“我接到检察院的电话。我们已经交了辩护词，律师辩护意见，昨天还是前天接到检察院的电话说，已经批准逮捕了”。</p>
+<p>记者：基本案情是不是就因为“非新闻”发了一点消息？</p>
+<p>萧律师：就是“非新闻”的那些消息。</p>
+<p>记者：您准备什么时候见他？</p>
+<p>萧律师：需要与其他律师统一，现在不能确定。</p>
+<p>据海外参与网7月22日报道，卢昱宇的代理律师萧云阳21日接到云南大理检察院电话，称卢昱宇已被批准逮捕，而卢昱宇的女友李婷玉是否也被批捕，目前情况未知。卢昱宇和女友李婷玉创办了“非新闻”，专门转发有关群体事件的报道。今年6月15日，二人在云南大理被警方抓捕，第二天被以“涉嫌寻衅滋事罪”刑拘。</p>
+<p>李婷玉委托的辩护人黄思敏律师22日接受本台查询时称，她已得知卢昱宇被逮捕的消息，但李婷玉的案情尚未接到检察院通知：</p>
+<p>“我们目前没有得到消息，我也在联系检察院。我们这边没有接到通知，我也在检察院（查询）。”</p>
+<p>记者：她被拘留到今天，有38天吗？</p>
+<p>回答：有。（检察院）应该有一个确切的结果给我们。我今天给他们打电话，没联系上人，但是卢昱宇的律师昨天接到通知，所以我们觉得也应该有一个通知，是逮捕还是不逮捕。下午还会联系他们批捕科的人。</p>
+<p>记者下午多次致电黄律师，但无人接听。</p>
+<p>以搜集整理及发布中国群体性事件信息而闻名的“非新闻”，去年统计中国发生的游行、示威、集会等群体事件近30000起。他在最近四、五年通过社交媒体将统计到的中国群体事件，经过总结、整合，并及时发布，成为海内外人士了解中国社会状况的特殊窗口。卢昱宇及女友自一个月前被捕后，引发社会关注。国际特赦组织曾就此发声明，呼吁中国政府立即释放他们。</p>
+<p>网民“公民小彪”22日对记者说，他对卢昱宇被批捕感到非常遗憾，这反映有关当局对民间言论的打压愈来愈严厉：</p>
+<p>“而且还在变本加厉，这也说明当局怕这些群体性事件被公众知道。当局对这些记录者进行打压，但实际上他阻挡不了公众获取这些资讯的能力。即使批捕卢昱宇，但是还会有搜集这些资讯的民间人士，当局这种手法也是很愚蠢的”。</p>
+<p>卢昱宇及女友李婷玉被抓后，不少民间活动人士为他们进行筹款，以协助家属支付律师费。据称，四名律师所需代理费用预计约10万元。律师代理费可以有所减免，但基本的律师费与探监的交通、住宿等花销必不可少。为此，中国民间人士已发起计划募集5万元的活动，以助燃眉之急。</p>
+<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E9%9D%9E%E6%96%B0%E9%97%BB%E5%88%9B%E5%8A%9E%E4%BA%BA%E5%8D%A2%E6%98%B1%E5%AE%87%E8%A2%AB%E6%89%B9%E6%8D%95/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%A2%E6%98%B1%E5%AE%87/?category=18271" rel="tag">卢昱宇</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%A0%E8%A8%80%E8%8E%B7%E7%BD%AA/?category=18271" rel="tag">因言获罪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94%E5%80%8D/?category=18271" rel="tag">好五倍</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BE%A4%E4%BD%93%E4%BA%8B%E4%BB%B6/?category=18271" rel="tag">群体事件</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%9E%E6%96%B0%E9%97%BB/?category=18271" rel="tag">非新闻</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E8%BF%9E%E6%88%91%E6%B4%BB%E5%9C%A8%E4%B8%80%E4%B8%AA%E8%83%BD%E8%AE%A8%E8%AE%BA%E6%97%B6%E4%BA%8B%E7%9A%84%E7%A4%BE%E4%BC%9A/" target="cdt-mirror">【网络民议】连“我活在一个能讨论时事的社会”的错觉都不给</a>
+</h2>
+<p><p>2016年7月22日，一份要求四大门户网站（搜狐、新浪、网易、凤凰）原创新闻栏目全部关闭的通知被网民曝光，另有部分网站栏目被要求清理所有时政内容。截至发稿时，通知中提及的搜狐《新闻当事人》《弧度》《点击今日》、新浪《新闻极客》、凤凰《严肃报道》栏目页面均已无法打开。</p>
+<blockquote><p><strong>相关阅读</strong>：<a href="http://chinadigitaltimes.net/chinese/2016/07/%E9%97%A8%E6%88%B7%E7%BD%91%E7%AB%99%E5%8E%9F%E5%88%9B%E6%96%B0%E9%97%BB%E6%A0%8F%E7%9B%AE%E7%96%91%E8%A2%AB%E8%A6%81%E6%B1%82%E5%85%A8%E9%83%A8%E5%85%B3%E9%97%AD/" target="_blank">门户网站原创新闻栏目疑被要求全部关闭</a></p></blockquote>
+<div><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E7%BB%9D%E5%AF%B9%E5%BF%A0%E8%AF%9A2-e1469260402682.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E7%BB%9D%E5%AF%B9%E5%BF%A0%E8%AF%9A2-e1469260402682.jpg?resize=375%2C520" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/绝对忠诚2-e1469260402682.jpg?w=616 616w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/绝对忠诚2-e1469260402682.jpg?resize=216%2C300 216w" sizes="(max-width: 375px) 100vw, 375px" data-recalc-dims="1"></a><p><span>网络图片</span></p></div>
+<p><strong>以下评论由数字时代编辑收集自新浪微博：</strong></p>
+<p>@我是你认识的王小能:不用再问“为什么看不到信息准确内容翔实的深度报道”了，因为#那啥控制舆论# 悲观地想，以后任何一次社会事件都将是这样循环：草根求救（很快被删）->侥幸存活的信息被指为谣言->转发的人多了盖不住->官方开始出数据（被民众质疑）->继续在删帖、信息污染、互相对骂中打转。</p>
+<p>@廖伟棠:喪鐘為所有人而鳴</p>
+<p><a href="http://weibo.com/n/%E9%A1%BE%E6%89%AF%E6%B7%A1?from=feed&loc=at" target="_blank">@顾扯淡</a>:昨天下午去就看到说要关了，和大水无关，关的理由很那啥⋯</p>
+<p><a href="http://weibo.com/3786636105" target="_blank">@desnudate_</a>：是谁在控制舆论？小粉红们的脸肿不肿？<img title="[蜡烛]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/d9/lazhuv2_org.gif" alt="[蜡烛]" data-recalc-dims="1"></p>
+<p>@绿包裹创始人孔令中：罢黜百家，唯剩正能量。</p>
+<p>@猹右卫门:回复@SLASHlight:我觉得现在生活在一个魔幻现实主义的作品里。强国第一个拿到文学诺贝尔奖的作家是魔幻现实主义真的心服口服，魔幻现实主义代表强国！</p>
+<p><strong>@Danny_Antares:……精确击杀了四大门户所有值得一看的内容</strong></p>
+<p>@usako_yuki:网易回声就是原来的另一面吧。你国。对屁民真的是连“我活在一个能讨论时事的社会”的错觉都不给啊。</p>
+<p>@Nachklang:哈小粉红不是说敝国是资本控制媒体吗，老大哥马上教你做人叻</p>
+<p>@SLASHlight:小粉红会说关的好，这就是资本控制的媒体！团团真棒！真·盛如愿</p>
+<p>@suniuz：温水煮青蛙 我再也不揶揄土耳其了</p>
+<p><strong>@大师姊：不谈时事，只谈勃列日涅夫治下的苏联</strong></p>
+<p>@不务正业微博:这是一个哑吧时代！！</p>
+<p>@西眠冬眠：想起前几天土耳其自导自演的大清洗……</p>
+<p><strong>@润物无声Leslie：民不“聊”生</strong></p>
+<p>@老张呢：同一个世界，同一个声音</p>
+<p>@琬碗：既然这样搞，为嘛要开放互联网？？</p>
+<p>@Fernando也惊呆了:赵薇以及其背后的势力太强大了，求@共青团中央 主持公道</p>
+<p>@七波辉男孩：赵薇，你不要太过分！</p>
+<p>@小僧法号百度：小燕子太厉害了，大青果药丸</p>
+<blockquote><p>@流浪5427：图片评论<br><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?resize=220%2C220" alt="69edfd07jw1f63jd5970oj206406474c" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?w=220 220w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?resize=150%2C150 150w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?resize=70%2C70 70w" sizes="(max-width: 220px) 100vw, 220px" data-recalc-dims="1"></a></p></blockquote>
+<p>@反斗猴高梗梗梗：王上，公鸡都已经杀光了，放心！</p>
+<p>@春咲小紅：删帖治国</p>
+<p>@qjz5001:不学他老子，学老毛。</p>
+<p>@一个人火锅：希望小粉红在家被冲走的时候，喊一声：看到祖国这么流氓我就放心呢。</p>
+<p><a href="http://weibo.com/baosizaishi" target="_blank">@褒姒再世</a><i title="微博达人"></i>：我守着中央十三套看了两个小时了，都没有邢台的消息<img title="[哼]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/49/hatea_org.gif" alt="[哼]" data-recalc-dims="1"></p>
+<p>@楚人张十九：防民之口，甚于防川。眼下已经展示了防川成果了</p>
+<p>@霜-默：精力也都花在堵民众的口，哪有精力去堵洪水呢</p>
+<p><a href="http://weibo.com/n/%E5%8F%88%E4%BA%8C%E5%8F%88%E5%8D%81%E4%B8%89?from=feed&loc=at" target="_blank">@又二又十三</a>:“这个国家总会越来越好的，未来一定会慢慢推进言论自由、放开民意表达……对岸不也是从戒严时期过来的么”——我一直坚信着这一点，然而就在这半个月我动摇了，现状让我看不到希望<img title="[拜拜]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/70/88_org.gif" alt="[拜拜]" data-recalc-dims="1"></p>
+<p><a href="http://weibo.com/n/Tamed%E6%96%87%E9%9D%92?from=feed&loc=at" target="_blank">@Tamed文青</a>:这么说起来，端传媒那个“端”字还真是别有深意了<img title="[挖鼻]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]" data-recalc-dims="1"><img title="[挖鼻]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]" data-recalc-dims="1"></p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E8%BF%9E%E6%88%91%E6%B4%BB%E5%9C%A8%E4%B8%80%E4%B8%AA%E8%83%BD%E8%AE%A8%E8%AE%BA%E6%97%B6%E4%BA%8B%E7%9A%84%E7%A4%BE%E4%BC%9A/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/?category=18271" rel="tag">新闻自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E4%BF%A1%E5%8A%9E/?category=18271" rel="tag">网信办</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E8%AE%BA%E6%8E%A7%E5%88%B6/?category=18271" rel="tag">舆论控制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%97%A8%E6%88%B7%E7%BD%91%E7%AB%99%E5%8E%9F%E5%88%9B%E6%96%B0%E9%97%BB%E6%A0%8F%E7%9B%AE%E7%96%91%E8%A2%AB%E8%A6%81%E6%B1%82%E5%85%A8%E9%83%A8%E5%85%B3%E9%97%AD/" target="cdt-mirror">门户网站原创新闻栏目疑被要求全部关闭</a>
 </h2>
 <p><blockquote><p><a href="http://weibo.com/linsantu" target="_blank">linsantu</a>：刚应邀做完节目，睡个觉起来整个栏目都被端了<img title="[衰]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/af/cry.gif" alt="[衰]" data-recalc-dims="1"></p></blockquote>
@@ -163,6 +292,28 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%A6%81
 <a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99%E4%B8%89%E7%B3%8A%E6%B6%82%EF%BC%9A/">Permalink</a> |
 <br>
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%92%8C%E5%9B%A2/?category=18271" rel="tag">义和团</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/?category=18271" rel="tag">南海仲裁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC%E7%B2%BE%E9%80%89/?category=18271" rel="tag">爱国贼精选</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99%E4%B8%89%E7%B3%8A%E6%B6%82/?category=18271" rel="tag">端木赐香三糊涂</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3%EF%BD%9C%E5%8C%97%E4%BA%AC%E6%B3%95%E9%99%A2%E6%8B%92%E7%BB%9D%E7%AB%8B%E6%A1%88-%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%9D%9A%E5%86%B3%E6%8A%97%E4%BA%89/" target="cdt-mirror">美国之音｜北京法院拒绝立案 炎黄春秋坚决抗争</a>
+</h2>
+<p><p>北京朝阳区人民法院立案庭星期五宣称对中国艺术研究院违反合同接管炎黄春秋杂志社一案不予受理。炎黄春秋杂志社召开编辑部聚会，老社长杜导正表示要”为民主和法制战斗到最后一秒钟。”</p>
+<p>中国国内改革派杂志《炎黄春秋》被中国艺术研究院接管之后，炎黄春秋杂志社“社委会”委托北京律师莫少平、丁锡奎，向北京市朝阳区人民法院提起诉讼。</p>
+<p>根据莫绍平律师事务所的律师函，《炎黄春秋》杂志社与中国艺术研究院双方签定的协议合法有效，任何一方不可擅自终止协议。现在该院单方终止协议，是严重违约行为；此外，中国艺术研究院派人强行进驻杂志社的办公场所，严重干扰其工作秩序，迫使它不得不停刊，已属违法，情节严重的话，甚至涉嫌“聚众扰乱社会秩序”等刑事犯罪。</p>
+<p><strong>借尸还魂</strong></p>
+<p>据报，中国艺术研究院派了贾磊磊、郝庆军两名负责人以及会计进驻炎黄春秋杂志社，此外还安排了六、七名不明身份的工作人员，带着床铺被褥24小时住在杂志社里。</p>
+<p>《炎黄春秋》的新班子还举行了第一次社务会议，并在官网上宣布，杂志将继续出刊，办刊类型和刊物样貌不变；畅通原有的供稿渠道、发行渠道。此举被法国国际广播电台称之为“借尸还魂”。</p>
+<p>星期五，莫绍平和丁锡奎律师到北京市朝阳区人民法院立案庭听取结果。立案庭表示不能立案，同时没有给律师任何不能立案的具体原因。律师要求法庭提供不予立案的裁定书，法院也不给。在两位律师的坚持下，立案庭同意下周一由立案庭的庭长亲自出面向律师解释。</p>
+<p><strong>人治还是法制？</strong></p>
+<p>中国领导人多次强调中国是一个法制国家，司法独立，没有人可以凌驾于法律之上。然而观察人士注意到，在炎黄春秋杂志社向中国艺术研究院以及院长连楫发起的这起违法合同的普通案件中，明显可以看出政治凌驾司法，人治大于法制的现象。</p>
+<p>纽约时报援引北京外国语大学新闻学副教授乔木的话说，江泽民和接替他出任中共中央总书记的胡锦涛在位期间，当局对《炎黄春秋》这样的出版物更为包容。</p>
+<p>“这么多年，对这本杂志一直有争议，但是办刊的人本身跟高层有些来往，”乔木说。“现在的老干部和退休官员不再有那样的影响了。”</p>
+<p>纽约时报援引杜导正的话说，他联系了几个人，希望他们可以代表杂志社介入此事，但他的努力至今尚未成功。杜导正称，他找了几个部长级的干部，但不知道为什么，他们都不愿意表态，都躲开了。</p>
+<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3%EF%BD%9C%E5%8C%97%E4%BA%AC%E6%B3%95%E9%99%A2%E6%8B%92%E7%BB%9D%E7%AB%8B%E6%A1%88-%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%9D%9A%E5%86%B3%E6%8A%97%E4%BA%89/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E6%94%B9%E7%BB%84%E9%A3%8E%E6%B3%A2/?category=18271" rel="tag">2016炎黄春秋改组风波</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%87%BA%E7%89%88%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">出版审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B/?category=18271" rel="tag">炎黄春秋</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 1天前</small>
@@ -765,97 +916,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%98%8E%E9%95%9C%E6%96%B0%E9%97%BB-%E8%85%BE%E8%AE%AF%E7%BD%91%E9%81%AD%E6%95%B4%E8%82%83-%E7%AE%A1%E7%90%86%E6%9D%83%E7%94%B1%E6%B7%B1%E5%9C%B3%E7%A7%BB%E4%BA%A4%E5%8C%97%E4%BA%AC/" target="cdt-mirror">明镜新闻 | 腾讯网遭整肃 管理权由深圳移交北京</a>
-</h2>
-<p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?resize=550%2C334" alt="57334542" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?w=700 700w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?resize=300%2C182 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57334542.jpg?resize=80%2C48 80w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p>【明报专讯】内地门户网站腾讯网早前误报道「习近平发飈重要讲话」，中宣部牵头小组进驻腾讯网调查，近日作出初步结论，勒令腾讯网总编和主编撤职；腾讯网从原来由深圳网信办监管改为由北京网信办管理。</p>
-<p>「发飈」事件惹火高层</p>
-<p>京城消息人士指， 「发飈」事件令高层大为恼火，定性为「重大负面事件」。中央网信办及中宣部因此整肃腾讯网；除删除相关页面，调查组重申，腾讯网并无新闻采访资质，却擅自允许编辑违规自行采编。</p>
-<p>近日，调查组作出初步结论，要求将腾讯网总编王永治，以及涉事主编撤职。王永志是内地资深新闻人，曾在新华社、《21世纪环球报道》、《凤凰周刊》等媒体任职，2005年任腾讯网新闻中心副总监，後历任腾讯网编委、总编辑。</p>
-<p>调查组还要求腾讯网变更主管机构，由原先隶属深圳网信办管理，改为北京网信办监管。内地新闻网站，采取注册地管理原则。腾讯网在深圳注册，经营许可证由广东发放，深圳网信办负责业务监管。实际上腾讯网编辑总部在北京，但北京网信办此前无监管权。目前包括新浪、网易、搜狐等内地门户网站，编辑部总部及注册地均在北京，并由北京网信办监管。</p>
-<p>新闻App亦遭整改 威胁下架</p>
-<p>此外，调查组也审查腾讯网主办的新闻客户端（App）「天天快报」。「天天快报」是腾讯网去年推出的新闻资讯平台，已投入数亿元人民币资金。消息人士指，调查人员在该App中，发现对一些中共领导人的描述与官方定论不符的文章。除要求删除相关文章外，又勒令对历史类话题进行严格审查。据悉，调查组要求，如果腾讯网对「天天快报」整改不符合要求，轻则关掉历史类专题，重则要求「天天快报」下架，不许再为手机用户提供资讯。</p>
-<p>锺仕</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%98%8E%E9%95%9C%E6%96%B0%E9%97%BB-%E8%85%BE%E8%AE%AF%E7%BD%91%E9%81%AD%E6%95%B4%E8%82%83-%E7%AE%A1%E7%90%86%E6%9D%83%E7%94%B1%E6%B7%B1%E5%9C%B3%E7%A7%BB%E4%BA%A4%E5%8C%97%E4%BA%AC/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%AE%A3%E9%83%A8/?category=18271" rel="tag">中宣部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E8%BF%91%E5%B9%B3/?category=18271" rel="tag">习近平</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%91%E9%A3%99/?category=18271" rel="tag">发飙</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%95%B4%E6%94%B9/?category=18271" rel="tag">整改</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%95%B4%E8%82%83/?category=18271" rel="tag">整肃</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E7%BD%91%E7%AB%99/?category=18271" rel="tag">新闻网站</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E4%BF%A1%E5%8A%9E/?category=18271" rel="tag">网信办</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%85%BE%E8%AE%AF%E7%BD%91/?category=18271" rel="tag">腾讯网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B0%83%E6%9F%A5%E7%BB%84/?category=18271" rel="tag">调查组</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%BF%9D%E8%A7%84/?category=18271" rel="tag">违规</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/bbc-%E9%A6%99%E6%B8%AF%E5%86%B2%E5%87%BB%E5%B9%BF%E5%9C%BA%E6%A1%88%E3%80%80%E9%BB%84%E4%B9%8B%E9%94%8B%E7%BD%97%E5%86%A0%E8%81%AA%E5%91%A8%E6%B0%B8%E5%BA%B7%E8%A2%AB%E5%88%A4/" target="cdt-mirror">BBC | 香港“冲击广场”案　黄之锋罗冠聪周永康被判有罪</a>
-</h2>
-<p><div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/160721034740_cn_joshua_wong_nathan_law_alex_chow_976x549_afp_nocredit.jpg?resize=550%2C309" alt="黄之锋（左）、罗冠聪（中）与周永康（右）在支持者陪同下到法院听判。" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/160721034740_cn_joshua_wong_nathan_law_alex_chow_976x549_afp_nocredit.jpg?w=660 660w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/160721034740_cn_joshua_wong_nathan_law_alex_chow_976x549_afp_nocredit.jpg?resize=300%2C169 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><p>黄之锋（左）、罗冠聪（中）与周永康（右）在支持者陪同下到法院听判。</p></div>
-<p><strong>香港学生领袖黄之锋、罗冠聪和周永康因2014年9月的“冲击公民广场”事件而被起诉参与非法集会一案宣判，法院裁定三人有罪。</strong></p>
-<p>“冲击公民广场”事件发生在学生罢课行动的尾声，而这最终为“占领中环”争取普选运动长达79日的堵路抗议拉开帷幕。</p>
-<p>香港东区裁判法院裁判官星期四（7月21日）裁定，黄之锋、周永康参与非法集会罪有罪；罗冠聪煽惑他人参与非法集结罪有罪。</p>
-<p>裁判官押后至8月15日判刑。在法院外的BBC中文网记者蔡晓颖报道说，三人获准取保候判，他们表示仍要研究判决书再决定是否上诉。</p>
-<p>案件发生于2014年9月26日晚上。公诉方称，当晚黄之锋领导的学民思潮向警方取得《不反对通知书》，合法集会，但不能超过22时。</p>
-<p>然而，公诉方称，黄之锋当晚22:20在讲台发言，并呼吁台下群众与他一起冲入民主派活动人士惯称公民广场的政府总部东翼前地。他语毕爬过栏杆冲入公民广场。</p>
-<p>罗冠聪在黄之锋离开讲台后接力发言，说公民广场已有“先头部队”，呼吁市民包围政府总部，其言论被在场警员录影。</p>
-<p>周永康则被指爬越公民广场闸口，搬开铁马，与其他市民坐在旗杆处。</p>
-<p>裁判官张天雁裁定黄之锋参与非法集会罪有罪，但煽惑他人参与非法集结罪无罪。周永康与罗冠聪分别被起诉一项参与非法集会罪和煽惑他人参与非法集结罪，两人均裁定有罪。</p>
-<p>按照香港《公安条例》规定，参与非法集会罪最高可被处以五年有期徒刑，煽惑他人参与非法集结最高可被判处三年监禁。</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/bbc-%E9%A6%99%E6%B8%AF%E5%86%B2%E5%87%BB%E5%B9%BF%E5%9C%BA%E6%A1%88%E3%80%80%E9%BB%84%E4%B9%8B%E9%94%8B%E7%BD%97%E5%86%A0%E8%81%AA%E5%91%A8%E6%B0%B8%E5%BA%B7%E8%A2%AB%E5%88%A4/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%86%B2%E5%87%BB%E5%85%AC%E6%B0%91%E5%B9%BF%E5%9C%BA/?category=18271" rel="tag">冲击公民广场</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%A0%E9%A2%86%E4%B8%AD%E7%8E%AF/?category=18271" rel="tag">占领中环</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%91%A8%E6%B0%B8%E5%BA%B7/?category=18271" rel="tag">周永康</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AD%A6%E6%B0%91%E6%80%9D%E6%BD%AE/?category=18271" rel="tag">学民思潮</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E4%B8%BB%E6%B4%BE/?category=18271" rel="tag">民主派</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E4%B8%BB%E6%B4%BE%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">民主派人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%97%E5%86%A0%E8%81%AA/?category=18271" rel="tag">罗冠聪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%9E%E6%B3%95%E9%9B%86%E4%BC%9A%E7%BD%AA/?category=18271" rel="tag">非法集会罪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%BB%84%E4%B9%8B%E9%94%8B/?category=18271" rel="tag">黄之锋</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%94%90%E6%98%A0%E7%BA%A2-hpv%E5%BB%B6%E8%AF%AF10%E5%B9%B4%E5%8F%8D%E6%98%A0%E4%BA%86%E8%8D%AF%E7%9B%91%E9%83%A8%E9%97%A8%E7%9A%84%E5%A4%B1%E8%81%8C/" target="cdt-mirror">唐映红 | HPV延误10年反映了药监部门的失职</a>
-</h2>
-<p><p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12-160311123U92V.jpg?resize=600%2C347" alt="12-160311123U92V" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12-160311123U92V.jpg?w=800 800w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12-160311123U92V.jpg?resize=300%2C173 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/12-160311123U92V.jpg?resize=768%2C444 768w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"></p>
-<p><strong>问：HPV疫苗比160个国家地区更晚上市反映了怎样的决策心理？</strong></p>
-<p>答：7月19日，葛兰素史克(GSK)官方宣布，<strong>他们预防宫颈癌的HPV疫苗终于在中国获得药监部门的上市许可，从此中国大陆民众可以无须跨境到国外就能通过注册疫苗来免疫预防宫颈癌以及一系列相关疾病。</strong>之前，<strong>世界上160多个国家地区早已普及了HPV疫苗的应用，包括中国的香港、澳门和台湾。</strong>像在香港，HPV疫苗以非常便宜的价格在大学中向学生推广，包括陆生在内，几乎都接种了疫苗。</p>
-<p>事实上，HPV疫苗早在10年前就开始应用推广，相比于其他国家地区，中国大陆民众<strong>晚了整整10年</strong>享受到HPV疫苗的免疫保障。<strong>在世界上22个高发宫颈癌的国家地区中，只有中国与尼泊尔迄今仍然没有普及应用HPV疫苗。</strong></p>
-<p>不仅如此，<strong>此次获准上市的GSK的HPV疫苗希瑞适(Cervarix)其实是已经落伍了的2价疫苗</strong>，只能免疫保障接种者感染两种HPV病毒，HPV16和HPV18。而据有关研究统计，中国大陆人群中，感染率最高的三种HPV病毒分别是HPV16、HPV52和HPV58，后两种病毒根本就没有包含在希瑞适的免疫保障范围内。<strong>现在其它国家地区开始应用普及的是默沙东(Merck & Co.)的佳达修9(Gardasil9),这是一种9价疫苗，能免疫保障几乎所有高危的HPV病毒，其中就包括16、52、58三种中国大陆人群感染率最高的三种高危病毒。</strong></p>
-<p>中国大陆作为宫颈癌的高发地区，却比其它国家地区<strong>晚了10年</strong>普及应用HPV疫苗。这造成的后果是有至少<strong>增加了197万起完全是可以通过及时的接种疫苗得以预防的宫颈癌病患。</strong>（根据2010年人口普查数据及患病率数据）这不仅造成<strong>上百万的女性遭受病痛的折磨和死亡的威胁</strong>；<strong>更造成30万左右花季少女和年轻妈妈无谓地失去生命</strong>（据2011年卫生部数据，中国每年约3万名妇女死于宫颈癌）；而且也<strong>大大地增加了医疗负担。</strong></p>
-<p>那么，为什么中国大陆药监部门会如此拖延HPV的上市时间，人为地阻碍大陆女性及时享受到免疫保障。这反映了怎样的决策心理？</p>
-<p>首先，这反映了<strong>中国大陆的药监部门是一个僵化的官僚体制。</strong>在组织心理学里，<strong>一个组织一旦形成了僵化的官僚体制，那么无谓的程序就会成为效率的最大阻碍。</strong>从表面上看，大陆药监部门依据大陆的相关法律，对引进的医疗药品要进行单独的临床三期实验。因此，哪怕全世界推广普及的HPV疫苗<strong>早已获得远比中国药监体系更为严格、专业和负责的美国药监局(FDA)的批准，以及在2009年获得世界卫生组织发布报告确认疫苗“安全并且有效”</strong>，世界上大部分国家和地区都直接采纳这个结论并尽快上市疫苗。<strong>当一个组织的官僚体制陷入到冗余程序而罔顾效率和效用的时候，这样的体制已经成为尸位素餐者的乐园。</strong>从管理学的角度，这样的官僚体制<strong>亟需立即整改，鞭策乃至清退那些尸位素餐者。</strong></p>
-<p>其次，更关键的是反映了<strong>中国大陆的药监部门在公共决策时，基本上没有考虑到社会民众的需要。</strong>由于中国的官僚机构和部门从组织上只服从上级的领导，基本上<strong>不会在意社会民众的诉求，也没有受到任何有效的舆论监督</strong>，所以无论从组织定位以及运转过程都不需要考虑社会民众的需要，没有也完全不必顾虑一个公共管理机构应当履行的服务职能，而只在意权力的行使以及享受傲慢行使权力过程中的优越感。<strong>一个从职能定位就缺乏聆听社会民众诉求，积极服务社会民众的公共管理机构，本质上就是反人民的。</strong>这样的机构攫取了公共权力，却不承担提供公共服务的职责。在一个正常社会里面，这样的机构根本就应当<strong>解散重组。</strong></p>
-<p>再者，由于中国大陆的药监局曾经发生过原局长郑筱萸因腐败而判处死刑，以及近年来外资药企的贿赂风波之后，整个药监局对新药的审批变得更加小心翼翼，不求有功，但求无过。HPV疫苗的人为拖延上市很大程度上就源于整个药监局的过度谨慎和保守。这反映了<strong>像药监局这样的专业职能部门根本就缺乏起码的专业性，无论从审批流程还是审核标准都缺乏起码的专业性。</strong>按理说，无论部门首长遭到怎样的处罚，执行业务的专业人员应该保持同样的专业标准和尺度来履行职责，但显然<strong>药监局履职尽责的审批标准和尺度并没有专业、客观和统一的标准，很容易受到各种情势的影响，既缺乏公平性更缺乏专业性。</strong></p>
-<p>概而言之，之所以HPV疫苗被人为地拖延到落后其它国家地区10年才上市，从组织心理学的角度，反映了负责药品审批的整个公共决策部门既表现出官僚体制的僵化，又严重缺乏聆听社会民众诉求以及提供公共服务的职能定位，更缺乏起码的专业性。一<strong>个既不专业，又对民众诉求不以为然，整个组织体制又严重官僚化和僵化，出现草菅人命也就不难理解。</strong></p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%94%90%E6%98%A0%E7%BA%A2-hpv%E5%BB%B6%E8%AF%AF10%E5%B9%B4%E5%8F%8D%E6%98%A0%E4%BA%86%E8%8D%AF%E7%9B%91%E9%83%A8%E9%97%A8%E7%9A%84%E5%A4%B1%E8%81%8C/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E5%85%B1%E6%9C%8D%E5%8A%A1/?category=18271" rel="tag">公共服务</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8C%BB%E7%96%97/?category=18271" rel="tag">医疗</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%AB%E7%94%9F%E9%83%A8/?category=18271" rel="tag">卫生部</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%94%90%E6%98%A0%E7%BA%A2/?category=18271" rel="tag">唐映红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%83%9A%E4%BD%93%E5%88%B6/?category=18271" rel="tag">官僚体制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%BA%E6%9E%84/?category=18271" rel="tag">机构</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%A0%94%E7%A9%B6/?category=18271" rel="tag">研究</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%8D%AF%E7%9B%91%E5%B1%80/?category=18271" rel="tag">药监局</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E8%83%A1%E9%94%A1%E8%BF%9B%EF%BC%9A%E6%88%91%E4%B8%93%E9%97%A8%E4%B9%B0%E4%BA%86%E4%B8%80%E4%BB%BD%E8%82%AF%E5%BE%B7%E5%9F%BA%E5%90%83/" target="cdt-mirror">【图说天朝】胡锡进：我专门买了一份肯德基吃</a>
-</h2>
-<p><p>南海仲裁案之后，全国各地一些“爱国主义人士”号召抵制肯德基并采取了现实行动。19日，胡锡进在微博发表了对表达了他对这种“极端爱国主义”的反对，他表示自己并不认同“抵制肯德基”这样的爱国形式，与此同时也反对自由派网民对“真正爱国者”的攻击。但是，不知出于何种原因，这条微博随后消失了。</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/hu.jpg?resize=543%2C404" alt="hu" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/hu.jpg?w=543 543w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/hu.jpg?resize=300%2C223 300w" sizes="(max-width: 543px) 100vw, 543px" data-recalc-dims="1"></p>
-<p>20日，胡锡进再度发表一张配图微博，声称自己今天“专门买了肯德基”，那是因为“这与爱不爱国无关”，当然，胡也再度强调了“请对爱国主义不顺眼的人勿指桑骂槐”。这条微博，导致了胡锡进同时受到了一些“左”的不满，以及“右”的讽刺……胡锡进再度转发了此条微博，并对他此前所谓的“极端爱国主义”人士做出了进一步的回应。</p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/100.jpg?resize=550%2C495" alt="100" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/100.jpg?w=591 591w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/100.jpg?resize=300%2C270 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p><strong>以下内容为数字时代编辑摘自部分微博评论：</strong></p>
-<p>@ss895：不得不佩服胡编叼盘技能，上面风向一变，立马转向，哈哈，这嗅觉不得不佩服。</p>
-<p>@Nolan_Yang：这种民粹主义情绪还不是贵报潜移默化灌输的？</p>
-<p>@风之凡云：你们带领起来的青年党，标志不就是砸日本车和反美帝吗？现在又多了反菲律宾香蕉，越南龙利鱼，有时候目标还是法国家乐福。试问一下，这些人有多少是环球时报的读者，老胡你不会装作不知道吧？我们都是过来人，都经历过的，本也没啥，只是现在网络发达，信息聚焦放大能力强大罢了。</p>
-<p>@萌萌娘的曼特宁：那些在肯德基店前拉横幅的不都是环球，共青团的忠实粉丝吗？</p>
-<p>@上古轩辕：种什么花结什么果，贵报输出的价值观也不见得充满理性与独立见解，您又何必为这些不理性且反智主义的人惊讶？</p>
-<p>@李剪头：你怂恿的爱国青年闹大了，你又开始切割，补药碧莲。</p>
-<p>——————————</p>
-<p>@penandsalt20：所以找你的逻辑，反过来说，你吃肯德基你就爱国啊！有种你抗洪去啊！你捐款啊。吃吃吃你也就这点能耐了。</p>
-<p>@真意堂中国：在肯德基店前抗议，其实也就是民意对美国霸权主义不满情绪的释放，象征意义大于实际意义。你不赞同这种表达方式我可以理解，但故意挑这种时间去买还在微博上发出来，我对此不能理解：你这是要故意制造事端，与爱国情绪作对的节奏么？</p>
-<p>@_呆木木君：也别哗众取宠故意吃肯德基挑衅。</p>
-<p>@智能手机不智能：商女不知亡国恨，隔江犹唱后庭花！</p>
-<p>@小渔赐：吃不吃你随便，拿出来气爱国青年，我只能说，你还是回去多喝点你吗羊水，补补在出来。</p>
-<p>@-厮-跟的扑棱蛾017：国家遭受了屈辱，老百姓至深的感受到国家的屈辱也是自己的屈辱，这是最天然的爱国情绪。胡锡进是基于权力的傲慢在嘲笑和侮辱这种情绪的表达和释放，胡锡进这种人的内心极其肮脏丑恶的，多数坏人坏不到胡锡进这种程度！</p>
-<p>@ZLP影子：卖国贼，你是美国的走狗吗？</p>
-<p>@西风古道e：抵制肯德基，实为抵制美国等西方反华势力，是民众朴素的爱国主义的反应，是爱国情感水到渠成、顺其自然的宣泄。当前国际形势下，爱国主义不怕多，只怕少，让人担忧的是民众朴素的爱国情感才刚露头，就被扣上“爱国流氓”的帽子，被扼杀在摇蓝里，如此一来，以后谁还谈爱国？更无人敢实施爱国的行动了。</p>
-<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E5%9B%BE%E8%AF%B4%E5%A4%A9%E6%9C%9D%E3%80%91%E8%83%A1%E9%94%A1%E8%BF%9B%EF%BC%9A%E6%88%91%E4%B8%93%E9%97%A8%E4%B9%B0%E4%BA%86%E4%B8%80%E4%BB%BD%E8%82%AF%E5%BE%B7%E5%9F%BA%E5%90%83/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B2/?category=18271" rel="tag">中国教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%AC%E6%B0%91/?category=18271" rel="tag">公民</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%A3%E4%BC%A0/?category=18271" rel="tag">宣传</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA/?category=18271" rel="tag">抵制肯德基</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC/?category=18271" rel="tag">爱国贼</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%82%AF%E5%BE%B7%E5%9F%BA/?category=18271" rel="tag">肯德基</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%83%A1%E9%94%A1%E8%BF%9B/?category=18271" rel="tag">胡锡进</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -867,7 +927,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://du1ux2871uqvu.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -877,5 +937,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
                 <td></td>
                 
         
-        <td><a href="https://du1ux2871uqvu.cloudfront.net">https://du1ux2871uqvu.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>

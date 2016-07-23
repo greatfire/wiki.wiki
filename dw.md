@@ -54,7 +54,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUgM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：安全内阁紧急磋商 多国声援</a>
 </h2>
@@ -222,7 +222,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">限期承认九二共识  蔡英文不接受</a>
 </h2>
@@ -307,6 +307,199 @@ rechts
 </p>
 <p>
 	<small> ============== 3小时前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：18岁疑凶打死9人 随后自杀</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据巴伐利亚广播电视台报道，枪击案发生在Moosach区奥林匹克购物中心。一名警方发言人在袭击发生后不久表示，袭击者逃逸。当地警方透过推特向市民发出不要外出、待在家中的警告，并呼吁民众远离出事的购物中心。</p>
+<p>
+据悉，约当地时间晚六点警方接到报案电话，报案者指出，枪声先是在购物中心的一家麦当劳响起。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19421735/19422388" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422388_401,00.jpg" alt="Deutschland Tödliche Schießerei in München"></a>
+
+</div> <p>
+<strong>疑凶确定 动机不明</strong></p>
+<p>
+周六凌晨，慕尼黑警方宣布警报暂时解除，并确认已有10人死亡，其中一人极有可能是凶手。另有至少16人受伤，其中部分人员伤势严重。目前慕尼黑警方确认疑似凶手的身份为一名18岁男子，持有德国和伊朗双重国籍，已在慕尼黑居住两年多。</p>
+<p>
+他在购物中心开枪杀人之后随即逃离，并一度与警方展开交火。警方最后在距离购物中心约一公里处发现他的尸体，从现场情况来看，应是自杀身亡。</p>
+<p>
+有关其作案动机，目前仍不清楚。但警方表示，由于基本确定凶嫌身份，有信心在较短时间内便能查明真相。</p>
+<div>
+警方此前曾援引目击者称，袭击者可能最多有三人，持有长枪。但警方此后表示，凶手应是单独作案，凶器是一把手枪。</div>
+<p>
+袭击事件发生后，慕尼黑当地交通暂时停摆。警方发出指令，暂时停止地铁、电车及巴士的运营。慕尼黑火车总站被疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。发生枪击案大约两个小时后，慕尼黑警方在推特写道：“我们还不知道袭击者的藏匿之处，请注意安全，远离公共场所。”</p>
+<p>
+周六凌晨，慕尼黑公共交通恢复营运。</p>
+<p>
+此外，警方还公布了一个热线电话号码：0800－77 66 350，以供民众查询信息或登记在事件中失联的人员信息。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422564_303,00.jpg" alt="Deutschland Deutsche und europäische Flagge auf Halbmast in Berlin" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>周六，联邦内政部长德梅齐埃下令全德境内下半旗，为慕尼黑枪击案受害者致哀。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422511_303,00.jpg" alt="Deutschland Tödliche Schießerei in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>事发地点慕尼黑奥林匹克购物中心附近也有民众自发为遇难者举行哀悼活动。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+媒体报道称，为应对袭击事件，慕尼黑警方共投入2300余名警力，德国警察精英部队GSG9也加入使命。为防止凶手从德国逃逸，捷克警方一度在德捷边界地带加强巡逻。</p>
+<p>
+得知事件发生后，正在美国度假途中的德国联邦内政部长德梅齐埃立即取消行程，返回德国。周六，德梅齐埃下令全德境内下半旗，为慕尼黑枪击案受害者致哀。</p>
+<p>
+巴伐利亚州州长泽霍费尔（Horst Seehofer）和该州内政部长海尔曼（Joachim Herrmann）也立即召开危机会议。</p>
+<p>
+德国总理默克尔周六主持联邦内阁安全会议，就慕尼黑袭击事件展开讨论。</p>
+<p>
+得知慕尼黑枪击事件消息后，美国总统奥巴马表示愿意提供支持，他表示：“我们还不知道到底发生了什么事情，不过我们的心牵挂着那些或许受伤的人们……我们愿提供一切他们（德方）需要的支持。”</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+</p>
+<p>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:18岁疑凶打死9人 随后自杀</a>
 </h2>
@@ -1734,46 +1927,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JU22?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中共加紧“强拆”？色达佛学院僧舍遭毁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）总部设在伦敦的自由西藏（Free Tibet）周四（7月21日）报告称，四川省甘孜藏族自治州色达县当地政府领导的一个工作组已开始对该县洛若乡一个藏传佛学院僧舍区的拆迁行动，并于当天早上将僧舍区内的修行者逐出。</p>
-<p>
-有多个西藏流亡团体表示，中共当局早在上月就曾下达一个针对色达县洛若乡喇荣五明佛学院的"整顿清理"告示，要求在2017年10月前将学院僧众人数控制在5000左右。至今年11月前还将开除2000多名学员，其中包括僧尼和居士。当局给出的理由是学院人满为患。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19420014/18822976" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18822976_401,00.jpg" alt="Tibet Buddhistisches Lehrinstitut Larung Wuming" title="资料图片：学院的僧众"></a>
-<p>资料图片：学院的僧众</p>
-</div> <p>
-成立于1980年的喇荣五明佛学院吸引成千上万僧尼在这里进行长期和短期学习。整个僧舍区是一片褐红色的小木屋。学员就居住在这里。</p>
-<p>
-实际上，早在2001年中共当局就开始拆除学院的部分僧舍，当时曾有两千多间僧舍遭拆。甚至早在1999年，政府就下达过相关"治理整顿"文件。</p>
-<p>
-自由亚洲电台引述藏人作家唯色的一个采访称，2001年的那次拆迁持续了一周多。当时，解放军进驻学院附近的乡村。拆除僧舍时，工作组和干部们播放流行歌曲。与此对应的是悲痛的尼姑跪在一旁痛哭。据称，当时还有一名尼姑自杀。</p>
-<p>
-预计未来几年喇荣五明佛学院遭遇的"拆除减员"情况还将更为严重。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19420014/18825589" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,18825589_401,00.jpg" alt="Tibet Buddhistisches Lehrinstitut Larung Wuming" title="资料图片：洛若乡位于海拔四千米的地方。去距离此地最近的大城市也要一天的时间。 "></a>
-<p>资料图片：洛若乡位于海拔四千米的地方。去距离此地最近的大城市也要一天的时间。 </p>
-</div> <p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
