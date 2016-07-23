@@ -17,6 +17,90 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">限期承认九二共识  蔡英文不接受</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）美国《华盛顿邮报》资深副主编魏茂斯（Lally Weymouth）以问答方式呈现报导内容，议题涵盖两岸政经关系、台湾地位、外交关系、美国军售、美国总统选举、经济发展、南海议题、女性国家领导者等方面。</p>
+<p>
+
+
+</p>
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%A4%E5%B2%B8%E6%B2%9F%E9%80%9A%E6%9C%BA%E5%88%B6%E4%B8%AD%E6%96%AD-%E5%8F%B0%E6%B9%BE%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19365667" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两岸沟通机制中断 台湾反应不一</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%8A%A8%E7%9C%9F%E6%A0%BC%E4%B8%A4%E5%B2%B8%E6%B2%9F%E9%80%9A%E6%9C%BA%E5%88%B6%E5%B7%B2%E5%81%9C%E6%91%86/a-19356374" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京"动真格"？两岸沟通机制已停摆</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>北京方面首度证实，鉴于蔡英文始终未能确认"九二共识"的原则，已切断两岸官方常态联络机构的联系。 (25.06.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%99%86%E5%AE%A2%E5%9B%A2%E4%BA%8B%E6%95%85%E4%BD%BF%E4%B8%A4%E5%B2%B8%E6%97%85%E6%B8%B8%E6%9B%B4%E5%9B%B0%E9%9A%BE/a-19412985" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">陆客团事故使两岸旅游更困难</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>陆客团在台湾遭遇火烧车事故，使得从5月20日以来就呈现低迷的两岸旅游更加艰困。两岸旅游业将何去何从，业者学者各有看法。 (19.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E8%AF%AF%E5%B0%84%E9%9B%84%E4%B8%89%E5%AF%BC%E5%BC%B9-%E9%98%B4%E8%B0%8B%E8%AE%BA%E7%94%9A%E5%9A%A3%E5%B0%98%E4%B8%8A/a-19376287" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾误射“雄三”导弹 阴谋论甚嚣尘上</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>台湾海军上周误射了一枚“雄三”反舰导弹，贯穿一艘在台湾海峡靠近澎湖海域作业的台籍渔船。阴谋论者认为，这或许是台湾军方刻意使蔡英文难堪，也可能是新政府意在挑衅大陆。 (04.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>台湾政府不能违反民意</p>
+<p>
+《华盛顿邮报》开门见山先问蔡英文对大陆领导人习近平的印象，蔡英文认为，习近平推动反腐肃贪，对大陆社会的发展很重要。同时她也希望，习近平在处理两岸关系时，可以更弹性一点，并期望习近平能明白，台湾是民主社会，领导人须按照人民的意愿行事。接着魏茂斯又问道，有学者指出，习近平对于蔡英文同意九二共识是有期限的，蔡英文回应，台湾政府不能违反民意，去接受对方设的期限。</p>
+<p>
+对此，中国官方媒体《环球时报》透过官方微博表示，这是蔡英文首度正式拒绝九二共识。但总统府发言人黄重谚表示，有关九二共识，蔡英文回应中提到就职演说有很清楚说明，并非外界所解读拒绝九二共识，而是针对华邮提问中提到''大陆方面有设定期限''所做出的回应。</p>
+<p>
+<b>面对敏感议题保留弹性</b></p>
+<p>
+在大陆施压台湾新政府要承认九二共识情况下，蔡英文总统始终维持面对敏感议题时的惯有模式，保留弹性、模糊以对。蔡英文在专访时也提及，两岸双方有多元沟通管道，不只存在于官方层次，还有民间沟通，但就近来发生的雄三飞弹误射事件、陆客团游览车火烧意外来看，两岸在官方层次上不如以往顺畅直接。</p>
+<p>
+民进党立委黄伟哲认为，蔡总统能讲的就是到这里了，但近期对岸的动作应是把九二共识作为''敲门砖''。他直言，如果对岸一直用九二共识来要求蔡政府"听话"，这样的态度也是台湾无法接受的，这并非对等沟通的立场。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422424/19409499" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409499_404,00.jpg" alt="Taiwan: Busunfall" title="火烧车事件显示两岸官方沟通不如以往顺畅直接"></a>
+<p>火烧车事件显示两岸官方沟通不如以往顺畅直接</p>
+</div> <p>
+<b>不接受南海仲裁结果</b></p>
+<p>
+对于《华盛顿邮报》问及南海仲裁结果，太平岛被判定为礁而非岛，因此不能享有专属经济海域，蔡英文提出三点理由，强调不会接受。第一，台湾是重要的利益相关人，但没有被邀请参加诉讼；第二，不能接受被称为"中国的台湾当局"；第三，太平岛本来就是一个岛屿。</p>
+<p>
+不过，前国民党立委邱毅则在脸书撰文表示，蔡英文面对美国老大哥，既已送出南海主权和太平岛运补基地的大礼，现在毫不犹豫的直接否认了九二共识。邱毅解读，蔡英文的如意算盘是，对外争取美日强权的支持，对内以不当党产条例和促进转型正义条例，斗争清算国民党。内外双管齐下，逐步达成实质台独的目标。</p>
+<p>
+<b>女性领导人展现台湾民主</b></p>
+<p>
+另外，有关蔡英文成为亚洲首位出身非政治家庭的民选女性国家领导人，蔡英文则是认为这个现象与台湾民主发展很有关系，认为台湾民主由下往上逐渐发展，因此会有许多政治领导者来自公民社会，因此与民气相接。</p>
+<p>
+蔡英文也表示，在男性主导社会中身为女性领导者的确有些难度，但也认为台湾社会已经够成熟到会把重点放在每位政治人物所呈现的品质与价值，而不是性别。她认为台湾人之所以投票给她是因为政策主张与价值观正是台湾目前所需。</p>
+<p>
+<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 15分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:18岁疑凶打死9人 随后自杀</a>
 </h2>
 <p>
@@ -1579,44 +1663,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JTwd?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：不出预料的裁决</a>
-</h2>
-<p>
-<p>
-<strong>德国之声：请问你们对今天裁判结果有甚麽看法</strong><strong>? </strong><strong>现在心情如何</strong><strong>?</strong></p>
-<p>
-罗冠聪：判决前对各方面的结果都作了预测及评估。因此今天是抱着平常心去面对裁决。反倒昨晚却很晚才休息，因为晚上接到冯敬恩(港大学生会前会长因为今年一月二十六日参与围堵校委会会议行动，在周三晚九时被警方拘捕) 被捕的消息, 于是跑去声援。其实, 由参与社运一天开始, 已经作了最坏地步的心理准备，即可能有一天要入狱。坦白说, 由检控到今天裁决, 压力也真不少, 因为要面对身边家人朋友的担忧, 他们担心我订罪记录（俗称留桉底）, 担心我前途等…。我惟有盼望他们能多谅解。</p>
-<p>
-周永康：我也有心理准备会罪成的。我的心情完全可以用愉快去形容。因为这个桉件本来在去年六月审理，一直拖到现在, 终于有一个结果,，身边一直担忧着我的人, 对我来说形成一股力压力，今天的结果起码是一个交待。对于留有案底，其实也没有什么忧虑, 因为这是一个政治案件，因政治案件被迫留有案底, 相信大家也明白是怎么一回事，将来找工作也不会到政府或公营机构去了, 所以不会影响人生的路向。</p>
-<p>
-<strong>德国之声：预计</strong><strong>8</strong><strong>月</strong><strong>15</strong><strong>日的判刑会重吗</strong><strong>? </strong><strong>有机会被判入狱吗</strong><strong>? </strong><strong>会否考虑上诉</strong><strong>?</strong></p>
-<p>
-周永康：我的看法是，这个其实是政治问题，政治的败坏，政府的失当，却委托法庭去按程式处理。如果判刑很重, 如被判入狱一段长时间, 其实变相帮了民主派9月份立法会选举中起了助选的推动作用; 而判入狱短时间也没此必要吧, 再加上没有前案例参考, 所以判入狱的机会可能不会太大。到8月15日正式判刑, 会再和律师商量, 是否作出上诉。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19419679/18195486" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18195486_404,00.jpg" alt="Hongkong Proteste 16.01.2015" title="黄雨伞成为香港公民运动的标志"></a>
-<p>黄雨伞成为香港公民运动的标志</p>
-</div> <p>
-<strong>德国之声：罗冠聪</strong><strong>, </strong><strong>你已经报名参选</strong><strong>9</strong><strong>月份立法会选举</strong><strong>, </strong><strong>今次判刑对你参选会否造成影响</strong><strong>?</strong></p>
-<p>
-罗冠聪：其实这个案件本来是去年六月中审理的，但一些推延到今天。早前考虑出选, 是基于民主运动一个新的一个转向，也是自己对社运的抱负与承担。因此。8月15日的判刑, 如刑期影响到参选工作及资格，就一定申请上诉。判刑并不会阻此我对推动民主运动的决心。</p>
-<p>
-<strong>德国之声：周永康</strong><strong>, </strong><strong>你</strong><strong>9</strong><strong>月份便前往英国继续攻读硕士课程</strong><strong>, </strong><strong>判刑会否影响你学业</strong><strong>?</strong></p>
-<p>
-周永康：如果判社会服务令或感化令等，会有一定完成年期，我应该隔几个月便会回香港的, 因此我相信, 法庭判刑也会考虑具体执行的操作问题。</p>
-<p>
-<strong>德国之声：将来完成学业后</strong><strong>, </strong><strong>还会重投或积极与社运吗</strong><strong>?</strong></p>
-<p>
-周永康：短期内, 对社会政治议题，我还是会关注及倡议的。未来对整个香港政制，我仍然会持续留心观察，发表意见的。</p>
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
