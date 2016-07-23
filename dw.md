@@ -171,6 +171,50 @@ rechts
 <p>
 	<small> ============== 1小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JUhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络视频疯传 凶手“是个好人”？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）7月23日周六，也就是袭击发生之后的第二天，许多慕尼黑人依然没有从震惊之中缓过神来：一名18岁的枪手在城市北部的奥林匹克购物中心开枪打死9人，打伤至少16人，并随后自杀。警方宣布遭遇"严重恐怖主义事态"，慕尼黑全城陷入紧急状态。</p>
+<p>
+由于枪手本人已经自杀身亡，警方无法从他口中得到证词。但警方倾向认为，本起案件没有政治背景。</p>
+<p>
+周六早晨调查行动仍在继续。购物中心周边地区依然处于封锁状态，警方搜查了慕尼黑马克斯福施塔特（Maxvorstadt）的一处住宅。据信，凶手与其父母住在那里。</p>
+<p>
+周五傍晚将近18点左右，这名18岁的伊朗裔德国男子在购物中心的一处麦当劳餐馆开枪，此后又向购物中心连发数枪，并随即逃逸。一名便衣警察发现他的行踪，并开枪射击。但目前仍不清楚，凶手当时是否中弹。不久之后，他的尸体在一公里远处的一条僻静街道上被发现，警察还在同一地点找到了一把手枪。</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/aVKWh_GjOLg?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
+<strong>疑凶邻居：“他是一个好人”</strong></p>
+<p>
+据媒体报道，凶手曾在慕尼黑居住多年，但此前并未进入警方视线。</p>
+<p>
+疑似袭击者的一名女性邻居对法新社表示，这名18岁男子是“一个好人”。这名来自马其顿的40岁女子称：“我从没见他生过气，从没听说过他和警察或者邻居闹过矛盾……他跟平常人一样会开怀大笑。”<br>
+这位女邻居同时透露，疑似袭击者的父亲是一名来自伊朗的出租车司机，母亲从前曾为连锁百货公司卡尔施塔特（Karstadt）工作。据称，疑凶还有一名弟弟。</p>
+<p>
+<b>警方：请提供视频 但别上传网络</b></p>
+<p>
+慕尼黑警察局局长安德烈呼吁民众，尽量向警方提供更多的事发现场手机视频。</p>
+<p>
+慕尼黑警察工会也发出类似呼吁，但同时警告人们，不要将案件现场视频上传网络，以避免干扰警方调查工作。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr">Möglicher Attentäter auf den Parkdeck des OEZ? <a href="https://twitter.com/hashtag/Muenchen?src=hash">#Muenchen</a> <a href="https://twitter.com/hashtag/oez?src=hash">#oez</a> <a href="https://twitter.com/hashtag/MunichShooting?src=hash">#MunichShooting</a> <a href="https://twitter.com/hashtag/munich?src=hash">#munich</a> <a href="https://t.co/xbAV15uo5U">pic.twitter.com/xbAV15uo5U</a></p>— Eyesonmedia (@eyesonmediamuc) <a href="https://twitter.com/eyesonmediamuc/status/756567789100527616">2016年7月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+尽管如此，事发之后已经有多段视频在网络上广泛传播，包括枪手在快餐店门前开枪的画面。而另一段手机视频画面则显示，一名枪手在一处停车场屋顶徘徊。周边大楼里的一位居民大声斥骂他，其中包括种族歧视用语。而枪手则回应称"你们现在满意了？……我是德国人……我出生在这里，在哈尔茨4（长期失业救济金）的环境中长大。"</p>
+<p>
+警方已经证实，视频中的枪手正是慕尼黑血案的凶手。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络视频疯传 凶手动机不明</a>
 </h2>
 <p>
@@ -1710,189 +1754,6 @@ rechts
 
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUGW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">尼斯案凶犯不孤单 5名嫌疑人正式被拘</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）法新社援引检察官周五报道，警方已对尼斯案的5名参与协助的嫌犯下了逮捕令。其中3人涉嫌协助恐怖袭击，还有两人涉嫌为凶犯布哈勒购置了武器。7月14日法国国庆当日，布哈勒驾驶一辆租来的载重货车冲进庆祝的人群，造成84人死亡，布哈勒本人被警察击毙。布哈勒作案时使用的正是嫌犯提供的武器。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B6%89%E5%AB%8C%E5%8F%82%E4%B8%8E%E5%B0%BC%E6%96%AF%E6%A1%88%EF%BC%95%E4%BA%BA%E6%8E%A5%E5%8F%97%E5%BA%AD%E5%AE%A1/a-19416924" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">涉嫌参与尼斯案５人接受庭审</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>法国今天开庭审理尼斯恐袭案中同凶手布哈勒有关的人员。与此同时，法国恐袭之后通常出现的超党派团结已不复存在。 (21.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B3%95%E5%9B%BD%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81%E5%86%8D%E5%BB%B6%E5%85%AD%E4%B8%AA%E6%9C%88/a-19413789" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">法国紧急状态再延六个月</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尼斯恐怖袭击后，法国国民议会表决通过法案，将全国紧急状态延长半年。这一决定是社会党领导的政府向在野党妥协的结果。 (20.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%B0%BC%E6%96%AF%E6%9D%80%E6%89%8B%E6%98%AF%E5%90%A6%E8%BF%98%E6%9C%89%E5%B8%AE%E5%87%B6/a-19407066" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">尼斯杀手是否还有帮凶？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>尼斯恐袭作案人是"独狼"，还是有帮凶？法国有关方面正全力调查。众多迹象显示，血案有着伊斯兰主义背景。
-(18.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-根据目前警方的调查结果，布哈勒筹备恐袭花了数月之久的时间，直到计划成熟。法国负责反恐的检察官默林（François Molins）周四说，以上结论是在对凶犯和嫌疑犯的通信记录和图片分析之后得出的。</p>
-<p>
-在布哈勒的一个手机里，存有2015年尼斯海滨大道焰火晚会以及音乐会的照片，照片的镜头对准了观众人群。手机里还存有一篇报纸上发表的文章，报道一名男子驱车撞向一个坐满顾客的餐馆露台。</p>
-<p>
-而迄今为止对这名恐怖分子的说法是，他在短短数天里策划了恐袭。</p>
-<p>
-对5名嫌疑犯的调查显示，尼斯血案发生后，他们之间进行了密切交流。对尼斯市的视频监视，以及手机里的图片和指纹的分析后，检察官通报说，37岁的突尼斯人和40岁的突尼斯裔法国人在尼斯恐袭前同布哈勒一同查看了那辆租来的作案大卡车，但检察官没有对作案动机作进一步说明。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="尼斯恐怖之夜—法新社记者的亲身经历" data-id="19401557" data-date="20160715" data-datetime="201607150854">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401207_303,00.jpg" alt="Frankreich Anschlag LKW rast in Nizza in Menschenmenge" title="那辆载重车">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>那辆载重车</h2>
-<p>挡风玻璃上满布洞眼：凶手驾驶的那辆载重车。根据到目前为止的报道，车上发现了这名31岁作案者的身份证。此人是具有突尼斯移民背景的法国公民。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401329_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="震惊">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>震惊</h2>
-<p>袭击事件发生后的最初数小时，蓝色海岸（Cote d'Azur）的这座美丽城市的街上一片混乱。施救人员照看幸存者和遇难者亲人；当局致力于摸清情况。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401325_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="首条报道—23时刚过">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>首条报道—23时刚过</h2>
-<p>当通讯社援引地方报纸《尼斯马丁》（Nice Martin）发出以下报道时，23点刚过：一辆载重车冲入人群。随后数小时，来自法国的特急报道接踵而至。第二天1点时分，当局已宣布死者数量达60。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401328_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="幸免于难">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>幸免于难</h2>
-<p>谁是作案人？谁是受害者？一名幸存者举起臂膀示意，他同袭击行为无关。到目前为止，警方相信，作案人是单枪匹马。不过，直至了解到有关载重车上这名男子的更多情况，还会延续一段时间。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401335_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="至少84人死亡">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>至少84人死亡</h2>
-<p>抢救人员眼前呈现的是一幅幅可怖场景。大街上到处是非死即伤的受害人。及至黎明，众多伤者仍生命垂危。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401322_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="原为节庆烟花盛会而来">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>原为节庆烟花盛会而来</h2>
-<p>摄影记者阿什本意是来报道国庆之夜的焰火盛会的。通讯社收到的他发来的照片均为当夜喜庆场面。但，很快，主题变了。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401326_303,00.jpg" alt="Frankreich Anschlag Lastwagen-Attacke in Nizza" title="“我们身处一场战争中”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>尼斯恐怖之夜—法新社记者的亲身经历</h4>
-<h2>“我们身处一场战争中”</h2>
-<p>警察和军队先后出现在尼斯街头。谁要是一时还未意识到局势的严峻性的话，那么，在内政部长卡赞诺夫早晨5时刚过所做的首次表态后就该清楚了：“我们处在同恐怖分子的战争中”。</p>
-<p class="author">
-作者: Marko Langer
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-在布哈勒的手机里，人们还找到一名嫌疑者写给他的短信，信中后者表达了对血洗讽刺漫画杂志《查理周刊》的支持。</p>
-<p>
-尼斯恐袭案一周后，法国议会批准将该国紧急状态延长至2017年初。面对人们"出事地点警力不足"的指责，法国内政部长卡泽纳夫（Bernard Cazeneuve）下令进行内部调查，反对党在多个场合表示对官方给出的尼斯警力数字予以怀疑。法国全国最高警长下周将出示调查报告。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
