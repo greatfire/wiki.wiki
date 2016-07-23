@@ -17,6 +17,45 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络视频疯传 凶手动机不明</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）7月23日周六，也就是袭击发生之后的第二天，许多慕尼黑人依然没有从震惊之中缓过神来：一名18岁的枪手在城市北部的奥林匹克购物中心开枪打死9人，打伤至少16人，并随后自杀。警方宣布遭遇"严重恐怖主义事态"，慕尼黑全城陷入紧急状态。</p>
+<p>
+不过，这起枪击案究竟是否带有政治背景，还是一起持枪乱杀事件，目前仍不清楚。由于枪手本人已经自杀身亡，警方无法从他口中得到证词。</p>
+<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/aVKWh_GjOLg?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
+即便如此，周六早晨调查行动仍在继续。购物中心周边地区依然处于封锁状态，警方搜查了慕尼黑马克斯福施塔特（Maxvorstadt）的一处住宅。据信，凶手与其父母住在那里，但警方尚未证实这一消息。</p>
+<p>
+周五傍晚将近18点左右，这名18岁的伊朗裔德国男子在购物中心的一处快餐店内开枪，此后又向购物中心连发数枪，并随即逃逸。一名便衣警察发现他的行踪，并开枪射击。但目前仍不清楚，凶手当时是否中弹。不久之后，他的尸体在一公里远处的一条僻静街道上被发现，警察还在同一地点找到了一把手枪。</p>
+<p>
+据媒体报道，凶手曾在慕尼黑居住多年，但此前并未进入警方视线。</p>
+<p>
+<b>警方：请提供视频 但别上传网络</b></p>
+<p>
+慕尼黑警察局局长安德烈呼吁民众，尽量向警方提供更多的事发现场手机视频。</p>
+<p>
+慕尼黑警察工会也发出类似呼吁，但同时警告人们，不要将案件现场视频上传网络，以避免干扰警方调查工作。</p>
+<div class="picBox full">
+<div class="group embeddedTweet">
+<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
+<p lang="de" dir="ltr">Möglicher Attentäter auf den Parkdeck des OEZ? <a href="https://twitter.com/hashtag/Muenchen?src=hash">#Muenchen</a> <a href="https://twitter.com/hashtag/oez?src=hash">#oez</a> <a href="https://twitter.com/hashtag/MunichShooting?src=hash">#MunichShooting</a> <a href="https://twitter.com/hashtag/munich?src=hash">#munich</a> <a href="https://t.co/xbAV15uo5U">pic.twitter.com/xbAV15uo5U</a></p>— Eyesonmedia (@eyesonmediamuc) <a href="https://twitter.com/eyesonmediamuc/status/756567789100527616">2016年7月22日</a>
+</blockquote>
+
+</div>
+</div>
+<p>
+尽管如此，事发之后已经有多段视频在网络上广泛传播，包括枪手在快餐店门前开枪的画面。而另一段手机视频画面则显示，一名枪手在一处停车场屋顶徘徊。周边大楼里的居民大声斥骂他，而他则回应称"你们现在满意了？……我是德国人……我出生在这里，在哈尔茨4（长期失业救济金）的环境中长大。"</p>
+<p>
+警方已经证实，视频中的枪手正是慕尼黑血案的凶手。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUgM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：安全内阁紧急磋商 多国声援</a>
 </h2>
 <p>
@@ -1736,63 +1775,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JU20?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">正式接受提名的特朗普主张"美国主义"</a>
-</h2>
-<p>
-
-
-
-<p>
-（德国之声中文网）特朗普的接受提名讲话是本次充满争议的克利夫兰共和党大会的高潮。安全、"法律和秩序"、"美国至上"为其讲话的重点。尽管党内对手继续强烈反对，特朗普仍毫不怀疑，自己定将入主白宫。</p>
-<p>
-特朗普在讲话中称，"美国主义而非全球化主义"是他领导下的美国行政当局的行动纲领。他称，如果领导美国的政治领袖不将美国置于首位，美国就不会为他国所尊重，"从2017年起，这一点就将改变-我将进入政治疆场。"他称，随着他就任总统，强者就不能对无法保护自己的弱者继续随心所欲施压。他称，他熟悉现有政治体系，他是唯一一个能修理这一体系的人。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19420012/19419952" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19419952_404,00.jpg" alt="USA Republican National Convention in Cleveland Donald Trump Rede" title="特朗普在正式接受提名讲话中疾呼“美国至上”"></a>
-<p>特朗普在正式接受提名讲话中疾呼“美国至上”</p>
-</div> 
-<p>
-特朗普在讲话中称，他给所有代表的一个信息就是，侵袭、困扰国家的刑事犯罪和暴力现象很快就将终结。他同时许诺，将给美国带回数以百万计的就业机会。他同时强调，没有"法律和秩序"就不会有经济增长。他抨击现总统奥巴马在这一领域"全线失败"。他指责现总统也要对重新抬头的种族主义负责。他重申，将在美、墨边界线上设置阻止非法移民入境的界墙。</p>
-<p>
-特朗普抨击民主党竞争对手希拉里·克林顿实为传媒和捐款人的玩偶。他尤其对希拉里·克林顿未因其电子信丑闻而受到应有的惩罚表示愤怒。</p>
-<p>
-一些观察家认为，与迄今的表态相比较，特朗普此次讲话明显有更多实质性内容，从而向所有人显示，作为竞选人，特朗普的态度是认真的，其中包括对国际恐怖主义的斗争。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19420012/19419951" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19419951_404,00.jpg" alt="USA Republican National Convention in Cleveland Donald Trump Rede" title="大会暴露共和党内部分裂严重"></a>
-<p>大会暴露共和党内部分裂严重</p>
-</div> 
-<p>
-观察家们同时指出，此次为期4天大会凸显出，选战白炽化阶段在即，共和党内分裂如昨。</p>
-<p>
-特朗普的女儿伊万卡（Ivanka）在此前在会上讲话，为父亲特朗普的正式登场作了最后铺垫。她强调，特里普在一年多来的预选战之前就已经是美国选民的热门人选，而现在，他更无可非议成为首选。她称，父亲是一名斗士，一生为自己的家庭、职工而战，现在，更将为整个国家而战。她称，"如果我父亲说，将使美国再度强大，那么，他也肯定会做到"。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19420012/19419926" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19419926_404,00.jpg" alt="USA Republican National Convention in Cleveland Ivanka Trump" title="伊万卡讲话突出父亲“富于人情”一面"></a>
-<p>伊万卡讲话突出父亲“富于人情”一面</p>
-</div> 
-<p>
-伊万卡的出场是共和党大会组织者们计划的组成部分之一，意在突出作为竞选人的特朗普具有严肃性、亲和力。</p>
-<p>
-这一安排是否成功或许下周便揭晓：民主党将在费城召开大会，正式提名希拉里·克林顿为奥巴马的继任候选人。届时，美国将获得选择机会，或者说，艰难选择的机会。</p>
-
-<p>
-<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
