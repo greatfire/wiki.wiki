@@ -76,7 +76,7 @@
 <br></p>
 </p>
 <p>
-	<small> ============== 16分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUtr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"铁腕"埃尔多安 "收拾"数千机构</a>
 </h2>
@@ -145,7 +145,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUqb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔恐怖袭击 死伤惨重</a>
 </h2>
@@ -660,7 +660,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUjt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国恐袭和未遂恐袭事件回顾</a>
 </h2>
