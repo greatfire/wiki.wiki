@@ -17,6 +17,43 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUhv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒂姆·凯恩成为克林顿竞选搭档</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）有意竞选下届总统的希拉里·克林顿美国当地时间周五（7月23日）通过推特宣布，挑选前弗吉尼亚州州长蒂姆·凯恩（Tim Kaine）作为搭档，竞选副总统。</p>
+<p>
+58岁的凯恩被认为是民主党内经验丰富的政界干才。他从一开便支持希拉里·克林顿成为奥巴马的继任者，入主白宫，本人也早就被视为副总统候选人的热门人选之一。凯恩早先曾当过弗吉尼亚州首府里士满（Richmond）的市长，后任副州长，2006年任州长。2013年起，他代表本州，进入国会参议院。位于东部的弗吉尼亚是可能对大选起决定性影响的若干"摇摆州"之一。在这些州，很难预测最终是民主党人还是共和党人赢得多数。</p>
+<p>
+<strong>中间立场</strong></p>
+<p>
+根据诸多美国评论员家的看法，克林顿挑选凯恩是出于稳健考虑，避免因挑选某个政坛新手而冒风险。作为所谓的立场持中之人，凯恩也能吸引那些独立选民，此外，也有助于说服共和党营内那些受到竞选人特朗普惊吓的人士转向民主党。</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422611/19349966" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19349966_404,00.jpg" alt="USA Tim Kaine" title="凯恩从一开始就是希拉里·克林顿竞选下届总统的铁杆支持者"></a>
+<p>凯恩从一开始就是希拉里·克林顿竞选下届总统的铁杆支持者</p>
+</div>
+<p>凯恩让克林顿动心的另一个强项肯定是：能说一口流利西班牙语，他在青年时期曾在洪都拉斯当过志愿服务人员。这一点当能获得西语裔美国选民的认可。在可能是最重要的"摇摆州"佛罗里达，西班牙语移民在总人口中的比例据称目前已达20％。</p>
+<p>
+<strong>可能被特朗普抓把柄？</strong></p>
+<p>
+2009年，奥巴马总统提名凯恩成为民主党主席。另据媒体报道，在担任正、副州长期间，他曾接受馈赠。他自己在财产报表中也列出了总值16多万美元的"礼物"收受单，其中包括旅游、衣服及其它好处。在佛吉尼亚州，这些行为并不违法。不过，美国媒体相信，特朗普阵营会在选战中将此事挑大。</p>
+<p>
+一般预期，希拉里·克林顿将在下周举行的民主党费城代表大会上被正式提名为本党下届总统竞选人。届时，将有来自全国50个州、5个海外领地及首都华盛顿特区的4000多名民主党代表与会。</p>
+<p>
+在共和党方面，特朗普新近提名印第安纳州州长彭斯（Mike Pence）为副总统候选人。　</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络视频疯传 凶手动机不明</a>
 </h2>
 <p>
@@ -1865,69 +1902,6 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JU74?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">林祖恋因受贿被正式批捕</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）前乌坎村村委会主任林祖恋因涉嫌受贿周五被正式拘捕。中新网报道，"7月21日，经汕尾市人民检察院审查，依法对陆丰市人民检察院立案侦查的东海镇乌坎村原党总支书记、村委会主任林祖恋，以涉嫌受贿罪决定逮捕。案件正在进一步侦查中。"</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%9E%97%E7%A5%96%E6%81%8B%E5%AE%B6%E5%B1%9E%E6%8B%92%E7%BB%9D%E5%AE%98%E6%96%B9%E6%8C%87%E5%AE%9A%E5%BE%8B%E5%B8%88/a-19381867" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">林祖恋家属拒绝官方指定律师</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>前乌坎村委会主任林祖恋被警方带走数周后，执法机关为他指定了律师，但林祖恋的家属不服，认为林案不在"法律援助"范畴。 (06.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%95%BF%E5%B9%B3%E8%A7%82%E5%AF%9F%E4%B9%8C%E5%9D%8E%E4%B8%80%E5%9B%BD%E4%B8%A4%E5%88%B6%E7%9A%84%E5%A2%83%E5%86%85%E8%AF%95%E9%AA%8C/a-19345844" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">长平观察：乌坎，“一国两制”的境内试验</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中国当局轻易夷平乌坎这块“历史丰碑”。时评人长平认为，这个境内试验的悲剧结局证明，整体专制之下，局部民主难有容身之地。 (21.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B9%8C%E5%9D%8E%E6%9D%91%E6%B0%91%E6%AC%B2%E4%B8%8A%E8%AE%BF-%E5%AE%98%E6%96%B9%E5%85%AC%E5%B8%83%E6%9E%97%E7%A5%96%E6%81%8B%E8%AE%A4%E7%BD%AA%E8%A7%86%E9%A2%91/a-19344118" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">乌坎村民欲上访 官方公布林祖恋认罪视频</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>广东乌坎村村民周一发起游行，并拟于周二上访。中国官方在此时公布了林祖恋接受审讯的画面，称林“主动供认收受巨额贿赂”。此外，汕尾市政府对部分“境外媒体”提出点名批评，称其在乌坎进行煽动、策划、导演。
-(21.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-林祖恋6月中旬被捕前，担任广东汕尾陆丰市乌坎村党委书记、村委会主任。2011年因土地征收问题，当地民众自发组织了大规模抗议活动，曾引起国内外媒体的高度关注。第二年年初，林祖恋被村民一人一票推选为村委会主任。</p>
-<p>
-但将近5年来，乌坎征收土地的问题并没有得到解决。今年6月，林祖恋发表公开信呼吁将举行大型土地流失的追讨活动，行动之前，林祖恋被警方带走，数天后，汕尾检察院播放了"认罪视频"，林祖恋承认在工程项目以及采购项目中收取回扣，并愿意如实"坦白交待"。</p>
-<p>
-据新华社周四晚些时候的报道，汕尾陆丰市检察院称，林祖恋已在视频里承认了自2012年以来接受的主要贿赂。</p>
-<p>
-林祖恋的妻子杨珍对路透社说，警察于6月18日凌晨冲进他们的住宅并逮捕了她的丈夫，此后至今，林祖恋一直处在关押的状态。林祖恋亲属聘请的两名律师也被当局拒绝，因此，林案至今是否使用了官方指定律师，目前还不清楚。</p>
-<p>
-林祖恋不是乌坎村因受贿被抓的第一人。2014年两名村委会副主任因收受贿赂分别被判处2年和4年的有期徒刑。另一名村委会领导已逃到美国并在那里申请了政治避难，他对路透社表示，避难的原因是担心安全以及"政治迫害"。村民还告诉媒体，另两名村委已辞职，一名会计已得到抓捕警告。</p>
-<p>
-汕尾陆丰市政府在一份写给路透社的声明中说，在乌坎村委会主任林祖恋一案中，"没有发现任何不公正的的威逼以及惩罚行为"，也没有违背村民的权利和利益。</p>
-
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-
 </p>
 <p>
 	<small> ============== 1天前</small>
