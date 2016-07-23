@@ -17,6 +17,161 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:18岁疑凶打死9人 随后自杀</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据巴伐利亚广播电视台报道，枪击案发生在Moosach区奥林匹克购物中心。一名警方发言人在袭击发生后不久表示，袭击者逃逸。当地警方透过推特向市民发出不要外出、待在家中的警告，并呼吁民众远离出事的购物中心。</p>
+<p>
+据悉，约当地时间晚六点警方接到报案电话，报案者指出，枪声先是在购物中心的一家麦当劳响起。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19421735/19422266" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422266_401,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Großeinsatz"></a>
+
+</div> <p>
+截至发稿时，慕尼黑警方宣布警报暂时解除，并确认已有10人死亡，其中一人极有可能是凶手。截止发稿时，慕尼黑警方仅确认疑似凶手的身份为18岁的伊朗裔德国人，已在慕尼黑居住两年多。</p>
+<div>
+警方此前曾援引目击者称，携带武器的袭击者共有三个人，并且不排除伊斯兰极端主义或极右翼恐怖袭击的可能。但警方此后表示，凶手应是单独作案。</div>
+<p>
+袭击事件发生后，慕尼黑当地交通暂时停摆。警方发出指令，暂时停止地铁、电车及巴士的运营。慕尼黑火车总站被疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。发生枪击案大约两个小时后，慕尼黑警方在推特写道：“我们还不知道袭击者的藏匿之处，请注意安全，远离公共场所。”</p>
+<p>
+周六凌晨，慕尼黑公共交通恢复营运。</p>
+<p>
+此外，警方还公布了一个热线电话号码：0800－77 66 350，以供民众查询信息或登记在事件中失联的人员信息。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+媒体报道称，德国各地警察陆续增援慕尼黑，德国警察精英部队GSG9也加入使命。为防止凶手从德国逃逸，捷克警方在边界地带加强巡逻。</p>
+<p>
+巴伐利亚州州长泽霍费尔（Horst Seehofer）和该州内政部长海尔曼（Joachim Herrmann）召开危机会议。正在访问美国途中的德国联邦内政部长德梅齐埃立即取消行程，返回德国。</p>
+<p>
+得知慕尼黑枪击事件消息后，美国总统奥巴马表示愿意提供支持，他表示：“我们还不知道到底发生了什么事情，不过我们的心牵挂着那些或许受伤的人们……我们愿提供一切他们（德方）需要的支持。”</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+</p>
+<p>
+	<small> ============== 5小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:警报解除  十人死亡</a>
 </h2>
 <p>
@@ -1459,48 +1614,6 @@ rechts
 周永康：短期内, 对社会政治议题，我还是会关注及倡议的。未来对整个香港政制，我仍然会持续留心观察，发表意见的。</p>
 <p>
 <em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JTpu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：一万五千名抗争者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）"看起来像是一座围城。警察在广东省338省道附近设置了路障，检查过路者的证件和行李，不是当地车号的汽车被要求掉头返回。用词客客气气，但语气不容置疑。距离这里两公里处是乌坎。这个地区再次遭到隔离，乌坎再次验证了自己的声誉：中国最反叛的村庄。" 德国《明星》周刊（Stern）本周四（7月21日）发表的一篇文章开头这样写道，作者接着指出，自6月中旬，数千乌坎走上街头举行集会，为了保护自己："有些村民将锣放在卧室，一旦有警察闯进来他们会击锣向邻居发出警告。政府向乌坎派出了数百名警力。"</p>
-<p>
-近5年前，那里的1.5万名村民因土地私下变卖问题发生官民冲突，引起大规模示威，轰动中外。事件后来推动了村委会进行民主改选。作者Janis Vougioukas接着写道，乌坎这个名字让当局万分警惕："当年示威的组织者大部分都在监狱或是远走他乡。不过反抗的作风得到了传承。媒体虽不被获准进入乌坎，用手机拍摄的照片可以看到事态的大概：每天傍晚，大约有一半的村民走上街头举行游行。他们晃动手中的国旗，呼喊着'还我土地'的口号。"</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1684/c-19419262/15785810" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15785810_404,00.jpg" alt="China Wukan Kommunalwahl Lin Zuluan" title="林祖恋资料图片"></a>
-<p>林祖恋资料图片</p>
-</div>
-<p>乌坎维权自2011年开始。当局先是使用通常的手段应对--逮捕和酷刑。之后事情出现了令人惊讶的转变，省政府对村民表示了理解。时任广东书记的汪洋允许村委会进行民主改选："中国各地都关注乌坎的发展。许多人都希望中国的民主化能从乌坎开始。然而乐观的气氛已荡然无存。6月中旬，警方闯入民选的村委会主任林祖恋家中将他带走。当局指控70岁的林祖恋收受贿赂。"文章写道，现在已升职为中国国务院副总理的汪洋保持沉默："习近平上台后，共产党实施铁腕政策。博主、律师或者是非政府组织成员时常遭到恐吓或遭到逮捕。这些天来，几乎没有人相信中国会出现民主和政治开放。"</p>
-<p>
-标题为"1.5万名反抗者"（15 000 Rebellen）的文章最后援引了林祖恋被逮捕几天前接受了一家香港电视台的采访，这也是他最后一次接受媒体访问。当时他向记者表示："他们会与我们争斗、逮捕、对付我们，但是我抗争，为了胜利或是死亡。"</p>
-<p>
-悲伤北极熊</p>
-<p>
-《汉堡晚报》（Hamburger Abendblatt）则关注到了世界上最可怜的北极熊，它的玻璃窗前挤满了照相的人群："他们争相与这只'全球最悲伤北极熊'合照自拍。这只熊叫比萨，它生活在广州正佳购物中心的动物园。这里还有极地狐，白鲸还有海象。" 亚洲动物基金会今年一月初动物园投入使用后评价到"这是一个可怕的动物监狱。"</p>	<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="zh" dir="ltr">世界上最悲伤的北极熊在中国：关在广州商场<br>北极熊貌似奄奄一息。 北极熊的活动范围。 今年1月北极熊的情况。 据英国《泰晤士报》<a href="https://t.co/qOmhbK0mKM">https://t.co/qOmhbK0mKM</a> <a href="https://t.co/EBPfam2Hx8">pic.twitter.com/EBPfam2Hx8</a></p>— 中文焦点新闻 (@cnfocus) <a href="https://twitter.com/cnfocus/status/754060530663292929">2016年7月15日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-作者Jana Hannemann接着写道："该组织认为，这不是动物应该生活的空间，他们将相关视频和照片发布到了互联网络上。购物中心副总经理李承唐不认同这种说法，接受《广州日报》采访时，他表示水族馆的北极熊很开心。"</p>
-<p>
-题目为"全球最悲伤的北极熊生活在购物中心"（Der "traurigste Eisbär der Welt" lebt in Shopping-Center）的文章指出，然而国际媒体对动物的处境提出批评后，事情出现了转变。根据亚洲动物基金会网站消息，购物中心对这家机构发出邀请，负责人接受了亚洲动物基金会提出的协助措施，并且许诺将会给动物创造更好的生活环境。"</p>
-<p>
-该基金会一名成员表示，比萨的生活条件稍有改善，双方会面不久后，它的住所增加了雪量。访客们也被告知与动物的相处之道。该组织依然会与商场进行对话，希望可以推动动物生活环境的进一步转变。他们要拯救这只"全球最悲伤的北极熊"。</p>
-<p>
-[摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
-
 </p>
 <p>
 	<small> ============== 2天前</small>
