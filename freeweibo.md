@@ -90,7 +90,7 @@
 </h2>
 <p>//@越王尝胆再世: //@sandywu616://@一品泥人://@多多爸比://@管汝佳_良知在线://@斯韦爵:此如此之国如何爱？<br><br>RE: 就邢台事件来看，就政府责任心而言，中国真的不应该建造核电站，更不应该建造三峡大坝。旷古丑闻，千古奇冤，全体媒体哑火，全体爱国贼缄默，只剩下微博删帖删帖再删帖。这样的国，只有领导没有公民。这样的国，让傻逼们去爱吧！ http://t.cn/R2dbA3v<br><img src="http://ww1.sinaimg.cn/large/55555cb3gw1f63i0eemqxj20kh0mzmzd.jpg"></p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/4000367396057628" target="freeweibo-mirror">SPAM //@耳光赵荒唐:“不管你们信不信，反正我信。”[…</a>
 </h2>
