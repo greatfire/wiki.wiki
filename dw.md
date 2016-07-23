@@ -17,6 +17,198 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUlK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：“凶手没有政治作案动机”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周六（7月23日）中午，慕尼黑警察局局长胡贝尔托斯·安德烈（Hubertus Andrä）、慕尼黑检察院发言人托马斯·施泰因克劳斯-科赫（Thomas Steinkraus-Koch）以及巴伐利亚州刑侦局局长罗伯特·海姆贝格（Robert Heimberbger）召开新闻发布会，就此前一天发生的枪击事件以及随后的调查工作做出说明。在此过程中，他们回答了一些外界普遍关心的问题。</p>
+<p>
+<b>枪手的作案动机究竟是什么？</b></p>
+<p>
+调查机构在周六对凶手与其父母同住的公寓进行了搜索，并取得大量证据材料。检方表示，在凶手的住处没有发现与伊斯兰极端主义或恐怖组织"伊斯兰国"有关的物品。由此推断，这起案件应是典型的"滥杀无辜事件"（Amoklauf），没有任何政治背景。</p>
+<p>
+据称，凶手拥有许多与"滥杀无辜事件"相关的材料和书籍。此外，有证据表明，凶手生前曾因为精神抑郁而接受治疗。警方同时表示，凶手选择在7月22日作案"显然"受到挪威布雷维克枪杀案的影响。五年前，布雷维克在于特岛枪杀77人。</p>
+<p>
+此前也有报道称，这名18岁的伊朗移民后代热衷于电脑第一人称射击游戏（俗称"杀人游戏"），并且崇拜"温嫩顿枪击案"的作案凶手。</p>
+<p>
+2009年3月11日，德国巴符州小城温嫩顿发生校园枪击事件，一名17岁少年开枪打死15人后自杀身亡。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422822/19422326" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_401,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑警察局长安德烈（图中）召开新闻发布会"></a>
+<p>慕尼黑警察局长安德烈（图中）召开新闻发布会</p>
+</div> <p>
+<b>凶手是什么人，是否独自作案？</b></p>
+<p>
+凶手为18岁的伊朗裔德国人，目前在学校就读。他在慕尼黑出生长大，没有难民背景。检方同时表示没有迹象显示，还有其他作案人员。</p>
+<p>
+<b>枪杀案的受害者是什么人？</b></p>
+<p>
+慕尼黑警察局局长安德烈表示，本次枪击事件的遇难者几乎都是青少年，9人中有8人年龄在14岁到20岁之间，其余一名遇难者45岁。他们均来自慕尼黑或周边地区，没有外来人员或游客。死者中有三名女性。在事发地点麦当劳餐厅内外，以及奥林匹克购物中心内均发现遇难者尸体。</p>
+<p>
+安德烈表示既无法证实，也无法否认，凶手是否有针对性地射杀青年人。此前曾有消息称，凶手入侵他人脸书帐户，并向青少年发送活动邀请，借此诱使他们前往案发现场。检方正在对此进行调查。</p>
+<p>
+<b>凶手持有的是何种武器？</b></p>
+<p>
+巴伐利亚州刑侦局负责人海姆贝格表示，凶手用来做案的是一把非法持有的9毫米口径手枪。他拥有300多发子弹，自杀时手枪弹夹和背包里还有子弹。</p>
+<p>
+<b>凶手如何身亡？</b></p>
+<p>
+检方表示，案发之后确实有便衣警员发现凶手，并向其开枪。但此后对凶手的尸检结果显示，警员当时并未击中目标。凶手身上的唯一枪伤位于头部左侧，鉴于凶手是左撇子，有理由认定他是开枪自杀。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422564_303,00.jpg" alt="Deutschland Deutsche und europäische Flagge auf Halbmast in Berlin" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>周六，联邦内政部长德梅齐埃下令全德境内下半旗，为慕尼黑枪击案受害者致哀。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422511_303,00.jpg" alt="Deutschland Tödliche Schießerei in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>事发地点慕尼黑奥林匹克购物中心附近也有民众自发为遇难者举行哀悼活动。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 12分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSz2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">创伤与彷徨—逃亡德国的未成年难民</a>
 </h2>
 <p>
@@ -504,7 +696,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：18岁疑凶打死9人 随后自杀</a>
 </h2>
@@ -1720,40 +1912,6 @@ rechts
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
 <p>
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUH4?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">泽林视点： 风险伙伴土耳其</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）北京行动慢半拍：土耳其发生政变企图翌日，北京才作出表态。外交部发言人陆慷说，望土耳其政府能尽快重新控制局势。这可是一个在情况显示它非常可能实现的时候才表达的愿望。它也是一个符合自己利益的愿望。若政变成功，北京多年来扩建双边关系的努力很可能受到威胁，因为，中国主席习近平和土耳其总统埃尔多安之间关系可谓融洽。</p>
-<p>
-对中国而言，土耳其在两个层面上都重要：作为欧洲和中亚之间的桥梁，它一方面对新丝绸之路项目有战略上的重要意义。数月来，中国人在古丝绸之路沿线多国那里寻求伙伴、投下巨资。另一方面，在北京的经济计划中，伊斯坦布尔位居要津。以此而言，北京大举投资土耳其基本设施，以求获得长期保险入口、为本国商品获得安全中转枢纽， 便不足怪了。</p>
-
-<p>
-<b>重要枢纽</b></p>
-
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101356/c-19420946/18561289" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,18561289_404,00.jpg" alt="Frank Sieren *PROVISORISCH*" title="本文作者"></a>
-<p>本文作者</p>
-</div>
-<p>还在2014年，中国一个合股集团便承担了安卡拉和伊斯坦布尔之间的41亿美元铁路项目融资。至2023年，土耳其境内还将投入另外450亿美元，铺设1万公里高铁线路。其中很大部分据称将由中国企业承建。在本年度20国峰会之前，两国能源部长刚在北京会了面，达成一项核交易，根据该交易，两国将在开发核技术领域方面密切合作，并双双从中受益。中国向土耳其方面介绍本国的研究进展情况，以便使自己下一步便能在土耳其建造核电站。欧盟中唯一尚在建造核电站的法国则两手空空。在列车技术上，中国也。</p>
-<p>
-除经济角度外，土耳其还尤其在地缘战略上对中国意义重大。土耳其不仅是中亚和欧洲之间的一个枢纽，也是通往中东的枢纽。不过，在政治上，安卡拉和北京之间的关系复杂。因为，埃尔多安感到自己有责任保护被视为属于突厥族的受到北京严控的维吾尔人。北京指控在维族人聚居的新疆自治区存在分离主义运动和恐怖主义，反过来，很多维族人则抱怨中国当局实行文化、政治和宗教迫害。</p>
-<p>
-信任感受挫</p>
-<p>
-与此同时，土耳其自身又是伊斯兰国的受害者。伊斯兰国恐怖分子也混入维吾尔人中。中国亦被伊斯兰国列入恐袭名单。去年，埃尔多安在北京访问时许诺，他和他的政府不会允许在土境内发生有损于中国的任何行为。然而，北京眼下自然会发问，若自己的军队也起而反抗，此人之诺言价值几何？言及稳定，埃尔多安本人还有多少意义？中国人对埃尔多安的信任感开始动摇了。一个孤注一掷的人，毕竟不合中国人的口味。北京会更为小心。</p>
-
-
-<p>
-<em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
