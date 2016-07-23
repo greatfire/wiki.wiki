@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUqb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔恐怖袭击 死伤惨重</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 阿富汗卫生部消息称，目前，袭击至少造成了61人死、207人伤。总统加尼(Aschraf Ghani)表示："和平集会示威是阿富汗每一个公民的合法权利，政府将尽其所能确保这项权利。"而人权组织大赦国际也就袭击进行了表态："这样的袭击提醒我们，阿富汗的冲突还没有结束，反而更加激烈了。"</p>
+<p>
+爆炸发生在喀布尔市中心的一个广场上。当时，大约有1万多名哈扎拉族人正在进行示威。爆炸发生在集会人群中间。这也是近几个月来，阿富汗经历的又一次重大恐怖袭击。就在今年4月，阿富汗安全部门的一座办公楼遭到袭击，造成60多人丧生。</p>
+<p>
+目前，极端恐怖组织"伊斯兰国"已经宣称对袭击案负责，该组织所属的Amaq通讯社称，"两名伊斯兰国战士在喀布尔的什叶派集会上引爆了炸弹背心。"</p>
+<p>
+而另一个极端组织塔利班则通过其发言人表示："我们决不会参与任何会分裂阿富汗人民的事件。"</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19423149/19422713" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422713_401,00.jpg" alt="Afghanistan Kabul Proteste Hazara Minderheit Stromversorgung" title="什叶派穆斯林集会示威现场"></a>
+<p>什叶派穆斯林集会示威现场</p>
+</div> <p>
+<b>少数民族盼用电</b></p>
+<p>
+本周六的示威中，哈扎拉族人主要是在抗议当局修改一条高压输电线路的规划。按照最初的规划，新的高压输电线路将穿过哈扎拉族聚居的巴米扬省。不过，当局后来以工程费用为由对规划进行了修改，哈扎拉族人因此感到受歧视。目前，阿富汗6成民众依然无缘用电，因此该输电线路工程也被认为是重要的区域发展项目。哈扎拉族人希望，输电线路能够按照最初的规划经过贫穷的巴米扬省。</p>
+<p>
+哈扎拉族是阿富汗的少数民族，约占全国人口总数的15%。这一以什叶派穆斯林为主的民族通常被认为受到歧视。在阿富汗境内，逊尼派穆斯林占据多数。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUnP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络传媒的利与弊</a>
 </h2>
 <p>
@@ -1737,199 +1770,6 @@ rechts
 "持这一观点的其实也不只是中共内部的保守派。首任以色列驻华大使苏赋特(Zev Suffot)就曾在1992年于访问河南时指出：'认为他们是犹太人的说法是毫无根据的；这些人同犹太教没有关系'。但是，有一点必须明确：外人没有资格评判一个团体是否维持了传统身份、或者是否已被同化。就算这一话题和宗教没有关系，外人也依然没有资格去评判。"</p>
 <p>
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUKp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两届奥运兴奋剂复查 45例违禁</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）在2008年北京奥运会和2012年伦敦奥运会上，运动员们的尿样被冷藏保存，以便今后进行复检。而周五（7月22日）公布的第二批复查结果显示，有45个尿样测试曾阳性反应。</p>
-<p>
-迄今为止，国际奥委会共对这两届奥运会的1234份尿样进行了
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%A5%A5%E8%BF%90%E8%8D%AF%E6%A3%80%E5%A4%8D%E6%9F%A5-31%E5%90%8D%E8%BF%90%E5%8A%A8%E5%91%98%E4%B8%8D%E5%90%88%E6%A0%BC/a-19264113">复检</a>，共有98份呈阳性反应。国际奥委会主席、德国人巴赫（Thomas Bach）就此表示："最新的复查行动再次显示国际奥委会为打击兴奋剂所作出的努力。"</p>
-<p>
-<b>23名北京奥运奖牌获得者"落马"</b></p>
-<p>
-这次复查阳性的尿样中，30份取自北京奥运会参赛选手，其中23人获得了奖牌。违禁现象共涉及四个项目，八个国家。另外12个违禁案例来自伦敦奥运会，涉及两个项目，九个国家。国际奥委会没有公布名单，但相关选手及其所属国家的奥委会已经得到通知，制裁措施可以立即启动。</p>
-<p>
-国际奥委会宣布，今年里约热内卢奥运会之后将继续对北京奥运和伦敦奥运的留存尿样进行复查。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="服用兴奋剂的荒诞借口" data-id="19106829" data-date="20160311" data-datetime="201603111542">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19100540_303,00.jpg" alt="Maria Scharapowa Tennis " title="网球明星莎拉波娃：没有看到名单">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>网球明星莎拉波娃：没有看到名单</h2>
-<p>网球明星莎拉波娃（Maria Scharapowa）说， “从2006年开始，我就服用这种药，”但是她拒绝透露作为一名身强力壮的运动员服用一种心脏病药物的原因。2016年初，心脏病药物米屈肼（Meldonium） 被列入兴奋剂类药物的名单。莎拉波娃的解释是：“我没有看过名单。”然而，运动员无知并不意味着免受处罚。 </p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16081619_303,00.jpg" alt="Olympische Momente Galerie" title="林福德·克里斯蒂：因为吃鳄梨">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>林福德·克里斯蒂：因为吃鳄梨</h2>
-<p> 林福德·克里斯蒂（Linford Christie 左2）1999年39岁时因被发现服用兴奋剂而断送了其体育生涯。这位1992年的奥运冠军被检测出诺龙（Nandrolon ）成分。他的解释很有意思：没服用兴奋剂，而是只吃了鳄梨。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17358582_303,00.jpg" alt="Johann Mühlegg Olympische Spiele Salt Lake City 2002" title="约翰·米勒克：特殊的饮食">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>约翰·米勒克：特殊的饮食</h2>
-<p>在2002年冬季奥运会上，德国越野滑雪运动员米雷克（Johann Mühlegg）夺取了三枚金牌。之后因与德国滑雪俱乐部发生纠纷而“转会”西班牙。他在被发现服用兴奋剂（Epo）后表示：“我在最近5天里进行特殊的饮食限制，只服用蛋白质和碳水化合物。”
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16300613_303,00.jpg" alt="Radrennsport - Lance Armstrong" title=" 弗洛伊德·兰迪斯：喝了太多威士忌">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2> 弗洛伊德·兰迪斯：喝了太多威士忌</h2>
-<p>
-美国自行车健将阿姆斯特朗（Lance Armstrong）退役之后，其队友兰迪斯（ Floyd Landis）突然一鸣惊人，赢得2006年环法自行车赛冠军。但不久他便被披露药检阳性而被取消冠军资格。当时他解释说是因为喝了太多威士忌，最后不得不承认服用了兴奋剂。 </p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17100809_303,00.jpg" alt="Champions League - VSC Debrecen - AC Florenz" title="阿德里安·穆图：只为提高性能力 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>阿德里安·穆图：只为提高性能力 </h2>
-<p>
-切尔西的前国脚2004年被发现服用可卡因，对此他的解释是：“我只是为了提高我的性能力”。为此他付出的代价是被罚款1720万欧元。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16990743_303,00.jpg" alt="Martina Hingis Schweiz Tennis Tennisspielerin" title="玛蒂娜·辛吉斯：果汁被放药">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>玛蒂娜·辛吉斯：果汁被放药</h2>
-<p>2007年，网球名将 玛蒂娜·辛吉斯（ Martina Hingis）在匆忙召开的新闻发布会上宣布因腰痛退出网坛。在当年的温布尔登网球锦标赛上她被检测出可卡因成分。辛吉斯认为有人对她阴谋陷害：“有人在我喝的果汁中放了药物。”
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19102308_303,00.jpg" alt="Raimondas Rumsas Radsport " title="莱蒙达斯·鲁姆萨斯：丈母娘的兴奋剂">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>莱蒙达斯·鲁姆萨斯：丈母娘的兴奋剂</h2>
-<p>立陶宛车手莱蒙达斯·鲁姆萨斯（Raimundas Rumsas）夺得环法自行车赛季军，完全出人意料之外。但就在比赛结束之际，他的妻子因被发现在车中携带大量禁药在法国海关被捕。夫妇二人声称这些药物是为患病的鲁姆萨斯丈母娘而购。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,17007648_303,00.jpg" alt="Dieter Baumann" title="迪特尔·鲍曼：牙膏的原因 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>迪特尔·鲍曼：牙膏的原因 </h2>
-<p>德国长跑名将迪特尔·鲍曼（Dieter Baumann）荣获1992年巴塞罗那奥运500米冠军。1999年他被检测出服用兴奋剂。鲍曼的解释是牙膏被掺入兴奋剂。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,16530180_303,00.jpg" alt="Tyler Hamilton" title="泰勒·汉密尔顿：原因来自胎死腹中的双胞胎 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>泰勒·汉密尔顿：原因来自胎死腹中的双胞胎 </h2>
-<p>美国自行车手泰勒·汉密尔顿（Tyler Hamilton）获得2004年奥运会金牌。但之后爆出血检呈阳性的丑闻。他对此的解释颇为荒诞： “我体内的阳性血细胞来自死于腹中的双胞胎的干细胞。”后来汉密尔顿对服用兴奋剂供认不讳。 </p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19101733_303,00.jpg" alt="Bob Lenny Paul " title="莱尼·保罗：牛肉含激素 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>服用兴奋剂的荒诞借口</h4>
-<h2>莱尼·保罗：牛肉含激素 </h2>
-<p>1997年，英国山坡冰道雪橇运动员莱尼·保罗（Lenny Paul）被发现体内含有很高的兴奋剂成分。对于这一检测结果他的解释是：“我吃了意大利肉酱面，用的是服用了激素的牛肉。”
-</p>
-<p class="author">
-作者: Joscha Weber
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> 
-
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
