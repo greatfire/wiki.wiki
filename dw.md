@@ -17,6 +17,76 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUjt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">发生在德国的恐袭和未遂恐袭事件</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2016年7月，一周之内，德国就接连发生2起导致多人死亡的暴力袭击事件。以下为您盘点最近10年来发生在德国的各种恐怖袭击和未遂袭击事件。</p>
+<p>
+2016年7月-维尔茨堡</p>
+<p>
+7月18日晚，一名来自阿富汗的17岁难民在维尔茨堡的一辆短途火车上用斧头和尖刀砍伤多名来自香港的旅客。其中几人伤势严重。作案者在逃亡时被警方击毙。此次袭击显然具有极端伊斯兰主义动机：嫌犯在一段自白视频中曾表示将在德国开始"神圣的行动"。之后恐怖组织"伊斯兰国"宣称，对在德国维尔茨堡地区发生的袭击事件负责。17岁的行凶犯此前是否与"伊斯兰国"有联系，目前还不清楚。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422733/19422141" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422141_404,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑袭击事件发生后警方加强安全警戒"></a>
+<p>慕尼黑袭击事件发生后警方加强安全警戒</p>
+</div> <p>
+2016年5月-杜塞尔多夫</p>
+<p>
+疑似恐怖组织"伊斯兰国"的3名成员在北威州、勃兰登堡州和巴符州被逮捕。当局认为，他们与在法国被逮捕的另一名恐怖分子一起策划在杜塞尔多夫的中心城区发动恐怖袭击。按照其计划，他们中2人负责引爆炸药，另外2人用机枪和炸药尽可能多的杀死平民。</p>
+<p>
+2016年2月-柏林</p>
+<p>
+德国警方在柏林查获了一个涉嫌实施恐怖袭击的恐怖分子小组，并同时在柏林、北威州和下萨克森州开始打击行动。4名阿尔及利亚籍嫌犯计划在柏林策划一起袭击事件，但是在初始阶段便被警方挫败。</p>
+<p>
+2015年4月-上乌尔瑟尔</p>
+<p>
+德国黑森州警方逮捕了一对涉嫌在一次自行车赛期间实施恐怖袭击的夫妇，他们具有极端伊斯兰主义背景。为安全起见，比赛被临时取消。在这对夫妇住房的地下室，警方查获了用于制作炸弹的雷管。男嫌犯因伪造证件和非法拥有武器炸药被判监禁2年半。</p>
+<p>
+2012年12月-波恩</p>
+
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,890327_4,00.jpg" alt="Bombengefahr in Köln" title="被遗留在波恩火车站站台的炸药包"><p>被遗留在波恩火车站站台的炸药包</p>
+</div>
+<p>波恩火车总站站台上发现一个装有炸药的旅行包。检察机构认为这是一起具有极端伊斯兰主义背景的未遂恐怖袭击事件。2013年，涉嫌策划袭击右翼极端组织"亲北威州"头目的4名嫌犯被逮捕。据信正是其中一名嫌犯将装有炸药的旅行包放置在波恩火车站。从2014年9月开始，上述恐怖嫌疑犯一直在杜塞尔多夫接受法庭审讯。</p>
+<p>
+2011年4月-杜塞尔多夫</p>
+<p>
+警方在杜塞尔多夫逮捕了3名涉嫌基地恐怖组织成员，他们被控计划在德国实施炸弹袭击。2011年12月，所谓"杜塞尔多夫小组"的第4名成员在波鸿市被逮捕。2014年年底，4人均被判处多年监禁。</p>
+<p>
+2011年3月-美茵河畔法兰克福</p>
+<p>
+警方未能阻止发生在法兰克福机场的一起恐怖袭击。一名科索沃阿尔巴尼亚人开枪杀害了2名美国士兵，导致另外2人重伤。凶犯被判处无期徒刑。</p>
+<p>
+2007年9月-上施勒多恩，厄藻兰</p>
+<p>
+伊斯兰极端组织"厄藻兰小组"的所有成员在上施勒多恩被逮捕。2010年，该小组的4名成员被控计划对迪斯科舞厅、机场和在德国的美国机构进行恐怖袭击。他们被判罪名成立，最高获刑12年。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422733/15690059" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15690059_404,00.jpg" alt="Sauerland-Gruppe Prozess Düsseldorf" title="极端组织“厄藻兰小组”成员接受庭审"></a>
+<p>极端组织“厄藻兰小组”成员接受庭审</p>
+</div> <p>
+2006年7月-科隆</p>
+<p>
+在科隆火车总站，一辆来往于哈姆和科布伦茨之间的短途火车被安装了炸弹。然而，这枚定时炸弹并没有爆炸。2008年12月，安放炸弹的嫌犯被判处终身监禁。</p>
+<p>
+<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 20分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUhv?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">蒂姆·凯恩成为克林顿竞选搭档</a>
 </h2>
 <p>
@@ -1817,91 +1887,6 @@ rechts
 
 <p>
 <em>“</em><em>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</em><em>”</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JU8Z?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">“1+6”圆桌对话 李克强呼吁协调经济政策</a>
-</h2>
-<p>
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%93%E5%AE%B6%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%B5%B0%E5%8A%BF%E7%A8%B3-%E4%BB%A3%E4%BB%B7%E5%A4%A7/a-19402919" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专家：中国经济走势稳 代价大</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>世界第二大经济体中国新的经济增长数字表现稳健。但经济学家警告：太多的国有企业只有依靠贷款才能存活——这给银行带来严重后果。 (15.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E5%94%B1%E4%B8%8D%E8%A1%B0%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E/a-19377180" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：唱不衰的中国经济</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>周一的德语媒体，再次将目光投向了中国经济的产业结构转型，以及德中贸易围绕中国市场经营环境的一些争议。 (04.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%AE%A2%E5%BA%A7%E8%AF%84%E8%AE%BA%E4%B8%AD%E6%AC%A7%E5%90%88%E4%BD%9C%E8%B0%81%E8%B5%A2%E8%B0%81%E8%BE%93/a-19385698" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">客座评论：中欧合作，谁赢谁输？</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>中欧峰会下周开幕。在英国脱欧的背景下，欧盟未来的不确定性会给中欧合作也带来一丝寒意。现在的中国和欧洲，似乎都处在一个相对困难的境地，从来没有像现在这样彼此需要。中欧合作的前景如何？其基础又在哪里？ (10.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E4%BA%A6%E6%95%8C%E4%BA%A6%E5%8F%8B%E7%9A%84%E6%AC%A7%E4%B8%AD%E4%B8%8E%E7%BD%97%E6%9B%BC%E6%AD%BB/a-19362640" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德语媒体：亦敌亦友的欧中与“罗曼死”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>欧洲与中国之间的关系是合作与竞争并存，德国《商报》披露，布鲁塞尔正在酝酿应对中国企业在欧并购热潮，讨论是否将某些具有战略意义的领域纳入保护伞之下。而Lady Gaga会见达赖喇嘛惹怒北京的话题也引起了德语媒体的注意。 (28.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>（德国之声中文网）本周五（7月22日）在北京举行的"1+6"圆桌对话上，李克强呼吁加强经济政策的协调。他表示，有使用政策工具空间的国家应考虑扩大政府开支。他同时呼吁改革金融与劳工市场。</p>
-<p>
-李克强说，地缘政治风险增加，不确定性和不稳定因素增多，各国应共同合作，推动世界经济复苏。</p>
-<p>
-李克强表示，尽管面临强大的下行压力，但中国经济"长期向好的基本面没有改变"。中国政府负债率不高，政府将加大对"影子银行"的治理，监督地方政府的财政。</p>
-<p>
-李克强表示，在英国退欧造成金融动荡的背景下，中国将继续推行人民币汇率的市场化改革。中国将保持人民币汇率的基本稳定，不会加入贸易战、货币战。</p>
-<p>
-李克强与六个国际组织的负责人共同出席新闻简报会并作出上述表态。这六个国际组织包括：世界银行、国际货币基金组织、世贸组织、国际劳工组织、经济合作与发展组织、金融稳定理事会。</p>
-<p>
-据中国官方新华社报道，此次"1+6"圆桌对话会主题是："全球经济形势和挑战"与"中国经济转型中的增长新动能"。《南华早报》网报道说，这一对话尚属首次，突显北京希望扩大在多边国际组织中的影响力。本周六，20国集团（G20）财长与央行行长会议将在成都举行。中国今年担任G20主席国。</p>
-<p>
-美国财长雅各布·卢周四表示，G20财长无须采取类似2008-2009年全球金融危机期间的大规模经济刺激措施。</p>
-<p>
-路透社分析说，与许多发达经济体不同，中国仍有采取财政和货币政策措施的充分空间。但有担心认为，刺激措施不足以弥补疲弱的需求，从而让中国陷入"流动性陷阱"。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19420419/19401468" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19401468_401,00.jpg" alt="China Baustelle" title="今年前两季度中国经济增长率均为6.7%，国际货币基金组织上调对中国全年经济预测至6.6%（图为年初北京金融区的建筑工地）"></a>
-<p>今年前两季度中国经济增长率均为6.7%，国际货币基金组织上调对中国全年经济预测至6.6%（图为年初北京金融区的建筑工地）</p>
-</div> 
-<p>
-今年第二季度，中国经济增速比预期略快。政府开支和房地产市场的回升促进了工业生产，但民间投资增速下滑，今年下半年预计经济增长势头将有所减弱。</p>
-<p>
-第二季度中国经济同比增长6.7%，与第一季度持平。但民营经济动力不足、房地产市场出现疲弱迹象，都显示，政府今年可能要采取额外的刺激措施，以实现6.5-7%的经济增长目标。</p>
-<p>
-投资者担心，在英国退欧的影响下，中国经济增长下滑的趋势或加强，从而对全球经济带来更大的不确定性。</p>
-<p>
-国际货币基金组织总干事拉加德呼吁欧盟尽快解决英国退欧事宜。该组织周二下调对全球经济今明两年的经济增长率预测，同时对中国今年增长率的预测上调0.1%，至6.6%。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
