@@ -17,6 +17,57 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUnP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络传媒的利与弊</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）周五（7月22日）晚上，在尚无一家电视台的记者及时赶到慕尼黑枪击案现场时，有关枪击案的消息已经成为一家媒体醒目的大标题：慕尼黑奥林匹克购物中心发生枪击案的消息在推特或者脸书等社交媒体迅速传播。与尼斯或者奥尔兰多袭击事件在网上的传播一样，慕尼黑枪击案也清楚地表明，网络作为实时媒体也蕴藏着危险。</p>
+<p>
+不过我们可以先来看看社交媒体积极的一面。在慕尼黑发生枪击案时，警方全副武装出动搜寻案犯。慕尼黑警方的情报工作在网上受到广泛赞扬。报道说，警方试图通过其推特帐户，最大程度地增加案件的透明度。公民和记者也都通过推特帐户将有关遇难者人数或者案情最新发展情况用英、法或土耳其文迅速上传到网上。网友对警方的工作给予赞扬和由衷地感谢。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422951/19422068" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422068_404,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="枪击案期间上传网上视频给警方的行动带来麻烦"></a>
+<p>枪击案期间上传网上视频给警方的行动带来麻烦</p>
+</div> <p>
+<b>寻找留宿地点</b></p>
+<p>
+案件发生后，网络上除了#muenchen（慕尼黑）和 #oez（奥林匹克购物中心）这两个关键词使用最多之外，推特上还更多地出现了"打开大门"（#offenetür）这一关键词。枪击案发生后，网民对惊慌失措的路人提供帮助。网民可以使用推特通过适当的关键词找到安身之地或者临时过夜的地方。</p>
+<p>
+Facebook 社交网站也为慕尼黑人开启了"Safety Check"服务功能。网民可以通过这一服务功能向所有亲朋好友报平安。尼斯或者巴黎发生恐怖袭击事件之后，Facebook社交网站就曾启用这一服务功能。</p>
+<p>
+<b>网上传播假图片</b></p>
+<p>
+但是互联网的弊端也很快一目了然。有关慕尼黑枪击案的首批报道还未出现，推特网站上就出现了所谓的奥林匹克购物中心的图片，而且可以看到死、伤者。这些未经查实的图片在网上迅速传播，甚至还被一家电视台转载。实际上，在这种情况下迅速登出的图片常常不是老照片就是假图片。</p>
+<p>
+不过，也有现场拍摄的图片和画面在网上被公布，并给警方带来麻烦。警方也一再呼吁网民不要将照片和视频发送上网。因为凶犯可以通过这些图片和画面清楚地了解警察所在的位置。</p>
+<p>
+目击者视频上网</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422951/19422147" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422147_404,00.jpg" alt="Deutschland Videostandbild von Polizisten während der Schießerei in München" title="慕尼黑枪击案期间上传网络的视频"></a>
+<p>慕尼黑枪击案期间上传网络的视频</p>
+</div>
+<p>尽管如此，仍有目击者将很多现场拍摄的视频发送到网上。一段视频就显示，一名男子在一家快餐店前多次射击。另一个视频显示一名男子在购物中心旁边的停车场屋顶来回跑动，与居民对话，后又开枪射击。</p>
+<p>
+显然，两个视频中展示的男子均是作案枪手。现在，警方请求网友将录像交给调查人员以便尽快澄清案件。</p>
+<p>
+尤其令警方恼火的是可以现场直播的视频应用程序。比如，凭借名为Periscope的手机应用程序，行人可对奥林匹克购物中心周边的警力部署进行数分钟的现场直播。一位慕尼黑人的类似视频直播赢得85万观众。</p>
+<p>
+<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 19分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUlK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案："凶手没有政治作案动机"</a>
 </h2>
 <p>
@@ -446,7 +497,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUjt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国恐袭和未遂恐袭事件回顾</a>
 </h2>
@@ -1879,207 +1930,6 @@ rechts
 <p>
 <em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！<br>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUKH?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美高官访华      离不开南海议题</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）赖斯（Susan Rice）接受路透社采访时表示，即便华盛顿力求控制情况，美国军队仍将会继续在南中国海"巡航、飞跃和执行任务"。中国一再发出警告，称这种巡逻行动可能会以"灾难"收尾。</p>
-<p>
-离奥巴马离任还有不到半年的时间，赖斯计划于7月24至7月27访华，任务包括继续维系两个全球最大经济体的关系。她补充表示"我会推动双方的合作。"</p>
-<p>
-7月12日，位于海牙的常设仲裁庭作出裁决，中国在南海的主权主张"没有法律基础"、中国在南海海域不享有"历史性权利"。中方对此判决感到恼火，称该判决"非法无效"。</p>
-<p>
-当记者问到赖斯此行将会向中国释放何种信息时，她表示："在过去几个星期，我多次与中国方面进行了沟通，我们对彼此的观点十分了解。我们将敦促相关各方保持克制。"</p>
-<p>
-中国期间她将访问北京和上海，几乎同一时期，美国国务卿将访问菲律宾和老挝，克里预计将重申美国对菲律宾的安全承诺，安抚这两个东南亚伙伴。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col2">
-<div class="imgTeaserM slideshow noDim" data-title="中国南海“微整形”工程 效果清晰可见" data-id="18560709" data-date="20150703" data-datetime="201507031657">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18558429_302,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="接近完工">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>接近完工</h2>
-<p>今年6月28日拍摄的卫星图像显示，中国在存在主权争议的永暑礁（Fiery Cross Riff）修建的一条3000米长的飞机跑道修建已经进入尾声。理论上，该跑道足以满足空客A380机型的起降。与7个月之前的卫星图像比较，中国在南中国海人工岛屿的建造速度惊人。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18270381_302,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="岛上设施">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>岛上设施</h2>
-<p>这张卫星图片是去年11月拍摄的，人们可以看到岛上正在进行建造工程。据悉，岛屿上已经设有一个直升机停机坪，一个300米长的码头，还有面积大到足以停靠军队油轮的海港。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18558433_302,00.jpg" alt="Satelitenaufnahmen Spratly-Inseln Asia Maritime Transparency Iniative" title="赤瓜礁">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>赤瓜礁</h2>
-<p>中国在争议海域填的首个海造地工程之一就是在赤瓜礁（South Johnson Reef）进行的。赤瓜礁由中国实际控制。这张最近拍摄的图片可以看到，岛上北端一座雷达塔的修建接近完工。华盛顿战略与国际研究中心下属机构亚洲海事透明倡议（AMTI）表示，岛屿中心位置可能修建了一座大型的多层军事基地。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18389801_302,00.jpg" alt="China Expansionspolitik in Südchinesischem Meer" title="军事基地？">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>军事基地？</h2>
-<p>自从今年年初，在斯普拉特利群岛（Spratly Islands，中国称为南沙群岛)之内的美济礁（Mischief Reef）附近，中国也开始大兴土木。专家推测，美济礁未来可能会成为中方的海军军事基地。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17993844_302,00.jpg" alt="EINSCHRÄNKUNG Projekt IHS Jane’s " title="飞速建设">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>飞速建设</h2>
-<p>南熏礁（Gaven-Riff）的人工岛工程始于2014年，施工速度很快，已经填海造出11.4万平方米土地。对比2014年3月的左图和2014年8月的右图，一座人工新岛赫然成形。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18270389_302,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="防空塔">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>防空塔</h2>
-<p>根据亚洲海事透明倡议，自2003年起，中国就在南熏礁部署了军力。专家们表示，岛上主广场上似乎建立一个防空塔。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18270391_302,00.jpg" alt="China Bildergalerie Chinas Diplomatie mit dem Bagger" title="如何造岛">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>如何造岛</h2>
-<p>扩张岛礁的基本流程是从海底疏浚砂石，倒在浅滩上，砂会聚集至高水位线以上，之前岸床或者岛礁的位置就被隐藏起来。然后用推土机等工具将砂子弄平。建造完想要的土地面积后，岛屿周边工人要建立壁垒，防止侵蚀和风暴潮。之后就开始建造各种设施。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,15847554_302,00.jpg" alt="Karte Südchinesisches Meer Chinesisch" title="“沙土长城”">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>“沙土长城”</h2>
-<p>中国对南中国海上约90%的区域提出领土要求，而菲律宾、越南、马来西亚、文莱等国也对这块资源丰富的水域提出主权要求。南中国海是重要的世界贸易航运通道，每年都有价值约5万亿美元的货物经由该海域运往全球各地。中国的填海造地被美国军方称为“沙土长城”工程，美国对建造人工岛屿的意图表示严重关切。北京认为，其对南中国海拥有“历史性权利”。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,18491654_302,00.jpg" alt="US Militärpräsenz im Südchinesischem Meer" title="美国的担忧">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>美国的担忧</h2>
-<p>华盛顿担心，中国在南中国海地区军事层面的努力会削弱美国在太平洋地区的海军和经济力量。美国考虑派遣美国军机和军舰进入南中国海新造岛礁12海里内海域。华盛顿一再向北京和其他在争议海域进行填海的国家结束工程，但北京对此表示拒绝。
-</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="460" height="259" border="0" src="http://dw.com/image/0,,17081533_302,00.jpg" alt="Thunfischschwarm" title="生态影响 ">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>中国南海“微整形”工程 效果清晰可见</h4>
-<h2>生态影响 </h2>
-<p>菲律宾政府表示，中国的人工造岛活动对南中国海的“生物多样性和生态平衡造成不可逆转的广泛破坏”。并且，珊瑚礁系统因此遭到破坏，导致周边沿海国家每年蒙受1亿美元的经济损失。</p>
-<p class="author">
-作者: Gabriel Domínguez
-</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div>
-<p>中国措辞尖锐的回应了海牙裁决，不过有美国高级官员表示："到目前为止还没有出现过激行动，华盛顿希望能够回避对抗。"</p>
-<p>
-另外一名美国高层人士表示："我们无意作出让事态升级的举动。同时，我们认为，（他们）中国不会认为做出挑衅举动是明智之举。"</p>
-<p>
-尽管有这样的观点，但就在南海裁决公布之后，就有两架中国民用飞机飞往南海两座人工岛以示抗议。</p>
-<p>
-北京指责美国每年平均货运量价值5万亿美元的海上商道挑起事端。</p>
-<p>
-有美国官员透露，预计赖斯此行将于中国国家主席习近平举行会面。双方讨论的话题包括朝鲜、经济问题和人权。另外，奥巴马将会在9月前往中国参加二十国集团领导人峰会，她也将为这位美国总统的来访做前期准备。</p>
-<p>
-随着南中国海问题日益突出，赖斯表示，美国和中国应"谨慎仔细地处理双方的分歧。"</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
