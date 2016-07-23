@@ -17,6 +17,145 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:警报解除  十人死亡</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据巴伐利亚广播电视台报道，枪击案发生在Moosach区奥林匹克购物中心。一名警方发言人在袭击发生后不久表示，袭击者逃逸。当地警方透过推特向市民发出不要外出、待在家中的警告，并呼吁民众远离出事的购物中心。</p>
+<p>
+据悉，约当地时间晚六点警方接到报案电话，报案者指出，枪声先是在购物中心的一家麦当劳响起。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19421735/19421843" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421843_401,00.jpg" alt="Deutschland Polizisten kommen zum Olympia-Einkaufszentrum in München"></a>
+
+</div> <p>
+截至发稿时，慕尼黑警方确认已有10人死亡，其中一人极有可能是凶手。</p>
+<div>
+警方此前曾援引目击者称，携带武器的袭击者共有三个人，并且不排除伊斯兰极端主义或极右翼恐怖袭击的可能。</div>
+<p>
+袭击事件发生后，慕尼黑当地交通暂时停摆。警方发出指令，暂时停止地铁、电车及巴士的运营。慕尼黑火车总站被疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。发生枪击案大约两个小时后，慕尼黑警方在推特写道：“我们还不知道袭击者的藏匿之处，请注意安全，远离公共场所。”</p>
+<p>
+此外，警方还公布了一个热线电话号码：0800－77 66 350，以供民众查询信息或登记在事件中失联的人员信息。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+媒体报道称，德国各地警察陆续增援慕尼黑，德国警察精英部队GSG9也加入使命。为防止凶手从德国逃逸，捷克警方在边界地带加强巡逻。</p>
+<p>
+巴伐利亚州州长泽霍费尔（Horst Seehofer）和该州内政部长海尔曼（Joachim Herrmann）召开危机会议。正在访问美国途中的德国联邦内政部长德梅齐埃立即取消行程，返回德国。</p>
+<p>
+得知慕尼黑枪击事件消息后，美国总统奥巴马表示愿意提供支持，他表示：“我们还不知道到底发生了什么事情，不过我们的心牵挂着那些或许受伤的人们。……我们愿提供一切他们（德方）需要的支持。”</p>
+<p>
+<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
+
+</p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：多人死亡  凶手在逃</a>
 </h2>
 <p>
@@ -181,7 +320,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUR1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德语媒体：受中国人尊敬的德国财长</a>
 </h2>
@@ -258,7 +397,7 @@
 <i>摘编自其他媒体的内容，不代表德国之声的立场或观点</i></p>
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUKp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">两届奥运兴奋剂复查 45例违禁</a>
 </h2>
@@ -1362,122 +1501,6 @@ rechts
 <p>
 [摘编自其他媒体的内容，不代表德国之声的立场或观点]</p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JTDW?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访杜导正：不能重蹈《南方周末》的覆辙</a>
-</h2>
-<p>
-<p>
-<b>德国之声</b><b>: </b><b>关于《炎黄春秋》杂志的停刊声明，您以及您的同事这两天都反复在说"宁为玉碎、不为瓦全"。为什么要说"玉碎"？</b></p>
-<p>
-杜导正："宁为玉碎、不为瓦全"，这是杂志社内部，以及参与我们写作、编辑、支持我们的老学者、老干部的共同一致声音。先前还曾有过不同的声音，有部分人认为，留得青山在，不怕没柴烧，采取妥协让步的方法，保留住杂志，继续发表我们应该发表的东西。过去多次都是这样的。这一次我作为一个老同志，觉得有点奇怪、有点突然。本来我们运作的还很正常，和我们的领导部门艺术研究院的关系处理的还可以。差不多一年半来，有分歧大家就慢慢讨论、彼此协商、彼此让步，就这样办得还不错。杂志内容、风格也没有发生什么变化，作者、读者以及艺术研究院也都比较满意。</p>
-<p>
-我一个多月前老伴去世，心情很悲痛，血压两百多，所以6月13日我就住院去了。但是，他们来了个突然袭击，让我们措手不及。这种态度和做法，我觉得很不成体统。所以我也反复说，这就和文化大革命给我的感觉一样。办公室里在正常地工作，突然几个人冲进来，不讲道理，要求你停止工作，还占领你这个地方。所以我实在是没法接受这种情况。然后大家商量了之后，意见一致，认为既然他们要硬来
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E6%8E%A5%E7%AE%A1-%E5%8E%9F%E6%9C%89%E9%A3%8E%E8%B2%8C%E5%88%A4%E6%AD%BB%E5%88%91/a-19402466">接管</a>，做法又那么野蛮霸道，好比文化大革命，那么我们老同志对此不能接受，感觉受到了侮辱，侵犯了我们最基本的权利。既然大家已经没有退路，那就兵来将挡、水来土掩，以硬碰硬。所以我们最后提出来"宁为玉碎、不为瓦全"。没有妥协的余地，自然就只好"
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%81%9C%E5%88%8A%E7%8E%89%E7%A2%8E%E4%B9%9F%E8%A6%81%E6%8E%B7%E5%9C%B0%E6%9C%89%E5%A3%B0/a-19410596">玉碎</a>"了。我们杂志的许多老作者、老学者，都支持我们这样做，一致叫好。</p>
-<div class="picBox	full
-
-
-">
-
-<img border="0" src="http://dw.com/image/0,,17935312_7,00.jpg" alt="Screenshot YanHuang ChunQiu" title="杂志社网站截图（2014年9月）。目前，网站的后台管理密码已经被上级主管部门强行修改"><p>杂志社网站截图（2014年9月）。目前，网站的后台管理密码已经被上级主管部门强行修改</p>
-</div> 
-<p>
-<b>德国之声</b><b>: </b><b>这本杂志</b><b>25</b><b>年来离不开这些老作者、老学者。那您是不是认为，《炎黄春秋》杂志现在遇到了创刊以来最为困难的时刻？</b></p>
-<p>
-杜导正：我个人感觉，这一次来势汹汹，尤其是这一次对方的态度、方法、语言、手段，为25年来从未有过。可以说是最严厉、 手段最卑劣的一次。作为一个都快93岁的人，我一听到这个事情，我都发了脾气。我在电话里面和他们说了6个字："我愤怒、我抗议"。我是老共产党员，我们党里的同志怎么能这样搞呢！这毫无道理，我不能接受。这个事情至今已经八、九天了，对方不讲道理、也不讲法律，就是简单地下命令、采取一些违法的手段。根本不给商量的余地。而原本我们和艺术研究院的关系是有协议书的。我们原先是中华炎黄研究会领导《炎黄春秋》杂志，而现在的领导部门是文化部下属的事业单位艺术研究院。我们从创刊至今25年来，没有向国家要过一文钱。完全就是老干部、老学者有表达自己心声的需求。在这样的条件下，在老干部的支持下，我们办了这本杂志。办得好好的，却有上面某些部门强制性地
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E8%BF%AB%E6%8D%A2%E5%A9%86%E5%AE%B6-%E6%9D%9C%E5%AF%BC%E6%AD%A3%E5%81%9A%E5%A5%BD%E5%81%9C%E5%88%8A%E5%87%86%E5%A4%87/a-17935271">要我们转移到事业单位下去</a>。然后我们就按照法律，提请行政复议。官司一直打到了新闻出版广电总局。当时的形势是，我们可能会获胜。但是，艺术研究院以及新闻出版总署那边几个领导反复和我谈话，表示"这个事情可以商量、你们挂到艺术研究院下面会更好"。他们讲了许多很好听的话，但我和他们说："你们这样光私下里许诺不行，得要有个文字的东西。"所以就有了一份把《炎黄春秋》杂志社由炎黄文化研究会转入艺术研究院的正式协议书。这份文件经历了1个多月的谈判，经历了多次来回修改，最后两家都盖了大公章，这可是有法律约束力的。协议书不可以单方面撕毁。可是，这次他们就通知了我们一句话：该协议从某日起失效。这种做法很可笑，完全没有法律知识。</p>
-<p>
-他们完全不给你商量的余地和时间。上午新闻出版总署和我谈，说离退休干部70岁以后不能在别的单位里担任领导职务，要求我从杂志社里退出来。刚刚通知完，过了几个钟头就派人来了杂志社要求接管。接管的人还很快把自己的行李带来，一直到今天，他们好几个人不分昼夜占领我们的办公室，搞得杂志社内部瘫痪了。我们一本正规的、合法的、各方反映都比较好的杂志，怎么就像文化大革命一样，一家伙就从内部瘫痪了呢！ 现在大部分人都无法上班了，只留一两人守在里面对付他们。这种做法，实在是太不讲道理、太不守法律、太无法无天。所以，杂志社同事以及社委会的领导成员只有依法行事。他们乱来，而我们按照法律规矩来搞，所以就提起诉讼。现在就看法院是否受理诉讼。接受的话，大家就能讲法律。而如果别的地方插入政治干扰，法院不受理，那我们就依法向更高级别的法院起诉。</p>
-<p>
-我原来一直以为，内部矛盾应当内部协商解决，25年来大体都是这么走过来的。我之前一直和我们的同事说，不要接受媒体的采访，不要透露内部的事情。毕竟这是共产党内部的东西么，党和国家现在也有很多困难，我们就不要给中央增加麻烦了，于是我们就不对外说话。这是为了保留一个比较和气、适合将来谈判的环境。但是现在他们这么搞，把人逼到了死角，所以我最终也同意了大家的两条意见，一个是起诉，还有一个就是对境内外媒体如实地讲述事实。最近几天来，已经有几十家单位采访了我们。</p>
-<div class="picBox	
-
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,3878947_4,00.jpg" alt="Der 85jährige Xie Tao, der frühere Vizerektor der Pekinger Volksuniversität" title="2007年第2期杂志中，前中国人民大学副校长谢韬的《民主社会主义模式与中国前途》一文曾引起了海内外的广泛讨论"><p>2007年第2期杂志中，前中国人民大学副校长谢韬的《民主社会主义模式与中国前途》一文曾引起了海内外的广泛讨论</p>
-</div> 
-<p>
-<b>德国之声</b><b>: </b><b>那这</b><b>25</b><b>年来，您对这本杂志最得意的是哪一方面？</b></p>
-<p>
-杜导正：这本杂志讲了中国知识分子、离退休高级干部对现实问题以及历史问题的一些实话。当今有许多中国的报刊不能讲、不敢讲、或者故意不讲一些话，只有我们这本杂志老老实实地讲了一些中国现代史、尤其是党史里的重大事件。这还是比较客观和科学的，当然我们也有过一些失误。</p>
-<p>
-整体来说，我们能够在杂志上看到一些真实的历史、真实的人物、真实的事件。而在推动国家与民族的进步方面，我则概括了8个字："市场经济、民主法治"。这是中国当前和未来相当长时期内的唯一出路。近年来，在《炎黄春秋》杂志上有许多大知识分子进行了大胆的探讨。而习近平同志也反复讲到过要宽容不同意见。他的父亲习仲勋同志是我的老上级，和我比较熟，他曾经多次提出要制订一部《保护不同意见法》。在这一方面，我觉得《炎黄春秋》可能是全国那么多媒体当中做得最成功的。原来，广州还有一份《南方周末》，北京还有一份百年潮。这几年来，这两份报刊被他们接管以后，已经变味了；该说的老实话不说了，该探讨的东西也不讲了。这样搞下去，这两份报刊就没有什么影响了。我感到得意的是，《炎黄春秋》在这方面起了一个好的作用，中央的一些领导同志也是对此予以肯定和表扬的。所以习仲勋才给我写了"炎黄春秋办得不错"这八个字。</p>
-<p>
-除了这一点，《炎黄春秋》还帮助党和政府团结了成百上千的高级知识分子、党内外高级干部。他们在别处不愿意说的话，在我们这里能够敞开了谈。他们有时会有不同意见，有些意见还会是错误的，但是连毛泽东都讲过"百花齐放、百家争鸣"么。他们讲出这些不同意见，对我们党的形象也是有好处的，能够体现出这个政权并非是完全专制、独裁的。</p>
-<p>
-还有一条，也让我很得意：25年来，我们没有向党和政府要过一文钱。我想这些年来这样的媒体，全国几乎一家都没有，我们可以说是独此一家。我们就是凭借说老实话、追求民主科学，从而得到了大家的支持。我们又几乎不搞什么广告经营，就是靠发行来获得收入。开始是发行几千份，现在我们的发行量已经达到了每月19万册多。杂志价格低，但是发行数量大，所以足够养活我们十来个人。对于中国媒体圈而言，这也是具有榜样性、探索性的，理应受到中央的大表扬、特表扬。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416882/19416923" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19416923_401,00.jpg" alt="Du Daozheng" title="杜导正：再这么下去，全中国就只需要办一份《人民日报》就行了！"></a>
-<p>杜导正：再这么下去，全中国就只需要办一份《人民日报》就行了！</p>
-</div> 
-
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%81%9C%E5%88%8A%E7%8E%89%E7%A2%8E%E4%B9%9F%E8%A6%81%E6%8E%B7%E5%9C%B0%E6%9C%89%E5%A3%B0/a-19410596" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》停刊:"玉碎"也要掷地有声</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>素以“敢言”著称的《炎黄春秋》杂志社上周遭到上级部门强行接管后，本周一，杂志社发布了由社长杜导正亲笔签字的停刊声明。杜导正认为，在这一时刻，“无论如何也要发点声”。 (19.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E6%8E%A5%E7%AE%A1-%E5%8E%9F%E6%9C%89%E9%A3%8E%E8%B2%8C%E5%88%A4%E6%AD%BB%E5%88%91/a-19402466" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》被接管 原有风貌判“死刑”</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以刊载敢言文章著称、被视为带有自由派色彩的《炎黄春秋》杂志社接到主管部门人事任免通知。观察人士认为，这相当于杂志被官方全面接管，是中共对所谓“妄议中央”、“妄议历史”的媒体进行整肃的最新例子。 (15.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E8%BF%AB%E6%8D%A2%E5%A9%86%E5%AE%B6-%E6%9D%9C%E5%AF%BC%E6%AD%A3%E5%81%9A%E5%A5%BD%E5%81%9C%E5%88%8A%E5%87%86%E5%A4%87/a-17935271" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》被迫“换婆家” 杜导正：做好停刊准备</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以敢言知名的中国历史政论杂志《炎黄周刊》被当局要求改变主管机构，91岁高龄的社长杜导正担心，杂志独立性会因此受到影响。如果编辑方针无法得到坚持，将不排除停刊的可能。 (19.09.2014)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E7%AC%AC%E5%8D%81%E6%AC%A1%E9%81%AD%E5%BD%93%E5%B1%80%E4%B8%8B%E4%BB%A4%E6%95%B4%E8%82%83/a-6259266" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">《炎黄春秋》第十次遭当局下令整肃</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>据香港媒体报道，以刊载有关中共党史敏感事件评论与时评文章著称的中国大陆月刊《炎黄春秋》近日再次被中宣部要求改变舆论导向，更换杂志社高层人事。现任社长、87岁的前国家新闻出版署署长杜导正表示绝不会因中宣部的插手而退下。 (23.11.2010)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%A7%A6%E7%A2%B0%E6%95%8F%E6%84%9F%E8%AF%9D%E9%A2%98-%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E8%A2%AB%E5%A7%94%E5%A9%89%E6%96%BD%E5%8E%8B/a-3849134" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">触碰敏感话题 《炎黄春秋》被“委婉”施压</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>以直书历史，敢言著称的炎黄春秋杂志经常刊登一些触及中国政治历史敏感话题的文章，因此而多次传出遭到官方打压的消息。今年九月份，该杂志刊登了一篇有关中共前领导人赵紫阳的历史回忆记录，据说引起争议，甚至传言相关部门要对杂志领导层进行整顿。 (07.12.2008)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-
-<p>
-<b>德国之声</b><b>: </b><b>您说到习仲勋曾给杂志社写了"炎黄春秋办得不错"这八个字。而习近平前两年也曾对杂志有过正面评价。从这两点来看，您认为《炎黄春秋》渡过此次危机、重新复刊的希望有多大？</b></p>
-<p>
-杜导正：习仲勋同志在去世前，对《炎黄春秋》都是完全肯定的。而习近平同志呢，我过去和他没有什么直接的接触。他上台这几年来，说了很多好话，也做了一些好事。但是所谓他肯定《炎黄春秋》的话，都只是一些传说。比如，习近平说对《炎黄春秋》"不要封杀、但要疏导"--这是传说，我没有看到过文字的东西。至于他是不是肯定《炎黄春秋》，我可就不了解了。</p>
-<p>
-结合最近四、五年的情况来看，至少在这次事件以前，他对我们还是比较宽容的。但是这一次，到底是什么人搞的，还这么来势汹汹、不讲道理？在这种情况下，加上现在中国的整体经济形势、政治形势、文化形势都不太好，因此《炎黄春秋》是否能够复刊就很难说。而我为什么现在急于发表停刊声明呢？我最担心的就是重蹈《百年潮》、《南方周末》的覆辙。前者经历了人事改组以后，就和其他报纸一模一样、仿佛一个模子出来似的。而《南方周末》现在也没什么影响了，都变成了中宣部的同一口径、同一调子。这样下去，全中国就只需要办一份《人民日报》就行了。这样对党和国家不好，对社会进步事业尤其不好。</p>
-<p>
-从我个人而言，我93岁了，总希望将来能够复刊、办得更好。但如果《炎黄春秋》也被统一了口径，那还办它干什么？这只会污辱《炎黄春秋》的名誉。我们担心他们还用我们的名义发表千篇一律的东西，把《炎黄春秋》的名声搞坏。所以我们要发布停刊声明。</p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
