@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25q7jt91m0aw8.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,38 @@
                 <td></td>
                 
         
-        <td><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%97%A8%E6%88%B7%E7%BD%91%E7%AB%99%E5%8E%9F%E5%88%9B%E6%96%B0%E9%97%BB%E6%A0%8F%E7%9B%AE%E7%96%91%E8%A2%AB%E8%A6%81%E6%B1%82%E5%85%A8%E9%83%A8%E5%85%B3%E9%97%AD/" target="cdt-mirror">门户网站原创新闻栏目疑被要求全部关闭</a>
+</h2>
+<p><blockquote><p><a href="http://weibo.com/linsantu" target="_blank">linsantu</a>：刚应邀做完节目，睡个觉起来整个栏目都被端了<img title="[衰]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/af/cry.gif" alt="[衰]" data-recalc-dims="1"></p></blockquote>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?resize=450%2C275" alt="68cd22cbjw1f630bse3o0j20e608oaan" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?w=510 510w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?resize=300%2C184 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?resize=80%2C48 80w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
+<blockquote><p>搜狐 新闻当事人 弧度 点击今日<br>
+新浪 新闻极客<br>
+网易 回声 路标<br>
+凤凰 严肃报道<br>
+以上原创栏目要求全部关闭，今天下班前给反馈。另外，新浪的新浪直播间，网易的新闻学院，被要求清理所有时政内容。</p></blockquote>
+<p><strong><a href="http://www.solidot.org/story?sid=49047" target="_blank">极客资讯｜门户网站的多个栏目被关闭</a></strong></p>
+<blockquote><p>中国门户网站的多个栏目被关闭：凤凰网的<a href="http://news.ifeng.com/listpage/71094/1/list.shtml" target="_blank">严肃新闻栏目</a>返回404错误，但该栏目的新闻并没有删除；新浪的<a href="http://news.sina.com.cn/xz/" target="_blank">新闻极客栏目</a>返回404错误，点击缓存链接显示其中的新闻也没有删除；搜狐的新闻当事人<a href="http://news.sohu.com/newsmaker_1/" target="_blank">返回404错误</a>，另一个<a href="http://news.sohu.com/dianjijinri/" target="_blank">点击今日</a>也返回404错误…这些栏目遭到关闭的原因未知。</p></blockquote>
+<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%87%A4%E5%87%B0.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%87%A4%E5%87%B0.jpg?resize=550%2C235" alt="凤凰" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?w=3302 3302w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?resize=300%2C128 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?resize=768%2C328 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?resize=1024%2C438 1024w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?w=2000 2000w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?w=3000 3000w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
+<p><strong>2015年11月，国家网信办曾宣布所有商业网站均不具有新闻信息采编权，<a href="http://www.bjnews.com.cn/news/2015/11/06/383264.html" target="_blank">商业网站采访行为将被叫停</a>：</strong></p>
+<blockquote><p>记者从国家网信办了解到，<strong>商业网站不具有新闻信息采编权，暂时不考虑在商业网站核发新闻记者证。</strong>国家网信办正着手建立网络新闻信息从业人员职业资格准入制度。</p>
+<p>国家网信办一位相关负责人表示，待相关政策出台以及相关制度建立之后，商业网站的自主采访行为将会被叫停。在要求新闻网站“持证采访”的同时，国家网信办等主管部门也将加大对“无证采访”行为的查处和规范。</p>
+<p>据悉，商业网站属于二类资质新闻网站。根据《互联网新闻信息服务管理规定》，二类资质新闻网站的定义为“非新闻单位设立的转载新闻信息、提供时政类电子公告单位、向公众发送时政类通讯信息的互联网新闻信息服务单位。”<strong>这意味着，商业网站只可转载，不可进行采访工作。</strong></p>
+<p>11月6日，594名来自14家中央重点新闻网站的记者获得颁发首批新闻网站记者证。[…]</p>
+<p>此外，记者从国家网信办获悉，我国将建立网络媒体不良从业人员黑名单。</p></blockquote>
+<p><strong>附首批“领证”新闻网站<a href="http://wap.eastday.com/node2/node3/n4/u1ai537715_t71.html" target="_blank">名单</a>：</strong></p>
+<blockquote><p>14家中央主要新闻网站：人民网、新华网、中国网、国际在线、中国日报网、中国网络电视台、中国青年网、中国经济网、中国台湾网、中国西藏网、光明网、中国广播网、中国新闻网、中青在线。</p></blockquote>
+<p><strong>附国家网信办公布可供网站转载新闻的新闻单位<a href="http://www.cac.gov.cn/2015-05/05/c_1115179188.htm" target="_blank">名单</a>：</strong><br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?resize=375%2C871" alt="1115179188_14327766840381n" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?w=687 687w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?resize=129%2C300 129w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?resize=441%2C1024 441w" sizes="(max-width: 375px) 100vw, 375px" data-recalc-dims="1"></a><br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?resize=375%2C944" alt="1115179188_14401446188501n" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?w=690 690w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?resize=119%2C300 119w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?resize=407%2C1024 407w" sizes="(max-width: 375px) 100vw, 375px" data-recalc-dims="1"></a></p>
+<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%97%A8%E6%88%B7%E7%BD%91%E7%AB%99%E5%8E%9F%E5%88%9B%E6%96%B0%E9%97%BB%E6%A0%8F%E7%9B%AE%E7%96%91%E8%A2%AB%E8%A6%81%E6%B1%82%E5%85%A8%E9%83%A8%E5%85%B3%E9%97%AD/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%A6%81%E8%AF%84/?category=18271" rel="tag">习禁评</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">新闻审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/?category=18271" rel="tag">新闻自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E4%BF%A1%E5%8A%9E/?category=18271" rel="tag">网信办</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99%E4%B8%89%E7%B3%8A%E6%B6%82%EF%BC%9A/" target="cdt-mirror">新浪博客｜端木赐香三糊涂：这届义和团也不行</a>
 </h2>
 <p><p>温故知新系列05</p>
@@ -827,42 +856,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA%E7%94%A9%E9%94%85%E6%97%B6%E9%97%B4%E7%BA%BF/" target="cdt-mirror">【立此存照】“抵制肯德基”甩锅时间线</a>
-</h2>
-<p><h2><span>7.13</span></h2>
-<p>中国社科院国家文化安全与意识形态建设研究中心副主任<span><strong>朱继东</strong></span>在新浪微博用iPhone 6 Plus号召网民抵制肯德基和麦当劳（原微博已删）：</p>
-<h3><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E6%9C%B1%E7%BB%A7%E4%B8%9C.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E6%9C%B1%E7%BB%A7%E4%B8%9C.jpg?resize=450%2C620" alt="朱继东" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?w=1565 1565w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?resize=218%2C300 218w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?resize=768%2C1059 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/朱继东.jpg?resize=743%2C1024 743w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></h3>
-<h2><span>7.14</span></h2>
-<p><span><strong>共青团中央</strong></span>发表清华大学新闻学院教授、国际传播研究中心主任<a href="http://weibo.com/ttarticle/p/show?id=2309403997274060493474" target="_blank"><span><strong>李希光</strong></span>的文章</a>，称“资本集团渗透了几乎全部的网络媒体和有影响的传统主流媒体”：</p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%84%E6%9C%AC%E6%B8%97%E9%80%8F_%E5%85%B1%E9%9D%92%E5%9B%A2.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%B5%84%E6%9C%AC%E6%B8%97%E9%80%8F_%E5%85%B1%E9%9D%92%E5%9B%A2.jpg?resize=500%2C415" alt="资本渗透_共青团" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?w=1810 1810w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?resize=300%2C249 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?resize=768%2C637 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/资本渗透_共青团.jpg?resize=1024%2C850 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
-<h2><span>7.16</span></h2>
-<p>线下出现大量号召民众前往肯德基示威的信息后，<span><strong>共青团中央</strong></span>声称有“美粉公知”故意装成“极端爱国者”，给爱国主义抹黑：</p>
-<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%85.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%85.jpg?resize=500%2C503" alt="共青团甩锅" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?w=1806 1806w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=150%2C150 150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=298%2C300 298w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=768%2C772 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=1018%2C1024 1018w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅.jpg?resize=70%2C70 70w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
-<h2><span>7.17</span></h2>
-<p>各地出现大量“爱国人士”在肯德基示威的图片／视频后，<strong><span>共青团中央</span>再次撇清关系</strong>：</p>
-<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%852.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E7%94%A9%E9%94%852.jpg?resize=450%2C558" alt="共青团甩锅2" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?w=1806 1806w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?resize=242%2C300 242w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?resize=768%2C953 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团甩锅2.jpg?resize=826%2C1024 826w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
-<p>人民日报海外版旗下的新媒体账号<strong>@</strong><span><strong><span>侠客岛</span></strong></span> <a href="http://weibo.com/ttarticle/p/show?id=2309403998354773298121" target="_blank">发文</a>，<strong>称看了共青团中央转发的<span>李希光</span>文章后，“尴尬症都犯了”</strong>：</p>
-<div><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B1.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B1.jpg?resize=450%2C90" alt="侠客岛1" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?w=2150 2150w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?resize=300%2C60 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?resize=768%2C153 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?resize=1024%2C204 1024w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛1.jpg?w=2000 2000w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a><p><span>截至发稿时，侠客岛微博文章阅读量已超已有136万；微博截图</span></p></div>
-<div><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B2.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B2.jpg?resize=500%2C256" alt="侠客岛2" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?w=2182 2182w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?resize=300%2C154 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?resize=768%2C394 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?resize=1024%2C525 1024w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛2.jpg?w=2000 2000w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a><p><span>李希光本人无微博账号，该文微博首发@紫网在线 是一个平日转发仅两位数的账号。该文是经共青团中央转发才扩大影响的。</span></p></div>
-<p><span><strong>共青团中央</strong></span>在微博暗示受到了误解、感到委屈：</p>
-<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E5%A7%94%E5%B1%88.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%85%B1%E9%9D%92%E5%9B%A2%E5%A7%94%E5%B1%88.jpg?resize=500%2C346" alt="共青团委屈" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?w=2004 2004w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?resize=300%2C207 300w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?resize=768%2C531 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/共青团委屈.jpg?resize=1024%2C708 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
-<h2><span>7.18</span></h2>
-<p>党报总编<span><strong>胡锡进</strong></span>在微博称，<strong>拉横幅抵制肯德基的人是“一帮标准SB”</strong>，此微博后被删除：</p>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%83%A1%E9%94%A1%E8%BF%9B.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E8%83%A1%E9%94%A1%E8%BF%9B.jpg?resize=500%2C439" alt="胡锡进" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?w=1576 1576w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?resize=300%2C263 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?resize=768%2C674 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/胡锡进.jpg?resize=1024%2C899 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
-<h2><span>7.19</span></h2>
-<p><span><strong>人民日报</strong></span>发文批抵制行为：</p>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5.jpg?resize=500%2C438" alt="人民日报" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?w=1810 1810w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?resize=300%2C263 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?resize=768%2C673 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/人民日报.jpg?resize=1024%2C897 1024w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a></p>
-<p><strong><span>侠客岛</span>同时损了<span>朱继东</span>和<span>共青团中央</span></strong>（原微博已删）：</p>
-<p><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B%E7%94%A9%E9%94%85.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%BE%A0%E5%AE%A2%E5%B2%9B%E7%94%A9%E9%94%85.jpg?resize=450%2C666" alt="侠客岛甩锅" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?w=1564 1564w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?resize=203%2C300 203w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?resize=768%2C1137 768w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/侠客岛甩锅.jpg?resize=692%2C1024 692w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
-<p>（本文将持续更新）</p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%AB%8B%E6%AD%A4%E5%AD%98%E7%85%A7%E3%80%91%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA%E7%94%A9%E9%94%85%E6%97%B6%E9%97%B4%E7%BA%BF/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B/?category=18271" rel="tag">五毛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5/?category=18271" rel="tag">人民日报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%B1%E9%9D%92%E5%9B%A2%E4%B8%AD%E5%A4%AE/?category=18271" rel="tag">共青团中央</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81%E6%A1%88/?category=18271" rel="tag">南海仲裁案</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81/?category=18271" rel="tag">意识形态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%91%E6%97%8F%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">民族主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%97%E8%84%91%E6%95%99%E8%82%B2/?category=18271" rel="tag">洗脑教育</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E5%B9%B2%E4%BA%94/?category=18271" rel="tag">自干五</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -874,7 +867,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dew9ckzjyt2gn.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -884,5 +877,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%94%E6%AF%9B
                 <td></td>
                 
         
-        <td><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
 </table>
