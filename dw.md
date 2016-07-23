@@ -448,6 +448,76 @@
 <p>
 	<small> ============== 2小时前</small>
 </p><h2>
+	<a href="http://dw.com/p/1JUjt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国恐袭和未遂恐袭事件回顾</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）2016年7月，一周之内，德国就接连发生2起导致多人死亡的暴力袭击事件。以下为您盘点最近10年来发生在德国的各种恐怖袭击和未遂袭击事件。</p>
+<p>
+2016年7月-维尔茨堡</p>
+<p>
+7月18日晚，一名来自阿富汗的17岁难民在维尔茨堡的一辆短途火车上用斧头和尖刀砍伤多名来自香港的旅客。其中几人伤势严重。作案者在逃亡时被警方击毙。此次袭击显然具有极端伊斯兰主义动机：嫌犯在一段自白视频中曾表示将在德国开始"神圣的行动"。之后恐怖组织"伊斯兰国"宣称，对在德国维尔茨堡地区发生的袭击事件负责。17岁的行凶犯此前是否与"伊斯兰国"有联系，目前还不清楚。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422733/19422141" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422141_404,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑袭击事件发生后警方加强安全警戒"></a>
+<p>慕尼黑袭击事件发生后警方加强安全警戒</p>
+</div> <p>
+2016年5月-杜塞尔多夫</p>
+<p>
+疑似恐怖组织"伊斯兰国"的3名成员在北威州、勃兰登堡州和巴符州被逮捕。当局认为，他们与在法国被逮捕的另一名恐怖分子一起策划在杜塞尔多夫的中心城区发动恐怖袭击。按照其计划，他们中2人负责引爆炸药，另外2人用机枪和炸药尽可能多的杀死平民。</p>
+<p>
+2016年2月-柏林</p>
+<p>
+德国警方在柏林查获了一个涉嫌实施恐怖袭击的恐怖分子小组，并同时在柏林、北威州和下萨克森州开始打击行动。4名阿尔及利亚籍嫌犯计划在柏林策划一起袭击事件，但是在初始阶段便被警方挫败。</p>
+<p>
+2015年4月-上乌尔瑟尔</p>
+<p>
+德国黑森州警方逮捕了一对涉嫌在一次自行车赛期间实施恐怖袭击的夫妇，他们具有极端伊斯兰主义背景。为安全起见，比赛被临时取消。在这对夫妇住房的地下室，警方查获了用于制作炸弹的雷管。男嫌犯因伪造证件和非法拥有武器炸药被判监禁2年半。</p>
+<p>
+2012年12月-波恩</p>
+
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,890327_4,00.jpg" alt="Bombengefahr in Köln" title="被遗留在波恩火车站站台的炸药包"><p>被遗留在波恩火车站站台的炸药包</p>
+</div>
+<p>波恩火车总站站台上发现一个装有炸药的旅行包。检察机构认为这是一起具有极端伊斯兰主义背景的未遂恐怖袭击事件。2013年，涉嫌策划袭击右翼极端组织"亲北威州"头目的4名嫌犯被逮捕。据信正是其中一名嫌犯将装有炸药的旅行包放置在波恩火车站。从2014年9月开始，上述恐怖嫌疑犯一直在杜塞尔多夫接受法庭审讯。</p>
+<p>
+2011年4月-杜塞尔多夫</p>
+<p>
+警方在杜塞尔多夫逮捕了3名涉嫌基地恐怖组织成员，他们被控计划在德国实施炸弹袭击。2011年12月，所谓"杜塞尔多夫小组"的第4名成员在波鸿市被逮捕。2014年年底，4人均被判处多年监禁。</p>
+<p>
+2011年3月-美茵河畔法兰克福</p>
+<p>
+警方未能阻止发生在法兰克福机场的一起恐怖袭击。一名科索沃阿尔巴尼亚人开枪杀害了2名美国士兵，导致另外2人重伤。凶犯被判处无期徒刑。</p>
+<p>
+2007年9月-上施勒多恩，厄藻兰</p>
+<p>
+伊斯兰极端组织"厄藻兰小组"的所有成员在上施勒多恩被逮捕。2010年，该小组的4名成员被控计划对迪斯科舞厅、机场和在德国的美国机构进行恐怖袭击。他们被判罪名成立，最高获刑12年。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422733/15690059" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,15690059_404,00.jpg" alt="Sauerland-Gruppe Prozess Düsseldorf" title="极端组织“厄藻兰小组”成员接受庭审"></a>
+<p>极端组织“厄藻兰小组”成员接受庭审</p>
+</div> <p>
+2006年7月-科隆</p>
+<p>
+在科隆火车总站，一辆来往于哈姆和科布伦茨之间的短途火车被安装了炸弹。然而，这枚定时炸弹并没有爆炸。2008年12月，安放炸弹的嫌犯被判处终身监禁。</p>
+<p>
+<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUjt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">发生在德国的恐袭和未遂恐袭事件</a>
 </h2>
 <p>
@@ -553,7 +623,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络视频疯传 凶手“是个好人”？</a>
 </h2>
@@ -597,7 +667,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络视频疯传 凶手动机不明</a>
 </h2>
@@ -636,7 +706,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUgM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：安全内阁紧急磋商 多国声援</a>
 </h2>
@@ -804,7 +874,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">限期承认九二共识  蔡英文不接受</a>
 </h2>
@@ -1081,7 +1151,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:18岁疑凶打死9人 随后自杀</a>
 </h2>
@@ -1236,7 +1306,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:警报解除  十人死亡</a>
 </h2>
@@ -2009,47 +2079,6 @@ rechts
 使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
 <p>
 阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JTDY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">艾未未谈难民危机</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）中国行为艺术家艾未未表示未来仍将继续关注全球化的难民危机。他在接受柏林《每日镜报》采访时表示，"我们去过柏林，希腊的莱斯沃斯岛和伊多梅尼岛，土叙边界，最后还去过以色列，加沙河西岸以及加沙地带。"今后一段时间，现年58岁的艾未未还将同其团队一道前往伊拉克，叙利亚以及非洲国家，继续从艺术角度关注逃难和移民这一话题。</p>
-<p>
-这位来自中国的反对派艺术家同其工作人员及学生们一道，实地对数百人进行了访谈。"这些人当中包括政治家，神职人员，蛇头，盗墓者，总之，能碰到什么人，就和什么人交谈。"艾未未形容一些难民营的状况令人难以想象："难民营的生活好比监狱一样。唯一不同的是，这些人是半自愿地来到欧洲，如果能把这种处境下的出逃说成是自愿的话。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416884/19126335" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19126335_401,00.jpg" alt="Griechenland Idomeni Ai Weiwei im Flüchtlingslager" title="艾未未在希腊难民营"></a>
-<p>艾未未在希腊难民营</p>
-</div> 
-<p>
-艾未未说，当然欧洲不可能接纳所有的难民，满足他们的愿望。但他同时也表示，很多难民的期望值并不很高："教育，就业和安全感。这些要求并不高，但和他们所处的现实却相差甚远。"艾未未目前在柏林艺术大学担任客座教授。</p>
-<p>
-艾未未在采访中表示，他六岁时就开始思考，什么是艺术，一个事物何时开始成为艺术。此外，难民问题则是伴随他很久的话题，他对难民问题的了解主要基于共产党统治下的中国以及他的家庭。他说："我成长的过程中，我们曾经是难民，我父亲曾经流亡巴黎。所有这些都使我对难民问题有了了解。"</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19416884/19053957" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19053957_401,00.jpg" alt="Ai Weiwei's Safe Passage " title="用救生衣搭建的“纪念碑”"></a>
-<p>用救生衣搭建的“纪念碑”</p>
-</div> 
-<p>
-艾未未在过去几个月当中，在不同国家发起了一系列艺术项目，目的是唤起人们对难民问题的关注。今年年初，他用数千件来自希腊莱斯沃斯岛的橘黄色救生衣搭建了一座临时性的纪念碑，悼念那些逃难过程中被淹死的难民。</p>
-<p>
-</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
 </p>
 <p>
