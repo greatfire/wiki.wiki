@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d33nkrvz012k0m.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dgyqr055mfays.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,37 @@
                 <td></td>
                 
         
-        <td><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E8%92%8B%E7%A5%96%E6%9D%83%EF%BC%9A%E6%85%88%E7%A6%A7%E7%9A%84%E6%89%8B%E6%9C%BA%E6%B2%A1%E6%9C%89%E5%85%85%E7%94%B5%E5%99%A8/" target="cdt-mirror">新浪博客｜蒋祖权：慈禧的手机没有充电器</a>
+</h2>
+<p><p>有一句很著名的话：“一百年了，没有长进，上面还是慈禧，下面还是义和团。” 这句话的含义很复杂，一百多年了，关键词还是慈禧。</p>
+<p>一百多年前，咸丰驾崩了，慈禧跟另外两位历史上的女性人物［武则天和孝庄太后］一样，年纪轻轻都死了皇帝丈夫。20多岁的慈禧，没有像20多岁的武则天和孝庄那样用陪睡换江山，而是直接发动政变上台。</p>
+<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/005AYCmogy71VJUpKYr33690.jpeg?resize=548%2C278" alt="005AYCmogy71VJUpKYr33&690" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/005AYCmogy71VJUpKYr33690.jpeg?w=583 583w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/005AYCmogy71VJUpKYr33690.jpeg?resize=300%2C152 300w" sizes="(max-width: 548px) 100vw, 548px" data-recalc-dims="1"></p>
+<p>慈禧在夺取大清统治地位之后的前三十多年里只做了一件事，就是选择了中国几千年历史上［第一次大规模引进西方科技］的洋务运动，按后来的历史形式讲，慈禧也相当于总设计师。慈禧启用了奕䜣，曾国藩，李鸿章，左宗棠，张之洞等洋务工程师，后来提升李鸿章为洋务总工程师。洋务运动快速发展了大清的经济：火车铁路，兵工厂，纺织厂，电报局，北洋舰队，机械化露天煤矿，炼铁厂等等行业企业第一次出现在封闭千年的中国。</p>
+<p>大清的洋务运动只用了短短三十多年时间，就把一个等同于唐汉时期农业经济体的国家，带进了近代经济体的大门！这在几千年中国历史上实属开天辟地。按现在的历史评论讲，谁是当时的最高领导人，这些就是谁的成绩。</p>
+<p>一百多年后的中国，为了发展疯狂搞运动造成的落后经济，再次大规模引进西方科技，这等于是照抄慈禧的作业，甚至连慈禧做错的选择题（先引进西方科技，不引进西方体制）也是照抄不误。如此盗版慈禧前三十几年的施政，简直是一种膜拜。</p>
+<p>洋务运动一条腿发展起来的大清，很快就跌倒了。就算大清的历史没有甲午战争的惨败，只发展经济的洋务运动也注定保不住大清。因为西方的科技进步和经济发展，是同西方宪政体制配套使用的结果。大清只引进科技，就像买手机不要充电器，待机时间再长也会没电的。历史上看，慈禧的智商还是目前中国统治者中最高的，慈禧肯定不会假装相信什么亩产万斤，慈禧当然也不会眼看着大清断电。慈禧知道选错了题之后，毅然决定预备立宪给大清充电。</p>
+<p>慈禧死后，孙中山说不要充电了，不如再搞一部配充电器的新手机，后来的历史证明，孙中山搞不起，他最后倒向了苏俄。</p>
+<p>几千年的中国历史，也是一部几度躲在一个女人身后的历史，尤其是大清，除了创造性地发展了具有中国特色之上帝的洪秀全，站出来发了十四年疯之外，像曾国藩，李鸿章等人都选择站在慈禧的身后，可见大清的历史处境是多么险恶，一帮男人躲到一个女人身后的清末最后注定一触即溃。</p>
+<p>大清倒台之后蹦出来的男人，至今还没有能超过慈禧的。</p>
+<div>
+<p><a href="http://photo.blog.sina.com.cn/showpic.html#blogid=13198b7c40102wzwu&url=http://album.sina.com.cn/pic/005AYCmogy71VK0dVFVa3" target="_blank"><img title="慈禧的手机没有充电器" src="http://s4.sinaimg.cn/mw690/005AYCmogy71VK0dVFVa3&690" alt="慈禧的手机没有充电器" width="337" height="393" name="image_operate_52341464063775493"></a></p>
+</div>
+<div>最后，再来读一遍那句很著名的话：［一百多年了，没有长进，上面还不如慈禧！下面是比义和团可恨的爱国贼。］顺便问一句，买手机不要充电器，能待机多久？现在还有个大大的智慧：提前关机能解决没有充电器的问题不？在线等。</div>
+<p><wbr></wbr>  <wbr></wbr>～个人观点——感谢阅读～</p>
+<p>文／蒋祖权／公众号：jiangzuquan2017</p>
+<p><a href="http://photo.blog.sina.com.cn/showpic.html#blogid=13198b7c40102x2mv&url=http://album.sina.com.cn/pic/005AYCmoty72x3vxwuYc8" target="_blank"><img title="一字之差千年之殇" src="http://s9.sinaimg.cn/mw690/005AYCmoty72x3vxwuYc8&690" alt="一字之差千年之殇" width="263" height="322" name="image_operate_40171466085308174"></a><br>
+～长按识别二维码——打赏随意～</p>
+<hr><p><small>© 中国好网民 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E8%92%8B%E7%A5%96%E6%9D%83%EF%BC%9A%E6%85%88%E7%A6%A7%E7%9A%84%E6%89%8B%E6%9C%BA%E6%B2%A1%E6%9C%89%E5%85%85%E7%94%B5%E5%99%A8/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%85%88%E7%A6%A7/?category=18271" rel="tag">慈禧</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%8B%E5%8A%A1%E8%BF%90%E5%8A%A8/?category=18271" rel="tag">洋务运动</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B8%85%E6%9C%9D/?category=18271" rel="tag">清朝</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%92%8B%E7%A5%96%E6%9D%83/?category=18271" rel="tag">蒋祖权</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99/" target="cdt-mirror">新浪博客｜端木赐香：咸丰大大：这届包子皮不行</a>
 </h2>
 <p><p>温故知新系列03：让咸丰皇帝先跑</p>
@@ -1087,24 +1115,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%B
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E8%B5%B5%E5%B8%B8%E9%9D%92%E5%A6%BB%E5%AD%90%E5%91%BC%E5%90%81%E4%B8%AD%E5%85%B1%E5%81%9C%E6%AD%A2%E8%BF%AB%E5%AE%B3%E6%94%BF%E6%B2%BB%E5%BC%82%E8%AE%AE/" target="cdt-mirror">自由亚洲｜赵常青妻子呼吁中共停止迫害政治异议人士及其家人</a>
-</h2>
-<p><div><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/067b6abf-f3de-4d22-855f-785d69292daa.jpeg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/067b6abf-f3de-4d22-855f-785d69292daa.jpeg?resize=500%2C488" alt="赵常青的妻子刘晓冬到达美国后接受自由亚洲电台专访。（CK摄）" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/067b6abf-f3de-4d22-855f-785d69292daa.jpeg?w=622 622w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/067b6abf-f3de-4d22-855f-785d69292daa.jpeg?resize=300%2C293 300w" sizes="(max-width: 500px) 100vw, 500px" data-recalc-dims="1"></a><p><span>赵常青的妻子刘晓冬到达美国后接受自由亚洲电台专访。（CK摄）</span></p></div>
-<blockquote><p><strong>相关阅读</strong>：<a href="http://chinadigitaltimes.net/chinese/2016/07/%E5%8F%82%E4%B8%8E%EF%BD%9C%E8%89%BE%E6%99%93%E6%98%8E%EF%BC%9A%E9%82%A3%E4%B8%AA%E7%A9%BF%E5%A9%9A%E7%BA%B1%E7%9A%84%E5%A5%B3%E5%AD%90%E5%93%AA%E9%87%8C%E5%8E%BB%E4%BA%86%EF%BC%9F/" target="_blank">参与｜艾晓明：那个穿婚纱的女子哪里去了？</a></p></blockquote>
-<p>每一位受迫害的中国政治异议人士，身旁几乎都有一位和他一起受苦受难的妻子，89六四后四次入狱的中国新公民运动领军人物之一赵常青的身旁，是他的妻子刘晓冬。刘晓冬7月19日经海外人权组织的营救带着4岁的儿子来到美国，她接受记者访问表示：中国的政治异议人士和他们的家人承受了太多的苦难，希望中共停止对他们的迫害。</p>
-<p>刘晓冬带着儿子5月9日逃离中国到达泰国曼谷，他经人权组织“公民力量”的营救来到美国。参与这次营救行动的还有“基督教对华援助协会”、“人道中国”等人权组织，美国国务院为刘晓冬母子提供了人道保护，特许母子俩直接进入美国。</p>
-<p>刘晓冬的儿子只有4岁，她还怀着第二胎，再过一个月就到预产期了。刘晓冬表示，带着孩子离开中国，是她和丈夫赵常青共同的决定。她和赵常青有承受更多苦难的准备，但他们不能接受的是，中共也会将苦难降临到他们的孩子身上。刘晓冬说：“说实话我很愿意一家人能团聚，孩子的成长也离不开父亲，但是我也要尊重他的决定，因为他说过他最大的愿望就是看到孩子和我平平安安，这样他就可以在国内继续做他的事情。我只能尊重他。”</p>
-<p>赵常青曾是89民运天安门广场学生领袖。六四屠杀至今27年来，他投身民运矢志不移，成为新公民运动的领军人物。他四次入狱，坐牢长达十多年，不改初衷，2014年被旧金山“中国民主教育基金会”评选为“中国杰出民主人士”，称其为“民主的圣徒”。</p>
-<p>刘晓冬表示，他爱的就是这样一个赵常青。她说：“当初我们认识的时候，正是他对民主事业的坚持、对信念的坚定，感染了我，打动了我。我很少见过这种意志特别坚定的人。结婚以后，他的坚定给我们这个家庭带来很多麻烦。他出事的时候，孩子刚十个月，我要上班，还要养孩子。但是我能够理解他，我觉得我既然选择了这样一个人，我肯定要去适应这样的生活。”</p>
-<p>“公民力量”创办人杨建利亲自飞去曼谷，把刘晓冬母子接来旧金山。刘晓冬一下飞机，踏上美国的土地，看到美国的蓝天，就知道自己和孩子自由了、平安了、再也没有恐惧了。“人道中国”主席葛洵和理事周锋锁、“中国民主教育基金会”会长方政接待了她，“人道中国”将安排她和孩子今后的生活。可是这时，刘晓冬心里却涌现出一种复杂的感觉，他想起在中国随时可能被捕入狱的丈夫赵常青，想起中国的那些承受了太多苦难的政治异议人士和他们的妻子、孩子们。于是刘晓冬向中共发出到美国后的第一次呼吁，她说：“我希望他们能够停止迫害这些良心犯，停止迫害这些良心犯的家属以及他们的孩子。我希望这些异议人士的亲属，她们和丈夫分开了，能够尽快的团聚。”</p>
-<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E8%B5%B5%E5%B8%B8%E9%9D%92%E5%A6%BB%E5%AD%90%E5%91%BC%E5%90%81%E4%B8%AD%E5%85%B1%E5%81%9C%E6%AD%A2%E8%BF%AB%E5%AE%B3%E6%94%BF%E6%B2%BB%E5%BC%82%E8%AE%AE/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%82%E8%AE%AE%E4%BA%BA%E5%A3%AB/?category=18271" rel="tag">异议人士</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%89%AF%E5%BF%83%E7%8A%AF/?category=18271" rel="tag">良心犯</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%B5%B5%E9%95%BF%E9%9D%92/?category=18271" rel="tag">赵长青</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -1126,5 +1136,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%82%E8%AE%AE
                 <td></td>
                 
         
-        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/></td>    </tr>
 </table>
