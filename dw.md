@@ -17,6 +17,174 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JUgM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：安全内阁紧急磋商 多国声援</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）慕尼黑枪击案发生后，联邦总理府的工作人员立即碰头，对事件的发展给予密切关注，并时刻与相关各部保持联系。一般情况下，这类事件隶属联邦内政部、司法部、外交部和国防部的负责范畴。</p>
+<p>
+联邦总理默克尔周五晚间没有在总理府参加碰头会。但是总理府负责人阿尔特迈尔（Peter Altmaier ）在接受德国电视一台采访时表示，将时刻向总理通报事件的进展。</p>
+<p>
+阿尔特迈尔透露，由相关各部代表组成的联邦安全内阁将在周六召开会议。</p>
+<p>
+阿尔特迈尔他说："相关各部的部长正在赶赴柏林。"他表示，"我们决心竭尽全力，让恐怖和蔑视生命的暴力行为在德国没有任何机会。""我们对袭击遇难者表示哀悼，对其亲属以及致力于捍卫我们的自由和安全的警察表示慰问。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422514/19422410" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422410_404,00.jpg" alt="Deutschland Tödliche Schießerei in München" title="慕尼黑枪击案导致9名民众遇难"></a>
+<p>慕尼黑枪击案导致9名民众遇难</p>
+</div> <p>
+<b>内政部长立即返德</b></p>
+<p>
+枪击事件发生时，联邦内政部长德迈齐埃(Thomas de Maiziere )正在前往美国度假的途中。飞机在纽约一降落，他便立即安排返程重新飞回德国。</p>
+<p>
+德迈齐埃今天将抵达慕尼黑实地了解情况。事件发生后，慕尼黑警方已经出动2300名警察。周六中午，警方将在新闻发布会上通报最新调查结果。</p>
+<p>
+联邦总统高克（Joachim Gauck）说："慕尼黑的谋杀式袭击令我深感震惊。我对所有遇害者、以及那些为亲人的命运哀悼或者担忧的人们表示慰问。我的心和所有参加安全保护和抢救行动的人连在一起。"</p>
+<p>
+德国社民党负责人加布里尔（<b>Sigmar </b>Gabriel ）对枪击事件表示震惊，并呼吁民众保持镇静。这位联邦经济部长在推特上发文表示，"现在不要随便进行猜测"。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422514/19421995" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19421995_404,00.jpg" alt="Deutschland Polizisten sichern nach der Schießerei das Gelände" title="慕尼黑警方出动大批警力"></a>
+<p>慕尼黑警方出动大批警力</p>
+</div>
+<p>联邦外长施泰因迈尔（Frank-Walter Steinmeier）说，这一"可怕行动"的背景还没有彻底弄清。他对事发当时的救援行动予以表扬，称警方和救护人员为"拯救生命和避免进一步的危险"竭尽全力。施泰因迈尔还对来自全世界的声援表示了感谢。</p>
+<p>
+<b>美、法总统表示声援</b></p>
+<p>
+慕尼黑枪击案的消息传出后不久，美国总统奥巴马（Barack Obama）便表示美国愿意提供援助。他说，他在时刻关注事件的进展。他愿为美国最亲密的盟友德国提供一切必要的支持。</p>
+<p>
+法国总统奥朗德（François Hollande）周五晚上向联邦总理默克尔亲自表示声援。他谴责慕尼黑的"恐怖袭击"是"新的可耻行为"。</p>
+<div class="longText">
+<!-- PictureGallery -->
+
+<div class="gallery col3">
+<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
+<ul class="slides">
+<!-- Picture gallery - related image --><li class="first">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
+</div>
+</li>
+<!-- Picture gallery - related image -->
+
+<li class="hideBeforeLoad">
+<div class="teaserImg">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
+</div>
+<div class="teaserContentWrap">
+<div class="tools">
+</div>
+<h4>慕尼黑枪击案</h4>
+<h2>慕尼黑枪击案</h2>
+<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
+</div>
+</li>	</ul>
+<div class="teaserNavWrap">
+<div class="slidePagination">
+<div style="float: right">
+<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
+<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
+</div>
+<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
+<span class="slideshowNav"></span>
+</div>
+</div>	
+</div>
+</div>
+</div> <p>
+<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 16分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">限期承认九二共识  蔡英文不接受</a>
 </h2>
 <p>
@@ -511,7 +679,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑惊现枪击案 凶手依然在逃</a>
 </h2>
@@ -1628,41 +1796,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JTy1?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">紧急状态令后土耳其再公布新举措</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）土耳其议会通过了该国总统埃尔多安提出的为期3个月的紧急状态令。土耳其议会议长卡赫拉曼（Ismail Kahraman)表示，550名议员中有346人对紧急状态令表示赞成，其中包括反对党议员。执政党正义发展党（AKP）占有317个议席。</p>
-<p>
-逾6万土耳其公务人员被停职或被逮捕，该国政局依旧动荡。在宣布了紧急状态令后，土耳其政府宣布暂时中止欧洲人权公约。欧洲人权公约的一名发言人在斯特拉斯堡委证实，安卡拉根据人权公约第15条向欧洲委员会秘书长告知了这个消息。</p>
-<p>
-巴黎系列恐袭后，法国也曾暂停欧洲人权公约的部分条款。这份公约的第15条允许缔约国在战时或其他威胁到国家存亡的重大紧急状态，并且该国的局势绝对有必要采取这种措施的情况下，可以暂时中止权利。</p>
-<p>
-奥地利外长奥地利外长库尔茨（Sebastian Kurz）召见土耳其大使，请其告知土耳其的发展。比利时也同样召见了土耳其大使，因为他曾指责一名议员与土耳其政变有关联。</p>
-<p>
-德新社指出，虽然实施了紧急状态令，伊斯坦布尔看上去与往日并无两样。街道上没有增现安全力量。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19419765/19414795" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19414795_404,00.jpg" alt="Türkei - Nationaler Sicherheitsrat trifft sich unter Präsident Erdogan" title="大多数德国人认为应结束与土耳其的入盟谈判"></a>
-<p>大多数德国人认为应结束与土耳其的入盟谈判</p>
-</div>
-<p>在紧急状态下，埃尔多安能够在很大程度上通过政令施政。他的命令具有法律效力。他可以向部门施令，实施宵禁、禁止集会或是审查媒体报道。虽然这些指令还需议会的通过，不过因为AKP议员占据多数，因此得到通过属意料之中。</p>
-<p>
-埃尔多安的紧急状态令招致了来自欧盟的批评。不过这名土耳其总统发出反驳，表示，有欧盟国家在形势不如土耳其紧急的情况下实施了紧急状态令，对这些国家举措态度沉默的人"全然没有权利批评土耳其"</p>
-<p>
-上周五晚间，土耳其部分军人发动政变未遂后，该国出现了大规模、广泛地解职、逮捕等"清洗行动"。大多数德国人因此认为应结束与土耳其的入盟谈判。德国民调机构Emnid受《焦点》杂志委托进行的调查显示，75%的被访人认为应中止与安卡拉的入盟谈判。</p>
-<p>
-使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</p>
-<p>
-阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
