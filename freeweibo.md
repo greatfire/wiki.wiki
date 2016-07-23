@@ -108,7 +108,7 @@
 </h2>
 <p>SPAM [赞]//@石扉客2014:这篇文章写得大气从容，才华横溢。作者如果仅因此文即被开除公职和刑拘，那么我只能认为这个世界已经进入完全不讲理的阶段了。//@袁莉wsj: Repost</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://freeweibo.com/weibo/4000505887354712" target="freeweibo-mirror">SPAM //@亨利博士://@easyoff://@石扉客…</a>
 </h2>
