@@ -70,7 +70,7 @@
 <em>[摘编自其它媒体，不代表德国之声观点]</em></p>
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JV2N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军队将协助警察打击恐怖主义？</a>
 </h2>
@@ -164,7 +164,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JV0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">河北官员因抗洪救灾不力被停职追责</a>
 </h2>
