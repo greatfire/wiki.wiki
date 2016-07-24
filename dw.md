@@ -17,6 +17,100 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JV2N?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">军队将协助警察打击恐怖主义？</a>
+</h2>
+<p>
+<p>
+(德国之声中文网)慕尼黑枪击案发生后，德国联邦内政部长德迈齐埃表示，不排除进一步严格枪械管理条例的可能性。不过现在首先需要调查清楚，持枪杀人的慕尼黑18岁青年究竟是怎样搞到作案凶器的。他在接受《图片报》周日版采访时说："我们需要严格的检查，是不是法律上还存在需要修改的地方。"不过，德国的枪械管理法已经相当严格。</p>
+<p>
+<b>限制接触到枪械的途径</b></p>
+<p>
+德国联邦副总理加布里尔也要求对枪械做出更好的管理。他在接受数家报纸采访时表示，一个情绪不稳甚至是患有精神疾病的18岁青年本不应该让他有机会接触到枪械。</p>
+<p>
+本周五（7月22日），18岁青年David Ali S.在慕尼黑奥林匹克购物中心持枪打死9人，最后饮弹自尽。这位伊朗裔德国青年显然是非法持枪。德国安全部门此前对他也一无所知。警方也没有掌握任何有关David Ali S.的犯罪记录。联邦内政部长说，这名青年可能曾遭到过周围人的欺辱。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19423879/19423524" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19423524_401,00.jpg" alt="Nach Amoklauf am Olympia Einkaufszentrum in München Trauer"></a>
+
+</div> <p>
+<b>派遣联邦国防军的可能性</b></p>
+<p>
+巴伐利亚州内政部长海尔曼在接受《世界报》周日版采访时说，在打击恐怖袭击的行动中，德国警方应该允许联邦国防军提供支持与帮助。如果在极端情况下，明明有那些具备专业素质的士兵可以使用，但却不对他们进行派遣，那么这种情况实在令人无法理解。他强调，借用军队打击恐怖主义在欧洲多数国家都是自然而然的事 。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%85%95%E5%B0%BC%E9%BB%91%E6%9E%AA%E5%87%BB%E6%A1%88%E7%9A%84%E6%9C%80%E5%90%8E%E5%87%A0%E5%88%86%E9%92%9F/a-19423762" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">慕尼黑枪击案的最后几分钟</h2>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%85%95%E5%B0%BC%E9%BB%91%E5%87%B6%E6%89%8B%E7%96%91%E5%81%87%E9%80%A0%E7%BE%8E%E5%A5%B3%E5%A4%B4%E5%83%8F%E5%90%B8%E5%BC%95%E5%8F%97%E5%AE%B3%E8%80%85/a-19423357" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">慕尼黑凶手疑假造"美女头像"吸引受害者</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>慕尼黑枪击事件引发德国社会和政界的震惊。周六（7月23日）下午，德国总理默克尔在召集安全内阁紧急会议后发表讲话指，全德国陷入巨大的悲伤。此外有报道称，凶手曾在Facebook上发布虚假信息，从而吸引更多年轻人前往麦当劳（枪击现场）。 (23.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%85%95%E5%B0%BC%E9%BB%91%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%91%E7%BB%9C%E4%BC%A0%E5%AA%92%E7%9A%84%E5%88%A9%E4%B8%8E%E5%BC%8A/a-19422951" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">慕尼黑枪击案：网络传媒的利与弊</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一旦发生特大紧急情况，网络社交媒体便会迅速出现大量未经核实的信息。例如慕尼黑枪击案尚未结束，网上便出现了警察出现在错误地点的错误图片。不过，社交媒体也有其积极的一面。 (23.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%85%95%E5%B0%BC%E9%BB%91%E6%9E%AA%E5%87%BB%E6%A1%88%E5%87%B6%E6%89%8B%E6%B2%A1%E6%9C%89%E6%94%BF%E6%B2%BB%E4%BD%9C%E6%A1%88%E5%8A%A8%E6%9C%BA/a-19422822" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">慕尼黑枪击案："凶手没有政治作案动机"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>枪击案发生一天后，慕尼黑警方和检方召开新闻发布会，介绍案件调查进展。警方表示，多重迹象显示，本次枪击案没有极端伊斯兰或政治背景。此外，调查机关还透露了一些其他重要信息。 (23.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%85%95%E5%B0%BC%E9%BB%91%E6%9E%AA%E5%87%BB%E6%A1%88%E7%BD%91%E7%BB%9C%E8%A7%86%E9%A2%91%E7%96%AF%E4%BC%A0-%E5%87%B6%E6%89%8B%E6%98%AF%E4%B8%AA%E5%A5%BD%E4%BA%BA/a-19422579" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">慕尼黑枪击案：网络视频疯传 凶手“是个好人”？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>光天化日之下，枪手随意扫射行人，周五傍晚的慕尼黑陷入一片恐慌。网络上各种相关视频迅速传播，而有关凶手本人的一些信息也开始浮现。 (23.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%85%95%E5%B0%BC%E9%BB%91%E6%9E%AA%E5%87%BB%E6%A1%8818%E5%B2%81%E7%96%91%E5%87%B6%E6%89%93%E6%AD%BB9%E4%BA%BA-%E9%9A%8F%E5%90%8E%E8%87%AA%E6%9D%80/a-19421735" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">慕尼黑枪击案：18岁疑凶打死9人 随后自杀</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>慕尼黑一家购物中心周五发生枪击事件，18岁的枪手疑似在打死9人后自杀身亡，受害者中包括5名青少年。该人持有伊朗和德国双重国籍，并长期在慕尼黑居住。目前仍不清楚他的作案动机。 (23.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+他还说，因为历史原因而有所保留的做法已经过时了，"我们已经不是再生活在魏玛共和国时代了，我们拥有一个坚实的民主体系。"海尔曼强调说，警方当然仍然掌握着领导权。</p>
+<p>
+《法兰克福汇报》周日版引述德国联邦国防部长冯·德·莱恩的消息称，慕尼黑枪击事件发生的时候，联邦国防军派出了一支巡逻队待命，因为当时并没有排除慕尼黑发生恐怖袭击的可能。</p>
+<p>
+<b>受伤人数增加</b></p>
+<p>
+周五枪击案发生时，警方派出2300名警员，其中也包括联邦警察GSG 9特种部队。巴伐利亚州州长泽霍费尔表示，7月31日将在巴伐利亚州州议会上举行悼念活动。</p>
+<p>
+巴伐利亚州刑事局发言人说，慕尼黑枪击案造成35人受伤，其中10人伤势严重。这些受伤的人员中有一些人是在受到惊吓逃跑的过程中受的伤。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JV0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">河北官员因抗洪救灾不力被停职追责</a>
 </h2>
 <p>
@@ -1326,45 +1420,6 @@ rechts
 </div>
 <p>
 尽管如此，事发之后已经有多段视频在网络上广泛传播，包括枪手在快餐店门前开枪的画面。而另一段手机视频画面则显示，一名枪手在一处停车场屋顶徘徊。周边大楼里的一位居民大声斥骂他，其中包括种族歧视用语。而枪手则回应称"你们现在满意了？……我是德国人……我出生在这里，在哈尔茨4（长期失业救济金）的环境中长大。"</p>
-<p>
-警方已经证实，视频中的枪手正是慕尼黑血案的凶手。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUhP?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：网络视频疯传 凶手动机不明</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）7月23日周六，也就是袭击发生之后的第二天，许多慕尼黑人依然没有从震惊之中缓过神来：一名18岁的枪手在城市北部的奥林匹克购物中心开枪打死9人，打伤至少16人，并随后自杀。警方宣布遭遇"严重恐怖主义事态"，慕尼黑全城陷入紧急状态。</p>
-<p>
-不过，这起枪击案究竟是否带有政治背景，还是一起持枪乱杀事件，目前仍不清楚。由于枪手本人已经自杀身亡，警方无法从他口中得到证词。</p>
-<div class="col2"><iframe width="460" height="259" src="http://www.youtube.com/embed/aVKWh_GjOLg?wmode=transparent" frameborder="0" allowfullscreen></iframe></div> <p>
-即便如此，周六早晨调查行动仍在继续。购物中心周边地区依然处于封锁状态，警方搜查了慕尼黑马克斯福施塔特（Maxvorstadt）的一处住宅。据信，凶手与其父母住在那里，但警方尚未证实这一消息。</p>
-<p>
-周五傍晚将近18点左右，这名18岁的伊朗裔德国男子在购物中心的一处快餐店内开枪，此后又向购物中心连发数枪，并随即逃逸。一名便衣警察发现他的行踪，并开枪射击。但目前仍不清楚，凶手当时是否中弹。不久之后，他的尸体在一公里远处的一条僻静街道上被发现，警察还在同一地点找到了一把手枪。</p>
-<p>
-据媒体报道，凶手曾在慕尼黑居住多年，但此前并未进入警方视线。</p>
-<p>
-<b>警方：请提供视频 但别上传网络</b></p>
-<p>
-慕尼黑警察局局长安德烈呼吁民众，尽量向警方提供更多的事发现场手机视频。</p>
-<p>
-慕尼黑警察工会也发出类似呼吁，但同时警告人们，不要将案件现场视频上传网络，以避免干扰警方调查工作。</p>
-<div class="picBox full">
-<div class="group embeddedTweet">
-<blockquote class="twitter-tweet" align="center" data-width="550" data-lang="zh">
-<p lang="de" dir="ltr">Möglicher Attentäter auf den Parkdeck des OEZ? <a href="https://twitter.com/hashtag/Muenchen?src=hash">#Muenchen</a> <a href="https://twitter.com/hashtag/oez?src=hash">#oez</a> <a href="https://twitter.com/hashtag/MunichShooting?src=hash">#MunichShooting</a> <a href="https://twitter.com/hashtag/munich?src=hash">#munich</a> <a href="https://t.co/xbAV15uo5U">pic.twitter.com/xbAV15uo5U</a></p>— Eyesonmedia (@eyesonmediamuc) <a href="https://twitter.com/eyesonmediamuc/status/756567789100527616">2016年7月22日</a>
-</blockquote>
-
-</div>
-</div>
-<p>
-尽管如此，事发之后已经有多段视频在网络上广泛传播，包括枪手在快餐店门前开枪的画面。而另一段手机视频画面则显示，一名枪手在一处停车场屋顶徘徊。周边大楼里的居民大声斥骂他，而他则回应称"你们现在满意了？……我是德国人……我出生在这里，在哈尔茨4（长期失业救济金）的环境中长大。"</p>
 <p>
 警方已经证实，视频中的枪手正是慕尼黑血案的凶手。</p>
 <p>
