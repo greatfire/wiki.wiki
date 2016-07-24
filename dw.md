@@ -284,7 +284,7 @@ G20财长和央行行长会议发表公报中还指出，全球经济持续复�
 <i>阅读每日时事通讯，天下大事一览无余！给 xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRa2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸毒品生意错综复杂      军方坐收渔利</a>
 </h2>
