@@ -17,6 +17,53 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JRa2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸毒品生意错综复杂      军方坐收渔利</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）毗邻中国边境的缅甸克钦邦，成千上万人蜂拥而至鸦片种植地，他们戴着黄色头盔和围脖，手持匕首和镰刀，戮力毁掉罂粟。就像自愿军一样，他们属于基督教组织帕亚桑（Pat Jasan）成员或支持者。今年2月，毁罂粟行动几乎导致暴力：农民起而反抗，堵住公路，对峙数日。农人们虽担心自己的微薄收入，但毒品生意的真正获益者是别人。首先便是军方。专家们指出，直到2011年交出部分权力，军方一直在盘剥着国家。</p>
+<div class="picBox	
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,5174914_4,00.jpg" alt="Myanmar, Shan Provinz, Opium Anbau" title="缅甸已成为仅次于阿富汗的全球第二大罂粟种植地"><p>缅甸已成为仅次于阿富汗的全球第二大罂粟种植地</p>
+</div> <p>
+背后是民兵和中国商人</p>
+<p>
+伦敦大学亚非学院（SOAS）教授梅汉（Patrick Meehan）指出，自2006年以来，缅甸的罂粟种植面积扩了一倍以上。联合国估计，全球四分之一的罂粟种植地在缅甸。联合国发表的2015毒品报告指出，这个前军政权国家已成为全球仅次于阿富汗的第二大海洛因产地。其他的毒品交易也在该国火爆：警方新近刚在克钦邦查获2100万冰毒片。</p>
+<p>
+缅甸首都内比都警察总部一名高级警官对德新社表示，大家都知道，谁是幕后牵线人。他指出，那都是有巨大影响力的商家，其中很多人与有权势的将军们关系密切，要抓捕他们，难于登天。内政部副部长昂索（Aung Soe）也在议会承认，毒贩子后面有武装团伙。不过，他本人就是少将。他只是指控分离势力叛军要对毒品问题负责，而对军队在毒品领域扮演的不光彩角色只字不提。</p>
+
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19410590/18256554" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,18256554_404,00.jpg" alt="Birmesische Soldaten" title="缅甸军方被认为插手毒品生意"></a>
+<p>缅甸军方被认为插手毒品生意</p>
+</div>
+<p>在军政权暴力统治期间，位于印中两国间的这个多民族国家内，的确有众多叛乱组织通过鸦片种植筹资。少数民族聚居的掸邦最大叛军之一的和平动议主席塞克（Ywad Serk）表示，以前，鸦片是"叛军的货币"。2011年军政权结束后，许多反政府组织放下了武器。他指出，现在，尤其是民间武装控制着毒品交易。</p>
+<p>
+缅甸人所说的民间武装指的是地区较小的战斗团体。这些民兵组织始终协助军方制约分离组织。梅汉指出，它们从未得到过正规军饷，但军方以"生意机会"作诱饵。具体而言是这样的：民兵组织被允许向鸦片种植农收税、经营海洛因制作坊，并从越境中国的迅速膨胀的毒品贸易中获得好处。作为交换，军方在毁灭毒品计划的落实上按兵不动。军队司令官们坐收渔利，被认为是题中应有之义。</p>
+<p>
+梅汉指出，如此，军方间收"一石二鸟"之功：民兵的存在保障了军队从毒品生意中分利；同时，军队则又能依靠民兵阻止毒品生意重新落入分离组织之手，从而防止其有可能获得再度发动游击战的经费。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1682/c-19410590/19350828" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19350828_404,00.jpg" alt="Myanmar Heroin Konsument " title="“毒品危害全民”。—2016年5月，缅甸文职政府宣布了禁绝毒品百日计划。"></a>
+<p>“毒品危害全民”。—2016年5月，缅甸文职政府宣布了禁绝毒品百日计划。</p>
+</div> <p>
+今年４月上任的半世纪来首个真正的文职政府将打击毒品列为最优先政务。５月，政府启动了百日灭毒计划。总统府副主任赫塔伊（U Zaw　Htay）强调，"毒品威胁着我们的人民，尤其是年轻人"。不过，梅汉指出，如果各有关方面不能、或无意解决势力仍强大的军队参与毒品交易问题，则打击毒品的战斗不会有大的成果。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给<a href="mailto:yingyong@dingyue.info">yingyong@dingyue.info</a>发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 14分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JSXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"我支持埃尔多安"—"小土耳其"的一个下午</a>
 </h2>
 <p>
@@ -74,7 +121,7 @@
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSe7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民教育水平明显低于预估</a>
 </h2>
@@ -103,7 +150,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTyS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：国际奥委会是最后的王牌</a>
 </h2>
@@ -141,7 +188,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTDA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本劳动力匮乏 老年就业者增多</a>
 </h2>
@@ -190,7 +237,7 @@
 
 </p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民伤心地：法兰克福机场587a号楼</a>
 </h2>
@@ -327,7 +374,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给 </i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUtx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑凶手疑假造"美女头像"吸引受害者</a>
 </h2>
@@ -1456,90 +1503,6 @@ rechts
 </div>
 </div>
 </div> <p>
-<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUeu?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">限期承认九二共识  蔡英文不接受</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）美国《华盛顿邮报》资深副主编魏茂斯（Lally Weymouth）以问答方式呈现报导内容，议题涵盖两岸政经关系、台湾地位、外交关系、美国军售、美国总统选举、经济发展、南海议题、女性国家领导者等方面。</p>
-<p>
-
-
-</p>
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E4%B8%A4%E5%B2%B8%E6%B2%9F%E9%80%9A%E6%9C%BA%E5%88%B6%E4%B8%AD%E6%96%AD-%E5%8F%B0%E6%B9%BE%E5%8F%8D%E5%BA%94%E4%B8%8D%E4%B8%80/a-19365667" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">两岸沟通机制中断 台湾反应不一</h2>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8C%97%E4%BA%AC%E5%8A%A8%E7%9C%9F%E6%A0%BC%E4%B8%A4%E5%B2%B8%E6%B2%9F%E9%80%9A%E6%9C%BA%E5%88%B6%E5%B7%B2%E5%81%9C%E6%91%86/a-19356374" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">北京"动真格"？两岸沟通机制已停摆</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>北京方面首度证实，鉴于蔡英文始终未能确认"九二共识"的原则，已切断两岸官方常态联络机构的联系。 (25.06.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%99%86%E5%AE%A2%E5%9B%A2%E4%BA%8B%E6%95%85%E4%BD%BF%E4%B8%A4%E5%B2%B8%E6%97%85%E6%B8%B8%E6%9B%B4%E5%9B%B0%E9%9A%BE/a-19412985" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">陆客团事故使两岸旅游更困难</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>陆客团在台湾遭遇火烧车事故，使得从5月20日以来就呈现低迷的两岸旅游更加艰困。两岸旅游业将何去何从，业者学者各有看法。 (19.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%8F%B0%E6%B9%BE%E8%AF%AF%E5%B0%84%E9%9B%84%E4%B8%89%E5%AF%BC%E5%BC%B9-%E9%98%B4%E8%B0%8B%E8%AE%BA%E7%94%9A%E5%9A%A3%E5%B0%98%E4%B8%8A/a-19376287" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">台湾误射“雄三”导弹 阴谋论甚嚣尘上</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>台湾海军上周误射了一枚“雄三”反舰导弹，贯穿一艘在台湾海峡靠近澎湖海域作业的台籍渔船。阴谋论者认为，这或许是台湾军方刻意使蔡英文难堪，也可能是新政府意在挑衅大陆。 (04.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>台湾政府不能违反民意</p>
-<p>
-《华盛顿邮报》开门见山先问蔡英文对大陆领导人习近平的印象，蔡英文认为，习近平推动反腐肃贪，对大陆社会的发展很重要。同时她也希望，习近平在处理两岸关系时，可以更弹性一点，并期望习近平能明白，台湾是民主社会，领导人须按照人民的意愿行事。接着魏茂斯又问道，有学者指出，习近平对于蔡英文同意九二共识是有期限的，蔡英文回应，台湾政府不能违反民意，去接受对方设的期限。</p>
-<p>
-对此，中国官方媒体《环球时报》透过官方微博表示，这是蔡英文首度正式拒绝九二共识。但总统府发言人黄重谚表示，有关九二共识，蔡英文回应中提到就职演说有很清楚说明，并非外界所解读拒绝九二共识，而是针对华邮提问中提到''大陆方面有设定期限''所做出的回应。</p>
-<p>
-<b>面对敏感议题保留弹性</b></p>
-<p>
-在大陆施压台湾新政府要承认九二共识情况下，蔡英文总统始终维持面对敏感议题时的惯有模式，保留弹性、模糊以对。蔡英文在专访时也提及，两岸双方有多元沟通管道，不只存在于官方层次，还有民间沟通，但就近来发生的雄三飞弹误射事件、陆客团游览车火烧意外来看，两岸在官方层次上不如以往顺畅直接。</p>
-<p>
-民进党立委黄伟哲认为，蔡总统能讲的就是到这里了，但近期对岸的动作应是把九二共识作为''敲门砖''。他直言，如果对岸一直用九二共识来要求蔡政府"听话"，这样的态度也是台湾无法接受的，这并非对等沟通的立场。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422424/19409499" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19409499_404,00.jpg" alt="Taiwan: Busunfall" title="火烧车事件显示两岸官方沟通不如以往顺畅直接"></a>
-<p>火烧车事件显示两岸官方沟通不如以往顺畅直接</p>
-</div> <p>
-<b>不接受南海仲裁结果</b></p>
-<p>
-对于《华盛顿邮报》问及南海仲裁结果，太平岛被判定为礁而非岛，因此不能享有专属经济海域，蔡英文提出三点理由，强调不会接受。第一，台湾是重要的利益相关人，但没有被邀请参加诉讼；第二，不能接受被称为"中国的台湾当局"；第三，太平岛本来就是一个岛屿。</p>
-<p>
-不过，前国民党立委邱毅则在脸书撰文表示，蔡英文面对美国老大哥，既已送出南海主权和太平岛运补基地的大礼，现在毫不犹豫的直接否认了九二共识。邱毅解读，蔡英文的如意算盘是，对外争取美日强权的支持，对内以不当党产条例和促进转型正义条例，斗争清算国民党。内外双管齐下，逐步达成实质台独的目标。</p>
-<p>
-<b>女性领导人展现台湾民主</b></p>
-<p>
-另外，有关蔡英文成为亚洲首位出身非政治家庭的民选女性国家领导人，蔡英文则是认为这个现象与台湾民主发展很有关系，认为台湾民主由下往上逐渐发展，因此会有许多政治领导者来自公民社会，因此与民气相接。</p>
-<p>
-蔡英文也表示，在男性主导社会中身为女性领导者的确有些难度，但也认为台湾社会已经够成熟到会把重点放在每位政治人物所呈现的品质与价值，而不是性别。她认为台湾人之所以投票给她是因为政策主张与价值观正是台湾目前所需。</p>
-<p>
 <i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
