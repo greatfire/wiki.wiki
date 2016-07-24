@@ -17,6 +17,318 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JSXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"我支持埃尔多安"—"小土耳其"的一个下午</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）科伊普街（Keupstraße）在科隆市有"小土耳其"之称，是土耳其人的聚居区。这里有这个城市最好吃的土耳其烤肉。烘焙的甜点摆放在众多面包店的橱窗前，放眼一看就让人情不自禁流口水。在这些数不胜数的小店和咖啡厅前面，聚集着许多抽烟的男性。温度高达30多度，有那么一小会，这里让人有种犹在土耳其度假的感觉。</p>
+<p>
+然而去土耳其度假的人数正在减少。一些大城市发生的恐怖袭击导致游客人数暴跌。而就在上周末，由一小部分军人发动的军事政变则加剧了人们的不安定感。</p>
+<p>
+在这条街上，人们对土耳其总统埃尔多安 的支持依旧势头不减。杜尔穆什 (Durmus) 是位埃尔多安的追随者。休息期间，他在一家地毯商铺前点燃了一支香烟。他用名来称呼总统。"塔伊普是一个很理性的人"，杜尔穆什说道。"他在伊斯兰教中长大。他把我们的先知当作他的偶像"。</p>
+<p>
+对政府的逮捕行动和开除几千名法官的批评，杜尔穆什 (Durmus) 并不认同：埃尔多安(Erdogan)自己当时也处在生命危险中，他必须得承担一切后果。未遂政变后，土耳其总统的权力空前高涨。国际社会也不无担心地观察着事态的发展。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19414300/19405297" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19405297_404,00.jpg" alt="Türkei Präsident Tayyip Erdogan hält eine Rede an seine Anhänger in Istanbul" title="挫败军事政变后，埃尔多安“铁腕”整肃"></a>
+<p>挫败军事政变后，埃尔多安“铁腕”整肃</p>
+</div> <p>
+<b>埃尔多安在德国土耳其人中很受欢迎</b></p>
+<p>
+在2015年年底议会投票选举中，有近60%的在德有选举权的土耳其人投票给埃尔多安所在的政党。如此高的选票结果在其它任何一个欧洲国家都没有达到过。但是年轻的德国土耳其裔是怎么看待目前的形势？</p>
+<p>
+杜伊古（Duygu）也是众多埃尔多安支持者的其中之一。她26岁，正和丈夫及一对儿女在科伊普街的一家珠宝店前。她表示完全支持总统。 "我支持信任埃尔多安" 杜伊古（Duygu）说道。他的丈夫则对此有点不确定。"也有很多不好的事情"乌古尔（Ugur）说这话时，他的儿子正摇晃他的手臂。</p>
+<p>
+未遂军事政变也震动了这个年轻的家庭。"人们只要想象下，如果在德国发生这种士兵将子弹瞄准警察局或联邦议院的事件，会有什么后果"，乌古尔（Ugur）说道。</p>
+<p>
+<b>没有兴趣接受采访</b></p>
+<p>
+在科伊普街，许多居民对此事件更愿意选择闭口不谈。诸如"我的老板现在不在"或者"我压力已经够多了"的回答屡见不鲜。在一家新开张的台灯商铺里，一位似乎是老板娘的女士正在跟顾客交谈。一位年轻的雇员饶有兴趣地听着媒体的询问，把目光转向老板娘，然而只得到一句严厉的"不行！"他充满歉意地摇了摇头。"那我也没办法了。"</p>
+<p>
+科伊普街的许多居民对媒体狂轰滥炸式的询问已感到一定的疲劳，是可以理解的。2004年6月，这里发生一起钉子炸弹爆炸事故，造成22人受伤，多家商铺被化为乌有。从那以后每年都有记者涌向这起谋杀案的作案地点。一些居民大概是对那些麦克风，摄像机和提问的记者感到厌倦了。 
+</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19414300/19409850" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19409850_401,00.jpg" alt="Deutschland Keupstraße in Köln" title="标语写着“欢迎”，但一碰到政治性话题，许多人选择闭嘴"></a>
+<p>标语写着“欢迎”，但一碰到政治性话题，许多人选择闭嘴</p>
+</div> 
+<p>
+<b>多数人的意见才是最重要的</b></p>
+<p>
+也有其他人毫不保留他们的观点，但是都希望用匿名的方式被引用。"埃尔多安是个骗子"，一位年轻人说道。他穿着一身笔挺时髦的西装，正在为一家能源供应商走街串户。他说，在他的朋友圈中，每个人对埃尔多安的看法都跟他一样。</p>
+<p>
+当被问及到土耳其总统是否在实施民主政治，这位26岁的年轻人明确地回答道，"没有，离民主还差十万八千里。他是个独裁者"。这个年轻人确信埃尔多安是未遂政变的幕后策划者，毕竟，这位总统在此事件后获得了更多的权力。</p>
+<p>
+一位正在一家婚纱店给顾客挑选裙子的女士不相信他们的总统暗中参与了未遂政变。她觉得埃尔多安在未遂政变后的行为完全可以理解。"那些什么都没做的人不会被开除的"，对总统在政变后开除许多法官的行为她如此说道。</p>
+<p>
+然而在她的家庭中，大家对埃尔多安的看法分歧很大。比如她的嫂嫂对埃尔多安的看法跟她完全不同。这位年轻的女性笑着说这句话时，她的嫂嫂正坐在收银台后面。"意见分歧一直都有，我们也不能期待，所有人都是一样的看法。但是重要的是，大多数人说了什么， 而不是小部分人的看法"，这位埃尔多安的支持者继续说道。在她说完这句话后，坐在收银台后面的嫂嫂就不愿再继续接受采访了。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JSe7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民教育水平明显低于预估</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据联邦劳动局的估计，来到德国的许多难民很难在劳动市场上找到工作。据德国《图片报》援引联邦劳动局最新公布的消息，6月底在劳动局报名寻找工作的29万7000难民中，近74%的人从没有接受过职业培训。近58%的寻求工作者只能打零、短工作。据联邦劳动局的估计，只有4%的人有能力从事专家性质的工作。拥有高中毕业文凭者只占四分之一。</p>
+<p>
+<strong>融入劳动市场路漫漫</strong></p>
+<p>
+基于这一原因，大多数专家一致认为，待大部分难民融入德国劳动市场，还需要数年的时间。</p>
+<p>
+德国劳动市场和职业研究所研究员布吕克尔（Herbert Brücker）强调，难民融入劳动市场要比其他移民的融入速度缓慢的多。他说："但是我们希望5年后他们当中50%的人已经进入劳动市场。10年之后达到60%， 15年之后达到70% "</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19414687/19117338" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19117338_401,00.jpg" alt="Deutschland Nebenjob Symbolbild Putzkraft" title="德国半数以上的难民只适合打零、短工"></a>
+<p>德国半数以上的难民只适合打零、短工</p>
+</div> <p>
+根据7月初公布的一项调查，德国的最大型公司迄今几乎没有雇佣过难民。德国达克斯股票指数中包含的30家上市公司向《法兰克福汇报》承认，迄今总共只雇用了54名难民。其中50人在联邦邮政局工作。这项调查不包括德国的中小企业。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JTyS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：国际奥委会是最后的王牌</a>
+</h2>
+<p>
+<p>
+<b>德国之声：国际体育仲裁庭周四在洛桑重申国际田协因兴奋剂问题禁止68名俄罗斯田径运动员参赛的制裁有效。上述运动员的上诉被驳回。您如何评价这一裁定？</b></p>
+<p>
+莱纳·切尔克赫(Rainer Cherkeh )：从法律角度来看，这一判决并不出乎意料。从国际体育仲裁法庭的新闻稿来看，他们只是就一件事情做出了评估：国际田联禁止俄罗斯队参赛的决定是否符合田联自己的规章制度。这里涉及的是国际田联比赛规则第22款的规定。</p>
+<p>
+这一条款规定，如果一个国家体协被国际田联禁止参赛，那么该国任何一名运动员都不得参加比赛。也就是说，俄罗斯国家奥委会将不能提名田径选手参加奥运会。国际体育仲裁法庭并不是要裁定国际田联的禁赛决定是否合法，而只是要评估一个问题，即在国际田联已经禁止俄罗斯田联参赛的前提下，俄罗斯国家奥委会是否还可以提名本国田径选手参加奥运会。现在国际体育仲裁法庭的法官作出了裁决：俄罗斯选手不能参赛。在俄罗斯田径协会被国际田联禁赛的情况下，俄罗斯国家奥委会也不得提名本国选手参加奥运会。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19419792/19345529" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19345529_401,00.jpg" alt="Symbolbild Olympische Spiele und Russland - Doping"></a>
+
+</div> <p>
+<b>德国之声：俄罗斯指责国际田联做出了过分笼统的决定。它没有将"干净"的运动员和服用了兴奋剂的运动员予以区别对待。对于俄罗斯方面提出的这一核心问题，国际体育仲裁法庭的裁定又意味着什么呢？</b></p>
+<p>
+莱纳·切尔克赫：国际体育仲裁法庭只是重申了国际田联的相关规定，而这一规定确实意味着集体惩罚。核心问题是，国际仲裁法庭是否应做出区别对待，这至少是一个值得追问的问题。也许裁决理由中会有进一步的解释。裁决理由目前尚未公布，想必仍在整理过程中。国际奥委会将是最后的王牌，它必须做出一个决定，这将是一个影响力更大，而且不是流于形式的决定。国际奥委会将决定俄罗斯奥运队是否能够参赛，是否有具体的违反奥林匹克宪章和反兴奋剂规定的行为，有理由禁止整个俄罗斯团队参加奥运会。</p>
+<p>
+<b>德国之声：国际体育仲裁法庭的判决对国际奥委会的决定会有什么样的影响呢？</b></p>
+<p>
+莱纳·切尔克赫：我并不认为两者会有关联。国际奥委会必须根据自身的条例和评估做出裁决。</p>
+<p>
+<b>德国之声：俄罗斯运动员还有其他的法律途径吗？更高一级的裁决机构？</b></p>
+<p>
+莱纳·切尔克赫：对于国际体育仲裁法庭的决定，俄罗斯运动员和俄罗斯国家奥委会可以向瑞士联邦法庭提出上诉。也可以提起紧急上诉。重审的空间很小，必须要找出极其严重的法律疏漏才可以。并不能排除国际体育仲裁法庭有重大法律疏漏的可能性，但这要在认真研读了其判决理由后才能进行评估。我认为，俄罗斯奥委会和俄罗斯运动员今后将会将主要精力集中在同国际奥委会的争论中。</p>
+<p>
+<i>莱纳·切尔克赫（</i><i>Rainer Cherkeh)</i><i>是生活在汉诺威的体育法荣誉教授和体育法律师。</i></p>
+<p>
+<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JTDA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本劳动力匮乏 老年就业者增多</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）站在热气腾腾的炉灶前的宫达（Chikayoshi Gonda ）已经是一位92岁高龄的日本老人。他满脸幸福地微笑着说："如果我不每天工作，就感到身体不舒服。"他做了一辈子日本传统糕点。他说："如果顾客说我们的糕点好吃，我就感到很幸福。"</p>
+<p>
+在他的旁边坐着他的一位女员工松本藤子（Fujiko Matsumoto）。她比宫达年轻，今年86岁。她的脸上也堆满了灿烂的笑容。她说："我们这些人都是朋友。置身于朋友中间，令人心情愉快。"</p>
+<p>
+<b>人均寿命全球最高</b></p>
+<p>
+世界上任何一个工业国家都没有像日本这样年龄老化如此之快。根据2015年东京内务府的最新调查，年龄超过65岁的居民创纪录，超过26.7%。也就是说，这个世界第三大经济体的四分之一居民年龄超过65岁，尽管日本人为其人均寿命达到全球最高感到自豪。据估计，到2050年，日本女性的平均寿命将可超过90岁。</p>
+<p>
+由于出生率低，年龄老化问题已带来后果，具有劳动能力的公民减少。经济学家们认为，为了应对这一发展趋势，日本需要更多的类似宫达和其雇员松本藤子这样仍在工作的老年人。他们的雇主也希望将他们作为良好的样板加以推广。公司老板宫达先生说，"我希望能够给老年人提供一个他们喜欢到那里工作的地方。"</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1683/c-19416860/19298406" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19298406_401,00.jpg" alt="Japan Kyoto Präfektur Joyo japanischer Arbeiter in Teefarm" title="很多日本老年人退休后继续工作"></a>
+<p>很多日本老年人退休后继续工作</p>
+</div> <p>
+宫达在长野省拥有3家分公司。他的84名雇员中，有30人年龄超过65岁。宫达说，"他们年纪越大，工作经验就越多。他们可以将他们的经验代代相传。"在长野县，还没有一家公司像宫达的公司这样，拥有如此多的65岁以上的高龄员工。其中超过65岁的男性员工占38.5%,女性占19.7%.</p>
+<p>
+<b>注重保健与养生</b></p>
+<p>
+位于日本中部这个丘陵地带的居民，为了长寿非常重视养生。例如长野县居民平均每天每人吃370克的蔬菜，比全国居民的平均蔬菜进食量高80克，明显高于全国平均水平。</p>
+<p>
+但是，长野人也喜食腌制的蔬菜，因此吃盐太多有害健康。为了向居民说明其危害，帮助他们养成健康的饮食习惯，专业营养师特地前往学校和地区中心提供咨询，介绍健康的烹饪和饮食方法。当下，日本全国各地共有15万名类似的咨询专家，其中包括很多上年纪的家庭妇女。仅在长野县，就有大约3500名这样的咨询员为居民提供服务。</p>
+<p>
+<b>全民定期体检</b></p>
+<p>
+此外，日本人都定期进行体检。例如长野县佐久中心医院名誉院长下川（Shusuke Natsukawa）说，我们的宗旨是"预防胜于治疗。"在这一主题指导下，"我们每年都对大约80000人进行体检。"从二战结束之后起，所有医生和护士都定期前往乡村帮助居民进行体检。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,586394_4,00.jpg" alt="Stahlfabrik in Japan" title="日本老龄化严重 劳动力匮乏"><p>日本老龄化严重 劳动力匮乏</p>
+</div> <p>
+如今，日本全国从公司员工到地区、乡镇的居民定期体检的情况很普遍。这也是为什么日本老年人继续工作的比例高于其他发达国家的原因之一。根据《日本时报》的报道，2015年日本有730万年龄超过65岁的公民继续就业，占全国这一年龄段居民总数的21.7%. 然而一些经济学家认为，老年人继续就业并不能彻底解决日本劳动力匮乏的问题。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
+	<a href="http://dw.com/p/1JUux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民伤心地：法兰克福机场587a号楼</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）这三个非洲人眼中的德国只是一个隔离的庭院：一个运动场，一个种有树木的加高的花栏，一个游乐场，以及几张座椅。特殊的玻璃幕墙阻挡了从法兰克福机场587a号大楼向外望去的视线。这块位于法兰克福市中心以南的、由联邦警察看守的隔离区，并不允许寻求庇护者随意离开，因为这样他们就等于进入了联邦德国境内。尽管如此，这幢两层小楼并没有栅栏围着--黑森州临时收容所（HEAE）的分支看上去不像个监狱。</p>
+<p>
+除了这三个无人陪伴的非洲男子，目前生活在这座明亮的马蹄形建筑里的，仅有其他六名寻求庇护者--异乎寻常的少。这里的位置可以容纳大约100人。根据负责该区域的吉森市政府的说法，在2015年全年，共有1717名寻求庇护者到过这个机场中转区，2014年为1121人。临时收容所的负责人杜哈尔特（Michael Duchardt）说，大多数寻求庇护的乘客为单独出行的男性，他们来自于完全不同的国家。</p>
+<p>
+适用于这些庇护申请者的是颇具争议的"机场庇护申请程序"：如果他们是乘坐飞机从安全原籍国来，或者抵达时没有有效证件，就需要过境区内的联邦移民和难民局（BAMF）工作人员在两天内对他们的庇护申请作出裁决。目前被划分为安全原籍国的，除了欧盟外，还有六个西巴尔干国家，以及加纳、塞内加尔。按照联邦政府的意愿，三个北非国家：突尼斯、摩洛哥和阿尔及利亚也将很快成为安全原籍国。</p>
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422672" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422672_401,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Schild" title="一间办公室的标牌：黑森州吉森市收容处驻点办公室 - 社会服务科"></a>
+<p>一间办公室的标牌：黑森州吉森市收容处驻点办公室 - 社会服务科</p>
+</div> <p>
+但是，不是所有坐飞机来的寻求庇护者都会经过这个快速程序，这取决于587a号大楼里这些人的具体情况。一个绕道黎巴嫩抵达这里的叙利亚人，通常在抵达三天后就可以入境，并会被转到吉森地区的临时收容所，吉森市政府社会部门负责人曼弗雷德·贝克尔（Manfred Becker）表示。</p>
+<p>
+杜哈尔特表示，那些在机场的庇护申请者在申请被拒绝后，需要在机场的这个临时收容所停留多久，取决于联邦警察取得旅行证件的速度。可能几周，也可能数月。法兰克福高等法院最近裁决，被拒绝的寻求庇护者只能在法院许可的情况下，才能留在过境区。事实上，这个裁决对寻求庇护者影响不大，贝克尔说。因为以前也规定，在过境区停留30天后即需要司法裁定方可继续停留。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422674" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422674_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Aufenthaltsraum" title="等候室/休息室"></a>
+<p>等候室/休息室</p>
+</div> <p>
+<b>等待遣返的非洲男子</b><br>
+在一间休息室里，三个非洲人中最年长的用英语说，他们的难民申请被拒绝了。他们现在已经无法期待能获准入境德国，而是必须等候对他们的遣返。"我们三个人在国内都有大麻烦"，这位45岁的来自喀麦隆的男子满怀焦虑地说。"他们想杀我。"</p>
+<p>
+临时收容所的所长、社会工作者杜哈尔特说，过境区的工作人员并不了解申请庇护者的人生经历和逃亡路线的细节，他们的任务就是使这些逃亡者的居留尽可能愉快。"即便我们感觉到申请者没有跟我们说实话，也不许让这种感觉对工作造成任何影响。"许多庇护申请者在本国都经历过官员肆意妄为的情况。</p>
+<p>
+据说，这三个非洲人中最年轻的那位已经被--用工作人员的"行话"来讲--"带回"过一次安哥拉。年长的那位喀麦隆人说，他被戴上手铐脚镣送上了飞机。"还有许多警察。"那个当事的年轻人则激动地张开手脚，展示自己当时是如何被捆绑的。联邦警方发言人迈克尔·莫泽（Michael Moser）说，这位安哥拉人的反抗是如此之强烈，以至于为了保护他，同时也是保护其他人的缘故，必须如此捆住他。但是飞行员拒绝搭载这位不断反抗的人。</p>
+<p>
+根据联邦移民和难民局的数据，2015年，共有627名寻求庇护者通过"机场庇护申请程序"来到德国--其中大部分是在德国最大的机场--法兰克福机场。同样的程序也适用于杜塞尔多夫机场、汉堡机场、柏林机场和慕尼黑机场。在过去十年中，申请人数最多的是2013年，共972人；最少的是2009年（432人）。因为联邦移民和难民局无法在短期内对他们的庇护申请作出裁决，这627人中有549人被获准进入德国。74份申请被有关部门以"显而易见地不合理"为由拒绝。其中72人通过法律手段提起上诉，但只有两人的诉讼获得成功。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%B0%91%E6%84%8F%E4%B8%8B%E6%BB%91%E9%9A%BE%E6%92%BC%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E7%AB%8B%E5%9C%BA/a-18775998" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民意下滑难撼默克尔难民立场</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>默克尔昨日与内政部长们就难民危机举行了会谈，会晤最终未取得任何具体成果。周末发布的一份民调显示，有48%的德国人不赞同默克尔的难民政策，默克尔发出回应称"民调不是我的标尺"，解决问题才是关键所在。 (12.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E8%BF%87%E5%A2%83%E5%8C%BA%E5%BC%95%E5%8F%91%E4%BA%89%E8%AE%AE/a-18757528" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民过境区引发争议</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在边境截住没有难民申请权的人，然后把他们送回家乡：至今为止，关于过境区——比如机场——的议题仅限于讨论中。现在联邦内政部长德迈齐埃就此提出了一份法律草案。 (02.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E9%9A%BE%E6%B0%91%E8%BF%87%E5%A2%83%E5%8C%BA%E6%98%AF%E4%BC%AA%E5%91%BD%E9%A2%98/a-18780247" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：“难民过境区”是伪命题</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>政界使用这个词，仿佛它是个魔法咒语：“难民过境区”。似乎这样就能解决难民危机。德国之声评论员Felix Steiner认为，这是一派胡言，毫不现实。 (14.10.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%B0%86%E7%BB%9F%E4%B8%80%E5%92%8C%E5%8A%A0%E9%80%9F%E9%81%BF%E9%9A%BE%E5%AE%A1%E6%89%B9%E7%A8%8B%E5%BA%8F/a-16877080" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟将统一和加速避难审批程序</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>讨论多年的欧盟避难法改革终于获得通过。今后，欧盟将进一步统一和缩短避难申请的审批程序。但是人权组织认为对避难法的改革缺乏深度。
+(16.06.2013)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>来自难民援助组织的帮助</b></p>
+<p>
+"这些人通常都身处巨大的危机中"，教会难民服务机构的奥利维亚·瑞克曼（Olivia Reckmann）说，他在587a号楼里也有自己的一个办公室。"明爱和基督新教地区组织"支持的这个项目的任务是，成为难民的独立联系人。</p>
+<p>
+"没有教会、专业律师和难民援助组织'Pro Asyl'的参与，就始终会有人在他们人身安全受威胁的情况下仍被遣返"，明爱慈善机构（Caritasverband）的瑞克曼说。"个别案例中曾存在严重失误，对相关人员的生命安全造成威胁。"</p>
+<p>
+Pro Asyl难民援助组织以一个被塔利班威胁的阿富汗银行经理作为最新的例子。据称，在他的"机场庇护申请程序"多次被拒、几近绝望后，法兰克福行政法院对他启动了辅助性的难民保护条例。难民援助组织的发言人梅索维奇（Bernd Mesovic）说，"通过三名难民援助组织的律师的帮助，他自身对相关法律的研究，以及上告到联邦宪法法院的宪法诉讼，最终才使他免于被直接遣送出境"。但是这么大的花费无法套用于所有类似的情况。他说，在这种情况下，联邦移民和难民局的程序"完全失灵"。"我们认为，这种对自身错误不乐意纠正的态度，是来自联邦内政部的政治压力的结果。"而且行政法院的个别法官"原本也曾多次有机会给这个糟糕的把戏划下一个句号。"</p>
+<p>
+Pro Asyl难民援助组织呼吁取消"高风险的快速庇护申请程序"。"这是一个危险的、被缩短的程序，在这种程序中，人们必须在极端困难的环境下尝试去证明自己遭受迫害"，梅索维奇说。Pro Asyl难民援助组织在2009年为此程序作了一个详细的调查，调查报告的就以"草率，不公正，错漏百出"为题指出，坐飞机逃亡通常极其昂贵，只有少数特权阶层才能享有。"就数量而论，使得它在难民申请中只能扮演一个再小不过的角色。"</p>
+<p>
+"这个制度本身就有问题"，明爱组织的瑞克曼确信。他也致力于废除该程序。瑞克曼强调，庇护调查和申请程序的速度，过境区类似拘留的环境，以及对那些特别需要保护的难民的照顾之缺乏，让一个"公正的程序"的产生成为不可能。他还指出，"机场避难申请程序"正是德国境内"避难申请程序"加速的缩影。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422680" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422680_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Gebetsraum" title="祷告室"></a>
+<p>祷告室</p>
+</div> <p>
+<b>587a</b><b>号楼</b></p>
+<p>
+难民来到"临时收容所"的分支后，会住在一个有四张床的房间中，以走廊为界，分开男女。有专门配给家庭的、带有间隔门的套房，其中还有留给女性的、可以从里面锁上的房间。在这幢楼里，也有一个小的基督教礼拜堂和一个穆斯林祷告室。</p>
+<p>
+足球、篮球，一个小的工作室，一个配备了DVD机的电影室，一台电视机，一个健身房，图书，一部可以打往境内外的电话：在这里，可以做的事不少，而且提供多种语言。但是长期以来，并非所有逃亡者的精神状态都如此放松，并有兴趣绘画，或者看电影。</p>
+<p>
+"如果人们意识到，申请失败，他们的心情就会低落下来"，杜哈尔特说。个别人还表示了自杀的想法。这时会请一位急救医生进行评估。刀具等危险物品，则在难民抵达时就被保安拿走了。</p>
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422678" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422678_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Flur" title="走廊"></a>
+<p>走廊</p>
+</div> <p>
+明显的攻击行为在这个封闭的机构中并不多见。"情绪失控的例子非常罕见"，杜哈尔特说。在仅有的几个例子中：一个牙买加人掀翻了几张桌子，一个非洲人用粪便涂抹自己，以逃避遣返。一些庇护申请者就是无法理解，为什么隔离区里的其他难民可以获准进入德国，而自己不能，尤其当那些人还是自己同胞的情况时。但大多数生活在机场隔离区的人还是相当理智的。</p>
+<p>
+这里的员工从未被攻击过。一共14个工作人员，其中10名社会工作者--还有一名安保人员在这座被联邦警察保护的设施里昼夜看守。"几乎也没有争吵的情况"，杜哈尔特说。"如果有什么不快，常常也是因为电视节目"。</p>
+<div class="picBox	medium
+
+rechts
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422676" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422676_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Wohnraum" title="寝室"></a>
+<p>寝室</p>
+</div> <p>
+<b>有争议的年龄划分制度</b></p>
+<p>
+对于这三个面临遣返的非洲人，电视节目并不重要。三人中最年轻的在和一个守卫玩休息室里的"桌上足球"。他说自己只有17岁。真的吗？翻译没有翻错？市政局的贝克解释说，"举目无亲的未成年外国人允许进入德国"。</p>
+<p>
+明爱慈善组织认为，对无人陪伴的未成年难民的年龄认定也存在问题。瑞克曼说，在个别案例中，确认为成年人的鉴定，后来又被撤销。据说曾有青年局的两名工作人员在借助翻译的情况下，必须通过一次对话就确定申请庇护者是否已成年。"实际上这根本不可能。"因为许多未成年人在抵达后，看上去都比实际年龄大。"他们无法在这样的逃亡过程中，还把自己当做一个孩子啊。"</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给 </i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给 </i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JUtx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑凶手疑假造"美女头像"吸引受害者</a>
 </h2>
 <p>
@@ -1234,611 +1546,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：18岁疑凶打死9人 随后自杀</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据巴伐利亚广播电视台报道，枪击案发生在Moosach区奥林匹克购物中心。一名警方发言人在袭击发生后不久表示，袭击者逃逸。当地警方透过推特向市民发出不要外出、待在家中的警告，并呼吁民众远离出事的购物中心。</p>
-<p>
-据悉，约当地时间晚六点警方接到报案电话，报案者指出，枪声先是在购物中心的一家麦当劳响起。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19421735/19422388" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422388_401,00.jpg" alt="Deutschland Tödliche Schießerei in München"></a>
-
-</div> <p>
-<strong>疑凶确定 动机不明</strong></p>
-<p>
-周六凌晨，慕尼黑警方宣布警报暂时解除，并确认已有10人死亡，其中一人极有可能是凶手。另有至少16人受伤，其中部分人员伤势严重。目前慕尼黑警方确认疑似凶手的身份为一名18岁男子，持有德国和伊朗双重国籍，已在慕尼黑居住两年多。</p>
-<p>
-他在购物中心开枪杀人之后随即逃离，并一度与警方展开交火。警方最后在距离购物中心约一公里处发现他的尸体，从现场情况来看，应是自杀身亡。</p>
-<p>
-有关其作案动机，目前仍不清楚。但警方表示，由于基本确定凶嫌身份，有信心在较短时间内便能查明真相。</p>
-<div>
-警方此前曾援引目击者称，袭击者可能最多有三人，持有长枪。但警方此后表示，凶手应是单独作案，凶器是一把手枪。</div>
-<p>
-袭击事件发生后，慕尼黑当地交通暂时停摆。警方发出指令，暂时停止地铁、电车及巴士的运营。慕尼黑火车总站被疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。发生枪击案大约两个小时后，慕尼黑警方在推特写道：“我们还不知道袭击者的藏匿之处，请注意安全，远离公共场所。”</p>
-<p>
-周六凌晨，慕尼黑公共交通恢复营运。</p>
-<p>
-此外，警方还公布了一个热线电话号码：0800－77 66 350，以供民众查询信息或登记在事件中失联的人员信息。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422564_303,00.jpg" alt="Deutschland Deutsche und europäische Flagge auf Halbmast in Berlin" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>周六，联邦内政部长德梅齐埃下令全德境内下半旗，为慕尼黑枪击案受害者致哀。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422511_303,00.jpg" alt="Deutschland Tödliche Schießerei in München" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>事发地点慕尼黑奥林匹克购物中心附近也有民众自发为遇难者举行哀悼活动。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-媒体报道称，为应对袭击事件，慕尼黑警方共投入2300余名警力，德国警察精英部队GSG9也加入使命。为防止凶手从德国逃逸，捷克警方一度在德捷边界地带加强巡逻。</p>
-<p>
-得知事件发生后，正在美国度假途中的德国联邦内政部长德梅齐埃立即取消行程，返回德国。周六，德梅齐埃下令全德境内下半旗，为慕尼黑枪击案受害者致哀。</p>
-<p>
-巴伐利亚州州长泽霍费尔（Horst Seehofer）和该州内政部长海尔曼（Joachim Herrmann）也立即召开危机会议。</p>
-<p>
-德国总理默克尔周六主持联邦内阁安全会议，就慕尼黑袭击事件展开讨论。</p>
-<p>
-得知慕尼黑枪击事件消息后，美国总统奥巴马表示愿意提供支持，他表示：“我们还不知道到底发生了什么事情，不过我们的心牵挂着那些或许受伤的人们……我们愿提供一切他们（德方）需要的支持。”</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:18岁疑凶打死9人 随后自杀</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据巴伐利亚广播电视台报道，枪击案发生在Moosach区奥林匹克购物中心。一名警方发言人在袭击发生后不久表示，袭击者逃逸。当地警方透过推特向市民发出不要外出、待在家中的警告，并呼吁民众远离出事的购物中心。</p>
-<p>
-据悉，约当地时间晚六点警方接到报案电话，报案者指出，枪声先是在购物中心的一家麦当劳响起。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19421735/19422266" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422266_401,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Großeinsatz"></a>
-
-</div> <p>
-截至发稿时，慕尼黑警方宣布警报暂时解除，并确认已有10人死亡，其中一人极有可能是凶手。截止发稿时，慕尼黑警方仅确认疑似凶手的身份为18岁的伊朗裔德国人，已在慕尼黑居住两年多。</p>
-<div>
-警方此前曾援引目击者称，携带武器的袭击者共有三个人，并且不排除伊斯兰极端主义或极右翼恐怖袭击的可能。但警方此后表示，凶手应是单独作案。</div>
-<p>
-袭击事件发生后，慕尼黑当地交通暂时停摆。警方发出指令，暂时停止地铁、电车及巴士的运营。慕尼黑火车总站被疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。发生枪击案大约两个小时后，慕尼黑警方在推特写道：“我们还不知道袭击者的藏匿之处，请注意安全，远离公共场所。”</p>
-<p>
-周六凌晨，慕尼黑公共交通恢复营运。</p>
-<p>
-此外，警方还公布了一个热线电话号码：0800－77 66 350，以供民众查询信息或登记在事件中失联的人员信息。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-媒体报道称，德国各地警察陆续增援慕尼黑，德国警察精英部队GSG9也加入使命。为防止凶手从德国逃逸，捷克警方在边界地带加强巡逻。</p>
-<p>
-巴伐利亚州州长泽霍费尔（Horst Seehofer）和该州内政部长海尔曼（Joachim Herrmann）召开危机会议。正在访问美国途中的德国联邦内政部长德梅齐埃立即取消行程，返回德国。</p>
-<p>
-得知慕尼黑枪击事件消息后，美国总统奥巴马表示愿意提供支持，他表示：“我们还不知道到底发生了什么事情，不过我们的心牵挂着那些或许受伤的人们……我们愿提供一切他们（德方）需要的支持。”</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案:警报解除  十人死亡</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据巴伐利亚广播电视台报道，枪击案发生在Moosach区奥林匹克购物中心。一名警方发言人在袭击发生后不久表示，袭击者逃逸。当地警方透过推特向市民发出不要外出、待在家中的警告，并呼吁民众远离出事的购物中心。</p>
-<p>
-据悉，约当地时间晚六点警方接到报案电话，报案者指出，枪声先是在购物中心的一家麦当劳响起。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19421735/19421843" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421843_401,00.jpg" alt="Deutschland Polizisten kommen zum Olympia-Einkaufszentrum in München"></a>
-
-</div> <p>
-截至发稿时，慕尼黑警方确认已有10人死亡，其中一人极有可能是凶手。</p>
-<div>
-警方此前曾援引目击者称，携带武器的袭击者共有三个人，并且不排除伊斯兰极端主义或极右翼恐怖袭击的可能。</div>
-<p>
-袭击事件发生后，慕尼黑当地交通暂时停摆。警方发出指令，暂时停止地铁、电车及巴士的运营。慕尼黑火车总站被疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。发生枪击案大约两个小时后，慕尼黑警方在推特写道：“我们还不知道袭击者的藏匿之处，请注意安全，远离公共场所。”</p>
-<p>
-此外，警方还公布了一个热线电话号码：0800－77 66 350，以供民众查询信息或登记在事件中失联的人员信息。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-媒体报道称，德国各地警察陆续增援慕尼黑，德国警察精英部队GSG9也加入使命。为防止凶手从德国逃逸，捷克警方在边界地带加强巡逻。</p>
-<p>
-巴伐利亚州州长泽霍费尔（Horst Seehofer）和该州内政部长海尔曼（Joachim Herrmann）召开危机会议。正在访问美国途中的德国联邦内政部长德梅齐埃立即取消行程，返回德国。</p>
-<p>
-得知慕尼黑枪击事件消息后，美国总统奥巴马表示愿意提供支持，他表示：“我们还不知道到底发生了什么事情，不过我们的心牵挂着那些或许受伤的人们。……我们愿提供一切他们（德方）需要的支持。”</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUTn?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：多人死亡  凶手在逃</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）据巴伐利亚广播电视台报道，枪击案发生在Moosach区奥林匹克购物中心。德新社指出，目前情况尚不明朗，一名警方发言人表示，袭击者逃逸。当地警方透过推特向市民发出不要外出、待在家中的警告，并呼吁民众远离出事的购物中心。</p>
-<p>
-据悉，约当地时间晚六点警方接到报案电话，报案者指出，枪声先是在购物中心的一家麦当劳响起。警方发言人表示购物中心内当时依然有多名民众。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19421735/19421843" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421843_401,00.jpg" alt="Deutschland Polizisten kommen zum Olympia-Einkaufszentrum in München"></a>
-
-</div> <p>
-路透社报道称，警方已证实枪击事件造成人员伤亡并不排除有多名袭击者。有警方发言人对德新社表示：“我们估计慕尼黑购物中心枪袭案造成多人死亡和受伤。”慕尼黑警方在推特上表示已有至少8人死亡。另外，在购物中心附近的停车场还发现一具疑似袭击者的尸体，但这一消息截止发稿尚未得到证实。</p>
-<div>
-警方援引目击者称，携带武器的有三个人。目前凶手在逃，不排除恐怖袭击的可能。</div>
-<p>
-当地交通暂时停摆，警方发出指令，暂时停止地铁、电车及巴士的运营。慕尼黑火车总站被疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。发生枪击案大约两个小时后，慕尼黑警方在推特写道：“我们还不知道袭击者的藏匿之处，请注意安全，远离公共场所。”</p>
-<p>
-媒体报道称，德国各地警察正陆续增援慕尼黑，德国警察精英部队GSG9也已经加入使命。</p>
-<p>
-巴伐利亚州州长泽霍费尔（Horst Seehofer）和该州内政部长海尔曼（Joachim Herrmann）召开危机会议。正在访问美国途中的德国联邦内政部长德梅齐埃立即取消行程，返回德国。</p>
-<p>
-得知慕尼黑枪击事件消息后，美国总统奥巴马表示愿意提供支持，他表示：“我们还不知道到底发生了什么事情，不过我们的心牵挂着那些或许受伤的人们。……我们愿提供一切他们（德方）需要的支持。”</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUYc?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">土耳其继续强硬"清洗" 吊销1万本护照</a>
-</h2>
-<p>
-<p>
-(德国之声中文网)本周五，土耳其当局继续其强硬的全面"清洗"行动。总统埃尔多安当天宣布，每年的7月15日为"殉难者纪念日"。他说："今后几代人都会铭记7月15日民主抵抗的英雄，不论他们是平民，还是警察，或是军人。"</p>
-<p>
-埃尔多安强调，必须继续和"土耳其历史上最卑鄙、最狡诈的政变"作斗争。他呼吁，全国各大城市应当继续开展被当局称作为"守护民主"的集会活动，"公民们应当占领市中心的广场，直到我们的国家彻底渡过这一艰难的时刻。"</p>
-<p>
-土耳其总理耶尔德勒姆(Binali Yildirim)则表示，当局现在并没有报复试图发动政变的人。他说"土耳其是法治国家，不会出于复仇而进行行动。政变者做过的事，土耳其政府不会做。"同时，耶尔德勒姆也强硬地表示，对每一滴流出的血，都将进行相应的清算。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422034/17757290" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,17757290_404,00.jpg" alt="Symbolbild Doppelte Staatsbürgerschaft"></a>
-
-</div> <p>
-<b>欧盟无力指责</b></p>
-<p>
-欧盟方面现在有些进退失据。欧盟委员会指责土耳其大规模开除公务员、清算高校教师等行为"不可接受"，并强调欧盟将"非常仔细、充满忧虑地"关注土耳其进入紧急状态后的事态发展。此外，欧盟委员会还呼吁土耳其当局"在任何情况下都应尊重法治、人权、基本自由权利"。但是，布鲁塞尔对土耳其当局的施压方式目前也仅限于口头呼吁，欧盟方面并不清楚自己究竟应当怎样继续和土耳其打交道。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81%E4%BB%A4%E5%90%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%86%8D%E5%85%AC%E5%B8%83%E6%96%B0%E4%B8%BE%E6%8E%AA/a-19419765" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">紧急状态令后土耳其再公布新举措</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其政府在发布紧急状态令后宣布，暂时中止欧洲人权公约。根据一项民调，大多数德国人认为应中止与安卡拉的入盟谈判。 (21.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E5%AE%A3%E5%B8%83%E5%AE%9E%E6%96%BD%E4%B8%BA%E6%9C%9F3%E4%B8%AA%E6%9C%88%E7%9A%84%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81/a-19415704" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其宣布实施为期3个月的紧急状态</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>短短几天的时间，土耳其全国被逮捕人数超过8500名，大量公务员遭解聘。外界认为，土耳其总统埃尔多安正在通过3个月的紧急状态加快国内的“大清洗”。 (21.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%BF%E5%8F%98%E8%BF%87%E5%90%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%A4%A7%E6%B8%85%E6%B4%97%E4%B8%8D%E6%96%AD%E5%8D%87%E7%BA%A7/a-19410036" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政变过后，土耳其大清洗不断升级</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>埃尔多安视"7.1５"军事政变未遂是"上帝的礼物"，是进一步巩固并扩展自己权力的良机。多天来，他对军队、司法系统和教育系统展开大清洗，恢复死刑也迅速成为引发激烈争议的政坛议题。此外，安卡拉也要求美国引渡大教士葛兰。 (19.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E7%90%86%E4%BA%8B%E4%BC%9A%E5%A4%96%E9%95%BF%E4%BC%9A%E8%AE%AE%E5%BF%A7%E8%99%91%E5%9C%9F%E8%80%B3%E5%85%B6%E6%94%BF%E5%B1%80/a-19408243" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟理事会外长会议忧虑土耳其政局</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其国内局势成为周一欧盟理事会外长会议主导议题。欧盟忧虑土耳其当局在未遂军事政变后借机扩权，践踏法制与民主。力推"英国退盟"的鲍里斯·约翰逊首次以外交大臣身份与会，引人关注。 (18.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E4%B8%A5%E6%89%93%E6%94%BF%E5%8F%98%E5%8A%9B%E9%87%8F-%E5%A4%A7%E6%B8%85%E6%B4%97%E7%BB%A7%E7%BB%AD/a-19407080" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其“严打”政变力量 大清洗继续</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其未遂政变失败后，安卡拉当局继续对涉嫌支持者进行搜捕和清洗，多名军队高级将领已经被捕。欧盟国家对安卡拉的“严打”及恢复死刑的计划表示担忧。 (18.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-根据土耳其当局的官方数据，未遂政变后，全国已经有约1.04万人被捕，其中4060人被正式逮捕。随着土耳其政府宣布全国进入为期3个月的紧急状态，公职人员的出境旅行也受到了更为严格的看管。按照最新规定，土耳其公职人员必须在边境口岸出示单位开具的证明，否则不得离境。土耳其官方通讯社报道称，公职人员的配偶以及子女也受这一规定的约束。非公职人员出境也必须出示文件，证明其并无任何公职。</p>
-<p>
-土耳其内政部周五还吊销了约1万本护照。内政部长阿拉(Efkan Ala)对媒体表示，这1万人大都和上周五的未遂政变有牵连，存在外逃的可能。</p>
-<p>
-与土耳其接壤的保加利亚现在则担心会面临难民潮。该国总理鲍里索夫（Boris Borissow）批评说："欧盟与土耳其的难民问题协议，几乎就没怎么有效执行。"此外，申请前往欧盟国家政治避难的土耳其公民数量也有可能上升；2015年，德国移民与难民局总共批准了1767名土耳其公民在德政治避难的请求，其中大多是库尔德人。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
