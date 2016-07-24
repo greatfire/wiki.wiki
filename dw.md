@@ -17,6 +17,41 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JV5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：案犯策划一年 曾前往温嫩登</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）巴伐利亚州刑事局周日（7月24日）表示，案犯用一年的时间策划实施慕尼黑枪击案，并曾前往德国巴登符腾堡州温嫩登（Winnenden）校园枪击案的案发地点参观。在他的照相机上发现去年在温嫩登拍摄的照片。2009年，一名17岁的男子在温嫩登和周边地区枪杀15人后自杀。</p>
+<p>
+调查人员在案犯的住所发现他患有心理疾病的治疗单据。他患有社交恐惧症（sozialen Phobien）和抑郁症，曾因此接受两个月的住院治疗。在他的房间内也发现药品。</p>
+<p>
+2012年，他曾受到同学的霸凌。这是否与枪击案有关，尚不明确。枪击案的受害者中没有他的同学。</p>
+<p>
+调查人员称，这名伊朗裔德国人曾在网络搜索挪威大规模杀人案犯布雷维克的案件，他自己也写了一份"宣言"。</p>
+<p>
+此外，调查人员发现，这名18岁的案犯曾频繁地玩"反恐精英"（Counterstrike）、 "第一人称射击游戏"（Ego-Shooter）等暴力电脑游戏。慕尼黑的血案发生在布雷维克实施枪击和爆炸案五周年之际。挪威的案件中有77人死亡。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19424056/19423123" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19423123_401,00.jpg" alt="Nach Schießerei in München" title="人们问道：为什么一个18岁的在校学生会这样做？"></a>
+<p>人们问道：为什么一个18岁的在校学生会这样做？</p>
+</div> <p>
+慕尼黑枪击案还造成35人受伤，其中10人伤势严重。周日，3人仍有生命危险。</p>
+<p>
+调查人员称，慕尼黑枪击案案犯的犯罪武器是从所谓"暗网"（Darknet）购买所得。"暗网"是互联网的一部分，被用于非法交易等犯罪活动。这一武器被标注为"舞台道具"。</p>
+<p>
+案犯周五晚间在奥林匹亚购物中心枪杀9人后自杀。在案发地点共发现57枚子弹壳。</p>
+<p>
+<em>使用我们的</em><em>App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
+<p>
+<em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
+</p>
+<p>
+	<small> ============== 29分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JV4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20会议：英国撤了，世界经济照样增长</a>
 </h2>
 <p>
@@ -296,7 +331,7 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSXs?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"我支持埃尔多安"—"小土耳其"的一个下午</a>
 </h2>
@@ -355,7 +390,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JSe7?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民教育水平明显低于预估</a>
 </h2>
@@ -384,7 +419,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTyS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：国际奥委会是最后的王牌</a>
 </h2>
@@ -422,7 +457,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JTDA?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">日本劳动力匮乏 老年就业者增多</a>
 </h2>
@@ -471,7 +506,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JUux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民伤心地：法兰克福机场587a号楼</a>
 </h2>
@@ -1312,76 +1347,6 @@ rechts
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUjt?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国恐袭和未遂恐袭事件回顾</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）2016年7月，一周之内，德国就接连发生2起导致多人死亡的暴力袭击事件。以下为您盘点最近10年来发生在德国的各种恐怖袭击和未遂袭击事件。</p>
-<p>
-2016年7月-维尔茨堡</p>
-<p>
-7月18日晚，一名来自阿富汗的17岁难民在维尔茨堡的一辆短途火车上用斧头和尖刀砍伤多名来自香港的旅客。其中几人伤势严重。作案者在逃亡时被警方击毙。此次袭击显然具有极端伊斯兰主义动机：嫌犯在一段自白视频中曾表示将在德国开始"神圣的行动"。之后恐怖组织"伊斯兰国"宣称，对在德国维尔茨堡地区发生的袭击事件负责。17岁的行凶犯此前是否与"伊斯兰国"有联系，目前还不清楚。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422733/19422141" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422141_404,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑袭击事件发生后警方加强安全警戒"></a>
-<p>慕尼黑袭击事件发生后警方加强安全警戒</p>
-</div> <p>
-2016年5月-杜塞尔多夫</p>
-<p>
-疑似恐怖组织"伊斯兰国"的3名成员在北威州、勃兰登堡州和巴符州被逮捕。当局认为，他们与在法国被逮捕的另一名恐怖分子一起策划在杜塞尔多夫的中心城区发动恐怖袭击。按照其计划，他们中2人负责引爆炸药，另外2人用机枪和炸药尽可能多的杀死平民。</p>
-<p>
-2016年2月-柏林</p>
-<p>
-德国警方在柏林查获了一个涉嫌实施恐怖袭击的恐怖分子小组，并同时在柏林、北威州和下萨克森州开始打击行动。4名阿尔及利亚籍嫌犯计划在柏林策划一起袭击事件，但是在初始阶段便被警方挫败。</p>
-<p>
-2015年4月-上乌尔瑟尔</p>
-<p>
-德国黑森州警方逮捕了一对涉嫌在一次自行车赛期间实施恐怖袭击的夫妇，他们具有极端伊斯兰主义背景。为安全起见，比赛被临时取消。在这对夫妇住房的地下室，警方查获了用于制作炸弹的雷管。男嫌犯因伪造证件和非法拥有武器炸药被判监禁2年半。</p>
-<p>
-2012年12月-波恩</p>
-
-<div class="picBox	
-rechts
-">
-
-<img width="330" border="0" src="http://dw.com/image/0,,890327_4,00.jpg" alt="Bombengefahr in Köln" title="被遗留在波恩火车站站台的炸药包"><p>被遗留在波恩火车站站台的炸药包</p>
-</div>
-<p>波恩火车总站站台上发现一个装有炸药的旅行包。检察机构认为这是一起具有极端伊斯兰主义背景的未遂恐怖袭击事件。2013年，涉嫌策划袭击右翼极端组织"亲北威州"头目的4名嫌犯被逮捕。据信正是其中一名嫌犯将装有炸药的旅行包放置在波恩火车站。从2014年9月开始，上述恐怖嫌疑犯一直在杜塞尔多夫接受法庭审讯。</p>
-<p>
-2011年4月-杜塞尔多夫</p>
-<p>
-警方在杜塞尔多夫逮捕了3名涉嫌基地恐怖组织成员，他们被控计划在德国实施炸弹袭击。2011年12月，所谓"杜塞尔多夫小组"的第4名成员在波鸿市被逮捕。2014年年底，4人均被判处多年监禁。</p>
-<p>
-2011年3月-美茵河畔法兰克福</p>
-<p>
-警方未能阻止发生在法兰克福机场的一起恐怖袭击。一名科索沃阿尔巴尼亚人开枪杀害了2名美国士兵，导致另外2人重伤。凶犯被判处无期徒刑。</p>
-<p>
-2007年9月-上施勒多恩，厄藻兰</p>
-<p>
-伊斯兰极端组织"厄藻兰小组"的所有成员在上施勒多恩被逮捕。2010年，该小组的4名成员被控计划对迪斯科舞厅、机场和在德国的美国机构进行恐怖袭击。他们被判罪名成立，最高获刑12年。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422733/15690059" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,15690059_404,00.jpg" alt="Sauerland-Gruppe Prozess Düsseldorf" title="极端组织“厄藻兰小组”成员接受庭审"></a>
-<p>极端组织“厄藻兰小组”成员接受庭审</p>
-</div> <p>
-2006年7月-科隆</p>
-<p>
-在科隆火车总站，一辆来往于哈姆和科布伦茨之间的短途火车被安装了炸弹。然而，这枚定时炸弹并没有爆炸。2008年12月，安放炸弹的嫌犯被判处终身监禁。</p>
-<p>
-<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-
 </p>
 <p>
 	<small> ============== 1天前</small>
