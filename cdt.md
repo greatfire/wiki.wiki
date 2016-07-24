@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://dgyqr055mfays.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,25 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-65/" target="cdt-mirror">【真理部】新浪、搜狐、网易、凤凰等网站大量违法违规行为</a>
+</h2>
+<p><p>日前，北京市网信办对属地新浪、搜狐、网易、凤凰等网站在提供互联网新闻信息服务中存在的大量违法违规行为提出严厉批评，责令网站限期予以整改。</p>
+<p>目前，新浪已关停“极客新闻”栏目，正在清理“新浪直播间”栏目中违规内容；搜狐已关停“新闻当事人”、“弧度”、“点击今日”等栏目；网易已关停“回声”、“路标”等栏目，正在清理“新闻学院”栏目中违规内容；凤凰已关停“严肃报道”栏目。所有关停、清理栏目包括网站网页、移动客户端、微信公众账号等各发布平台。</p>
+<p>北京市网信办相关负责人表示，上述被责令限期整改的频道栏目，严重违反国家《互联网新闻信息服务管理规定》第十六条的规定，均大量登载自行采编的新闻信息，且违规行为严重，影响十分恶劣。北京市网信办除责令属地相关网站对涉嫌违法违规的频道栏目予以限期整改外，还将依法给予警告并处罚款的行政处罚。</p>
+<p>下一阶段，北京市网信办将继续加大行政管理和执法力度，规范属地网站的新闻信息服务活动，维护好互联网行业秩序。欢迎广大网民对网上违法和不良信息进行监督举报，共同营造良好网络生态。</p>
+<p>【“真理部”是网民对中国共产党中央委员会宣传部和其下属的各省宣传部，以及国务院新闻办公室，互联网信息办公室，中央文明办，国家新闻出版广电总局，文化部等一系列言论出版审查机构的总称。】</p>
+<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg"><img title="zhenlibu" src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?resize=550%2C120" alt="" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?w=550 550w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2011/05/zhenlibu.jpg?resize=300%2C65 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
+<hr><p><small>© 情况呢就是这么个情况 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-65/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%87%A4%E5%87%B0%E7%BD%91/?category=18271" rel="tag">凤凰网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%90%9C%E7%8B%90/?category=18271" rel="tag">搜狐</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E6%B5%AA/?category=18271" rel="tag">新浪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%9C%9F%E7%90%86%E9%83%A8%E6%8C%87%E4%BB%A4/?category=18271" rel="tag">真理部指令</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E6%98%93/?category=18271" rel="tag">网易</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99%EF%BC%9A%E6%94%BF%E5%BA%9C%E8%B4%9F%E8%B4%A3%E6%89%93%E4%BB%97%EF%BC%8C%E6%B0%91%E4%BC%97%E8%B4%9F%E8%B4%A3%E6%89%93/" target="cdt-mirror">新浪博客｜端木赐香：政府负责打仗，民众负责打酱油</a>
 </h2>
 <p><p>阎崇年教授在他的《正说清朝十二帝》里分析，鸦片战争的失败是偶然的。他说，战略上，清朝国力不小，以逸待劳，民心在我云云。</p>
@@ -916,28 +932,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%92%8C
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3%EF%BD%9C%E5%8C%97%E4%BA%AC%E6%B3%95%E9%99%A2%E6%8B%92%E7%BB%9D%E7%AB%8B%E6%A1%88-%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%9D%9A%E5%86%B3%E6%8A%97%E4%BA%89/" target="cdt-mirror">美国之音｜北京法院拒绝立案 炎黄春秋坚决抗争</a>
-</h2>
-<p><p>北京朝阳区人民法院立案庭星期五宣称对中国艺术研究院违反合同接管炎黄春秋杂志社一案不予受理。炎黄春秋杂志社召开编辑部聚会，老社长杜导正表示要”为民主和法制战斗到最后一秒钟。”</p>
-<p>中国国内改革派杂志《炎黄春秋》被中国艺术研究院接管之后，炎黄春秋杂志社“社委会”委托北京律师莫少平、丁锡奎，向北京市朝阳区人民法院提起诉讼。</p>
-<p>根据莫绍平律师事务所的律师函，《炎黄春秋》杂志社与中国艺术研究院双方签定的协议合法有效，任何一方不可擅自终止协议。现在该院单方终止协议，是严重违约行为；此外，中国艺术研究院派人强行进驻杂志社的办公场所，严重干扰其工作秩序，迫使它不得不停刊，已属违法，情节严重的话，甚至涉嫌“聚众扰乱社会秩序”等刑事犯罪。</p>
-<p><strong>借尸还魂</strong></p>
-<p>据报，中国艺术研究院派了贾磊磊、郝庆军两名负责人以及会计进驻炎黄春秋杂志社，此外还安排了六、七名不明身份的工作人员，带着床铺被褥24小时住在杂志社里。</p>
-<p>《炎黄春秋》的新班子还举行了第一次社务会议，并在官网上宣布，杂志将继续出刊，办刊类型和刊物样貌不变；畅通原有的供稿渠道、发行渠道。此举被法国国际广播电台称之为“借尸还魂”。</p>
-<p>星期五，莫绍平和丁锡奎律师到北京市朝阳区人民法院立案庭听取结果。立案庭表示不能立案，同时没有给律师任何不能立案的具体原因。律师要求法庭提供不予立案的裁定书，法院也不给。在两位律师的坚持下，立案庭同意下周一由立案庭的庭长亲自出面向律师解释。</p>
-<p><strong>人治还是法制？</strong></p>
-<p>中国领导人多次强调中国是一个法制国家，司法独立，没有人可以凌驾于法律之上。然而观察人士注意到，在炎黄春秋杂志社向中国艺术研究院以及院长连楫发起的这起违法合同的普通案件中，明显可以看出政治凌驾司法，人治大于法制的现象。</p>
-<p>纽约时报援引北京外国语大学新闻学副教授乔木的话说，江泽民和接替他出任中共中央总书记的胡锦涛在位期间，当局对《炎黄春秋》这样的出版物更为包容。</p>
-<p>“这么多年，对这本杂志一直有争议，但是办刊的人本身跟高层有些来往，”乔木说。“现在的老干部和退休官员不再有那样的影响了。”</p>
-<p>纽约时报援引杜导正的话说，他联系了几个人，希望他们可以代表杂志社介入此事，但他的努力至今尚未成功。杜导正称，他找了几个部长级的干部，但不知道为什么，他们都不愿意表态，都躲开了。</p>
-<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3%EF%BD%9C%E5%8C%97%E4%BA%AC%E6%B3%95%E9%99%A2%E6%8B%92%E7%BB%9D%E7%AB%8B%E6%A1%88-%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E5%9D%9A%E5%86%B3%E6%8A%97%E4%BA%89/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E6%94%B9%E7%BB%84%E9%A3%8E%E6%B3%A2/?category=18271" rel="tag">2016炎黄春秋改组风波</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%87%BA%E7%89%88%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">出版审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B/?category=18271" rel="tag">炎黄春秋</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -949,7 +943,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%B
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1rajlu05raxl4.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -959,5 +953,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%B
                 <td></td>
                 
         
-        <td><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://dgyqr055mfays.cloudfront.net">https://dgyqr055mfays.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d1nfzinqpp07se.cloudfront.net">https://d1nfzinqpp07se.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/></td>    </tr>
 </table>
