@@ -50,7 +50,7 @@
 <em>阅读每日时事通讯，天下大事一览无余！</em><a href="mailto:_%C2%B8%C3%B8xinwen@dingyue.info"><em>给</em><em>xinwen@dingyue.info</em></a><em>发送一封空白电子邮件就能完成订阅！</em></p>
 </p>
 <p>
-	<small> ============== 29分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JV4s?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">G20会议：英国撤了，世界经济照样增长</a>
 </h2>
@@ -102,7 +102,7 @@ G20财长和央行行长会议发表公报中还指出，全球经济持续复�
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JV3S?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">墙外文摘：浩渺宇宙间一群“玻璃心”</a>
 </h2>
