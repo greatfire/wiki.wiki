@@ -21,9 +21,33 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90cdtv%E3%80%91%E9%82%A2%E5%8F%B0%E5%B8%82%E8%AD%A6%E6%96%B9%E4%B8%BA%E9%98%BB%E6%AD%A2%E5%9B%A0%E7%81%BE%E6%AD%BB%E4%BA%A1%E7%9A%84%E6%9D%91%E6%B0%91%E5%AE%B6%E5%B1%9E%E4%B8%8A%E8%AE%BF/" target="cdt-mirror">【CDTV】邢台市警方为阻止因灾死亡的村民家属上访，双方发生冲突</a>
+</h2>
+<p><p>来源：YouTube用户@艾中华</p>
+<p>刑台市警方為阻止因災死亡的村民家屬上訪，雙方發生衝突。</p>
+<p></p>
+<p>如果您在墙内无法看到YouTube上的视频, 请<a href="https://link.getsync.com/#f=CDTV-news&sz=99E7&t=2&s=MOLBBGCJYDC2NJFWJ7XRZTLBAEQJGOAMGKKWZWEATSQBNKCKDIOQ&i=CU5GQRLGHV22I6XJ2PCEDR2HDUH5ZWEUC&v=2.0"><strong>点击这里</strong></a>使用BitTorrent Sync (Sync) 下载观看。</p>
+<p>附：<a href="https://theinitium.com/article/20160723-dailynews-china-hebei-xingtai-flood/"><strong>端传媒 | 河北暴雨已致114人死亡，政府否认有村民死于水库泄洪</strong></a></p>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-%E4%B8%8B%E5%8D%887.03.37.png?resize=555%2C370" alt="河北刑台市有农田和道路被水淹没。摄：Stringer/REUTERS" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-下午7.03.37.png?w=555 555w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-下午7.03.37.png?resize=300%2C200 300w" sizes="(max-width: 555px) 100vw, 555px" data-recalc-dims="1"><p>河北刑台市有农田和道路被水淹没。摄：Stringer/REUTERS</p></div>
+<p>河北省民政厅公布消息，该省7月18日至21日因降雨导致部分地区出现洪涝灾害，并引发多起滑坡及泥石流，截至23日晚6时，已造成114人死亡，111人失踪，受灾人口达904万人，倒塌房屋5.29万间。灾情因网络盛传水库泄洪导致居民死亡的说法而备受关注，但遭当地政府否认。</p>
+<p>在受灾最严重的邢台市，政府公布指截至23日7时，强降雨已致当地至少25人死亡、13人失踪、4051间房屋倒塌，灾害造成直接经济损失100519万元。但22日下午，微博上有自称是邢台市大贤村村民的网友指，19日凌晨时村庄上游水库临时泄洪，但村民并未及时接到泄洪通知，导致部分村民深夜被洪水卷走。这一说法立即引发舆论关注，不过多篇相关内容在迅速传播后于22日晚遭删除。</p>
+<p>邢台政府官方微博22日晚引述气象专家辟谣称，大贤村大水并非来自水库泄洪，而是因为“强降雨超出河道承载量”，导致在附近的七里河在河道狭窄处“造成洪水漫过河堤决口”。亦有网友以地图分析认为，受灾严重的大贤村应不在泄洪区域内，被淹应与泄洪无关。</p>
+<blockquote><p>死了很多人，政府知情不报。我们这几个村子根本没有接到泄洪通知，我和家人半夜两点死里逃生。</p>
+<footer><cite>自称住在大贤村附近的网友在微博上称</cite></footer></blockquote>
+<p>关于水库泄洪的传闻主要有一张网上流传的“桥东办事处电话纪录卡”照片为证，图中清晰显示“预计4小时后开始泄洪，望沿河各村做好相应准备”。而当地政务微博“邢台生活”则强调，当地媒体曾分别于19日晚上10时29分和10时43分<a href="http://weibo.com/3993026684/DFT1gyntV?refer_flag=1001030103_&type=comment#_rnd1469207252395">发布了朱庄水库和临城水库的泄洪通知</a>，泄洪时间为20日凌晨3时，即同样是4小时之后。有网友因此质疑，泄洪通知发出太晚，又仅仅是在网上通知，或未能覆盖到广大农村居民。</p>
+<p>邢台市经济开发区党工委副书记王清飞在20日中午曾接受河北经济电视台采访时称，“（受灾民众）一直在转移，工作一直在做，现在人员还是没有事，人员没有伤亡。”他的言论在网上激起民愤，许多网民指责官方封锁消息，粉饰太平。亦有网民称，有大量警察聚集在107国道附近，与大贤村村民发生冲突。</p>
+<p>邢台市桥西宣传部22日发布文章，称当天“邢台城区范围内通信正常、生活正常、物资充沛”，又指“灾后多谣言”，称互联网又会再度“夸大、放大、扭曲”，希望“不要让谣言、无知、舆论力量成为暴雨过后的二次灾难”。</p>
+<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90cdtv%E3%80%91%E9%82%A2%E5%8F%B0%E5%B8%82%E8%AD%A6%E6%96%B9%E4%B8%BA%E9%98%BB%E6%AD%A2%E5%9B%A0%E7%81%BE%E6%AD%BB%E4%BA%A1%E7%9A%84%E6%9D%91%E6%B0%91%E5%AE%B6%E5%B1%9E%E4%B8%8A%E8%AE%BF/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/cdtv/?category=18271" rel="tag">CDTV</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B0%B4%E7%81%BE/?category=18271" rel="tag">水灾</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%AA%E7%81%BE/?category=18271" rel="tag">洪灾</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%AD%A6%E6%B0%91%E5%86%B2%E7%AA%81/?category=18271" rel="tag">警民冲突</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%A2%E5%8F%B0/?category=18271" rel="tag">邢台</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%A2%E5%8F%B0%E6%B3%84%E6%B4%AA/?category=18271" rel="tag">邢台泄洪</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E8%92%8B%E7%A5%96%E6%9D%83%EF%BC%9A%E6%85%88%E7%A6%A7%E7%9A%84%E6%89%8B%E6%9C%BA%E6%B2%A1%E6%9C%89%E5%85%85%E7%94%B5%E5%99%A8/" target="cdt-mirror">新浪博客｜蒋祖权：慈禧的手机没有充电器</a>
 </h2>
 <p><p>有一句很著名的话：“一百年了，没有长进，上面还是慈禧，下面还是义和团。” 这句话的含义很复杂，一百多年了，关键词还是慈禧。</p>
@@ -50,7 +74,7 @@
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E6%85%88%E7%A6%A7/?category=18271" rel="tag">慈禧</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%8B%E5%8A%A1%E8%BF%90%E5%8A%A8/?category=18271" rel="tag">洋务运动</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B8%85%E6%9C%9D/?category=18271" rel="tag">清朝</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%92%8B%E7%A5%96%E6%9D%83/?category=18271" rel="tag">蒋祖权</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99/" target="cdt-mirror">新浪博客｜端木赐香：咸丰大大：这届包子皮不行</a>
 </h2>
@@ -1090,31 +1114,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%80%E5%85%9A
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%B3%95%E5%B9%BF%EF%BD%9C%E3%80%8A%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E3%80%8B%E9%A3%8E%E6%B3%A2%EF%BC%9A%E5%AE%98%E6%96%B9%E5%80%9F%E5%B0%B8%E8%BF%98%E9%AD%82%E7%BB%A7%E7%BB%AD%E5%87%BA%E5%88%8A/" target="cdt-mirror">法广｜《炎黄春秋》风波：官方借尸还魂继续出刊 将审计社委会</a>
-</h2>
-<p><p><strong>继7月17日，《炎黄春秋》杂志社社委会发出社长杜导正签名的“停刊”声明后，几天来，实际接管杂志社的“中国艺术研究院”派出人员和仍然运作的《炎黄春秋》社委会处于对峙状态。</strong></p>
-<p>《炎黄春秋》官方网站被更换密码后，目前处于派出接管工作组控制下，几天来，该网站先后发布多条消息，彰显工作组对杂志社的实际控制。</p>
-<p>不久前，该网站发布消息，称“为了与中国艺术研究院其他杂志社管理层级设立相一致”，新班子接管后，将取消社委会、秘书长和总经理等机构、岗位，保留原来的顾问和编委会。新任法定代表人（总编辑郝庆军）进入编委会，取消编委会“召集人”和“副召集人”，编委会的召开由新任法定代表人召集。</p>
-<p>这一通知，试图从根本上取消目前仍在运作的《炎黄春秋》杂志社社委会的存在。</p>
-<p>7月18日上午，《炎黄春秋》杂志社在被接管后，举行了“新班子”主导下的第一次社务会议。</p>
-<p>官网宣布，杂志将继续坚持“实事求是，秉笔直书，以史为鉴，与时俱进”的办刊宗旨；将以中共中央两个“历史问题的决议”为准，评述历史人物和历史事件；保持《炎黄春秋》杂志原有的办刊风格、办刊类型和刊物样貌不变；畅通原有的供稿渠道、发行渠道。</p>
-<p>当天，中国艺术研究院派出任命的接管组贾磊磊（新任社长）、郝庆军（新任总编辑）举行了“社长、总编辑联合办公会议”，安排了工作人员分工，并确定了稿件要求、编辑流程以及编辑《炎黄春秋》第8期稿件的相关事宜。</p>
-<p>根据这一说法，《炎黄春秋》杂志将在原班人马基本出局的状况下，由新接手的班子继续维持出刊，这一做法将减少关闭这家杂志的政治敏感度。</p>
-<p>7月19日，炎黄春秋杂志社“社委会”委托北京律师莫少平、丁锡奎，向中国艺术研究院以及院长连楫呈送了律师函。</p>
-<p>该函提出，《炎黄春秋》杂志社与中国艺术研究院双方签定的协议合法有效，任何一方不可擅自终止协议。现在该院单方终止协议，是严重违约行为；目前，炎黄春秋已经委托律师们提出诉讼，单方终止协议及擅自撤换领导人的行为，诉讼终结前，未有交接情况下，该院派人强行进驻杂志社的办公场所，严重干扰其工作秩序，迫使它不得不停刊，已违法，情节严重的话，甚至涉嫌“聚众扰乱社会秩序”等刑事犯罪。</p>
-<p>因此，律师建议，在诉讼最终法院判决下来之前，以及在没有进行法定交接程序履行前，中国艺术研究院应撤出派出人员，归还官网密码，并恢复杂志社的正常工作秩序。</p>
-<p>目前，中国艺术研究院除了贾磊磊、郝庆军两名负责人以及会计外外，另外安排了六七名不明身份的工作人员，带着床铺被褥24小时常住杂志社。</p>
-<p>今天，被接管的《炎黄春秋》官网宣布，日前，中国艺术研究院已指定内部审计部门，统一对院属企、事业单位的财务收支和重要项目进行审计。</p>
-<p>该通知要求，被通知审计的企、事业单位积极配合审计工作，提供完整的财务会计资料，并强调凡销毁、隐匿、拒不交出财务会计资料的行为人，院方将依法“严肃处理”。</p>
-<p>知情人认为，这一通知目的可能是为了夺取目前可能在杜导正主导的社委会控制下的杂志社财务账目，彻底从经济上消灭“流亡”社委会及其抵制运动。</p>
-<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%B3%95%E5%B9%BF%EF%BD%9C%E3%80%8A%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E3%80%8B%E9%A3%8E%E6%B3%A2%EF%BC%9A%E5%AE%98%E6%96%B9%E5%80%9F%E5%B0%B8%E8%BF%98%E9%AD%82%E7%BB%A7%E7%BB%AD%E5%87%BA%E5%88%8A/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E6%94%B9%E7%BB%84%E9%A3%8E%E6%B3%A2/?category=18271" rel="tag">2016炎黄春秋改组风波</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%89%B9%E5%8B%92/?category=18271" rel="tag">习特勒</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%84%8F%E8%AF%86%E5%BD%A2%E6%80%81/?category=18271" rel="tag">意识形态</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9D%9C%E5%AF%BC%E6%AD%A3/?category=18271" rel="tag">杜导正</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B/?category=18271" rel="tag">炎黄春秋</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E7%94%B1%E6%B4%BE/?category=18271" rel="tag">自由派</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -1126,7 +1125,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%B
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1rajlu05raxl4.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25q7jt91m0aw8.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -1136,5 +1135,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/2016%E7%82%8E%E9%B
                 <td></td>
                 
         
-        <td><a href="https://d1rajlu05raxl4.cloudfront.net">https://d1rajlu05raxl4.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d23aogqa1gwht.cloudfront.net">https://d23aogqa1gwht.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
 </table>
