@@ -17,6 +17,39 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JV0M?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">河北官员因抗洪救灾不力被停职追责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据《京华时报》报道，7月20日凌晨，河北省邢台市大贤村七里河河水暴涨漫堤，导致全村被大水淹没。截至当地时间7月23日9点，洪灾已造成邢台市境内死亡25人，失踪13人。其中，大贤村共有8人死亡，1人失踪，是受损最严重的区域之一。</p>
+<p>
+地方官员在接受媒体采访时声称"正在转移（群众）的时候，洪峰就来了"，"没有人员伤亡"。这样的表态激怒了受灾村民。</p>
+<p>
+《新京报》在一篇报道中所描述洪水到来时大贤村的慌乱场景："村支书凌晨1：50分才接到电话，通知大家赶紧撤离，而此前居然没有人意识到洪水的袭来。可那时很多人的家早已进水，更有人已经在睡梦中被冲走了……"</p>
+<p>
+7月22日，网上开始流传一段配有文字的"邢台开发区管委会书记下跪"的视频。视频中3女1男跪在马路边泣不成声，对面一名跪地的男子不停地对他们进行安抚。后来经证实，视频中的男子就是邢台经济开发区管委会党工委副书记王清飞。视频中有人大声质问王清飞："我们村死了多少人，你知道吗！"王清飞不停地点头，没有正面回应。</p>
+<p>
+7月24日，中央电视台报道称，"经河北省委研究决定，对此次防汛抗洪抢险救灾中工作不力的邢台市经济开发区党工委书记、管委会主任段小勇，邢台市经济开发区东汪镇党委书记张国伟，石家庄市交通运输局党组成员、总工程师何占魁，井陉县副县长贾彦廷，作出停职检查决定，进行调查，分清责任，依法追责"。</p>
+<div class="picBox	full
+
+
+">
+
+<img border="0" src="http://dw.com/image/0,,19413761_7,00.jpg" alt="China Überschwemmung in Yuncheng" title="中国南北方均遭遇洪涝灾害"><p>中国南北方均遭遇洪涝灾害</p>
+</div> <p>
+截止至7月23日下午，河北省因洪涝灾害被转移的人员数量达到近31万人，52000间房屋在洪水中被摧毁。</p>
+<p>
+据中国天气网报道，24日夜间起，北京将迎来大雨到暴雨，局地有大暴雨，伴有雷电。39家A级景区因强降雨暂时关闭。据报道，7月19至20日北京地区已经经历了一次强降雨过程，土壤水分接近饱和，目前仍处于地质灾害黄色预警中。</p>
+<p>
+今年入汛以来中国南北方都遭遇强降雨天气，中部和南方地区都形成了洪涝灾害。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给 yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给 xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JRa2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸毒品生意错综复杂      军方坐收渔利</a>
 </h2>
 <p>
@@ -1336,174 +1369,6 @@ rechts
 警方已经证实，视频中的枪手正是慕尼黑血案的凶手。</p>
 <p>
 <i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUgM?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：安全内阁紧急磋商 多国声援</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）慕尼黑枪击案发生后，联邦总理府的工作人员立即碰头，对事件的发展给予密切关注，并时刻与相关各部保持联系。一般情况下，这类事件隶属联邦内政部、司法部、外交部和国防部的负责范畴。</p>
-<p>
-联邦总理默克尔周五晚间没有在总理府参加碰头会。但是总理府负责人阿尔特迈尔（Peter Altmaier ）在接受德国电视一台采访时表示，将时刻向总理通报事件的进展。</p>
-<p>
-阿尔特迈尔透露，由相关各部代表组成的联邦安全内阁将在周六召开会议。</p>
-<p>
-阿尔特迈尔他说："相关各部的部长正在赶赴柏林。"他表示，"我们决心竭尽全力，让恐怖和蔑视生命的暴力行为在德国没有任何机会。""我们对袭击遇难者表示哀悼，对其亲属以及致力于捍卫我们的自由和安全的警察表示慰问。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422514/19422410" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422410_404,00.jpg" alt="Deutschland Tödliche Schießerei in München" title="慕尼黑枪击案导致9名民众遇难"></a>
-<p>慕尼黑枪击案导致9名民众遇难</p>
-</div> <p>
-<b>内政部长立即返德</b></p>
-<p>
-枪击事件发生时，联邦内政部长德迈齐埃(Thomas de Maiziere )正在前往美国度假的途中。飞机在纽约一降落，他便立即安排返程重新飞回德国。</p>
-<p>
-德迈齐埃今天将抵达慕尼黑实地了解情况。事件发生后，慕尼黑警方已经出动2300名警察。周六中午，警方将在新闻发布会上通报最新调查结果。</p>
-<p>
-联邦总统高克（Joachim Gauck）说："慕尼黑的谋杀式袭击令我深感震惊。我对所有遇害者、以及那些为亲人的命运哀悼或者担忧的人们表示慰问。我的心和所有参加安全保护和抢救行动的人连在一起。"</p>
-<p>
-德国社民党负责人加布里尔（<b>Sigmar </b>Gabriel ）对枪击事件表示震惊，并呼吁民众保持镇静。这位联邦经济部长在推特上发文表示，"现在不要随便进行猜测"。</p>
-
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19422514/19421995" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19421995_404,00.jpg" alt="Deutschland Polizisten sichern nach der Schießerei das Gelände" title="慕尼黑警方出动大批警力"></a>
-<p>慕尼黑警方出动大批警力</p>
-</div>
-<p>联邦外长施泰因迈尔（Frank-Walter Steinmeier）说，这一"可怕行动"的背景还没有彻底弄清。他对事发当时的救援行动予以表扬，称警方和救护人员为"拯救生命和避免进一步的危险"竭尽全力。施泰因迈尔还对来自全世界的声援表示了感谢。</p>
-<p>
-<b>美、法总统表示声援</b></p>
-<p>
-慕尼黑枪击案的消息传出后不久，美国总统奥巴马（Barack Obama）便表示美国愿意提供援助。他说，他在时刻关注事件的进展。他愿为美国最亲密的盟友德国提供一切必要的支持。</p>
-<p>
-法国总统奥朗德（François Hollande）周五晚上向联邦总理默克尔亲自表示声援。他谴责慕尼黑的"恐怖袭击"是"新的可耻行为"。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
