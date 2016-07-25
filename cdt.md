@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3otyfhltvb2vq.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d33nkrvz012k0m.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,60 @@
                 <td></td>
                 
         
-        <td><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%87%A4%E5%87%B0%E6%96%B0%E9%97%BB-%E4%B8%80%E4%B8%AA%E6%8A%97%E6%B4%AA%E5%B9%B2%E9%83%A8%E7%9A%84%E5%93%80%E5%8F%B9%EF%BC%9A%E6%88%91%E4%BB%AC%E6%B0%B4%E9%87%8C%E5%B9%B2%E7%99%BE%E5%A7%93/" target="cdt-mirror">凤凰新闻 | 一个抗洪干部的哀叹：我们水里干百姓看翻船</a>
+</h2>
+<p><p><strong>数字时代编辑注：</strong>该文目前已在多个新闻平台被删除</p>
+<p>下面这篇文章，作者是湖北省应城市民政局参加今年防汛工作的干部邓文明。他在防汛中最大的困惑就是，当党员干部和抗洪官兵日夜巡堤看水，忍受日晒水蒸、蚊叮虫咬的时候，老百姓普遍都袖手旁观，让人心寒。</p>
+<p>我有个广西朋友，讲他们自治区党委书记彭清华在整个广西搞“秀美广西”运动，所有的机关干部都被发配到下面的农村打扫村庄、整洁环境，而老百姓就在一旁指点批评，说这里没扫干净，那里要把土铲一下。</p>
+<p>今年的大洪水也席卷了整个鄂东，在老家浠水也是一样的场景。望天湖洪水滔天，村干部和子弟兵忙着背土筑坝，老百姓蜂拥去电鱼抓鱼，很多闲汉宁可坐等水淹也不肯为保卫家乡出力，着实令人唏嘘。</p>
+<p>不能怪百姓愚昧，农村现在基层治理已经很糟糕了。没有权威，没有制衡，整个农村社会变成了丛林状态：老百姓不怕官，却怕流氓;相信利益，不相信道德;这种状态下，老百姓是逢到利益蜂拥而上，遇上事情退避三舍，跟他讲道理他也有三箩筐道理回敬你，如果你是乡下一个杀人放火无恶不作的流氓，拆屋挖坟，老百姓屁都不敢放一个。</p>
+<p>人心散了，队伍不好带了，党和政府对人民的动员能力已经日渐式微，老百姓又重新回到从前那种各顾各、一盘散沙的状态。真心希望政府能够多关注农村治理，对民间自发起来的正能量和社会组织不要有防范之心，不要觉得他们做了政府应该做的事情，就是丢了政府的脸;不要觉得这些人是隐藏的乱臣贼子，害怕他们把老百姓组织起来，随时可能会在底下搞出不可告人的奸谋。</p>
+<p>领导们，我们是为你分忧啊!</p>
+<p>党员带头，群众都到哪里去了？</p>
+<p>汛情稳定了，大家都安居乐业，一切都归于平静。按照上级安排，组织一个调研，总结与反思整个防汛，我是笔者其中之一，我提出一个问题，大家都沉默了，但都不愿意说。</p>
+<p>防汛中，党员干部确实了不起，大堤上睡的都是各机关的一把手带队，还有村干部一帮人，日夜坚守，寸步不离。可能一是毕竟不忘初心，大局观念，有担当;二是在新常态下怕问责。参与抢险的我们子弟兵真是最可爱的人，有太多令人感动!由此，凤凰新闻网发布一条消息，国外机构一个民调，共产党支持拥护率达到30%。</p>
+<p>98年洪水与今年的洪水，我都经历过，我来比较一下，发现一个问题：我们的农民父母兄弟姐们呢？他们在干什么？98年，他们肩驼人扛土石，啃冷馒头，喝江水，无怨无悔，水一退，回去迅速自救，自己车水，排涝抗旱。</p>
+<p>而今年呢？网上一个报道：抢险危急时候，人民子弟兵日夜奋战，一个妇女为了自己家的一棵树，拿出菜刀，不给钱不让人动，否则拼命!这同我们平时搞水利工程建设何其相似啊，十几台机械等着开工，突然冒出一个人，他家的一棵葱不给100元不许动工，我们深深无奈，镇村干部无奈，每前进一步就是扯皮一路，否则他们要上访，上访结果我们自己处理，两字：把钱!(注：湖北方言，给钱)</p>
+<p>群众成了事不关己的围观者</p>
+<p>我亲身经历：这次湖区抢险，为了群众家园财产、人身安全，转移，疏散，发干粮，饮料。党员干部苦口婆心，他们问一句;“除了发吃的，还有补助没有，多少钱一天？先给钱。”</p>
+<p>我们民政局一个刚参加工作姓徐的小伙子，整整一天，没有吃饭喝水，讨开水喝，群众打麻将，没有人倒开水!</p>
+<p>国家给这么多良种补贴，为了鼓励多种粮食，防汛为了保证作物不受损失，其实，可以说百分之四十撂荒了，防汛了，他们坐在家门口高谈南海局势，高呼抵制日本产品，不愿意出来帮忙抢险，义务烧开水。而是开着日系车，到处捞鱼，钓鱼，看大水，拿苹果相机到处拍照，刷朋友圈……</p>
+<p>有一个农民小伙子醉醺醺大言不惭：淹了怕什么，下半年到政府上访，总要解决。当时在场忙碌的人，私下都说，如果不怕说我们虐农，真要扇他几耳光!</p>
+<p>一位自以为很时尚的嫂子，其实不伦不类，没有一点品味，男人外出打工，自己成天打麻将，村头边的道场有些积水，她居然说：你们这些人有些不作为，还不加快排涝，影响我们几天没有跳广场舞!</p>
+<p>农民仍然是百年前的愚民</p>
+<p>大堤上，都是村干部搭棚子轮流值守，我们查岗，问怎么不派群众来换班啊，村干部苦笑，他们首先要130元一天，现钱，我们付不起。再说也不敢叫，怕说增加农民负担乱摊派，多么无奈!</p>
+<p>防洪法第一条：任何公民都有参加防汛抢险的义务，一句空话执行不了，这可能只是个别想象，原因很复杂，但是不是值得我们太多反思。我们天天喊爱国，捍卫主权，其实如果真的有那一天，鲁迅先生写的《药》情景不远了。</p>
+<p>讨论这里时候，大家都不做声，只是说：这个问题，这个问题，缓一步，我们再征询领导意见，看做不做调研。</p>
+<p>我们真的可以想一想，我们国家、国民失去了什么？</p>
+<p>另外还专门选取了一片在抗洪前线的政府干部的抗洪手记，让大家体会一下基层干部为防汛抗洪所作的贡献与付出。</p>
+<p>————————</p>
+<p>一个基层干部的抗洪手记</p>
+<p>注：本文作者是浠水县文化系统干部肖宵</p>
+<p>接到命令，单位两人一组在散花长江大堤上24小时一个班次值守，从上午的八点半到第二天的八点三十分。值守一公里的长江干堤，散花镇有一人，村的有五人以上，加上我们两人，哨棚是98年大水后，水利部门在堤上盖的房子，这么多年，是第一次使用。</p>
+<p>白天没事，除例行巡查外，几个人都坐那咵天(浠水方言：聊天)，三台电扇一刻不停，其中有一台工业用大电扇，风力强劲，不冷不热，坐看长江风景。吃饭有人送上来，哨棚里矿泉水充足，泡茶用矿泉水烧开泡，我带了一盒好茶叶，方便面有几件，面包等副食若干，草帽、雨衣、胶鞋、手电、常备药，都备齐了，比起以前防汛条件好得太多。</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57958fe57f549.png?resize=458%2C620" alt="57958fe57f549" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57958fe57f549.png?w=458 458w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/57958fe57f549.png?resize=222%2C300 222w" sizes="(max-width: 458px) 100vw, 458px" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%B8%8B%E8%BD%BD-1.png?resize=464%2C620" alt="下载 (1)" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/下载-1.png?w=464 464w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/下载-1.png?resize=225%2C300 225w" sizes="(max-width: 464px) 100vw, 464px" data-recalc-dims="1"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E4%B8%8B%E8%BD%BD.png?resize=456%2C619" alt="下载" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/下载.png?w=456 456w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/下载.png?resize=221%2C300 221w" sizes="(max-width: 456px) 100vw, 456px" data-recalc-dims="1"></p>
+<p>抗洪手记</p>
+<p>中午，县督查组来检查一次，一点多钟，县血防所来指导预防血吸虫，叮嘱尽量不要接触江水，若要下水，要先擦药预防。</p>
+<p>下午，哨棚招西晒(浠水方言：哨棚位置朝西，下午太阳最烤人，躲无可躲)，我们把遮光帘放了下来，还是很热，念叨“心静自然凉”，也没什么。村里送来银耳汤，有老板来慰问，有几个大大的西瓜吃，晚饭是包面，俺吃了两碗。</p>
+<p>一天下来，身上汗太多，去村里一户人家快速冲了个澡，因为我们两个人一起去的，担心脱岗，我们马上就返回了。</p>
+<p>傍晚的江堤风景很美，巡堤带散步很是惬意。这个时候，蚊子就来了，上一班人已经预告我们“蚊子多得把人抬走了”，我们对此有防范，有措施，特地带了新式防蚊武器“驱蚊贴”！一盒十张的小膏贴，我在裤子、上衣，背上各贴几块，自己闻得到味儿，可蚊子也凑上来闻，好像不是很怕。</p>
+<p>天黑了下来，哨棚里的灯引来太多的蚊子和各种虫，大家在一起聊天，都说今天晚上肯定有一拨又一拨的检查组，肯定热闹、江边的蚊子与大城市的蚊子不同，不嗡嗡叫，上来就咬，小针样扎得痛！只要你有耐心与精力，很好拍死它们，很有成就感，但，蚊子太多了，就是用两个指头去捏，也能捉到它们。用三台电扇扇风，来的蚊子少点，但我发现，被吹倒的蚊子，勇往直前，爬也爬到你身上来攻击！</p>
+<p>不要说我们笨，在我们的床四周，我们密密的点了一圈蚊香，活像供菩萨，可蚊子不怕，最后，有人忍无可忍，直接拿灭蚊喷雾剂一顿狂喷，蚊子是死一地，我们也被熏得受不了、、、夜深了，渐渐都疲劳了，裹上被单，寄希望大电扇能赶走一些蚊子。</p>
+<p>快十二点的时候，县检查组来巡查了一次，送来些避暑药，说“辛苦了”。电扇的声音很大，江边逆水上行的轮船轰隆隆的一刻不停，好像总走不远，夜里，听到来了一辆车，快到哨棚的时候，哐的一声响，去看，一辆小面包车的轮胎爆了，开车的人说“没带备胎，刚开车的时候看手机，没注意，撞到路牙子上了……”。过了很久，这辆车吭哧吭哧地碾着钢圈走了。</p>
+<p>两点钟，感觉有汽车来，用手电一照，散花镇的巡查组来了，查记录，点人数。等他们走了，我们派出三个人再去巡一遍堤，有江风吹来，比在棚子里好过多了，沿路看见七八条被车轧死的蝮蛇(土地婆儿)，到处蛙声吭蒲(浠水方言：到处闹哄哄)了，手电的强光下，癞蛤蟆在水边蹲到，成团被洪水淹出来的蚯蚓到处爬，照得见水里游的鱼，平安无事，平安无事，静谧，静谧。</p>
+<p>被蚊子咬醒了，还觉得好热，这才发现有人受不了电扇一直吹，把电扇关了。天边泛出一抹红色，我以为天快亮了，去车里躲躲吧，一开车门，蚊子就轰地挤进来一批，不敢再开门赶蚊子，怕进来的还多些，花了二十分钟才基本肃清车里的蚊子，一看时间，才到三点四十四分；开空调冷，开车窗怕再来蚊子，把车窗放下一点缝，迷迷糊糊的听音乐。</p>
+<p>天亮了！蚊子走了！八点三十，换我们的同事来了。今天是星期五，再过两天，我们又要去巡堤。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%87%A4%E5%87%B0%E6%96%B0%E9%97%BB-%E4%B8%80%E4%B8%AA%E6%8A%97%E6%B4%AA%E5%B9%B2%E9%83%A8%E7%9A%84%E5%93%80%E5%8F%B9%EF%BC%9A%E6%88%91%E4%BB%AC%E6%B0%B4%E9%87%8C%E5%B9%B2%E7%99%BE%E5%A7%93/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%8A%E8%AE%BF/?category=18271" rel="tag">上访</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%9B%E6%9E%97%E7%A4%BE%E4%BC%9A/?category=18271" rel="tag">丛林社会</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%85%B1/?category=18271" rel="tag">中共</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%B6%E5%BA%A6%E8%85%90%E8%B4%A5/?category=18271" rel="tag">制度腐败</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9F%BA%E5%B1%82%E6%B7%B7%E4%B9%B1/?category=18271" rel="tag">基层混乱</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8A%97%E6%B4%AA/?category=18271" rel="tag">抗洪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B2%BB%E7%90%86/?category=18271" rel="tag">治理</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%A2%86%E5%AF%BC/?category=18271" rel="tag">领导</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%94%90%E6%98%A0%E7%BA%A2-%E7%88%B1%E5%9B%BD%E5%B0%8F%E7%B2%89%E7%BA%A2%E7%9A%84%E5%BE%AE%E5%8D%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%E5%88%A0%EF%BC%9F/" target="cdt-mirror">唐映红 | 爱国小粉红的微博为什么被删？</a>
 </h2>
 <p><p><strong>问：爱国小粉红的微博为什么被删？</strong></p>
@@ -849,35 +900,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9C%B0%E6%96%B9
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E9%9D%9E%E6%96%B0%E9%97%BB%E5%88%9B%E5%8A%9E%E4%BA%BA%E5%8D%A2%E6%98%B1%E5%AE%87%E8%A2%AB%E6%89%B9%E6%8D%95/" target="cdt-mirror">自由亚洲｜非新闻创办人卢昱宇被批捕</a>
-</h2>
-<p><div><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%8D%A2%E6%98%B1%E5%AE%87%E5%92%8C%E6%9D%8E%E5%A9%B7%E7%8E%89.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%8D%A2%E6%98%B1%E5%AE%87%E5%92%8C%E6%9D%8E%E5%A9%B7%E7%8E%89.jpg?resize=550%2C393" alt="云南大理当局2016年7月21日通知律师，“非新闻”创办人卢昱宇被正式批捕，其女友李婷玉（左）暂未知是否同被批捕。（北风推持） " srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/卢昱宇和李婷玉.jpg?w=620 620w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/卢昱宇和李婷玉.jpg?resize=300%2C214 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a><p><span>云南大理当局2016年7月21日通知律师，“非新闻”创办人卢昱宇被正式批捕，其女友李婷玉（左）暂未知是否同被批捕。（北风推持）</span></p></div>
-<blockquote><p><strong>相关专题</strong>：<a href="http://chinadigitaltimes.net/chinese/tag/%E5%8D%A2%E6%98%B1%E5%AE%87/" target="_blank">卢昱宇</a></p></blockquote>
-<p>备受关注的“非新闻”推特创办人卢昱宇的代理律师萧云阳证实，卢昱宇被云南大理检察院以“涉嫌寻衅滋事罪”逮捕。6月15日与卢昱宇一同被拘捕的他的女友李婷玉是否也被批捕，目前尚不得知。</p>
-<p>独立媒体人、“非新闻”创办人卢昱宇，因转发中国各地群体事件和维权消息，6月15日被云南大理警方带走后以“涉嫌寻衅滋事罪”刑事拘留，同时被捕的还有卢昱宇的女友李婷玉。卢昱宇的代理律师萧云阳7月22日告诉自由亚洲电台，他接到大理市检察院电话通知称，卢昱宇被正式批捕：</p>
-<p>“我接到检察院的电话。我们已经交了辩护词，律师辩护意见，昨天还是前天接到检察院的电话说，已经批准逮捕了”。</p>
-<p>记者：基本案情是不是就因为“非新闻”发了一点消息？</p>
-<p>萧律师：就是“非新闻”的那些消息。</p>
-<p>记者：您准备什么时候见他？</p>
-<p>萧律师：需要与其他律师统一，现在不能确定。</p>
-<p>据海外参与网7月22日报道，卢昱宇的代理律师萧云阳21日接到云南大理检察院电话，称卢昱宇已被批准逮捕，而卢昱宇的女友李婷玉是否也被批捕，目前情况未知。卢昱宇和女友李婷玉创办了“非新闻”，专门转发有关群体事件的报道。今年6月15日，二人在云南大理被警方抓捕，第二天被以“涉嫌寻衅滋事罪”刑拘。</p>
-<p>李婷玉委托的辩护人黄思敏律师22日接受本台查询时称，她已得知卢昱宇被逮捕的消息，但李婷玉的案情尚未接到检察院通知：</p>
-<p>“我们目前没有得到消息，我也在联系检察院。我们这边没有接到通知，我也在检察院（查询）。”</p>
-<p>记者：她被拘留到今天，有38天吗？</p>
-<p>回答：有。（检察院）应该有一个确切的结果给我们。我今天给他们打电话，没联系上人，但是卢昱宇的律师昨天接到通知，所以我们觉得也应该有一个通知，是逮捕还是不逮捕。下午还会联系他们批捕科的人。</p>
-<p>记者下午多次致电黄律师，但无人接听。</p>
-<p>以搜集整理及发布中国群体性事件信息而闻名的“非新闻”，去年统计中国发生的游行、示威、集会等群体事件近30000起。他在最近四、五年通过社交媒体将统计到的中国群体事件，经过总结、整合，并及时发布，成为海内外人士了解中国社会状况的特殊窗口。卢昱宇及女友自一个月前被捕后，引发社会关注。国际特赦组织曾就此发声明，呼吁中国政府立即释放他们。</p>
-<p>网民“公民小彪”22日对记者说，他对卢昱宇被批捕感到非常遗憾，这反映有关当局对民间言论的打压愈来愈严厉：</p>
-<p>“而且还在变本加厉，这也说明当局怕这些群体性事件被公众知道。当局对这些记录者进行打压，但实际上他阻挡不了公众获取这些资讯的能力。即使批捕卢昱宇，但是还会有搜集这些资讯的民间人士，当局这种手法也是很愚蠢的”。</p>
-<p>卢昱宇及女友李婷玉被抓后，不少民间活动人士为他们进行筹款，以协助家属支付律师费。据称，四名律师所需代理费用预计约10万元。律师代理费可以有所减免，但基本的律师费与探监的交通、住宿等花销必不可少。为此，中国民间人士已发起计划募集5万元的活动，以助燃眉之急。</p>
-<hr><p><small>© 星辰大海 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E8%87%AA%E7%94%B1%E4%BA%9A%E6%B4%B2%EF%BD%9C%E9%9D%9E%E6%96%B0%E9%97%BB%E5%88%9B%E5%8A%9E%E4%BA%BA%E5%8D%A2%E6%98%B1%E5%AE%87%E8%A2%AB%E6%89%B9%E6%8D%95/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%A2%E6%98%B1%E5%AE%87/?category=18271" rel="tag">卢昱宇</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%A0%E8%A8%80%E8%8E%B7%E7%BD%AA/?category=18271" rel="tag">因言获罪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A5%BD%E4%BA%94%E5%80%8D/?category=18271" rel="tag">好五倍</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BB%B4%E7%A8%B3/?category=18271" rel="tag">维稳</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BE%A4%E4%BD%93%E4%BA%8B%E4%BB%B6/?category=18271" rel="tag">群体事件</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%9D%9E%E6%96%B0%E9%97%BB/?category=18271" rel="tag">非新闻</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -889,7 +911,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%A2%E6%98%B1
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dfsoyk1v2p32a.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -899,5 +921,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%A2%E6%98%B1
                 <td></td>
                 
         
-        <td><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d3otyfhltvb2vq.cloudfront.net">https://d3otyfhltvb2vq.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d2p9xuzeb0m4p4.cloudfront.net">https://d2p9xuzeb0m4p4.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/></td>    </tr>
 </table>
