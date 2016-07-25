@@ -28,6 +28,12 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/democratic-national-convention/" target="nyt-mirror">民主党全国大会开幕日3大看点</a>
+</h2>
+<p>最新的邮件泄露事件暴露了民主党内部的裂痕；桑德斯还有最后一次机会面向全国宣扬他的政治主张；米歇尔·奥巴马亮相，开启从奥巴马到克林顿的过渡。                Scott McIntyre for The New York Times                周六，希拉里·克林顿和参议院蒂姆·凯恩在迈阿密的一场竞选活动上。                                    Al Drago/The New York Times                    上周，米歇尔·奥巴马在华盛顿讲话。                    费城——民主党全国代...</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/debbie-wasserman-schultz-dnc-wikileaks-emails/" target="nyt-mirror">泄露邮件显示桑德斯被“黑”，民主党高层辞职</a>
 </h2>
 <p>民主党在不和谐的气氛中迎来提名大会。大批被泄露的邮件显示该党内部曾密谋破坏桑德斯的选举，如散步他信仰无神论的消息等。民主党全国委员会主席舒尔茨宣布辞职。                Scott McIntyre for The New York Times                周六在迈阿密，民主党全国委员会主席、来自佛罗里达州的联邦众议员黛比·沃瑟曼·舒尔茨在为希拉里·克林顿及其竞选搭档参议员蒂姆·凯恩所举行的竞选集会上发言。                                    Mark Makela for The New York Times         ...</p>
@@ -141,12 +147,6 @@
 <p>在亚马逊和网络当道的年代，捷克仍然顽强地延续公共图书馆和纸质书的传统。每1971位捷克人就有一家图书馆，是美国的10倍。在这里，图书馆的温度不曾退却。                Pavel Horejsi for The New York Times                布拉格斯特拉霍夫修道院的图书馆。                布拉格——在这个亚马逊(Amazon)与网络当道的年代，在世界上许多地方的人看来，上公共图书馆借书一举似乎更得显古怪过时。然而至少还有一个国家仍顽强地保持这项习惯，那就是捷克共和国。放眼望去，捷克到处是图书馆：根据比尔─梅琳达‧盖兹基金会(Bill ...</p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/tim-kaine-hillary-clinton-vice-president/" target="nyt-mirror">希拉里选择“摇摆州”参议员凯恩作为竞选搭档</a>
-</h2>
-<p>蒂姆·凯恩来自“摇摆州”弗吉尼亚，出身工人阶级，可以说流利的西班牙语。希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率。                Doug Mills/The New York Times                上周，希拉里和凯恩一起在弗吉尼亚州举办竞选活动。                希拉里·克林顿(Hillary Clinton)周五宣布，提名弗吉尼亚州参议员蒂姆·凯恩(Tim Kaine)作为自己的竞选搭档。弗吉尼亚是一个“摇摆州”，凯恩则出身工人阶级，可以说流利的西班牙语，希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率...</p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
