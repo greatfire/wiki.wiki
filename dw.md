@@ -157,7 +157,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安斯巴赫爆炸：“伊斯兰国”宣称负责</a>
 </h2>
@@ -206,7 +206,7 @@
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVdj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国多家网站被责令关闭新闻栏目</a>
 </h2>
@@ -368,7 +368,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国佛州一夜总会发生枪击案</a>
 </h2>
@@ -824,7 +824,7 @@ G20财长和央行行长会议发表公报中还指出，全球经济持续复�
 <i>阅读每日时事通讯，天下大事一览无余！给 xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 1天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JRa2?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">缅甸毒品生意错综复杂      军方坐收渔利</a>
 </h2>
