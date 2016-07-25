@@ -32,13 +32,13 @@
 </h2>
 <p>民主党在不和谐的气氛中迎来提名大会。大批被泄露的邮件显示该党内部曾密谋破坏桑德斯的选举，如散步他信仰无神论的消息等。民主党全国委员会主席舒尔茨宣布辞职。                Scott McIntyre for The New York Times                周六在迈阿密，民主党全国委员会主席、来自佛罗里达州的联邦众议员黛比·沃瑟曼·舒尔茨在为希拉里·克林顿及其竞选搭档参议员蒂姆·凯恩所举行的竞选集会上发言。                                    Mark Makela for The New York Times         ...</p>
 <p>
-	<small> ============== 9小时前</small>
+	<small> ============== 10小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160725/china-flooding-rains-hebei/" target="nyt-mirror">中国北方洪灾死伤惨重，政府应对再遭质疑</a>
 </h2>
 <p>强降雨造成河北多地严重受灾，至少一百多人遇难。政府在洪水高峰期几天后才公布受灾情况和伤亡人数，洪水预警是否及时、水库泄洪前是否通知民众也遭质疑。                Xiao Yijiu/Xinhua, via Associated Press                湖北省沙洋县高阳镇，房屋和田地被洪水部分淹没。                香港——官方媒体报道，过去一周，中国北方的多场强降雨造成了大范围的洪灾。在其中一个省，洪水冲垮堤坝，造成至少72人死亡。（根据官方周日的最新通报，河北省因洪水死亡人数已上升至130人——编注。）据《新京报》报道，周六当天，河北省工业城市...</p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/germany-explosion/" target="nyt-mirror">德国南部城市发生爆炸，1死10伤</a>
 </h2>
