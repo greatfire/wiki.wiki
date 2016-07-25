@@ -17,6 +17,71 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JVdj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国多家网站被责令关闭新闻栏目</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据中国《新京报》7月25日报道，中国互联网监督管理机构对新浪、搜狐、网易、凤凰等网站在提供互联网新闻信息服务中存在的大量违法违规行为提出严厉批评，责令其旗下的多个新闻栏目限期予以整改以及关闭社交媒体帐户。</p>
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%AD%E5%9B%BD%E5%AE%A1%E6%9F%A5%E5%86%8D%E5%87%BA%E9%87%8D%E6%8B%B3-%E8%8B%B9%E6%9E%9C%E5%9C%A8%E7%BA%BF%E5%86%85%E5%AE%B9%E8%A2%AB%E7%A6%81/a-19209635" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">中国审查再出重拳 苹果在线内容被禁</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>据包括路透社在内的多家媒体机构报道，美国苹果公司的在线娱乐内容平台iTunes和在线书籍购买平台iBook已经无法在中国大陆地区使用。有批评声音称这是“闭关锁国”的体现。 (23.04.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%A4%96%E4%BC%81%E5%B0%86%E8%A2%AB%E7%A6%81%E6%AD%A2%E5%9C%A8%E5%8D%8E%E4%BB%8E%E4%BA%8B%E7%BD%91%E7%BB%9C%E5%87%BA%E7%89%88/a-19062565" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">外企将被禁止在华从事网络出版</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>本周，中国国家新闻出版广电总局以及工业和信息化部联合发布消息，将自3月10日起执行《网络出版服务管理规定》。根据该规定，合资企业或外资企业将不得从事网络出版服务。分析人士指出，北京当局此举旨在将网络出版纳入到现有的媒体管控体系中去。 (20.02.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E4%B8%93%E8%AE%BF%E4%B8%AD%E5%9B%BD%E5%AE%A1%E6%9F%A5%E5%88%B6%E4%B8%AD%E6%9C%89%E8%A3%82%E9%9A%99/a-18973415" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">专访："中国审查制中有裂隙"</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>在香港，出版人失踪；在上海出版的书，在北京不能出。中国抒情诗人杨炼接受德国之声采访，谈及争取言论自由的斗争。 (12.01.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E9%80%BE%E4%B8%87%E4%BA%BA%E5%9B%A0%E6%B6%89%E5%AB%8C%E7%BD%91%E7%BB%9C%E7%8A%AF%E7%BD%AA%E8%A2%AB%E6%8A%93/a-18656161" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">逾万人因涉嫌网络犯罪被抓</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>根据中国公安部网站消息，约有1.5万人因“危害互联网络安全”被抓。 (18.08.2015)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+<b>依法警告和罚款</b></p>
+<p>
+据《新京报》援引北京市网信办负责人的话说，上述被责令限期整改的频道栏目，严重违反国家《互联网新闻信息服务管理规定》，均大量登载自行采编的新闻信息，且违规行为严重，影响十分恶劣。北京市网信办除责令属地相关网站对涉嫌违法违规的频道栏目予以限期整改外，还将依法给予警告并处罚款的行政处罚。</p>
+<p>
+<strong>仅限体育和娱乐新闻</strong></p>
+<p>
+在中国，私人新闻门户网站的记者只能原创采编体育和娱乐新闻。而深入调查类、涉及社会和敏感政治话题的重大题材只能由新华社等传统的官方媒体操作。 </p>
+<p>
+由于"热点话题"在互联网上深受网友欢迎，并且很具商业价值，因此很多新闻网站建立了自己的新闻采编团队。但是据中国当局公布的消息，仅在今年第二季度，政府就关闭了1475个"非法互联网信息"网站以及吊销了12000个互联网商业网站的帐号。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 11分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安斯巴赫爆炸或有极端伊斯兰主义背景</a>
 </h2>
 <p>
@@ -174,7 +239,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQym?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">10亿多德国马克仍在“流通”</a>
 </h2>
@@ -928,67 +993,6 @@ rechts
 </p>
 <p>
 	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUtx?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑凶手疑假造"美女头像"吸引受害者</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）默克尔在当地时间周六下午发表的讲话中表示，"昨夜是令人感到震惊的一晚。我们怀着沉痛的心情，悼念那些再也无法回到家人身边的遇难者。"默克尔接着对遇难者家属补充说，"我们惦念着你们，分担你们的痛苦，承受你们的痛苦。"</p>
-<p>
-同时，默克尔也称赞了德国警察、安全和救援人员在此次事件中的出色表现。总理在讲话中称赞慕尼黑民众乐于助人的精神，他们打开自己大门为陌生人提供帮助。"人们相互关心和充满自由的环境是我们最大的优势。"</p>
-<p>
-在默克尔发表声明讲话前，在柏林召集安全内阁紧急会议。除总理之外，德国外长、国防部长、内政部长及总理府部长也参加了会议。</p>
-<p>
-会上德国内政部长德迈齐埃下令，德国所有公共建筑今天（7月23日）下半旗，以表达对遇难者的同情。用德迈齐埃的话称，慕尼黑枪击事件是"残忍的暴力罪行"。</p>
-<p>
-德新社引述慕尼黑警察局长安德烈（Hubertus Andrä）的报告称，"18岁的伊朗移民后代、枪击案肇事者在滥杀无辜后饮弹自杀。"调查者的初步调查结果显示，凶手生前曾接受过抑郁症的治疗。</p>
-<p>
-巴伐利亚州内政部长海尔曼（Joachim Herrmann）还透露，"一些迹象表明，凶手可能患有严重的心理障碍疾病。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19423357/19422953" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422953_401,00.jpg" alt="Nach Schießerei in München Angela Merkel" title="默克尔发表声明讲话现场"></a>
-<p>默克尔发表声明讲话现场</p>
-</div> <p>
-此前也有报道称，这名18岁的伊朗移民后代热衷于电脑射击游戏，并且崇拜"温嫩顿枪击案"的作案凶手。</p>
-<p>
-2009年3月11日，德国巴符州小城温嫩顿发生校园枪击事件，一名17岁少年开枪打死15人后自杀身亡。</p>
-<p>
-周五傍晚将近18点左右，这名18岁伊朗裔德国男子在购物中心的一家麦当劳餐馆开枪，此后又向购物中心连发数枪，并随即逃逸。不久之后，他的尸体在一公里远处的一条僻静街道上被发现，警察还在同一地点找到了一把手枪。</p>
-<p>
-截至目前，枪击事件的死亡人数已升至9人，受害者中包括5名青少年。检方表示，在凶手的住处没有发现与伊斯兰极端主义或恐怖组织"伊斯兰国"有关的物品。由此推断，这起案件应是典型的"滥杀无辜事件"（Amoklauf），没有政治背景。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19423357/19423126" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19423126_401,00.jpg" alt="Nach Schießerei in München"></a>
-
-</div> <p>
-<b>"下午16点来！"</b></p>
-<p>
-德国《世界报》周六傍晚报道称，为了吸引更多年轻人前往麦当劳（枪击现场），凶手曾在Facebook上发布虚假信息。</p>
-<p>
-周六中午，巴伐利亚州检察官罗伯特·黑姆伯格（Robert Heimberger）确认了，警方正对凶手是否故意吸引其他年轻人前往奥林匹克购物中心的麦当劳展开调查的消息，并对发布这一消息的账户展开调查。</p>
-<p>
-报道还称，有迹象显示，18岁的凶手曾在facebook建立一个虚假账户，并给其他学生发送"邀请"。联邦刑事调查局（LKA）局长透露，"虚假信息指凶手会在麦当劳为受邀者付账。"</p>
-<p>
-而在Facebook发布这一"邀请"的账户是一位年轻貌美女子的头像。枪击案当天，"邀请"就是从该"女子"的账户发送出去的。在社交媒体转发的截图上写着："请下午16点到奥林匹克购物中心（OEZ）的麦当劳，我会为你们想吃的食物买单，但别太贵。"</p>
-<p>
-德国内政部长德迈齐埃也证实，警方正在对上述情况展开调查。德迈齐埃周六表示，"如果调查证实了通过Facebook发送"邀请 "的确是凶手，那么这将是一个何等阴险狡诈的犯罪行为。"《明镜周刊》报道称，Facebook已表示会积极配合德国当局的调查。</p>
-<p>
-<em>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</em></p>
-<p>
-<em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
-<p>
-<br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
