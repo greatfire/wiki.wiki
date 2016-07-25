@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/bring-urine-to-a-boil-add-eggs-and-simmer-for-a-day-herbs-optional/" target="nyt-mirror">“春天的味道”：童子尿煮鸡蛋</a>
+</h2>
+<p>在浙江东阳，当地居民每逢春季都要吃用小男孩的尿煮的鸡蛋。为此有人在小学校园和公共厕所等地收集尿液。当地人认为童子蛋有益健康。童子蛋还成了非物质文化遗产。                Illustration by Tamara Shopsin / S-F / shutterstock.com                                中国有许多特殊的节庆传统，比如西南热带地区的泼泥节，还有在6月份举办的吃虫节。而其中最奇异的风俗之一，来自浙江沿海的东阳居民。每逢春季，他们便要大啖蒸锅里的煮鸡蛋——看官且听我说完：这是用小男孩的尿煮的鸡蛋。  这种自古便以“童子蛋”之名销售...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/rio-olympic-village-australia/" target="nyt-mirror">厕所堵塞电线短路，里约奥运村难住人</a>
 </h2>
 <p>各国运动员本该在周日入住里约奥运村，有代表团却发现马桶堵塞、管道漏水、电线裸露。一些国家的运动员只能暂时住在宾馆，有的代表团自掏腰包维修公寓。                Buda Mendes/Getty Images                供2016年里约奥运会和残奥会使用的奥运村里的一间卧室。                里约热内卢——本届夏季奥运会期间，将为成千上万名运动员提供住宿的奥运村被指不宜居住。这让里约奥运会的挫折和障碍名录上又增加了一项。很多运动员本应在周日入住奥运村，但澳大利亚奥运代表团的领队表示，因为气、电和管道方面的问题，该代表团的运动员将不会入住。里约奥运...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/nba-all-star-game-moves-charlotte-transgender-bathroom-law/" target="nyt-mirror">抗议厕所法案，NBA取消夏洛特全明星举办权</a>
-</h2>
-<p>此举旨在回应北卡罗来纳州出台的一项性别歧视法案，NBA希望通过此举推动修正法案。该州州长发表声明，称商业精英枉顾民主程序，正在把其政治意愿强加给社区。                Jeff Chiu/Associated Press                NBA总决赛期间，联盟总裁萧华(Adam Silver)谈及在北卡罗来纳州夏洛特举办全明星赛一事。                                    Elsa/Getty Images                    今年在多伦多举行的NBA全明星赛。明年的赛事举办地预计在未来几周公布。          ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160722/nba-all-star-game-moves-charlotte-transgender-bathroom-law/" target="nyt-mirror">抗议厕所法案，NBA取消夏洛特全明星举办权</a>
 </h2>
 <p>此举旨在回应北卡罗来纳州出台的一项性别歧视法案，NBA希望通过此举推动修正法案。该州州长发表声明，称商业精英枉顾民主程序，正在把其政治意愿强加给社区。                Jeff Chiu/Associated Press                NBA总决赛期间，联盟总裁萧华(Adam Silver)谈及在北卡罗来纳州夏洛特举办全明星赛一事。                                    Elsa/Getty Images                    今年在多伦多举行的NBA全明星赛。明年的赛事举办地预计在未来几周公布。          ...</p>
 <p>
