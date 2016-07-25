@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/why-libraries-are-everywhere-in-the-czech-republic/" target="nyt-mirror">为什么捷克遍地都是图书馆？</a>
+</h2>
+<p>在亚马逊和网络当道的年代，捷克仍然顽强地延续公共图书馆和纸质书的传统。每1971位捷克人就有一家图书馆，是美国的10倍。在这里，图书馆的温度不曾退却。                Pavel Horejsi for The New York Times                布拉格斯特拉霍夫修道院的图书馆。                布拉格——在这个亚马逊(Amazon)与网络当道的年代，在世界上许多地方的人看来，上公共图书馆借书一举似乎更得显古怪过时。然而至少还有一个国家仍顽强地保持这项习惯，那就是捷克共和国。放眼望去，捷克到处是图书馆：根据比尔─梅琳达‧盖兹基金会(Bill ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/tim-kaine-hillary-clinton-vice-president/" target="nyt-mirror">希拉里选择“摇摆州”参议员凯恩作为竞选搭档</a>
 </h2>
 <p>蒂姆·凯恩来自“摇摆州”弗吉尼亚，出身工人阶级，可以说流利的西班牙语。希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率。                Doug Mills/The New York Times                上周，希拉里和凯恩一起在弗吉尼亚州举办竞选活动。                希拉里·克林顿(Hillary Clinton)周五宣布，提名弗吉尼亚州参议员蒂姆·凯恩(Tim Kaine)作为自己的竞选搭档。弗吉尼亚是一个“摇摆州”，凯恩则出身工人阶级，可以说流利的西班牙语，希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/donald-trump-rnc-speech/" target="nyt-mirror">特朗普的非常规提名演讲</a>
 </h2>
 <p>特朗普在提名演讲中多次使用“威胁”一词，承诺要击溃ISIS，并以强硬态度应对伊朗、中国等国。他表示将限制美国对全球危机的介入，这挑战了共和党的正统观念。                Doug Mills/The New York Times                                克利夫兰——周四晚，唐纳德·约翰·特朗普(Donald John Trump)接受了共和党的总统提名。期间他对美国人发出异常明确而坚决的呼吁，后者感觉自己的国家正走向失控，渴望有一位领导人采取强硬乃至极端的行动保护他们。现年70岁的特朗普是一名纽约房地产开发商与真人秀明星。他凭借自己的名声和强...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160722/north-korea-spy-radio-broadcasts/" target="nyt-mirror">朝鲜重启加密间谍广播，半岛紧张局势升级</a>
-</h2>
-<p>朝鲜广播电台最近两次播出一系列神秘数字，疑似向在韩间谍发送加密信息，这是其冷战时期常用手段。朝鲜此前多次进行导弹试验、核试验，弥漫在半岛的紧张情绪进一步升级。                Jean Chung for The New York Times                2013年，前朝鲜情报人员金东植在韩国首尔。他说，朝鲜通过无线电发出的一系列神秘数字，与他当间谍时收听的加密信息类似。                韩国首尔——在间谍技术精密复杂的今天，朝鲜似乎要回到短波无线电的时代。近日朝鲜在“朝鲜之声”广播电台上两次播出了一系列看似随机的数字，让人想起当年朝鲜向散布在韩国...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
