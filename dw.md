@@ -17,6 +17,99 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JVkf?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">暴力事件频发 默克尔难民政策又引争议</a>
+</h2>
+<p>
+<p>
+(德国之声中文网) 德国联邦政府周一呼吁，切勿将全部难民一概怀疑为恐怖分子。此前，"德国选项党"等右翼政党、团体纷纷就安斯巴赫爆炸案表态，认为恐怖袭击与难民政策不无关系。联邦政府副发言人德默尔(Ulrike Demmer)则在新闻发布会上表示："近几个月来在欧洲各地发动袭击的恐怖分子，绝大多数都不是难民。"他还强调，最新的研究显示，难民所带来的恐怖风险并不比其他民众更大。</p>
+<p>
+本周一，德梅齐埃也为总理默克尔的难民政策辩护。有记者在新闻发布会上问道，一年前大规模难民潮入境时，默克尔总理说"我们能行"是否过于乐观。德梅齐埃回答说，安斯巴赫的自杀式袭击者是在两年前来的德国，而大规模难民潮则是出现在去年夏天之后。他强调，绝大多数难民来德国都是为了躲避迫害或是追求更好的生活。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19426625/19426084" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19426084_401,00.jpg" alt=" Thomas de Maiziere PK Bombenexplosion Ansbach " title="内政部长：自杀式袭击嫌疑人在大规模难民潮之前就来了德国。"></a>
+<p>内政部长：自杀式袭击嫌疑人在大规模难民潮之前就来了德国。</p>
+</div> <p>
+但据《新奥斯纳布吕克报》援引联邦刑事局消息称，具有恐怖主义嫌疑的难民数量呈上升趋势。联邦以及各州安全机关目前共掌握410条有关避难申请者中可能存在极端分子的线索；而在今年5月中旬，线索数量还仅为369条。现在，各安全机关已对其中60起案件展开调查--而在5月，实际调查的案件数量为40起。</p>
+<p>
+《新奥斯纳布吕克报》引述了联邦刑事局的一份信件，其中写道："鉴于不断上升的入境移民数量，我们不得不认为，难民中也可能有人参加、支持或同情恐怖及极端伊斯兰战争组织，或曾经同这些组织有关联。"这份信件还强调，去年11月的巴黎恐怖袭击案显示，极端恐怖组织"伊斯兰国"利用难民危机，从而让袭击者能够混入欧洲内部。不过，联邦刑事局也指出，目前暂没有任何袭击计划的线索，"即便在近期多起袭击案后，危险评估等级也没有发生变化。 "</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19426625/19423808" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19423808_401,00.jpg" alt="Bundeswehrsoldat steht im Wartezentrum Asyl in Erding vor Flüchtlingen" title="一名正在Erding难民营执勤的德军士兵。"></a>
+<p>一名正在Erding难民营执勤的德军士兵。</p>
+</div> 
+
+<div class="col1">
+<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h4>DW.COM</h4>
+<div class="group">
+<div class="lineExtra"></div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%AE%89%E6%96%AF%E5%B7%B4%E8%B5%AB%E7%88%86%E7%82%B8%E8%A2%AD%E5%87%BB%E8%80%85%E6%9B%BE%E5%AE%A3%E8%AA%93%E6%95%88%E5%BF%A0%E4%BC%8A%E6%96%AF%E5%85%B0%E5%9B%BD/a-19424676" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">安斯巴赫爆炸：袭击者曾宣誓效忠伊斯兰国</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名27岁的叙利亚难民在德国南部安斯巴赫（Ansbach）引爆炸弹，该男子当场身亡。巴伐利亚内政部宣布了这一消息。爆炸造成15人受伤，其中4人伤势严重。 (25.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%AE%B6%E5%BA%AD%E8%BF%98%E6%84%BF%E8%AE%A9%E9%9A%BE%E6%B0%91%E5%AF%84%E5%AE%BF%E5%90%97/a-19425577" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国家庭还愿让难民寄宿吗？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>制造维尔茨堡袭击事件的17岁少年生活在一个德国寄宿家庭。这种家庭收留模式本是难民融入德国社会的一个范例。袭击事件发生后，为难民寻找寄宿家庭的工作是否也受到影响呢？ (25.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%BE%B7%E5%9B%BD%E6%81%90%E8%A2%AD%E5%92%8C%E6%9C%AA%E9%81%82%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6%E5%9B%9E%E9%A1%BE/a-19422733" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">德国恐袭和未遂恐袭事件回顾</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>尽管此次慕尼黑枪击案的作案动机基本与政治无关，但德国早已成为恐怖袭击的目标却是不争的事实。以下为您盘点最近10年来德国发生的历次袭击和未遂袭击事件。
+(23.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E5%88%9B%E4%BC%A4%E4%B8%8E%E5%BD%B7%E5%BE%A8%E9%80%83%E4%BA%A1%E5%BE%B7%E5%9B%BD%E7%9A%84%E6%9C%AA%E6%88%90%E5%B9%B4%E9%9A%BE%E6%B0%91/a-19415984" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">创伤与彷徨—逃亡德国的未成年难民 </h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>一名阿富汗青年难民在维尔茨堡火车行凶后，很多在德国的阿富汗人担心，他们会更遭仇视。
+(23.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+<div class="news red">
+<a href="http://dw.com/zh/%E7%BB%B4%E5%B0%94%E8%8C%A8%E5%A0%A1%E7%81%AB%E8%BD%A6%E8%A2%AD%E5%87%BB%E6%A1%88%E8%A1%8C%E5%87%B6%E8%80%85%E7%A9%B6%E7%AB%9F%E4%BD%95%E8%AE%B8%E4%BA%BA%E4%B9%9F/a-19413941" class="linkable">
+<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">维尔茨堡火车袭击案行凶者究竟何许人也？</h2>
+<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
+<p>维尔茨堡火车袭击案行凶者真实身份可能与其登记难民时的身份存在出入。德国联邦内政部长德迈齐埃说，维尔茨堡火车袭击案是单人作案的案例，但是行凶者显然是受到“伊斯兰国”的洗脑与蛊惑。 (20.07.2016)<span class="arrow"></span></p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+<p>
+在周一的新闻发布会上，德国联邦内政部长德梅齐埃(Thomas de Maizière)还宣布将加强机场及火车站的巡逻警力。他表示，在目前这个时刻，加强公共场所警力异常重要。德梅齐埃还透露，在边境地区，警方将继续进行无差别身份临检。</p>
+<p>
+针对外界要求修改法律、加强军队在国内治安中的作用，德梅齐埃表示："我认为，联邦议会内无法就修改《基本法》取得多数。"他强调，应当根据现有的法律来行事，"现行法律所能做的已经比有些人所设想的要更多。"在恐怖威胁特别严重、持续时间特别长时，联邦国防军可以依法在境内参与执行任务。</p>
+<p>
+德梅齐埃还特别呼吁民众保持清醒："我们不应该彻底地改变我们的行为方式，而应该继续我们的自由生活。"同时，他还表示，"绝对的安全并不存在。"</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 21分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安斯巴赫爆炸：袭击者曾宣誓效忠伊斯兰国</a>
 </h2>
 <p>
@@ -178,7 +271,7 @@
 
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安斯巴赫爆炸或有极端伊斯兰主义背景</a>
 </h2>
@@ -863,44 +956,6 @@ rechts
 <i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
-
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JTyS?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">专访：国际奥委会是最后的王牌</a>
-</h2>
-<p>
-<p>
-<b>德国之声：国际体育仲裁庭周四在洛桑重申国际田协因兴奋剂问题禁止68名俄罗斯田径运动员参赛的制裁有效。上述运动员的上诉被驳回。您如何评价这一裁定？</b></p>
-<p>
-莱纳·切尔克赫(Rainer Cherkeh )：从法律角度来看，这一判决并不出乎意料。从国际体育仲裁法庭的新闻稿来看，他们只是就一件事情做出了评估：国际田联禁止俄罗斯队参赛的决定是否符合田联自己的规章制度。这里涉及的是国际田联比赛规则第22款的规定。</p>
-<p>
-这一条款规定，如果一个国家体协被国际田联禁止参赛，那么该国任何一名运动员都不得参加比赛。也就是说，俄罗斯国家奥委会将不能提名田径选手参加奥运会。国际体育仲裁法庭并不是要裁定国际田联的禁赛决定是否合法，而只是要评估一个问题，即在国际田联已经禁止俄罗斯田联参赛的前提下，俄罗斯国家奥委会是否还可以提名本国田径选手参加奥运会。现在国际体育仲裁法庭的法官作出了裁决：俄罗斯选手不能参赛。在俄罗斯田径协会被国际田联禁赛的情况下，俄罗斯国家奥委会也不得提名本国选手参加奥运会。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-100993/c-19419792/19345529" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19345529_401,00.jpg" alt="Symbolbild Olympische Spiele und Russland - Doping"></a>
-
-</div> <p>
-<b>德国之声：俄罗斯指责国际田联做出了过分笼统的决定。它没有将"干净"的运动员和服用了兴奋剂的运动员予以区别对待。对于俄罗斯方面提出的这一核心问题，国际体育仲裁法庭的裁定又意味着什么呢？</b></p>
-<p>
-莱纳·切尔克赫：国际体育仲裁法庭只是重申了国际田联的相关规定，而这一规定确实意味着集体惩罚。核心问题是，国际仲裁法庭是否应做出区别对待，这至少是一个值得追问的问题。也许裁决理由中会有进一步的解释。裁决理由目前尚未公布，想必仍在整理过程中。国际奥委会将是最后的王牌，它必须做出一个决定，这将是一个影响力更大，而且不是流于形式的决定。国际奥委会将决定俄罗斯奥运队是否能够参赛，是否有具体的违反奥林匹克宪章和反兴奋剂规定的行为，有理由禁止整个俄罗斯团队参加奥运会。</p>
-<p>
-<b>德国之声：国际体育仲裁法庭的判决对国际奥委会的决定会有什么样的影响呢？</b></p>
-<p>
-莱纳·切尔克赫：我并不认为两者会有关联。国际奥委会必须根据自身的条例和评估做出裁决。</p>
-<p>
-<b>德国之声：俄罗斯运动员还有其他的法律途径吗？更高一级的裁决机构？</b></p>
-<p>
-莱纳·切尔克赫：对于国际体育仲裁法庭的决定，俄罗斯运动员和俄罗斯国家奥委会可以向瑞士联邦法庭提出上诉。也可以提起紧急上诉。重审的空间很小，必须要找出极其严重的法律疏漏才可以。并不能排除国际体育仲裁法庭有重大法律疏漏的可能性，但这要在认真研读了其判决理由后才能进行评估。我认为，俄罗斯奥委会和俄罗斯运动员今后将会将主要精力集中在同国际奥委会的争论中。</p>
-<p>
-<i>莱纳·切尔克赫（</i><i>Rainer Cherkeh)</i><i>是生活在汉诺威的体育法荣誉教授和体育法律师。</i></p>
-<p>
-<i>德国之声致力于为您提供客观中立的新闻报道，以及展现多种角度的评论分析。文中评论及分析仅代表作者或专家个人立场。</i></p>
 
 </p>
 <p>
