@@ -116,7 +116,7 @@
 </h2>
 <p>蒂姆·凯恩来自“摇摆州”弗吉尼亚，出身工人阶级，可以说流利的西班牙语。希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率。                Doug Mills/The New York Times                上周，希拉里和凯恩一起在弗吉尼亚州举办竞选活动。                希拉里·克林顿(Hillary Clinton)周五宣布，提名弗吉尼亚州参议员蒂姆·凯恩(Tim Kaine)作为自己的竞选搭档。弗吉尼亚是一个“摇摆州”，凯恩则出身工人阶级，可以说流利的西班牙语，希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率...</p>
 <p>
-	<small> ============== 2天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/munich-mall/" target="nyt-mirror">德国慕尼黑枪案：凶手杀9���后自杀</a>
 </h2>
