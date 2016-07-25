@@ -17,6 +17,25 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JVLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国佛州一夜总会发生枪击案</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据美国NBC电视台报道，发生枪击案的地点是位于佛罗里达州的一家名叫"Club Blu"的夜总会。</p>
+<p>
+目前也有报道称，受伤的人数为15人。</p>
+<p>
+当地警方还没有公布更多有关这一案件的细节。</p>
+<p>
+今年6月，在美国佛罗里达州奥兰多市中心一家同志夜总会发生的枪击事件造成50人死亡，53人受伤。美联社称其为美国历史上最严重的枪击事件。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+</p>
+<p>
+	<small> ============== 10分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JVHp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟发联合声明 避谈南海仲裁</a>
 </h2>
 <p>
@@ -58,7 +77,7 @@
 
 </p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JQym?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">10亿多德国马克仍在“流通”</a>
 </h2>
@@ -998,39 +1017,6 @@ rechts
 总统埃尔多安则在接受法国24电视台采访时表示，土耳其必须推行严厉的安全措施，别无选择。他还说，他不明白"为什么西方的朋友们不认可这一点"。</p>
 <p>
 <i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUqb?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">喀布尔恐怖袭击 死伤惨重</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 阿富汗卫生部消息称，目前，袭击至少造成了61人死、207人伤。总统加尼(Aschraf Ghani)表示："和平集会示威是阿富汗每一个公民的合法权利，政府将尽其所能确保这项权利。"而人权组织大赦国际也就袭击进行了表态："这样的袭击提醒我们，阿富汗的冲突还没有结束，反而更加激烈了。"</p>
-<p>
-爆炸发生在喀布尔市中心的一个广场上。当时，大约有1万多名哈扎拉族人正在进行示威。爆炸发生在集会人群中间。这也是近几个月来，阿富汗经历的又一次重大恐怖袭击。就在今年4月，阿富汗安全部门的一座办公楼遭到袭击，造成60多人丧生。</p>
-<p>
-目前，极端恐怖组织"伊斯兰国"已经宣称对袭击案负责，该组织所属的Amaq通讯社称，"两名伊斯兰国战士在喀布尔的什叶派集会上引爆了炸弹背心。"</p>
-<p>
-而另一个极端组织塔利班则通过其发言人表示："我们决不会参与任何会分裂阿富汗人民的事件。"</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19423149/19422713" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422713_401,00.jpg" alt="Afghanistan Kabul Proteste Hazara Minderheit Stromversorgung" title="什叶派穆斯林集会示威现场"></a>
-<p>什叶派穆斯林集会示威现场</p>
-</div> <p>
-<b>少数民族盼用电</b></p>
-<p>
-本周六的示威中，哈扎拉族人主要是在抗议当局修改一条高压输电线路的规划。按照最初的规划，新的高压输电线路将穿过哈扎拉族聚居的巴米扬省。不过，当局后来以工程费用为由对规划进行了修改，哈扎拉族人因此感到受歧视。目前，阿富汗6成民众依然无缘用电，因此该输电线路工程也被认为是重要的区域发展项目。哈扎拉族人希望，输电线路能够按照最初的规划经过贫穷的巴米扬省。</p>
-<p>
-哈扎拉族是阿富汗的少数民族，约占全国人口总数的15%。这一以什叶派穆斯林为主的民族通常被认为受到歧视。在阿富汗境内，逊尼派穆斯林占据多数。</p>
-<p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
