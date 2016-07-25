@@ -17,6 +17,44 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JQym?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">10亿多德国马克仍在“流通”</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）据德意志联邦银行公布的消息，截至6月底，仍有127.6亿的前德国货币马克在民间"流通"，其中包括各种面值的纸币和硬币。此外，共有1.673亿马克纸币和235亿枚马克硬币迄今未能回收。</p>
+<p>
+实际上这些货币并非像德意志联邦银行所说的，真的都还在"流通"，"而大部分是被人出于怀旧保存或收藏。"</p>
+<p>
+德意志联邦银行表示，没有得到回收的马克纸币通常面值较小。还有一部分马克被遗失或者永久被毁。</p>
+<p>
+<b>被收藏，遗失或者遗忘</b></p>
+<p>
+在纸币当中，被收藏最多的是面值10马克的纸币，如今还有7200万张在民间"流通"。硬币中收藏最多的是象征幸运的1芬尼，收藏总数高达97亿枚。</p>
+<div class="picBox	full
+
+
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,374424_4,00.jpg" alt="Deutsches Kleingeld" title="被收藏的德国马克硬币数量惊人"><p>被收藏的德国马克硬币数量惊人</p>
+</div> <p>
+德国银行业协会也认为，德国马克成为人们的收藏品。"大多数硬币被游客装在钱包里带回家乡留念。"</p>
+<p>
+据德意志联邦银行公布的消息，每年兑换的德国马克纸币和硬币高达1亿马克。</p>
+<p>
+<b>国际可比性</b></p>
+<p>
+如果将德国的马克回收与西班牙的比塞塔、意大利的里拉和法国法郎的回收相比，德国的这种情况很正常。据德意志联邦银行称，在2001年12月31日马克流通的最后一天，还有765.7亿欧元在流通。而在西班牙、法国或者意大利，都已经有超过95%的本国货币兑换成欧元。</p>
+<p>
+昔日德国马克可以永久在德意志联邦银行兑换欧元。但并非所有欧元区国家都有类似的规定。例如，在法国和意大利，法郎和里拉兑换欧元的期限已过。在西班牙，昔日货币比塞塔的最后兑换期限定于截至2020年年底。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一周内多宗袭击:安斯巴赫爆炸不排除恐袭</a>
 </h2>
 <p>
@@ -1003,198 +1041,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUlK?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案："凶手没有政治作案动机"</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）周六（7月23日）中午，慕尼黑警察局局长胡贝尔托斯·安德烈（Hubertus Andrä）、慕尼黑检察院发言人托马斯·施泰因克劳斯-科赫（Thomas Steinkraus-Koch）以及巴伐利亚州刑侦局局长罗伯特·海姆贝格（Robert Heimberbger）召开新闻发布会，就此前一天发生的枪击事件以及随后的调查工作做出说明。在此过程中，他们回答了一些外界普遍关心的问题。</p>
-<p>
-<b>枪手的作案动机究竟是什么？</b></p>
-<p>
-调查机构在周六对凶手与其父母同住的公寓进行了搜索，并取得大量证据材料。检方表示，在凶手的住处没有发现与伊斯兰极端主义或恐怖组织"伊斯兰国"有关的物品。由此推断，这起案件应是典型的"滥杀无辜事件"（Amoklauf），没有政治背景。</p>
-<p>
-据称，凶手拥有许多与"滥杀无辜事件"相关的材料和书籍。此外，有证据表明，凶手生前曾因为精神抑郁而接受治疗。警方同时表示，凶手选择在7月22日作案"显然"受到挪威布雷维克枪杀案的影响。五年前，布雷维克在于特岛枪杀77人。</p>
-<p>
-此前也有报道称，这名18岁的伊朗移民后代热衷于电脑第一人称射击游戏（俗称"杀人游戏"），并且崇拜"温嫩顿枪击案"的作案凶手。</p>
-<p>
-2009年3月11日，德国巴符州小城温嫩顿发生校园枪击事件，一名17岁少年开枪打死15人后自杀身亡。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19422822/19422326" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_401,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑警察局长安德烈（图中）召开新闻发布会"></a>
-<p>慕尼黑警察局长安德烈（图中）召开新闻发布会</p>
-</div> <p>
-<b>凶手是什么人，是否独自作案？</b></p>
-<p>
-凶手为18岁的伊朗裔德国人，目前在学校就读。他在慕尼黑出生长大，没有难民背景。检方同时表示没有迹象显示，还有其他作案人员。</p>
-<p>
-<b>枪杀案的受害者是什么人？</b></p>
-<p>
-慕尼黑警察局局长安德烈表示，本次枪击事件的遇难者几乎都是青少年，9人中有8人年龄在14岁到20岁之间，其余一名遇难者45岁。他们均来自慕尼黑或周边地区，没有外来人员或游客。死者中有三名女性。在事发地点麦当劳餐厅内外，以及奥林匹克购物中心内均发现遇难者尸体。</p>
-<p>
-安德烈表示既无法证实，也无法否认，凶手是否有针对性地射杀青年人。此前曾有消息称，凶手入侵他人脸书帐户，并向青少年发送活动邀请，借此诱使他们前往案发现场。检方正在对此进行调查。</p>
-<p>
-<b>凶手持有的是何种武器？</b></p>
-<p>
-巴伐利亚州刑侦局负责人海姆贝格表示，凶手用来做案的是一把非法持有的9毫米口径手枪。他拥有300多发子弹，自杀时手枪弹夹和背包里还有子弹。</p>
-<p>
-<b>凶手如何身亡？</b></p>
-<p>
-检方表示，案发之后确实有便衣警员发现凶手，并向其开枪。但此后对凶手的尸检结果显示，警员当时并未击中目标。凶手身上的唯一枪伤位于头部左侧，鉴于凶手是左撇子，有理由认定他是开枪自杀。</p>
-<div class="longText">
-<!-- PictureGallery -->
-
-<div class="gallery col3">
-<div class="imgTeaserL slideshow noDim" data-title="慕尼黑枪击案" data-id="19422167" data-date="20160722" data-datetime="201607222140">
-<ul class="slides">
-<!-- Picture gallery - related image --><li class="first">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422144_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Hauptbahnhof Polizei" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间7月22日晚间18点左右，慕尼黑北部的奥林匹克购物中心发生枪击案， 袭击者枪杀多人，随即逃逸。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422013_303,00.jpg" alt="Deutschland Rettungskräfte der Feuerwehr in der Nähe des Einkaufszentrums" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方表示，枪击案至少造成8人死亡，另有一名疑似袭击者身亡。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422010_303,00.jpg" alt="Deutschland Polizist mit Spezialausrüstung steht nahe dem Einkaufszentrum" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑警方全力追缉凶手，其他联邦州也有警察陆续增援，据称德国警察精英部队GSG9也已经加入使命。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422016_303,00.jpg" alt="Deutschland Polizisten patrouillieren nach der Schießerei in der Fußgängerzone" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>警方呼吁民众留在屋内，所有公开活动全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421902_303,00.jpg" alt="Deutschland Ein Hubschrauber der Polizei kreist über Olympia-Einkaufszentrum in München" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑当地交通暂时停摆，警方发出指令，停止地铁、电车及巴士的运营。警方直升机一度在慕尼黑上空盘旋。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422012_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Großeinsatz Hauptbahnhof" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>慕尼黑火车总站全面疏散，所有短途列车停运，驶往慕尼黑的长途列车也全部暂停。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422326_303,00.jpg" alt="Deutschland Olympia Einkaufszentrum in München Polizeichef Andra-Adressen" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>当地时间周六凌晨2点左右，慕尼黑警方召开新闻发布会介绍事件进展。慕尼黑警察局长安德烈（Hubertus Andrä）表示，疑似凶手的18岁男子拥有伊朗与德国双重国籍，在慕尼黑居住两年多。此人应是单独作案，并在枪杀9人后，开枪自尽。为应对袭击事件，当局投入2300余名警力。目前针对行凶动机的调查仍在继续。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422564_303,00.jpg" alt="Deutschland Deutsche und europäische Flagge auf Halbmast in Berlin" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>周六，联邦内政部长德梅齐埃下令全德境内下半旗，为慕尼黑枪击案受害者致哀。</p>
-</div>
-</li>
-<!-- Picture gallery - related image -->
-
-<li class="hideBeforeLoad">
-<div class="teaserImg">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422511_303,00.jpg" alt="Deutschland Tödliche Schießerei in München" title="慕尼黑枪击案">
-</div>
-<div class="teaserContentWrap">
-<div class="tools">
-</div>
-<h4>慕尼黑枪击案</h4>
-<h2>慕尼黑枪击案</h2>
-<p>事发地点慕尼黑奥林匹克购物中心附近也有民众自发为遇难者举行哀悼活动。</p>
-</div>
-</li>	</ul>
-<div class="teaserNavWrap">
-<div class="slidePagination">
-<div style="float: right">
-<a class="function tostart" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function rwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function fwd" href="javascript:void(0);" rel="nofollow"></a>
-<a class="function toend" href="javascript:void(0);" rel="nofollow"></a>
-</div>
-<a class="function playpause" href="javascript:void(0);" rel="nofollow"></a>
-<span class="slideshowNav"></span>
-</div>
-</div>	
-</div>
-</div>
-</div> <p>
-<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
