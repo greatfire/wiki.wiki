@@ -32,7 +32,7 @@
 </h2>
 <p>民主党在不和谐的气氛中迎来提名大会。大批被泄露的邮件显示该党内部曾密谋破坏桑德斯的选举，如散步他信仰无神论的消息等。民主党全国委员会主席舒尔茨宣布辞职。                Scott McIntyre for The New York Times                周六在迈阿密，民主党全国委员会主席、来自佛罗里达州的联邦众议员黛比·沃瑟曼·舒尔茨在为希拉里·克林顿及其竞选搭档参议员蒂姆·凯恩所举行的竞选集会上发言。                                    Mark Makela for The New York Times         ...</p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160725/china-flooding-rains-hebei/" target="nyt-mirror">中国北方洪灾死伤惨重，政府应对再遭质疑</a>
 </h2>
