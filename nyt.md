@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 8小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/rio-olympic-village-australia/" target="nyt-mirror">厕所堵塞电线短路，里约奥运村难住人</a>
+</h2>
+<p>各国运动员本该在周日入住里约奥运村，有代表团却发现马桶堵塞、管道漏水、电线裸露。一些国家的运动员只能暂时住在宾馆，有的代表团自掏腰包维修公寓。                Buda Mendes/Getty Images                供2016年里约奥运会和残奥会使用的奥运村里的一间卧室。                里约热内卢——本届夏季奥运会期间，将为成千上万名运动员提供住宿的奥运村被指不宜居住。这让里约奥运会的挫折和障碍名录上又增加了一项。很多运动员本应在周日入住奥运村，但澳大利亚奥运代表团的领队表示，因为气、电和管道方面的问题，该代表团的运动员将不会入住。里约奥运...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满特朗普崛起，布隆伯格选择支持希拉里</a>
 </h2>
 <p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160722/nba-all-star-game-moves-charlotte-transgender-bathroom-law/" target="nyt-mirror">抗议厕所法案，NBA取消夏洛特全明星举办权</a>
 </h2>
 <p>此举旨在回应北卡罗来纳州出台的一项性别歧视法案，NBA希望通过此举推动修正法案。该州州长发表声明，称商业精英枉顾民主程序，正在把其政治意愿强加给社区。                Jeff Chiu/Associated Press                NBA总决赛期间，联盟总裁萧华(Adam Silver)谈及在北卡罗来纳州夏洛特举办全明星赛一事。                                    Elsa/Getty Images                    今年在多伦多举行的NBA全明星赛。明年的赛事举办地预计在未来几周公布。          ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160722/mh370-malaysia-search-suspended/" target="nyt-mirror">马航370搜索工作将暂停</a>
-</h2>
-<p>主导马航370客机搜索工作的澳大利亚、中国和马来西亚于周五宣布，如不能在目标范围内找到失踪客机，搜索工作将暂停。失踪客机乘客和机组人员家属呼吁继续搜索。                Samsul Said/Reuters                2014年，一位马来西亚皇家空军的军人在进行马航370的搜索工作。                主导马航370客机搜索工作的几个国家周五宣布，如果不能在迅速缩小的目标范围内找到失踪的客机，它们将暂停搜索。澳大利亚、中国和马来西亚的代表在马来西亚布城开会，会后做出了上述宣布，但说，如果有关于客机位置的“可信的新信息”，他们会考虑重新开始搜索。目...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
