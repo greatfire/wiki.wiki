@@ -46,6 +46,12 @@
 <p>
 	<small> ============== 5小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/rio-russia-ban-doping/" target="nyt-mirror">国际奥委会要求俄罗斯运动员自证清白</a>
+</h2>
+<p>国际奥委会认为所有俄罗斯运动员都受到兴奋剂体系的影响，除非能证明自己的清白，否则不得参加里约奥运会。但很多体育联合会可能很难进行审核，多数俄运动员仍有望参赛。                Laurence Griffiths/Getty Images                俄罗斯举重运动员阿普蒂·阿乌卡多夫(Apti Aukhadov)在2012年的伦敦奥运会上夺得银牌。俄罗斯运动员在最近几届奥运会上赢得的奖牌受到了质疑。                国际奥林匹克官员周日表示，俄罗斯所有运动员都受到了由国家主导的兴奋剂体系的影响，除非能让各体育联合会相信他们的清白，否则不得参加里约...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/why-libraries-are-everywhere-in-the-czech-republic/" target="nyt-mirror">为什么捷克遍地都是图书馆？</a>
 </h2>
 <p>在亚马逊和网络当道的年代，捷克仍然顽强地延续公共图书馆和纸质书的传统。每1971位捷克人就有一家图书馆，是美国的10倍。在这里，图书馆的温度不曾退却。                Pavel Horejsi for The New York Times                布拉格斯特拉霍夫修道院的图书馆。                布拉格——在这个亚马逊(Amazon)与网络当道的年代，在世界上许多地方的人看来，上公共图书馆借书一举似乎更得显古怪过时。然而至少还有一个国家仍顽强地保持这项习惯，那就是捷克共和国。放眼望去，捷克到处是图书馆：根据比尔─梅琳达‧盖兹基金会(Bill ...</p>
@@ -55,6 +61,12 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/tim-kaine-hillary-clinton-vice-president/" target="nyt-mirror">希拉里选择“摇摆州”参议员凯恩作为竞选搭档</a>
 </h2>
 <p>蒂姆·凯恩来自“摇摆州”弗吉尼亚，出身工人阶级，可以说流利的西班牙语。希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率。                Doug Mills/The New York Times                上周，希拉里和凯恩一起在弗吉尼亚州举办竞选活动。                希拉里·克林顿(Hillary Clinton)周五宣布，提名弗吉尼亚州参议员蒂姆·凯恩(Tim Kaine)作为自己的竞选搭档。弗吉尼亚是一个“摇摆州”，凯恩则出身工人阶级，可以说流利的西班牙语，希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率...</p>
+<p>
+	<small> ============== 2天前</small>
+</p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/munich-mall/" target="nyt-mirror">德国慕尼黑枪案：凶手杀9���后自杀</a>
+</h2>
+<p>另有至少21人受伤。袭击发生在巴伐利亚州最大的购物中心外，公共交通曾被中断，慕尼黑一度陷入恐慌和瘫痪。枪案加剧了目前德国和欧洲的紧张局势。                Joerg Koch/Getty Images                                周五晚间，在德国慕尼黑一家购物中心外发生枪击事件，造成10人死亡，至少21人受伤。事发后警察最初认为有多达3名枪手，为此他们展开了大规模搜索，一度导致德国第三大城市陷入瘫痪。周六早上，警察表示袭击很可能是由一名独立枪手进行的，他的尸体被发现在距离购物中心不到一英里的地方。官员称他朝自己头部开了一枪，死于自杀。他的身份目...</p>
 <p>
 	<small> ============== 2天前</small>
 </p><h2>
@@ -133,18 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160722/china-hiv-aids-leak/" target="nyt-mirror">中国艾滋病患者个人信息疑遭泄露</a>
 </h2>
 <p>诈骗者掌握了感染者的详细资料，以发放补助为名骗取手续费。世卫组织和联合国艾滋病署发表声明，敦促中国有关部门展开调查，落实患者信息严格保密的承诺。                    Reinhard Krause/Reuters                    一位艾滋病病毒检测呈阳性的患者在北京一家医院里。                    北京——总部设在北京的艾滋病公益组织白桦林全国联盟负责人白桦说，大约两周前，他开始收到一些短信。来自中国各地的数百名艾滋病毒携带者向他报告说，他们被自称在政府工作的人骗了，这些人手中有他们的医疗记录及其他个人信息。白桦说，一名住在安徽省黄山市...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160722/hooligan-sparrow-ye-haiyan-review/" target="nyt-mirror">纪录片《流氓燕》：一个女人和她的中国</a>
-</h2>
-<p>流氓燕是女权活动家叶海燕的网名，她曾参与“开房找我，放过小学生”抗议活动，也活跃于性工作者平权运动。导演王男袱将观众引入这个女人的生活，和她背后的整个社会。                The Film Collaborative                纪录片《流氓燕》里，叶海燕举着标语抗议性侵女学生的行为。                                    The Film Collaborative                    一件装置艺术作品，表现纪录片《流氓燕》里活动家叶海燕的曲折经历。                    2014年，中国艺术...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/donald-trump-rnc-speech/" target="nyt-mirror">特朗普的非常规提名演讲</a>
-</h2>
-<p>特朗普在提名演讲中多次使用“威胁”一词，承诺要击溃ISIS，并以强硬态度应对伊朗、中国等国。他表示将限制美国对全球危机的介入，这挑战了共和党的正统观念。                Doug Mills/The New York Times                                克利夫兰——周四晚，唐纳德·约翰·特朗普(Donald John Trump)接受了共和党的总统提名。期间他对美国人发出异常明确而坚决的呼吁，后者感觉自己的国家正走向失控，渴望有一位领导人采取强硬乃至极端的行动保护他们。现年70岁的特朗普是一名纽约房地产开发商与真人秀明星。他凭借自己的名声和强...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
