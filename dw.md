@@ -57,7 +57,7 @@
 
 </p>
 <p>
-	<small> ============== 26分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVTl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国家庭还愿让难民寄宿吗？</a>
 </h2>
@@ -212,7 +212,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 7小时前</small>
+	<small> ============== 8小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一周内多宗袭击:安斯巴赫爆炸不排除恐袭</a>
 </h2>

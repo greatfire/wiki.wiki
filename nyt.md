@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160725/vladivostok-china-haishenwai-tourists/" target="nyt-mirror">海参崴：中国人眼中的“失地”与胜地</a>
+</h2>
+<p>几乎所有来到符拉迪沃斯托克的中国人都把它叫做“海参崴”，认为它是遭俄国掠夺的土地，有朝一日应当回归中国。如今，这里是中国游客感受欧洲异域风情的热门旅游地。                James Hill for The New York Times                一个男人在符拉迪沃斯托克港口的一个码头上垂钓。此处临近俄罗斯太平洋舰队总部。                                    James Hill for The New York Times                    符拉迪沃斯托克是俄罗斯远东地区最大的港口城市，市中心的火车站和...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/india-transgender/" target="nyt-mirror">人与神的角色转换：印度跨性别女神的节日</a>
 </h2>
 <p>印度“蔻蒂人”是跨性别女性，在保守的社会文化中，她们遭受奚落、殴打甚至被迫性交。但在“盗墓节”来临时，她们暂时忘记现实，装扮成女神的模样，接受人们的膜拜。                Candace Feit for The New York Times                蔻蒂(kothi)在某些地区又称海吉拉(hijra)、金纳(kinnar)或阿拉瓦尼(aravani)，选择以这种方式生活的印度人的出生性别为男性，通常有男性情侣。                                    Candace Feit for The New York Times   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/sports/20160722/russia-olympics-ban-doping-track-and-field/" target="nyt-mirror">上诉被驳回，俄罗斯田径队无缘里约奥运会</a>
 </h2>
 <p>一家上诉法院支持了国际田联对俄田径队做出的处罚，并授权体育组织惩罚俄罗斯其他代表队。在国家支持兴奋剂计划丑闻被证实后，俄罗斯可能被全面禁止参加里约奥运会。                Julie Jacobson/Associated Press                俄罗斯运动员叶莲娜·伊辛芭耶娃在2008年北京奥运会上。因为一个精心策划的作弊计划，田径赛事的全球性管理机构禁止俄罗斯田径代表队参加里约热内卢奥运会。                周四，一家上诉法院维持了禁止俄罗斯田径代表队参加里约奥运会的裁定，授权体育组织惩罚俄罗斯其他代表队。此前，俄罗斯的一项由政府开展的兴奋剂计...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160722/china-beijing-panjiayuan-market/" target="nyt-mirror">北京潘家园：在鱼龙混杂中挖掘中国的过去</a>
-</h2>
-<p>在潘家园市场漫步，你会发现是不是真品无关紧要。从本质上讲，这个位于北京东南角的市场是一个喧闹的中枢，可以用来发掘中国过去100年，乃至更久远的动荡历史。                Gilles Sabrie for The New York Times                一位售卖毛泽东时代宣传品和文物的商人在自己位于潘家园展厅二楼的店铺里。这里是北京最大的古玩和跳蚤市场。                                    Gilles Sabrie for The New York Times                    潘家园市场里的摊位。   ...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
