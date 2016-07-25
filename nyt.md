@@ -34,6 +34,12 @@
 <p>
 	<small> ============== 10小时前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/india-transgender/" target="nyt-mirror">人与神的角色转换：印度跨性别女神的节日</a>
+</h2>
+<p>印度“蔻蒂人”是跨性别女性，在保守的社会文化中，她们遭受奚落、殴打甚至被迫性交。但在“盗墓节”来临时，她们暂时忘记现实，装扮成女神的模样，接受人们的膜拜。                Candace Feit for The New York Times                蔻蒂(kothi)在某些地区又称海吉拉(hijra)、金纳(kinnar)或阿拉瓦尼(aravani)，选择以这种方式生活的印度人的出生性别为男性，通常有男性情侣。                                    Candace Feit for The New York Times   ...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160725/china-flooding-rains-hebei/" target="nyt-mirror">中国北方洪灾死伤惨重，政府应对再遭质疑</a>
 </h2>
 <p>强降雨造成河北多地严重受灾，至少一百多人遇难。政府在洪水高峰期几天后才公布受灾情况和伤亡人数，洪水预警是否及时、水库泄洪前是否通知民众也遭质疑。                Xiao Yijiu/Xinhua, via Associated Press                湖北省沙洋县高阳镇，房屋和田地被洪水部分淹没。                香港——官方媒体报道，过去一周，中国北方的多场强降雨造成了大范围的洪灾。在其中一个省，洪水冲垮堤坝，造成至少72人死亡。（根据官方周日的最新通报，河北省因洪水死亡人数已上升至130人——编注。）据《新京报》报道，周六当天，河北省工业城市...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160722/china-beijing-panjiayuan-market/" target="nyt-mirror">北京潘家园：在鱼龙混杂中挖掘中国的过去</a>
 </h2>
 <p>在潘家园市场漫步，你会发现是不是真品无关紧要。从本质上讲，这个位于北京东南角的市场是一个喧闹的中枢，可以用来发掘中国过去100年，乃至更久远的动荡历史。                Gilles Sabrie for The New York Times                一位售卖毛泽东时代宣传品和文物的商人在自己位于潘家园展厅二楼的店铺里。这里是北京最大的古玩和跳蚤市场。                                    Gilles Sabrie for The New York Times                    潘家园市场里的摊位。   ...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/donald-ivanka-trump-family/" target="nyt-mirror">特朗普的子女重新定义政治传统</a>
-</h2>
-<p>在共和党大会上，虽然获得提名的是特朗普，但他的儿女才是目光焦点。他们如同一支政治特警队，游刃有余地扮演着外交家、执行官和宣传者角色，毫不动摇地捍卫特朗普。                    Eric Thayer for The New York Times                    伊万卡·特朗普和梅拉尼娅·特朗普。                                                            特朗普家族的家庭关系图。                    克利夫兰――“蒂芙妮(Tiffany)！蒂芙妮！”周三晚上共和党全国代表大会的会...</p>
 <p>
 	<small> ============== 4天前</small>
 </p>
