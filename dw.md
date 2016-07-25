@@ -375,7 +375,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 11小时前</small>
+	<small> ============== 12小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">一周内多宗袭击:安斯巴赫爆炸不排除恐袭</a>
 </h2>
@@ -407,7 +407,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JV5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：枪手策划一年 好友或知情不报</a>
 </h2>
