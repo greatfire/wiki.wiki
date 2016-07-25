@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://dew9ckzjyt2gn.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d25am4jn3jtwv.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,142 @@
                 <td></td>
                 
         
-        <td><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dew9ckzjyt2gn.cloudfront.net">https://dew9ckzjyt2gn.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%94%90%E6%98%A0%E7%BA%A2-%E7%88%B1%E5%9B%BD%E5%B0%8F%E7%B2%89%E7%BA%A2%E7%9A%84%E5%BE%AE%E5%8D%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%E5%88%A0%EF%BC%9F/" target="cdt-mirror">唐映红 | 爱国小粉红的微博为什么被删？</a>
+</h2>
+<p><p><strong>问：爱国小粉红的微博为什么被删？</strong></p>
+<p>答：日前，河北邢台大贤村的爱国小粉红因在微博发布自家所见所闻所经历的事情而<strong>被删除微博</strong>，仅仅在数日之前，这位爱国小粉红还在微博动情地发布爱国告白，“<strong><em>我们不是红卫兵，我们是有良知的爱国青年。更不是网络暴民。脑残不服来撕。</em></strong>”</p>
+<p>大贤村发生了什么，官方和民间的说法有明显的冲突，且不论。为什么仅仅因为亲历者谈谈自己的见闻感受就会遭致微博被删呢？</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640K3KU0P1N.jpg?resize=450%2C800" alt="640K3KU0P1N" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640K3KU0P1N.jpg?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640K3KU0P1N.jpg?resize=169%2C300 169w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640K3KU0P1N.jpg?resize=576%2C1024 576w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/64003RNN6QC.jpg?resize=450%2C800" alt="64003RNN6QC" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/64003RNN6QC.jpg?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/64003RNN6QC.jpg?resize=169%2C300 169w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/64003RNN6QC.jpg?resize=576%2C1024 576w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></p>
+<p>微博被删是因为新浪官方执行其自身所订的规则或者被权力部门要求而所为，历年来其动辄删微博早已见惯不怪，也<strong>没什么好谈的</strong>。但是，<strong>爱国小粉红因为谈及自家亲历的事情而被删微博，却典型地反映了当下社会情境下的普遍的所谓“爱国成灾”的社会心理根源。</strong></p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640M5YLNU0T.jpg?resize=450%2C799" alt="640M5YLNU0T" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640M5YLNU0T.jpg?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640M5YLNU0T.jpg?resize=169%2C300 169w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/640M5YLNU0T.jpg?resize=577%2C1024 577w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></p>
+<p>我前面的文章也谈过，<strong>爱国情感本身是源自人类与生俱来的非理性的天性。</strong>人类个体会自然而然地偏好自己所属的群体。如果这个群体是“国家”反映为爱国情感；如果这个群体是“种族”就表现为种族主义倾向；如果这个群体是“宗教派别”就很容易成为宗教及派别冲突的根源之一。换言之，<strong>根本无须后天的教化和规训，人们就能发乎本能地偏爱自己所属的群体，而罔顾事实和逻辑。</strong></p>
+<div>
+<div>
+<div>
+<div>
+<div>
+<p>既然是天性，那么人类的这种非理性的偏爱自己所属群体的自然倾向（内群体偏好），它会呈现出由小群体而大群体的一个梯级排序。<strong>人们首先会偏爱自己的家庭，然后家族／族群，然后家乡；然后国家。</strong>家庭是朝夕相处，家族／族群是频繁互动，家乡是生长于斯，相对而言，<strong>“国家”是一个仅凭感性经验无法体验到的存在，它不是自然的概念，而是一个习得的概念，是一个“想像的共同体”。个体经由后天的学习和社会化过程而了解、认同“国家”。</strong></p>
+<p>可以这么说，<strong>爱家庭、爱族群、爱家乡是自然而然的发乎内心的倾向；而爱国家则是社会性的，是后天习得和规训的结果。</strong>尽管爱国家与爱家庭、族群、家乡的心理机制是一脉相承的，但<strong>对国家的爱从人类的自然习性而言应该置于家庭、族群和家乡之后，这才是合乎本性以及合乎人伦。</strong></p>
+<p>由此观，被删除微博的小粉红他7月19日所评价发布的关于艺人戴立忍的微博所表达的只不过是被规训和社会化的结果；而他7月22日所发布的亲历感受和见闻则更可能反映了自然的本性流露。那么，<strong>因为爱家庭、爱族群、爱家乡的自然的本性流露被遭到删除，而被规训和习得的观念表达却受到鼓励，究其性质而言实际上就反映了这个社会普遍存在的“存天理，灭人欲”的伦理实质。</strong></p>
+<p>从心理学角度，<strong>“存天理，灭人欲”所带来的效果必然是个体的情感扭曲，社会的人伦泯灭。</strong>虽然人类个体对自己所属群体的偏爱是一种非理性的倾向，后天的社会化过程应该致力于培养和鼓励个体的理性态度。也就是说，<strong>后天的教养应该通过教育、媒体、社会互动培养个体超越天性的理性力量，这才是反映人类文明的心理机制。</strong>但是，超越天性绝不是泯灭人性，<strong>“灭人欲”的结果就是人的彻底“异化”。</strong>哪怕是依据这个社会权力集团自诩和标榜的马克思主义意识形态来观察，<strong>“存天理，灭人欲”的社会现实也是彻底反马克思主义的。</strong></p>
+<p>事实上，不仅仅是从一个邢台大贤村的爱国小粉红的微博被删除这个端倪来反映“存天理，灭人欲”的社会现实，而是<strong>多年来无数的现象和事件都反映了同样的人性沦丧。</strong>且不说40年前“文革”期间所蛊惑的<strong>令夫妻反目、父子成仇的互相检举</strong>；就是近30年来所严格实施的<strong>生育政策、户籍政策</strong>，无一不是<strong>以“存天理，灭人欲”的彻底“异化”人的方式来戕害社会。</strong></p>
+<p>所以，<strong>近来，近数十年来，这个社会民众的爱国情感表达总是充满着暴戾、愚蠢和不分青红皂白的侵犯性，其中一个很重要的原因就是他们压根儿就不能体面而有尊严地维护他们的家庭、族群和家乡。</strong>别说是底层的民众，就算是社会中坚的所谓中产精英，他们的孩子在毒地、毒操场受到戕害，她的丈夫被无缘无故的被嫖娼而殴打致死，哪一次这些受过良好教育，过着貌似体面生活的中产精英们能有尊严地表达他们维护家庭、家人的权利而不受到苛难和压迫？哪怕是权力集团中的核心成员，在自己孩子车祸身亡后也职能表现得若无其事，泰然处之。</p>
+<p>概而言之，一个爱国小粉红的微博之所以会被删，表面看是新浪执行或被执行权力集团的要求而为之，但从实质上反映的却是<strong>长期以来这个表面看起来冠冕堂皇的社会本质上的“存天理，灭人欲”，而绝大多数人，从权力集团到普通民众，早已习以为常，视而不见。</strong></p>
+<p><strong>我不会哂笑一个爱国小粉红的“报应”，我只感到深深的悲凉。</strong></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%94%90%E6%98%A0%E7%BA%A2-%E7%88%B1%E5%9B%BD%E5%B0%8F%E7%B2%89%E7%BA%A2%E7%9A%84%E5%BE%AE%E5%8D%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A2%AB%E5%88%A0%EF%BC%9F/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%83%E9%87%8C%E6%B2%B3/?category=18271" rel="tag">七里河</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%9C%E5%B7%9D%E5%8F%A3%E6%B0%B4%E5%BA%93/?category=18271" rel="tag">东川口水库</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%94%90%E6%98%A0%E7%BA%A2/?category=18271" rel="tag">唐映红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A7%E8%B4%A4%E6%9D%91/?category=18271" rel="tag">大贤村</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%B0%8F%E7%B2%89%E7%BA%A2/?category=18271" rel="tag">小粉红</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%AA%E7%81%BE/?category=18271" rel="tag">洪灾</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E4%B8%BB%E4%B9%89/?category=18271" rel="tag">爱国主义</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%87%AA%E5%B9%B2%E4%BA%94/?category=18271" rel="tag">自干五</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%AB%AF%E4%BC%A0%E5%AA%92-%E5%86%B3%E5%A0%A4%EF%BC%9F%E6%B3%84%E6%B4%AA%EF%BC%9F%E9%82%A2%E5%8F%B0%E6%B0%B4%E9%9A%BE%E8%83%8C%E5%90%8E%E7%9A%84%E7%81%BE%E6%83%85%E4%B8%8E%E8%88%86%E6%83%85-2/" target="cdt-mirror">端传媒 | 决堤？泄洪？邢台水难背后的灾情与舆情</a>
+</h2>
+<p><div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/655d03abceb742e78997290e23fa3f40.jpg?resize=600%2C400" alt="河北邢台大贤村洪灾过后，居民街道上行走。摄 : Karma Lo/端传媒" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/655d03abceb742e78997290e23fa3f40.jpg?w=1080 1080w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/655d03abceb742e78997290e23fa3f40.jpg?resize=300%2C200 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/655d03abceb742e78997290e23fa3f40.jpg?resize=768%2C512 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/655d03abceb742e78997290e23fa3f40.jpg?resize=1024%2C683 1024w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>河北邢台大贤村洪灾过后，居民街道上行走。摄 : Karma Lo/端传媒</p></div>
+<p><strong>和此前许多次惨痛的大灾一样，人们争议着，是天灾，是人祸，抑或两者兼而有之，走向真相之路如大水退后的村路一样泥泞，但这可能是避免重蹈覆辙的唯一的路。</strong></p>
+<p>洪水吞没了村庄的消息，整整两天之后，才炸开在网络上，被外界广泛知晓。</p>
+<p>7月22日傍晚，首先引起人们注意的是“堵路”与“下跪”。堵路的是河北邢台市大贤村的村民，他们的村庄在20日凌晨被突如其来的大水淹没，毫无准备之下，家人、孩子消失在茫茫洪水中，伤亡惨重。而他们却在电视上看到，邢台市经济技术开发区党工委副书记王清飞接受采访时说，洪水到来时，政府正在转移群众，“人员没有伤亡”。</p>
+<p>愤怒与伤痛的村民堵住了107国道的邢临路口，瘫痪了交通，要求与政府对话，还一度与警方爆发肢体冲突。众矢之的的王清飞赶来现场，与村民互相跪倒在对方面前。有村民大声质问：“我们村里死了多少人你知道吗？”王清飞不断点头，没有正面回应。</p>
+<p>这段“邢台开发区管委会书记下跪”的视频配上简单的文字说明，在社交网络疯传起来，更多人注意到了这场洪灾，也曝光了更多信息。</p>
+<p>22日晚上9点左右，在网上刷屏的，是一篇名为《河北邢台水库泄洪之后，那些在睡梦中消失的生命》的文章。文章内有大量洪灾过后的现场照片：一片泥泞之中，到处都是小小的、孩子的尸体。惨不忍睹的照片引发了舆论震撼，尽管2小时后文章就被删除，但越来越多自称当地人在网络爆料，称造成这一情况的罪魁祸首，是因为上游的水库要泄洪，而当地政府没有提前通知村民，以至于村民在毫无准备中遭受没顶之灾，矛头更指向邢台市最大的水库朱庄水库。</p>
+<p>一时间，“草菅人命”、“谋杀”、“领导要上刑台”的批评如潮涌，与此形成鲜明对比的是邢台官方粗疏的灾情通报：“直到22日中午，邢台通报全市死亡人数共9人，11人失踪。”</p>
+<p>“我们一个村就有几百人！几个村都被淹了！”愤怒再也挡不住了。</p>
+<p>暴雨和高温仍在轮番折腾邢台，乃至河北、华北等更广泛地区，和此前许多次惨痛的大灾一样，人们争议着，是天灾，是人祸，抑或两者兼而有之。狼藉的现场、纷乱的信息、糅杂的解读，让走向真相之路如大水退后的村路一样泥泞，但这可能是避免重蹈覆辙的唯一的路。</p>
+<div><strong>泄洪还是决堤？天灾还是人祸？</strong></div>
+<p>政府辟谣称是七里河决堤，而非上游水库泄洪以及没有及时通知下游居民，而导致了大贤村的悲剧。袭击大贤村等地的凌晨洪水可能来自哪里？是不是来自朱庄水库？凌晨洪水来袭，杀得村民措手不及，是不是因为官方没有尽到提前通报疏散的责任？为什么偏偏是七里河下游末端的大贤村受了重创？</p>
+<p>7月18日下午4时开始，到7月19日下午2时，邢台市的暴雨预警信号从最低等的蓝色信号，一路升到红色信号，这样不到24小时之内的迅速升级，是9年来第一次。到了19日晚上大约8时，环抱邢台市区的邢台县，其地势较高的西部山区，已经汛情紧急。</p>
+<p>邢台县西部山区的东川口水库出现了漫坝。漫坝的时间，邢台官方的说法是19日晚8时。东川口水库渠道管理主任胡立峰向《新京报》解释的是“19日晚12点多，他发现水库‘马上要漫坝’，20日凌晨1时许，东川口水库开始泄洪，流量为300立方米/秒”。获邢台官方选为解释者的水利专家张英林则说，“东川口水库发生最大出库时间为20日凌晨2时，出库流量382立方米/秒，区间多条小河沟同时流入七里河”。</p>
+<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9fd645a287314f62987e1e686acf0088.png?resize=600%2C492" alt="冲毁大贤村的洪水是从哪儿来的？这是其中一种解释。图：端传媒设计部" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9fd645a287314f62987e1e686acf0088.png?w=1081 1081w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9fd645a287314f62987e1e686acf0088.png?resize=300%2C246 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9fd645a287314f62987e1e686acf0088.png?resize=768%2C630 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/9fd645a287314f62987e1e686acf0088.png?resize=1024%2C840 1024w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>冲毁大贤村的洪水是从哪儿来的？这是其中一种解释。图：端传媒设计部</p></div>
+<p>东川口水库是邢台市7座小（I）型水库之一，位于七里河的上游。七里河是邢台市的两条泄洪河之一，自西向东流经邢台市区南部，七里河的下游末端北侧，就是邢台市东旺镇大贤村。</p>
+<p>大贤村被洪水突袭的时间大约是20日凌晨2时。胡立峰认为这不可能是由于东川口水库泄洪所致：东川口水库泄洪300立方米/秒的流量“很小”，而且水库距离大贤村50多公里，“一个小时，东川口水库的水不可能到达。 ”而张英林称，还有另一股洪水流入七里河。这股洪水来自邢台市西部南石门流域，洪水通过分洪道，在玉带桥以70立方米/秒以上流入七里河。两股洪水会合，流量达到580立方米/秒，在107国道处形成大洪水。玉带桥和107国道，一西一东，是七里河流经邢台市区段的两头，而107国道距离大贤村只有几分钟车程。</p>
+<p>就在洪水袭击大贤村一个小时之后，20日凌晨3时，邢台市最大的水库朱庄水库也开始泄洪。截至19日24时，朱庄水库上游入库峰值达到5000立方米/秒，是1996年8月以来的最大峰值──1996年8月4日、5日，邢台曾遭遇过去20年中最大的洪水。胡立峰说，“朱庄水库泄洪时（流量）是8000多（立方米/秒）。”</p>
+<p>朱庄水库，也是网络上最初被传为“泄洪淹没村庄”的罪魁祸首。但地图显示，朱庄水库的下游是有网络状河道的沙河。邢台市官方也表示，七里河并非朱庄水库下游的泄洪河道。</p>
+<p>虽然有网民翻阅资料指出，邢台曾从朱庄水库引水入七里河，但无论是从地理位置、行洪时间、还是已经的洪峰流量数据来看，这次涌入七里河、冲击大贤村的洪水，似乎并非来自朱庄水库。但不来自朱庄水库，是否等于大贤村洪灾与泄洪无关？</p>
+<p>邢台市市委宣传部常务副部长赵雪峰这样坚持：在接受媒体访问时，他表示，这次洪水造成邢台市多个村子受灾，是“因为七里河满堤了，并不是泄洪。”然而，前述胡立峰和张英林所言显示，东川口水库的确出现了漫坝、之后也因无闸而“自动泄洪”，水流进入七里河，汇入横扫大贤村的洪流，那么大贤村的惨况，与泄洪是有关，还是无关？</p>
+<p><strong>没有预警是因为雨大得太突然，和村民不当真？</strong></p>
+<p>比这更牵动人心的问题是，大贤村的惨况，是不是因为政府没有做好预警和疏散？</p>
+<p>胡立峰提到，19日晚12点多，他发现东川口水库马上就要漫坝，“于是立即通知了所辖的几个上游村庄”。邢台市委外宣办官方微博“邢台发布”则称，当地工作人员在20日凌晨1点多，开始挨家挨户敲门提醒居民避灾，但有村民向媒体表示，没有见到“村支书挨家挨户敲门通知”。大贤村村支书张战歌则说，20日凌晨1点50分接到电话通知说洪水马上就要来，开始用村支部的大喇叭广播唤醒村民逃离，但刚喊了几声，水就已经没过了腰。</p>
+<p>仅10分钟之间，大水向大贤村500多户、2000多人铺天盖地而来。</p>
+<p>从官方所言的19日晚8点东川口水库漫坝，到20日凌晨2点大贤村遭灾，6个小时中，为何没能更早通知大贤村居民？根据《邢台市防汛抗旱应急预案》（简称《预案》），水库出现险情时，水库管理单位应在第一时间向下游预警。胡立峰自称发现即将漫坝之后，立即通知了所辖的几个上游村庄，但信息为何没有进一步传递下去？</p>
+<p>邢台县水务局一名张姓负责人向 《新京报》表示，东川口水库漫坝时，附近电路损坏严重，他们的手机打不出去，与外界失联了，所以没有通知中下游。</p>
+<p>《预案》规定，大型和重点中型水库发生重大险情，应在险情发生后2小时内报到上一级防汛抗旱指挥部，但对于东川口这样的小（I）型水库则没有明确的上报时间和上报对象规定。对于当时已经启动一级响应的邢台来说，防汛抗旱指挥部的职责就包括与有关部门主动协商，上游水库缓洪错峰，枢纽工程适时分洪，确保下游河道安全运行。</p>
+<p>即便东川口水库的消息没有传递下去，七里河作为邢台市的重要河道，发生洪水时，根据《预案》，重要站点的水情应该在30分钟之内报到市防汛抗旱指挥部。但邢台官方通报称，20日凌晨1时40分通知开发区，开发区立即进入大贤村组织转移群众，当时，水已经开始漫进村庄。为何洪水从东川口进入七里河，汇合来自南头门流域的洪水，行走十几个小时到大贤村，指挥部似乎都未能及早从上游的站点处得到警告，从而向下游发出预警？</p>
+<p>在7月23日的记者会上，邢台市委外宣办负责人高振魁说，因为大雨来得太突然，19日晚9点左右，雨势还在可控范围，到了晚上11点多，雨势突然加剧，所以没有更多时间提前预警。但这个说法，与邢台市副市长通报的、因应强降水的密集气象信息发布是矛盾的。邢台市副市长说，18日，邢台市气像台预测，19日到20日邢台将出现入汛以来最强降水，降雨期间，邢台市气像台每两个小时发布一次雨情信息。而且，19日下午2时，邢台市的暴雨警告已经升至红色。如此，大雨为何是“来得太突然”？</p>
+<p>高振魁又说，洪水来临之前，村民肯定都收到了预警信息，包括短信、广播、报纸等渠道，“可能是大家都没当回事儿。”那是否意味着，大贤村村支书张战歌，也可能认为预警信息是在喊狼来了？</p>
+<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab6016224e624892a9df1e988c8add22.jpg?resize=600%2C400" alt="河北邢台大贤村洪灾过后摄：摄:Kama Lo/端传媒" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab6016224e624892a9df1e988c8add22.jpg?w=1080 1080w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab6016224e624892a9df1e988c8add22.jpg?resize=300%2C200 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab6016224e624892a9df1e988c8add22.jpg?resize=768%2C512 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/ab6016224e624892a9df1e988c8add22.jpg?resize=1024%2C683 1024w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>河北邢台大贤村洪灾过后摄：摄:Kama Lo/端传媒</p></div>
+<p><strong>埋管线开新路，泄洪河道可以这样用吗？</strong></p>
+<p>今年遭逢罕见的暴雨、通报预警机制又莫名失效，大贤村可以指望的，只剩下邢台市两大泄洪河道之一的七里河了。</p>
+<p>经过10年的治理，七里河已经从垃圾满溢、污水横流的季节性行洪河道，变成在2015年获得国家水利风景区的七里河新区的核心，治理的防洪目标是从不足五年一遇，提升到五十年一遇。但让大贤村始料不及的是，七里河中的洪水就在村口决了堤，漫灌向开发区的多个村庄。</p>
+<p>卫星地图显示，平均宽度有7.1公里的七里河河面，在邻近大贤村的位置突然收窄，远看似乎是到了尽头，河流末端更被分隔成了两个蓄水池。七里河的末端被326省道隔开，省道的另一边，已经不是河，而是出现了建筑物。</p>
+<p>数家已抵达现场的媒体报导都指出，七里河至大贤村口时，河道大幅收窄，北岸堤坝被铲，河道内因为铺设热力管线，而被渣土和热力管严重堵塞，村口的大贤桥桥面有四车道宽，下面有三个涵洞，但涵洞旁边的部分河道因为修热力管道而被占据。</p>
+<p>不仅有热力管道，大贤村口的七里河道上还出现了路基。据多名大贤村村民向“重案组37号”回忆，今年春节后，突然有一家热力公司进驻南边村口，现在南边道路上挖开4米多的沟道，再将挖出来的泥土和路基废料，填埋在七里河，等到沟道挖好，并封闭了原来的道路，七里河的河道里却出现了一条新修的路，而河道在这里从东﹣西向变成了西北﹣东南向，为了联通对岸，新修的道路也变成东北﹣西南向，路基横亘在河道中央。</p>
+<p>大贤村村支书张战歌表示，市里当初没有跟村里沟通热力工程，“（热力工程）这是好事，但一方面妨碍出行时小事，造成洪灾的隐患才是大事。”他说，村民向上反映过，镇和区里都来看过，但还没落实。邢台市市委宣传部常务副部长赵雪峰则在23日晚表示，七里河河道在这里本身就收窄，施工与修天燃气管道没有关系，而大贤村灾情比较严重，是因为大贤村上面的水太急，短时间强进水，转移不及，就进屋了。</p>
+<p>根据《中华人民共和国水法》第三十七条，禁止在河道管理范围内建设妨碍行洪的建筑物、构筑物以及从事影响河势稳定、危害河岸堤防安全和其他妨碍河道行洪的活动。第三十八条规定，在河道管理范围内铺设跨河管道、电缆，应当符合国家规定的防洪标准和其他有关的技术要求，工程建设方案应当依照防洪法的有关规定报经有关水行政主管部门审查同意。</p>
+<p>而根据《中华人民共和国防洪法》第三十三条，在洪泛区、蓄滞洪区内建设非防洪建设项目，应当就洪水对建设项目可能产生的影响和建设项目对防洪可能产生的影响作出评价，编制洪水影响评价报告，提出防御措施。洪水影响评价报告未经有关水行政主管部门审查批准的，建设单位不得开工建设。</p>
+<p>大贤村外七里河道里的这些管线乃至道路建设，是否“影响河势稳定”“妨碍河道行洪”？有关建设是否符合了国家规定的防洪标准？是否依法获批？是否编制过“洪水影响评价报告”？而有关文件和审批，又是否在大贤村里向村民公示过、咨询过？</p>
+<p>2006年年初，邢台市决定全面启动七里河综合治理工程。 10年过去，数十亿的投入让22.5公里的市区内河道以及两岸，成为了景观区，七里河新区因此而成，房地产价格也迅速飙涨，七里河成为了邢台市治污治水、城市建设、促进经济的热点，但当洪水来袭，本应承担泄洪责任的七里河，却让就在它脚边的农村居民承受了不能承受的“灭顶之灾”。</p>
+<p>7月23日晚上10时许，邢台市委市政府举行新闻发布会，市委副书记、市长董晓宇表示，邢台市对这次短时、强降雨，强度之大、来势之猛，预判不足；由于多年来未发生大的洪灾，各级干部抗大洪、抢大险、救大灾的应急能力不足；灾情统计、核实、上报不及时、不准确。他代表邢台市委市政府，向所有遇难者表示沉痛哀悼，向遇难、失踪者亲属和受灾群众，向全社会诚恳道歉，并承诺会根据核查情况，该负什么责任，就负什么责任，该处理什么人，就处理什么人。现场7位邢台市领导干部现场鞠躬。</p>
+<p>但对于这次洪灾中的遇难者、失踪者，尤其是当中的孩子们来说，20日凌晨的黑暗和窒息，恐怕无法因任何道歉、处理和鞠躬而终结。</p>
+<div><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3f8438a77a8f4dcf8c96e83ab31afd66.jpg?resize=600%2C400" alt="河北邢台大贤村洪灾过后，居民和清洁人员打扫街道。摄：Karma Lo/端传媒" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3f8438a77a8f4dcf8c96e83ab31afd66.jpg?w=1080 1080w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3f8438a77a8f4dcf8c96e83ab31afd66.jpg?resize=300%2C200 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3f8438a77a8f4dcf8c96e83ab31afd66.jpg?resize=768%2C512 768w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/3f8438a77a8f4dcf8c96e83ab31afd66.jpg?resize=1024%2C683 1024w" sizes="(max-width: 600px) 100vw, 600px" data-recalc-dims="1"><p>河北邢台大贤村洪灾过后，居民和清洁人员打扫街道。摄：Karma Lo/端传媒</p></div>
+<p><strong>“舆情洪水”，未竟的追问</strong></p>
+<p>这次洪灾在事发超过48小时后才引起舆论注意，但一石激起千层浪，讨论从水利科学蔓延到政府政治，这次生的“舆情洪水”又是怎样形成的？   面对群众的质疑，23日凌晨1点，代表官方口径的“掌中新邢台”公众号发布了一条消息说，“小编下午经过查询邢台市防汛抢险用图发现，大贤村上游根本就没有水库。大贤村被洪水淹没是因为七里河大堤决口所致。事发当日，因停电，没有更好的通讯工具，当地政府工作人员凌晨一点多就开始挨家挨户砸门通知各家各户，所以传言的朱庄水库放水泄洪，隐瞒真相政府不通知村民是不存在的。”</p>
+<p>但这条消息丝毫没有平息舆论，而且充满漏洞。为了验证这个说法是否属实，自媒体和专业媒体开始寻求真相。</p>
+<p>问题主要有以下几点，大贤村上方是否有水库、七里河决堤是否和大贤村有关、有没有泄洪、如果泄洪有没有通知、通知后如何安排撤离。</p>
+<p>首先是官方关于泄洪通知的曝光，7月19日晚间，邢台市防灾办曾经发布了一条通知，“今夜水库放水，涉及下游乡镇，羊范，留村，百泉，孔桥，东汪，大贤及南和乡镇，请相关部门做好防范。 从地图上看，从羊范到南和，就是沿着七里河从西到东的排列，也就是按照水库放水所波及到的先后顺序排列的。”</p>
+<p>邢台市防汛抗旱指挥部于同一日晚间发出的通知，预计7月20日凌晨3时，朱庄水库、临城水库开始提闸泄洪。野沟门水库已于19日17时30分左右提闸放水。</p>
+<p>这些官方信息的曝光，证明泄洪是确实存在的，并且已经发布官方消息。那么为什么大贤村会在20日凌晨1点才挨家挨户拍门通知，造成这么大的人员伤亡？</p>
+<p>23日中午，一篇为《技术分析邢台大贤村被淹你曾有无数机会拯救孩子》，文章用大量的地理图信息，旨在通过当地两个水库、河流和村庄的地理位置，分析从暴雨到水淹大贤村，当中有多少时间和机会疏散逃生。根据时序，先后是暴雨警告、水库漫坝、水流至邢台市区，邢台至大贤村的距离，这当中有十几个小时可以疏塞。哪怕半夜1点挨家挨户通知，仍然有1小时机会疏塞。</p>
+<p>文章指向另一个关键问题，灾难造成的原因和七里河有关，“从18号就发布的暴雨预警，就没人想过七里河的问题？就没人想过上游那么大的来水，怎么排出去的问题？就没人想过，一旦来水超过了龙泉大街的桥面，水流会向哪里去？”</p>
+<p>而此次事件的另一个焦点是官方通知疏散有没有失职？</p>
+<p>在23日中午，自媒体人赵鹏通过微信公众号发表文章《邢台大贤村：失去的12小时》，这篇文章拼凑了所有官方消息，当中补充的一条至关重要的信息是，大贤村下游的南和地区，通过官方微博发布，在7月19日晚间要求相关村镇12点就完成转移。文章质疑，为什么在南和地区上游的大贤村却直到凌晨1点才“挨家挨户通知”。</p>
+<p>评论部分，媒体都在23日做了相应的跟进。 23日早上9时13分，新京报旗下微信公号“沸腾”刊发《邢台受灾，官方说法何以拖在传播链末端》的评论文章，批评官媒反应迟钝，是真相和信息匮乏的原因，造成谣言四起。与此同时发布图文报导──《邢台大贤村遭洪灾！新京报记者今日凌晨探访，一片狼藉 》。</p>
+<p>凤凰评论家发表敬一山的评论《邢台悲剧，掩盖人祸的企图不可饶恕》，文章直指官方在大灾中以控制舆论为优先，权威信息不及时不准确，将会造成大灾的“次生灾害”。澎湃发布社论《邢台决堤：灾情第一，还是舆情第一？ 》都直接拷问政府在处理这起灾难中存在的问题，洪水的预警机制、疏散机制、灾难的通报机制。</p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%AB%AF%E4%BC%A0%E5%AA%92-%E5%86%B3%E5%A0%A4%EF%BC%9F%E6%B3%84%E6%B4%AA%EF%BC%9F%E9%82%A2%E5%8F%B0%E6%B0%B4%E9%9A%BE%E8%83%8C%E5%90%8E%E7%9A%84%E7%81%BE%E6%83%85%E4%B8%8E%E8%88%86%E6%83%85-2/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%83%E9%87%8C%E6%B2%B3/?category=18271" rel="tag">七里河</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%9C%E5%B7%9D%E5%8F%A3%E6%B0%B4%E5%BA%93/?category=18271" rel="tag">东川口水库</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A7%E8%B4%A4%E6%9D%91/?category=18271" rel="tag">大贤村</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%94%BF%E5%BA%9C%E5%B7%A5%E4%BD%9C/?category=18271" rel="tag">政府工作</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9C%89%E5%85%B3%E9%83%A8%E9%97%A8/?category=18271" rel="tag">有关部门</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B4%AA%E7%81%BE/?category=18271" rel="tag">洪灾</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%81%BE%E5%AE%B3/?category=18271" rel="tag">灾害</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%81%BE%E6%83%85/?category=18271" rel="tag">灾情</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E6%83%85/?category=18271" rel="tag">舆情</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%82%A2%E5%8F%B0/?category=18271" rel="tag">邢台</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%98%B2%E6%B1%9B/?category=18271" rel="tag">防汛</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%98%B2%E6%B4%AA/?category=18271" rel="tag">防洪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%98%B2%E7%81%BE/?category=18271" rel="tag">防灾</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 2小时前</small>
+</p><h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB-%E5%9B%BD%E5%AE%B6%E7%BD%91%E4%BF%A1%E5%8A%9E%E6%89%B9157%E4%B8%AA%E4%B8%AD%E5%A4%AE%E9%87%8D%E7%82%B9%E6%96%B0%E9%97%BB%E7%BD%91%E7%AB%99%E5%9C%B0%E6%96%B9/" target="cdt-mirror">澎湃新闻 | 国家网信办批157个中央重点新闻网站地方频道</a>
+</h2>
+<p><p>近日，国家互联网信息办公室依法批准了人民网、新华网等6家中央重点新闻网站157个地方频道的开设申请，相关名单已在中国网信网“互联网新闻信息服务·许可信息”栏目公布。</p>
+<p>据了解，国家网信办自开展中央新闻网站地方频道清理整顿以来，各地一手抓整治、一手抓规范，在依法撤销违规网站地方频道的同时，指导督促符合条件的地方频道主办单位按要求履行了报批手续。目前，中央新闻网站地方频道清理整顿工作已基本完成，为巩固清理整顿成果，打击网站违规设立地方频道开展新闻采访等行为，国家网信办决定公开截至目前已批准的中央新闻网站地方频道名单，接受社会监督。由于中央新闻网站地方频道审批工作仍在继续，国家网信办会及时对名单进行更新。</p>
+<p>国家网信办发言人姜军表示，网站地方频道要加强内部管理，依法依规提供新闻信息服务，自觉接受开设地互联网信息办公室的管理，自觉维护网络媒体良好形象。对于网站地方频道出现的严重违法违规问题，网站总站要承担主体责任。各地网信办要按照属地管理原则，负责对本行政区域内网站地方频道的日常监督管理工作，并负责查处本行政区域内网站地方频道的违法违规行为，依法依规作出处罚决定。</p>
+<p>附 件</p>
+<p>中央新闻网站地方频道名单（截至2016年4月）</p>
+<p>1.人民网（32个）</p>
+<p>北京、天津、河北、山西、内蒙古、辽宁、吉林、黑龙江、上海、江苏、浙江、安徽、福建、江西、山东、河南、湖北、湖南、广东、广西、海南、重庆、四川、贵州、云南、西藏、陕西、甘肃、青海、宁夏、新疆和深圳频道。</p>
+<p>2.新华网（31个）</p>
+<p>北京、天津、河北、山西、内蒙古、辽宁、吉林、黑龙江、上海、江苏、浙江、安徽、福建、江西、山东、河南、湖北、湖南、广东、广西、海南、重庆、四川、贵州、云南、西藏、陕西、甘肃、青海、宁夏、新疆频道。</p>
+<p>3. 国际在线（7个）</p>
+<p>河北、黑龙江、江苏、山东、广东、重庆、陕西频道。</p>
+<p>4.中国日报网（27个）</p>
+<p>北京、天津、河北、山西、辽宁、吉林、黑龙江、上海、江苏、浙江、福建、江西、山东、河南、湖北、湖南、广东、广西、海南、重庆、四川、贵州、云南、西藏、陕西、新疆和深圳频道。</p>
+<p>5.光明网（28个）</p>
+<p>北京、山西、内蒙古、辽宁、吉林、黑龙江、上海、江苏、浙江、安徽、江西、山东、河南、湖北、湖南、广东、广西、海南、重庆、四川、贵州、云南、陕西、甘肃、宁夏和青岛、宁波、深圳频道。</p>
+<p>6.央广网（32个）</p>
+<p>北京、天津、河北、山西、内蒙古、辽宁、吉林、黑龙江、上海、江苏、浙江、安徽、福建、江西、山东、河南、湖北、湖南、广东、广西、海南、四川、贵州、云南、西藏、陕西、甘肃、宁夏、新疆和大连、厦门、深圳频道。</p>
+<p><strong>相关阅读：</strong><a title="Permanent Link to 【真理部】新浪、搜狐、网易、凤凰等网站大量违法违规行为" href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-65/" rel="bookmark">【真理部】新浪、搜狐、网易、凤凰等网站大量违法违规行为</a></p>
+<hr><p><small>© 无可奉告 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%BE%8E%E6%B9%83%E6%96%B0%E9%97%BB-%E5%9B%BD%E5%AE%B6%E7%BD%91%E4%BF%A1%E5%8A%9E%E6%89%B9157%E4%B8%AA%E4%B8%AD%E5%A4%AE%E9%87%8D%E7%82%B9%E6%96%B0%E9%97%BB%E7%BD%91%E7%AB%99%E5%9C%B0%E6%96%B9/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%9B%BD%E6%97%A5%E6%8A%A5/?category=18271" rel="tag">中国日报</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B8%AD%E5%A4%AE/?category=18271" rel="tag">中央</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%92%E8%81%94%E7%BD%91/?category=18271" rel="tag">互联网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%92%E8%81%94%E7%BD%91%E4%BF%A1%E6%81%AF/?category=18271" rel="tag">互联网信息</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E4%BA%BA%E6%B0%91%E7%BD%91/?category=18271" rel="tag">人民网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%85%89%E6%98%8E%E7%BD%91/?category=18271" rel="tag">光明网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%87%A4%E5%87%B0%E7%BD%91/?category=18271" rel="tag">凤凰网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E5%AE%B6%E4%BA%92%E8%81%94%E7%BD%91%E4%BF%A1%E6%81%AF%E5%8A%9E/?category=18271" rel="tag">国家互联网信息办</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9B%BD%E9%99%85%E5%9C%A8%E7%BA%BF/?category=18271" rel="tag">国际在线</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%9C%B0%E6%96%B9%E9%A2%91%E9%81%93/?category=18271" rel="tag">地方频道</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%AE%E5%B9%BF%E7%BD%91/?category=18271" rel="tag">央广网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%90%9C%E7%8B%90/?category=18271" rel="tag">搜狐</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E5%8D%8E%E7%BD%91/?category=18271" rel="tag">新华网</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E6%B5%AA/?category=18271" rel="tag">新浪</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E4%BF%A1%E5%8A%9E/?category=18271" rel="tag">网信办</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E6%98%93/?category=18271" rel="tag">网易</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%BF%9D%E6%B3%95%E8%BF%9D%E8%A7%84/?category=18271" rel="tag">违法违规</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%BF%9D%E8%A7%84%E7%BD%91%E7%AB%99/?category=18271" rel="tag">违规网站</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 3小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%9C%9F%E7%90%86%E9%83%A8%E3%80%91-65/" target="cdt-mirror">【真理部】新浪、搜狐、网易、凤凰等网站大量违法违规行为</a>
 </h2>
 <p><p>日前，北京市网信办对属地新浪、搜狐、网易、凤凰等网站在提供互联网新闻信息服务中存在的大量违法违规行为提出严厉批评，责令网站限期予以整改。</p>
@@ -219,7 +352,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%B0%E6%B9%BE
 Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%B8%BB%E6%9D%83%E4%BA%89%E8%AE%AE/?category=18271" rel="tag">南海主权争议</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BA%89%E7%AB%AF/?category=18271" rel="tag">南海争端</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%B8%85%E6%9C%9D/?category=18271" rel="tag">清朝</a><br>
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
-	<small> ============== 12小时前</small>
+	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%B3%95%E5%B9%BF%EF%BD%9C%E5%80%AA%E8%90%8D%E5%8D%97%E5%8A%A0%E5%B7%9E%E4%B9%B0%E8%B1%AA%E5%8D%8E%E6%88%BF-%E5%B1%8B%E9%87%8C%E4%BA%BA%E6%8E%A9%E5%8F%A3%E8%AF%B4%E4%B8%8D%E6%98%AF%E5%A5%B9%E5%AE%B6/" target="cdt-mirror">法广｜倪萍南加州买豪华房 屋里人掩口说不是她家</a>
 </h2>
@@ -745,193 +878,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%A2%E6%98%B1
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E8%BF%9E%E6%88%91%E6%B4%BB%E5%9C%A8%E4%B8%80%E4%B8%AA%E8%83%BD%E8%AE%A8%E8%AE%BA%E6%97%B6%E4%BA%8B%E7%9A%84%E7%A4%BE%E4%BC%9A/" target="cdt-mirror">【网络民议】连“我活在一个能讨论时事的社会”的错觉都不给</a>
-</h2>
-<p><p>2016年7月22日，一份要求四大门户网站（搜狐、新浪、网易、凤凰）原创新闻栏目全部关闭的通知被网民曝光，另有部分网站栏目被要求清理所有时政内容。截至发稿时，通知中提及的搜狐《新闻当事人》《弧度》《点击今日》、新浪《新闻极客》、凤凰《严肃报道》栏目页面均已无法打开。</p>
-<blockquote><p><strong>相关阅读</strong>：<a href="http://chinadigitaltimes.net/chinese/2016/07/%E9%97%A8%E6%88%B7%E7%BD%91%E7%AB%99%E5%8E%9F%E5%88%9B%E6%96%B0%E9%97%BB%E6%A0%8F%E7%9B%AE%E7%96%91%E8%A2%AB%E8%A6%81%E6%B1%82%E5%85%A8%E9%83%A8%E5%85%B3%E9%97%AD/" target="_blank">门户网站原创新闻栏目疑被要求全部关闭</a></p></blockquote>
-<div><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E7%BB%9D%E5%AF%B9%E5%BF%A0%E8%AF%9A2-e1469260402682.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E7%BB%9D%E5%AF%B9%E5%BF%A0%E8%AF%9A2-e1469260402682.jpg?resize=375%2C520" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/绝对忠诚2-e1469260402682.jpg?w=616 616w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/绝对忠诚2-e1469260402682.jpg?resize=216%2C300 216w" sizes="(max-width: 375px) 100vw, 375px" data-recalc-dims="1"></a><p><span>网络图片</span></p></div>
-<p><strong>以下评论由数字时代编辑收集自新浪微博：</strong></p>
-<p>@我是你认识的王小能:不用再问“为什么看不到信息准确内容翔实的深度报道”了，因为#那啥控制舆论# 悲观地想，以后任何一次社会事件都将是这样循环：草根求救（很快被删）->侥幸存活的信息被指为谣言->转发的人多了盖不住->官方开始出数据（被民众质疑）->继续在删帖、信息污染、互相对骂中打转。</p>
-<p>@廖伟棠:喪鐘為所有人而鳴</p>
-<p><a href="http://weibo.com/n/%E9%A1%BE%E6%89%AF%E6%B7%A1?from=feed&loc=at" target="_blank">@顾扯淡</a>:昨天下午去就看到说要关了，和大水无关，关的理由很那啥⋯</p>
-<p><a href="http://weibo.com/3786636105" target="_blank">@desnudate_</a>：是谁在控制舆论？小粉红们的脸肿不肿？<img title="[蜡烛]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/d9/lazhuv2_org.gif" alt="[蜡烛]" data-recalc-dims="1"></p>
-<p>@绿包裹创始人孔令中：罢黜百家，唯剩正能量。</p>
-<p>@猹右卫门:回复@SLASHlight:我觉得现在生活在一个魔幻现实主义的作品里。强国第一个拿到文学诺贝尔奖的作家是魔幻现实主义真的心服口服，魔幻现实主义代表强国！</p>
-<p><strong>@Danny_Antares:……精确击杀了四大门户所有值得一看的内容</strong></p>
-<p>@usako_yuki:网易回声就是原来的另一面吧。你国。对屁民真的是连“我活在一个能讨论时事的社会”的错觉都不给啊。</p>
-<p>@Nachklang:哈小粉红不是说敝国是资本控制媒体吗，老大哥马上教你做人叻</p>
-<p>@SLASHlight:小粉红会说关的好，这就是资本控制的媒体！团团真棒！真·盛如愿</p>
-<p>@suniuz：温水煮青蛙 我再也不揶揄土耳其了</p>
-<p><strong>@大师姊：不谈时事，只谈勃列日涅夫治下的苏联</strong></p>
-<p>@不务正业微博:这是一个哑吧时代！！</p>
-<p>@西眠冬眠：想起前几天土耳其自导自演的大清洗……</p>
-<p><strong>@润物无声Leslie：民不“聊”生</strong></p>
-<p>@老张呢：同一个世界，同一个声音</p>
-<p>@琬碗：既然这样搞，为嘛要开放互联网？？</p>
-<p>@Fernando也惊呆了:赵薇以及其背后的势力太强大了，求@共青团中央 主持公道</p>
-<p>@七波辉男孩：赵薇，你不要太过分！</p>
-<p>@小僧法号百度：小燕子太厉害了，大青果药丸</p>
-<blockquote><p>@流浪5427：图片评论<br><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?resize=220%2C220" alt="69edfd07jw1f63jd5970oj206406474c" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?w=220 220w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?resize=150%2C150 150w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/69edfd07jw1f63jd5970oj206406474c.jpg?resize=70%2C70 70w" sizes="(max-width: 220px) 100vw, 220px" data-recalc-dims="1"></a></p></blockquote>
-<p>@反斗猴高梗梗梗：王上，公鸡都已经杀光了，放心！</p>
-<p>@春咲小紅：删帖治国</p>
-<p>@qjz5001:不学他老子，学老毛。</p>
-<p>@一个人火锅：希望小粉红在家被冲走的时候，喊一声：看到祖国这么流氓我就放心呢。</p>
-<p><a href="http://weibo.com/baosizaishi" target="_blank">@褒姒再世</a><i title="微博达人"></i>：我守着中央十三套看了两个小时了，都没有邢台的消息<img title="[哼]" src="https://i0.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/49/hatea_org.gif" alt="[哼]" data-recalc-dims="1"></p>
-<p>@楚人张十九：防民之口，甚于防川。眼下已经展示了防川成果了</p>
-<p>@霜-默：精力也都花在堵民众的口，哪有精力去堵洪水呢</p>
-<p><a href="http://weibo.com/n/%E5%8F%88%E4%BA%8C%E5%8F%88%E5%8D%81%E4%B8%89?from=feed&loc=at" target="_blank">@又二又十三</a>:“这个国家总会越来越好的，未来一定会慢慢推进言论自由、放开民意表达……对岸不也是从戒严时期过来的么”——我一直坚信着这一点，然而就在这半个月我动摇了，现状让我看不到希望<img title="[拜拜]" src="https://i1.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/70/88_org.gif" alt="[拜拜]" data-recalc-dims="1"></p>
-<p><a href="http://weibo.com/n/Tamed%E6%96%87%E9%9D%92?from=feed&loc=at" target="_blank">@Tamed文青</a>:这么说起来，端传媒那个“端”字还真是别有深意了<img title="[挖鼻]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]" data-recalc-dims="1"><img title="[挖鼻]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/0b/wabi_org.gif" alt="[挖鼻]" data-recalc-dims="1"></p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E3%80%90%E7%BD%91%E7%BB%9C%E6%B0%91%E8%AE%AE%E3%80%91%E8%BF%9E%E6%88%91%E6%B4%BB%E5%9C%A8%E4%B8%80%E4%B8%AA%E8%83%BD%E8%AE%A8%E8%AE%BA%E6%97%B6%E4%BA%8B%E7%9A%84%E7%A4%BE%E4%BC%9A/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/?category=18271" rel="tag">新闻自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E4%BF%A1%E5%8A%9E/?category=18271" rel="tag">网信办</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%88%86%E8%AE%BA%E6%8E%A7%E5%88%B6/?category=18271" rel="tag">舆论控制</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1/?category=18271" rel="tag">言论自由</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%97%A8%E6%88%B7%E7%BD%91%E7%AB%99%E5%8E%9F%E5%88%9B%E6%96%B0%E9%97%BB%E6%A0%8F%E7%9B%AE%E7%96%91%E8%A2%AB%E8%A6%81%E6%B1%82%E5%85%A8%E9%83%A8%E5%85%B3%E9%97%AD/" target="cdt-mirror">门户网站原创新闻栏目疑被要求全部关闭</a>
-</h2>
-<p><blockquote><p><a href="http://weibo.com/linsantu" target="_blank">linsantu</a>：刚应邀做完节目，睡个觉起来整个栏目都被端了<img title="[衰]" src="https://i2.wp.com/img.t.sinajs.cn/t4/appstyle/expression/ext/normal/af/cry.gif" alt="[衰]" data-recalc-dims="1"></p></blockquote>
-<p><a href="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg"><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?resize=450%2C275" alt="68cd22cbjw1f630bse3o0j20e608oaan" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?w=510 510w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?resize=300%2C184 300w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/68cd22cbjw1f630bse3o0j20e608oaan.jpg?resize=80%2C48 80w" sizes="(max-width: 450px) 100vw, 450px" data-recalc-dims="1"></a></p>
-<blockquote><p>搜狐 新闻当事人 弧度 点击今日<br>
-新浪 新闻极客<br>
-网易 回声 路标<br>
-凤凰 严肃报道<br>
-以上原创栏目要求全部关闭，今天下班前给反馈。另外，新浪的新浪直播间，网易的新闻学院，被要求清理所有时政内容。</p></blockquote>
-<p><strong><a href="http://www.solidot.org/story?sid=49047" target="_blank">极客资讯｜门户网站的多个栏目被关闭</a></strong></p>
-<blockquote><p>中国门户网站的多个栏目被关闭：凤凰网的<a href="http://news.ifeng.com/listpage/71094/1/list.shtml" target="_blank">严肃新闻栏目</a>返回404错误，但该栏目的新闻并没有删除；新浪的<a href="http://news.sina.com.cn/xz/" target="_blank">新闻极客栏目</a>返回404错误，点击缓存链接显示其中的新闻也没有删除；搜狐的新闻当事人<a href="http://news.sohu.com/newsmaker_1/" target="_blank">返回404错误</a>，另一个<a href="http://news.sohu.com/dianjijinri/" target="_blank">点击今日</a>也返回404错误…这些栏目遭到关闭的原因未知。</p></blockquote>
-<p><a href="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%87%A4%E5%87%B0.jpg"><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/%E5%87%A4%E5%87%B0.jpg?resize=550%2C235" alt="凤凰" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?w=3302 3302w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?resize=300%2C128 300w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?resize=768%2C328 768w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?resize=1024%2C438 1024w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?w=2000 2000w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/凤凰.jpg?w=3000 3000w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></a></p>
-<p><strong>2015年11月，国家网信办曾宣布所有商业网站均不具有新闻信息采编权，<a href="http://www.bjnews.com.cn/news/2015/11/06/383264.html" target="_blank">商业网站采访行为将被叫停</a>：</strong></p>
-<blockquote><p>记者从国家网信办了解到，<strong>商业网站不具有新闻信息采编权，暂时不考虑在商业网站核发新闻记者证。</strong>国家网信办正着手建立网络新闻信息从业人员职业资格准入制度。</p>
-<p>国家网信办一位相关负责人表示，待相关政策出台以及相关制度建立之后，商业网站的自主采访行为将会被叫停。在要求新闻网站“持证采访”的同时，国家网信办等主管部门也将加大对“无证采访”行为的查处和规范。</p>
-<p>据悉，商业网站属于二类资质新闻网站。根据《互联网新闻信息服务管理规定》，二类资质新闻网站的定义为“非新闻单位设立的转载新闻信息、提供时政类电子公告单位、向公众发送时政类通讯信息的互联网新闻信息服务单位。”<strong>这意味着，商业网站只可转载，不可进行采访工作。</strong></p>
-<p>11月6日，594名来自14家中央重点新闻网站的记者获得颁发首批新闻网站记者证。[…]</p>
-<p>此外，记者从国家网信办获悉，我国将建立网络媒体不良从业人员黑名单。</p></blockquote>
-<p><strong>附首批“领证”新闻网站<a href="http://wap.eastday.com/node2/node3/n4/u1ai537715_t71.html" target="_blank">名单</a>：</strong></p>
-<blockquote><p>14家中央主要新闻网站：人民网、新华网、中国网、国际在线、中国日报网、中国网络电视台、中国青年网、中国经济网、中国台湾网、中国西藏网、光明网、中国广播网、中国新闻网、中青在线。</p></blockquote>
-<p><strong>附国家网信办公布可供网站转载新闻的新闻单位<a href="http://www.cac.gov.cn/2015-05/05/c_1115179188.htm" target="_blank">名单</a>：</strong><br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?resize=375%2C871" alt="1115179188_14327766840381n" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?w=687 687w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?resize=129%2C300 129w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14327766840381n.jpg?resize=441%2C1024 441w" sizes="(max-width: 375px) 100vw, 375px" data-recalc-dims="1"></a><br><a href="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg"><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?resize=375%2C944" alt="1115179188_14401446188501n" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?w=690 690w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?resize=119%2C300 119w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/1115179188_14401446188501n.jpg?resize=407%2C1024 407w" sizes="(max-width: 375px) 100vw, 375px" data-recalc-dims="1"></a></p>
-<hr><p><small>© Sandra Fu for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E9%97%A8%E6%88%B7%E7%BD%91%E7%AB%99%E5%8E%9F%E5%88%9B%E6%96%B0%E9%97%BB%E6%A0%8F%E7%9B%AE%E7%96%91%E8%A2%AB%E8%A6%81%E6%B1%82%E5%85%A8%E9%83%A8%E5%85%B3%E9%97%AD/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%A0%E7%A6%81%E8%AF%84/?category=18271" rel="tag">习禁评</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AA%92%E4%BD%93%E5%A7%93%E5%85%9A/?category=18271" rel="tag">媒体姓党</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%AE%98%E5%AA%92%E5%96%89%E8%88%8C/?category=18271" rel="tag">官媒喉舌</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E5%AE%A1%E6%9F%A5/?category=18271" rel="tag">新闻审查</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%B0%E9%97%BB%E8%87%AA%E7%94%B1/?category=18271" rel="tag">新闻自由</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%BD%91%E4%BF%A1%E5%8A%9E/?category=18271" rel="tag">网信办</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99%E4%B8%89%E7%B3%8A%E6%B6%82%EF%BC%9A/" target="cdt-mirror">新浪博客｜端木赐香三糊涂：这届义和团也不行</a>
-</h2>
-<p><p>温故知新系列05</p>
-<p><span><b>第一，造谣功能不行</b></span></p>
-<p><span>前清义和团是这样造洋鬼子谣的：“拐骗男女幼童，取其精髓制造丸药”；“童子割肾，妇女切乳，剜眼取胎，婴孩同煮”；“哄入伊教，吃了迷药，与伊同睡，采阴补阳”；“子淫其母，兄淫其妹，父奸其女，翁奸其媳”。更牛逼的是，还有化学数据，说洋鬼配以中国人的眼睛，可以在一百斤铅中煎出八斤白银来。</span></p>
-<p><span>后清是这样造的：一切都是美帝的阴谋，苹果手机、麦当姥快餐，甚至赵薇事件，都是美国甚至共济会的阴谋……我靠，那三聚晴氨、地沟油是不是美帝阴谋哩？</span></p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f603zsmykwj20hs0jyaax.jpg?resize=550%2C617" alt="703ed656jw1f603zsmykwj20hs0jyaax" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f603zsmykwj20hs0jyaax.jpg?w=640 640w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f603zsmykwj20hs0jyaax.jpg?resize=267%2C300 267w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p><span><b>第二，口活不行</b></span></p>
-<p><span>义和团转发各种爱国口水帖，简称口淫，或曰口炮。但水平太次郎，口活远不如前清。</span></p>
-<p><span>前清有一则《全粤义士义民公檄》，中心内容是：二百年来，蛮夷国家皆沾我风化，独出了个英吉利，“其主忽女忽男，其人若禽若兽”，听说他们要开咱特区，占咱海口，痛啊，“华夷未可杂居，人畜不堪共处”，与英夷不共戴天，才算有“血气”，如与英夷共土，那叫“全无心肝”，俺们百姓“踊跃同袍，子弟悉成劲旅；婉娈如玉，妇女亦能谈兵”。“此檄贴后，士民商贾，各宜守护。倘有私揭，即系汉奸。见者即拏获送至明伦堂，鸣鼓齐众，交官严办。凡读此文而奋感者，即优隶亦为忠义；如阅此檄而阻挠者，虽缙绅亦为贼子。务各自爱为望。此板存明伦堂，大字板刷即传递本省，小字板刷即传递各省。所望各省士民效尤，沿海者可防诸夷海匪，而内省亦可防不法之徒，切勿观望是幸。”</span></p>
-<p><span>这帖甚好。第一，删人家帖子，你就是汉奸，朝阳区群众有权拿获你并送官法办！第二，读了我帖子就高潮的，哪怕你是暗摸小姐、戏园戏子、保姆家丁，您老也算是忠义人士！第三，读了我帖不但不高潮还阻挠别人高潮者，虽是绅士也是贼子。第四，大家都随我们传发，并张贴粉红表情包，夷人海匪并不法之徒，一扫光！第五，望各位一定要自爱——你不自爱，看我们怎么作践你，骂你汉奸卖贼！</span></p>
-<p><span>我们再来看后清的一则揭帖：“请大家5月13号一定别进影院，大家一起为《贞子》票房为零，做努力！ 中国人拍的《金陵十三钗》在日本小鬼子票房为零。小日本拍的《贞子》3D将于5月12日在中国大陆上映。而5月12日即是南京大屠杀纪念日，谁的群多，转一下，日本人说中国人是垃圾，不团结，今天腾讯公司和日本人打赌，如果在两周内转发超过两百万个群的话，日本人就是垃圾。爱国的就转发（是中国人就转，是懦夫的可以不转）。发５个群。你就会连升４级，我们都试了，真的有1000币，发完十秒钟看看你的头像。”</span></p>
-<p><span>怎么样？弱智升级了吧？拜托千万不要搞数据，一搞数据就露馅。第一，转五个群之后，是自己傻逼升格4级，还是增加1000大傻币？第二，南京大屠杀纪念日是12月13日而不是5月12日。5月12日汶川大地震遇难同胞纪念日。第三，《金陵十三钗》根本就没有在日本上映，《金陵十三钗》的海外发行由英国的发行公司负责，只在美国的部分城市上映过。第四，小日本拍的《贞子》3D于5月12日在日本首映而不是你们中国。它是一个超级惊悚的恐怖鬼片，根本没有往你中国发行！第五，腾讯公司什么时候和日本人打这赌了？是你傻比，还是腾讯的那位小马哥傻比？</span></p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60400trrnj20k00zktb4.jpg?resize=550%2C978" alt="703ed656jw1f60400trrnj20k00zktb4" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60400trrnj20k00zktb4.jpg?w=720 720w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60400trrnj20k00zktb4.jpg?resize=169%2C300 169w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60400trrnj20k00zktb4.jpg?resize=576%2C1024 576w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p><span><b>第三，饥饿后遗症幻觉不行</b></span></p>
-<p><span>前清义和团的饥饿后遗症幻觉主要表现在：一个馒头会生诸多馒头，一个沙锅永远吃不完——他们前面还有更牛逼的前辈。18世纪山东的王伦发明清水教，直接不吃饭了：每日只喝清水。练得十天不用吃饭为“小功”，练得八十一天不吃饭为“大功”，人称“清水教”。</span></p>
-<p><span>后清义和团：坚决不吃啃德鸡，不吃麦当姥。别人吃，我就围观并且负责流浑浊的口水——连一口清水都流不出来。如果不喊抵制美货，大唱三聚晴氨我的爱、地沟油呵最炫民族风，也算牛逼！</span></p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f6040fdv45j20g40db0vb.jpg?resize=549%2C453" alt="703ed656jw1f6040fdv45j20g40db0vb" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f6040fdv45j20g40db0vb.jpg?w=580 580w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f6040fdv45j20g40db0vb.jpg?resize=300%2C248 300w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"></p>
-<p><span><b>第四，战术不行</b></span></p>
-<p><span>前清义和团的主要战术有：遁地、刀枪不入、闭住枪炮、呼风唤雨、飞檐走壁、意念灭火。比如大哥大张德成就会悟空的分身术，丢下躯壳，能跑到洋人的阵地上偷大炮零件。他还会悟空的@术，带一批人在镇外绕行三圈，用杖画地，一圈是土城，一圈是铁城，一圈是铜城。有了这三圈，洋人来了无法穿过。</span></p>
-<p><span>后清能说得出口的，只有张将军的海带战术。就是不知道这些海带缠绕美国军舰的时候，是缠三圈，还是缠六圈？</span></p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f6040pcsivj20k00zkq4q.jpg?resize=550%2C977" alt="703ed656jw1f6040pcsivj20k00zkq4q" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f6040pcsivj20k00zkq4q.jpg?w=720 720w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f6040pcsivj20k00zkq4q.jpg?resize=169%2C300 169w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f6040pcsivj20k00zkq4q.jpg?resize=576%2C1024 576w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p><span><b>第五，外援不行</b></span></p>
-<p><span>前清义和团请的外援都是神仙：“天灵灵，地灵灵，奉请祖师来显灵。一请唐僧猪八戒，二请沙僧孙悟空，三请二郎来显圣，四请马超黄汉升，五请济颠我佛祖，六请江湖柳树精，七请飞标黄三太，八请前朝冷如冰，九请华佗来治病，十请托塔天王金吒、木吒、哪吒三太子，率领天上十万兵……”</span></p>
-<p><span>后清义和团请的外援都是傻比小丐，比如金三胖，比如柬埔寨六亿点赞。当然了，没有外援，有内部人肉包子，比如纪大人的十亿中国肉弹！</span></p>
-<p><span><b>第六，娘子军不行</b></span></p>
-<p><span>前清义和团的娘子军，有“红灯照”、“黑灯照”以及“沙锅照”。红灯照是由处女也就是少女组成的，黑灯照是由结过婚的非处女，也就是妇女组成的，而沙锅照最神，由不清不白的寡妇们组成，威力最大，什么邪的都不怕。当然，最神的是黄莲圣母，乃天津卫渔船上的下级妓女林黑儿小姐。正因为是妓，在义和团神汉眼里，下体最不洁，以毒攻毒，以邪制邪，一逼出场，就能蔽住鬼子的枪炮——义和团前辈、18世纪山东好汉王伦起义攻打临清城时，用的战术是“千手挡万手遮，青龙白虎来护着；求天天助，求地地灵；枪炮不过火，何人敢挡我”。临清政府守军“呼妓女上城，解其亵衣，以阴对之”。当然，光用“阴”对着也不行，得跟明星演唱会似的，互动起来，所以城头的妓或坐或站，披头散发，赤身裸体，向城垛外撒尿，扔出带有经血的污物等。</span></p>
-<p><span>后清的就不行了。网上发现几个姑娘，解其亵衣，以阴夹刀出街了，举牌曰：请文明爱国，请理性抗日！我们香帮的帮友围观后评价曰：这个我们喜欢，身材不错。你们文明站台，我们理性围观。就是还缺点尿料哈。</span></p>
-<p><span>有一个叫雨奶奶的小姐，发出了战帖：“要是真的打起来了，我就在我逼里下毒，然后去美国做鸡，一逼毒死美国佬。”</span></p>
-<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60410g86mj20i20nvtal.jpg?resize=549%2C726" alt="703ed656jw1f60410g86mj20i20nvtal" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60410g86mj20i20nvtal.jpg?w=650 650w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60410g86mj20i20nvtal.jpg?resize=227%2C300 227w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"></p>
-<p><span>明显不如黄连圣母。人家虽然也是做鸡且是低级鸡出身，但一做了爱国贼，身价培增，出门得由八个壮汉抬着，拳民排开仪仗护随。人家不用上逼，更不用逼里下毒，身体不动而元神出窍就将洋人大炮上的螺丝拧下来了让大炮眨眼成废物，而你却得亲自去给美国佬口交——逼里下毒了，秘密武器公开了，美国佬肯定要防火防盗防中国爱国逼了。另外，同样是鸡，人家临清守军雇用的，仅是站在城墙上亮个逼，逼口对着大炮，或者朝洋枪洋炮的方向尿一泡。根本不用亲自跑到美国。马楠那个著名的反美马桶，不但逼里下毒，马桶里都下毒了，结果不但没有毒死美国佬，还给美国佬生了俩杂种。对粉红娘子军团来讲，赔了女人又折逼。损失也有些太大了吧？</span></p>
-<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60419vi6hj20ku0lyq3t.jpg?resize=550%2C580" alt="703ed656jw1f60419vi6hj20ku0lyq3t" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60419vi6hj20ku0lyq3t.jpg?w=750 750w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/703ed656jw1f60419vi6hj20ku0lyq3t.jpg?resize=285%2C300 285w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
-<p><span>不过，虽然义和团不行，但围观的群众行。凤凰评论家熊志撰了一篇文，无人认领的爱国流氓。看标题您就知道知道了，义和团现在段位太低，主子都不好意思认领他们了，这让我想起周老师那篇丧家的啥啥家的乏走狗。而且昨天<a href="http://chinadigitaltimes.net/chinese/2016/07/%E6%8A%B5%E5%88%B6%E8%82%AF%E5%BE%B7%E5%9F%BA-%E4%B9%89%E6%AD%A3%E8%AF%8D%E4%B8%A5%E5%9B%B4%E8%A7%82%E5%8D%96%E5%9B%BD%E8%B4%BC%E8%AD%A6%E5%AF%9F/">一则东北大妈武威的视频</a>在网上流传，说的是大妈扯着横幅在街上抗美帝，警察叔叔却不让，给她们扯走了，急得东北大妈追着骂警察叔叔汉奸。他们不理解的是，爱国怎么犯法？爱国这么保险保脸的事，怎么都不让干了。我们群里东北一爷们看了这视频后，评价曰：难不成扶清灭洋，要被义和团变成反清灭洋乎？</span></p>
-<div>
-<div><strong>评论</strong> <span></span></div>
-</div>
-<ul><li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/2169563312">稻田明月</a></span></p>
-<div>老义和团骂新义和团：丢我的脸</div>
-<p><span>7月20日 09:30</span><span><cite></cite><cite></cite><a><cite>回复(1)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/1778293270">大爱无疆</a></span></p>
-<div>主子不是不好意思认领，只是还不想认领而已，有需要时会认领的，不要高估主子的脸皮哈哈</div>
-<p><span>7月20日 09:38</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/1778293270">大爱无疆</a></span></p>
-<div>毕竟义和团用的顺手，像痰盂，尿急了找不到好马桶也是可以用用，用完扔点就是，连水都不用冲。</div>
-<p><span>7月20日 09:39</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/2494350970">陈建跃</a></span></p>
-<div>佳作欣赏，问候朋友！</div>
-<p><span>7月20日 09:58</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/1432095007">ccdd</a></span></p>
-<div>哈~~~这都是什么事呀~太搞笑啦~~~~或许~就是接机找茬弄点动静吧~总不搞运动憋得慌~美国正选举~咱总也没个选举的日子~找机会运动一下子~~~~~~~~~</div>
-<p><span>7月20日 12:44</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/1843835587">木子tianmall</a></span></p>
-<div>不知总书记看到这些新义和团的爱国表现会是怎样的心情？我算是心里凉到家了！</div>
-<p><span>7月20日 15:22</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/2551841202">a123林中听雨</a></span></p>
-<div>夜壶</div>
-<p><span>7月20日 15:29</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/1713549067">天朝一丐</a></span></p>
-<div>这届义和团有个正儿八经的名字没有？是“五毛”“毛粉”还是啥滴？不过有一点是明显看得出来的，就是从义和拳到红卫兵到这届，其“斗争精神”即卖命劲头是一辈不如一辈啦，本来种儿就不咋滴，结果还严重退化，唉</div>
-<p><span>7月20日 21:12</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/1142418342">杨俊国</a></span></p>
-<div>读完，已经不知道说什么好，只能说，这是一片奇葩的土地。</div>
-<p><span>7月21日 08:22</span><span><cite></cite><cite></cite><a><cite>回复(0)</cite></a></span></p>
-</div>
-</li>
-<li>
-<div>
-<p><span><a href="http://blog.sina.com.cn/u/5889760076">枫2008坤</a></span></p>
-<div>你是不是想说中国人得玩完？</div>
-<p><span>7月21日 11:04</span></p>
-</div>
-</li>
-</ul><hr><p><small>© 先存后转 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E6%96%B0%E6%B5%AA%E5%8D%9A%E5%AE%A2%EF%BD%9C%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99%E4%B8%89%E7%B3%8A%E6%B6%82%EF%BC%9A/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%92%8C%E5%9B%A2/?category=18271" rel="tag">义和团</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%97%E6%B5%B7%E4%BB%B2%E8%A3%81/?category=18271" rel="tag">南海仲裁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%88%B1%E5%9B%BD%E8%B4%BC%E7%B2%BE%E9%80%89/?category=18271" rel="tag">爱国贼精选</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E7%AB%AF%E6%9C%A8%E8%B5%90%E9%A6%99%E4%B8%89%E7%B3%8A%E6%B6%82/?category=18271" rel="tag">端木赐香三糊涂</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 2天前</small>
 </p>
 <table>
     <tr>
@@ -943,7 +889,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%92%8C
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -953,5 +899,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E4%B9%89%E5%92%8C
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/><a href="https://d33nkrvz012k0m.cloudfront.net">https://d33nkrvz012k0m.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://db4ntzw9weua3.cloudfront.net">https://db4ntzw9weua3.cloudfront.net</a><br/></td>    </tr>
 </table>
