@@ -64,7 +64,7 @@
 
 </p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVdj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国多家网站被责令关闭新闻栏目</a>
 </h2>
@@ -129,7 +129,7 @@
 
 </p>
 <p>
-	<small> ============== 21分钟前</small>
+	<small> ============== 26分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安斯巴赫爆炸或有极端伊斯兰主义背景</a>
 </h2>
@@ -245,7 +245,7 @@ rechts
 <i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVHp?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">东盟发联合声明 避谈南海仲裁</a>
 </h2>
