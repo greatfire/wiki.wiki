@@ -38,13 +38,13 @@
 </h2>
 <p>强降雨造成河北多地严重受灾，至少一百多人遇难。政府在洪水高峰期几天后才公布受灾情况和伤亡人数，洪水预警是否及时、水库泄洪前是否通知民众也遭质疑。                Xiao Yijiu/Xinhua, via Associated Press                湖北省沙洋县高阳镇，房屋和田地被洪水部分淹没。                香港——官方媒体报道，过去一周，中国北方的多场强降雨造成了大范围的洪灾。在其中一个省，洪水冲垮堤坝，造成至少72人死亡。（根据官方周日的最新通报，河北省因洪水死亡人数已上升至130人——编注。）据《新京报》报道，周六当天，河北省工业城市...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/germany-explosion/" target="nyt-mirror">德国南部城市发生爆炸，1死10伤</a>
 </h2>
 <p>安森巴赫市一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。官方怀疑这可能是一起炸弹袭击。                Daniel Karmann/European Pressphoto Agency                德国安森巴赫市，周日晚间的爆炸发生后，警察在现场警戒。                据美联社报道，德国南部城市安森巴赫市警方周日晚间发表声明，称当地一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。警方的简短声明没有透露其他详细信息。据德意志通讯社报道，当地正在举办的露天音乐节有约2500名观众，...</p>
 <p>
-	<small> ============== 6小时前</small>
+	<small> ============== 7小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满特朗普崛起，布隆伯格选择支持希拉里</a>
 </h2>
