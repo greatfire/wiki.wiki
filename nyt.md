@@ -28,17 +28,23 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少15人死</a>
+</h2>
+<p>根据日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一间残疾人服务中心持刀袭击人群，至少已造成15人遇难。                Kyodo, via Reuters                周二早晨，相模原市一家残疾人服务处外的警察。                东京——根据日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一间残疾人服务中心持刀袭击人群，至少已造成15人遇难。报道称，26岁的植松聪(Satoshi Uematsu)在凌晨2:30分实施了暴行。事发相模原市，是位于东京以西车程一小时的小城。45人被报告受伤。袭击发生后半小时，植松前往警察局自首...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">中国的一场革命性考古发现</a>
 </h2>
 <p>过去20年间，中国出土了一批战国竹简，这批文献不仅挑战了史学界的种种定论，还让我们看到当年的思想者并不认同今天被共产党拿来为其执政辩护的“天命说”。                Courtesy of Tsinghua University                 带有人形图案的占卜表来自筮法。它发表于《清华大学藏战国竹简》（肆）。                本文最初发表于《纽约书评》(The New York Review of Books)。纽约时报中文网翻译、发表此文，获得了《纽约书评》的授权。在北京准备举办2008年奥运会的时候，香港发生了一起小小的戏剧性事件。时间再往前...</p>
 <p>
-	<small> ============== 18分钟前</small>
+	<small> ============== 23分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/democratic-national-convention/" target="nyt-mirror">民主党全国大会开幕日3大看点</a>
 </h2>
 <p>最新的邮件泄露事件暴露了民主党内部的裂痕；桑德斯还有最后一次机会面向全国宣扬他的政治主张；米歇尔·奥巴马亮相，开启从奥巴马到克林顿的过渡。                Scott McIntyre for The New York Times                周六，希拉里·克林顿和参议院蒂姆·凯恩在迈阿密的一场竞选活动上。                                    Al Drago/The New York Times                    上周，米歇尔·奥巴马在华盛顿讲话。                    费城——民主党全国代...</p>
 <p>
-	<small> ============== 22分钟前</small>
+	<small> ============== 27分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/debbie-wasserman-schultz-dnc-wikileaks-emails/" target="nyt-mirror">泄露邮件显示桑德斯被“黑”，民主党高层辞职</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满特朗普崛起，布隆伯格选择支持希拉里</a>
 </h2>
 <p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/rio-russia-ban-doping/" target="nyt-mirror">国际奥委会要求俄罗斯运动员自证清白</a>
-</h2>
-<p>国际奥委会认为所有俄罗斯运动员都受到兴奋剂体系的影响，除非能证明自己的清白，否则不得参加里约奥运会。但很多体育联合会可能很难进行审核，多数俄运动员仍有望参赛。                Laurence Griffiths/Getty Images                俄罗斯举重运动员阿普蒂·阿乌卡多夫(Apti Aukhadov)在2012年的伦敦奥运会上夺得银牌。俄罗斯运动员在最近几届奥运会上赢得的奖牌受到了质疑。                国际奥林匹克官员周日表示，俄罗斯所有运动员都受到了由国家主导的兴奋剂体系的影响，除非能让各体育联合会相信他们的清白，否则不得参加里约...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
