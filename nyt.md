@@ -112,6 +112,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满特���普崛起，布隆伯格选择支持希拉里</a>
+</h2>
+<p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满���朗普崛起，布隆伯格选择支持希拉里</a>
 </h2>
 <p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/tim-kaine-hillary-clinton-vice-president/" target="nyt-mirror">希拉里选择“摇摆州”参议员凯恩作为竞选搭档</a>
 </h2>
 <p>蒂姆·凯恩来自“摇摆州”弗吉尼亚，出身工人阶级，可以说流利的西班牙语。希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率。                Doug Mills/The New York Times                上周，希拉里和凯恩一起在弗吉尼亚州举办竞选活动。                希拉里·克林顿(Hillary Clinton)周五宣布，提名弗吉尼亚州参议员蒂姆·凯恩(Tim Kaine)作为自己的竞选搭档。弗吉尼亚是一个“摇摆州”，凯恩则出身工人阶级，可以说流利的西班牙语，希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率...</p>
-<p>
-	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/munich-mall/" target="nyt-mirror">德国慕尼黑枪案：凶手杀9���后自杀</a>
-</h2>
-<p>另有至少21人受伤。袭击发生在巴伐利亚州最大的购物中心外，公共交通曾被中断，慕尼黑一度陷入恐慌和瘫痪。枪案加剧了目前德国和欧洲的紧张局势。                Joerg Koch/Getty Images                                周五晚间，在德国慕尼黑一家购物中心外发生枪击事件，造成10人死亡，至少21人受伤。事发后警察最初认为有多达3名枪手，为此他们展开了大规模搜索，一度导致德国第三大城市陷入瘫痪。周六早上，警察表示袭击很可能是由一名独立枪手进行的，他的尸体被发现在距离购物中心不到一英里的地方。官员称他朝自己头部开了一枪，死于自杀。他的身份目...</p>
 <p>
 	<small> ============== 3天前</small>
 </p>
