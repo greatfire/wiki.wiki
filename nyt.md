@@ -28,125 +28,125 @@
             </tr>
 </table>
 <h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/nicholas-kristof-china-tiananmen-times-insider/" target="nyt-mirror">纪思道：天安门事���和我的道德困境</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160725/china-flooding-rains-hebei/" target="nyt-mirror">中国北方洪灾死伤惨重，政府应对再遭质疑</a>
 </h2>
-<p>1989年，纪思道和妻子伍洁芳遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。多年后，面对现场听众，纪思道回顾了他的痛苦决定。1989年，《纽约时报》北京分社社长纪思道(Nicholas Kristof)和同为时报记者的妻子伍洁芳(Sheryl WuDunn)遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。作为新闻记者的职业守则和他们认为是正义之举的行为之间，发生了矛盾。多年之后，面对现场听众，纪思道回忆了那个令他痛苦的决定：有一个清华的孩子，19岁，叫刘翔（音）。我们报道天安门事件的过程中，他提供了帮助。学潮期间，他帮我们进入清华校园。他本人也是个学生示威...</p>
+<p>强降雨造成河北多地严重受灾，至少一百多人遇难。政府在洪水高峰期几天后才公布受灾情况和伤亡人数，洪水预警是否及时、水库泄洪前是否通知民众也遭质疑。                Xiao Yijiu/Xinhua, via Associated Press                湖北省沙洋县高阳镇，房屋和田地被洪水部分淹没。                香港——官方媒体报道，过去一周，中国北方的多场强降雨造成了大范围的洪灾。在其中一个省，洪水冲垮堤坝，造成至少72人死亡。（根据官方周日的最新通报，河北省因洪水死亡人数已上升至130人——编注。）据《新京报》报道，周六当天，河北省工业城市...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/nicholas-kristof-china-tiananmen-times-insider/" target="nyt-mirror">纪思道：天安门事件和我的道德困境</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/germany-explosion/" target="nyt-mirror">德国南部城市发生爆炸，1死10伤</a>
 </h2>
-<p>1989年，纪思道和妻子伍洁芳遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。多年后，面对现场听众，纪思道回顾了他的痛苦决定。1989年，《纽约时报》北京分社社长纪思道(Nicholas Kristof)和同为时报记者的妻子伍洁芳(Sheryl WuDunn)遇到了一个两难选择：一个19岁的学潮示威者请求他们帮助他逃出中国。作为新闻记者的职业守则和他们认为是正义之举的行为之间，发生了矛盾。多年之后，面对现场听众，纪思道回忆了那个令他痛苦的决定：有一个清华的孩子，19岁，叫刘翔（音）。我们报道天安门事件的过程中，他提供了帮助。学潮期间，他帮我们进入清华校园。他本人也是个学生示威...</p>
+<p>安森巴赫市一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。官方怀疑这可能是一起炸弹袭击。                Daniel Karmann/European Pressphoto Agency                德国安森巴赫市，周日晚间的爆炸发生后，警察在现场警戒。                据美联社报道，德国南部城市安森巴赫市警方周日晚间发表声明，称当地一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。警方的简短声明没有透露其他详细信息。据德意志通讯社报道，当地正在举办的露天音乐节有约2500名观众，...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/philando-castile-falcon-heights-shooting/" target="nyt-mirror">美国再现警察枪杀黑人事件，开枪者或为亚裔</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/tim-kaine-hillary-clinton-vice-president/" target="nyt-mirror">希拉里选择“摇摆州”参议员凯恩作为竞选搭档</a>
 </h2>
-<p>视频中这名男子身中多枪，其女友称他只是在按照警察的要求掏驾照。随着视频在社交媒体上传播，事件引发大规模抗议。据死者女友描述，开枪警察是一名亚裔。                Stephen Maturen/Getty Images                周四，圣保罗，抗议者在州长官邸外大声呼喊：“举起手来，不要开枪”。                                    Christopher Lee for The New York Times                    抗议者周四在纽约的联合广场。                    更新：据达拉斯...</p>
+<p>蒂姆·凯恩来自“摇摆州”弗吉尼亚，出身工人阶级，可以说流利的西班牙语。希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率。                Doug Mills/The New York Times                上周，希拉里和凯恩一起在弗吉尼亚州举办竞选活动。                希拉里·克林顿(Hillary Clinton)周五宣布，提名弗吉尼亚州参议员蒂姆·凯恩(Tim Kaine)作为自己的竞选搭档。弗吉尼亚是一个“摇摆州”，凯恩则出身工人阶级，可以说流利的西班牙语，希拉里希望这些因素可以帮助她扩大在11月的大选中击败特朗普的几率...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟���拉国开斋节聚会发生爆炸案</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160723/munich-mall/" target="nyt-mirror">德国慕尼黑枪案：凶手杀9人后自杀</a>
 </h2>
-<p>袭击造成至少3人死亡。上周ISIS在该国首都外交区制造了一场血腥的人质事件，导致至少20人丧生，并威胁发动更多袭击。                European Pressphoto Agency                周四，孟加拉国吉绍尔甘杰地区发生了一起炸弹袭击案。                孟加拉国达卡——警方官员表示，周四在孟加拉国最大的开斋节聚会上发生的爆炸，已导致两名警察和一名平民丧生。这次事件发生的前一天，伊斯兰国曾警告说，武装分子上周在孟加拉国首都制造了血腥人质事件后，还会发动更多的袭击。周四的袭击事件发生在首都达卡东北部约100公里的吉绍尔甘杰县的秀拉奇亚·埃...</p>
+<p>另有至少21人受伤。袭击发生在巴伐利亚州最大的购物中心外，公共交通曾被中断，慕尼黑一度陷入恐慌和瘫痪。枪案加剧了目前德国和欧洲的紧张局势。周五晚间，在德国慕尼黑一家购物中心外发生枪击事件，造成10人死亡，至少21人受伤。事发后警察最初认为有多达3名枪手，为此他们展开了大规模搜索，一度导致德国第三大城市陷入瘫痪。周六早上，警察表示袭击很可能是由一名独立枪手进行的，他的尸体被发现在距离购物中心不到一英里的地方。官员称他朝自己头部开了一枪，死于自杀。他的身份目前尚未确认，警方还在用机器人检查他携带的背包内的内容。这起流血事件发生后，慕尼黑当局宣布进入紧急状态，并在交通高峰时段中断了城市的公共交通，这...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 2天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收纳女王的���理经（下）：怀旧是种负担</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/ted-cruz-rnc/" target="nyt-mirror">克鲁兹未表态支持特朗普，彰显共和党内部分裂</a>
 </h2>
-<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>克鲁兹在共和党大会上号召人们“本着良心投票”，一度搅乱了大会，也令他备受指责和压力，甚至被自己所在选区的选民起哄。这也再次说明共和党内部仍然存在严重分裂。                Eric Thayer for The New York Times                周四，克利夫兰，克鲁兹在自家选区的一个早餐会上发言。                克利夫兰——由于未表态支持唐纳德·特朗普(Donald Trump)，德克萨斯州参议员特德·克鲁兹(Ted Cruz)甚至被自己所在选区的选民起哄。周三，也就是用演讲搅乱了共和党代表大会的次日，他在一个气氛紧绷的早餐会上驳斥了人群...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收���女王的整理经（下）：怀旧是种负担</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/donald-trump-rnc-speech/" target="nyt-mirror">特朗普正式接受提名，誓言保障美国安全</a>
 </h2>
-<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>共和党大会闭幕日，特朗普正式接受总统候选人提名并发表演讲，承诺将使美国重新成为一个安全的国家。他还攻击希拉里外交政策失败，导致如今的各种问题。                Doug Mills/The New York Times                                简讯：美国共和党全国代表大会闭幕日，唐纳德·J·特朗普(Donald John Trump)正式接受了共和党总统候选人提名，并发表全国演讲，承诺将使美国重新成为一个安全的国家。他在讲话中多次提及“法律与秩序”，将自己塑造成能够振兴经济、重塑国家安全的总统人选。他在讲话中还用大量篇幅抨击自己的竞选对手希拉...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日���收纳女王的整理经（下）：怀旧是种负担</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160722/t22weekinpictures/" target="nyt-mirror">一周图片精选：暴雨中的北京</a>
 </h2>
-<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>共和党代表大会在克里夫兰举行；土耳其政变失败；人们纪念尼斯恐袭中的遇难者；路易斯安那州警察遭枪杀；蒙古沙漠里的羊群……一周图片带你回顾本周新闻热点。                Agence France-Presse — Getty Images                                共和党代表大会在克里夫兰举行；土耳其政变失败；人们纪念尼斯恐袭中的遇难者；路易斯安那州警察遭枪杀；蒙古沙漠里的羊群……一周图片带你回顾本周新闻热点。相关文章:纽约时报中文网 国际纵览...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-2/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/sports/20160722/russia-olympics-ban-doping-track-and-field/" target="nyt-mirror">上诉被驳回，俄罗斯田径队无缘里约奥运会</a>
 </h2>
-<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>一家上诉法院支持了国际田联对俄田径队做出的处罚，并授权体育组织惩罚俄罗斯其他代表队。在国家支持兴奋剂计划丑闻被证实后，俄罗斯可能被全面禁止参加里约奥运会。                Julie Jacobson/Associated Press                俄罗斯运动员叶莲娜·伊辛芭耶娃在2008年北京奥运会上。因为一个精心策划的作弊计划，田径赛事的全球性管理机构禁止俄罗斯田径代表队参加里约热内卢奥运会。                周四，一家上诉法院维持了禁止俄罗斯田径代表队参加里约奥运会的裁定，授权体育组织惩罚俄罗斯其他代表队。此前，俄罗斯的一项由政府开展的兴奋剂计...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">日本收纳女王的整理经（上）：整洁改变人生</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160722/china-beijing-panjiayuan-market/" target="nyt-mirror">北京潘家园：在鱼龙混杂中挖掘中国的过去</a>
 </h2>
-<p>近藤麻理惠因为擅长收纳而出名，她的生活方式已经变成了一种哲学。成为热门整理顾问的她，梦想是让世界变得有条理。近藤表示，愉悦是整理的唯一目标。                Photo illustration by Christopher Mitchell                                                    Andrew T. Warman for The New York Times                    近藤麻理惠和她标志性的“愉悦”手势。                    据近藤麻理惠(Marie Kondo)讲，愉悦...</p>
+<p>在潘家园市场漫步，你会发现是不是真品无关紧要。从本质上讲，这个位于北京东南角的市场是一个喧闹的中枢，可以用来发掘中国过去100年，乃至更久远的动荡历史。                Gilles Sabrie for The New York Times                一位售卖毛泽东时代宣传品和文物的商人在自己位于潘家园展厅二楼的店铺里。这里是北京最大的古玩和跳蚤市场。                                    Gilles Sabrie for The New York Times                    潘家园市场里的摊位。   ...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">日本收纳女王的整理经（下）：怀旧是种负担</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/donald-ivanka-trump-family/" target="nyt-mirror">特朗普的子女重新定义政治传统</a>
 </h2>
-<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>在共和党大会上，虽然获得提名的是特朗普，但他的儿女才是目光焦点。他们如同一支政治特警队，游刃有余地扮演着外交家、执行官和宣传者角色，毫不动摇地捍卫特朗普。                    Eric Thayer for The New York Times                    伊万卡·特朗普和梅拉尼娅·特朗普。                                                            特朗普家族的家庭关系图。                    克利夫兰――“蒂芙妮(Tiffany)！蒂芙妮！”周三晚上共和党全国代表大会的会...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/marie-kondo-and-the-ruthless-war-on-stuff/" target="nyt-mirror">解码日本收纳女王的整理经（上）：整洁改变人生</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/nba-all-star-game-moves-charlotte-transgender-bathroom-law/" target="nyt-mirror">抗议厕所法案，NBA取消夏洛特全明星举���权</a>
 </h2>
-<p>近藤麻理惠因为擅长收纳而出名，她的生活方式已经变成了一种哲学。成为热门整理顾问的她，梦想是让世界变得有条理。近藤表示，愉悦是整理的唯一目标。                Photo illustration by Christopher Mitchell                                                    Andrew T. Warman for The New York Times                    近藤麻理惠和她标志性的“愉悦”手势。                    据近藤麻理惠(Marie Kondo)讲，愉悦...</p>
+<p>此举旨在回应北卡罗来纳州出台的一项性别歧视法案，NBA希望通过此举推动修正法案。该州州长发表声明，称商业精英枉顾民主程序，正在把其政治意愿强加给社区。                Jeff Chiu/Associated Press                NBA总决赛期间，联盟总裁萧华(Adam Silver)谈及在北卡罗来纳州夏洛特举办全明星赛一事。                                    Elsa/Getty Images                    今年在多伦多举行的NBA全明星赛。明年的赛事举办地预计在未来几周公布。          ...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/style/20160708/t08kondo2/" target="nyt-mirror">解码日本收纳女王的整理经（下）：怀旧是种负担</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/nba-all-star-game-moves-charlotte-transgender-bathroom-law/" target="nyt-mirror">抗议厕所法案，NBA取消���洛特全明星举办权</a>
 </h2>
-<p>一旦丢弃了那些不能给我们带来快乐的东西，拼命地自我归类，我们会发现，那个身外之物底下的人，仍不过是原来旧我。我们所有人都是一团糟，哪怕是完成了整理之后。                Photo illustration by Christopher Mitchell                                                                        近藤麻里绘在日本以整理术闻名，图为她在一位客户的储藏间里。                                                            近藤麻里绘...</p>
+<p>此举旨在回应北卡罗来纳州出台的一项性别歧视法案，NBA希望通过此举推动修正法案。该州州长发表声明，称商业精英枉顾民主程序，正在把其政治意愿强加给社区。                Jeff Chiu/Associated Press                NBA总决赛期间，联盟总裁萧华(Adam Silver)谈及在北卡罗来纳州夏洛特举办全明星赛一事。                                    Elsa/Getty Images                    今年在多伦多举行的NBA全明星赛。明年的赛事举办地预计在未来几周公布。          ...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/china-water-pollution/" target="nyt-mirror">中国将���行城市水质排名</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/nba-all-star-game-moves-charlotte-transgender-bathroom-law/" target="nyt-mirror">抗议厕所法案，NBA取消夏洛特全明星举办权</a>
 </h2>
-<p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望借此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正在越来越多地对治理污染不力的城市进行点名和公开批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，计划发布城市的水质排名。环保部已经发布过城市的空气质量排名，让普通老百姓得知，就雾...</p>
+<p>此举旨在回应北卡罗来纳州出台的一项性别歧视法案，NBA希望通过此举推动修正法案。该州州长发表声明，称商业精英枉顾民主程序，正在把其政治意愿强加给社区。                Jeff Chiu/Associated Press                NBA总决赛期间，联盟总裁萧华(Adam Silver)谈及在北卡罗来纳州夏洛特举办全明星赛一事。                                    Elsa/Getty Images                    今年在多伦多举行的NBA全明星赛。明年的赛事举办地预计在未来几周公布。          ...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/china-water-pollution/" target="nyt-mirror">中国将进行城市���质排名</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160722/nba-all-star-game-moves-charlotte-transgender-bathroom-law/" target="nyt-mirror">抗议厕所法案，NBA取消夏洛特全明星举办权</a>
 </h2>
-<p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望借此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正在越来越多地对治理污染不力的城市进行点名和公开批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，计划发布城市的水质排名。环保部已经发布过城市的空气质量排名，让普通老百姓得知，就雾...</p>
+<p>此举旨在回应北卡罗来纳州出台的一项性别歧视法案，NBA希望通过此举推动修正法案。该州州长发表声明，称商业精英枉顾民主程序，正在把其政治意愿强加给社区。                Jeff Chiu/Associated Press                NBA总决赛期间，联盟总裁萧华(Adam Silver)谈及在北卡罗来纳州夏洛特举办全明星赛一事。                                    Elsa/Getty Images                    今年在多伦多举行的NBA全明星赛。明年的赛事举办地预计在未来几周公布。          ...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160708/china-water-pollution/" target="nyt-mirror">中���将进行城市水质排名</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160722/mh370-malaysia-search-suspended/" target="nyt-mirror">马航370搜索工作将暂停</a>
 </h2>
-<p>继空气污染排行榜之后，中国将对338座城市的水质进行排名，每月公布前10及后10城市名单。环保部门显然希望借此给地方政府施加压力，增加竞争意识。                William Hong/Reuters                安徽省安庆市的一家造纸厂通过管道向长江排放废水。                北京——中国的环保官员正在越来越多地对治理污染不力的城市进行点名和公开批评。最近将要开始的排名涉及水污染，与空气污染和土壤污染一样，中国大部分地区的水污染已经达到有毒的水平。环境保护部表示，计划发布城市的水质排名。环保部已经发布过城市的空气质量排名，让普通老百姓得知，就雾...</p>
+<p>主导马航370客机搜索工作的澳大利亚、中国和马来西亚于周五宣布，如不能在目标范围内找到失踪客机，搜索工作将暂停。失踪客机乘客和机组人员家属呼吁继续搜索。                Samsul Said/Reuters                2014年，一位马来西亚皇家空军的军人在进行马航370的搜索工作。                主导马航370客机搜索工作的几个国家周五宣布，如果不能在迅速缩小的目标范围内找到失踪的客机，它们将暂停搜索。澳大利亚、中国和马来西亚的代表在马来西亚布城开会，会后做出了上述宣布，但说，如果有关于客机位置的“可信的新信息”，他们会考虑重新开始搜索。目...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/anti-internet-porn-addict/" target="nyt-mirror">一个昔���网络色情上瘾者的自我救赎</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160722/china-hiv-aids-leak/" target="nyt-mirror">中国艾滋病患者个人信息疑遭泄露</a>
 </h2>
-<p>罗兹曾经沉迷于网络色情，结果无法与他人建立长久的亲密关系。他决定戒除黄片，利用为谷歌工作挣到的钱建起一个互助网站，帮助那些同样想戒黄的人。他为此还收到死亡威胁。                Kristian Thacker for The New York Times                亚历山大·罗兹是一个戒黄网站的创始人。他说，戒除黄片让他能够建立有意义的恋爱关系。                亚历山大·罗兹(Alexander Rhodes)坐在一片草地边上，遥望阿勒格尼河(Allegheny River)。我们俩坐在匹兹堡近郊一个安静的开阔地，打算那个晚上在那里搭帐篷野营...</p>
+<p>诈骗者掌握了感染者的详细资料，以发放补助为名骗取手续费。世卫组织和联合国艾滋病署发表声明，敦促中国有关部门展开调查，落实患者信息严格保密的承诺。                    Reinhard Krause/Reuters                    一位艾滋病病毒检测呈阳性的患者在北京一家医院里。                    北京——总部设在北京的艾滋病公益组织白桦林全国联盟负责人白桦说，大约两周前，他开始收到一些短信。来自中国各地的数百名艾滋病毒携带者向他报告说，他们被自称在政府工作的人骗了，这些人手中有他们的医疗记录及其他个人信息。白桦说，一名住在安徽省黄山市...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/anti-internet-porn-addict/" target="nyt-mirror">一个昔日网络色情上瘾者的自我救赎</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160722/hooligan-sparrow-ye-haiyan-review/" target="nyt-mirror">纪录片《流氓燕》：一个女人和她的中国</a>
 </h2>
-<p>罗兹曾经沉迷于网络色情，结果无法与他人建立长久的亲密关系。他决定戒除黄片，利用为谷歌工作挣到的钱建起一个互助网站，帮助那些同样想戒黄的人。他为此还收到死亡威胁。                Kristian Thacker for The New York Times                亚历山大·罗兹是一个戒黄网站的创始人。他说，戒除黄片让他能够建立有意义的恋爱关系。                亚历山大·罗兹(Alexander Rhodes)坐在一片草地边上，遥望阿勒格尼河(Allegheny River)。我们俩坐在匹兹堡近郊一个安静的开阔地，打算那个晚上在那里搭帐篷野营...</p>
+<p>流氓燕是女权活动家叶海燕的网名，她曾参与“开房找我，放过小学生”抗议活动，也活跃于性工作者平权运动。导演王男袱将观众引入这个女人的生活，和她背后的整个社会。                The Film Collaborative                纪录片《流氓燕》里，叶海燕举着标语抗议性侵女学生的行为。                                    The Film Collaborative                    一件装置艺术作品，表现纪录片《流氓燕》里活动家叶海燕的曲折经历。                    2014年，中国艺术...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/donald-trump-president/" target="nyt-mirror">特朗普会在赢得选举后放弃当总统吗？</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160722/donald-trump-rnc-speech/" target="nyt-mirror">特朗普的非常规提名演讲</a>
 </h2>
-<p>有人猜测称，特朗普或许会在当选总统后放弃入主白宫。特朗普对这种说法不置可否。观察人士称，特朗普完全不知如何治理国家，比起担任总统，他或许只对赢得选举更感兴趣。                Ty Wright for The New York Times                周三，稳获共和党总统候选人提名的唐纳德·特朗普在辛辛那提的一个竞选集会上。                总统候选人通常是以赢得大选并担任总统为目标。而唐纳德·J·特朗普(Donald J. Trump)并非通常意义上的总统候选人。在最近的一次采访中，特朗普被问及了一种在政坛不太可能出现的情形：稳获共和党总统候选...</p>
+<p>特朗普在提名演讲中多次使用“威胁”一词，承诺要击溃ISIS，并以强硬态度应对伊朗、中国等国。他表示将限制美国对全球危机的介入，这挑战了共和党的正统观念。                Doug Mills/The New York Times                                克利夫兰——周四晚，唐纳德·约翰·特朗普(Donald John Trump)接受了共和党的总统提名。期间他对美国人发出异常明确而坚决的呼吁，后者感觉自己的国家正走向失控，渴望有一位领导人采取强硬乃至极端的行动保护他们。现年70岁的特朗普是一名纽约房地产开发商与真人秀明星。他凭借自己的名声和强...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160708/bangladesh-bomb-eid-sholakia-eidgah/" target="nyt-mirror">孟加拉国开斋节聚会发生爆炸案</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160722/north-korea-spy-radio-broadcasts/" target="nyt-mirror">朝鲜重启加密间谍广播，半岛紧张局势升级</a>
 </h2>
-<p>袭击造成至少3人死亡。上周ISIS在该国首都外交区制造了一场血腥的人质事件，导致至少20人丧生，并威胁发动更多袭击。                European Pressphoto Agency                周四，孟加拉国吉绍尔甘杰地区发生了一起炸弹袭击案。                孟加拉国达卡——警方官员表示，周四在孟加拉国最大的开斋节聚会上发生的爆炸，已导致两名警察和一名平民丧生。这次事件发生的前一天，伊斯兰国曾警告说，武装分子上周在孟加拉国首都制造了血腥人质事件后，还会发动更多的袭击。周四的袭击事件发生在首都达卡东北部约100公里的吉绍尔甘杰县的秀拉奇亚·埃...</p>
+<p>朝鲜广播电台最近两次播出一系列神秘数字，疑似向在韩间谍发送加密信息，这是其冷战时期常用手段。朝鲜此前多次进行导弹试验、核试验，弥漫在半岛的紧张情绪进一步升级。                Jean Chung for The New York Times                2013年，前朝鲜情报人员金东植在韩国首尔。他说，朝鲜通过无线电发出的一系列神秘数字，与他当间谍时收听的加密信息类似。                韩国首尔——在间谍技术精密复杂的今天，朝鲜似乎要回到短波无线电的时代。近日朝鲜在“朝鲜之声”广播电台上两次播出了一系列看似随机的数字，让人想起当年朝鲜向散布在韩国...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/asia-pacific/20160708/south-korea-and-us-agree-to-deploy-missile-defense-system/" target="nyt-mirror">美在韩部署“萨德”，引发中国强烈抗议</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160722/wangguangmei/" target="nyt-mirror">时报档案：2006年王光美讣告</a>
 </h2>
-<p>美韩宣布，双方决定在韩国部署先进的美国导弹防御系统。中国将该计划视为对中国安全和半岛和平的威胁，并进行公开谴责。朝鲜并未立即就该声明做出反应。                Lee Jin-Man/Associated Press                周五，韩国国防部国防政策室室长柳济柳济昇发表讲话。                韩国首尔——周五，韩国与美国宣布，双方决定在韩国部署一种先进的美国导弹防御系统，尽管中国将其视为对自身安全的威胁，提出了强烈的抗议。韩国国防部高级官员柳济昇(Ryu Jae-seung)在新闻发布会上表示，两个盟国达成协议，准备部署末段高空区域防御系统（T...</p>
+<p>王光美出身显赫，享有美丽、擅长表达、富于修养的名声。文革期间，她和丈夫刘少奇都遭到迫害，刘少奇死于狱中，她身陷囹圄12年。江青被指为迫害他们夫妇的主谋。                                                本文最初发表于2006年10月17日。10月16日，上海——周五，前国家主席刘少奇的遗孀王光美在北京逝世，享年85岁。她曾是中国的风云人物，却在文化大革命期间身陷囹吾。家人证实了她的死讯。王光美生前在中国广为人知，身为主席夫人的她享有美丽、擅长表达、富于修养的名声。从1959到1967年，刘少奇担任国家主席。在最后这一年，他成为文化大革命期间被毛泽东...</p>
 <p>
-	<small> ============== 17天前</small>
+	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
