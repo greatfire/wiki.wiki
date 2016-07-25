@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">中国的一场革命性考古发现</a>
+</h2>
+<p>过去20年间，中国出土了一批战国竹简，这批文献不仅挑战了史学界的种种定论，还让我们看到当年的思想者并不认同今天被共产党拿来为其执政辩护的“天命说”。                Courtesy of Tsinghua University                 带有人形图案的占卜表来自筮法。它发表于《清华大学藏战国竹简》（肆）。                本文最初发表于《纽约书评》(The New York Review of Books)。纽约时报中文网翻译、发表此文，获得了《纽约书评》的授权。在北京准备举办2008年奥运会的时候，香港发生了一起小小的戏剧性事件。时间再往前...</p>
+<p>
+	<small> ============== 8分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/democratic-national-convention/" target="nyt-mirror">民主党全国大会开幕日3大看点</a>
 </h2>
 <p>最新的邮件泄露事件暴露了民主党内部的裂痕；桑德斯还有最后一次机会面向全国宣扬他的政治主张；米歇尔·奥巴马亮相，开启从奥巴马到克林顿的过渡。                Scott McIntyre for The New York Times                周六，希拉里·克林顿和参议院蒂姆·凯恩在迈阿密的一场竞选活动上。                                    Al Drago/The New York Times                    上周，米歇尔·奥巴马在华盛顿讲话。                    费城——民主党全国代...</p>
 <p>
-	<small> ============== 7分钟前</small>
+	<small> ============== 12分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/debbie-wasserman-schultz-dnc-wikileaks-emails/" target="nyt-mirror">泄露邮件显示桑德斯被“黑”，民主党高层辞职</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/rio-russia-ban-doping/" target="nyt-mirror">国际奥委会要求俄罗斯运动员自证清白</a>
 </h2>
 <p>国际奥委会认为所有俄罗斯运动员都受到兴奋剂体系的影响，除非能证明自己的清白，否则不得参加里约奥运会。但很多体育联合会可能很难进行审核，多数俄运动员仍有望参赛。                Laurence Griffiths/Getty Images                俄罗斯举重运动员阿普蒂·阿乌卡多夫(Apti Aukhadov)在2012年的伦敦奥运会上夺得银牌。俄罗斯运动员在最近几届奥运会上赢得的奖牌受到了质疑。                国际奥林匹克官员周日表示，俄罗斯所有运动员都受到了由国家主导的兴奋剂体系的影响，除非能让各体育联合会相信他们的清白，否则不得参加里约...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/why-libraries-are-everywhere-in-the-czech-republic/" target="nyt-mirror">为什么捷克遍地都是图书馆？</a>
-</h2>
-<p>在亚马逊和网络当道的年代，捷克仍然顽强地延续公共图书馆和纸质书的传统。每1971位捷克人就有一家图书馆，是美国的10倍。在这里，图书馆的温度不曾退却。                Pavel Horejsi for The New York Times                布拉格斯特拉霍夫修道院的图书馆。                布拉格——在这个亚马逊(Amazon)与网络当道的年代，在世界上许多地方的人看来，上公共图书馆借书一举似乎更得显古怪过时。然而至少还有一个国家仍顽强地保持这项习惯，那就是捷克共和国。放眼望去，捷克到处是图书馆：根据比尔─梅琳达‧盖兹基金会(Bill ...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
