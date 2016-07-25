@@ -32,13 +32,13 @@
 </h2>
 <p>过去20年间，中国出土了一批战国竹简，这批文献不仅挑战了史学界的种种定论，还让我们看到当年的思想者并不认同今天被共产党拿来为其执政辩护的“天命说”。                Courtesy of Tsinghua University                 带有人形图案的占卜表来自筮法。它发表于《清华大学藏战国竹简》（肆）。                本文最初发表于《纽约书评》(The New York Review of Books)。纽约时报中文网翻译、发表此文，获得了《纽约书评》的授权。在北京准备举办2008年奥运会的时候，香港发生了一起小小的戏剧性事件。时间再往前...</p>
 <p>
-	<small> ============== 13分钟前</small>
+	<small> ============== 18分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/democratic-national-convention/" target="nyt-mirror">民主党全国大会开幕日3大看点</a>
 </h2>
 <p>最新的邮件泄露事件暴露了民主党内部的裂痕；桑德斯还有最后一次机会面向全国宣扬他的政治主张；米歇尔·奥巴马亮相，开启从奥巴马到克林顿的过渡。                Scott McIntyre for The New York Times                周六，希拉里·克林顿和参议院蒂姆·凯恩在迈阿密的一场竞选活动上。                                    Al Drago/The New York Times                    上周，米歇尔·奥巴马在华盛顿讲话。                    费城——民主党全国代...</p>
 <p>
-	<small> ============== 17分钟前</small>
+	<small> ============== 22分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/debbie-wasserman-schultz-dnc-wikileaks-emails/" target="nyt-mirror">泄露邮件显示桑德斯被“黑”，民主党高层辞职</a>
 </h2>
