@@ -17,6 +17,61 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JVTl?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">德国家庭还愿让难民寄宿吗？</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）7月18日发生在维尔茨堡的袭击事件的余波尚未平息。但是德国家庭接收难民寄宿的热情是否因此全无或者锐减？ 对于这一问题，莱茵 - 威斯特法伦 - 利珀新教应用技术大学的家庭、教育育和培训专业负责人魏布凌（Helga Siemens-Weibring）表示，全德国范围内的明确回答是"没有"。</p>
+<p>
+波恩青少年局局长施泰恩（Udo Stein）说的也是"没有"。他说，"很多家庭仍热情地表示愿意接纳青少年难民来家寄宿，而且这样的家庭始终供大于求。"负责为青少年局推荐介绍寄养家庭的柏林"家庭为了孩子"协会的负责人海恩森（Peter Heinßen）也表示，"维尔茨堡袭击事件没有给我们造成影响。"</p>
+
+<div class="picBox	medium
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19425577/19421227" rel="nofollow" style="cursor: pointer;">
+<img width="340" height="191" border="0" src="http://dw.com/image/0,,19421227_404,00.jpg" alt="Deutschland Aufnahme minderjähriger Flüchtlinge" title="德国家庭接收未成年难民在家中寄宿"></a>
+<p>德国家庭接收未成年难民在家中寄宿</p>
+</div>
+<p>海恩森说，"去年，很多家庭无条件并且迅速地向难民伸出援助之手。之后一段时间做难民寄宿家庭的热情有所降温。除夕夜科隆发生难民性侵案之后，德国人收留年轻难民寄宿的意愿锐减。"</p>
+<p>
+其它社会服务机构也证实了这一趋势。但是他们认为维尔茨堡事件肯定不会引起强烈的反应。因为人们已经认识到，这是一个特殊的个案。</p>
+<p>
+<b>寄宿家庭如何辨别激进主义倾向？</b></p>
+<p>
+魏布凌说："据我通过媒体获得的信息，（维尔茨堡）案犯抓紧学习德语并显示出希望尽快融入德国社会，但是并没有显现出任何激进主义的苗头。"</p>
+<p>
+魏布凌说，她自己就有2个儿子，"有时连自己的孩子教育沟通都很麻烦，更何况那些有着可怕的战争和逃亡经历的外国孩子。"</p>
+<p>
+"家庭为了孩子"联合会负责人海恩森也表示；"17岁青少年已经有了自控能力。如果寄宿家庭仅照料了2周时间，是无法看出他是否有激进主义苗头的。"他认为只有经过长时间的了解、建立信任，才能对一个人产生正确的印象。</p>
+<p>
+<b>如何挑选寄宿家庭</b></p>
+<p>
+在德国，挑选寄宿家庭有严格的规定。一般情况下，没有成年人陪伴的未成年难民在登记注册之后便由当地的青少年局负责，之后青少年局将负责为其审核选择一个有兴趣收留难民的寄宿家庭。</p>
+<p>
+波恩青少年局局长施泰恩介绍了挑选寄宿家庭的标准。他说："首先我们要了解一下寄宿家庭父母的个性。他们需要有很强的忍耐力。"他们也必须家境殷实，拥有宽敞、干净的住宅，能够为难民提供一个单独居住的房间。夫妻关系稳定、和睦的寄宿父母被优先考虑。</p>
+<div class="picBox	
+rechts
+">
+
+<img width="330" border="0" src="http://dw.com/image/0,,4829123_4,00.jpg" alt="Das Haus einer Pflegefamilie in Bosnien" title="寄宿家庭必须住房宽敞，能够为难民提供单独的居住房间。"><p>寄宿家庭必须住房宽敞，能够为难民提供单独的居住房间。</p>
+</div> <p>
+波恩和其它城市的寄养父母都会持续受到培训，以应对照顾过程中可能出现的困难情况。<br></p>
+<p>
+<b>对寄养家庭的调研</b></p>
+<p>
+德国基督教慈善会（Diakonie）联邦福利协会先在北威州对收留青少年难民的寄宿家庭展开大规模调查研究。受托开展这项调查的莱茵-维斯特法伦-利珀新教应用技术大学维布凌也希望通过调查能够得知，当年轻难民出现被认为可能对社会构成安全风险的苗头时，养父母应该做出什么样的反应。</p>
+<p>
+希根大学教育系教授沃尔夫（ Klaus Wolf ）对那些生长在不良环境中的儿童进行了一项调查。他明确表示，对这些难民青少年的教育不仅仅是青少年局的任务，而且也必须受到寄养家庭的大力支持，必须拥有一个包括教育咨询中心、心理学家、精神病学家和创伤心理治疗专家在内的周密网络。</p>
+<p>
+<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给</i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 7分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JVLY?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">美国佛州一夜总会发生枪击案</a>
 </h2>
 <p>
@@ -950,75 +1005,6 @@ rechts
 <em>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</em></p>
 <p>
 <br></p>
-</p>
-<p>
-	<small> ============== 2天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUtr?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">"铁腕"埃尔多安 "收拾"数千机构</a>
-</h2>
-<p>
-<p>
-(德国之声中文网) 土耳其官方通讯社报道称，埃尔多安在紧急状态下签发的第一条行政命令，总共关闭了1043所私营学校、1229家协会以及基金会、19个工会组织以及35个医疗机构。</p>
-<p>
-土耳其当局表示，被下令关闭的这2000多所机构都和流亡美国的葛兰(Fethullah Gülen)有牵连。埃尔多安指责葛兰及其追随者煽动了上周五(7月16日)的未遂政变。外长恰武什奥卢(Mevlüt Cavusoglu)还对媒体表示，葛兰派系在境外所开办的学校也应当被关闭。</p>
-<p>
-周六签发的行政命令还宣布，一切被确认"与恐怖组织有关联的"、或"危害国家安全的"国家工作人员将被开除公职，且今后不被允许间接为国家机关工作。</p>
-<p>
-根据土耳其的法律，在紧急状态下，总统可以发布行政命令，而事后只需议会以简单多数通过即可。</p>
-
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-1681/c-19423351/19421502" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19421502_401,00.jpg" alt="Türkei Präsident Erdogan" title="埃尔多安周五在安卡拉参加了一个民众集会"></a>
-<p>埃尔多安周五在安卡拉参加了一个民众集会</p>
-</div> 
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E5%9C%9F%E8%80%B3%E5%85%B6%E7%BB%A7%E7%BB%AD%E5%BC%BA%E7%A1%AC%E6%B8%85%E6%B4%97-%E5%90%8A%E9%94%801%E4%B8%87%E6%9C%AC%E6%8A%A4%E7%85%A7/a-19422034" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">土耳其继续强硬"清洗" 吊销1万本护照</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其内政部周五宣布吊销约1万本护照，称这些人与上周的未遂政变有牵连。该国总统、总理则继续强硬表态，并将今后每年的7月15日宣布为“殉难者纪念日”。 (22.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E7%B4%A7%E6%80%A5%E7%8A%B6%E6%80%81%E4%BB%A4%E5%90%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%86%8D%E5%85%AC%E5%B8%83%E6%96%B0%E4%B8%BE%E6%8E%AA/a-19419765" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">紧急状态令后土耳其再公布新举措</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>土耳其政府在发布紧急状态令后宣布，暂时中止欧洲人权公约。根据一项民调，大多数德国人认为应中止与安卡拉的入盟谈判。 (21.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%94%BF%E5%8F%98%E8%BF%87%E5%90%8E%E5%9C%9F%E8%80%B3%E5%85%B6%E5%A4%A7%E6%B8%85%E6%B4%97%E4%B8%8D%E6%96%AD%E5%8D%87%E7%BA%A7/a-19410036" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">政变过后，土耳其大清洗不断升级</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>埃尔多安视"7.1５"军事政变未遂是"上帝的礼物"，是进一步巩固并扩展自己权力的良机。多天来，他对军队、司法系统和教育系统展开大清洗，恢复死刑也迅速成为引发激烈争议的政坛议题。此外，安卡拉也要求美国引渡大教士葛兰。 (19.07.2016)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-此外，土耳其当局还下令延长了警察拘留的期限。通常情况下，如果没有正式起诉，嫌疑人只能最多被拘留4天。而现在，该期限被延长到30天。</p>
-<p>
-上周土耳其发生未遂政变之后，当局至今已经抓捕了1.1万多人。而在本周宣布紧急状态后，当局已经将3.75万公务员开除公职。2.1万名教师被剥夺了教师资格证。</p>
-<p>
-而在周六于成都召开的G20集团财长峰会上，各国财长及央行主管呼吁土耳其遵守法治原则，并强调了维护土耳其稳定的重要性。与会的土耳其副总理希姆谢克(Mehmet Simsek)则表示，土耳其将继续遵守民主原则。他还称，土耳其现在并没有发生太多的变化。</p>
-<p>
-总统埃尔多安则在接受法国24电视台采访时表示，土耳其必须推行严厉的安全措施，别无选择。他还说，他不明白"为什么西方的朋友们不认可这一点"。</p>
-<p>
-<i>阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 2天前</small>
