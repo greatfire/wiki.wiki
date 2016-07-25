@@ -17,6 +17,55 @@
             </tr>
 </table>
 <h2>
+	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安斯巴赫爆炸：“伊斯兰国”宣称负责</a>
+</h2>
+<p>
+<p>
+（德国之声中文网）“伊斯兰国”所属的通讯社Amaq宣称， 安斯巴赫炸弹袭击案的实施者是他们的一名“战士”。该通讯社称，“他回应了呼吁，即以打击伊斯兰国的联盟国家为目标，实施了这一行动。”</p>
+<p>
+此前，巴伐利亚安全力量官员表示，在这名自杀式炸弹袭击者的手机上发现视频，视频中他发誓要在德国制造一起恐怖袭击。<br><br>
+另据明镜在线报道，巴伐利亚内政部长海尔曼（Joachim Hermann）表示，在安斯巴赫袭击者的手提电脑上发现有关制造炸弹的信息，以及极端伊斯兰主义的视频。海尔曼表示，多种迹象显示，这可能是一起有“极端伊斯兰主义背景”的案件。<br><br>
+海尔曼表示，警方夜间对袭击者的住所进行了搜查，发现两部手机、多张sim卡和一台手提电脑。其上发现有极端伊斯兰主义倾向的暴力视频和萨拉菲主义的内容。大部分内容是阿拉伯语，因此必须由专家进行评估。此外还有大量有关制造炸弹的信息。</p>
+<p>
+德国电视一台报道，对视频初步的翻译结果是：这名袭击者相信他是以安拉的名义行动。此外，他还提到“伊斯兰国”头目巴格达迪（Abu Bakr al-Baghdadi）。</p>
+<p>
+巴伐利亚内政部长海尔曼表示：袭击者在视频中称，要为穆斯林被杀进行报复，德国人将无法再安睡。<br><br>
+调查人员在袭击者的住所还发现一个盛有柴油的汽油壶，以及盐酸、酒精清洁剂、烙铁、电线、电池和鹅卵石。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19424676/19424764" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19424764_401,00.jpg" alt="Deutschland Bombenanschlag in Ansbach" title="安斯巴赫袭击者居住的地方"></a>
+<p>安斯巴赫袭击者居住的地方</p>
+</div> <p>
+在周日夜间举行的一个简短新闻发布会上，海尔曼透露，这名27岁的叙利亚嫌犯当时被禁止进入一个有2500人参与的露天音乐会会场。</p>
+<p>
+随后嫌犯引爆了身上的炸弹。海尔曼补充说，嫌犯随身背包内的爆炸品威力足以危及多人性命或致伤。德新社引述巴伐利亚内政部长的话称，爆炸事件可能为伊斯兰极端分子的自杀式恐怖袭击。海尔曼还表示，为避免"除了那些带有不幸身世背景的难民之外，一些对社会安全造成真正威胁的人将来到或者已经来到我们的国家，必须要有明确的措施"。</p>
+<p>
+在安斯巴赫引爆炸弹的嫌犯两年前以叙利亚难民身份进入德国，去年其庇护申请被德国政府拒绝。海尔曼透露说，但鉴于叙利亚国内持续战争，德国当局暂时允许其在安斯巴赫居留。该名叙利亚男子此前曾两次自杀。也因此在精神病院接受过治疗。海尔曼表示，目前尚不清楚的是，案件中嫌犯是寻求自杀、还是有预谋的杀害他人。这一问题将随着案件的调查得到澄清。此外，伤者中还有几名重伤。</p>
+
+<div class="picBox	full
+
+
+">
+<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-101388/c-19424676/19425356" rel="nofollow" style="cursor: pointer;">
+<img width="700" height="394" border="0" src="http://dw.com/image/0,,19425356_401,00.jpg" alt="Deutschland Bombenanschlag in Ansbach" title="警方搜索袭击者住处"></a>
+<p>警方搜索袭击者住处</p>
+</div> <p>
+爆炸案发生在周日（7月24日）晚22点左右。纽伦堡警局副局长费尔亭格（Roman Fertinger）说，由于嫌犯当时没有进入露天音乐会的票，所以遭到拒绝。调查人员在这名男子身上还找到一部手机。专家将对嫌犯的手机进行进一步调查。对犯罪现场的调查仍要持续几天。事发当晚，当局抽调了200名警力前往现场。</p>
+<p>
+在德国罗伊特林根，周日(7月24日)也发生了一起恶性袭击事件。一名来自叙利亚、现年21岁的难民持刀行凶，砍死一名妇女、砍伤五人。警方称，目前没有证据显示，该袭击有恐怖主义背景，袭击起于纠纷。21岁的作案青年与45岁的被害妇女发生了口角，而后青年用刀将妇女头部砍伤、致其死亡。警方称，总共有5人受伤。作案者在逃跑时被汽车撞伤。</p>
+<p>
+<i>使用我们的App，阅读文章更方便！给yingyong@dingyue.info发送一封空白电子邮件就能得到软件和相关信息！</i></p>
+<p>
+<i>阅读每日时事通讯，天下大事一览无余！给xinwen@dingyue.info发送一封空白电子邮件就能完成订阅！</i></p>
+
+</p>
+<p>
+	<small> ============== 18分钟前</small>
+</p><h2>
 	<a href="http://dw.com/p/1JVdj?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">中国多家网站被责令关闭新闻栏目</a>
 </h2>
 <p>
@@ -80,7 +129,7 @@
 
 </p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 21分钟前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JVFE?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">安斯巴赫爆炸或有极端伊斯兰主义背景</a>
 </h2>
@@ -309,7 +358,7 @@ rechts
 
 </p>
 <p>
-	<small> ============== 8小时前</small>
+	<small> ============== 9小时前</small>
 </p><h2>
 	<a href="http://dw.com/p/1JV5E?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">慕尼黑枪击案：枪手策划一年 好友或知情不报</a>
 </h2>
@@ -853,143 +902,6 @@ rechts
 <p>
 <i>阅读每日时事通讯，天下大事一览无余！给</i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 
-</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="http://dw.com/p/1JUux?maca=chi-GK-text-greatfire-all-chinese-15625-xml-mrss" target="dw-mirror">难民伤心地：法兰克福机场587a号楼</a>
-</h2>
-<p>
-<p>
-（德国之声中文网）这三个非洲人眼中的德国只是一个隔离的庭院：一个运动场，一个种有树木的加高的花栏，一个游乐场，以及几张座椅。特殊的玻璃幕墙阻挡了从法兰克福机场587a号大楼向外望去的视线。这块位于法兰克福市中心以南的、由联邦警察看守的隔离区，并不允许寻求庇护者随意离开，因为这样他们就等于进入了联邦德国境内。尽管如此，这幢两层小楼并没有栅栏围着--黑森州临时收容所（HEAE）的分支看上去不像个监狱。</p>
-<p>
-除了这三个无人陪伴的非洲男子，目前生活在这座明亮的马蹄形建筑里的，仅有其他六名寻求庇护者--异乎寻常的少。这里的位置可以容纳大约100人。根据负责该区域的吉森市政府的说法，在2015年全年，共有1717名寻求庇护者到过这个机场中转区，2014年为1121人。临时收容所的负责人杜哈尔特（Michael Duchardt）说，大多数寻求庇护的乘客为单独出行的男性，他们来自于完全不同的国家。</p>
-<p>
-适用于这些庇护申请者的是颇具争议的"机场庇护申请程序"：如果他们是乘坐飞机从安全原籍国来，或者抵达时没有有效证件，就需要过境区内的联邦移民和难民局（BAMF）工作人员在两天内对他们的庇护申请作出裁决。目前被划分为安全原籍国的，除了欧盟外，还有六个西巴尔干国家，以及加纳、塞内加尔。按照联邦政府的意愿，三个北非国家：突尼斯、摩洛哥和阿尔及利亚也将很快成为安全原籍国。</p>
-<div class="picBox	full
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422672" rel="nofollow" style="cursor: pointer;">
-<img width="700" height="394" border="0" src="http://dw.com/image/0,,19422672_401,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Schild" title="一间办公室的标牌：黑森州吉森市收容处驻点办公室 - 社会服务科"></a>
-<p>一间办公室的标牌：黑森州吉森市收容处驻点办公室 - 社会服务科</p>
-</div> <p>
-但是，不是所有坐飞机来的寻求庇护者都会经过这个快速程序，这取决于587a号大楼里这些人的具体情况。一个绕道黎巴嫩抵达这里的叙利亚人，通常在抵达三天后就可以入境，并会被转到吉森地区的临时收容所，吉森市政府社会部门负责人曼弗雷德·贝克尔（Manfred Becker）表示。</p>
-<p>
-杜哈尔特表示，那些在机场的庇护申请者在申请被拒绝后，需要在机场的这个临时收容所停留多久，取决于联邦警察取得旅行证件的速度。可能几周，也可能数月。法兰克福高等法院最近裁决，被拒绝的寻求庇护者只能在法院许可的情况下，才能留在过境区。事实上，这个裁决对寻求庇护者影响不大，贝克尔说。因为以前也规定，在过境区停留30天后即需要司法裁定方可继续停留。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422674" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422674_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Aufenthaltsraum" title="等候室/休息室"></a>
-<p>等候室/休息室</p>
-</div> <p>
-<b>等待遣返的非洲男子</b><br>
-在一间休息室里，三个非洲人中最年长的用英语说，他们的难民申请被拒绝了。他们现在已经无法期待能获准入境德国，而是必须等候对他们的遣返。"我们三个人在国内都有大麻烦"，这位45岁的来自喀麦隆的男子满怀焦虑地说。"他们想杀我。"</p>
-<p>
-临时收容所的所长、社会工作者杜哈尔特说，过境区的工作人员并不了解申请庇护者的人生经历和逃亡路线的细节，他们的任务就是使这些逃亡者的居留尽可能愉快。"即便我们感觉到申请者没有跟我们说实话，也不许让这种感觉对工作造成任何影响。"许多庇护申请者在本国都经历过官员肆意妄为的情况。</p>
-<p>
-据说，这三个非洲人中最年轻的那位已经被--用工作人员的"行话"来讲--"带回"过一次安哥拉。年长的那位喀麦隆人说，他被戴上手铐脚镣送上了飞机。"还有许多警察。"那个当事的年轻人则激动地张开手脚，展示自己当时是如何被捆绑的。联邦警方发言人迈克尔·莫泽（Michael Moser）说，这位安哥拉人的反抗是如此之强烈，以至于为了保护他，同时也是保护其他人的缘故，必须如此捆住他。但是飞行员拒绝搭载这位不断反抗的人。</p>
-<p>
-根据联邦移民和难民局的数据，2015年，共有627名寻求庇护者通过"机场庇护申请程序"来到德国--其中大部分是在德国最大的机场--法兰克福机场。同样的程序也适用于杜塞尔多夫机场、汉堡机场、柏林机场和慕尼黑机场。在过去十年中，申请人数最多的是2013年，共972人；最少的是2009年（432人）。因为联邦移民和难民局无法在短期内对他们的庇护申请作出裁决，这627人中有549人被获准进入德国。74份申请被有关部门以"显而易见地不合理"为由拒绝。其中72人通过法律手段提起上诉，但只有两人的诉讼获得成功。</p>
-
-<div class="col1">
-<div class="group accordion ui-accordion ui-widget ui-helper-reset" role="tablist">
-<h4>DW.COM</h4>
-<div class="group">
-<div class="lineExtra"></div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%B0%91%E6%84%8F%E4%B8%8B%E6%BB%91%E9%9A%BE%E6%92%BC%E9%BB%98%E5%85%8B%E5%B0%94%E9%9A%BE%E6%B0%91%E7%AB%8B%E5%9C%BA/a-18775998" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">民意下滑难撼默克尔难民立场</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>默克尔昨日与内政部长们就难民危机举行了会谈，会晤最终未取得任何具体成果。周末发布的一份民调显示，有48%的德国人不赞同默克尔的难民政策，默克尔发出回应称"民调不是我的标尺"，解决问题才是关键所在。 (12.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E9%9A%BE%E6%B0%91%E8%BF%87%E5%A2%83%E5%8C%BA%E5%BC%95%E5%8F%91%E4%BA%89%E8%AE%AE/a-18757528" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">难民过境区引发争议</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>在边境截住没有难民申请权的人，然后把他们送回家乡：至今为止，关于过境区——比如机场——的议题仅限于讨论中。现在联邦内政部长德迈齐埃就此提出了一份法律草案。 (02.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E8%AF%84%E8%AE%BA%E9%9A%BE%E6%B0%91%E8%BF%87%E5%A2%83%E5%8C%BA%E6%98%AF%E4%BC%AA%E5%91%BD%E9%A2%98/a-18780247" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">评论：“难民过境区”是伪命题</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>政界使用这个词，仿佛它是个魔法咒语：“难民过境区”。似乎这样就能解决难民危机。德国之声评论员Felix Steiner认为，这是一派胡言，毫不现实。 (14.10.2015)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-<div class="news red">
-<a href="http://dw.com/zh/%E6%AC%A7%E7%9B%9F%E5%B0%86%E7%BB%9F%E4%B8%80%E5%92%8C%E5%8A%A0%E9%80%9F%E9%81%BF%E9%9A%BE%E5%AE%A1%E6%89%B9%E7%A8%8B%E5%BA%8F/a-16877080" class="linkable">
-<h2 class="ui-accordion-header ui-helper-reset ui-state-active ui-corner-top" style="cursor: pointer;" role="tab" aria-expanded="true" aria-selected="true" tabindex="0">欧盟将统一和加速避难审批程序</h2>
-<div class="teaserContentWrap ui-accordion-content ui-helper-reset ui-widget-content ui-corner-bottom ui-accordion-content-active" role="tabpanel" style="display: block; padding-top: 0px; padding-bottom: 0px;">
-<p>讨论多年的欧盟避难法改革终于获得通过。今后，欧盟将进一步统一和缩短避难申请的审批程序。但是人权组织认为对避难法的改革缺乏深度。
-(16.06.2013)<span class="arrow"></span></p>
-</div>
-</a>
-</div>
-</div>
-</div>
-</div>
-<p>
-<b>来自难民援助组织的帮助</b></p>
-<p>
-"这些人通常都身处巨大的危机中"，教会难民服务机构的奥利维亚·瑞克曼（Olivia Reckmann）说，他在587a号楼里也有自己的一个办公室。"明爱和基督新教地区组织"支持的这个项目的任务是，成为难民的独立联系人。</p>
-<p>
-"没有教会、专业律师和难民援助组织'Pro Asyl'的参与，就始终会有人在他们人身安全受威胁的情况下仍被遣返"，明爱慈善机构（Caritasverband）的瑞克曼说。"个别案例中曾存在严重失误，对相关人员的生命安全造成威胁。"</p>
-<p>
-Pro Asyl难民援助组织以一个被塔利班威胁的阿富汗银行经理作为最新的例子。据称，在他的"机场庇护申请程序"多次被拒、几近绝望后，法兰克福行政法院对他启动了辅助性的难民保护条例。难民援助组织的发言人梅索维奇（Bernd Mesovic）说，"通过三名难民援助组织的律师的帮助，他自身对相关法律的研究，以及上告到联邦宪法法院的宪法诉讼，最终才使他免于被直接遣送出境"。但是这么大的花费无法套用于所有类似的情况。他说，在这种情况下，联邦移民和难民局的程序"完全失灵"。"我们认为，这种对自身错误不乐意纠正的态度，是来自联邦内政部的政治压力的结果。"而且行政法院的个别法官"原本也曾多次有机会给这个糟糕的把戏划下一个句号。"</p>
-<p>
-Pro Asyl难民援助组织呼吁取消"高风险的快速庇护申请程序"。"这是一个危险的、被缩短的程序，在这种程序中，人们必须在极端困难的环境下尝试去证明自己遭受迫害"，梅索维奇说。Pro Asyl难民援助组织在2009年为此程序作了一个详细的调查，调查报告的就以"草率，不公正，错漏百出"为题指出，坐飞机逃亡通常极其昂贵，只有少数特权阶层才能享有。"就数量而论，使得它在难民申请中只能扮演一个再小不过的角色。"</p>
-<p>
-"这个制度本身就有问题"，明爱组织的瑞克曼确信。他也致力于废除该程序。瑞克曼强调，庇护调查和申请程序的速度，过境区类似拘留的环境，以及对那些特别需要保护的难民的照顾之缺乏，让一个"公正的程序"的产生成为不可能。他还指出，"机场避难申请程序"正是德国境内"避难申请程序"加速的缩影。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422680" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422680_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Gebetsraum" title="祷告室"></a>
-<p>祷告室</p>
-</div> <p>
-<b>587a</b><b>号楼</b></p>
-<p>
-难民来到"临时收容所"的分支后，会住在一个有四张床的房间中，以走廊为界，分开男女。有专门配给家庭的、带有间隔门的套房，其中还有留给女性的、可以从里面锁上的房间。在这幢楼里，也有一个小的基督教礼拜堂和一个穆斯林祷告室。</p>
-<p>
-足球、篮球，一个小的工作室，一个配备了DVD机的电影室，一台电视机，一个健身房，图书，一部可以打往境内外的电话：在这里，可以做的事不少，而且提供多种语言。但是长期以来，并非所有逃亡者的精神状态都如此放松，并有兴趣绘画，或者看电影。</p>
-<p>
-"如果人们意识到，申请失败，他们的心情就会低落下来"，杜哈尔特说。个别人还表示了自杀的想法。这时会请一位急救医生进行评估。刀具等危险物品，则在难民抵达时就被保安拿走了。</p>
-<div class="picBox	medium
-
-
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422678" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422678_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Flur" title="走廊"></a>
-<p>走廊</p>
-</div> <p>
-明显的攻击行为在这个封闭的机构中并不多见。"情绪失控的例子非常罕见"，杜哈尔特说。在仅有的几个例子中：一个牙买加人掀翻了几张桌子，一个非洲人用粪便涂抹自己，以逃避遣返。一些庇护申请者就是无法理解，为什么隔离区里的其他难民可以获准进入德国，而自己不能，尤其当那些人还是自己同胞的情况时。但大多数生活在机场隔离区的人还是相当理智的。</p>
-<p>
-这里的员工从未被攻击过。一共14个工作人员，其中10名社会工作者--还有一名安保人员在这座被联邦警察保护的设施里昼夜看守。"几乎也没有争吵的情况"，杜哈尔特说。"如果有什么不快，常常也是因为电视节目"。</p>
-<div class="picBox	medium
-
-rechts
-">
-<a class="overlayLink" href="#" link="http://dw.com/overlay/overlay_image/s-32487/c-19423419/19422676" rel="nofollow" style="cursor: pointer;">
-<img width="340" height="191" border="0" src="http://dw.com/image/0,,19422676_404,00.jpg" alt="Flüchtlingsunterkunft Frankfurter Flughafen Wohnraum" title="寝室"></a>
-<p>寝室</p>
-</div> <p>
-<b>有争议的年龄划分制度</b></p>
-<p>
-对于这三个面临遣返的非洲人，电视节目并不重要。三人中最年轻的在和一个守卫玩休息室里的"桌上足球"。他说自己只有17岁。真的吗？翻译没有翻错？市政局的贝克解释说，"举目无亲的未成年外国人允许进入德国"。</p>
-<p>
-明爱慈善组织认为，对无人陪伴的未成年难民的年龄认定也存在问题。瑞克曼说，在个别案例中，确认为成年人的鉴定，后来又被撤销。据说曾有青年局的两名工作人员在借助翻译的情况下，必须通过一次对话就确定申请庇护者是否已成年。"实际上这根本不可能。"因为许多未成年人在抵达后，看上去都比实际年龄大。"他们无法在这样的逃亡过程中，还把自己当做一个孩子啊。"</p>
-<p>
-<i>使用我们的</i><i>App</i><i>，阅读文章更方便！给 </i><i>yingyong@dingyue.info</i><i>发送一封空白电子邮件就能得到软件和相关信息！</i></p>
-<p>
-<i>阅读每日时事通讯，天下大事一览无余！给 </i><i>xinwen@dingyue.info</i><i>发送一封空白电子邮件就能完成订阅！</i></p>
 </p>
 <p>
 	<small> ============== 1天前</small>
