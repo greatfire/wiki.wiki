@@ -70,6 +70,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/germany-explosion/" target="nyt-mirror">德国南部���市发生爆炸，1死10伤</a>
+</h2>
+<p>安斯巴赫市一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。官方怀疑这可能是一起炸弹袭击。据美联社报道，德国南部城市安斯巴赫市(Ansbach)警方周日晚间发表声明，称当地一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。警方的简短声明没有透露其他详细信息。据德意志通讯社报道，当地正在举办的露天音乐节有约2500名观众，目前活动已经取消。巴伐利亚州内政部告诉德意志通讯社，这可能是一起炸弹袭击，因为有证据显示爆炸是“有意为之”。当地一位发言人在新闻发布会上表示，早前的报告显示没有人受重伤。官方称，对这起爆炸的意图及责任下定论还为时尚...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/world/20130426/c26boston/" target="nyt-mirror">波士顿嫌犯落网始末</a>
 </h2>
 <p>波士顿马拉松爆炸案嫌疑人为偷窃枪支，打死了一名年仅27岁的校警。他们随后劫持了一名中国商人的奔驰车，车主逃脱报警，沃特敦发生激战。更多细节纠正了一些早先的错误信息。                 Eric Thayer for The New York Times                麻省理工学院一名校警周四晚被嫌犯射杀，警方直升机在现场上方盘旋。                                    Evan McGlinn for The New York Times                    两名嫌犯停留过的加油站。                ...</p>
@@ -137,12 +143,6 @@
 	<small> ============== 1天前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满���朗普崛起，布隆伯格选择支持希拉里</a>
-</h2>
-<p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满特朗普崛起，布隆伯格选择支持希拉里</a>
 </h2>
 <p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
 <p>
