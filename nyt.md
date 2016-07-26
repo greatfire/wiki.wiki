@@ -142,7 +142,7 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满���朗普崛起，布隆伯格选择支持希拉里</a>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满特朗普崛起，布隆伯格选择支���希拉里</a>
 </h2>
 <p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
 <p>
