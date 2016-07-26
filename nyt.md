@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/fort-myers-club-blu-shooting/" target="nyt-mirror">简讯：佛罗里达夜总会枪击案死者都是青少年</a>
+</h2>
+<p>佛罗里达州迈尔斯堡市夜总会周一凌晨发生枪击事件，两名死者一为14岁，一为18岁。这起事件距离奥兰多同性恋夜总会枪击案仅40余天。佛罗里达西南部一处夜总会周一凌晨发生枪击事件，两名青少年死亡，至少另有16人受伤。警方称死者分别为14岁和18岁。警方没有透露对凶手作案动机的任何推测，但认为这“不是一起恐怖活动”。佛州迈尔斯堡市警方在子夜12点30分左右接到报警后赶到Club Blu夜总会。事发的夜总会当晚有一场室内泳装／夜光派对，并有现场表演。派对是专门为青少年举办的。这起事件距离奥兰多同性恋夜总会枪击案仅43天。在6月12日的血案中，枪手打死了49人，50多人受伤。根据《纽约时报》记者LIZET...</p>
+<p>
+	<small> ============== 1分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/dnc-speakers-protests-sanders/" target="nyt-mirror">民主党的团结危机：桑德斯为希拉里拉票遭嘘</a>
 </h2>
 <p>民主党全国大会在内忧外患中开幕：特朗普支持率大幅反弹，泄密邮件让党内充斥愤怒和不满。虽然桑德斯强调击败特朗普的重要性，但支持者仍然对他为希拉里拉票不满。                Jim Wilson/The New York Times                民主党全国大会的观众。                费城——周一，内部存在分歧的民主党努力应对一起电子邮件泄露事件造成的后果，民主党全国大会的第一天充斥着愤怒和不满情绪。这些电子邮件显示，民主党官员暗中策划削弱同希拉里·克林顿(Hillary Clinton)争夺提名的参议员伯尼·桑德斯(Bernie Sanders)，试...</p>
 <p>
-	<small> ============== 11分钟前</small>
+	<small> ============== 16分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/china-media-sina-sohu-netease-phoenix/" target="nyt-mirror">中国多家门户网站原创新闻栏目遭关停</a>
 </h2>
@@ -74,7 +80,7 @@
 </h2>
 <p>最新的邮件泄露事件暴露了民主党内部的裂痕；桑德斯还有最后一次机会面向全国宣扬他的政治主张；米歇尔·奥巴马亮相，开启从奥巴马到克林顿的过渡。                Scott McIntyre for The New York Times                周六，希拉里·克林顿和参议院蒂姆·凯恩在迈阿密的一场竞选活动上。                                    Al Drago/The New York Times                    上周，米歇尔·奥巴马在华盛顿讲话。                    费城——民主党全国代...</p>
 <p>
-	<small> ============== 5小时前</small>
+	<small> ============== 6小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/debbie-wasserman-schultz-dnc-wikileaks-emails/" target="nyt-mirror">泄露邮件显示桑德斯被“黑”，民主党高层辞职</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/germany-explosion/" target="nyt-mirror">德国南部城市发生爆炸，1死10伤</a>
 </h2>
 <p>安森巴赫市一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。官方怀疑这可能是一起炸弹袭击。                Daniel Karmann/European Pressphoto Agency                德国安森巴赫市，周日晚间的爆炸发生后，警察在现场警戒。                据美联社报道，德国南部城市安森巴赫市警方周日晚间发表声明，称当地一个露天音乐节现场附近发生爆炸，一名男子被自己携带的爆炸装置炸死，另有10人受伤。警方的简短声明没有透露其他详细信息。据德意志通讯社报道，当地正在举办的露天音乐节有约2500名观众，...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160725/china-jobs-donald-trump/" target="nyt-mirror">中国抢走美国人的工作？如今情况或已逆转</a>
-</h2>
-<p>中国制造业成本不断攀升，几乎与美国持平。外国企业纷纷将工厂和资金撤回本国，或迁至劳动力更便宜的亚非国家。据估计，今年中国失业及不充分就业率将达12.9%。                Agence France-Presse — Getty Images                2012年，富士康的一名中国雇员。这家台湾制造商因其中国工厂为苹果公司代工iPhone而广为人知，他们计划在印度建多达12家新装配厂。                北京——唐纳德·J·特朗普(Donald J. Trump)在竞选总统的过程中一直宣称，中国正抢走美国制造业的工作。周四，共和党总统提名人特朗普在...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
