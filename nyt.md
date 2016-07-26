@@ -44,7 +44,7 @@
 </h2>
 <p>最新的邮件泄露事件暴露了民主党内部的裂痕；桑德斯还有最后一次机会面向全国宣扬他的政治主张；米歇尔·奥巴马亮相，开启从奥巴马到克林顿的过渡。                Scott McIntyre for The New York Times                周六，希拉里·克林顿和参议院蒂姆·凯恩在迈阿密的一场竞选活动上。                                    Al Drago/The New York Times                    上周，米歇尔·奥巴马在华盛顿讲话。                    费城——民主党全国代...</p>
 <p>
-	<small> ============== 2小时前</small>
+	<small> ============== 3小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/debbie-wasserman-schultz-dnc-wikileaks-emails/" target="nyt-mirror">泄露邮件显示桑德斯被“黑”，民主党高层辞职</a>
 </h2>
