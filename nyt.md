@@ -32,13 +32,13 @@
 </h2>
 <p>民主党全国代表大会今日在费城开幕，米歇尔·奥巴马(Michelle Obama)、伊丽莎白·沃伦(Elizabeth Warren)和伯尼·桑德斯(Bernie Sanders)将发表演讲。欢迎收看直播：相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少19人死</a>
 </h2>
 <p>据媒体报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀杀人，至少已造成19人遇难。嫌疑人曾是该中心雇员，行凶前高喊“所有残疾人都应该消失！”                Kyodo, via Reuters                周二清早，相模原市一家残疾人服务中心外的警察。                东京——日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀行凶，造成至少19人死亡。报道称，26岁的植松圣(Satoshi Uematsu)在刚过凌晨2点30分的时候开始实施暴行。事发地相模原市为一座小城，位于东京以西一个小时车程的地方。据报...</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">挑战中国一党执政思想的革命性发现</a>
 </h2>
@@ -56,7 +56,7 @@
 </h2>
 <p>过去20年间，中国出土了一批战国竹简，这批文献不仅挑战了史学界的种种定论，还让我们看到当年的思想者并不认同今天被共产党拿来为其执政辩护的“天命说”。                Courtesy of Tsinghua University                 带有人形图案的占卜表来自筮法。它发表于《清华大学藏战国竹简》（肆）。                本文最初发表于《纽约书评》(The New York Review of Books)。纽约时报中文网翻译、发表此文，获得了《纽约书评》的授权。在北京准备举办2008年奥运会的时候，香港发生了一起小小的戏剧性事件。时间再往前...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/democratic-national-convention/" target="nyt-mirror">民主党全国大会开幕日3大看点</a>
 </h2>
