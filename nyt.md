@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/dnc-speakers-protests-sanders/" target="nyt-mirror">民主党的团结危机：桑德斯为希拉里拉票遭嘘</a>
+</h2>
+<p>民主党全国大会在内忧外患中开幕：特朗普支持率大幅反弹，泄密邮件让党内充斥愤怒和不满。虽然桑德斯强调击败特朗普的重要性，但支持者仍然对他为希拉里拉票不满。                Jim Wilson/The New York Times                民主党全国大会的观众。                费城——周一，内部存在分歧的民主党努力应对一起电子邮件泄露事件造成的后果，民主党全国大会的第一天充斥着愤怒和不满情绪。这些电子邮件显示，民主党官员暗中策划削弱同希拉里·克林顿(Hillary Clinton)争夺提名的参议员伯尼·桑德斯(Bernie Sanders)，试...</p>
+<p>
+	<small> ============== 6分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/china-media-sina-sohu-netease-phoenix/" target="nyt-mirror">中国多家门户网站原创新闻栏目遭关停</a>
 </h2>
 <p>新浪、网易等网站的原创新闻栏目被要求关停或“整改”。这些栏目多为自采的调查性报道，题材时常涉及污染、食品安全等。中共对新闻报道的限制进一步升级。                Andy Wong/Associated Press                                                    Reuters                    中国勒令数家读者众多的门户网站停止大量自采自编新闻的做法。数周之前，中国网信办主任鲁炜突然去职。                    香港——中国责令国内几家最受欢迎的门户网站停止大批自行采编的新闻，此举可能会在...</p>
 <p>
-	<small> ============== 30分钟前</small>
+	<small> ============== 1小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/usa/20160726/cc26dnclive/" target="nyt-mirror">直播：民主党大会首日</a>
 </h2>
@@ -50,7 +56,7 @@
 </h2>
 <p>过去20年间，中国出土了一批战国竹简，这批文献不仅挑战了史学界的种种定论，还让我们看到当年的思想者并不认同今天被共产党拿来为其执政辩护的“天命说”。                Courtesy of Tsinghua University                 带有人形图案的占卜表来自筮法。它发表于《清华大学藏战国竹简》（肆）。                本文最初发表于《纽约书评》(The New York Review of Books)。纽约时报中文网翻译、发表此文，获得了《纽约书评》的授权。在北京准备举办2008年奥运会的时候，香港发生了一起小小的戏剧性事件。时间再往前...</p>
 <p>
-	<small> ============== 1小时前</small>
+	<small> ============== 2小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少15人死</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/business/20160725/china-jobs-donald-trump/" target="nyt-mirror">中国抢走美国人的工作？如今情况或已逆转</a>
 </h2>
 <p>中国制造业成本不断攀升，几乎与美国持平。外国企业纷纷将工厂和资金撤回本国，或迁至劳动力更便宜的亚非国家。据估计，今年中国失业及不充分就业率将达12.9%。                Agence France-Presse — Getty Images                2012年，富士康的一名中国雇员。这家台湾制造商因其中国工厂为苹果公司代工iPhone而广为人知，他们计划在印度建多达12家新装配厂。                北京——唐纳德·J·特朗普(Donald J. Trump)在竞选总统的过程中一直宣称，中国正抢走美国制造业的工作。周四，共和党总统提名人特朗普在...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/education-career/20160623/in-college-turmoil-signs-of-a-changed-relationship-with-students/" target="nyt-mirror">美国高等教育领域最为惊人的转变——���好学生</a>
-</h2>
-<p>如今美国大学与学生之间的关系发生了惊人转变。学校将学生视为消费者，用精良硬件设施去百般取悦学生，而这些设施或许与学习关联甚少。而给老师打分也成为了通行做法。                David Bowser for The New York Times                位于拉伯克的得州理工大学内的嬉水池。                                    Chris Gash                                                            Dan Gill for The New York Times...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
