@@ -32,7 +32,7 @@
 </h2>
 <p>民主党全国大会在内忧外患中开幕：特朗普支持率大幅反弹，泄密邮件让党内充斥愤怒和不满。虽然桑德斯强调击败特朗普的重要性，但支持者仍然对他为希拉里拉票不满。                Jim Wilson/The New York Times                民主党全国大会的观众。                费城——周一，内部存在分歧的民主党努力应对一起电子邮件泄露事件造成的后果，民主党全国大会的第一天充斥着愤怒和不满情绪。这些电子邮件显示，民主党官员暗中策划削弱同希拉里·克林顿(Hillary Clinton)争夺提名的参议员伯尼·桑德斯(Bernie Sanders)，试...</p>
 <p>
-	<small> ============== 6分钟前</small>
+	<small> ============== 11分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/china-media-sina-sohu-netease-phoenix/" target="nyt-mirror">中国多家门户网站原创新闻栏目遭关停</a>
 </h2>
