@@ -11,7 +11,7 @@
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d1zg4pcthrwbwl.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://d22weoaxwadxjh.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -21,9 +21,46 @@
                 <td></td>
                 
         
-        <td><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d3nw6kcmyopsns.cloudfront.net">https://d3nw6kcmyopsns.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/></td>    </tr>
 </table>
 <h2>
+	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%BC%80%E6%94%BE%E6%9D%82%E5%BF%97%EF%BD%9C%E9%87%91%E9%92%9F%EF%BC%9A%E4%B8%8D%E6%9C%BD%E7%9A%84%E5%8F%8D%E5%8F%9B%EF%BC%9A%E6%96%BD%E9%81%93%E8%8A%AC%E5%A0%A1/" target="cdt-mirror">开放杂志｜金钟：不朽的反叛：施道芬堡</a>
+</h2>
+<p><p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/jiating.jpg?resize=550%2C309" alt="jiating" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/jiating.jpg?w=700 700w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/jiating.jpg?resize=300%2C168 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"></p>
+<p>我在柏林观感中提到施道芬堡（1907～1944），他是谁？有人不明白。他是1944年7月20日刺杀希特勒事件的主角。失败後被残酷处决。我最早在阅读《第叁帝国的兴亡》中知道他，2004年，德国纪念720事件60週年，讚扬施道芬堡他们「代表一个善良而民主的德国」，我曾撰文《林彪与施道芬堡》刊於开放杂誌（附件）。2008年美国大明星汤告鲁斯（Tom Cruise 1962-）主演电影《行动代号Valkyrie》也是讚扬施道芬堡上校的勇敢牺牲。</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_b1.jpg?resize=550%2C508" alt="20160725jin_b1" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_b1.jpg?w=764 764w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_b1.jpg?resize=300%2C277 300w" sizes="(max-width: 550px) 100vw, 550px" data-recalc-dims="1"><br>
+被盟军炸毁的柏林一个区</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_c.jpg?resize=549%2C309" alt="20160725jin_c" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_c.jpg?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_c.jpg?resize=300%2C169 300w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"></p>
+<p>汤姆克鲁斯2008年主演的影片《行动代号-华尔奇丽雅》票房2亿美元</p>
+<p>1944年纳粹败象毕露，疯狂屠杀犹太人及战俘，身居德军高层的施和密谋反对派决定只有除掉希特勒才能结束战争挽救德国。施上校於7月20日参与希特勒军事会议之机，安放强力定时炸弹，可惜引爆後，希仅受伤倖存。施21日被捕当日即惨死於陆军总部。我7月5日遊览中，找到总部旧址，在处死施道芬堡上校的位置，立有他的塑像，周围有碑文纪事。遊客不多，场景一片肃穆。（图1）</p>
+<p><img src="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_a1.jpg?resize=549%2C739" alt="20160725jin_a1" srcset="https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_a1.jpg?w=740 740w, https://i2.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_a1.jpg?resize=223%2C300 223w" sizes="(max-width: 549px) 100vw, 549px" data-recalc-dims="1"><br>
+施道芬堡就刑处纪念像</p>
+<p>思君悠悠叁十年，今日拜祭灵前，可慰夙愿。施道芬堡出身贵族世家，少壮从军。终於脱出大日耳曼主义变为反抗法西斯独裁而献身的勇士。他们同党有元帅、将军，高级官员二百馀人，计划炸死希特勒之後接管政权，史家指出，他们掌权可以免除400万德国人、100馀万苏美英军和100万犹太人在二战最後的死亡。他在日记中写道：我做，人民骂我是叛徒；不做，是良知的叛徒。最後他选择做。那时，他已在战争中失去一眼一臂，另一只手只剩叁个手指。他的无畏、刚毅和组织能力，成就了杀身成仁——威武不能屈的英名。密谋失败後被捕7000人，被杀5000人。</p>
+<p><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_d.jpg?resize=552%2C314" alt="20160725jin_d" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_d.jpg?w=640 640w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/20160725jin_d.jpg?resize=300%2C171 300w" sizes="(max-width: 552px) 100vw, 552px" data-recalc-dims="1"><br>
+1945年的希特勒。</p>
+<p>施道芬堡和他的死党们，没有改变历史进程。从1944年720事件到1945年5月纳粹覆灭，仍然是二战最惨烈的决战阶段，光柏林战役，苏军就牺牲50万、德军32万。上百万人无家可归，柏林、华沙、汉堡等名都被夷成废墟……希特勒和整个国家几乎同归於尽。铁的逻辑显示，一个极权制度如果已经独裁兇狂无人性到纳粹化的地步，就只有用火与剑去毁灭它。纳粹德国的灭亡是苏联和英美倾国之现代武力所造成，中国内战的山寨性质与伤亡代价，简直无法相比。毛的独裁也尚未达到希特勒踏平欧洲的地步，只是蹂躏一穷二白的几亿愚民独逞威风而已，林彪父子的反叛也就难免显得滑稽搞笑。</p>
+<p>【附录】</p>
+<p>林彪与施道芬堡</p>
+<p>金钟（2004）</p>
+<p>林彪，中国家喻户晓，施道芬堡是谁？是1944年前刺杀大独裁者希特勒失败而被处决的德国军官。七月二十日，德国总理施罗德为纪念这个暗杀事件六十周年而举行典礼，盛讚当年那批德国军官，代表了“另一个善良而民主的德国”。</p>
+<p>施道芬堡出身于德国贵族世家，军校高材生，1940年33岁已出任陆军参谋长。1942年开始对希特勒的侵略战争心存异议。1943年从北非战场受伤残疾返柏林後，成为反纳粹地下运动成员，1944年7月20日趁出席希魔在「狼穴」（今波兰北部边境）召集的高级将领会议之机，携带一枚威力强大的定时炸弹置公事包中，爆炸前离开，但被另一军官挪动了一下位置，因橡木桌脚的间隔而使爆炸後希特勒只受轻伤，四人当场炸死。事後，施道芬堡当晚在柏林被捕，立即被处决。纳粹借此案大规模整肃了五千多人，处死或送进集中营。</p>
+<p>历史学家对这次暗杀希魔的计画和施道芬堡的勇敢给予高度评价，认为如果暗杀成功，二战最後阶段丧生的四百万德国人，数百万犹太人、上百万苏联红军及十多万美英军人，可能倖存下来。论坛上没有给「以暴易暴」论以任何空间。</p>
+<p>不久前，一位朋友告诉我，他的美国亲戚瞭解到文革的残暴与疯狂後，问他：为什麽没有人暗杀毛泽东？</p>
+<p>听到这种问题，不由人想起林彪的叛逃事件。林彪1971年「九一叁」出逃苏联，在蒙古温都尔汗机毁人亡，33年来一直是中共史研究的最大谜团。林彪是毛的副统帅，一夜之间变成最大的「反革命」，其中包含的罪名之一，便是策划谋害毛主席，證据是林彪之子林立果的「小舰队」活动及其「五七一工程纪要」。几个杀毛计画均告破产。</p>
+<p>但不少学者与中共幹部对林彪案的官方材料持怀疑态度，涉案家属更有企图为林彪翻案者。十馀年来也有不少著述提出种种说法。最近读到《当代中国研究》夏季号所刊王年一等叁人的文章，称九一叁事件是毛泽东逼出来的。该文搜集不少可信官方半官方材料，说明毛虽选定林彪为接班人，但在文革高潮之後，便欲除掉之。直到南巡，亲自给林彪定性定罪，等於下逐客令，把林彪逼上绝路。而处於病态的林彪已準备好坐牢和就义，只因妻儿不认命，才亡命出逃……</p>
+<p>王年一是中共国防大学退休教授，知名的文革史专家。这篇文章不掩其批毛反毛立场，对毛的「蛮横无理，任意诬陷，信口捏造」等恶行恶状直斥不讳。但还没有当然也不可能有上升到毛罪当诛的程度。而且，文中无一字提到林立果的杀毛计画与林彪出逃的关连（最近吴法宪夫人接受媒体访问说，「四大金刚」都不知道林彪反毛的计画，否则，以他们的力量，历史一定改写。反毛只是林立果的遊戏罢了。）</p>
+<p>从正义和勇敢的普世观念而言，过去文人可以骂「杀老蒋以谢天下」，则暴君、独裁者、杀人魔王毛泽东完全该杀，正所谓中共行话「罪大恶极，不杀不足以平民愤」，毛的下场应该是齐奥塞斯库式的暴死或遭到行刺暗杀。但是，中国人被他害死数千万人，大大超过一场世界大战的死亡人数，毛在位二十七年，什麽意外也没有发生（直到八九民运中几个湖南青年向天安门毛像扔油墨，还被判了重刑）。已知的只有林彪案有些杀机隐藏其中。当「五七一工程纪要」公诸于世时，读过《第叁帝国兴亡史》的人，颇有一番心跳与感慨，但是迄今似无一人公开讚赏林立果一夥的杀毛行为。中共强大的主旋律和成王败寇的千年传统早把二五六号叁叉戟残骸及其死者，扫进了「历史的垃圾堆」。更有甚者，张艺谋之流，连荆轲刺秦王的一点古代浪漫主义，也要丢进故字堆里去。当司马迁的刺客列传被唾弃之後，崇尚侠义精神的中华民族剩下的大约就只有几分乡愿、苟安和脂粉气了。不久前听到夫婿兼党国元勳被害到死无葬身之地的王光美，在公私场合都仍对「毛主席」礼赞有加，难怪那麽多人一朝平反，便感到了皇恩浩荡。</p>
+<p>（原载《开放》 2004年九月号，署名东方朔）(http://www.dajiyuan.com)<br>
+1<br>
+更多文章</p>
+<hr><p><small>© 山巅的呼唤 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
+<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%BC%80%E6%94%BE%E6%9D%82%E5%BF%97%EF%BD%9C%E9%87%91%E9%92%9F%EF%BC%9A%E4%B8%8D%E6%9C%BD%E7%9A%84%E5%8F%8D%E5%8F%9B%EF%BC%9A%E6%96%BD%E9%81%93%E8%8A%AC%E5%A0%A1/">Permalink</a> |
+<br>
+Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%88%BA%E5%AE%A2/?category=18271" rel="tag">刺客</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8F%8D%E5%8F%9B%E8%80%85/?category=18271" rel="tag">反叛者</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%96%BD%E9%81%93%E8%8A%AC%E5%A0%A1/?category=18271" rel="tag">施道芬堡</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%9E%97%E5%BD%AA/?category=18271" rel="tag">林彪</a><br>
+订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
+<p>
+	<small> ============== 1小时前</small>
+</p><h2>
 	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E5%8D%8E%E5%A4%8F%E6%96%87%E6%91%98%EF%BD%9C%E6%88%91%E4%BB%AC%E5%BF%85%E9%A1%BB%E8%AF%B4%E7%9A%84%E8%AF%9D-%E5%85%B3%E4%BA%8E%E3%80%8A%E7%82%8E%E9%BB%84%E6%98%A5%E7%A7%8B%E3%80%8B/" target="cdt-mirror">华夏文摘｜我们必须说的话––关于《炎黄春秋》事件的呼吁书</a>
 </h2>
 <p><p>2016年7月13日，炎黄春秋的主管单位中国艺术研究院，突然袭击，单方面撕毁2014年12月签订的协议，悍然夺取了炎黄春秋的编辑、发行和财务等全部权力，窃取了《炎黄春秋》官方网站的密码，发布夺权后“继续坚持原来编辑方针”的虚假信息，还派人带着行李卷进驻了编辑部。西城区文化执法队进入杂志社，要求打开每个房间，搜查所谓“非法出版物”。强占人员堵在大门口，要求搜查杂志社出纳员唐女士的包。</p>
@@ -665,99 +702,6 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%A4%A9%E7%81%BE
 订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
 <p>
 	<small> ============== 3天前</small>
-</p><h2>
-	<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BD%91%E6%98%93%E4%BA%BA%E9%97%B4-%E8%BA%B2%E8%BF%87%E5%90%83%E4%BA%BA%E9%98%B2%E7%A9%BA%E6%B4%9E%EF%BC%8C%E8%BF%98%E6%98%AF%E4%B8%A2%E4%BA%86%E5%AE%B6/" target="cdt-mirror">网易人间 | 躲过“吃人”防空洞，还是丢了家</a>
-</h2>
-<p><div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-%E4%B8%8A%E5%8D%884.27.15.png?resize=535%2C340" alt="网络图" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.27.15.png?w=535 535w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.27.15.png?resize=300%2C191 300w" sizes="(max-width: 535px) 100vw, 535px" data-recalc-dims="1"><p>网络图</p></div>
-<blockquote><p>犹明友告诉老人：“你怕他干撒子啊你怕，给你说，怕都不要怕。”陈智碧说她没有怕，上次电线烧坏，她去找街道办的人“你们再不给我弄好，我就去压马路了哦！”那方面回应：“你去压嘛！”</p></blockquote>
-<p><strong>1</strong></p>
-<p>1939年，陈智碧跟随外婆逃难到重庆时，还只是一个10岁的女童。</p>
-<p>陈智碧的身世，用她自己的话说，就是“一出生都没得妈老汉”。外婆平时靠帮河岸上拉船的纤夫补点衣服赚钱，而她就在傍晚去菜市场拣点别人不要的剩菜拿回来吃。</p>
-<p>1941年仲夏，日军开始轰炸重庆。</p>
-<p>她们住的地方后面有一条隧道，想躲进去就要“花三个硬洋买一个入洞证”。因为穷，陈智碧和外婆没能进去，等到周围有证的人都进去了，负责管理防空洞的人就把洞门锁上，自己躲到另外一个洞子里去。</p>
-<p>结果那晚日军的飞机没有来，防空警报也没有解除，当然，洞门也没有开。洞内氧气稀薄，暑热难消，人数已经超出了上限，部分油灯渐渐熄灭，婴儿和小孩发出令人揪心的哭叫声。</p>
-<p>第二天一早，陈智碧跟外婆从不牢靠的“蛮子洞”（能容纳两三人的小洞穴）里出来，看见周围的房子、商店的门，都不再有人开了。她说，“早上开始，从那个防空洞里面不断抬出尸体，尸体就扔在箩蔸里面。”</p>
-<p>很多人全家都躲进去了，带着金项链和手镯，却“全家都死在那里面”。</p>
-<p>重庆解放后，政府组织清理了这条隧道，加以维护并拓宽。后来，这条隧道就成为了重庆轨道交通一号线通行路线的一部分。</p>
-<p>而这个陈智碧跟随外婆来到的地方，就是著名的重庆“十八梯”，真正象征着“老山城”的地方。在这里，她瞥见了一座城的变迁。</p>
-<p><strong>2</strong></p>
-<p>在重庆还没发展起来的时候，十八梯已经聚集了不少人。</p>
-<p>有从农村来这里当棒棒讨生活的、有江湖术士、卖烧饼的、修脚的、性工作者……九十年代末到千禧年初，甚至能在十八梯的地上，看到吸毒者留下的针头。</p>
-<p>十八梯地处渝中半岛的下半城，靠近长江，湿气较重，常年居住在这里的人隔三差五就要拔火罐。</p>
-<p>那时候，常能看到的景象就是一个中年男人赤裸上身，坐在街边，背上贴满了木制的罐子，周围的人都围拢过来凑热闹。</p>
-<p>当时的十八梯，最不缺的就是人和热闹。这里是一个“人满为患”的小型底层社会缩影。直到上世纪60年代，这里的户籍也是“只准出不准进”。</p>
-<p>1997年重庆成为直辖市后，经济迅速腾飞，并逐渐发展成为西部的中心城市。而十八梯依旧老样子，只是小旅馆的价格从5元涨到了10元，理发店的招牌变得更加破旧了，地上多出了许多垃圾，一到夏天，水沟里就散发出令人难以忍受的味道。</p>
-<p>可是与十八梯仅有一街之隔的解放碑，却已经发展成了重庆的中心，那里高楼大厦拔地而起。难以想象，十八梯在一个直辖市的中央商务区旁边，竟然风雨飘摇存在了百年。</p>
-<p>而在这百年后，十八梯的命运也注定要被改写。</p>
-<p>2010年7月28日，重庆政府正式启动了十八梯的拆迁工程。到2015年3月，就有超过95%的居民签订了安置补偿协议。2015年6月，十八梯原有的七千七百多户人家陆续搬走，只剩下零散的一百多户没有达成协议。</p>
-<p>其中，就有陈智碧一家。</p>
-<p>陈智碧从小没有父母，长大后也因为身体原因，没有生育能力。她从未婚嫁，隔壁的老邻居、中医刘强说她，“是个孤人，没得生”。</p>
-<p><strong>3</strong></p>
-<p>陈智碧确实是个“孤人”。她常常觉得“很孤单”，以至于觉得死都没有那么可怕了。</p>
-<p>在十八梯居住的最后几个月里，陈智碧并没有因为“房子要拆了”而显得很焦躁。她已八十有余，每天无事可做，就只剩下锻炼身体和看电视。她每天早晨七点起床，去长江边的公园散步，跟她的那些老年朋友唠唠家常，跑跑步，扭扭腰。遇到不认识的人，也常常会热切地打招呼。</p>
-<p>中午回到家，她会做好饭菜等待侄子陈勇。</p>
-<p>陈勇在1997年搬来十八梯与陈智碧同住。他今年41岁，面相斯文，说话轻声细语。白天在小什字的一家保险公司做推销员，晚上在重庆儿童医院兼职做夜班保安。</p>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-%E4%B8%8A%E5%8D%884.28.29.png?resize=572%2C380" alt="△陈智碧与陈勇在十八梯184号家门口" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.28.29.png?w=572 572w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.28.29.png?resize=300%2C199 300w" sizes="(max-width: 572px) 100vw, 572px" data-recalc-dims="1"><p>△陈智碧与陈勇在十八梯184号家门口</p></div>
-<p>陈勇的妻子和孩子都在合川老家生活，问他为什么要一天打两份工，他回答，“娃儿一个月上托儿所就是一千多，想减轻点家庭负担。”</p>
-<p>陈智碧与侄子的吃食并不丰盛。一份吃了两天的空心菜，一碟还有几片肉的烧白，一锅蔬菜汤。仅此而已。</p>
-<p>每天午饭过后，陈智碧都要躺在床上看会电视。那台电视机和隔壁厨房里的旧冰箱，是他们仅有的家电。</p>
-<p>陈智碧住的房子是老式木制的吊脚楼，两层，加起来不到50平方米。进门便是一截狭窄的楼梯，客厅、饭厅和陈智碧的卧室是融为一体的。</p>
-<p>屋顶很矮，一个成年人伸手便能摸到那颗唯一的白炽灯。床边摆放着许多的杂物，有过期的报纸和成捆的旧衣服。在电视机一旁的木桌上，挂着家里唯一的相框，里面有一张大的黑白相片，还有一些零散的登记照。</p>
-<p>陈智碧家的大门，白天一直都是敞着的。门口是一个十平米左右的水泥坝子，坝子上有的两只猫，一公一母，是陈智碧捡回来的。上个月，刚刚生了一窝小猫。</p>
-<p>“那些搬走了的，把猫儿丢下来，好可怜嘛”，她形容这些猫是“流浪者”。</p>
-<p>坝子再靠外面，就是连通解放碑和十八梯的一条通道。这条梯坎上来往的人络绎不绝，陈智碧在家门口的床上休息，便能听到外面的行人脚步匆匆。</p>
-<p>有一次，陈智碧躺在床上午睡，大门敞开，把电视机的声音调得很大。百米之外的电视台已经开始动工了，挖掘机轰轰隆隆的声音传到了屋子里。她从梦中惊醒，“哪里想搬嘛，真的是一点都不想走啊”。</p>
-<p><strong>4</strong></p>
-<p>还有一部分人也不想走。在十八梯最后的日子里，没有搬走的住户依旧过着跟平常一样的生活。</p>
-<p>陈智碧隔壁的老中医刘强每天都戴着圆框眼镜看报纸，屋内两张用来针灸按摩的床早就“无人问津”；再往上走，一对中年夫妇还在做着炒菜馆的生意，屋门前摆上三张桌子，时常会有来往的人坐下，点一份豆花，一碟烧白，一瓶老白干，坐下就吃上个把钟头。</p>
-<p>不过，没有搬家的陈智碧，还是会遇到一些小麻烦。</p>
-<p>一天早上起来，她打开电视，发现都是雪花屏，“又遭偷了”。陈勇上班回不来，便请来了他从前的同事犹明友来帮老人安装电视闭路线。</p>
-<p>犹明友从对面小卖部里牵出来一根线，通过顶上纵横交错的电线接到陈智碧家里。“勒个房子垮是个时间问题”，犹明友一边在装电线一边自言自语。他体型微胖，看上去很憨厚。安装完毕，陈智碧留他下来吃晚饭。犹明友在厨房里一边洗脸一边告诉老人：“你怕他干撒子啊你怕，给你说，怕都不要怕，你在这个地方生存基本的东西还是要有。”</p>
-<p>陈智碧说她没有怕，上次电线烧坏，她去找街道办的人“你们再不给我弄好，我就去压马路了哦！”那方面回应：“你去压嘛！”</p>
-<p>在十八梯拆迁的中后期，火灾，电线、光缆被盗类似的事，时有发生。居民们都心照不宣——“就是那些拆迁办的人搞的鬼。”</p>
-<p>陈智碧家门框上本应该挂门牌的地方，如今已经积了一层厚厚的灰——前几个月街道办新发的门牌，又被偷了。</p>
-<p>晚上陈勇去儿童医院上夜班了，陈智碧独自坐在自家门口的椅子上，会在昏暗的灯光里唱起歌。</p>
-<p>六月末的重庆已有了闷热的迹象。一连下了几天的雨，将陈智碧家旁边无人居住的邻屋的房梁摧垮了。陈智碧拿着火钳，把掉落下来的砖瓦一块一块捡到桶里，再提出去倒掉。她想把房屋整修一遍，但又想到“住一天算一天的，不好整”。</p>
-<p>门口这条梯坎白天来来往往的行人很多，但一到晚上就悄无声息。就在同一时间，与十八梯仅一街之隔的解放碑商圈却是夜夜笙歌，上演着一出出都市人纸醉金迷的故事。</p>
-<p>此时中心商圈的繁华热闹，与过去十八梯的热闹不再相同。它有着吞噬周边的力量，以及势如破竹的速度。</p>
-<p>周围的人都陆续搬走了，陈智碧一家两口依旧住在破败的屋子里。一天中午她散步回来，看到隔壁中医刘强的房子被强拆了，里面的瓶瓶罐罐都被砸了，“还以为失火了”。</p>
-<p>面对这样的情况，陈智碧其实也想过搬走，但是条件一直没有谈好。据了解，十八梯片区拆迁安置的赔偿是不一样的。靠近较场口转盘的房子拆迁赔偿的价格较高，但在通往长江的这条人行道边上的房子，价格就相对偏低，再加安置房在九公里，（九公里属于重庆南郊的巴南，离陈勇上班的地方，来回要花上两三个小时通勤。）他们就更不愿意去了。</p>
-<p>陈智碧说，“在这里住了一辈子，习惯了，搬到那些高楼去，电梯我都坐不来”。</p>
-<p><strong>5</strong></p>
-<p>周围的邻居接二连三搬走之后，陈智碧就打算去做一个十八梯184号的门牌，“以后走了也算是留作纪念”。一周后，她杵着那把破旧的黑伞，拿着一块门牌号，颤颤巍巍地走在回家的路上。</p>
-<p>路上有人问她：“孃孃，你买的撒子哦？”她说“买的门牌，以前那个遭偷了，勒些贼娃子门牌都要偷。”回到家，陈智碧跑到屋内拿出了一盒生锈的钉子，又借来一把锤子，踩着木凳，把门牌号钉了上去。因为门框上太高，她只钉了靠下面的两个孔。</p>
-<p>但这块门牌并没有保持太久，又“被丢”了。</p>
-<p>那天早上，她杵着黑伞，走去公园散步。当时她似乎有着预感，带上了平时没有带的手机。“那个手机带起又重又不方便，但是那天我就带了”。</p>
-<p>可她却不知道，那天离开十八梯的家，就是永别。</p>
-<p>临近中午，陈智碧像往常一样从长江公园走回家，“我走到电视台的时候，来了一辆救护车，就把我架起上去了”。陈智碧预感到家里出事了，便告诉他们“让我下去，我要回家”，车上的人说：“不要回去了，你屋头的房子都没得了”。</p>
-<p>“你让我回去看一下，我要回去”陈智碧仍旧坚持。</p>
-<p>“你回去干撒子嘛，房子都消烂了，屋都进不到，东西都给你搬到九公里去了，你到那里去，我撒子都给你安排好了的”。陈智碧记不清楚到底是谁对她说的这些话。</p>
-<p>陈智碧没能回到十八梯的家，她被拖上救护车，被人送到了九公里的安置房里。一并带去的，还有为她收拾好的几大包家当。那些人给陈智碧买了日常的洗漱用品，给她提了一箱牛奶，还把房间的床铺好。</p>
-<p>“那些人把我还是照顾得很周到”。</p>
-<p>当晚，她一个人呆在陌生的房子里，待陈勇下班后，拿起手机跟他通了一次电话“我给你说，你回去不到了，屋都没得了”。</p>
-<div><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-%E4%B8%8A%E5%8D%884.29.43.png?resize=572%2C382" alt="△陈智碧的家被强拆后，她每天都要来山城步道走一圈" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.29.43.png?w=572 572w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.29.43.png?resize=300%2C200 300w" sizes="(max-width: 572px) 100vw, 572px" data-recalc-dims="1"><p>△陈智碧的家被强拆后，她每天都要来山城步道走一圈</p></div>
-<p>第二天一早，陈智碧一个人从九公里的安置小区走出来，因为不识路，她问了好多次，走过了三条大马路。“那个小区的车站，比走解放碑还要远”。</p>
-<p>十八梯184号的房子被拆后，周围砌起了水泥墙。想起家里有些东西还没有拿，陈智碧便找来一个“棒棒”。</p>
-<p>她把泡菜坛子拿出来一看，都长花了。还有许多照片都弄丢了。那些照片都是来来往往的旅人给她拍的。</p>
-<p>他们所有的家什都被搬到了九公里，陈勇计划着把这些东西再搬到和平路租的房子里去。因为那里离他工作的地方很近。</p>
-<p>八月份的太阳明晃晃地挂在天上，一点都不吝啬地把阳光分享给这座城市的人。陈勇花钱叫来一辆面包车，把东西拉到了和平路。因为住在十层，东西太多不好搬，即使是从半中拦腰的斜坡上去，也要爬六层。</p>
-<p>于是陈智碧跟她的侄子，一人背着一个大包裹，爬上了斜坡，又爬了六层楼，来来回回很多次。</p>
-<p>在那个炎热的夏天，陈智碧正式告别了她的十八梯184号。</p>
-<p><strong>后记：</strong></p>
-<p>现在，陈智碧睡午觉再也不用担心自己的房子被拆，那些挖掘机施工时发出的刺耳噪音，也听不见了。</p>
-<p>十八梯拆迁完成后，重新修建的十八梯片区将与解放碑的“十字金街”紧密相连，会有新地标拔地而起。而处于凤凰台旁边的原法国领事馆旧址处，将建造一个“十八梯博物馆”。</p>
-<div><img src="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-%E4%B8%8A%E5%8D%884.30.22.png?resize=571%2C377" alt="△陈智碧住在十层的筒子楼里，楼顶就是天台，她常常在这里观望" srcset="https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.30.22.png?w=571 571w, https://i1.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.30.22.png?resize=300%2C198 300w" sizes="(max-width: 571px) 100vw, 571px" data-recalc-dims="1"><p>△陈智碧住在十层的筒子楼里，楼顶就是天台，她常常在这里观望</p></div>
-<p>十八梯184号门口的这条通道将会被保留下来，只是原有的房屋、居民都不见了。</p>
-<p>如今，在十八梯的观景台上，依然有许多人来来往往。坐在树下休息的人，成堆地打着扑克，喝着盖碗茶，还有聚集于此的山城“棒棒军”、卖狗皮膏药的、卖自拍杆的、卖手机壳的……</p>
-<p>十八梯依旧不缺热闹，只是那些人，换了一批又一批。</p>
-<p><img src="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-%E4%B8%8A%E5%8D%884.30.52.png?resize=563%2C164" alt="Screen Shot 2016-07-23 at 上午4.30.52" srcset="https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.30.52.png?w=563 563w, https://i0.wp.com/chinadigitaltimes.net/chinese/files/2016/07/Screen-Shot-2016-07-23-at-上午4.30.52.png?resize=300%2C87 300w" sizes="(max-width: 563px) 100vw, 563px" data-recalc-dims="1"></p>
-<hr><p><small>© 审查你妹 for <a href="https://chinadigitaltimes.net/chinese">中国数字时代</a> |
-<a href="https://chinadigitaltimes.net/chinese/2016/07/%E7%BD%91%E6%98%93%E4%BA%BA%E9%97%B4-%E8%BA%B2%E8%BF%87%E5%90%83%E4%BA%BA%E9%98%B2%E7%A9%BA%E6%B4%9E%EF%BC%8C%E8%BF%98%E6%98%AF%E4%B8%A2%E4%BA%86%E5%AE%B6/">Permalink</a> |
-<br>
-Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%81%E5%85%AB%E6%A2%AF/?category=18271" rel="tag">十八梯</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E5%BC%BA%E6%8B%86/?category=18271" rel="tag">强拆</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E6%8B%86%E8%BF%81/?category=18271" rel="tag">拆迁</a>, <a href="https://chinadigitaltimes.net/chinese/tag/%E9%87%8D%E5%BA%86/?category=18271" rel="tag">重庆</a><br>
-订靠谱新闻 获穿墙捷径 请发电邮(最好用gmail)至：sub@chinadigitaltimes.net<br></small></p></p>
-<p>
-	<small> ============== 3天前</small>
 </p>
 <table>
     <tr>
@@ -769,7 +713,7 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%81%E5%85%AB
         target="cdt-rss">RSS <img
         src="https://raw.githubusercontent.com/greatfire/images/master/rss-icon.png" /> </a></td>
         
-        <td>免翻墙网页版</td>        <!-- <td><a href="https://d3l3lkinz3f56t.cloudfront.net"
+        <td>免翻墙网页版</td>        <!-- <td><a href="https://du9zdas90glfx.cloudfront.net"
         target="cdt-mirror">免翻墙网页版</a></td> -->
     </tr>
         <tr>
@@ -779,5 +723,5 @@ Post tags: <a href="https://chinadigitaltimes.net/chinese/tag/%E5%8D%81%E5%85%AB
                 <td></td>
                 
         
-        <td><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d25am4jn3jtwv.cloudfront.net">https://d25am4jn3jtwv.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://dfsoyk1v2p32a.cloudfront.net">https://dfsoyk1v2p32a.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/></td>    </tr>
+        <td><a href="https://du9zdas90glfx.cloudfront.net">https://du9zdas90glfx.cloudfront.net</a><br/><a href="https://d25q7jt91m0aw8.cloudfront.net">https://d25q7jt91m0aw8.cloudfront.net</a><br/><a href="https://d3l3lkinz3f56t.cloudfront.net">https://d3l3lkinz3f56t.cloudfront.net</a><br/><a href="https://d1zg4pcthrwbwl.cloudfront.net">https://d1zg4pcthrwbwl.cloudfront.net</a><br/><a href="https://d22weoaxwadxjh.cloudfront.net">https://d22weoaxwadxjh.cloudfront.net</a><br/></td>    </tr>
 </table>
