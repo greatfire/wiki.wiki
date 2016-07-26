@@ -32,13 +32,13 @@
 </h2>
 <p>民主党全国代表大会今日在费城开幕，米歇尔·奥巴马(Michelle Obama)、伊丽莎白·沃伦(Elizabeth Warren)和伯尼·桑德斯(Bernie Sanders)将发表演讲。欢迎收看直播：相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 10分钟前</small>
+	<small> ============== 15分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少19人死</a>
 </h2>
 <p>据媒体报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀杀人，至少已造成19人遇难。嫌疑人曾是该中心雇员，行凶前高喊“所有残疾人都应该消失！”                Kyodo, via Reuters                周二清早，相模原市一家残疾人服务中心外的警察。                东京——日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀行凶，造成至少19人死亡。报道称，26岁的植松圣(Satoshi Uematsu)在刚过凌晨2点30分的时候开始实施暴行。事发地相模原市为一座小城，位于东京以西一个小时车程的地方。据报...</p>
 <p>
-	<small> ============== 15分钟前</small>
+	<small> ============== 20分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">挑战中国一党执政思想的革命性发现</a>
 </h2>
@@ -62,7 +62,7 @@
 </h2>
 <p>最新的邮件泄露事件暴露了民主党内部的裂痕；桑德斯还有最后一次机会面向全国宣扬他的政治主张；米歇尔·奥巴马亮相，开启从奥巴马到克林顿的过渡。                Scott McIntyre for The New York Times                周六，希拉里·克林顿和参议院蒂姆·凯恩在迈阿密的一场竞选活动上。                                    Al Drago/The New York Times                    上周，米歇尔·奥巴马在华盛顿讲话。                    费城——民主党全国代...</p>
 <p>
-	<small> ============== 4小时前</small>
+	<small> ============== 5小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/debbie-wasserman-schultz-dnc-wikileaks-emails/" target="nyt-mirror">泄露邮件显示桑德斯被“黑”，民主党高层辞职</a>
 </h2>
