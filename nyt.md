@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">挑战中国一党执政思想的革命性发现</a>
+</h2>
+<p>过去20年间，中国出土了一批战国竹简，这批文献不仅挑战了史学界的种种定论，还让我们看到当年的思想者并不认同今天被共产党拿来为其执政辩护的“天命说”。                Courtesy of Tsinghua University                 带有人形图案的占卜表来自筮法。它发表于《清华大学藏战国竹简》（肆）。                本文最初发表于《纽约书评》(The New York Review of Books)。纽约时报中文网翻译、发表此文，获得了《纽约书评》的授权。在北京准备举办2008年奥运会的时候，香港发生了一起小小的戏剧性事件。时间再往前...</p>
+<p>
+	<small> ============== 9分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少15人死</a>
 </h2>
 <p>根据日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一间残疾人服务中心持刀袭击人群，至少已造成15人遇难。                Kyodo, via Reuters                周二早晨，相模原市一家残疾人服务处外的警察。                东京——根据日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一间残疾人服务中心持刀袭击人群，至少已造成15人遇难。报道称，26岁的植松聪(Satoshi Uematsu)在凌晨2:30分实施了暴行。事发相模原市，是位于东京以西车程一小时的小城。45人被报告受伤。袭击发生后半小时，植松前往警察局自首...</p>
 <p>
-	<small> ============== 3小时前</small>
+	<small> ============== 4小时前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">中国的一场革命性考古发现</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/bring-urine-to-a-boil-add-eggs-and-simmer-for-a-day-herbs-optional/" target="nyt-mirror">“春天的味道”：童子尿煮鸡蛋</a>
 </h2>
 <p>在浙江东阳，当地居民每逢春季都要吃用小男孩的尿煮的鸡蛋。为此有人在小学校园和公共厕所等地收集尿液。当地人认为童子蛋有益健康。童子蛋还成了非物质文化遗产。                Illustration by Tamara Shopsin / S-F / shutterstock.com                                中国有许多特殊的节庆传统，比如西南热带地区的泼泥节，还有在6月份举办的吃虫节。而其中最奇异的风俗之一，来自浙江沿海的东阳居民。每逢春季，他们便要大啖蒸锅里的煮鸡蛋——看官且听我说完：这是用小男孩的尿煮的鸡蛋。  这种自古便以“童子蛋”之名销售...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/rio-olympic-village-australia/" target="nyt-mirror">厕所堵塞电线短路，里约奥运村难住人</a>
-</h2>
-<p>各国运动员本该在周日入住里约奥运村，有代表团却发现马桶堵塞、管道漏水、电线裸露。一些国家的运动员只能暂时住在宾馆，有的代表团自掏腰包维修公寓。                Buda Mendes/Getty Images                供2016年里约奥运会和残奥会使用的奥运村里的一间卧室。                里约热内卢——本届夏季奥运会期间，将为成千上万名运动员提供住宿的奥运村被指不宜居住。这让里约奥运会的挫折和障碍名录上又增加了一项。很多运动员本应在周日入住奥运村，但澳大利亚奥运代表团的领队表示，因为气、电和管道方面的问题，该代表团的运动员将不会入住。里约奥运...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
