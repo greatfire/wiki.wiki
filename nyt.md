@@ -88,6 +88,12 @@
 <p>
 	<small> ============== 1天前</small>
 </p><h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/world/20160718/south-china-sea-phillipines-hague/" target="nyt-mirror">帮助菲���宾赢得南海仲裁的律师</a>
+</h2>
+<p>国际法律师赖克勒曾在海牙法庭上代表尼加拉瓜告赢美国，也曾帮助毛里求斯赢得针对英国的仲裁。在南海仲裁中，他代表菲律宾，赢得了对中国的全面胜利。                Mary F. Calvert for The New York Times                “我认为，在尊重国际法方面，里根政府相当反常。美国在历史上是遵循联合国国际法院判决的。”                北京——保罗·S·赖克勒(Paul S. Reichler)的首个大机遇出现在上世纪70年代末，当时他从哈佛法学院(Harvard Law School)毕业不久，在一家一流华盛顿律所担任助理诉讼律师...</p>
+<p>
+	<small> ============== 1天前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/india-transgender/" target="nyt-mirror">人与神的角色转换：印度跨性别女神的节日</a>
 </h2>
 <p>印度“蔻蒂人”是跨性别女性，在保守的社会文化中，她们遭受奚落、殴打甚至被迫性交。但在“盗墓节”来临时，她们暂时忘记现实，装扮成女神的模样，接受人们的膜拜。                Candace Feit for The New York Times                蔻蒂(kothi)在某些地区又称海吉拉(hijra)、金纳(kinnar)或阿拉瓦尼(aravani)，选择以这种方式生活的印度人的出生性别为男性，通常有男性情侣。                                    Candace Feit for The New York Times   ...</p>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/rio-olympic-village-australia/" target="nyt-mirror">厕所堵塞电线短路，里约奥运村难住人</a>
 </h2>
 <p>各国运动员本该在周日入住里约奥运村，有代表团却发现马桶堵塞、管道漏水、电线裸露。一些国家的运动员只能暂时住在宾馆，有的代表团自掏腰包维修公寓。                Buda Mendes/Getty Images                供2016年里约奥运会和残奥会使用的奥运村里的一间卧室。                里约热内卢——本届夏季奥运会期间，将为成千上万名运动员提供住宿的奥运村被指不宜居住。这让里约奥运会的挫折和障碍名录上又增加了一项。很多运动员本应在周日入住奥运村，但澳大利亚奥运代表团的领队表示，因为气、电和管道方面的问题，该代表团的运动员将不会入住。里约奥运...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/michael-bloomberg-hillary-clinton-dnc/" target="nyt-mirror">不满特���普崛起，布隆伯格选择支持希拉里</a>
-</h2>
-<p>前纽约市长布隆伯格曾是共和党人，如今他将作为独立派人士和商业领袖为希拉里背书，帮助她争取摇摆选民。此举出人意料，也反映出布隆伯格对特朗普不满日益加深。                Chad Batka for The New York Times                迈克尔·R·布隆伯格计划在费城的民主党全国大会上正式支持希拉里·克林顿。                迈克尔·R·布隆伯格(Michael R. Bloomberg)的一名顾问表示，选择不参加本届总统竞选的布隆伯格将于黄金时段在民主党全国大会上发表演讲，正式支持希拉里·克林顿(Hillary Clinton)，同时陈...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
