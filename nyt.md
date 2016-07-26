@@ -28,11 +28,17 @@
             </tr>
 </table>
 <h2>
+	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少19人死</a>
+</h2>
+<p>据媒体报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀杀人，至少已造成19人遇难。嫌疑人曾是该中心雇员，行凶前高喊“所有残疾人都应该消失！”                Kyodo, via Reuters                周二清早，相模原市一家残疾人服务中心外的警察。                东京——日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀行凶，造成至少19人死亡。报道称，26岁的植松圣(Satoshi Uematsu)在刚过凌晨2点30分的时候开始实施暴行。事发地相模原市为一座小城，位于东京以西一个小时车程的地方。据报...</p>
+<p>
+	<small> ============== 5分钟前</small>
+</p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">挑战中国一党执政思想的革命性发现</a>
 </h2>
 <p>过去20年间，中国出土了一批战国竹简，这批文献不仅挑战了史学界的种种定论，还让我们看到当年的思想者并不认同今天被共产党拿来为其执政辩护的“天命说”。                Courtesy of Tsinghua University                 带有人形图案的占卜表来自筮法。它发表于《清华大学藏战国竹简》（肆）。                本文最初发表于《纽约书评》(The New York Review of Books)。纽约时报中文网翻译、发表此文，获得了《纽约书评》的授权。在北京准备举办2008年奥运会的时候，香港发生了一起小小的戏剧性事件。时间再往前...</p>
 <p>
-	<small> ============== 24分钟前</small>
+	<small> ============== 29分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少15人死</a>
 </h2>
@@ -139,12 +145,6 @@
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160725/fort-myers-club-blu-shooting/" target="nyt-mirror">简讯：佛罗里达夜总会枪击案2死17伤</a>
 </h2>
 <p>佛罗里达迈尔斯堡市夜总会周一凌晨发生枪击事件，距离奥兰多同性恋夜总会枪击案仅40余天。迈尔斯堡夜总会当晚有一场室内泳装派对，并有现场表演。佛罗里达西南部一处夜总会周一凌晨发生枪击事件，已有两人死亡，至少17人受伤。据当地警方和媒体报道，佛州迈尔斯堡市警方在子夜12点30分左右接到报警后赶到Club Blu夜总会。警方在夜总会的停车场发现了几名中枪受伤者。在随后的侦查中，有一人被拘留讯问。事发的夜总会当晚有一场室内泳装／夜光派对，并有现场表演。这起事件距离奥兰多同性恋夜总会枪击案仅43天。在6月12日的血案中，枪手打死了49人，50多人受伤。根据《纽约时报》记者LIZETTE ALVAREZ的报...</p>
-<p>
-	<small> ============== 1天前</small>
-</p><h2>
-	<a href="https://d7odklm2qes9e.cloudfront.net/culture/20160725/bring-urine-to-a-boil-add-eggs-and-simmer-for-a-day-herbs-optional/" target="nyt-mirror">“春天的味道”：童子尿煮鸡蛋</a>
-</h2>
-<p>在浙江东阳，当地居民每逢春季都要吃用小男孩的尿煮的鸡蛋。为此有人在小学校园和公共厕所等地收集尿液。当地人认为童子蛋有益健康。童子蛋还成了非物质文化遗产。                Illustration by Tamara Shopsin / S-F / shutterstock.com                                中国有许多特殊的节庆传统，比如西南热带地区的泼泥节，还有在6月份举办的吃虫节。而其中最奇异的风俗之一，来自浙江沿海的东阳居民。每逢春季，他们便要大啖蒸锅里的煮鸡蛋——看官且听我说完：这是用小男孩的尿煮的鸡蛋。  这种自古便以“童子蛋”之名销售...</p>
 <p>
 	<small> ============== 1天前</small>
 </p>
