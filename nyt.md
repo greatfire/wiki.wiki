@@ -32,13 +32,13 @@
 </h2>
 <p>民主党全国代表大会今日在费城开幕，米歇尔·奥巴马(Michelle Obama)、伊丽莎白·沃伦(Elizabeth Warren)和伯尼·桑德斯(Bernie Sanders)将发表演讲。欢迎收看直播：相关文章:纽约时报中文网 国际纵览</p>
 <p>
-	<small> ============== 20分钟前</small>
+	<small> ============== 25分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/international/20160726/knife-japan-stabbing-sagamihara/" target="nyt-mirror">日本发生持刀杀人事件，至少19人死</a>
 </h2>
 <p>据媒体报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀杀人，至少已造成19人遇难。嫌疑人曾是该中心雇员，行凶前高喊“所有残疾人都应该消失！”                Kyodo, via Reuters                周二清早，相模原市一家残疾人服务中心外的警察。                东京——日本公共广播公司NHK报道，周二凌晨，一名男子在东京郊区的一处残疾人服务中心持刀行凶，造成至少19人死亡。报道称，26岁的植松圣(Satoshi Uematsu)在刚过凌晨2点30分的时候开始实施暴行。事发地相模原市为一座小城，位于东京以西一个小时车程的地方。据报...</p>
 <p>
-	<small> ============== 25分钟前</small>
+	<small> ============== 30分钟前</small>
 </p><h2>
 	<a href="https://d7odklm2qes9e.cloudfront.net/china/20160726/cc26bambooslips/" target="nyt-mirror">挑战中国一党执政思想的革命性发现</a>
 </h2>
